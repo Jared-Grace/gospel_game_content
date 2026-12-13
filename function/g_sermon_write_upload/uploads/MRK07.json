@@ -1617,6 +1617,104 @@
      ]
     }
    ]
+  },
+  {
+   "verse_numbers": [
+    "36"
+   ],
+   "scripture": "Jesus ordered them not to tell anyone. But the more He ordered them, the more widely they proclaimed it.",
+   "lines": [
+    {
+     "text": "Jesus ordered the people not to tell anyone.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "But the more Jesus ordered the people, the more the people preached about it, even more than before.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "37"
+   ],
+   "scripture": "The people were utterly astonished and said, “He has done all things well! He makes even the deaf hear and the mute speak!”",
+   "lines": [
+    {
+     "text": "The people were astonished beyond all measure.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Mute means not able to speak.",
+     "indices": [
+      21
+     ]
+    },
+    {
+     "text": "The people said about Jesus:",
+     "indices": [
+      5,
+      6
+     ]
+    },
+    {
+     "text": "\"Jesus has done all things well.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "The people said about Jesus:",
+     "indices": []
+    },
+    {
+     "text": "\"Jesus makes even the deaf hear and the mute speak.\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
   }
  ]
 }
