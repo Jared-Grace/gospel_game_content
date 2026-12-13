@@ -1,0 +1,975 @@
+{
+ "chapter_code": "ACT24",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1"
+   ],
+   "scripture": "Five days later the high priest Ananias came down with some elders and a lawyer named Tertullus, who presented to the governor their case against Paul.",
+   "lines": [
+    {
+     "text": "Five days later the high priest Ananias came down to Caesarea with some elders and a lawyer named Tertullus — in Greek, lawyer is “orator,” a public speaker hired to argue a case.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "The high priest Ananias, the elders, and Tertullus presented to the governor their case against Paul — in Greek, presented is “made known,” the same word as in 23:15, and their case is added by the translation.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2"
+   ],
+   "scripture": "When Paul had been called in, Tertullus opened the prosecution: “Because of you, we have enjoyed a lasting peace, and your foresight has brought improvements to this nation.",
+   "lines": [
+    {
+     "text": "When Paul had been called in, Tertullus opened the prosecution — in Greek, “Tertullus began to accuse.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Tertullus said to Felix, “Because of you, we have enjoyed a lasting peace” — in Greek, lasting is “much.”",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Tertullus said to Felix, “Your foresight has brought improvements to this nation” — in Greek, “reforms are coming to this nation through your forethought.”",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "In every way and everywhere, most excellent Felix, we acknowledge this with all gratitude.",
+   "lines": [
+    {
+     "text": "Tertullus said, “In every way and everywhere, most excellent Felix, we acknowledge this with all gratitude” — most excellent is the same title as in the letter of Claudius Lysias (23:26), this is added by the translation, and in Greek, acknowledge is “welcome.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "But in order not to burden you any further, I beg your indulgence to hear us briefly.",
+   "lines": [
+    {
+     "text": "Tertullus said to Felix, “But in order not to burden you any further, I beg your indulgence to hear us briefly” — in Greek, burden is “cut in on,” to hinder, and indulgence is “gentleness,” fairness.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5",
+    "6"
+   ],
+   "scripture": "We have found this man to be a pestilence, stirring up dissension among the Jews all over the world. He is a ringleader of the sect of the Nazarenes, and he even tried to desecrate the temple; so we seized him.",
+   "lines": [
+    {
+     "text": "Tertullus said, “We have found this man to be a pestilence, stirring up dissension among the Jews all over the world” — this man is Paul, and in Greek, pestilence is “a plague,” dissension is the same word as in 23:7, and world is “the inhabited earth.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "The Nazarenes are the followers of Jesus of Nazareth, called here by the name of His hometown.",
+     "indices": []
+    },
+    {
+     "text": "Tertullus said, “He is a ringleader of the sect of the Nazarenes” — in Greek, ringleader is “one who stands in the front rank,” and sect is the same word as “the party of the Sadducees” (5:17).",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "Tertullus said, “And he even tried to desecrate the temple; so we seized him” — in Greek, desecrate is “profane,” a different word from the “defiled” of the Jews from Asia (21:28).",
+     "indices": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "By examining him yourself, you will be able to learn the truth about all our charges against him.”",
+   "lines": [
+    {
+     "text": "Tertullus said to Felix, “By examining him yourself, you will be able to learn the truth about all our charges against him” — him is Paul, examining is the same Greek word as Peter’s “if we are being examined today” (4:9), and the truth is added by the translation.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "The Jews concurred, asserting that these charges were true.",
+   "lines": [
+    {
+     "text": "The Jews concurred, asserting that these charges were true — in Greek, concurred is “joined in the attack,” and “that these things were so,” the same words as the Bereans’ “whether these things were so” (17:11).",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "When the governor motioned for Paul to speak, he began his response: “Knowing that you have been a judge over this nation for many years, I gladly make my defense.",
+   "lines": [
+    {
+     "text": "When Governor Felix motioned for Paul to speak, Paul began his response — in Greek, motioned is “nodded,” a different word from Paul’s motioning with the hand (13:16).",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Paul said to Felix, “Knowing that you have been a judge over this nation for many years, I gladly make my defense” — in Greek, gladly is “with good heart,” and make my defense is the verb of apologia, as in 19:33.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "You can verify for yourself that no more than twelve days ago I went up to Jerusalem to worship.",
+   "lines": [
+    {
+     "text": "Paul said to Felix, “You can verify for yourself that no more than twelve days ago I went up to Jerusalem to worship” — in Greek, verify is “come to know,” the same word Tertullus used in “you will be able to learn” (24:8), and for yourself is added by the translation.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "Yet my accusers did not find me debating with anyone in the temple or riling up a crowd in the synagogues or in the city.",
+   "lines": [
+    {
+     "text": "Paul said to Felix, “Yet my accusers did not find me debating with anyone in the temple or riling up a crowd in the synagogues or in the city” — my accusers is added by the translation, and in Greek, debating is the word for reasoning, as when Paul reasoned in Thessalonica (17:2), and riling up is “making a rush” of a crowd.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "Nor can they prove to you any of their charges against me.",
+   "lines": [
+    {
+     "text": "Paul said to Felix about his accusers, “Nor can they prove to you any of their charges against me” — in Greek, prove is “set beside,” the same word as when the horsemen presented Paul to Felix (23:33), and “the things of which they now accuse me.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14",
+    "15"
+   ],
+   "scripture": "I do confess to you, however, that I worship the God of our fathers according to the Way, which they call a sect. I believe everything that is laid down by the Law and written in the Prophets, and I have the same hope in God that they themselves cherish, that there will be a resurrection of both the righteous and the wicked.",
+   "lines": [
+    {
+     "text": "Paul said to Felix, “I do confess to you, however, that I worship the God of our fathers according to the Way, which they call a sect” — in Greek, worship is “serve,” the God of our fathers is “the ancestral God,” and sect is the same word Tertullus used, “the sect of the Nazarenes” (24:5).",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Paul said to Felix, “I believe everything that is laid down by the Law and written in the Prophets” — in Greek, “everything according to the Law and written in the Prophets,” and laid down is added by the translation.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    },
+    {
+     "text": "Paul said to Felix about his accusers, “I have the same hope in God that they themselves cherish, that there will be a resurrection of both the righteous and the wicked” — in Greek, same is added by the translation, cherish is “wait for,” and the wicked is “the unrighteous.”",
+     "indices": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "In this hope, I strive always to maintain a clear conscience before God and man.",
+   "lines": [
+    {
+     "text": "Paul said to Felix, “In this hope, I strive always to maintain a clear conscience before God and man” — in Greek, “in this,” and hope is added by the translation, strive is “train,” the word behind English “ascetic,” and clear is “not stumbling,” giving no offense.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17"
+   ],
+   "scripture": "After several years, then, I returned to Jerusalem to bring alms to my people and to present offerings.",
+   "lines": [
+    {
+     "text": "Paul said to Felix, “After several years, then, I returned to Jerusalem to bring alms to my people and to present offerings” — to Jerusalem is added by the translation, and in Greek, alms is “gifts to the poor,” the same word as for Tabitha (9:36) and Cornelius (10:2), and offerings is the same word as the offering for the four men (21:26).",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "18",
+    "19"
+   ],
+   "scripture": "At the time they found me in the temple, I was ceremonially clean and was not inciting a crowd or an uproar. But there are some Jews from the province of Asia who ought to appear before you and bring charges, if they have anything against me.",
+   "lines": [
+    {
+     "text": "Paul said to Felix, “At the time they found me in the temple, I was ceremonially clean and was not inciting a crowd or an uproar” — in Greek, ceremonially clean is “purified,” the same word as James’s “purify yourself” (21:24), uproar is the same word as the uproar in Ephesus (20:1), and inciting is added by the translation.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Paul said to Felix, “But there are some Jews from the province of Asia who ought to appear before you and bring charges, if they have anything against me” — the Jews from Asia are the ones who stirred up the crowd against Paul in the temple (21:27), and the Greek sentence breaks off without finishing.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "20",
+    "21"
+   ],
+   "scripture": "Otherwise, let these men state for themselves any crime they found in me when I stood before the Sanhedrin, unless it was this one thing I called out as I stood in their presence: ‘It is concerning the resurrection of the dead that I am on trial before you today.’ ”",
+   "lines": [
+    {
+     "text": "Paul said to Felix, “Otherwise, let these men state for themselves any crime they found in me when I stood before the Sanhedrin” — in Greek, crime is “wrongdoing,” from the same root as “the unrighteous” (24:15), and in me is added by the translation.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Paul said to Felix, “Unless it was this one thing I called out as I stood in their presence” — in Greek, one thing is “one voice,” a single cry.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "Paul repeated to Felix what he had called out to the Sanhedrin: “It is concerning the resurrection of the dead that I am on trial before you today” — in Greek, “I am being judged,” as in 23:6.",
+     "indices": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "22"
+   ],
+   "scripture": "Then Felix, who was well informed about the Way, adjourned the hearing and said, “When Lysias the commander comes, I will decide your case.”",
+   "lines": [
+    {
+     "text": "Then Felix, who was well informed about the Way, adjourned the hearing — in Greek, well informed is “knowing more accurately,” and adjourned is “put them off.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Felix said, “When Lysias the commander comes, I will decide your case” — in Greek, comes is “comes down,” from Jerusalem, and decide is “know thoroughly,” the same word as “examining his case more carefully” (23:15).",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "23"
+   ],
+   "scripture": "He ordered the centurion to keep Paul under guard, but to allow him some freedom and permit his friends to minister to his needs.",
+   "lines": [
+    {
+     "text": "Felix ordered the centurion to keep Paul under guard, but to allow him some freedom — in Greek, freedom is “relaxing,” a loosening of the guard.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Felix ordered the centurion to permit Paul’s friends to minister to his needs — in Greek, “to forbid none of his own people to serve him,” and needs is added by the translation.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "24"
+   ],
+   "scripture": "After several days, Felix returned with his wife Drusilla, who was a Jewess. He sent for Paul and listened to him speak about faith in Christ Jesus.",
+   "lines": [
+    {
+     "text": "Drusilla was a daughter of Herod Agrippa the First, the King Herod who died in 12:23.",
+     "indices": []
+    },
+    {
+     "text": "After several days, Felix returned with his wife Drusilla, who was a Jewess — in Greek, returned is “arrived,” and “his own wife, being a Jew.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Felix sent for Paul and listened to Paul speak about faith in Christ Jesus — in Greek, faith in is “faith into,” faith directed to Christ Jesus, and speak is added by the translation.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "25"
+   ],
+   "scripture": "As Paul expounded on righteousness, self-control, and the coming judgment, Felix became frightened and said, “You may go for now. When I find the time, I will call for you.”",
+   "lines": [
+    {
+     "text": "As Paul expounded on righteousness, self-control, and the coming judgment, Felix became frightened — in Greek, expounded is the word for reasoning, as in 24:12, self-control is “mastery over oneself,” and frightened is “full of fear.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Felix said to Paul, “You may go for now. When I find the time, I will call for you” — in Greek, “for the present, go,” and find the time is “having received an opportunity.”",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "26"
+   ],
+   "scripture": "At the same time, he was hoping that Paul would offer him a bribe. So he sent for Paul frequently and talked with him.",
+   "lines": [
+    {
+     "text": "At the same time, Felix was hoping that Paul would offer him a bribe — in Greek, “hoping that money would be given to him by Paul,” and bribe is the translation’s word.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "So Felix sent for Paul frequently and talked with Paul — in Greek, talked is the word behind English “homily,” to converse.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "27"
+   ],
+   "scripture": "After two years had passed, Felix was succeeded by Porcius Festus. And wishing to do the Jews a favor, Felix left Paul in prison.",
+   "lines": [
+    {
+     "text": "After two years had passed, Felix was succeeded by Porcius Festus — Porcius Festus became the next Roman governor of Judea, and in Greek, “Felix received a successor.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "And wishing to do the Jews a favor, Felix left Paul in prison — in Greek, “to lay up a favor with the Jews,” and in prison is “bound.”",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  }
+ ]
+}
