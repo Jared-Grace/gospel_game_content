@@ -280,6 +280,160 @@
      ]
     }
    ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "At this, the Pharisees went out and began plotting with the Herodians how they might kill Jesus.",
+   "lines": [
+    {
+     "text": "The Pharisees went out of the synagogue.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The Herodians were Jews who supported the ruling family of King Herod.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "Immediately the Pharisees began plotting with the Herodians against Jesus.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      16
+     ]
+    },
+    {
+     "text": "The Pharisees and the Herodians plotted how they might destroy Jesus.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7",
+    "8"
+   ],
+   "scripture": "So Jesus withdrew with His disciples to the sea, accompanied by a large crowd from Galilee, Judea, Jerusalem, Idumea, the region beyond the Jordan, and the vicinity of Tyre and Sidon. The large crowd came to Him when they heard what great things He was doing.",
+   "lines": [
+    {
+     "text": "Jesus went away with His disciples to the Sea of Galilee.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "A large crowd from Galilee followed Jesus.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Idumea was a land south of Judea.",
+     "indices": [
+      18
+     ]
+    },
+    {
+     "text": "The region beyond the Jordan was the land on the east side of the Jordan River.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "Tyre and Sidon were cities on the seacoast, north of Galilee.",
+     "indices": [
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "People also came from Judea, Jerusalem, Idumea, the region beyond the Jordan, and the area around Tyre and Sidon.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "This large crowd heard about all that Jesus was doing.",
+     "indices": [
+      31,
+      32,
+      33,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+     ]
+    },
+    {
+     "text": "So the large crowd came to Jesus.",
+     "indices": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    }
+   ]
   }
  ]
 }
