@@ -660,7 +660,7 @@
    "scripture": "By your patient endurance you will gain your souls.",
    "lines": [
     {
-     "text": "Jesus said to the people, “By your endurance, gain your souls.”",
+     "text": "Jesus said to the people, “By your patient endurance, gain your souls.”",
      "indices": [
       0,
       1,
@@ -674,7 +674,7 @@
      ]
     },
     {
-     "text": "Endurance means holding on and not giving up while you suffer. Some copies of the Greek have a command, gain your souls, and others a promise, you will gain your souls.",
+     "text": "Patient endurance means holding on and not giving up while you suffer. Some copies of the Greek have a command, gain your souls, and others a promise, you will gain your souls.",
      "indices": []
     }
    ]
@@ -1145,6 +1145,309 @@
       12,
       13,
       14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "31"
+   ],
+   "scripture": "So also, when you see these things happening, know that the kingdom of God is near.",
+   "lines": [
+    {
+     "text": "Jesus said to the people, “It is the same with you. Suppose you see these things happening. Then know that the kingdom of God is near.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "32"
+   ],
+   "scripture": "Truly I tell you, this generation will not pass away until all these things have happened.",
+   "lines": [
+    {
+     "text": "Jesus said to the people, “Truly I tell you, this generation will never pass away until all things have happened.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Readers differ on what this generation means. Some say the people alive then, who saw Jerusalem fall. Others say the people who see the last signs, or the Jewish people as a whole.",
+     "indices": []
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "33"
+   ],
+   "scripture": "Heaven and earth will pass away, but My words will never pass away.",
+   "lines": [
+    {
+     "text": "Jesus said to the people, “Heaven and earth will pass away.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Jesus said to the people, “But My words will never pass away.”",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "34"
+   ],
+   "scripture": "But watch yourselves, or your hearts will be weighed down by dissipation, drunkenness, and the worries of life—and that day will spring upon you suddenly like a snare.",
+   "lines": [
+    {
+     "text": "Jesus said to the people, “But keep watching out for yourselves.”",
+     "indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Jesus said to the people, “Do not let your hearts be weighed down by wild partying, drunkenness, and the worries of this life.”",
+     "indices": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Jesus said to the people, “Otherwise that day will come on you suddenly, like a trap.”",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "The Greek word for wild partying first meant the headache after heavy drinking.",
+     "indices": []
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "35"
+   ],
+   "scripture": "For it will come upon all who dwell on the face of all the earth.",
+   "lines": [
+    {
+     "text": "Jesus said to the people, “I say this because that day will come on all who live on the face of the whole earth.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "36"
+   ],
+   "scripture": "So keep watch at all times, and pray that you may have the strength to escape all that is about to happen and to stand before the Son of Man.”",
+   "lines": [
+    {
+     "text": "Jesus said to the people, “So keep staying awake at all times, and keep praying.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Jesus said to the people, “Pray so that you may have strength to escape all these things that are about to happen.”",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Jesus said to the people, “Pray so that you may stand before the Son of Man.”",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Some copies say “be counted worthy to escape” instead of “have strength to escape.”",
+     "indices": []
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "37"
+   ],
+   "scripture": "Every day Jesus taught at the temple, but every evening He went out to spend the night on the Mount of Olives.",
+   "lines": [
+    {
+     "text": "During the days Jesus kept teaching in the temple.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "But at night He kept going out and spending the night on the mountain called the Mount of Olives.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "38"
+   ],
+   "scripture": "And early in the morning all the people would come to hear Him at the temple.",
+   "lines": [
+    {
+     "text": "All the people kept getting up early and coming to Jesus in the temple to hear Him.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
      ]
     }
    ]
