@@ -8,21 +8,36 @@
    "scripture": "For the choirmaster. Of the sons of Korah. According to Alamoth. A song.",
    "lines": [
     {
-     "text": "The psalm’s title says, “For the choirmaster. Of the sons of Korah. According to Alamoth. A song.” — in Hebrew, “lamnatstsēaḥ libnê-qōraḥ ʿal-ʿălāmôt shîr,” for the leader, of the sons of Korah, on Alamoth, a song. “ʿĂlāmôt” means young women. It likely means high voices sang it. This song is about a God who holds steady when everything else shakes.",
+     "text": "This is a song.",
      "indices": [
-      0,
-      1,
-      2,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "It is of the sons of Korah, a family of temple singers.",
+     "indices": [
       3,
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "It was given to the choirmaster, the leader of the singers.",
+     "indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "text": "It is sung according to Alamoth, a musical setting.",
+     "indices": [
       8,
       9,
-      10,
-      11,
-      12
+      10
      ]
     }
    ]
@@ -34,18 +49,23 @@
    "scripture": "God is our refuge and strength, an ever-present help in times of trouble.",
    "lines": [
     {
-     "text": "The psalm says, “God is our refuge and strength” — in Hebrew, “ʾĕlōhîm lānû maḥăseh wāʿōz,” God is for us a shelter and might. A refuge is a place to run and hide. Strength is power to stand. God is both. And the word is “our”: the whole people speak.",
+     "text": "God is our refuge.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "God is our strength.",
+     "indices": [
       4,
       5
      ]
     },
     {
-     "text": "The psalm says, “an ever-present help in times of trouble.” — in Hebrew, “ʿezrāh betsārôt nimtsāʾ meʾōd,” a help in distresses, found very much. “Nimtsāʾ” means found. When trouble comes, God is not hard to find; He is surely found. Compare “a stronghold in times of trouble.” (9:9).",
+     "text": "God is an ever present help in times of trouble.",
      "indices": [
       6,
       7,
@@ -68,13 +88,18 @@
    "scripture": "Therefore we will not fear, though the earth is transformed and the mountains are toppled into the depths of the seas, though their waters roar and foam and the mountains quake in the surge. Selah There is a river whose streams delight the city of God, the holy place where the Most High dwells.",
    "lines": [
     {
-     "text": "The psalm says, “Therefore we will not fear, though the earth is transformed” — in Hebrew, “ʿal-kēn lōʾ-nîrāʾ behāmîr ʾārets,” therefore we will not be afraid when the earth changes. “Therefore” ties this to 46:1. Because God is our refuge, fear loses its grip, even if the ground itself shifts.",
+     "text": "Therefore we will not fear.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "We will not fear though the earth is transformed, changed.",
+     "indices": [
       5,
       6,
       7,
@@ -83,7 +108,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and the mountains are toppled into the depths of the seas” — in Hebrew, “ûbemôṭ hārîm beleb yammîm,” and when mountains totter into the heart of the seas. Mountains are the most solid things we know. This is the worst that could happen. Compare “Then the earth shook and quaked” (18:7).",
+     "text": "We will not fear though the mountains are toppled into the depths of the seas.",
      "indices": [
       10,
       11,
@@ -99,14 +124,19 @@
      ]
     },
     {
-     "text": "The psalm says, “though their waters roar and foam and the mountains quake in the surge.” — in Hebrew, “yehĕmû yeḥmerû mêmāyw yirʿăshû-hārîm begaʾăwātô,” its waters roar and churn; mountains shake at its swelling. “Gaʾăwāh” is also the word for pride. The sea rises up like a proud enemy.",
+     "text": "We will not fear though the waters roar and foam.",
      "indices": [
       21,
       22,
       23,
       24,
       25,
-      26,
+      26
+     ]
+    },
+    {
+     "text": "We will not fear though the mountains quake in the surge.",
+     "indices": [
       27,
       28,
       29,
@@ -117,13 +147,13 @@
      ]
     },
     {
-     "text": "\"Selah\" — in Hebrew, \"selāh,\" a pause. A pause in the middle of the storm. Then the scene changes completely.",
+     "text": "Selah is a pause in the song.",
      "indices": [
       34
      ]
     },
     {
-     "text": "The psalm says, “There is a river whose streams delight the city of God” — in Hebrew, “nāhār pelāgāyw yeśammeḥû ʿîr-ʾĕlōhîm,” a river, its channels gladden the city of God. Outside, the sea roars. Inside, a quiet river flows. Jerusalem had no great river; this is God’s own life flowing in her. Compare “and You give them drink from Your river of delights.” (36:8).",
+     "text": "There is a river whose streams delight the city of God.",
      "indices": [
       35,
       36,
@@ -139,7 +169,7 @@
      ]
     },
     {
-     "text": "The psalm says, “the holy place where the Most High dwells.” — in Hebrew, “qedōsh mishkenê ʿelyôn,” the holy place of the dwellings of the Most High. The BSB adds “place where.” The city is glad because God lives there.",
+     "text": "The city of God is the holy place where the Most High dwells.",
      "indices": [
       46,
       47,
@@ -160,12 +190,17 @@
    "scripture": "God is within her; she will not be moved. God will help her when morning dawns.",
    "lines": [
     {
-     "text": "The psalm says, “God is within her; she will not be moved.” — in Hebrew, “ʾĕlōhîm beqirbāh bal-timmôṭ,” God is in her midst; she will not totter. The same verb as the mountains that were “toppled” (46:2). Mountains may fall, but the city where God lives will not. Compare “Because He is at my right hand, I will not be shaken.” (16:8).",
+     "text": "God is within the city.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "The city will not be moved.",
+     "indices": [
       4,
       5,
       6,
@@ -174,7 +209,7 @@
      ]
     },
     {
-     "text": "The psalm says, “God will help her when morning dawns.” — in Hebrew, “yaʿzerehā ʾĕlōhîm lifnôt bōqer,” God will help her at the turning of the morning. The night of danger does not last. Compare “but joy comes in the morning.” (30:5). “Help” is the same word as 46:1.",
+     "text": "God will help the city when morning dawns.",
      "indices": [
       9,
       10,
@@ -194,16 +229,21 @@
    "scripture": "Nations rage, kingdoms crumble; the earth melts when He lifts His voice.",
    "lines": [
     {
-     "text": "The psalm says, “Nations rage, kingdoms crumble” — in Hebrew, “hāmû gôyim māṭû mamlākôt,” nations roared, kingdoms tottered. The same two verbs as the storm: the waters “roar” (46:3) and the mountains are “toppled” (46:2). Now the storm is made of people. Compare “Why do the nations rage” (2:1).",
+     "text": "Nations rage.",
      "indices": [
       0,
-      1,
+      1
+     ]
+    },
+    {
+     "text": "Kingdoms crumble.",
+     "indices": [
       2,
       3
      ]
     },
     {
-     "text": "The psalm says, “the earth melts when He lifts His voice.” — in Hebrew, “nātan beqôlô tāmûg ʾārets,” He gave out His voice; the earth melts. All their noise, and one word from God ends it. He does not need an army.",
+     "text": "The earth melts when God lifts His voice.",
      "indices": [
       4,
       5,
@@ -225,7 +265,13 @@
    "scripture": "The LORD of Hosts is with us; the God of Jacob is our fortress. Selah Come, see the works of the LORD, who brings devastation upon the earth.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD of Hosts is with us” — in Hebrew, “YHWH tsebāʾôt ʿimmānû,” the LORD of armies is with us. “Hosts” are armies, of heaven and earth. The nations have armies; God commands all of them. Compare “The LORD of Hosts” (24:10). And this God is “with us.”",
+     "text": "Hosts are armies, here the armies of heaven.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "The LORD of Hosts is with us.",
      "indices": [
       0,
       1,
@@ -237,7 +283,13 @@
      ]
     },
     {
-     "text": "The psalm says, “the God of Jacob is our fortress.” — in Hebrew, “misgāb-lānû ʾĕlōhê yaʿăqōb,” a high retreat for us is the God of Jacob. “Misgāb” is a high place no enemy can reach. Compare “may the name of the God of Jacob protect you.” (20:1), from the same root: set on high. Jacob was weak and a wanderer. His God is still our strong place.",
+     "text": "Jacob is another name for Israel.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "The God of Jacob is our fortress.",
      "indices": [
       7,
       8,
@@ -249,13 +301,13 @@
      ]
     },
     {
-     "text": "\"Selah\" — in Hebrew, \"selāh,\" a pause. The refrain is sung, and then the song invites us to look.",
+     "text": "Selah is a pause in the song.",
      "indices": [
       14
      ]
     },
     {
-     "text": "The psalm says, “Come, see the works of the LORD, who brings devastation upon the earth.” — in Hebrew, “lekû-ḥăzû mifʿălôt YHWH ʾăsher-śām shammôt bāʾārets,” come, behold the deeds of the LORD, who has set ruins in the earth. “Shammôt” can mean ruins, or things that astonish. Here the ruins are the broken weapons of 46:9.",
+     "text": "Come, see the works of the LORD.",
      "indices": [
       15,
       16,
@@ -263,7 +315,18 @@
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "Devastation is great ruin.",
+     "indices": [
+      24
+     ]
+    },
+    {
+     "text": "The LORD brings devastation upon the earth.",
+     "indices": [
       22,
       23,
       24,
@@ -281,7 +344,7 @@
    "scripture": "He makes wars to cease throughout the earth; He breaks the bow and shatters the spear; He burns the shields in the fire.",
    "lines": [
     {
-     "text": "The psalm says, “He makes wars to cease throughout the earth” — in Hebrew, “mashbît milḥāmôt ʿad-qetsēh hāʾārets,” causing wars to stop to the end of the earth. The ruin He brings is the ruin of war itself. God is not on the side of endless war. He ends it.",
+     "text": "The LORD makes wars cease, stop, throughout the earth.",
      "indices": [
       0,
       1,
@@ -294,16 +357,26 @@
      ]
     },
     {
-     "text": "The psalm says, “He breaks the bow and shatters the spear; He burns the shields in the fire.” — in Hebrew, “qeshet yeshabbēr weqitstsēts ḥănît ʿăgālôt yiśrōf bāʾēsh,” the bow He breaks, and He cuts the spear; carts He burns in fire. “ʿĂgālôt” usually means wagons or chariots; the BSB reads “shields.” Compare “and their bows will be broken.” (37:15).",
+     "text": "The LORD breaks the bow.",
      "indices": [
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "The LORD shatters the spear.",
+     "indices": [
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "The LORD burns the shields in the fire.",
+     "indices": [
       16,
       17,
       18,
@@ -322,7 +395,7 @@
    "scripture": "“Be still and know that I am God; I will be exalted among the nations, I will be exalted over the earth.”",
    "lines": [
     {
-     "text": "The psalm says, “Be still and know that I am God” — in Hebrew, “harpû ûdeʿû kî-ʾānōkî ʾĕlōhîm,” let go, and know that I am God. Now God Himself speaks. “Rāfāh” is to drop your hands, to stop. It is said first to the raging nations: stop fighting. It also speaks to His fearful people: stop striving, and know who is God.",
+     "text": "God says, \"Be still and know that I am God.\"",
      "indices": [
       0,
       1,
@@ -335,7 +408,13 @@
      ]
     },
     {
-     "text": "The psalm says, “I will be exalted among the nations, I will be exalted over the earth.” — in Hebrew, “ʾārûm baggôyim ʾārûm bāʾārets,” I will be high among the nations, high in the earth. The nations raged (46:6); God will be lifted up above them. Compare “Be exalted, O LORD, in Your strength” (21:13).",
+     "text": "To be exalted is to be lifted high and honored.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "God says, \"I will be exalted among the nations.\"",
      "indices": [
       8,
       9,
@@ -343,7 +422,12 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "God says, \"I will be exalted over the earth.\"",
+     "indices": [
       15,
       16,
       17,
@@ -362,7 +446,7 @@
    "scripture": "The LORD of Hosts is with us; the God of Jacob is our fortress. Selah",
    "lines": [
     {
-     "text": "The psalm says, “The LORD of Hosts is with us; the God of Jacob is our fortress.” — in Hebrew, “YHWH tsebāʾôt ʿimmānû misgāb-lānû ʾĕlōhê yaʿăqōb,” the LORD of armies is with us; our high refuge is the God of Jacob. The refrain from 46:7 again. After God speaks, the people answer with the same words. The song ends not with the storm, but with “with us.”",
+     "text": "The LORD of Hosts is with us.",
      "indices": [
       0,
       1,
@@ -370,7 +454,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "The God of Jacob is our fortress.",
+     "indices": [
       7,
       8,
       9,
@@ -381,7 +470,7 @@
      ]
     },
     {
-     "text": "\"Selah\" — in Hebrew, \"selāh,\" a pause. The song ends in quiet, as God said: be still.",
+     "text": "Selah is a pause in the song.",
      "indices": [
       14
      ]

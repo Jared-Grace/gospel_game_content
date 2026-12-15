@@ -8,13 +8,29 @@
    "scripture": "For the choirmaster. A song. A Psalm.",
    "lines": [
     {
-     "text": "The psalm’s title says, “For the choirmaster. A song. A Psalm.” — in Hebrew, “lamnatstsēaḥ shîr mizmôr,” for the leader, a song, a psalm. No author is named. The psalm begins with all the earth, then narrows to “we,” the people, and ends with “I,” one person whose prayer was heard.",
+     "text": "A choirmaster is the leader of the singers.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "It is a song.",
+     "indices": [
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "It is a psalm.",
+     "indices": [
       5,
       6
      ]
@@ -28,7 +44,7 @@
    "scripture": "Make a joyful noise to God, all the earth!",
    "lines": [
     {
-     "text": "The psalm says, “Make a joyful noise to God, all the earth!” — in Hebrew, “hārîʿû lēʾlōhîm kol-hāʾārets,” shout to God, all the land. “Rûaʿ” is a loud shout, like a battle cry or a cheer for a king. The call goes out to every nation, not to Israel only.",
+     "text": "All the earth, make a joyful noise to God!",
      "indices": [
       0,
       1,
@@ -50,14 +66,19 @@
    "scripture": "Sing the glory of His name; make His praise glorious.",
    "lines": [
     {
-     "text": "The psalm says, “Sing the glory of His name; make His praise glorious.” — in Hebrew, “zammerû kebôd-shemô śîmû kābôd tehillātô,” sing the glory of His name; set glory as His praise. “Kābôd” is weight, honor. Praise should be weighty, worthy of who God is, not careless.",
+     "text": "Sing the glory of God's name.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Make God's praise glorious.",
+     "indices": [
       6,
       7,
       8,
@@ -73,7 +94,7 @@
    "scripture": "Say to God, “How awesome are Your deeds! So great is Your power that Your enemies cower before You.",
    "lines": [
     {
-     "text": "The psalm says, “Say to God, ‘How awesome are Your deeds!’” — in Hebrew, “ʾimrû lēʾlōhîm mah-nôrāʾ maʿăśêkā,” say to God, how fearful are Your works. Praise is spoken to God directly, face to face.",
+     "text": "Say to God, \"How awesome are Your deeds!\"",
      "indices": [
       0,
       1,
@@ -86,7 +107,23 @@
      ]
     },
     {
-     "text": "The psalm says, “So great is Your power that Your enemies cower before You.” — in Hebrew, “berōb ʿuzzekā yekaḥăshû lekā ʾōyebêkā,” in the greatness of Your strength Your enemies will feign before You. “Kāḥash” is to lie, to fake. His enemies pretend to obey. They bow outwardly, not from the heart. Even false submission shows His power.",
+     "text": "God's power is great.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "To cower is to bend low in fear.",
+     "indices": [
+      16
+     ]
+    },
+    {
+     "text": "God's power is so great that His enemies cower before Him.",
      "indices": [
       8,
       9,
@@ -111,7 +148,7 @@
    "scripture": "All the earth bows down to You; they sing praise to You; they sing praise to Your name.” Selah Come and see the works of God; how awesome are His deeds toward mankind.",
    "lines": [
     {
-     "text": "The psalm says, “All the earth bows down to You; they sing praise to You; they sing praise to Your name.” — in Hebrew, “kol-hāʾārets yishtaḥăwû lekā wîzammerû-lāk yezammerû shimkā,” all the land will bow to You and sing to You; they will sing Your name. This looks ahead to a day when every nation worships God.",
+     "text": "All the earth bows down to God.",
      "indices": [
       0,
       1,
@@ -119,12 +156,22 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "They sing praise to God.",
+     "indices": [
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "They sing praise to God's name.",
+     "indices": [
       12,
       13,
       14,
@@ -134,13 +181,13 @@
      ]
     },
     {
-     "text": "\"Selah\" — in Hebrew, \"selāh,\" a pause. Stop and picture the whole earth worshiping.",
+     "text": "Selah is a word in the psalms that may mean pause.",
      "indices": [
       18
      ]
     },
     {
-     "text": "The psalm says, “Come and see the works of God; how awesome are His deeds toward mankind.” — in Hebrew, “lekû ûreʾû mipʿălôt ʾĕlōhîm nôrāʾ ʿălîlāh ʿal-benê ʾādām,” come and see the doings of God, fearful in deed toward the sons of man. Faith is not only heard about. The psalm invites us to come and look at what God has done.",
+     "text": "Come and see the works of God.",
      "indices": [
       19,
       20,
@@ -148,7 +195,12 @@
       22,
       23,
       24,
-      25,
+      25
+     ]
+    },
+    {
+     "text": "God's deeds toward mankind are awesome.",
+     "indices": [
       26,
       27,
       28,
@@ -167,7 +219,7 @@
    "scripture": "He turned the sea into dry land; they passed through the waters on foot; there we rejoiced in Him.",
    "lines": [
     {
-     "text": "The psalm says, “He turned the sea into dry land” — in Hebrew, “hāpak yām leyabbāshāh,” He turned the sea to dry ground. The psalm remembers a day when God made a dry path where the sea had been. What blocked the way became the way.",
+     "text": "God turned the sea into dry land.",
      "indices": [
       0,
       1,
@@ -179,7 +231,7 @@
      ]
     },
     {
-     "text": "The psalm says, “they passed through the waters on foot; there we rejoiced in Him.” — in Hebrew, “bannāhār yaʿabrû bāregel shām niśmeḥāh-bô,” through the river they crossed on foot; there let us rejoice in Him. The Hebrew says “river,” a second crossing; the BSB says “waters.” Note the shift from “they” to “we.” Those who crossed long ago were the same people as the singers now. Their rescue is ours.",
+     "text": "They passed through the waters on foot.",
      "indices": [
       7,
       8,
@@ -187,7 +239,12 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "There we rejoiced in God.",
+     "indices": [
       14,
       15,
       16,
@@ -205,14 +262,19 @@
    "scripture": "He rules forever by His power; His eyes watch the nations. Do not let the rebellious exalt themselves. Selah Bless our God, O peoples; let the sound of His praise be heard.",
    "lines": [
     {
-     "text": "The psalm says, “He rules forever by His power; His eyes watch the nations.” — in Hebrew, “mōshēl bigbûrātô ʿôlām ʿênāyw baggôyim titspênāh,” ruling by His might forever; His eyes keep watch on the nations. “Tsāpāh” is to watch like a guard on a tower. No nation moves without God seeing.",
+     "text": "God rules forever by His power.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "God's eyes watch the nations.",
+     "indices": [
       6,
       7,
       8,
@@ -221,7 +283,13 @@
      ]
     },
     {
-     "text": "The psalm says, “Do not let the rebellious exalt themselves.” — in Hebrew, “hassôrerîm ʾal-yārîmû lāmô,” the stubborn, let them not lift themselves up. “Sārar” is to be stubborn, to refuse. A warning given in love: those who resist God should not raise their heads against Him.",
+     "text": "Rebellious people refuse to obey.",
+     "indices": [
+      15
+     ]
+    },
+    {
+     "text": "Do not let the rebellious exalt themselves, lifting themselves up.",
      "indices": [
       11,
       12,
@@ -233,19 +301,24 @@
      ]
     },
     {
-     "text": "\"Selah\" — in Hebrew, \"selāh,\" a pause. Let the warning sink in.",
+     "text": "Selah is a word in the psalms that may mean pause.",
      "indices": [
       18
      ]
     },
     {
-     "text": "The psalm says, “Bless our God, O peoples; let the sound of His praise be heard.” — in Hebrew, “bārekû ʿammîm ʾĕlōhênû wehashmîʿû qôl tehillātô,” bless, peoples, our God, and make the voice of His praise heard. The nations are told to bless “our God,” Israel’s God. He is meant to be everyone’s God.",
+     "text": "Peoples, bless our God.",
      "indices": [
       19,
       20,
       21,
       22,
-      23,
+      23
+     ]
+    },
+    {
+     "text": "Let the sound of God's praise be heard.",
+     "indices": [
       24,
       25,
       26,
@@ -265,12 +338,17 @@
    "scripture": "He preserves our lives and keeps our feet from slipping.",
    "lines": [
     {
-     "text": "The psalm says, “He preserves our lives and keeps our feet from slipping.” — in Hebrew, “haśśām napshēnû baḥayyîm welōʾ-nātan lammôṭ raglēnû,” who set our soul in life and did not let our foot totter. We are alive because God put us there. We stand because He holds us. Compare “my feet have not slipped.” (17:5).",
+     "text": "God preserves our lives.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "God keeps our feet from slipping.",
+     "indices": [
       4,
       5,
       6,
@@ -288,7 +366,7 @@
    "scripture": "For You, O God, have tested us; You have refined us like silver.",
    "lines": [
     {
-     "text": "The psalm says, “For You, O God, have tested us; You have refined us like silver.” — in Hebrew, “kî-beḥantānû ʾĕlōhîm tseraptānû kitsrāp-kāsep,” for You tested us, God; You refined us as silver is refined. “Tsārap” is to melt metal and burn out the dross. Hard times were God’s fire, not to destroy but to purify. Compare “like silver refined in a furnace” (12:6).",
+     "text": "God has tested us.",
      "indices": [
       0,
       1,
@@ -296,7 +374,19 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "To refine silver is to heat it to make it pure.",
+     "indices": [
+      9,
+      12
+     ]
+    },
+    {
+     "text": "God has refined us like silver.",
+     "indices": [
       7,
       8,
       9,
@@ -314,14 +404,19 @@
    "scripture": "You led us into the net; You laid burdens on our backs.",
    "lines": [
     {
-     "text": "The psalm says, “You led us into the net; You laid burdens on our backs.” — in Hebrew, “hăbēʾtānû bammetsûdāh śamtā mûʿāqāh bemotnênû,” You brought us into the net; You put a crushing weight on our loins. The psalm does not blame chance or enemies. It says God allowed the trap and the load. Faith admits this and still praises.",
+     "text": "God led us into the net.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "God laid burdens, heavy loads, on our backs.",
+     "indices": [
       6,
       7,
       8,
@@ -339,7 +434,7 @@
    "scripture": "You let men ride over our heads; we went through fire and water, but You brought us into abundance.",
    "lines": [
     {
-     "text": "The psalm says, “You let men ride over our heads; we went through fire and water” — in Hebrew, “hirkabtā ʾĕnôsh lerōʾshēnû bāʾnû-bāʾēsh ûbammayim,” You made mortal man ride at our head; we came into fire and into water. Enemies trampled them like horsemen. Fire and water stand for every kind of danger.",
+     "text": "God let men ride over our heads.",
      "indices": [
       0,
       1,
@@ -347,7 +442,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "We went through fire and water.",
+     "indices": [
       7,
       8,
       9,
@@ -357,7 +457,7 @@
      ]
     },
     {
-     "text": "The psalm says, “but You brought us into abundance.” — in Hebrew, “wattôtsîʾēnû lārewāyāh,” and You brought us out to overflowing. “Rewāyāh” is a full cup, plenty to drink. They went through, not around. And the road through fire and water ended in fullness.",
+     "text": "But God brought us into abundance, a place of plenty.",
      "indices": [
       13,
       14,
@@ -377,7 +477,14 @@
    "scripture": "I will enter Your house with burnt offerings; I will fulfill my vows to You— the vows that my lips promised and my mouth spoke in my distress.",
    "lines": [
     {
-     "text": "The psalm says, “I will enter Your house with burnt offerings; I will fulfill my vows to You” — in Hebrew, “ʾābôʾ bêtekā beʿôlôt ʾăshallēm lekā nedārāy,” I will come into Your house with whole offerings; I will pay You my vows. Now the voice is “I.” One worshiper steps forward from the crowd. Compare “to You our vows will be fulfilled.” (65:1).",
+     "text": "A burnt offering is an animal burned on the altar as a gift to God.",
+     "indices": [
+      6,
+      7
+     ]
+    },
+    {
+     "text": "The psalmist will enter God's house with burnt offerings.",
      "indices": [
       0,
       1,
@@ -386,25 +493,33 @@
       4,
       5,
       6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14
+      7
      ]
     },
     {
-     "text": "The psalm says, “the vows that my lips promised and my mouth spoke in my distress.” — in Hebrew, “ʾăsher-pātsû śepātāy wedibber-pî battsar-lî,” which my lips opened wide for and my mouth spoke when I was in trouble. It is easy to promise God things in trouble and forget them after. He remembers and keeps his word.",
+     "text": "The psalmist was in distress, deep trouble.",
      "indices": [
-      15,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "In his distress his lips promised vows, solemn promises.",
+     "indices": [
       16,
       17,
       18,
       19,
       20,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "In his distress his mouth spoke those vows.",
+     "indices": [
       21,
       22,
       23,
@@ -412,6 +527,19 @@
       25,
       26,
       27
+     ]
+    },
+    {
+     "text": "The psalmist will fulfill his vows to God.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
      ]
     }
    ]
@@ -424,7 +552,13 @@
    "scripture": "I will offer You fatlings as burnt offerings, with the fragrant smoke of rams; I will offer bulls and goats. Selah Come and listen, all you who fear God, and I will declare what He has done for me.",
    "lines": [
     {
-     "text": "The psalm says, “I will offer You fatlings as burnt offerings, with the fragrant smoke of rams; I will offer bulls and goats.” — in Hebrew, “ʿōlôt mēḥîm aʿăleh-lāk ʿim-qeṭōret ʾêlîm ʾeʿĕśeh bāqār ʿim-ʿattûdîm,” burnt offerings of fat animals I will offer You, with the smoke of rams; I will make bulls with goats. He gives the best, not leftovers. Thanks costs something.",
+     "text": "Fatlings are young animals made fat for a sacrifice.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "The psalmist will offer God fatlings as burnt offerings.",
      "indices": [
       0,
       1,
@@ -433,13 +567,23 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "He will offer them with the fragrant smoke of rams.",
+     "indices": [
       8,
       9,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "The psalmist will offer bulls and goats.",
+     "indices": [
       14,
       15,
       16,
@@ -449,13 +593,13 @@
      ]
     },
     {
-     "text": "\"Selah\" — in Hebrew, \"selāh,\" a pause. Weigh what gratitude is worth.",
+     "text": "Selah is a word in the psalms that may mean pause.",
      "indices": [
       20
      ]
     },
     {
-     "text": "The psalm says, “Come and listen, all you who fear God, and I will declare what He has done for me.” — in Hebrew, “lekû-shimʿû wăʾăsapperāh kol-yirʾê ʾĕlōhîm ʾăsher ʿāśāh lenapshî,” come, hear, and I will tell, all who fear God, what He did for my soul. In 66:5 it was “Come and see” God’s works for the nations. Now it is “Come and listen” to what He did for one person. Personal testimony is part of worship.",
+     "text": "Come and listen, all you who fear God.",
      "indices": [
       21,
       22,
@@ -464,7 +608,12 @@
       25,
       26,
       27,
-      28,
+      28
+     ]
+    },
+    {
+     "text": "The psalmist will declare what God has done for him.",
+     "indices": [
       29,
       30,
       31,
@@ -486,7 +635,7 @@
    "scripture": "I cried out to Him with my mouth and praised Him with my tongue.",
    "lines": [
     {
-     "text": "The psalm says, “I cried out to Him with my mouth and praised Him with my tongue.” — in Hebrew, “ʾēlāyw pî-qārāʾtî werômam taḥat leshônî,” to Him my mouth called, and high praise was under my tongue. Even while crying for help, praise was ready to come out. He prayed already expecting to thank.",
+     "text": "The psalmist cried out to God with his mouth.",
      "indices": [
       0,
       1,
@@ -495,7 +644,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "The psalmist praised God with his tongue.",
+     "indices": [
       8,
       9,
       10,
@@ -513,7 +667,14 @@
    "scripture": "If I had cherished iniquity in my heart, the Lord would not have listened.",
    "lines": [
     {
-     "text": "The psalm says, “If I had cherished iniquity in my heart, the Lord would not have listened.” — in Hebrew, “ʾāwen ʾim-rāʾîtî belibbî lōʾ yishmaʿ ʾădōnāy,” wickedness, if I had looked on it with favor in my heart, the Lord would not hear. “Rāʾāh,” to see, here means to look at sin fondly, to keep it. This is not about having no sin. It is about not holding on to sin while asking God for help. Compare “You have tested me and found no evil” (17:3).",
+     "text": "To cherish iniquity is to hold on to sin and love it.",
+     "indices": [
+      3,
+      4
+     ]
+    },
+    {
+     "text": "If the psalmist had cherished iniquity in his heart, the Lord would not have listened.",
      "indices": [
       0,
       1,
@@ -540,13 +701,18 @@
    "scripture": "But God has surely heard; He has attended to the sound of my prayer.",
    "lines": [
     {
-     "text": "The psalm says, “But God has surely heard; He has attended to the sound of my prayer.” — in Hebrew, “ʾākēn shāmaʿ ʾĕlōhîm hiqshîb beqôl tepillātî,” but truly God heard; He paid attention to the voice of my prayer. “Qāshab” is to lean the ear close. God did not just hear in passing. He listened carefully. Compare “O You who listen to prayer, all people will come to You.” (65:2).",
+     "text": "But God has surely heard.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "God has attended to, listened closely to, the sound of the psalmist's prayer.",
+     "indices": [
       5,
       6,
       7,
@@ -567,17 +733,30 @@
    "scripture": "Blessed be God, who has not rejected my prayer or withheld from me His loving devotion!",
    "lines": [
     {
-     "text": "The psalm says, “Blessed be God, who has not rejected my prayer or withheld from me His loving devotion!” — in Hebrew, “bārûk ʾĕlōhîm ʾăsher lōʾ-hēsîr tepillātî weḥasdô mēʾittî,” blessed be God, who did not turn away my prayer, nor His steadfast love from me. Prayer and “ḥesed,” loyal love, go together. God did not push away either one. The psalm that began with the whole earth ends with one grateful person.",
+     "text": "Blessed be God!",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "God has not rejected the psalmist's prayer.",
+     "indices": [
       3,
       4,
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "God has not withheld, held back, His loving devotion from the psalmist.",
+     "indices": [
+      3,
+      4,
+      5,
       9,
       10,
       11,

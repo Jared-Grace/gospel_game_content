@@ -8,7 +8,7 @@
    "scripture": "For the choirmaster. With stringed instruments. A Psalm of David.",
    "lines": [
     {
-     "text": "The psalm’s title says, “For the choirmaster” — in Hebrew, “lamnatstsēaḥ,” for the one who leads, the director of the music. This song was handed to the leader to be sung.",
+     "text": "This psalm is for the choirmaster, the leader of the singers.",
      "indices": [
       0,
       1,
@@ -16,7 +16,7 @@
      ]
     },
     {
-     "text": "The psalm’s title says, “With stringed instruments” — in Hebrew, “binegînôt,” with music played on strings. The song was meant to be played as well as sung.",
+     "text": "It is played with stringed instruments.",
      "indices": [
       3,
       4,
@@ -24,7 +24,7 @@
      ]
     },
     {
-     "text": "The psalm’s title says, “A Psalm of David” — in Hebrew, “mizmôr ledāwid,” the same words as the title of Psalm 3, “A Psalm of David” (3:0). Another song that carries David’s name.",
+     "text": "It is a psalm of David.",
      "indices": [
       6,
       7,
@@ -41,13 +41,18 @@
    "scripture": "Answer me when I call, O God of my righteousness! You have relieved my distress; show me grace and hear my prayer.",
    "lines": [
     {
-     "text": "The psalm says, “Answer me when I call, O God of my righteousness!” — in Hebrew, answer is “ʿănēnî,” and “God of my righteousness” is “ʾĕlōhê tsidqî,” the God who is my right, who upholds my cause. The singer calls on the God who stands behind what is right for him.",
+     "text": "David asks God to answer him when he calls.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "God is the God of David's righteousness.",
+     "indices": [
       5,
       6,
       7,
@@ -56,7 +61,7 @@
      ]
     },
     {
-     "text": "The psalm says, “You have relieved my distress” — in Hebrew, distress is “tsar,” a narrow, tight place, and relieved is “hirḥabtā,” You made room, You made it wide. When he was hemmed in before, God gave him room.",
+     "text": "God has relieved David's distress.",
      "indices": [
       10,
       11,
@@ -66,11 +71,16 @@
      ]
     },
     {
-     "text": "The psalm says, “show me grace and hear my prayer” — in Hebrew, show me grace is “ḥonnēnî,” bend down in kindness to me, show me favor, and prayer is “tepillāh.” Because God gave him room before, he asks again for grace and a hearing.",
+     "text": "David asks God to show him grace.",
      "indices": [
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "David asks God to hear his prayer.",
+     "indices": [
       18,
       19,
       20,
@@ -87,7 +97,7 @@
    "scripture": "How long, O men, will my honor be maligned? How long will you love vanity and seek after lies ? Selah Know that the LORD has set apart the godly for Himself; the LORD hears when I call to Him.",
    "lines": [
     {
-     "text": "The psalm says, “How long, O men, will my honor be maligned?” — in Hebrew, “sons of man,” “benê ʾîsh,” how long will my honor, “kebôdî,” be turned to disgrace, “kelimmāh.” The singer turns from God to the people who shame him and asks how long they will keep it up.",
+     "text": "David asks men how long his honor will be maligned, spoken against.",
      "indices": [
       0,
       1,
@@ -101,14 +111,19 @@
      ]
     },
     {
-     "text": "The psalm says, “How long will you love vanity and seek after lies?” — in Hebrew, vanity is “rîq,” the same word as “the peoples plot in vain” (2:1), and lies are “kāzāb,” falsehood. Those who shame him love what is empty and chase what is false.",
+     "text": "He asks how long they will love vanity, empty things.",
      "indices": [
       9,
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "He asks how long they will seek after lies.",
+     "indices": [
       15,
       16,
       17,
@@ -117,13 +132,13 @@
      ]
     },
     {
-     "text": "The psalm says, “Selah” — “selāh,” a word whose meaning is not known for sure, often taken as a pause. It stands between the question and the answer.",
+     "text": "Selah marks a pause in the song.",
      "indices": [
       20
      ]
     },
     {
-     "text": "The psalm says, “Know that the LORD has set apart the godly for Himself” — in Hebrew, set apart is “hiplāh,” to make distinct, and the godly one is “ḥāsîd,” one who is loyal and kind. The LORD has marked out the faithful one as His own.",
+     "text": "The LORD has set apart the godly for Himself.",
      "indices": [
       21,
       22,
@@ -139,7 +154,7 @@
      ]
     },
     {
-     "text": "The psalm says, “the LORD hears when I call to Him” — in Hebrew, hears is “yishmaʿ,” and “when I call” is “beqorʾî,” the same words as “Answer me when I call” (4:1). He asked to be heard; now he says it plainly: the LORD hears.",
+     "text": "The LORD hears when David calls to Him.",
      "indices": [
       32,
       33,
@@ -161,7 +176,7 @@
    "scripture": "Be angry, yet do not sin; on your bed, search your heart and be still. Selah Offer the sacrifices of the righteous and trust in the LORD.",
    "lines": [
     {
-     "text": "The psalm says, “Be angry, yet do not sin” — in Hebrew, be angry is “rigzû,” to tremble, to be stirred with strong feeling, and sin is “teḥeṭāʾû,” to miss the mark. Feel it deeply, but do not let it carry you into wrong.",
+     "text": "Be angry, yet do not sin.",
      "indices": [
       0,
       1,
@@ -172,31 +187,27 @@
      ]
     },
     {
-     "text": "Readers differ: “rigzû” means to shake with strong feeling; some read it as anger, others as trembling in fear or awe — “tremble, and do not sin.” What is plain: the strong feeling is not to become sin.",
-     "indices": []
-    },
-    {
-     "text": "The psalm says, “on your bed, search your heart and be still” — in Hebrew, “ʾimrû bilbabkem,” speak in your heart, on your bed, “mishkabkem,” and be still, “dōmmû,” be silent. Alone at night, talk it over in your heart, and then go quiet.",
+     "text": "On your bed, search your heart.",
      "indices": [
       6,
       7,
       8,
       9,
       10,
-      11,
-      12,
-      13,
-      14
+      11
      ]
     },
     {
-     "text": "The psalm says, “Selah” — “selāh,” a word whose meaning is not known for sure, often taken as a pause. A pause after the call to be still.",
+     "text": "Be still.",
      "indices": [
+      12,
+      13,
+      14,
       15
      ]
     },
     {
-     "text": "The psalm says, “Offer the sacrifices of the righteous” — in Hebrew, “zibḥû zibḥê tsedeq,” sacrifice sacrifices of righteousness; “tsedeq” is the same word as “O God of my righteousness” (4:1). The gift is to be offered rightly, from a right life.",
+     "text": "Offer the sacrifices of the righteous.",
      "indices": [
       16,
       17,
@@ -207,7 +218,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and trust in the LORD” — in Hebrew, trust is “biṭḥû,” to lean on, to feel safe in. Those who loved what was empty (4:2) are told where to put their confidence.",
+     "text": "Trust in the LORD.",
      "indices": [
       22,
       23,
@@ -225,7 +236,7 @@
    "scripture": "Many ask, “Who can show us the good?” Shine the light of Your face upon us, O LORD.",
    "lines": [
     {
-     "text": "The psalm says, “Many ask, “Who can show us the good?”” — in Hebrew, “rabbîm ʾōmrîm,” the same words as “Many say of me” (3:2), and the good is “ṭôb.” Many are asking where any good can be found.",
+     "text": "Many ask, \"Who can show us the good?\"",
      "indices": [
       0,
       1,
@@ -238,7 +249,7 @@
      ]
     },
     {
-     "text": "The psalm says, “Shine the light of Your face upon us, O LORD.” — in Hebrew, shine is “nesāh,” lift up, and “the light of Your face” is “ʾôr pānêkā.” To the question “who will show us good?” the answer is a prayer: LORD, lift the light of Your face on us.",
+     "text": "David asks the LORD to shine the light of His face upon us.",
      "indices": [
       8,
       9,
@@ -261,7 +272,7 @@
    "scripture": "You have filled my heart with more joy than when grain and new wine abound.",
    "lines": [
     {
-     "text": "The psalm says, “You have filled my heart with more joy” — in Hebrew, “nātattāh,” You have given, “simḥāh,” joy, “belibbî,” in my heart. The joy is not something he made; it was given to him.",
+     "text": "The LORD has filled David's heart with joy.",
      "indices": [
       0,
       1,
@@ -269,13 +280,14 @@
       3,
       4,
       5,
-      6,
       7
      ]
     },
     {
-     "text": "The psalm says, “than when grain and new wine abound.” — in Hebrew, “their grain and their new wine,” “degānām wetîrôshām,” when they have grown many, “rābbû,” the same root as the “Many” who ask for the good (4:6). Others count good by full barns; the joy given to him is greater than theirs.",
+     "text": "That joy is more than when grain and new wine abound.",
      "indices": [
+      6,
+      7,
       8,
       9,
       10,
@@ -294,7 +306,7 @@
    "scripture": "I will lie down and sleep in peace, for You alone, O LORD, make me dwell in safety.",
    "lines": [
     {
-     "text": "The psalm says, “I will lie down and sleep in peace” — in Hebrew, “beshālôm,” in peace, “yaḥdāw,” at once, both together, I will lie down, “ʾeshkebāh,” and sleep, “weʾîshān,” the same words as “I lie down and sleep; I wake again” (3:5). He can lie down and fall asleep at once, without lying awake.",
+     "text": "David will lie down and sleep in peace.",
      "indices": [
       0,
       1,
@@ -307,7 +319,7 @@
      ]
     },
     {
-     "text": "The psalm says, “for You alone, O LORD, make me dwell in safety.” — in Hebrew, safety is “lābeṭaḥ,” the same root as “trust in the LORD” (4:5), and “make me dwell” is “tôshîbēnî,” make me sit, settle me. The one he trusts is the one who keeps him safe.",
+     "text": "The LORD alone makes him dwell in safety.",
      "indices": [
       8,
       9,
@@ -320,10 +332,6 @@
       16,
       17
      ]
-    },
-    {
-     "text": "Readers differ: “lebādād,” alone, can go with the LORD — “You alone, O LORD” — or with the singer — “You, O LORD, make me dwell alone, apart, in safety.” What is plain: it is the LORD who gives him a safe place to rest.",
-     "indices": []
     }
    ]
   }

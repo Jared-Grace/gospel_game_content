@@ -8,7 +8,7 @@
    "scripture": "Once again Jesus began to teach beside the sea, and such a large crowd gathered around Him that He got into a boat and sat in it, while all the people crowded along the shore.",
    "lines": [
     {
-     "text": "Once again Jesus began to teach beside the Sea of Galilee.",
+     "text": "Once again Jesus began to teach beside the sea.",
      "indices": [
       0,
       1,
@@ -22,7 +22,7 @@
      ]
     },
     {
-     "text": "A very large crowd gathered around Jesus.",
+     "text": "A very large crowd gathered around Him.",
      "indices": [
       9,
       10,
@@ -35,19 +35,14 @@
      ]
     },
     {
-     "text": "So Jesus got into a boat on the sea.",
+     "text": "So He got into a boat and sat in it.",
      "indices": [
       17,
       18,
       19,
       20,
       21,
-      22
-     ]
-    },
-    {
-     "text": "Jesus sat in the boat.",
-     "indices": [
+      22,
       23,
       24,
       25,
@@ -55,7 +50,7 @@
      ]
     },
     {
-     "text": "All the crowd was on the land beside the sea.",
+     "text": "All the people crowded along the shore.",
      "indices": [
       27,
       28,
@@ -77,7 +72,13 @@
    "scripture": "And He taught them many things in parables, and in His teaching He said, “Listen! A farmer went out to sow his seed.",
    "lines": [
     {
-     "text": "Jesus taught the crowd many things in parables.",
+     "text": "A parable is a story that compares one thing to another.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "Jesus taught them many things in parables.",
      "indices": [
       0,
       1,
@@ -90,26 +91,26 @@
      ]
     },
     {
-     "text": "To sow is to scatter seed on the ground so that it grows.",
-     "indices": [
-      20
-     ]
-    },
-    {
-     "text": "In His teaching, Jesus said to the crowd:",
+     "text": "In His teaching He said, \"Listen!\"",
      "indices": [
       8,
       9,
       10,
       11,
       12,
-      13
+      13,
+      14
      ]
     },
     {
-     "text": "\"Listen! Look, a sower went out to sow.\"",
+     "text": "To sow is to scatter seed on the ground.",
      "indices": [
-      14,
+      20
+     ]
+    },
+    {
+     "text": "A farmer went out to sow his seed.",
+     "indices": [
       15,
       16,
       17,
@@ -129,11 +130,7 @@
    "scripture": "And as he was sowing, some seed fell along the path, and the birds came and devoured it.",
    "lines": [
     {
-     "text": "Jesus said in the parable of the sower:",
-     "indices": []
-    },
-    {
-     "text": "\"And as he sowed, some seed fell beside the path.\"",
+     "text": "As he was sowing, some seed fell along the path.",
      "indices": [
       0,
       1,
@@ -149,7 +146,7 @@
      ]
     },
     {
-     "text": "\"And the birds came and ate it up.\"",
+     "text": "The birds came and ate it up.",
      "indices": [
       11,
       12,
@@ -169,17 +166,18 @@
    "scripture": "Some fell on rocky ground, where it did not have much soil. It sprang up quickly because the soil was shallow.",
    "lines": [
     {
-     "text": "Jesus said in the parable of the sower:",
-     "indices": []
-    },
-    {
-     "text": "\"Other seed fell on rocky ground, where it did not have much soil.\"",
+     "text": "Some seed fell on rocky ground.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "There it did not have much soil.",
+     "indices": [
       5,
       6,
       7,
@@ -190,17 +188,22 @@
      ]
     },
     {
-     "text": "\"Immediately it sprang up, because the soil was not deep.\"",
+     "text": "The soil was shallow, not deep.",
      "indices": [
-      12,
-      13,
-      14,
-      15,
       16,
       17,
       18,
       19,
       20
+     ]
+    },
+    {
+     "text": "So it sprang up quickly.",
+     "indices": [
+      12,
+      13,
+      14,
+      15
      ]
     }
    ]
@@ -212,11 +215,18 @@
    "scripture": "But when the sun rose, the seedlings were scorched, and they withered because they had no root.",
    "lines": [
     {
-     "text": "Jesus said about the seed on the rocky ground:",
-     "indices": []
+     "text": "The young plants had no root.",
+     "indices": [
+      5,
+      6,
+      13,
+      14,
+      15,
+      16
+     ]
     },
     {
-     "text": "\"When the sun rose, it was scorched.\"",
+     "text": "When the sun rose, the young plants were scorched, burned.",
      "indices": [
       0,
       1,
@@ -230,7 +240,7 @@
      ]
     },
     {
-     "text": "\"And because it had no root, it withered.\"",
+     "text": "They withered, dried up, because they had no root.",
      "indices": [
       9,
       10,
@@ -251,17 +261,7 @@
    "scripture": "Other seed fell among thorns, which grew up and choked the seedlings, and they yielded no crop.",
    "lines": [
     {
-     "text": "Thorns are prickly wild plants.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "Jesus said in the parable of the sower:",
-     "indices": []
-    },
-    {
-     "text": "\"Other seed fell among the thorns.\"",
+     "text": "Other seed fell among thorns.",
      "indices": [
       0,
       1,
@@ -271,7 +271,7 @@
      ]
     },
     {
-     "text": "\"The thorns grew up and choked it.\"",
+     "text": "The thorns grew up and choked the young plants.",
      "indices": [
       5,
       6,
@@ -283,7 +283,7 @@
      ]
     },
     {
-     "text": "\"And it gave no fruit.\"",
+     "text": "The plants gave no crop.",
      "indices": [
       12,
       13,
@@ -301,11 +301,7 @@
    "scripture": "Still other seed fell on good soil, where it sprouted, grew up, and produced a crop—one bearing thirtyfold, another sixtyfold, and another a hundredfold.”",
    "lines": [
     {
-     "text": "Jesus said in the parable of the sower:",
-     "indices": []
-    },
-    {
-     "text": "\"Other seed fell into the good soil.\"",
+     "text": "Still other seed fell on good soil.",
      "indices": [
       0,
       1,
@@ -317,13 +313,18 @@
      ]
     },
     {
-     "text": "\"It came up and grew, and it gave fruit.\"",
+     "text": "There it sprouted and grew up.",
      "indices": [
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "It produced a crop.",
+     "indices": [
       12,
       13,
       14,
@@ -337,17 +338,23 @@
      ]
     },
     {
-     "text": "Jesus said about the seed in the good soil:",
-     "indices": []
-    },
-    {
-     "text": "\"One bore thirtyfold, one sixtyfold, and one a hundredfold.\"",
+     "text": "One plant gave a crop thirtyfold.",
      "indices": [
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "Another gave sixtyfold.",
+     "indices": [
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "Another gave a hundredfold.",
+     "indices": [
       21,
       22,
       23,
@@ -363,16 +370,11 @@
    "scripture": "Then Jesus said, “He who has ears to hear, let him hear.”",
    "lines": [
     {
-     "text": "Then Jesus said to the crowd:",
+     "text": "Then Jesus said, \"He who has ears to hear, let him hear.\"",
      "indices": [
       0,
       1,
-      2
-     ]
-    },
-    {
-     "text": "\"Whoever has ears to hear, let him hear.\"",
-     "indices": [
+      2,
       3,
       4,
       5,
@@ -393,26 +395,26 @@
    "scripture": "As soon as Jesus was alone with the Twelve and those around Him, they asked Him about the parable.",
    "lines": [
     {
-     "text": "Later Jesus was alone, away from the crowd.",
+     "text": "Jesus was alone with the Twelve and those around Him.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5
-     ]
-    },
-    {
-     "text": "The twelve apostles and the others around Jesus asked Jesus about the parables.",
-     "indices": [
+      5,
       6,
       7,
       8,
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "They asked Him about the parable.",
+     "indices": [
       13,
       14,
       15,
@@ -431,21 +433,16 @@
    "scripture": "He replied, “The mystery of the kingdom of God has been given to you, but to those on the outside everything is expressed in parables, so that, ‘they may be ever seeing but never perceiving, and ever hearing but never understanding; otherwise they might turn and be forgiven.’”",
    "lines": [
     {
-     "text": "A mystery is a secret that only God can make known.",
+     "text": "A mystery here is a secret that God makes known.",
      "indices": [
       3
      ]
     },
     {
-     "text": "Jesus said to the twelve apostles and the others around Him:",
+     "text": "Jesus said the mystery of the kingdom of God had been given to them.",
      "indices": [
       0,
-      1
-     ]
-    },
-    {
-     "text": "\"The mystery of the kingdom of God has been given to you.\"",
-     "indices": [
+      1,
       2,
       3,
       4,
@@ -461,7 +458,7 @@
      ]
     },
     {
-     "text": "\"But to those outside, everything comes in parables.\"",
+     "text": "To those outside, everything is said in parables.",
      "indices": [
       14,
       15,
@@ -477,11 +474,7 @@
      ]
     },
     {
-     "text": "Jesus said about those outside:",
-     "indices": []
-    },
-    {
-     "text": "\"So that seeing, they may see and not perceive.\"",
+     "text": "So they may keep seeing but never perceive, never really see.",
      "indices": [
       25,
       26,
@@ -496,7 +489,7 @@
      ]
     },
     {
-     "text": "\"And hearing, they may hear and not understand.\"",
+     "text": "They may keep hearing but never understand.",
      "indices": [
       35,
       36,
@@ -507,7 +500,7 @@
      ]
     },
     {
-     "text": "\"Otherwise they might turn, and they would be forgiven.\"",
+     "text": "Otherwise they might turn and be forgiven.",
      "indices": [
       41,
       42,
@@ -527,18 +520,13 @@
    "scripture": "Then Jesus said to them, “Do you not understand this parable? Then how will you understand any of the parables?",
    "lines": [
     {
-     "text": "Then Jesus said to the twelve apostles and the others around Him:",
+     "text": "Jesus asked them, \"Do you not understand this parable?\"",
      "indices": [
       0,
       1,
       2,
       3,
-      4
-     ]
-    },
-    {
-     "text": "\"Do you not know this parable?\"",
-     "indices": [
+      4,
       5,
       6,
       7,
@@ -548,7 +536,7 @@
      ]
     },
     {
-     "text": "\"Then how will you know all the parables?\"",
+     "text": "He asked, \"Then how will you understand any of the parables?\"",
      "indices": [
       11,
       12,
@@ -570,11 +558,7 @@
    "scripture": "The farmer sows the word.",
    "lines": [
     {
-     "text": "Jesus explained the parable of the sower:",
-     "indices": []
-    },
-    {
-     "text": "\"The sower sows the word.\"",
+     "text": "The farmer sows the word.",
      "indices": [
       0,
       1,
@@ -592,11 +576,7 @@
    "scripture": "Some are like the seeds along the path, where the word is sown. As soon as they hear it, Satan comes and takes away the word that was sown in them.",
    "lines": [
     {
-     "text": "Jesus explained the parable of the sower:",
-     "indices": []
-    },
-    {
-     "text": "\"These are the ones beside the path, where the word is sown.\"",
+     "text": "Some people are like the seeds along the path.",
      "indices": [
       0,
       1,
@@ -605,7 +585,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "The word is sown there.",
+     "indices": [
       8,
       9,
       10,
@@ -614,11 +599,7 @@
      ]
     },
     {
-     "text": "Jesus said about the ones beside the path:",
-     "indices": []
-    },
-    {
-     "text": "\"When they hear, immediately Satan comes.\"",
+     "text": "As soon as they hear it, Satan comes.",
      "indices": [
       13,
       14,
@@ -631,7 +612,7 @@
      ]
     },
     {
-     "text": "\"Satan takes away the word that was sown in them.\"",
+     "text": "Satan takes away the word that was sown in them.",
      "indices": [
       21,
       22,
@@ -654,11 +635,7 @@
    "scripture": "Some are like the seeds sown on rocky ground. They hear the word and at once receive it with joy.",
    "lines": [
     {
-     "text": "Jesus explained the parable of the sower:",
-     "indices": []
-    },
-    {
-     "text": "\"In the same way, these are the ones sown on the rocky ground.\"",
+     "text": "Some people are like the seeds sown on rocky ground.",
      "indices": [
       0,
       1,
@@ -672,16 +649,17 @@
      ]
     },
     {
-     "text": "Jesus said about the ones sown on the rocky ground:",
-     "indices": []
-    },
-    {
-     "text": "\"When they hear the word, immediately they receive it with joy.\"",
+     "text": "They hear the word.",
      "indices": [
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "At once they receive it with joy.",
+     "indices": [
       13,
       14,
       15,
@@ -700,11 +678,7 @@
    "scripture": "But they themselves have no root, and they remain for only a season. When trouble or persecution comes because of the word, they quickly fall away.",
    "lines": [
     {
-     "text": "Jesus explained about the ones sown on the rocky ground:",
-     "indices": []
-    },
-    {
-     "text": "\"They have no root in themselves.\"",
+     "text": "But they have no root.",
      "indices": [
       0,
       1,
@@ -715,7 +689,7 @@
      ]
     },
     {
-     "text": "\"They last only for a short time.\"",
+     "text": "They last for only a short time.",
      "indices": [
       6,
       7,
@@ -727,17 +701,13 @@
      ]
     },
     {
-     "text": "Persecution is when people hurt others because of what those others believe.",
+     "text": "Persecution is being hurt or attacked by others.",
      "indices": [
       16
      ]
     },
     {
-     "text": "Jesus warned about the ones sown on the rocky ground:",
-     "indices": []
-    },
-    {
-     "text": "\"When trouble or persecution comes because of the word, immediately they fall away.\"",
+     "text": "Trouble or persecution comes because of the word.",
      "indices": [
       13,
       14,
@@ -747,7 +717,12 @@
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "Then they quickly fall away.",
+     "indices": [
       22,
       23,
       24,
@@ -764,11 +739,7 @@
    "scripture": "Others are like the seeds sown among the thorns. They hear the word, but the worries of this life, the deceitfulness of wealth, and the desire for other things come in and choke the word, and it becomes unfruitful.",
    "lines": [
     {
-     "text": "Jesus explained the parable of the sower:",
-     "indices": []
-    },
-    {
-     "text": "\"Others are the ones sown among the thorns.\"",
+     "text": "Other people are like the seeds sown among the thorns.",
      "indices": [
       0,
       1,
@@ -782,11 +753,7 @@
      ]
     },
     {
-     "text": "Jesus said about the ones sown among the thorns:",
-     "indices": []
-    },
-    {
-     "text": "\"These are the ones who hear the word.\"",
+     "text": "They hear the word.",
      "indices": [
       9,
       10,
@@ -795,18 +762,7 @@
      ]
     },
     {
-     "text": "\"The age\" means the world as it is now.",
-     "indices": [
-      17,
-      18
-     ]
-    },
-    {
-     "text": "Jesus warned about the ones sown among the thorns:",
-     "indices": []
-    },
-    {
-     "text": "\"The worries of the age come in, and the deceit of riches, and the desires for other things.\"",
+     "text": "The worries of this life come in and choke the word.",
      "indices": [
       13,
       14,
@@ -814,27 +770,46 @@
       16,
       17,
       18,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    },
+    {
+     "text": "Wealth is deceitful; it tricks people.",
+     "indices": [
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "The deceitfulness of wealth chokes the word.",
+     "indices": [
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "The desire for other things chokes the word.",
+     "indices": [
       23,
       24,
       25,
       26,
       27,
-      28,
-      29,
-      30
+      28
      ]
     },
     {
-     "text": "\"These things choke the word, and it becomes fruitless.\"",
+     "text": "Then the word becomes unfruitful; it gives no crop.",
      "indices": [
-      31,
-      32,
-      33,
-      34,
       35,
       36,
       37,
@@ -850,11 +825,7 @@
    "scripture": "Still others are like the seeds sown on good soil. They hear the word, receive it, and produce a crop—thirtyfold, sixtyfold, or a hundredfold.”",
    "lines": [
     {
-     "text": "Jesus explained the parable of the sower:",
-     "indices": []
-    },
-    {
-     "text": "\"And those are the ones sown on the good soil.\"",
+     "text": "Still other people are like the seeds sown on good soil.",
      "indices": [
       0,
       1,
@@ -869,22 +840,23 @@
      ]
     },
     {
-     "text": "Jesus said about the ones sown on the good soil:",
-     "indices": []
-    },
-    {
-     "text": "\"They hear the word and welcome it.\"",
+     "text": "They hear the word.",
      "indices": [
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "They receive it.",
+     "indices": [
       14,
       15
      ]
     },
     {
-     "text": "\"They bear fruit: one thirtyfold, one sixtyfold, and one a hundredfold.\"",
+     "text": "They produce a crop thirtyfold, sixtyfold, or a hundredfold.",
      "indices": [
       16,
       17,
@@ -906,30 +878,13 @@
    "scripture": "Jesus also said to them, “Does anyone bring in a lamp to put it under a basket or under a bed? Doesn’t he set it on a stand?",
    "lines": [
     {
-     "text": "A basket here is a basket used to measure grain.",
-     "indices": [
-      16
-     ]
-    },
-    {
-     "text": "A lampstand holds a lamp up high so that the lamp gives light.",
-     "indices": [
-      27
-     ]
-    },
-    {
-     "text": "Jesus said to the twelve apostles and the others around Him:",
+     "text": "Jesus asked, \"Does anyone bring in a lamp to put it under a basket?\"",
      "indices": [
       0,
       1,
       2,
       3,
-      4
-     ]
-    },
-    {
-     "text": "\"Is a lamp brought in to be put under a basket, or under a bed?\"",
-     "indices": [
+      4,
       5,
       6,
       7,
@@ -941,7 +896,12 @@
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "No one puts a lamp under a bed.",
+     "indices": [
       17,
       18,
       19,
@@ -949,7 +909,7 @@
      ]
     },
     {
-     "text": "\"Is a lamp not brought in to be put on a lampstand?\"",
+     "text": "A person sets a lamp on a stand.",
      "indices": [
       21,
       22,
@@ -969,11 +929,7 @@
    "scripture": "For there is nothing hidden that will not be disclosed, and nothing concealed that will not be brought to light.",
    "lines": [
     {
-     "text": "Jesus said to the twelve apostles and the others around Him:",
-     "indices": []
-    },
-    {
-     "text": "\"For nothing is hidden except to be made known.\"",
+     "text": "Nothing hidden will stay hidden; it will be disclosed, shown.",
      "indices": [
       0,
       1,
@@ -988,7 +944,7 @@
      ]
     },
     {
-     "text": "\"Nothing was kept secret except to come out and be known.\"",
+     "text": "Nothing concealed will stay concealed; it will be brought to light.",
      "indices": [
       10,
       11,
@@ -1011,11 +967,7 @@
    "scripture": "If anyone has ears to hear, let him hear.”",
    "lines": [
     {
-     "text": "Jesus said to the twelve apostles and the others around Him:",
-     "indices": []
-    },
-    {
-     "text": "\"If anyone has ears to hear, let him hear.\"",
+     "text": "If anyone has ears to hear, let him hear.",
      "indices": [
       0,
       1,
@@ -1037,18 +989,13 @@
    "scripture": "He went on to say, “Pay attention to what you hear. With the measure you use, it will be measured to you, and even more will be added to you.",
    "lines": [
     {
-     "text": "Jesus said to the twelve apostles and the others around Him:",
+     "text": "Jesus said, \"Pay attention to what you hear.\"",
      "indices": [
       0,
       1,
       2,
       3,
-      4
-     ]
-    },
-    {
-     "text": "\"Watch what you hear.\"",
-     "indices": [
+      4,
       5,
       6,
       7,
@@ -1058,7 +1005,13 @@
      ]
     },
     {
-     "text": "\"With the measure you measure with, it will be measured to you.\"",
+     "text": "A measure is an amount you give.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "With the measure you use, it will be measured to you.",
      "indices": [
       11,
       12,
@@ -1074,7 +1027,7 @@
      ]
     },
     {
-     "text": "\"And more will be added to you.\"",
+     "text": "Even more will be added to you.",
      "indices": [
       22,
       23,
@@ -1095,11 +1048,7 @@
    "scripture": "For whoever has will be given more. But whoever does not have, even what he has will be taken away from him.”",
    "lines": [
     {
-     "text": "Jesus said to the twelve apostles and the others around Him:",
-     "indices": []
-    },
-    {
-     "text": "\"For whoever has, it will be given to him.\"",
+     "text": "Whoever has will be given more.",
      "indices": [
       0,
       1,
@@ -1111,17 +1060,18 @@
      ]
     },
     {
-     "text": "Jesus warned the twelve apostles and the others around Him:",
-     "indices": []
-    },
-    {
-     "text": "\"And whoever does not have, even what he has will be taken away from him.\"",
+     "text": "Someone may not have.",
      "indices": [
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Even what he has will be taken away from him.",
+     "indices": [
       12,
       13,
       14,
@@ -1143,16 +1093,11 @@
    "scripture": "Jesus also said, “The kingdom of God is like a man who scatters seed on the ground.",
    "lines": [
     {
-     "text": "Jesus also said:",
+     "text": "Jesus said the kingdom of God is like a man.",
      "indices": [
       0,
       1,
-      2
-     ]
-    },
-    {
-     "text": "\"The kingdom of God is like this: a man throws seed on the ground.\"",
-     "indices": [
+      2,
       3,
       4,
       5,
@@ -1160,7 +1105,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "The man scatters seed on the ground.",
+     "indices": [
       11,
       12,
       13,
@@ -1178,11 +1128,7 @@
    "scripture": "Night and day he sleeps and wakes, and the seed sprouts and grows, though he knows not how.",
    "lines": [
     {
-     "text": "Jesus said about the man who threw the seed:",
-     "indices": []
-    },
-    {
-     "text": "\"He sleeps and gets up, night and day.\"",
+     "text": "Night and day he sleeps and wakes.",
      "indices": [
       0,
       1,
@@ -1194,7 +1140,7 @@
      ]
     },
     {
-     "text": "\"And the seed sprouts and grows long.\"",
+     "text": "The seed sprouts and grows.",
      "indices": [
       7,
       8,
@@ -1205,7 +1151,7 @@
      ]
     },
     {
-     "text": "\"He himself does not know how.\"",
+     "text": "He does not know how.",
      "indices": [
       13,
       14,
@@ -1223,11 +1169,7 @@
    "scripture": "All by itself the earth produces a crop—first the stalk, then the head, then grain that ripens within.",
    "lines": [
     {
-     "text": "Jesus said in the parable of the growing seed:",
-     "indices": []
-    },
-    {
-     "text": "\"By itself the soil bears fruit.\"",
+     "text": "All by itself the earth produces a crop.",
      "indices": [
       0,
       1,
@@ -1240,14 +1182,24 @@
      ]
     },
     {
-     "text": "\"First comes the green blade, then the head of grain, then the full grain in the head.\"",
+     "text": "First comes the stalk, the stem.",
      "indices": [
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Then comes the head, the top of the stalk where the grain grows.",
+     "indices": [
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Then comes the grain that ripens in the head.",
+     "indices": [
       14,
       15,
       16,
@@ -1270,11 +1222,7 @@
      ]
     },
     {
-     "text": "Jesus said in the parable of the growing seed:",
-     "indices": []
-    },
-    {
-     "text": "\"When the fruit is ready, immediately the man sends in the sickle.\"",
+     "text": "As soon as the grain is ripe, he swings the sickle.",
      "indices": [
       0,
       1,
@@ -1291,7 +1239,7 @@
      ]
     },
     {
-     "text": "\"For the harvest has come.\"",
+     "text": "The harvest has come.",
      "indices": [
       12,
       13,
@@ -1309,16 +1257,11 @@
    "scripture": "Then He asked, “To what can we compare the kingdom of God? With what parable shall we present it?",
    "lines": [
     {
-     "text": "Jesus also said:",
+     "text": "Jesus asked, \"To what can we compare the kingdom of God?\"",
      "indices": [
       0,
       1,
-      2
-     ]
-    },
-    {
-     "text": "\"How shall we compare the kingdom of God?\"",
-     "indices": [
+      2,
       3,
       4,
       5,
@@ -1331,7 +1274,7 @@
      ]
     },
     {
-     "text": "\"In what parable shall we put the kingdom of God?\"",
+     "text": "He asked, \"With what parable shall we present it?\"",
      "indices": [
       12,
       13,
@@ -1351,17 +1294,7 @@
    "scripture": "It is like a mustard seed, which is the smallest of all seeds sown upon the earth.",
    "lines": [
     {
-     "text": "Mustard is a garden plant.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "Jesus said about the kingdom of God:",
-     "indices": []
-    },
-    {
-     "text": "\"It is like a mustard seed.\"",
+     "text": "The kingdom of God is like a mustard seed.",
      "indices": [
       0,
       1,
@@ -1372,11 +1305,7 @@
      ]
     },
     {
-     "text": "Jesus said about the mustard seed:",
-     "indices": []
-    },
-    {
-     "text": "\"When it is sown on the ground, it is smaller than all the seeds on the ground.\"",
+     "text": "It is the smallest of all seeds sown on the earth.",
      "indices": [
       6,
       7,
@@ -1400,11 +1329,7 @@
    "scripture": "But after it is planted, it grows to be the largest of all garden plants and puts forth great branches, so that the birds of the air nest in its shade.”",
    "lines": [
     {
-     "text": "Jesus said about the mustard seed:",
-     "indices": []
-    },
-    {
-     "text": "\"When it is sown, it comes up and becomes greater than all the garden plants.\"",
+     "text": "After it is planted, it grows.",
      "indices": [
       0,
       1,
@@ -1412,7 +1337,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "It becomes the largest of all garden plants.",
+     "indices": [
       7,
       8,
       9,
@@ -1424,7 +1354,7 @@
      ]
     },
     {
-     "text": "\"It makes large branches.\"",
+     "text": "It puts out great branches.",
      "indices": [
       15,
       16,
@@ -1434,7 +1364,7 @@
      ]
     },
     {
-     "text": "\"So the birds of the sky can nest under its shade.\"",
+     "text": "The birds of the air nest in its shade.",
      "indices": [
       20,
       21,
@@ -1458,7 +1388,7 @@
    "scripture": "With many such parables Jesus spoke the word to them, to the extent that they could understand.",
    "lines": [
     {
-     "text": "Jesus spoke the word to the people with many parables like these.",
+     "text": "Jesus spoke the word with many parables like these.",
      "indices": [
       0,
       1,
@@ -1473,7 +1403,7 @@
      ]
     },
     {
-     "text": "Jesus spoke the word as much as the people were able to hear.",
+     "text": "He spoke as much as they could understand.",
      "indices": [
       10,
       11,
@@ -1493,7 +1423,7 @@
    "scripture": "He did not tell them anything without using a parable. But privately He explained everything to His own disciples.",
    "lines": [
     {
-     "text": "Jesus did not speak to the people without a parable.",
+     "text": "He told them nothing without using a parable.",
      "indices": [
       0,
       1,
@@ -1508,7 +1438,7 @@
      ]
     },
     {
-     "text": "But when Jesus was alone with His own disciples, Jesus explained everything to them.",
+     "text": "But in private He explained everything to His own disciples.",
      "indices": [
       10,
       11,
@@ -1530,7 +1460,7 @@
    "scripture": "When that evening came, He said to His disciples, “Let us cross to the other side.”",
    "lines": [
     {
-     "text": "On that day, when evening came, Jesus spoke to His disciples.",
+     "text": "That evening, Jesus said to His disciples, \"Let us cross to the other side.\"",
      "indices": [
       0,
       1,
@@ -1540,30 +1470,7 @@
       5,
       6,
       7,
-      8
-     ]
-    },
-    {
-     "text": "Jesus was by the Sea of Galilee, so the other side means the other side of the Sea of Galilee.",
-     "indices": [
-      13,
-      14,
-      15
-     ]
-    },
-    {
-     "text": "Jesus said to His disciples:",
-     "indices": [
-      4,
-      5,
-      6,
-      7,
-      8
-     ]
-    },
-    {
-     "text": "\"Let us go across to the other side.\"",
-     "indices": [
+      8,
       9,
       10,
       11,
@@ -1582,7 +1489,7 @@
    "scripture": "After they had dismissed the crowd, they took Jesus with them, since He was already in the boat. And there were other boats with Him.",
    "lines": [
     {
-     "text": "The disciples left the crowd.",
+     "text": "They sent the crowd away.",
      "indices": [
       0,
       1,
@@ -1605,7 +1512,7 @@
      ]
     },
     {
-     "text": "The disciples took Jesus with them, just as Jesus was, in the boat.",
+     "text": "They took Jesus with them.",
      "indices": [
       6,
       7,
@@ -1615,7 +1522,7 @@
      ]
     },
     {
-     "text": "Other boats were with Jesus.",
+     "text": "Other boats were with Him.",
      "indices": [
       18,
       19,
@@ -1635,7 +1542,7 @@
    "scripture": "Soon a violent windstorm came up, and the waves were breaking over the boat, so that it was being swamped.",
    "lines": [
     {
-     "text": "A great storm of wind came up on the Sea of Galilee.",
+     "text": "Soon a violent windstorm came up.",
      "indices": [
       0,
       1,
@@ -1646,7 +1553,7 @@
      ]
     },
     {
-     "text": "The waves were crashing into the boat.",
+     "text": "The waves were breaking over the boat.",
      "indices": [
       6,
       7,
@@ -1659,7 +1566,7 @@
      ]
     },
     {
-     "text": "The boat was already filling with water.",
+     "text": "The boat was being swamped, filled with water.",
      "indices": [
       14,
       15,
@@ -1684,7 +1591,7 @@
      ]
     },
     {
-     "text": "Jesus Himself was in the stern, sleeping on the cushion.",
+     "text": "Jesus was in the stern, sleeping on the cushion.",
      "indices": [
       0,
       1,
@@ -1699,7 +1606,7 @@
      ]
     },
     {
-     "text": "The disciples woke Jesus up.",
+     "text": "So they woke Him.",
      "indices": [
       10,
       11,
@@ -1708,15 +1615,10 @@
      ]
     },
     {
-     "text": "The disciples said to Jesus:",
+     "text": "They said, \"Teacher, don't You care that we are perishing, dying?\"",
      "indices": [
       14,
-      15
-     ]
-    },
-    {
-     "text": "\"Teacher, do You not care that we are being destroyed?\"",
-     "indices": [
+      15,
       16,
       17,
       18,
@@ -1736,38 +1638,38 @@
    "scripture": "Then Jesus got up and rebuked the wind and the sea. “Silence!” He commanded. “Be still!” And the wind died down, and it was perfectly calm.",
    "lines": [
     {
-     "text": "Jesus woke up and rebuked the wind.",
+     "text": "Jesus got up.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "He rebuked the wind and the sea.",
+     "indices": [
       4,
       5,
       6,
-      7
-     ]
-    },
-    {
-     "text": "Jesus said to the sea:",
-     "indices": [
+      7,
       8,
       9,
-      10,
-      12,
-      13
+      10
      ]
     },
     {
-     "text": "\"Be quiet! Be silent!\"",
+     "text": "He commanded, \"Silence! Be still!\"",
      "indices": [
       11,
+      12,
+      13,
       14,
       15
      ]
     },
     {
-     "text": "The wind stopped.",
+     "text": "The wind died down.",
      "indices": [
       16,
       17,
@@ -1777,7 +1679,7 @@
      ]
     },
     {
-     "text": "There was a great calm.",
+     "text": "It was perfectly calm.",
      "indices": [
       21,
       22,
@@ -1795,24 +1697,19 @@
    "scripture": "“Why are you so afraid?” He asked. “Do you still have no faith?”",
    "lines": [
     {
-     "text": "Jesus said to the disciples:",
-     "indices": [
-      5,
-      6
-     ]
-    },
-    {
-     "text": "\"Why are you afraid?\"",
+     "text": "Jesus asked, \"Why are you so afraid?\"",
      "indices": [
       0,
       1,
       2,
       3,
-      4
+      4,
+      5,
+      6
      ]
     },
     {
-     "text": "\"Do you not yet have faith?\"",
+     "text": "He asked, \"Do you still have no faith?\"",
      "indices": [
       7,
       8,
@@ -1831,7 +1728,7 @@
    "scripture": "Overwhelmed with fear, they asked one another, “Who is this, that even the wind and the sea obey Him?”",
    "lines": [
     {
-     "text": "The disciples feared with a great fear.",
+     "text": "They were overwhelmed with fear.",
      "indices": [
       0,
       1,
@@ -1839,20 +1736,20 @@
      ]
     },
     {
-     "text": "The disciples said to one another:",
+     "text": "They asked one another, \"Who is this?\"",
      "indices": [
       3,
       4,
       5,
-      6
+      6,
+      7,
+      8,
+      9
      ]
     },
     {
-     "text": "\"Who then is this, that even the wind and the sea obey Him?\"",
+     "text": "Even the wind and the sea obey Him.",
      "indices": [
-      7,
-      8,
-      9,
       10,
       11,
       12,

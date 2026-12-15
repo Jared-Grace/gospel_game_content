@@ -9,7 +9,13 @@
    "scripture": "Then Jesus told them a parable about their need to pray at all times and not lose heart: “In a certain town there was a judge who neither feared God nor respected men.",
    "lines": [
     {
-     "text": "Jesus told His disciples a parable.",
+     "text": "A parable is a story that teaches a truth.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "Then Jesus told them a parable.",
      "indices": [
       0,
       1,
@@ -20,7 +26,7 @@
      ]
     },
     {
-     "text": "The parable showed that His disciples must always pray and not give up.",
+     "text": "It was about their need to pray at all times.",
      "indices": [
       6,
       7,
@@ -29,7 +35,15 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "It was about their need not to lose heart, not to give up.",
+     "indices": [
+      6,
+      7,
+      8,
       14,
       15,
       16,
@@ -37,7 +51,7 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “In a certain city there was a judge.”",
+     "text": "In a certain town there was a judge.",
      "indices": [
       18,
       19,
@@ -50,12 +64,17 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “The judge did not fear God, and the judge did not respect people.”",
+     "text": "The judge did not fear God.",
      "indices": [
       26,
       27,
       28,
-      29,
+      29
+     ]
+    },
+    {
+     "text": "The judge did not respect men.",
+     "indices": [
       30,
       31,
       32
@@ -70,7 +89,13 @@
    "scripture": "And there was a widow in that town who kept appealing to him, ‘Give me justice against my adversary.’",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “And there was a widow in that city.”",
+     "text": "A widow is a woman whose husband has died.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "There was a widow in that town.",
      "indices": [
       0,
       1,
@@ -83,11 +108,13 @@
      ]
     },
     {
-     "text": "A widow is a woman whose husband has died. Widows were often poor and had no one to speak up for them.",
-     "indices": []
+     "text": "An adversary is an enemy.",
+     "indices": [
+      18
+     ]
     },
     {
-     "text": "Jesus said to His disciples, “The widow kept coming to the judge and saying, ‘Give me justice against the person who is taking me to court.’”",
+     "text": "She kept asking the judge, \"Give me justice against my adversary.\"",
      "indices": [
       8,
       9,
@@ -112,7 +139,7 @@
    "scripture": "For a while he refused, but later he said to himself, ‘Though I neither fear God nor respect men, yet because this widow keeps pestering me, I will give her justice. Then she will stop wearing me out with her perpetual requests.’ ”",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “For a while the judge kept being unwilling.”",
+     "text": "For a while he refused.",
      "indices": [
       0,
       1,
@@ -122,7 +149,7 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “But later the judge said to himself, ‘I do not fear God, and I do not respect people.’”",
+     "text": "But later he said to himself, \"I do not fear God.\"",
      "indices": [
       5,
       6,
@@ -134,14 +161,25 @@
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "\"I do not respect men.\"",
+     "indices": [
       16,
       17,
       18
      ]
     },
     {
-     "text": "Jesus said to His disciples, “The judge said to himself, ‘Even so, this widow keeps causing me trouble.’”",
+     "text": "To pester is to keep bothering someone.",
+     "indices": [
+      24
+     ]
+    },
+    {
+     "text": "\"Yet this widow keeps pestering me.\"",
      "indices": [
       19,
       20,
@@ -153,7 +191,7 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “The judge said to himself, ‘So I will give her justice.’”",
+     "text": "\"So I will give her justice.\"",
      "indices": [
       26,
       27,
@@ -163,7 +201,13 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “The judge said to himself, ‘Then she will not keep coming and wear me out in the end.’”",
+     "text": "Perpetual means never ending.",
+     "indices": [
+      40
+     ]
+    },
+    {
+     "text": "\"Then she will stop wearing me out with her perpetual requests.\"",
      "indices": [
       31,
       32,
@@ -178,10 +222,6 @@
       41,
       42
      ]
-    },
-    {
-     "text": "The Greek word for wear me out first meant to hit someone under the eye. Readers differ on whether the judge feared being worn out or being shamed.",
-     "indices": []
     }
    ]
   },
@@ -192,7 +232,13 @@
    "scripture": "And the Lord said, “Listen to the words of the unjust judge.",
    "lines": [
     {
-     "text": "The Lord Jesus said to His disciples, “Listen to what the judge of unrighteousness says.”",
+     "text": "Unjust means not fair.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "The Lord said, \"Listen to the words of the unjust judge.\"",
      "indices": [
       0,
       1,
@@ -217,15 +263,14 @@
    "scripture": "Will not God bring about justice for His elect who cry out to Him day and night? Will He continue to defer their help?",
    "lines": [
     {
-     "text": "Jesus asked His disciples, “Will God not surely give justice to His chosen ones, who keep crying out to Him day and night?”",
+     "text": "God's elect are His chosen people.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
+      8
+     ]
+    },
+    {
+     "text": "His elect cry out to Him day and night.",
+     "indices": [
       7,
       8,
       9,
@@ -239,11 +284,25 @@
      ]
     },
     {
-     "text": "Chosen ones means the people God has chosen to belong to Him.",
-     "indices": []
+     "text": "Will not God bring about justice for them?",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
     },
     {
-     "text": "Jesus asked His disciples, “And is God patient long over them?”",
+     "text": "To defer is to put off until later.",
+     "indices": [
+      21
+     ]
+    },
+    {
+     "text": "Will He keep deferring their help?",
      "indices": [
       17,
       18,
@@ -253,10 +312,6 @@
       22,
       23
      ]
-    },
-    {
-     "text": "Readers differ on this question. Some read it as, Will God delay to help them? Others read it as, God is patient with them.",
-     "indices": []
     }
    ]
   },
@@ -267,7 +322,13 @@
    "scripture": "I tell you, He will promptly carry out justice on their behalf. Nevertheless, when the Son of Man comes, will He find faith on earth?”",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “I tell you, God will give justice to His chosen ones quickly.”",
+     "text": "Promptly means quickly.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "Jesus tells you that God will promptly carry out justice for them.",
      "indices": [
       0,
       1,
@@ -284,11 +345,15 @@
      ]
     },
     {
-     "text": "The Greek word for quickly can also mean suddenly.",
-     "indices": []
+     "text": "Jesus called Himself the Son of Man.",
+     "indices": [
+      15,
+      16,
+      17
+     ]
     },
     {
-     "text": "Jesus asked His disciples, “But when the Son of Man comes, will He find the faith on the earth?”",
+     "text": "Nevertheless, when the Son of Man comes, will He find faith on earth?",
      "indices": [
       12,
       13,
@@ -315,7 +380,7 @@
    "scripture": "To some who trusted in their own righteousness and viewed others with contempt, He also told this parable: “Two men went up to the temple to pray. One was a Pharisee and the other a tax collector.",
    "lines": [
     {
-     "text": "Some people trusted in themselves that they were righteous.",
+     "text": "Some people trusted in their own righteousness, their own goodness.",
      "indices": [
       0,
       1,
@@ -328,7 +393,13 @@
      ]
     },
     {
-     "text": "Those people looked down on everyone else.",
+     "text": "Contempt is looking down on someone as worthless.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "They viewed others with contempt.",
      "indices": [
       8,
       9,
@@ -338,7 +409,7 @@
      ]
     },
     {
-     "text": "Jesus also told those people this parable.",
+     "text": "Jesus also told them this parable.",
      "indices": [
       13,
       14,
@@ -348,7 +419,7 @@
      ]
     },
     {
-     "text": "Jesus said to those people, “Two men went up to the temple to pray.”",
+     "text": "Two men went up to the temple to pray.",
      "indices": [
       18,
       19,
@@ -362,12 +433,30 @@
      ]
     },
     {
-     "text": "Jesus said to those people, “One man was a Pharisee, and the other man was a tax collector.”",
+     "text": "The Pharisees were strict keepers of the law.",
+     "indices": [
+      30
+     ]
+    },
+    {
+     "text": "One was a Pharisee.",
      "indices": [
       27,
       28,
       29,
-      30,
+      30
+     ]
+    },
+    {
+     "text": "Tax collectors took tax money from the people for their rulers.",
+     "indices": [
+      35,
+      36
+     ]
+    },
+    {
+     "text": "The other was a tax collector.",
+     "indices": [
       31,
       32,
       33,
@@ -385,7 +474,7 @@
    "scripture": "The Pharisee stood by himself and prayed, ‘God, I thank You that I am not like the other men—swindlers, evildoers, adulterers—or even like this tax collector.",
    "lines": [
     {
-     "text": "Jesus said to those people, “The Pharisee stood and kept praying these things to himself.”",
+     "text": "The Pharisee stood by himself and prayed.",
      "indices": [
       0,
       1,
@@ -397,11 +486,7 @@
      ]
     },
     {
-     "text": "Readers differ on whether to himself means he stood by himself, or he prayed only to himself.",
-     "indices": []
-    },
-    {
-     "text": "Jesus said to those people, “The Pharisee prayed, ‘God, I thank You that I am not like the rest of people.’”",
+     "text": "He said, \"God, I thank You that I am not like other men.\"",
      "indices": [
       7,
       8,
@@ -418,15 +503,37 @@
      ]
     },
     {
-     "text": "Jesus said to those people, “The Pharisee prayed, ‘The rest of people are robbers, unrighteous, and adulterers.’”",
+     "text": "A swindler is someone who cheats people of money.",
      "indices": [
-      19,
-      20,
+      19
+     ]
+    },
+    {
+     "text": "\"I am not a swindler.\"",
+     "indices": [
+      19
+     ]
+    },
+    {
+     "text": "\"I am not an evildoer.\"",
+     "indices": [
+      20
+     ]
+    },
+    {
+     "text": "Adulterers are people who break their marriage by being with someone else.",
+     "indices": [
       21
      ]
     },
     {
-     "text": "Jesus said to those people, “The Pharisee prayed, ‘And I am not even like this tax collector.’”",
+     "text": "\"I am not an adulterer.\"",
+     "indices": [
+      21
+     ]
+    },
+    {
+     "text": "\"I am not even like this tax collector.\"",
      "indices": [
       22,
       23,
@@ -445,7 +552,13 @@
    "scripture": "I fast twice a week and pay tithes of all that I acquire.’",
    "lines": [
     {
-     "text": "Jesus said to those people, “The Pharisee prayed, ‘I fast twice a week.’”",
+     "text": "To fast is to go without food for a time.",
+     "indices": [
+      1
+     ]
+    },
+    {
+     "text": "\"I fast twice a week.\"",
      "indices": [
       0,
       1,
@@ -455,7 +568,13 @@
      ]
     },
     {
-     "text": "Jesus said to those people, “The Pharisee prayed, ‘I give a tenth of everything I get.’”",
+     "text": "A tithe is a tenth part given to God.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "\"I pay tithes of all that I get.\"",
      "indices": [
       5,
       6,
@@ -476,7 +595,7 @@
    "scripture": "But the tax collector stood at a distance, unwilling even to lift up his eyes to heaven. Instead, he beat his breast and said, ‘God, have mercy on me, a sinner!’",
    "lines": [
     {
-     "text": "Jesus said to those people, “But the tax collector stood far away.”",
+     "text": "But the tax collector stood at a distance.",
      "indices": [
       0,
       1,
@@ -489,7 +608,7 @@
      ]
     },
     {
-     "text": "Jesus said to those people, “The tax collector was not willing even to lift up his eyes to heaven.”",
+     "text": "He would not even lift up his eyes to heaven.",
      "indices": [
       8,
       9,
@@ -503,13 +622,18 @@
      ]
     },
     {
-     "text": "Jesus said to those people, “Instead the tax collector kept beating his chest and saying, ‘God, be merciful to me, the sinner.’”",
+     "text": "Instead, he beat his breast, his chest.",
      "indices": [
       17,
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "He said, \"God, have mercy on me, a sinner!\"",
+     "indices": [
       22,
       23,
       24,
@@ -520,14 +644,6 @@
       29,
       30
      ]
-    },
-    {
-     "text": "Beating the chest showed deep sorrow.",
-     "indices": []
-    },
-    {
-     "text": "The Greek word for be merciful is tied to the sacrifice that covered sin. It is a different word from have mercy in Luke 17:13.",
-     "indices": []
     }
    ]
   },
@@ -538,7 +654,13 @@
    "scripture": "I tell you, this man, rather than the Pharisee, went home justified. For everyone who exalts himself will be humbled, but the one who humbles himself will be exalted.”",
    "lines": [
     {
-     "text": "Jesus said to those people, “I tell you, this tax collector went down to his home declared righteous, rather than the Pharisee.”",
+     "text": "Justified means right with God.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "Jesus tells you this man went home justified, rather than the Pharisee.",
      "indices": [
       0,
       1,
@@ -555,11 +677,19 @@
      ]
     },
     {
-     "text": "Declared righteous means counted as right with God. The verse does not say who declared him righteous.",
-     "indices": []
+     "text": "To exalt is to lift up high.",
+     "indices": [
+      15
+     ]
     },
     {
-     "text": "Jesus said to those people, “This is because everyone who lifts himself up will be brought low.”",
+     "text": "To humble is to bring down low.",
+     "indices": [
+      19
+     ]
+    },
+    {
+     "text": "Everyone who exalts himself will be humbled.",
      "indices": [
       12,
       13,
@@ -572,7 +702,7 @@
      ]
     },
     {
-     "text": "Jesus said to those people, “And the one who brings himself low will be lifted up.”",
+     "text": "The one who humbles himself will be exalted.",
      "indices": [
       20,
       21,
@@ -594,7 +724,7 @@
    "scripture": "Now people were even bringing their babies to Jesus for Him to place His hands on them. And when the disciples saw this, they rebuked those who brought them.",
    "lines": [
     {
-     "text": "People kept bringing even their babies to Jesus, so that Jesus would touch the babies.",
+     "text": "People were even bringing their babies to Jesus.",
      "indices": [
       0,
       1,
@@ -604,7 +734,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "They wanted Him to place His hands on them.",
+     "indices": [
       9,
       10,
       11,
@@ -616,14 +751,31 @@
      ]
     },
     {
-     "text": "The disciples saw this, and the disciples kept rebuking the people.",
+     "text": "A disciple is a follower who learns from a teacher.",
+     "indices": [
+      20
+     ]
+    },
+    {
+     "text": "The disciples saw this.",
      "indices": [
       17,
       18,
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "To rebuke is to speak sharply to someone who did wrong.",
+     "indices": [
+      24
+     ]
+    },
+    {
+     "text": "They rebuked those who brought them.",
+     "indices": [
       23,
       24,
       25,
@@ -641,7 +793,7 @@
    "scripture": "But Jesus called the children to Him and said, “Let the little children come to Me, and do not hinder them! For the kingdom of God belongs to such as these.",
    "lines": [
     {
-     "text": "But Jesus called the babies to Himself.",
+     "text": "But Jesus called the children to Him.",
      "indices": [
       0,
       1,
@@ -653,7 +805,37 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “The kingdom of God belongs to people like these children.”",
+     "text": "He said, \"Let the little children come to Me.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "To hinder is to stop or get in the way.",
+     "indices": [
+      19
+     ]
+    },
+    {
+     "text": "\"Do not hinder them!\"",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "\"The kingdom of God belongs to such as these.\"",
      "indices": [
       21,
       22,
@@ -666,10 +848,30 @@
       29,
       30
      ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17"
+   ],
+   "scripture": "Truly I tell you, anyone who does not receive the kingdom of God like a little child will never enter it.”",
+   "lines": [
+    {
+     "text": "Jesus truly tells you this.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
-     "text": "Jesus said to His disciples, “So let the little children come to Me, and do not keep stopping them.”",
+     "text": "Anyone who does not receive the kingdom of God like a little child will never enter it.",
      "indices": [
+      4,
+      5,
+      6,
       7,
       8,
       9,
@@ -690,12 +892,30 @@
   },
   {
    "verse_numbers": [
-    "17"
+    "18"
    ],
-   "scripture": "Truly I tell you, anyone who does not receive the kingdom of God like a little child will never enter it.”",
+   "scripture": "Then a certain ruler asked Him, “Good Teacher, what must I do to inherit eternal life?”",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “Truly I tell you, suppose someone does not receive the kingdom of God like a little child.”",
+     "text": "A ruler is a leader of the people.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "To inherit is to receive as a gift passed down.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "Eternal means lasting forever.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "Then a certain ruler asked Him, \"Good Teacher, what must I do to inherit eternal life?\"",
      "indices": [
       0,
       1,
@@ -703,50 +923,6 @@
       3,
       4,
       5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16
-     ]
-    },
-    {
-     "text": "Jesus said to His disciples, “Then that person will never enter the kingdom of God.”",
-     "indices": [
-      17,
-      18,
-      19,
-      20
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "18"
-   ],
-   "scripture": "Then a certain ruler asked Him, “Good Teacher, what must I do to inherit eternal life?”",
-   "lines": [
-    {
-     "text": "Then a certain ruler asked Jesus a question.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5
-     ]
-    },
-    {
-     "text": "The ruler asked Jesus, “Good Teacher, what must I do to receive eternal life as my inheritance?”",
-     "indices": [
       6,
       7,
       8,
@@ -768,7 +944,7 @@
    "scripture": "“Why do you call Me good?” Jesus replied. “No one is good except God alone.",
    "lines": [
     {
-     "text": "Jesus asked the ruler, “Why do you call Me good?”",
+     "text": "Jesus replied, \"Why do you call Me good?\"",
      "indices": [
       0,
       1,
@@ -781,7 +957,7 @@
      ]
     },
     {
-     "text": "Jesus said to the ruler, “No one is good except one, God.”",
+     "text": "\"No one is good except God alone.\"",
      "indices": [
       8,
       9,
@@ -791,10 +967,6 @@
       13,
       14
      ]
-    },
-    {
-     "text": "Readers understand the question of Jesus in different ways. Some say Jesus was making the ruler think about who Jesus is. Others say Jesus was turning the ruler's eyes to God.",
-     "indices": []
     }
    ]
   },
@@ -805,7 +977,7 @@
    "scripture": "You know the commandments: ‘Do not commit adultery, do not murder, do not steal, do not bear false witness, honor your father and mother.’”",
    "lines": [
     {
-     "text": "Jesus said to the ruler, “You know the commandments.”",
+     "text": "\"You know the commandments.\"",
      "indices": [
       0,
       1,
@@ -814,18 +986,47 @@
      ]
     },
     {
-     "text": "Jesus said to the ruler, “The commandments say, ‘Do not commit adultery. Do not murder. Do not steal. Do not give false witness.’”",
+     "text": "Adultery is breaking a marriage by being with someone else.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "\"Do not commit adultery.\"",
      "indices": [
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "\"Do not murder.\"",
+     "indices": [
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "\"Do not steal.\"",
+     "indices": [
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "To bear false witness is to tell lies about someone.",
+     "indices": [
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "\"Do not bear false witness.\"",
+     "indices": [
       14,
       15,
       16,
@@ -834,7 +1035,7 @@
      ]
     },
     {
-     "text": "Jesus said to the ruler, “The commandments say, ‘Keep honoring your father and mother.’”",
+     "text": "\"Honor your father and mother.\"",
      "indices": [
       19,
       20,
@@ -842,10 +1043,6 @@
       22,
       23
      ]
-    },
-    {
-     "text": "To give false witness means to tell a lie about someone, especially in court.",
-     "indices": []
     }
    ]
   },
@@ -856,7 +1053,7 @@
    "scripture": "“All these I have kept from my youth,” he said.",
    "lines": [
     {
-     "text": "The ruler said to Jesus, “I have kept all these commandments since I was young.”",
+     "text": "He said, \"I have kept all these since I was young.\"",
      "indices": [
       0,
       1,
@@ -879,7 +1076,7 @@
    "scripture": "On hearing this, Jesus told him, “You still lack one thing: Sell everything you own and give to the poor, and you will have treasure in heaven. Then come, follow Me.”",
    "lines": [
     {
-     "text": "Jesus heard what the ruler said.",
+     "text": "Jesus heard this.",
      "indices": [
       0,
       1,
@@ -888,7 +1085,7 @@
      ]
     },
     {
-     "text": "Jesus said to the ruler, “You still lack one thing.”",
+     "text": "He told him, \"You still lack one thing.\"",
      "indices": [
       4,
       5,
@@ -900,12 +1097,17 @@
      ]
     },
     {
-     "text": "Jesus said to the ruler, “Sell everything you have, and give the money to the poor.”",
+     "text": "\"Sell everything you own.\"",
      "indices": [
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "\"Give to the poor.\"",
+     "indices": [
       15,
       16,
       17,
@@ -914,7 +1116,7 @@
      ]
     },
     {
-     "text": "Jesus said to the ruler, “Then you will have treasure in heaven.”",
+     "text": "\"You will have treasure in heaven.\"",
      "indices": [
       20,
       21,
@@ -926,7 +1128,7 @@
      ]
     },
     {
-     "text": "Jesus said to the ruler, “And come, keep following Me.”",
+     "text": "\"Then come, follow Me.\"",
      "indices": [
       27,
       28,
@@ -943,9 +1145,19 @@
    "scripture": "But when the ruler heard this, he became very sad, because he was extremely wealthy.",
    "lines": [
     {
-     "text": "The ruler was very rich.",
+     "text": "The ruler heard this.",
      "indices": [
-      10,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "He was extremely wealthy, very rich.",
+     "indices": [
       11,
       12,
       13,
@@ -953,18 +1165,13 @@
      ]
     },
     {
-     "text": "So when the ruler heard these words, he became very sad.",
+     "text": "So he became very sad.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
       6,
       7,
       8,
-      9
+      9,
+      10
      ]
     }
    ]
@@ -976,18 +1183,18 @@
    "scripture": "Seeing the man’s sadness, Jesus said, “How hard it is for the rich to enter the kingdom of God!",
    "lines": [
     {
-     "text": "Jesus saw that the ruler had become very sad.",
+     "text": "Jesus saw the man's sadness.",
      "indices": [
       0,
       1,
       2,
-      3
+      3,
+      4
      ]
     },
     {
-     "text": "Jesus said to the ruler, “How hard it is for those who have money to enter the kingdom of God!”",
+     "text": "He said, \"How hard it is for the rich to enter the kingdom of God!\"",
      "indices": [
-      4,
       5,
       6,
       7,
@@ -1013,7 +1220,16 @@
    "scripture": "Indeed, it is easier for a camel to pass through the eye of a needle than for a rich man to enter the kingdom of God.”",
    "lines": [
     {
-     "text": "Jesus said to the ruler, “This is because it is easier for a camel to enter through the hole of a needle than for a rich man to enter the kingdom of God.”",
+     "text": "The eye of a needle is the tiny hole for the thread.",
+     "indices": [
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "It is easier for a camel to go through the eye of a needle than for a rich man to enter the kingdom of God.",
      "indices": [
       0,
       1,
@@ -1042,10 +1258,6 @@
       24,
       25
      ]
-    },
-    {
-     "text": "A camel is a very large animal. The hole of a needle is the tiny hole that the thread goes through.",
-     "indices": []
     }
    ]
   },
@@ -1056,7 +1268,7 @@
    "scripture": "Those who heard this asked, “Who then can be saved?”",
    "lines": [
     {
-     "text": "The people who heard this asked Jesus, “Then who can be saved?”",
+     "text": "Those who heard this asked, \"Who then can be saved?\"",
      "indices": [
       0,
       1,
@@ -1079,7 +1291,7 @@
    "scripture": "But Jesus said, “What is impossible with man is possible with God.”",
    "lines": [
     {
-     "text": "But Jesus said to the people who heard, “The things that are impossible with people are possible with God.”",
+     "text": "But Jesus said, \"What is impossible with man is possible with God.\"",
      "indices": [
       0,
       1,
@@ -1104,7 +1316,7 @@
    "scripture": "“Look,” said Peter, “we have left all we had to follow You.”",
    "lines": [
     {
-     "text": "Then Peter said to Jesus, “Look, we left our own things, and we followed You.”",
+     "text": "Peter said, \"Look, we have left all we had to follow You.\"",
      "indices": [
       0,
       1,
@@ -1130,28 +1342,22 @@
    "scripture": "“Truly I tell you,” Jesus replied, “no one who has left home or wife or brothers or parents or children for the sake of the kingdom of God will fail to receive many times more in this age—and in the age to come, eternal life.”",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “Truly I tell you, suppose someone left a house or wife or brothers or parents or children for the sake of the kingdom of God.”",
+     "text": "Jesus replied, \"Truly I tell you.\"",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
-      6,
-      7,
-      8,
+      5
+     ]
+    },
+    {
+     "text": "Some leave home for the sake of the kingdom of God.",
+     "indices": [
       9,
       10,
       11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
       20,
       21,
       22,
@@ -1163,8 +1369,26 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “Then that person will surely receive many times more in this time.”",
+     "text": "Some leave wife, brothers, parents, or children for it.",
      "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "No one who has left these will fail to receive many times more in this age.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
       28,
       29,
       30,
@@ -1178,7 +1402,7 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “And in the age that is coming, that person will receive eternal life.”",
+     "text": "In the age to come, they will receive eternal life.",
      "indices": [
       38,
       39,
@@ -1199,7 +1423,13 @@
    "scripture": "Then Jesus took the Twelve aside and said to them, “Look, we are going up to Jerusalem, and everything the prophets have written about the Son of Man will be fulfilled.",
    "lines": [
     {
-     "text": "Then Jesus took the twelve apostles aside.",
+     "text": "The Twelve were the twelve apostles Jesus chose.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "Then Jesus took the Twelve aside.",
      "indices": [
       0,
       1,
@@ -1210,7 +1440,7 @@
      ]
     },
     {
-     "text": "Jesus said to the twelve apostles, “Look, we are going up to Jerusalem.”",
+     "text": "He said to them, \"Look, we are going up to Jerusalem.\"",
      "indices": [
       6,
       7,
@@ -1226,10 +1456,14 @@
      ]
     },
     {
-     "text": "Jesus said to the twelve apostles, “And everything that has been written through the prophets about the Son of Man will be finished.”",
+     "text": "A prophet is someone who speaks God's words.",
      "indices": [
-      17,
-      18,
+      20
+     ]
+    },
+    {
+     "text": "The prophets wrote about the Son of Man.",
+     "indices": [
       19,
       20,
       21,
@@ -1238,7 +1472,14 @@
       24,
       25,
       26,
-      27,
+      27
+     ]
+    },
+    {
+     "text": "Everything they wrote will be fulfilled, will come true.",
+     "indices": [
+      17,
+      18,
       28,
       29,
       30
@@ -1253,7 +1494,13 @@
    "scripture": "He will be delivered over to the Gentiles and will be mocked and insulted and spit upon.",
    "lines": [
     {
-     "text": "Jesus said to the twelve apostles, “This is because the Son of Man will be handed over to the Gentiles.”",
+     "text": "Gentiles are people who are not Jews.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "He will be handed over to the Gentiles.",
      "indices": [
       0,
       1,
@@ -1266,14 +1513,24 @@
      ]
     },
     {
-     "text": "Jesus said to the twelve apostles, “And the Son of Man will be mocked, and insulted, and spit on.”",
+     "text": "He will be mocked.",
      "indices": [
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "He will be insulted.",
+     "indices": [
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "He will be spit upon.",
+     "indices": [
       14,
       15,
       16
@@ -1288,19 +1545,30 @@
    "scripture": "They will flog Him and kill Him, and on the third day He will rise again.”",
    "lines": [
     {
-     "text": "Jesus said to the twelve apostles, “The Gentiles will whip the Son of Man, and they will kill Him.”",
+     "text": "To flog is to beat with a whip.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "They will flog Him.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "They will kill Him.",
+     "indices": [
       4,
       5,
       6
      ]
     },
     {
-     "text": "Jesus said to the twelve apostles, “And on the third day the Son of Man will rise up.”",
+     "text": "On the third day He will rise again.",
      "indices": [
       7,
       8,
@@ -1322,7 +1590,7 @@
    "scripture": "But the disciples did not understand any of these things. The meaning was hidden from them, and they did not comprehend what He was saying.",
    "lines": [
     {
-     "text": "But the twelve apostles understood none of these things.",
+     "text": "But the disciples did not understand any of these things.",
      "indices": [
       0,
       1,
@@ -1337,7 +1605,7 @@
      ]
     },
     {
-     "text": "This word had been hidden from the twelve apostles.",
+     "text": "The meaning was hidden from them.",
      "indices": [
       10,
       11,
@@ -1348,7 +1616,7 @@
      ]
     },
     {
-     "text": "And the twelve apostles kept not knowing the things that were being said.",
+     "text": "They did not comprehend, understand, what He was saying.",
      "indices": [
       16,
       17,
@@ -1370,7 +1638,7 @@
    "scripture": "As Jesus drew near to Jericho, a blind man was sitting beside the road, begging.",
    "lines": [
     {
-     "text": "Jesus was coming near to Jericho.",
+     "text": "Jesus drew near to Jericho.",
      "indices": [
       0,
       1,
@@ -1381,7 +1649,7 @@
      ]
     },
     {
-     "text": "A certain blind man kept sitting beside the road, begging.",
+     "text": "A blind man was sitting beside the road.",
      "indices": [
       6,
       7,
@@ -1390,13 +1658,14 @@
       10,
       11,
       12,
-      13,
-      14
+      13
      ]
     },
     {
-     "text": "Jericho was a city near the Jordan River, on the way up to Jerusalem.",
-     "indices": []
+     "text": "He was begging.",
+     "indices": [
+      14
+     ]
     }
    ]
   },
@@ -1407,7 +1676,7 @@
    "scripture": "When he heard the crowd going by, he asked what was happening.",
    "lines": [
     {
-     "text": "The blind man heard a crowd going through.",
+     "text": "He heard the crowd going by.",
      "indices": [
       0,
       1,
@@ -1419,7 +1688,7 @@
      ]
     },
     {
-     "text": "The blind man kept asking the people, “What is this?”",
+     "text": "He asked what was happening.",
      "indices": [
       7,
       8,
@@ -1437,7 +1706,7 @@
    "scripture": "“Jesus of Nazareth is passing by,” they told him.",
    "lines": [
     {
-     "text": "The people told the blind man, “Jesus of Nazareth is passing by.”",
+     "text": "They told him, \"Jesus of Nazareth is passing by.\"",
      "indices": [
       0,
       1,
@@ -1459,7 +1728,15 @@
    "scripture": "So he called out, “Jesus, Son of David, have mercy on me!”",
    "lines": [
     {
-     "text": "So the blind man cried out to Jesus, “Jesus, Son of David, have mercy on me!”",
+     "text": "Son of David was a name for the promised King from David's family.",
+     "indices": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "So he called out, \"Jesus, Son of David, have mercy on me!\"",
      "indices": [
       0,
       1,
@@ -1474,10 +1751,6 @@
       10,
       11
      ]
-    },
-    {
-     "text": "Son of David was a name for the promised King. God had promised that this King would come from the family of King David.",
-     "indices": []
     }
    ]
   },
@@ -1488,7 +1761,13 @@
    "scripture": "Those who led the way admonished him to be silent, but he cried out all the louder, “Son of David, have mercy on me!”",
    "lines": [
     {
-     "text": "The people walking in front kept rebuking the blind man, so that he would be silent.",
+     "text": "To admonish is to warn.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "Those who led the way admonished him to be silent.",
      "indices": [
       0,
       1,
@@ -1503,7 +1782,7 @@
      ]
     },
     {
-     "text": "But the blind man kept shouting much more to Jesus, “Son of David, have mercy on me!”",
+     "text": "But he cried out all the louder, \"Son of David, have mercy on me!\"",
      "indices": [
       10,
       11,
@@ -1531,10 +1810,15 @@
    "scripture": "Jesus stopped and directed that the man be brought to Him. When he had been brought near, Jesus asked him, “What do you want Me to do for you?” “Lord,” he said, “let me see again.”",
    "lines": [
     {
-     "text": "Jesus stood still, and Jesus ordered that the blind man be brought to Him.",
+     "text": "Jesus stopped.",
      "indices": [
       0,
-      1,
+      1
+     ]
+    },
+    {
+     "text": "He ordered that the man be brought to Him.",
+     "indices": [
       2,
       3,
       4,
@@ -1547,7 +1831,7 @@
      ]
     },
     {
-     "text": "The blind man came near to Jesus.",
+     "text": "The man was brought near.",
      "indices": [
       11,
       12,
@@ -1558,7 +1842,7 @@
      ]
     },
     {
-     "text": "Jesus asked the blind man, “What do you want Me to do for you?”",
+     "text": "Jesus asked him, \"What do you want Me to do for you?\"",
      "indices": [
       17,
       18,
@@ -1575,7 +1859,7 @@
      ]
     },
     {
-     "text": "The blind man said to Jesus, “Lord, I want to see again.”",
+     "text": "He said, \"Lord, let me see again.\"",
      "indices": [
       29,
       30,
@@ -1595,23 +1879,24 @@
    "scripture": "“Receive your sight!” Jesus replied. “Your faith has healed you.”",
    "lines": [
     {
-     "text": "Jesus said to the blind man, “See again! Your faith has saved you.”",
+     "text": "Jesus replied, \"Receive your sight!\"",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "\"Your faith has healed you.\"",
+     "indices": [
       5,
       6,
       7,
       8,
       9
      ]
-    },
-    {
-     "text": "The Greek word for saved can also mean made well, as in Luke 17:19.",
-     "indices": []
     }
    ]
   },
@@ -1622,7 +1907,7 @@
    "scripture": "Immediately he received his sight and followed Jesus, glorifying God. And all the people who saw this gave praise to God.",
    "lines": [
     {
-     "text": "Right away the blind man saw again.",
+     "text": "At once he received his sight.",
      "indices": [
       0,
       1,
@@ -1632,17 +1917,22 @@
      ]
     },
     {
-     "text": "And the man kept following Jesus, glorifying God.",
+     "text": "He followed Jesus.",
      "indices": [
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "He was glorifying God, praising Him.",
+     "indices": [
       8,
       9
      ]
     },
     {
-     "text": "All the people saw this, and all the people gave praise to God.",
+     "text": "All the people who saw this gave praise to God.",
      "indices": [
       10,
       11,

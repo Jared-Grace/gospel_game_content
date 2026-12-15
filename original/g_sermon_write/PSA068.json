@@ -8,15 +8,31 @@
    "scripture": "For the choirmaster. A Psalm of David. A song.",
    "lines": [
     {
-     "text": "The psalm’s title says, “For the choirmaster. A Psalm of David. A song.” — in Hebrew, “lamnatstsēaḥ ledāwid mizmôr shîr,” for the leader, of David, a psalm, a song. A great victory march. God rises, goes before His people, climbs His holy mountain, and the kings of the earth bring Him gifts. Some of its lines are among the hardest in the Psalms to translate.",
+     "text": "A choirmaster is the leader of the singers.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "It is a psalm of David.",
+     "indices": [
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "It is a song.",
+     "indices": [
       7,
       8
      ]
@@ -30,10 +46,15 @@
    "scripture": "God arises. His enemies are scattered, and those who hate Him flee His presence.",
    "lines": [
     {
-     "text": "The psalm says, “God arises. His enemies are scattered” — in Hebrew, “yāqûm ʾĕlōhîm yāpûtsû ʾôyebāyw,” God will rise; His enemies will scatter. God only has to stand up. No battle is described. His rising is enough.",
+     "text": "God arises, He stands up.",
      "indices": [
       0,
-      1,
+      1
+     ]
+    },
+    {
+     "text": "God's enemies are scattered.",
+     "indices": [
       2,
       3,
       4,
@@ -41,7 +62,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and those who hate Him flee His presence.” — in Hebrew, “weyānûsû meśanʾāyw mippānāyw,” and those who hate Him will flee from His face. His enemies cannot bear to see His face. Note: they are called those who hate “Him,” not those who hate the psalmist.",
+     "text": "Those who hate God flee His presence.",
      "indices": [
       6,
       7,
@@ -62,7 +83,16 @@
    "scripture": "As smoke is blown away, You will drive them out; as wax melts before the fire, the wicked will perish in the presence of God.",
    "lines": [
     {
-     "text": "The psalm says, “As smoke is blown away, You will drive them out” — in Hebrew, “kehindōp ʿāshān tindōp,” as smoke is driven off, You drive them off. Evil looks thick and dark, like smoke. But a breath of wind clears it. Compare “like the glory of the fields. They will vanish; like smoke they will fade away.” (37:20).",
+     "text": "Smoke is blown away.",
+     "indices": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "As smoke is blown away, God will drive His enemies out.",
      "indices": [
       0,
       1,
@@ -77,7 +107,17 @@
      ]
     },
     {
-     "text": "The psalm says, “as wax melts before the fire, the wicked will perish in the presence of God.” — in Hebrew, “kehimmēs dônag mippenê-ʾēsh yōʾbedû reshāʿîm mippenê ʾĕlōhîm,” as wax melts before fire, the wicked perish before God. Wax cannot stand near fire. Wickedness cannot stand before a holy God. This is God’s justice, left in His hands.",
+     "text": "Wax melts before the fire.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "As wax melts before the fire, the wicked will perish in the presence of God.",
      "indices": [
       10,
       11,
@@ -105,7 +145,7 @@
    "scripture": "But the righteous will be glad and rejoice before God; they will celebrate with joy.",
    "lines": [
     {
-     "text": "The psalm says, “But the righteous will be glad and rejoice before God; they will celebrate with joy.” — in Hebrew, “wetsaddîqîm yiśmeḥû yaʿaltsû lipnê ʾĕlōhîm weyāśîśû beśimḥāh,” but the righteous will be glad, will exult before God, and will rejoice with gladness. The same presence that melts the wicked (68:2) makes the righteous glad. Three words for joy pile up. The face of God is terror to His enemies and joy to His friends.",
+     "text": "But the righteous will be glad before God.",
      "indices": [
       0,
       1,
@@ -113,10 +153,25 @@
       3,
       4,
       5,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "The righteous will rejoice before God.",
+     "indices": [
+      1,
+      2,
+      3,
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "They will celebrate with joy.",
+     "indices": [
       10,
       11,
       12,
@@ -133,11 +188,16 @@
    "scripture": "Sing to God! Sing praises to His name. Exalt Him who rides on the clouds — His name is the LORD— and rejoice before Him.",
    "lines": [
     {
-     "text": "The psalm says, “Sing to God! Sing praises to His name.” — in Hebrew, “shîrû lēʾlōhîm zammerû shemô,” sing to God, make music to His name.",
+     "text": "Sing to God!",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "Sing praises to God's name.",
+     "indices": [
       3,
       4,
       5,
@@ -146,10 +206,8 @@
      ]
     },
     {
-     "text": "The psalm says, “Exalt Him who rides on the clouds” — in Hebrew, “sōllû lārōkēb bāʿărābôt,” build up a road for Him who rides through the deserts. “Sālal” is to heap up a highway. Prepare the road for the coming King.",
+     "text": "God rides on the clouds.",
      "indices": [
-      8,
-      9,
       10,
       11,
       12,
@@ -158,17 +216,25 @@
      ]
     },
     {
-     "text": "Readers differ on “bāʿărābôt” in 68:4. Most often “ʿărābāh” means desert plain: He rides through the wilderness, as in 68:7. Others read “clouds,” to match “Him who rides the heavens” in 68:33. The BSB chose “clouds.” Either way, God comes to His people, and they must make way for Him.",
-     "indices": []
+     "text": "Exalt God, lift Him up in praise.",
+     "indices": [
+      8,
+      9
+     ]
     },
     {
-     "text": "The psalm says, “His name is the LORD—and rejoice before Him.” — in Hebrew, “beyāh shemô weʿilzû lepānāyw,” Yah is His name; exult before Him. “Yāh” is the short form of God’s own name. It is a name to shout with joy.",
+     "text": "God's name is the LORD.",
      "indices": [
       15,
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "Rejoice before the LORD.",
+     "indices": [
       20,
       21,
       22,
@@ -184,13 +250,32 @@
    "scripture": "A father of the fatherless, and a defender of the widows, is God in His holy habitation.",
    "lines": [
     {
-     "text": "The psalm says, “A father of the fatherless, and a defender of the widows, is God in His holy habitation.” — in Hebrew, “ʾăbî yetômîm wedayyan ʾalmānôt ʾĕlōhîm bimʿôn qodshô,” father of orphans and judge for widows is God in His holy dwelling. The God who rides through the deserts (68:4) stops for the orphan and the widow. His greatness bends down to the weakest. Compare “You are the helper of the fatherless.” (10:14).",
+     "text": "The fatherless are children with no father.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "God is a father of the fatherless.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "A widow is a woman whose husband has died.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "God is a defender of the widows.",
+     "indices": [
       5,
       6,
       7,
@@ -198,7 +283,12 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "God is in His holy habitation, His home.",
+     "indices": [
       13,
       14,
       15,
@@ -214,7 +304,7 @@
    "scripture": "God settles the lonely in families; He leads the prisoners out to prosperity, but the rebellious dwell in a sun-scorched land.",
    "lines": [
     {
-     "text": "The psalm says, “God settles the lonely in families” — in Hebrew, “ʾĕlōhîm môshîb yeḥîdîm baytāh,” God makes the solitary dwell in a home. “Yāḥîd” is one alone. God gives the lonely a household. The BSB says “families”; the Hebrew says “a home.”",
+     "text": "God settles the lonely in families.",
      "indices": [
       0,
       1,
@@ -225,7 +315,7 @@
      ]
     },
     {
-     "text": "The psalm says, “He leads the prisoners out to prosperity” — in Hebrew, “môtsîʾ ʾăsîrîm bakkôshārôt,” bringing out prisoners into prosperity. “Kôshārāh” appears only here. It may mean prosperity, or singing. Either way, freed prisoners go out into something good.",
+     "text": "God leads the prisoners out to prosperity, a good life.",
      "indices": [
       6,
       7,
@@ -237,7 +327,7 @@
      ]
     },
     {
-     "text": "The psalm says, “but the rebellious dwell in a sun-scorched land.” — in Hebrew, “ʾak sôrerîm shākenû tseḥîḥāh,” but the stubborn live in a parched land. Those who refuse God choose dryness. The same word as 66:7, “the rebellious.” God frees the captive. The rebel stays in the desert by his own choice.",
+     "text": "But the rebellious dwell in a sun scorched land.",
      "indices": [
       13,
       14,
@@ -260,7 +350,7 @@
    "scripture": "O God, when You went out before Your people, when You marched through the wasteland, Selah the earth shook and the heavens poured down rain before God, the One on Sinai, before God, the God of Israel.",
    "lines": [
     {
-     "text": "The psalm says, “O God, when You went out before Your people, when You marched through the wasteland” — in Hebrew, “ʾĕlōhîm betsēʾtekā lipnê ʿammekā betsaʿdekā bîshîmôn,” God, in Your going out before Your people, in Your marching through the desert. God led from the front, like a king before his army. Compare “He turned the sea into dry land” (66:6).",
+     "text": "God went out before His people.",
      "indices": [
       0,
       1,
@@ -270,7 +360,18 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "A wasteland is an empty desert.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "God marched through the wasteland.",
+     "indices": [
       9,
       10,
       11,
@@ -280,17 +381,24 @@
      ]
     },
     {
-     "text": "\"Selah\" — in Hebrew, \"selāh,\" a pause. Remember the march.",
+     "text": "Selah is a word in the psalms that may mean pause.",
      "indices": [
       15
      ]
     },
     {
-     "text": "The psalm says, “the earth shook and the heavens poured down rain before God, the One on Sinai, before God, the God of Israel.” — in Hebrew, “ʾerets rāʿāshāh ʾap-shāmayim nāṭepû mippenê ʾĕlōhîm zeh sînay mippenê ʾĕlōhîm ʾĕlōhê yiśrāʾēl,” the land quaked, the heavens dripped, before God, this One of Sinai, before God, the God of Israel. The psalm names the mountain where God met His people. Earth and sky both reacted to His coming.",
+     "text": "Then the earth shook before God.",
      "indices": [
       16,
       17,
       18,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "Then the heavens poured down rain before God.",
+     "indices": [
       19,
       20,
       21,
@@ -298,11 +406,27 @@
       23,
       24,
       25,
-      26,
+      26
+     ]
+    },
+    {
+     "text": "Sinai is the mountain where God gave His law.",
+     "indices": [
+      30
+     ]
+    },
+    {
+     "text": "God is the One on Sinai.",
+     "indices": [
       27,
       28,
       29,
-      30,
+      30
+     ]
+    },
+    {
+     "text": "God is the God of Israel.",
+     "indices": [
       31,
       32,
       33,
@@ -320,14 +444,25 @@
    "scripture": "You sent abundant rain, O God; You refreshed Your weary inheritance.",
    "lines": [
     {
-     "text": "The psalm says, “You sent abundant rain, O God; You refreshed Your weary inheritance.” — in Hebrew, “geshem nedābôt tānîp ʾĕlōhîm naḥălātekā wenilʾāh ʾattāh kônantāh,” a rain of free gifts You shook out, God; Your inheritance, when it was weary, You made it firm. “Nedābāh” is a freewill gift. God’s rain was a free gift, not wages. His tired people were made strong again.",
+     "text": "God sent abundant rain, plenty of rain.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "God's inheritance is His own people.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "God refreshed His weary inheritance.",
+     "indices": [
       6,
       7,
       8,
@@ -344,7 +479,7 @@
    "scripture": "Your flock settled therein; O God, from Your bounty You provided for the poor.",
    "lines": [
     {
-     "text": "The psalm says, “Your flock settled therein” — in Hebrew, “ḥayyātekā yāshebû-bāh,” Your living ones dwelt in it. “Ḥayyāh” is a living thing, often a flock or a band of people. God’s people found a home in the land He watered.",
+     "text": "God's flock, His people, settled therein, in that land.",
      "indices": [
       0,
       1,
@@ -353,7 +488,13 @@
      ]
     },
     {
-     "text": "The psalm says, “O God, from Your bounty You provided for the poor.” — in Hebrew, “tākîn beṭôbātekā leʿānî ʾĕlōhîm,” You prepared in Your goodness for the poor, God. The poor are not forgotten in the victory. God makes ready for them first. “Kûn,” prepare, is the word used of God preparing grain in 65:9.",
+     "text": "Bounty is a rich supply of good things.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "From His bounty God provided for the poor.",
      "indices": [
       4,
       5,
@@ -377,13 +518,18 @@
    "scripture": "The Lord gives the command; a great company of women proclaim it: “Kings and their armies flee in haste; she who waits at home divides the plunder.",
    "lines": [
     {
-     "text": "The psalm says, “The Lord gives the command; a great company of women proclaim it” — in Hebrew, “ʾădōnāy yitten-ʾōmer hamebaśśerôt tsābāʾ rāb,” the Lord gives the word; the women bringing the good news are a great army. “Mebaśśerôt” is a feminine form: women who carry good news. In those days women sang the news of victory. Here they are a whole army of messengers.",
+     "text": "The Lord gives the command.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "A great company of women proclaim it.",
+     "indices": [
       5,
       6,
       7,
@@ -394,7 +540,7 @@
      ]
     },
     {
-     "text": "The psalm says, “‘Kings and their armies flee in haste; she who waits at home divides the plunder.’” — in Hebrew, “malkê tsebāʾôt yiddōdûn yiddōdûn ûnewat bayit teḥallēq shālāl,” kings of armies flee, they flee; and she who stays at home divides the spoil. The word for flee is said twice: they run and run. The woman at home did not fight, yet shares the spoil. The victory is God’s, so the gifts are for all.",
+     "text": "Kings and their armies flee in haste.",
      "indices": [
       12,
       13,
@@ -402,7 +548,18 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "Plunder is the goods taken from an enemy in war.",
+     "indices": [
+      26
+     ]
+    },
+    {
+     "text": "She who waits at home divides the plunder.",
+     "indices": [
       19,
       20,
       21,
@@ -422,7 +579,13 @@
    "scripture": "Though you lie down among the sheepfolds, the wings of the dove are covered with silver, and her feathers with shimmering gold.”",
    "lines": [
     {
-     "text": "The psalm says, “Though you lie down among the sheepfolds” — in Hebrew, “ʾim-tishkebûn bên shepattāyim,” though you lie between the saddlebags, or the sheep pens. Some stayed home, resting among the flocks, while the battle was won.",
+     "text": "A sheepfold is a pen for sheep.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "You may lie down among the sheepfolds.",
      "indices": [
       0,
       1,
@@ -434,7 +597,7 @@
      ]
     },
     {
-     "text": "The psalm says, “the wings of the dove are covered with silver, and her feathers with shimmering gold.” — in Hebrew, “kanpê yônāh neḥpāh bakkesep weʾebrôtêhā bîraqraq ḥārûts,” the wings of a dove covered with silver, and her pinions with yellow-green gold. Even those who stayed home receive rich treasures from the victory. The picture is of beauty and wealth after the battle.",
+     "text": "Still the wings of the dove are covered with silver.",
      "indices": [
       7,
       8,
@@ -444,7 +607,12 @@
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "Her feathers are covered with shimmering gold.",
+     "indices": [
       16,
       17,
       18,
@@ -452,10 +620,6 @@
       20,
       21
      ]
-    },
-    {
-     "text": "Readers differ on 68:13. “Shepattāyim” may mean sheepfolds, saddlebags, or campfires. The silver dove may be a piece of plunder, a picture of Israel at peace, or a banner. The verse is famously hard. The plain sense holds: the spoils of God’s victory are rich and shared.",
-     "indices": []
     }
    ]
   },
@@ -466,7 +630,13 @@
    "scripture": "When the Almighty scattered the kings in the land, it was like the snow falling on Zalmon.",
    "lines": [
     {
-     "text": "The psalm says, “When the Almighty scattered the kings in the land, it was like the snow falling on Zalmon.” — in Hebrew, “bepārēś shadday melākîm bāh tashlēg betsalmôn,” when Shaddai spread out kings in it, it snowed on Zalmon. “Shadday” is God Almighty. “Zalmon” means dark mountain. The picture may be of weapons and goods dropped by fleeing kings, lying scattered like snow on a dark hill. The meaning is not certain, but the point is clear: God scattered the kings with ease.",
+     "text": "The Almighty is God, who has all power.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "The Almighty scattered the kings in the land.",
      "indices": [
       0,
       1,
@@ -476,7 +646,18 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Zalmon is a mountain.",
+     "indices": [
+      16
+     ]
+    },
+    {
+     "text": "It was like the snow falling on Zalmon.",
+     "indices": [
       9,
       10,
       11,
@@ -496,7 +677,7 @@
    "scripture": "A mountain of God is Mount Bashan; a mountain of many peaks is Mount Bashan.",
    "lines": [
     {
-     "text": "The psalm says, “A mountain of God is Mount Bashan; a mountain of many peaks is Mount Bashan.” — in Hebrew, “har-ʾĕlōhîm har-bāshān har gabnunnîm har-bāshān,” a mighty mountain is the mountain of Bashan; a mountain of humps is the mountain of Bashan. “Har ʾĕlōhîm,” mountain of God, can also mean a very great mountain. Bashan was high, rugged and proud, in the north.",
+     "text": "Mount Bashan is a mountain of God.",
      "indices": [
       0,
       1,
@@ -504,7 +685,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Mount Bashan is a mountain of many peaks.",
+     "indices": [
       7,
       8,
       9,
@@ -524,9 +710,14 @@
    "scripture": "Why do you gaze in envy, O mountains of many peaks? This is the mountain God chose for His dwelling, where the LORD will surely dwell forever.",
    "lines": [
     {
-     "text": "The psalm says, “Why do you gaze in envy, O mountains of many peaks?” — in Hebrew, “lāmmāh terattsedûn hārîm gabnunnîm,” why do you watch with jealousy, you humped mountains? The tall mountains are pictured as jealous. They are bigger, but God did not choose them.",
+     "text": "Envy is wanting what someone else has.",
      "indices": [
-      0,
+      5
+     ]
+    },
+    {
+     "text": "The mountains of many peaks gaze in envy.",
+     "indices": [
       1,
       2,
       3,
@@ -540,7 +731,18 @@
      ]
     },
     {
-     "text": "The psalm says, “This is the mountain God chose for His dwelling, where the LORD will surely dwell forever.” — in Hebrew, “hāhār ḥāmad ʾĕlōhîm leshibtô ʾap-yhwh yishkōn lānetsaḥ,” the mountain God desired for His seat; yes, the LORD will dwell there forever. God chose the smaller hill of Zion. His choice is not about size or pride. Compare “Blessed is the one You choose and bring near to dwell in Your courts!” (65:4).",
+     "text": "The psalm asks them why they gaze in envy.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "God chose this mountain for His dwelling, His home.",
      "indices": [
       11,
       12,
@@ -550,7 +752,12 @@
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "There the LORD will surely dwell forever.",
+     "indices": [
       20,
       21,
       22,
@@ -569,7 +776,13 @@
    "scripture": "The chariots of God are tens of thousands— thousands of thousands are they; the Lord is in His sanctuary as He was at Sinai.",
    "lines": [
     {
-     "text": "The psalm says, “The chariots of God are tens of thousands, thousands of thousands are they” — in Hebrew, “rekeb ʾĕlōhîm ribbōtayim ʾalpê shinʾān,” the chariots of God are twice ten thousand, thousands repeated. Numbers too big to count. God’s army is beyond any king’s.",
+     "text": "A chariot is a cart pulled by horses for battle.",
+     "indices": [
+      1
+     ]
+    },
+    {
+     "text": "The chariots of God are tens of thousands.",
      "indices": [
       0,
       1,
@@ -578,7 +791,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "They are thousands of thousands.",
+     "indices": [
       8,
       9,
       10,
@@ -587,14 +805,19 @@
      ]
     },
     {
-     "text": "The psalm says, “the Lord is in His sanctuary as He was at Sinai.” — in Hebrew, “ʾădōnāy bām sînay baqqōdesh,” the Lord is among them; Sinai is in the holy place. The Hebrew is short and hard. The sense: the same holy presence that came down on Sinai (68:8) now lives in His sanctuary on Zion.",
+     "text": "The Lord is in His sanctuary, His holy place.",
      "indices": [
       13,
       14,
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "The Lord is there as He was at Sinai.",
+     "indices": [
       19,
       20,
       21,
@@ -611,13 +834,24 @@
    "scripture": "You have ascended on high; You have led captives away. You have received gifts from men, even from the rebellious, that the LORD God may dwell there.",
    "lines": [
     {
-     "text": "The psalm says, “You have ascended on high; You have led captives away.” — in Hebrew, “ʿālîtā lammārôm shābîtā shebî,” You went up to the height; You took captive a captivity. The victorious King climbs His mountain, leading a line of captured enemies behind Him.",
+     "text": "God has ascended on high, gone up.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Captives are people taken as prisoners.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "God has led captives away.",
+     "indices": [
       5,
       6,
       7,
@@ -626,18 +860,28 @@
      ]
     },
     {
-     "text": "The psalm says, “You have received gifts from men, even from the rebellious, that the LORD God may dwell there.” — in Hebrew, “lāqaḥtā mattānôt bāʾādām weʾap sôrerîm lishkōn yāh ʾĕlōhîm,” You took gifts among men, even the stubborn, for Yah God to dwell. Even rebels bring tribute. The goal of the victory is not plunder but that God may dwell among His people. The word “rebellious” is from 68:6. Even they come to Him now.",
+     "text": "God has received gifts from men.",
      "indices": [
       10,
       11,
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "God received gifts even from the rebellious.",
+     "indices": [
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "This was so the LORD God may dwell there.",
+     "indices": [
       20,
       21,
       22,
@@ -657,17 +901,27 @@
    "scripture": "Blessed be the Lord, who daily bears our burden, the God of our salvation. Selah Our God is a God of deliverance; the Lord GOD is our rescuer from death.",
    "lines": [
     {
-     "text": "The psalm says, “Blessed be the Lord, who daily bears our burden, the God of our salvation.” — in Hebrew, “bārûk ʾădōnāy yôm yôm yaʿămos-lānû hāʾēl yeshûʿātēnû,” blessed be the Lord; day by day He carries a load for us, the God who is our salvation. “ʿĀmas” is to load up, to carry. The great King of chariots also carries His people’s loads, every single day.",
+     "text": "Blessed be the Lord.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "The Lord daily bears our burden, carrying our heavy load.",
+     "indices": [
       4,
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "The Lord is the God of our salvation.",
+     "indices": [
       9,
       10,
       11,
@@ -676,13 +930,13 @@
      ]
     },
     {
-     "text": "\"Selah\" — in Hebrew, \"selāh,\" a pause. Rest under that daily care.",
+     "text": "Selah is a word in the psalms that may mean pause.",
      "indices": [
       14
      ]
     },
     {
-     "text": "The psalm says, “Our God is a God of deliverance; the Lord GOD is our rescuer from death.” — in Hebrew, “hāʾēl lānû ʾēl lemôshāʿôt welyhwh ʾădōnāy lammāwet tôtsāʾôt,” God is to us a God of saving acts, and to the LORD the Lord belong the ways out from death. “Tôtsāʾôt” is exits, ways out. Death seems to have no door. God holds the way out.",
+     "text": "Our God is a God of deliverance, setting people free.",
      "indices": [
       15,
       16,
@@ -690,7 +944,12 @@
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "The Lord GOD is our rescuer from death.",
+     "indices": [
       22,
       23,
       24,
@@ -710,7 +969,7 @@
    "scripture": "Surely God will crush the heads of His enemies, the hairy crowns of those who persist in guilty ways.",
    "lines": [
     {
-     "text": "The psalm says, “Surely God will crush the heads of His enemies, the hairy crowns of those who persist in guilty ways.” — in Hebrew, “ʾak-ʾĕlōhîm yimḥats rōʾsh ʾōyebāyw qodqōd śēʿār mithallēk baʾăshāmāyw,” surely God will shatter the head of His enemies, the hairy scalp of one who keeps walking in his guilt. “Mithallēk” is to walk on and on. The judgment falls on those who keep going in sin, not those who turn. This is God’s justice, His to carry out.",
+     "text": "Surely God will crush the heads of His enemies.",
      "indices": [
       0,
       1,
@@ -720,7 +979,24 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Some people persist in guilty ways; they keep on sinning.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "God will crush their hairy crowns, the tops of their heads.",
+     "indices": [
       9,
       10,
       11,
@@ -743,7 +1019,7 @@
    "scripture": "The Lord said, “I will retrieve them from Bashan, I will bring them up from the depths of the sea, that your foot may be dipped in the blood of your foes— the tongues of your dogs in the same.”",
    "lines": [
     {
-     "text": "The psalm says, “The Lord said, ‘I will retrieve them from Bashan, I will bring them up from the depths of the sea’” — in Hebrew, “ʾāmar ʾădōnāy mibbāshān ʾāshîb ʾāshîb mimmetsulôt yām,” the Lord said: from Bashan I will bring back; I will bring back from the depths of the sea. From the highest mountain to the deepest sea, no enemy can hide from God. Bashan is the proud mountain of 68:15.",
+     "text": "The Lord said, \"I will retrieve them from Bashan.\"",
      "indices": [
       0,
       1,
@@ -753,7 +1029,15 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "The Lord said, \"I will bring them up from the depths of the sea.\"",
+     "indices": [
+      0,
+      1,
+      2,
       9,
       10,
       11,
@@ -768,7 +1052,13 @@
      ]
     },
     {
-     "text": "The psalm says, “‘that your foot may be dipped in the blood of your foes—the tongues of your dogs in the same.’” — in Hebrew, “lemaʿan timḥats raglekā bedām leshôn kelābêkā mēʾōyebîm minnēhû,” so that your foot may wade in blood, the tongue of your dogs having its share from the enemies. A harsh picture of total victory, in the language of ancient war. The judgment is spoken by God, not planned by the singer. Justice belongs to Him.",
+     "text": "Foes are enemies.",
+     "indices": [
+      31
+     ]
+    },
+    {
+     "text": "This is so your foot may be dipped in the blood of your foes.",
      "indices": [
       20,
       21,
@@ -781,7 +1071,12 @@
       28,
       29,
       30,
-      31,
+      31
+     ]
+    },
+    {
+     "text": "The tongues of your dogs may be dipped in the same.",
+     "indices": [
       32,
       33,
       34,
@@ -801,7 +1096,13 @@
    "scripture": "They have seen Your procession, O God— the march of my God and King into the sanctuary.",
    "lines": [
     {
-     "text": "The psalm says, “They have seen Your procession, O God, the march of my God and King into the sanctuary.” — in Hebrew, “rāʾû hălîkôtêkā ʾĕlōhîm hălîkôt ʾēlî malkî baqqōdesh,” they saw Your goings, God, the goings of my God, my King, into the holy place. The march that began in the desert (68:7) ends in the sanctuary. The singer now says “my” God, “my” King.",
+     "text": "A procession is a group walking together in order.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "They have seen God's procession.",
      "indices": [
       0,
       1,
@@ -809,7 +1110,21 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "God is David's God and King.",
+     "indices": [
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "They have seen the march of God into the sanctuary.",
+     "indices": [
       7,
       8,
       9,
@@ -831,17 +1146,33 @@
    "scripture": "The singers lead the way, the musicians follow after, among the maidens playing tambourines.",
    "lines": [
     {
-     "text": "The psalm says, “The singers lead the way, the musicians follow after, among the maidens playing tambourines.” — in Hebrew, “qiddemû shārîm ʾaḥar nōgenîm betôk ʿălāmôt tôpēpôt,” singers went in front, players behind, in the middle young women beating drums. A joyful parade: singers, harpists, and girls with hand drums. Worship here is loud and glad.",
+     "text": "The singers lead the way.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "The musicians follow after.",
+     "indices": [
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Maidens are young women.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "They are among the maidens playing tambourines, small hand drums.",
+     "indices": [
       9,
       10,
       11,
@@ -858,14 +1189,25 @@
    "scripture": "Bless God in the great congregation; bless the LORD from the fountain of Israel.",
    "lines": [
     {
-     "text": "The psalm says, “Bless God in the great congregation; bless the LORD from the fountain of Israel.” — in Hebrew, “bemaqhēlôt bārekû ʾĕlōhîm yhwh mimmeqôr yiśrāʾēl,” in the assemblies bless God, the LORD, you who are from the spring of Israel. “Māqôr” is a spring, a source. All who came from Israel’s spring, all his descendants, join the praise.",
+     "text": "A congregation is a gathering of God's people.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "Bless God in the great congregation.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Bless the LORD from the fountain of Israel.",
+     "indices": [
       6,
       7,
       8,
@@ -885,7 +1227,16 @@
    "scripture": "There is Benjamin, the youngest, ruling them, the princes of Judah in their company, the princes of Zebulun and of Naphtali.",
    "lines": [
     {
-     "text": "The psalm says, “There is Benjamin, the youngest, ruling them, the princes of Judah in their company, the princes of Zebulun and of Naphtali.” — in Hebrew, “shām binyāmin tsāʿîr rōdēm śārê yehûdāh rigmātām śārê zebulun śārê naptālî,” there little Benjamin leads them, the princes of Judah in their throng, the princes of Zebulun, the princes of Naphtali. The smallest tribe walks first. Tribes from the south and the far north march together. God’s people are one.",
+     "text": "Benjamin, Judah, Zebulun, and Naphtali are tribes of Israel.",
+     "indices": [
+      2,
+      10,
+      17,
+      20
+     ]
+    },
+    {
+     "text": "There is Benjamin, the youngest, ruling them.",
      "indices": [
       0,
       1,
@@ -893,14 +1244,24 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "The princes of Judah are in their company.",
+     "indices": [
       7,
       8,
       9,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "The princes of Zebulun and of Naphtali are there.",
+     "indices": [
       14,
       15,
       16,
@@ -919,18 +1280,18 @@
    "scripture": "Summon Your power, O God; show Your strength, O God, which You have exerted on our behalf.",
    "lines": [
     {
-     "text": "The psalm says, “Summon Your power, O God; show Your strength, O God, which You have exerted on our behalf.” — in Hebrew, “tsiwwāh ʾĕlōhêkā ʿuzzekā ʿûzzāh ʾĕlōhîm zû pāʿaltā lānû,” your God has commanded your strength; be strong, God, You who worked for us. What God did before, they ask Him to do again. Past help is the ground of new prayer.",
+     "text": "Summon Your power, O God; call it to act.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
+      4
+     ]
+    },
+    {
+     "text": "God has exerted His strength on our behalf, for us.",
+     "indices": [
       10,
       11,
       12,
@@ -941,8 +1302,14 @@
      ]
     },
     {
-     "text": "Readers differ on the start of 68:28. The Hebrew says “your God has commanded your strength,” spoken to Israel. Some old copies read “command, O God, Your strength,” a prayer to God. The BSB follows the prayer. Both say that Israel’s strength comes from God.",
-     "indices": []
+     "text": "Show Your strength, O God.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
     }
    ]
   },
@@ -953,14 +1320,21 @@
    "scripture": "Because of Your temple at Jerusalem kings will bring You gifts.",
    "lines": [
     {
-     "text": "The psalm says, “Because of Your temple at Jerusalem kings will bring You gifts.” — in Hebrew, “mēhêkālekā ʿal-yerûshālāim lekā yôbîlû melākîm shāy,” from Your temple above Jerusalem, to You kings will carry tribute. God chose the small hill (68:16). Now the kings of the earth come to it with gifts.",
+     "text": "God's temple is at Jerusalem.",
+     "indices": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Because of God's temple, kings will bring Him gifts.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
-      5,
       6,
       7,
       8,
@@ -977,14 +1351,32 @@
    "scripture": "Rebuke the beast in the reeds, the herd of bulls among the calves of the nations, until it submits, bringing bars of silver. Scatter the nations who delight in war.",
    "lines": [
     {
-     "text": "The psalm says, “Rebuke the beast in the reeds, the herd of bulls among the calves of the nations” — in Hebrew, “geʿar ḥayyat qāneh ʿădat ʾabbîrîm beʿeglê ʿammîm,” rebuke the creature of the reed, the band of mighty bulls with the calves of the peoples. The beast in the reeds is likely a picture of a proud nation by a great river. The bulls are its leaders.",
+     "text": "To rebuke is to speak strongly against someone.",
+     "indices": [
+      0
+     ]
+    },
+    {
+     "text": "Reeds are tall grasses that grow in water.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "Rebuke the beast in the reeds.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Rebuke the herd of bulls among the calves of the nations.",
+     "indices": [
+      0,
       6,
       7,
       8,
@@ -998,7 +1390,7 @@
      ]
     },
     {
-     "text": "The psalm says, “until it submits, bringing bars of silver. Scatter the nations who delight in war.” — in Hebrew, “mitrappēs beratstsê-kāsep bizzar ʿammîm qerābôt yeḥpātsû,” humbling itself with pieces of silver; He has scattered peoples who delight in battles. God does not hate the nations. He opposes those who love war. Compare 68:1: when God rises, His enemies scatter.",
+     "text": "Rebuke it until it submits, bringing bars of silver.",
      "indices": [
       16,
       17,
@@ -1006,7 +1398,12 @@
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "Scatter the nations who delight in war.",
+     "indices": [
       23,
       24,
       25,
@@ -1025,13 +1422,30 @@
    "scripture": "Envoys will arrive from Egypt; Cush will stretch out her hands to God.",
    "lines": [
     {
-     "text": "The psalm says, “Envoys will arrive from Egypt; Cush will stretch out her hands to God.” — in Hebrew, “yeʾĕtāyû ḥashmannîm minnî mitsrāyim kûsh tārîts yādāyw lēʾlōhîm,” nobles will come from Egypt; Cush will quickly stretch out its hands to God. Egypt was Israel’s old oppressor. Cush was the far south. Both come to worship. The stretched-out hands are hands raised in prayer.",
+     "text": "Envoys are messengers sent by a nation.",
+     "indices": [
+      0
+     ]
+    },
+    {
+     "text": "Envoys will arrive from Egypt.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Cush is a land south of Egypt.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "Cush will stretch out her hands to God.",
+     "indices": [
       5,
       6,
       7,
@@ -1052,7 +1466,7 @@
    "scripture": "Sing to God, O kingdoms of the earth; sing praises to the Lord— Selah to Him who rides upon the highest heavens of old; behold, His mighty voice resounds.",
    "lines": [
     {
-     "text": "The psalm says, “Sing to God, O kingdoms of the earth; sing praises to the Lord” — in Hebrew, “mamlekôt hāʾārets shîrû lēʾlōhîm zammerû ʾădōnāy,” kingdoms of the earth, sing to God; make music to the Lord. In 68:4 Israel was told to sing. Now every kingdom is told to sing.",
+     "text": "Kingdoms of the earth, sing to God.",
      "indices": [
       0,
       1,
@@ -1061,7 +1475,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Sing praises to the Lord.",
+     "indices": [
       8,
       9,
       10,
@@ -1070,13 +1489,13 @@
      ]
     },
     {
-     "text": "\"Selah\" — in Hebrew, \"selāh,\" a pause. All the kingdoms are invited.",
+     "text": "Selah is a word in the psalms that may mean pause.",
      "indices": [
       13
      ]
     },
     {
-     "text": "The psalm says, “to Him who rides upon the highest heavens of old; behold, His mighty voice resounds.” — in Hebrew, “lārōkēb bishmê shemê-qedem hēn yittēn beqôlô qôl ʿōz,” to Him who rides in the heavens of heavens of old; see, He gives out His voice, a voice of strength. He rode through the desert (68:4). He also rides above the oldest heavens. His voice is power.",
+     "text": "The Lord rides upon the highest heavens of old, the ancient heavens.",
      "indices": [
       14,
       15,
@@ -1087,7 +1506,12 @@
       20,
       21,
       22,
-      23,
+      23
+     ]
+    },
+    {
+     "text": "Behold, the Lord's mighty voice resounds, sounding loud.",
+     "indices": [
       24,
       25,
       26,
@@ -1104,18 +1528,34 @@
    "scripture": "Ascribe the power to God, whose majesty is over Israel, whose strength is in the skies.",
    "lines": [
     {
-     "text": "The psalm says, “Ascribe the power to God, whose majesty is over Israel, whose strength is in the skies.” — in Hebrew, “tenû ʿōz lēʾlōhîm ʿal-yiśrāʾēl gaʾăwātô weʿuzzô bashsheḥāqîm,” give strength to God; His pride is over Israel, and His strength is in the clouds. We cannot give God power. We “give” it by saying it is His. His glory rests on His people and fills the sky.",
+     "text": "To ascribe power to God is to say the power is His.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Majesty is royal greatness.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "God's majesty is over Israel.",
+     "indices": [
       5,
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "God's strength is in the skies.",
+     "indices": [
       10,
       11,
       12,
@@ -1133,7 +1573,7 @@
    "scripture": "O God, You are awesome in Your sanctuary; the God of Israel Himself gives strength and power to His people. Blessed be God!",
    "lines": [
     {
-     "text": "The psalm says, “O God, You are awesome in Your sanctuary; the God of Israel Himself gives strength and power to His people.” — in Hebrew, “nôrāʾ ʾĕlōhîm mimmiqdāshêkā ʾēl yiśrāʾēl hûʾ nōtēn ʿōz wetaʿătsumôt lāʿām,” fearful is God from His holy places; the God of Israel, He gives strength and might to the people. In 68:34 we give strength to God in praise. Here He gives strength to us. Praise goes up; power comes down.",
+     "text": "God is awesome in His sanctuary.",
      "indices": [
       0,
       1,
@@ -1142,7 +1582,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "The God of Israel Himself gives strength to His people.",
+     "indices": [
       8,
       9,
       10,
@@ -1150,6 +1595,18 @@
       12,
       13,
       14,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "The God of Israel gives power to His people.",
+     "indices": [
+      9,
+      10,
+      11,
+      13,
       15,
       16,
       17,
@@ -1158,7 +1615,7 @@
      ]
     },
     {
-     "text": "The psalm says, “Blessed be God!” — in Hebrew, “bārûk ʾĕlōhîm,” blessed is God. The long march ends in two words. After all the battles and parades, only one thing remains to say.",
+     "text": "Blessed be God!",
      "indices": [
       20,
       21,

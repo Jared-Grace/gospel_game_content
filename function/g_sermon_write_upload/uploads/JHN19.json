@@ -8,27 +8,20 @@
    "scripture": "Then Pilate took Jesus and had Him flogged.",
    "lines": [
     {
-     "text": "Then Pilate took Jesus and had Jesus flogged.",
+     "text": "Pilate took Jesus.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Pilate had Jesus flogged, beaten with whips.",
+     "indices": [
       4,
       5,
       6,
-      7
-     ]
-    },
-    {
-     "text": "Flogged — whipped by Roman soldiers, with a whip that tore the flesh.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "Jesus was wounded for the sins of others, not for anything Jesus had done.",
-     "indices": [
       7
      ]
     }
@@ -41,7 +34,7 @@
    "scripture": "The soldiers twisted together a crown of thorns, set it on His head, and dressed Him in a purple robe.",
    "lines": [
     {
-     "text": "The soldiers wove a crown out of thorns and put it on the head of Jesus.",
+     "text": "The soldiers twisted together a crown of thorns.",
      "indices": [
       0,
       1,
@@ -50,7 +43,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "They set the crown on the head of Jesus.",
+     "indices": [
       8,
       9,
       10,
@@ -59,7 +57,7 @@
      ]
     },
     {
-     "text": "The soldiers put a purple robe around Jesus.",
+     "text": "They dressed Jesus in a purple robe.",
      "indices": [
       13,
       14,
@@ -68,19 +66,6 @@
       17,
       18,
       19
-     ]
-    },
-    {
-     "text": "Purple was the color of kings, so the soldiers were mocking Jesus as a king.",
-     "indices": [
-      18
-     ]
-    },
-    {
-     "text": "The soldiers meant it as mockery, but Jesus truly is King.",
-     "indices": [
-      5,
-      18
      ]
     }
    ]
@@ -92,7 +77,7 @@
    "scripture": "And they went up to Him again and again, saying, “Hail, King of the Jews!” and slapping Him in the face.",
    "lines": [
     {
-     "text": "The soldiers kept coming up to Jesus and saying, “Hail, King of the Jews!”",
+     "text": "They went up to Jesus again and again.",
      "indices": [
       0,
       1,
@@ -102,7 +87,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "They said, \"Hail, King of the Jews!\"",
+     "indices": [
       9,
       10,
       11,
@@ -112,7 +102,7 @@
      ]
     },
     {
-     "text": "The soldiers kept striking Jesus in the face.",
+     "text": "They slapped Jesus in the face.",
      "indices": [
       15,
       16,
@@ -131,7 +121,7 @@
    "scripture": "Once again Pilate came out and said to the Jews, “Look, I am bringing Him out to you to let you know that I find no basis for a charge against Him.”",
    "lines": [
     {
-     "text": "Pilate went outside again and spoke to the Jewish leaders.",
+     "text": "Once again Pilate came out to the Jews.",
      "indices": [
       0,
       1,
@@ -146,7 +136,7 @@
      ]
     },
     {
-     "text": "Pilate said, “Look, I am bringing Him out to you, so that you may know that I find no grounds for a charge against Him.”",
+     "text": "Pilate said, \"Look, I am bringing Him out to you.\"",
      "indices": [
       10,
       11,
@@ -155,7 +145,12 @@
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "Pilate said, \"I find no basis for a charge against Him.\"",
+     "indices": [
       18,
       19,
       20,
@@ -171,13 +166,6 @@
       30,
       31
      ]
-    },
-    {
-     "text": "Pilate said a second time that Jesus was innocent.",
-     "indices": [
-      24,
-      25
-     ]
     }
    ]
   },
@@ -188,7 +176,7 @@
    "scripture": "When Jesus came out wearing the crown of thorns and the purple robe, Pilate said to them, “Here is the man!”",
    "lines": [
     {
-     "text": "So Jesus came outside, wearing the crown of thorns and the purple robe.",
+     "text": "Jesus came out wearing the crown of thorns and the purple robe.",
      "indices": [
       0,
       1,
@@ -206,7 +194,7 @@
      ]
     },
     {
-     "text": "Pilate said to the Jewish leaders, “Look, the man!”",
+     "text": "Pilate said to them, \"Here is the man!\"",
      "indices": [
       13,
       14,
@@ -214,13 +202,6 @@
       16,
       17,
       18,
-      19,
-      20
-     ]
-    },
-    {
-     "text": "The Word who became flesh stood there as a man, beaten for the sake of others.",
-     "indices": [
       19,
       20
      ]
@@ -234,128 +215,13 @@
    "scripture": "As soon as the chief priests and officers saw Him, they shouted, “Crucify Him! Crucify Him!” “You take Him and crucify Him,” Pilate replied, “for I find no basis for a charge against Him.”",
    "lines": [
     {
-     "text": "When the chief priests and the officers saw Jesus, they shouted, “Crucify! Crucify!”",
+     "text": "To crucify is to kill by nailing to a cross.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15
+      12
      ]
     },
     {
-     "text": "Crucify — to put someone to death by nailing or tying the person to a wooden cross.",
-     "indices": [
-      12,
-      14
-     ]
-    },
-    {
-     "text": "Pilate said to the chief priests, “Take Him yourselves and crucify Him, for I find no grounds for a charge against Him.”",
-     "indices": [
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33
-     ]
-    },
-    {
-     "text": "Pilate said a third time that Jesus was innocent.",
-     "indices": [
-      26,
-      27
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "7"
-   ],
-   "scripture": "“We have a law,” answered the Jews, “and according to that law He must die, because He declared Himself to be the Son of God.”",
-   "lines": [
-    {
-     "text": "The Jewish leaders answered Pilate, “We have a law, and by that law He ought to die, because He made Himself the Son of God.”",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24
-     ]
-    },
-    {
-     "text": "The Jewish leaders understood that Jesus claimed to be equal with God.",
-     "indices": [
-      22,
-      23,
-      24
-     ]
-    },
-    {
-     "text": "Jesus did not make Himself the Son of God; Jesus is the Son of God.",
-     "indices": [
-      17,
-      22,
-      24
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "8",
-    "9"
-   ],
-   "scripture": "When Pilate heard this statement, he was even more afraid, and he went back into the Praetorium. “Where are You from?” he asked. But Jesus gave no answer.",
-   "lines": [
-    {
-     "text": "When Pilate heard this word, Pilate became even more afraid.",
+     "text": "The chief priests and officers saw Jesus.",
      "indices": [
       0,
       1,
@@ -370,7 +236,123 @@
      ]
     },
     {
-     "text": "Pilate went back into the Praetorium.",
+     "text": "They shouted, \"Crucify Him! Crucify Him!\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Pilate replied, \"You take Him and crucify Him.\"",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "Pilate said, \"I find no basis for a charge against Him.\"",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "“We have a law,” answered the Jews, “and according to that law He must die, because He declared Himself to be the Son of God.”",
+   "lines": [
+    {
+     "text": "The Jews answered, \"We have a law.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "They said that by that law He must die.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "They said He declared Himself to be the Son of God.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8",
+    "9"
+   ],
+   "scripture": "When Pilate heard this statement, he was even more afraid, and he went back into the Praetorium. “Where are You from?” he asked. But Jesus gave no answer.",
+   "lines": [
+    {
+     "text": "Pilate heard this statement.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Pilate was even more afraid.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Pilate went back into the Praetorium, the governor's palace.",
      "indices": [
       10,
       11,
@@ -382,7 +364,7 @@
      ]
     },
     {
-     "text": "Pilate said to Jesus, “Where are You from?”",
+     "text": "Pilate asked Jesus, \"Where are You from?\"",
      "indices": [
       17,
       18,
@@ -393,20 +375,13 @@
      ]
     },
     {
-     "text": "But Jesus gave Pilate no answer.",
+     "text": "Jesus gave no answer.",
      "indices": [
       23,
       24,
       25,
       26,
       27
-     ]
-    },
-    {
-     "text": "Jesus had already said that the kingdom of Jesus was not from this world.",
-     "indices": [
-      17,
-      20
      ]
     }
    ]
@@ -418,7 +393,7 @@
    "scripture": "So Pilate said to Him, “Do You refuse to speak to me? Do You not know that I have authority to release You and authority to crucify You?”",
    "lines": [
     {
-     "text": "So Pilate said to Jesus, “You will not speak to me?”",
+     "text": "Pilate asked Jesus, \"Do You refuse to speak to me?\"",
      "indices": [
       0,
       1,
@@ -435,7 +410,7 @@
      ]
     },
     {
-     "text": "Pilate said, “Do You not know that I have authority to release You, and authority to crucify You?”",
+     "text": "Pilate said he had authority, the right, to release Jesus.",
      "indices": [
       12,
       13,
@@ -447,7 +422,12 @@
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "Pilate said he had authority to crucify Jesus.",
+     "indices": [
       23,
       24,
       25,
@@ -464,7 +444,7 @@
    "scripture": "Jesus answered, “You would have no authority over Me if it were not given to you from above. Therefore the one who handed Me over to you is guilty of greater sin.”",
    "lines": [
     {
-     "text": "Jesus answered Pilate, “You would have no authority over Me at all, unless it had been given to you from above.”",
+     "text": "Jesus answered, \"You would have no authority over Me if it were not given to you from above.\"",
      "indices": [
       0,
       1,
@@ -487,7 +467,7 @@
      ]
     },
     {
-     "text": "Jesus said, “For this reason the one who handed Me over to you has the greater sin.”",
+     "text": "Jesus said the one who handed Him over to Pilate is guilty of greater sin.",
      "indices": [
       18,
       19,
@@ -504,30 +484,6 @@
       30,
       31
      ]
-    },
-    {
-     "text": "Even the authority of Rome came from God.",
-     "indices": [
-      6,
-      16,
-      17
-     ]
-    },
-    {
-     "text": "Some read the one who handed Jesus over as Caiaphas, and some read it as Judas.",
-     "indices": [
-      19,
-      20,
-      21,
-      22
-     ]
-    },
-    {
-     "text": "Pilate still sinned, but the sin of the one who handed Jesus over was greater.",
-     "indices": [
-      30,
-      31
-     ]
     }
    ]
   },
@@ -538,7 +494,7 @@
    "scripture": "From then on, Pilate tried to release Him, but the Jews kept shouting, “If you release this man, you are no friend of Caesar. Anyone who declares himself a king is defying Caesar.”",
    "lines": [
     {
-     "text": "From then on, Pilate kept trying to release Jesus.",
+     "text": "From then on, Pilate tried to release Jesus.",
      "indices": [
       0,
       1,
@@ -551,7 +507,13 @@
      ]
     },
     {
-     "text": "But the Jewish leaders shouted, “If you release this man, you are no friend of Caesar.”",
+     "text": "Caesar was the emperor, the ruler of Rome.",
+     "indices": [
+      23
+     ]
+    },
+    {
+     "text": "The Jews kept shouting, \"If you release this man, you are no friend of Caesar.\"",
      "indices": [
       8,
       9,
@@ -572,13 +534,7 @@
      ]
     },
     {
-     "text": "Caesar — the Roman emperor.",
-     "indices": [
-      23
-     ]
-    },
-    {
-     "text": "The Jewish leaders shouted, “Everyone who makes himself a king speaks against Caesar.”",
+     "text": "They shouted, \"Anyone who declares himself a king is defying Caesar,\" standing against him.",
      "indices": [
       24,
       25,
@@ -600,13 +556,18 @@
    "scripture": "When Pilate heard these words, he brought Jesus out and sat on the judgment seat at a place called the Stone Pavement, which in Hebrew is Gabbatha.",
    "lines": [
     {
-     "text": "When Pilate heard these words, Pilate brought Jesus outside.",
+     "text": "Pilate heard these words.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Pilate brought Jesus out.",
+     "indices": [
       5,
       6,
       7,
@@ -614,34 +575,36 @@
      ]
     },
     {
-     "text": "Pilate sat down on the judgment seat, at a place called the Stone Pavement, and in Hebrew, Gabbatha.",
+     "text": "Pilate sat on the judgment seat, the judge's chair.",
      "indices": [
       9,
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "The place was called the Stone Pavement.",
+     "indices": [
       15,
       16,
       17,
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "In Hebrew it is Gabbatha.",
+     "indices": [
       22,
       23,
       24,
       25,
       26
-     ]
-    },
-    {
-     "text": "Some read the Greek as Pilate seating Jesus on the judgment seat, in mockery.",
-     "indices": [
-      10,
-      13,
-      14
      ]
     }
    ]
@@ -653,7 +616,7 @@
    "scripture": "It was the day of Preparation for the Passover, about the sixth hour. And Pilate said to the Jews, “Here is your King!”",
    "lines": [
     {
-     "text": "It was the day of Preparation for the Passover.",
+     "text": "It was the day of Preparation, the day to get ready, for the Passover.",
      "indices": [
       0,
       1,
@@ -667,13 +630,7 @@
      ]
     },
     {
-     "text": "Preparation — the day before the feast, when the Passover lambs were killed.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "It was about the sixth hour.",
+     "text": "It was about the sixth hour, about noon.",
      "indices": [
       9,
       10,
@@ -682,14 +639,7 @@
      ]
     },
     {
-     "text": "Most read the sixth hour as about noon, and some read it as about six in the morning.",
-     "indices": [
-      11,
-      12
-     ]
-    },
-    {
-     "text": "Pilate said to the Jewish leaders, “Look, your King!”",
+     "text": "Pilate said to the Jews, \"Here is your King!\"",
      "indices": [
       13,
       14,
@@ -702,13 +652,6 @@
       21,
       22
      ]
-    },
-    {
-     "text": "On the day the Passover lambs were prepared, the Lamb of God was handed over.",
-     "indices": [
-      5,
-      8
-     ]
     }
    ]
   },
@@ -719,7 +662,7 @@
    "scripture": "At this, they shouted, “Away with Him! Away with Him! Crucify Him!” “Shall I crucify your King?” Pilate asked. “We have no king but Caesar,” replied the chief priests.",
    "lines": [
     {
-     "text": "So the Jewish leaders shouted, “Take Him away! Take Him away! Crucify Him!”",
+     "text": "They shouted, \"Away with Him! Away with Him! Crucify Him!\"",
      "indices": [
       0,
       1,
@@ -736,7 +679,7 @@
      ]
     },
     {
-     "text": "Pilate said to the Jewish leaders, “Shall I crucify your King?”",
+     "text": "Pilate asked, \"Shall I crucify your King?\"",
      "indices": [
       12,
       13,
@@ -748,7 +691,7 @@
      ]
     },
     {
-     "text": "The chief priests answered, “We have no king but Caesar.”",
+     "text": "The chief priests replied, \"We have no king but Caesar.\"",
      "indices": [
       19,
       20,
@@ -761,15 +704,6 @@
       27,
       28
      ]
-    },
-    {
-     "text": "The Scriptures called God the King of Israel, yet the chief priests claimed no king but Caesar.",
-     "indices": [
-      21,
-      22,
-      23,
-      24
-     ]
     }
    ]
   },
@@ -780,7 +714,7 @@
    "scripture": "Then Pilate handed Jesus over to be crucified, and the soldiers took Him away.",
    "lines": [
     {
-     "text": "So then Pilate handed Jesus over to the Jewish leaders to be crucified.",
+     "text": "Pilate handed Jesus over to be crucified.",
      "indices": [
       0,
       1,
@@ -793,7 +727,7 @@
      ]
     },
     {
-     "text": "So the soldiers took Jesus.",
+     "text": "The soldiers took Jesus away.",
      "indices": [
       8,
       9,
@@ -812,12 +746,17 @@
    "scripture": "Carrying His own cross, He went out to The Place of the Skull, which in Hebrew is called Golgotha.",
    "lines": [
     {
-     "text": "Carrying the cross Himself, Jesus went out to the place called the Place of a Skull.",
+     "text": "Jesus carried His own cross.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Jesus went out to The Place of the Skull.",
+     "indices": [
       4,
       5,
       6,
@@ -830,7 +769,7 @@
      ]
     },
     {
-     "text": "In Hebrew the place is called Golgotha.",
+     "text": "In Hebrew it is called Golgotha.",
      "indices": [
       13,
       14,
@@ -838,13 +777,6 @@
       16,
       17,
       18
-     ]
-    },
-    {
-     "text": "Jesus carried the cross on which Jesus would die for others.",
-     "indices": [
-      0,
-      3
      ]
     }
    ]
@@ -856,7 +788,7 @@
    "scripture": "There they crucified Him, and with Him two others, one on each side, with Jesus in the middle.",
    "lines": [
     {
-     "text": "There the soldiers crucified Jesus.",
+     "text": "There they crucified Jesus.",
      "indices": [
       0,
       1,
@@ -865,29 +797,31 @@
      ]
     },
     {
-     "text": "With Jesus the soldiers crucified two others, one on each side, and Jesus in the middle.",
+     "text": "They crucified two others with Him.",
      "indices": [
       4,
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "One was on each side.",
+     "indices": [
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "Jesus was in the middle.",
+     "indices": [
       13,
       14,
       15,
       16,
-      17
-     ]
-    },
-    {
-     "text": "Jesus was counted among the lawbreakers.",
-     "indices": [
-      7,
-      8,
       17
      ]
     }
@@ -900,7 +834,7 @@
    "scripture": "Pilate also had a notice posted on the cross. It read: JESUS OF NAZARETH, THE KING OF THE JEWS.",
    "lines": [
     {
-     "text": "Pilate also wrote a sign and put it on the cross.",
+     "text": "Pilate also had a notice posted on the cross.",
      "indices": [
       0,
       1,
@@ -914,7 +848,7 @@
      ]
     },
     {
-     "text": "The sign said, “Jesus the Nazarene, the King of the Jews.”",
+     "text": "It read, \"Jesus of Nazareth, the King of the Jews.\"",
      "indices": [
       9,
       10,
@@ -927,13 +861,6 @@
       17,
       18
      ]
-    },
-    {
-     "text": "The sign named the charge, and the charge was true: Jesus is King.",
-     "indices": [
-      4,
-      15
-     ]
     }
    ]
   },
@@ -944,7 +871,7 @@
    "scripture": "Many of the Jews read this sign, because the place where Jesus was crucified was near the city, and it was written in Hebrew, Latin, and Greek.",
    "lines": [
     {
-     "text": "Many of the Jewish people read this sign, because the place where Jesus was crucified was near the city.",
+     "text": "Many of the Jews read this sign.",
      "indices": [
       0,
       1,
@@ -952,7 +879,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "The place where Jesus was crucified was near the city.",
+     "indices": [
       7,
       8,
       9,
@@ -967,24 +899,26 @@
      ]
     },
     {
-     "text": "The sign was written in Hebrew, in Latin and in Greek.",
+     "text": "The sign was written in Hebrew.",
      "indices": [
       18,
       19,
       20,
       21,
       22,
-      23,
-      24,
-      25,
-      26
+      23
      ]
     },
     {
-     "text": "The kingship of Jesus was announced in the languages of the known world.",
+     "text": "The sign was written in Latin.",
      "indices": [
-      23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "The sign was written in Greek.",
+     "indices": [
+      25,
       26
      ]
     }
@@ -997,7 +931,7 @@
    "scripture": "So the chief priests of the Jews said to Pilate, “Do not write, ‘The King of the Jews,’ but only that He said, ‘I am the King of the Jews.’ ”",
    "lines": [
     {
-     "text": "So the chief priests of the Jewish people said to Pilate, “Do not write, ‘The King of the Jews.’”",
+     "text": "The chief priests of the Jews spoke to Pilate.",
      "indices": [
       0,
       1,
@@ -1008,7 +942,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "They said, \"Do not write, 'The King of the Jews.'\"",
+     "indices": [
       10,
       11,
       12,
@@ -1020,7 +959,7 @@
      ]
     },
     {
-     "text": "The chief priests said, “Write instead that this man said, ‘I am King of the Jews.’”",
+     "text": "They wanted it to say only that He said, \"I am the King of the Jews.\"",
      "indices": [
       18,
       19,
@@ -1046,7 +985,7 @@
    "scripture": "Pilate answered, “What I have written, I have written.”",
    "lines": [
     {
-     "text": "Pilate answered the chief priests, “What I have written, I have written.”",
+     "text": "Pilate answered, \"What I have written, I have written.\"",
      "indices": [
       0,
       1,
@@ -1056,13 +995,6 @@
       5,
       6,
       7,
-      8
-     ]
-    },
-    {
-     "text": "The Greek tense means the words were written and stay written.",
-     "indices": [
-      5,
       8
      ]
     }
@@ -1075,21 +1007,31 @@
    "scripture": "When the soldiers had crucified Jesus, they divided His garments into four parts, one for each soldier, with the tunic remaining. It was seamless, woven in one piece from top to bottom.",
    "lines": [
     {
-     "text": "When the soldiers had crucified Jesus, the soldiers took the clothes of Jesus and made four parts, one part for each soldier.",
+     "text": "The soldiers had crucified Jesus.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "They divided His garments, His clothes, into four parts.",
+     "indices": [
       6,
       7,
       8,
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "There was one part for each soldier.",
+     "indices": [
       13,
       14,
       15,
@@ -1097,7 +1039,13 @@
      ]
     },
     {
-     "text": "The soldiers also took the tunic of Jesus.",
+     "text": "A tunic is a long shirt worn under a robe.",
+     "indices": [
+      19
+     ]
+    },
+    {
+     "text": "The tunic of Jesus remained.",
      "indices": [
       17,
       18,
@@ -1106,11 +1054,16 @@
      ]
     },
     {
-     "text": "The tunic had no seam; it was woven in one piece from the top all the way down.",
+     "text": "The tunic was seamless, without any sewing.",
      "indices": [
       21,
       22,
-      23,
+      23
+     ]
+    },
+    {
+     "text": "The tunic was woven in one piece from top to bottom.",
+     "indices": [
       24,
       25,
       26,
@@ -1130,91 +1083,7 @@
    "scripture": "So they said to one another, “Let us not tear it. Instead, let us cast lots to see who will get it.” This was to fulfill the Scripture: “They divided My garments among them, and cast lots for My clothing.” So that is what the soldiers did.",
    "lines": [
     {
-     "text": "So the soldiers said to one another, “Let us not tear the tunic, but cast lots for it to see whose it will be.”",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21
-     ]
-    },
-    {
-     "text": "Cast lots — a game of chance used to decide something.",
-     "indices": [
-      14,
-      15
-     ]
-    },
-    {
-     "text": "This happened so that the Scripture would be fulfilled, which says, “They divided My clothes among themselves, and for My clothing they cast lots.”",
-     "indices": [
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33,
-      34,
-      35,
-      36,
-      37,
-      38,
-      39
-     ]
-    },
-    {
-     "text": "So the soldiers did these things.",
-     "indices": [
-      40,
-      41,
-      42,
-      43,
-      44,
-      45,
-      46
-     ]
-    },
-    {
-     "text": "The word of God came true even through what the soldiers did.",
-     "indices": [
-      25,
-      46
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "25"
-   ],
-   "scripture": "Near the cross of Jesus stood His mother and her sister, as well as Mary the wife of Clopas and Mary Magdalene.",
-   "lines": [
-    {
-     "text": "Standing by the cross of Jesus were the mother of Jesus and the sister of the mother of Jesus.",
+     "text": "The soldiers said to one another, \"Let us not tear it.\"",
      "indices": [
       0,
       1,
@@ -1230,7 +1099,14 @@
      ]
     },
     {
-     "text": "Mary of Clopas and Mary Magdalene were standing there too.",
+     "text": "To cast lots is to throw marked stones to choose.",
+     "indices": [
+      14,
+      15
+     ]
+    },
+    {
+     "text": "They said, \"Let us cast lots to see who will get it.\"",
      "indices": [
       11,
       12,
@@ -1246,8 +1122,86 @@
      ]
     },
     {
-     "text": "The Greek says only “Mary of Clopas,” so some read her as the wife of Clopas and some as his daughter.",
+     "text": "This fulfilled the Scripture.",
      "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "The Scripture says, \"They divided My garments among them.\"",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "The Scripture says, \"They cast lots for My clothing.\"",
+     "indices": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+     ]
+    },
+    {
+     "text": "So that is what the soldiers did.",
+     "indices": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "25"
+   ],
+   "scripture": "Near the cross of Jesus stood His mother and her sister, as well as Mary the wife of Clopas and Mary Magdalene.",
+   "lines": [
+    {
+     "text": "The mother of Jesus stood near His cross.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Her sister stood there.",
+     "indices": [
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Mary the wife of Clopas stood there.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
       15,
       16,
       17,
@@ -1255,18 +1209,11 @@
      ]
     },
     {
-     "text": "Some read the sister of the mother of Jesus and Mary of Clopas as the same woman.",
+     "text": "Mary Magdalene stood there.",
      "indices": [
-      9,
-      10,
-      14
-     ]
-    },
-    {
-     "text": "These women stayed near Jesus while Jesus suffered.",
-     "indices": [
-      0,
-      5
+      19,
+      20,
+      21
      ]
     }
    ]
@@ -1278,25 +1225,30 @@
    "scripture": "When Jesus saw His mother and the disciple whom He loved standing nearby, He said to His mother, “Woman, here is your son.”",
    "lines": [
     {
-     "text": "Jesus saw the mother of Jesus, and the disciple whom Jesus loved standing nearby.",
+     "text": "Jesus saw His mother standing nearby.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
       11,
       12
      ]
     },
     {
-     "text": "Jesus said to the mother of Jesus, “Woman, look, your son.”",
+     "text": "Jesus saw the disciple whom He loved standing nearby.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Jesus said to His mother, \"Woman, here is your son.\"",
      "indices": [
       13,
       14,
@@ -1309,19 +1261,6 @@
       21,
       22
      ]
-    },
-    {
-     "text": "“Woman” was a respectful way to speak to a woman, not a cold one.",
-     "indices": [
-      18
-     ]
-    },
-    {
-     "text": "While dying, Jesus cared for the mother of Jesus.",
-     "indices": [
-      13,
-      17
-     ]
     }
    ]
   },
@@ -1332,7 +1271,7 @@
    "scripture": "Then He said to the disciple, “Here is your mother.” So from that hour, this disciple took her into his home.",
    "lines": [
     {
-     "text": "Then Jesus said to the disciple, “Look, your mother.”",
+     "text": "Jesus said to the disciple, \"Here is your mother.\"",
      "indices": [
       0,
       1,
@@ -1347,7 +1286,7 @@
      ]
     },
     {
-     "text": "From that hour the disciple took the mother of Jesus into his own home.",
+     "text": "From that hour, this disciple took her into his home.",
      "indices": [
       10,
       11,
@@ -1361,14 +1300,6 @@
       19,
       20
      ]
-    },
-    {
-     "text": "At the cross, Jesus made a new family among those who followed Jesus.",
-     "indices": [
-      8,
-      9,
-      16
-     ]
     }
    ]
   },
@@ -1379,7 +1310,7 @@
    "scripture": "After this, knowing that everything had now been accomplished, and to fulfill the Scripture, Jesus said, “I am thirsty.”",
    "lines": [
     {
-     "text": "After this, Jesus knew that all things were now finished.",
+     "text": "Jesus knew that everything had now been accomplished, done.",
      "indices": [
       0,
       1,
@@ -1389,12 +1320,11 @@
       5,
       6,
       7,
-      8,
-      14
+      8
      ]
     },
     {
-     "text": "So that the Scripture would be completed, Jesus said, “I am thirsty.”",
+     "text": "To fulfill the Scripture, Jesus said, \"I am thirsty.\"",
      "indices": [
       9,
       10,
@@ -1405,12 +1335,6 @@
       15,
       16,
       17,
-      18
-     ]
-    },
-    {
-     "text": "The One who gave living water became thirsty.",
-     "indices": [
       18
      ]
     }
@@ -1423,7 +1347,7 @@
    "scripture": "A jar of sour wine was sitting there. So they soaked a sponge in the wine, put it on a stalk of hyssop, and lifted it to His mouth.",
    "lines": [
     {
-     "text": "A jar full of sour wine was standing there.",
+     "text": "A jar of sour wine was sitting there.",
      "indices": [
       0,
       1,
@@ -1436,7 +1360,7 @@
      ]
     },
     {
-     "text": "So the people there put a sponge full of the sour wine on a hyssop branch and held it up to the mouth of Jesus.",
+     "text": "They soaked a sponge in the wine.",
      "indices": [
       8,
       9,
@@ -1445,26 +1369,36 @@
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "Hyssop is a plant with long stems.",
+     "indices": [
+      22
+     ]
+    },
+    {
+     "text": "They put the sponge on a stalk of hyssop.",
+     "indices": [
       16,
       17,
       18,
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "They lifted it to the mouth of Jesus.",
+     "indices": [
       23,
       24,
       25,
       26,
       27,
       28
-     ]
-    },
-    {
-     "text": "Hyssop — a plant used at the first Passover to put lamb's blood on the doorposts.",
-     "indices": [
-      22
      ]
     }
    ]
@@ -1476,7 +1410,7 @@
    "scripture": "When Jesus had received the sour wine, He said, “It is finished.” And bowing His head, He yielded up His spirit.",
    "lines": [
     {
-     "text": "When Jesus had taken the sour wine, Jesus said, “It is finished.”",
+     "text": "Jesus received the sour wine.",
      "indices": [
       0,
       1,
@@ -1484,7 +1418,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Jesus said, \"It is finished.\"",
+     "indices": [
       7,
       8,
       9,
@@ -1493,38 +1432,22 @@
      ]
     },
     {
-     "text": "The Greek tense means the work was completed and stays completed.",
-     "indices": [
-      9,
-      10,
-      11
-     ]
-    },
-    {
-     "text": "The work the Father gave the Son to do was done.",
-     "indices": [
-      11
-     ]
-    },
-    {
-     "text": "Jesus bowed His head and handed over His spirit.",
+     "text": "Jesus bowed His head.",
      "indices": [
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "Jesus yielded up, gave up, His spirit.",
+     "indices": [
       16,
       17,
       18,
       19,
       20
-     ]
-    },
-    {
-     "text": "No one took the life of Jesus; Jesus gave it up.",
-     "indices": [
-      17,
-      18
      ]
     }
    ]
@@ -1536,14 +1459,25 @@
    "scripture": "It was the day of Preparation, and the next day was a High Sabbath. In order that the bodies would not remain on the cross during the Sabbath, the Jews asked Pilate to have the legs broken and the bodies removed.",
    "lines": [
     {
-     "text": "It was the day of Preparation, and that Sabbath was a great day.",
+     "text": "It was the day of Preparation.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "The Sabbath is the Jewish day of rest.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "The next day was a High Sabbath, a special Sabbath.",
+     "indices": [
       6,
       7,
       8,
@@ -1555,14 +1489,7 @@
      ]
     },
     {
-     "text": "The Sabbath fell during the feast that year, which made it a great day.",
-     "indices": [
-      12,
-      13
-     ]
-    },
-    {
-     "text": "So the Jewish leaders did not want the bodies to stay on the crosses on the Sabbath.",
+     "text": "The Jews did not want the bodies to remain on the cross during the Sabbath.",
      "indices": [
       14,
       15,
@@ -1577,13 +1504,11 @@
       24,
       25,
       26,
-      27,
-      28,
-      29
+      27
      ]
     },
     {
-     "text": "The Jewish leaders asked Pilate to have the legs of the men broken and the bodies taken away.",
+     "text": "The Jews asked Pilate to have the legs broken.",
      "indices": [
       28,
       29,
@@ -1593,18 +1518,16 @@
       33,
       34,
       35,
-      36,
+      36
+     ]
+    },
+    {
+     "text": "They asked Pilate to have the bodies removed.",
+     "indices": [
       37,
       38,
       39,
       40
-     ]
-    },
-    {
-     "text": "Breaking the legs made the crucified die faster.",
-     "indices": [
-      35,
-      36
      ]
     }
    ]
@@ -1616,12 +1539,17 @@
    "scripture": "So the soldiers came and broke the legs of the first man who had been crucified with Jesus, and those of the other.",
    "lines": [
     {
-     "text": "So the soldiers came and broke the legs of the first man, and of the other man crucified with Jesus.",
+     "text": "The soldiers came.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "They broke the legs of the first man crucified with Jesus.",
+     "indices": [
       4,
       5,
       6,
@@ -1635,7 +1563,12 @@
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "They broke the legs of the other man.",
+     "indices": [
       18,
       19,
       20,
@@ -1652,14 +1585,19 @@
    "scripture": "But when they came to Jesus and saw that He was already dead, they did not break His legs.",
    "lines": [
     {
-     "text": "But when the soldiers came to Jesus, the soldiers saw that Jesus was already dead.",
+     "text": "They came to Jesus.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "They saw that He was already dead.",
+     "indices": [
       6,
       7,
       8,
@@ -1670,7 +1608,7 @@
      ]
     },
     {
-     "text": "So the soldiers did not break the legs of Jesus.",
+     "text": "They did not break His legs.",
      "indices": [
       13,
       14,
@@ -1678,12 +1616,6 @@
       16,
       17,
       18
-     ]
-    },
-    {
-     "text": "Jesus truly died.",
-     "indices": [
-      12
      ]
     }
    ]
@@ -1695,7 +1627,7 @@
    "scripture": "Instead, one of the soldiers pierced His side with a spear, and immediately blood and water flowed out.",
    "lines": [
     {
-     "text": "But one of the soldiers pierced the side of Jesus with a spear.",
+     "text": "One of the soldiers pierced the side of Jesus with a spear.",
      "indices": [
       0,
       1,
@@ -1711,7 +1643,7 @@
      ]
     },
     {
-     "text": "At once blood and water came out.",
+     "text": "Immediately blood and water flowed out.",
      "indices": [
       11,
       12,
@@ -1720,21 +1652,6 @@
       15,
       16,
       17
-     ]
-    },
-    {
-     "text": "The blood and water showed that Jesus had truly died in a real human body.",
-     "indices": [
-      13,
-      15
-     ]
-    },
-    {
-     "text": "Some also read the blood and water as pictures of the cleansing and the life that flow from the death of Jesus.",
-     "indices": [
-      13,
-      15,
-      16
      ]
     }
    ]
@@ -1746,7 +1663,7 @@
    "scripture": "The one who saw it has testified to this, and his testimony is true. He knows that he is telling the truth, so that you also may believe.",
    "lines": [
     {
-     "text": "The one who saw this has testified, and the testimony of that witness is true.",
+     "text": "The one who saw it has testified, told what he saw.",
      "indices": [
       0,
       1,
@@ -1756,7 +1673,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "His testimony is true.",
+     "indices": [
       9,
       10,
       11,
@@ -1765,7 +1687,7 @@
      ]
     },
     {
-     "text": "That witness knows that the witness is telling the truth.",
+     "text": "He knows that he is telling the truth.",
      "indices": [
       14,
       15,
@@ -1778,7 +1700,7 @@
      ]
     },
     {
-     "text": "The witness testified so that you also may believe.",
+     "text": "He tells it so that you also may believe.",
      "indices": [
       22,
       23,
@@ -1786,19 +1708,6 @@
       25,
       26,
       27
-     ]
-    },
-    {
-     "text": "Some old copies read “may come to believe”, and some read “may keep believing”.",
-     "indices": [
-      27
-     ]
-    },
-    {
-     "text": "The witness saw the death of Jesus with the witness's own eyes.",
-     "indices": [
-      3,
-      6
      ]
     }
    ]
@@ -1810,7 +1719,7 @@
    "scripture": "Now these things happened so that the Scripture would be fulfilled: “Not one of His bones will be broken.”",
    "lines": [
     {
-     "text": "These things happened so that the Scripture would be fulfilled: “Not a bone of His will be broken.”",
+     "text": "These things happened so the Scripture would be fulfilled.",
      "indices": [
       0,
       1,
@@ -1822,7 +1731,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "The Scripture says, \"Not one of His bones will be broken.\"",
+     "indices": [
       11,
       12,
       13,
@@ -1831,20 +1745,6 @@
       16,
       17,
       18
-     ]
-    },
-    {
-     "text": "The law said not to break a bone of the Passover lamb.",
-     "indices": [
-      15,
-      18
-     ]
-    },
-    {
-     "text": "Jesus is the Lamb of God, the true Passover lamb.",
-     "indices": [
-      14,
-      15
      ]
     }
    ]
@@ -1856,7 +1756,7 @@
    "scripture": "And, as another Scripture says: “They will look on the One they have pierced.”",
    "lines": [
     {
-     "text": "And again another Scripture says, “They will look on the One whom they pierced.”",
+     "text": "Another Scripture says, \"They will look on the One they have pierced.\"",
      "indices": [
       0,
       1,
@@ -1871,20 +1771,6 @@
       10,
       11,
       12,
-      13
-     ]
-    },
-    {
-     "text": "In the prophet Zechariah, the LORD Himself says, “They will look on Me, whom they pierced.”",
-     "indices": [
-      10,
-      13
-     ]
-    },
-    {
-     "text": "Those who look in faith on the pierced One find mercy.",
-     "indices": [
-      7,
       13
      ]
     }
@@ -1897,12 +1783,35 @@
    "scripture": "Afterward, Joseph of Arimathea, who was a disciple of Jesus (but secretly for fear of the Jews), asked Pilate to let him remove the body of Jesus. Pilate gave him permission, so he came and removed His body.",
    "lines": [
     {
-     "text": "After these things, Joseph from Arimathea asked Pilate if Joseph could take away the body of Jesus.",
+     "text": "Joseph of Arimathea was a disciple of Jesus.",
      "indices": [
-      0,
       1,
       2,
       3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Joseph followed Jesus secretly because he feared the Jews.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Afterward, Joseph asked Pilate to let him remove the body of Jesus.",
+     "indices": [
+      0,
       17,
       18,
       19,
@@ -1916,31 +1825,7 @@
      ]
     },
     {
-     "text": "Joseph was a disciple of Jesus, but in secret, for fear of the Jewish leaders.",
-     "indices": [
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16
-     ]
-    },
-    {
-     "text": "Arimathea — a town in Judea.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "Pilate allowed it.",
+     "text": "Pilate gave him permission.",
      "indices": [
       27,
       28,
@@ -1949,7 +1834,7 @@
      ]
     },
     {
-     "text": "So Joseph came and took away the body of Jesus.",
+     "text": "Joseph came and removed the body of Jesus.",
      "indices": [
       31,
       32,
@@ -1958,13 +1843,6 @@
       35,
       36,
       37
-     ]
-    },
-    {
-     "text": "At the cross, the secret disciple Joseph came into the open.",
-     "indices": [
-      11,
-      33
      ]
     }
    ]
@@ -1976,7 +1854,7 @@
    "scripture": "Nicodemus, who had previously come to Jesus at night, also brought a mixture of myrrh and aloes, about seventy-five pounds.",
    "lines": [
     {
-     "text": "Nicodemus came too, the one who had first come to Jesus at night.",
+     "text": "Nicodemus had once come to Jesus at night.",
      "indices": [
       0,
       1,
@@ -1986,36 +1864,34 @@
       5,
       6,
       7,
-      8,
-      9
+      8
      ]
     },
     {
-     "text": "Nicodemus brought a mixture of myrrh and aloes, about a hundred Roman pounds, around thirty-three kilograms.",
+     "text": "Myrrh and aloes are sweet-smelling spices.",
      "indices": [
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Nicodemus also brought a mixture of myrrh and aloes.",
+     "indices": [
+      9,
       10,
       11,
       12,
       13,
       14,
       15,
-      16,
-      17,
-      18,
-      19,
-      20
-     ]
-    },
-    {
-     "text": "Myrrh and aloes — sweet-smelling spices used to prepare a body for burial.",
-     "indices": [
-      14,
       16
      ]
     },
     {
-     "text": "So much spice was fit for the burial of a king.",
+     "text": "It weighed about seventy-five pounds.",
      "indices": [
+      17,
       18,
       19,
       20
@@ -2030,7 +1906,7 @@
    "scripture": "So they took the body of Jesus and wrapped it in linen cloths with the spices, according to the Jewish burial custom.",
    "lines": [
     {
-     "text": "So Joseph and Nicodemus took the body of Jesus and bound it in strips of linen with the spices.",
+     "text": "They took the body of Jesus.",
      "indices": [
       0,
       1,
@@ -2038,7 +1914,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "They wrapped it in linen cloths with the spices.",
+     "indices": [
       7,
       8,
       9,
@@ -2051,7 +1932,7 @@
      ]
     },
     {
-     "text": "This was the burial custom of the Jewish people.",
+     "text": "This was the Jewish burial custom, the way to bury.",
      "indices": [
       16,
       17,
@@ -2070,7 +1951,7 @@
    "scripture": "Now there was a garden in the place where Jesus was crucified, and in the garden a new tomb in which no one had yet been laid.",
    "lines": [
     {
-     "text": "In the place where Jesus was crucified there was a garden.",
+     "text": "There was a garden in the place where Jesus was crucified.",
      "indices": [
       0,
       1,
@@ -2087,7 +1968,13 @@
      ]
     },
     {
-     "text": "In the garden was a new tomb, where no one had ever yet been laid.",
+     "text": "A tomb is a place to bury the dead.",
+     "indices": [
+      18
+     ]
+    },
+    {
+     "text": "In the garden was a new tomb.",
      "indices": [
       12,
       13,
@@ -2095,7 +1982,12 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "No one had yet been laid in it.",
+     "indices": [
       19,
       20,
       21,
@@ -2104,13 +1996,6 @@
       24,
       25,
       26
-     ]
-    },
-    {
-     "text": "Jesus was arrested in a garden and buried in a garden.",
-     "indices": [
-      4,
-      15
      ]
     }
    ]
@@ -2122,7 +2007,7 @@
    "scripture": "And because it was the Jewish day of Preparation and the tomb was nearby, they placed Jesus there.",
    "lines": [
     {
-     "text": "It was the day of Preparation of the Jewish people, and the tomb was near.",
+     "text": "It was the Jewish day of Preparation.",
      "indices": [
       0,
       1,
@@ -2132,7 +2017,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "The tomb was nearby.",
+     "indices": [
       9,
       10,
       11,
@@ -2141,19 +2031,12 @@
      ]
     },
     {
-     "text": "So Joseph and Nicodemus laid Jesus there.",
+     "text": "So they placed Jesus there.",
      "indices": [
       14,
       15,
       16,
       17
-     ]
-    },
-    {
-     "text": "The body of Jesus lay in the tomb, but the story was not over.",
-     "indices": [
-      15,
-      16
      ]
     }
    ]

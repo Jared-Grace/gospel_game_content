@@ -12,7 +12,15 @@
    "scripture": "Paul, an apostle—sent not from men nor by man, but by Jesus Christ and God the Father, who raised Him from the dead— and all the brothers with me, To the churches of Galatia: Grace and peace to you from God our Father and the Lord Jesus Christ, who gave Himself for our sins to rescue us from the present evil age, according to the will of our God and Father, to whom be glory forever and ever. Amen.",
    "lines": [
     {
-     "text": "Paul writes as an apostle.",
+     "text": "An apostle is someone sent with a message.",
+     "indices": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Paul is an apostle.",
      "indices": [
       0,
       1,
@@ -20,44 +28,37 @@
      ]
     },
     {
-     "text": "Apostle = apostolos — one sent with authority to speak for the sender.",
+     "text": "Men did not send Paul.",
      "indices": [
-      2,
-      3
+      3,
+      4,
+      5,
+      6
      ]
     },
     {
-     "text": "Paul was not sent from people, nor through any human being.",
+     "text": "Paul was not sent by any man.",
      "indices": [
-      4,
-      5,
-      6,
       7,
       8,
       9
      ]
     },
     {
-     "text": "Paul was sent through Jesus Christ and God the Father.",
+     "text": "Jesus Christ sent Paul.",
      "indices": [
       10,
       11,
       12,
-      13,
-      14,
-      15,
-      16,
-      17
+      13
      ]
     },
     {
-     "text": "Paul sets Jesus Christ beside God the Father, apart from all humans: Jesus is God.",
+     "text": "God the Father sent Paul.",
      "indices": [
-      4,
-      6,
-      12,
-      13,
+      14,
       15,
+      16,
       17
      ]
     },
@@ -73,7 +74,7 @@
      ]
     },
     {
-     "text": "All the brothers and sisters with Paul join in the letter.",
+     "text": "All the brothers with Paul send this letter too.",
      "indices": [
       24,
       25,
@@ -94,23 +95,32 @@
      ]
     },
     {
-     "text": "Readers differ on where these churches were: in the north of the region, or in the southern cities Paul visited in Acts 13–14.",
+     "text": "Paul wishes them grace, God's kindness they do not earn.",
      "indices": [
-      34
+      35,
+      38,
+      39
      ]
     },
     {
-     "text": "Grace to you and peace from God our Father and the Lord Jesus Christ.",
+     "text": "Paul wishes them peace.",
      "indices": [
-      35,
       36,
-      37,
-      38,
-      39,
+      37
+     ]
+    },
+    {
+     "text": "Grace and peace come from God our Father.",
+     "indices": [
       40,
       41,
       42,
-      43,
+      43
+     ]
+    },
+    {
+     "text": "Grace and peace come from the Lord Jesus Christ.",
+     "indices": [
       44,
       45,
       46,
@@ -119,7 +129,7 @@
      ]
     },
     {
-     "text": "Jesus Christ gave Himself for our sins.",
+     "text": "Jesus gave Himself for our sins.",
      "indices": [
       49,
       50,
@@ -130,12 +140,8 @@
      ]
     },
     {
-     "text": "Jesus did this to rescue us out of the present evil age.",
+     "text": "This present age is evil.",
      "indices": [
-      55,
-      56,
-      57,
-      58,
       59,
       60,
       61,
@@ -143,13 +149,16 @@
      ]
     },
     {
-     "text": "Rescue = exaireō — to pull out, to snatch someone from danger.",
+     "text": "Jesus gave Himself to rescue us from this evil age.",
      "indices": [
-      56
+      55,
+      56,
+      57,
+      58
      ]
     },
     {
-     "text": "Jesus did this by the will of our God and Father.",
+     "text": "This was the will of our God and Father.",
      "indices": [
       63,
       64,
@@ -163,7 +172,7 @@
      ]
     },
     {
-     "text": "To God be the glory forever and ever. Amen.",
+     "text": "Glory be to God forever and ever.",
      "indices": [
       72,
       73,
@@ -171,15 +180,13 @@
       75,
       76,
       77,
-      78,
-      79
+      78
      ]
     },
     {
-     "text": "Here Paul skips the thanksgiving that opens most of his letters; many read this as alarm.",
+     "text": "Amen means so be it.",
      "indices": [
-      30,
-      32
+      79
      ]
     }
    ]
@@ -192,26 +199,13 @@
    "scripture": "I am amazed how quickly you are deserting the One who called you by the grace of Christ and are turning to a different gospel— which is not even a gospel. Evidently some people are troubling you and trying to distort the gospel of Christ.",
    "lines": [
     {
-     "text": "Paul is astonished that the Galatians are so quickly deserting God.",
+     "text": "Gospel means good news.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7
+      24
      ]
     },
     {
-     "text": "Deserting = metatithemi — to change sides, like a soldier who goes over to the enemy.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "God called them in the grace of Christ.",
+     "text": "God called the Galatians by the grace of Christ.",
      "indices": [
       8,
       9,
@@ -223,6 +217,24 @@
       15,
       16,
       17
+     ]
+    },
+    {
+     "text": "Paul is amazed.",
+     "indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "text": "The Galatians are quickly deserting, leaving, the One who called them.",
+     "indices": [
+      3,
+      4,
+      5,
+      6,
+      7
      ]
     },
     {
@@ -238,13 +250,7 @@
      ]
     },
     {
-     "text": "Gospel = euangelion — good news: what God has done to save us in Christ.",
-     "indices": [
-      24
-     ]
-    },
-    {
-     "text": "That different gospel is not another gospel at all.",
+     "text": "That different gospel is not a gospel at all.",
      "indices": [
       25,
       26,
@@ -266,7 +272,7 @@
      ]
     },
     {
-     "text": "Those people want to twist the gospel of Christ into its opposite.",
+     "text": "Those people are trying to distort, twist, the gospel of Christ.",
      "indices": [
       37,
       38,
@@ -276,14 +282,6 @@
       42,
       43,
       44
-     ]
-    },
-    {
-     "text": "From chapters 2 and 5, the troublers taught that Gentiles must be circumcised and keep the law of Moses to belong to God's people.",
-     "indices": [
-      32,
-      33,
-      40
      ]
     }
    ]
@@ -295,23 +293,8 @@
    "scripture": "But even if we or an angel from heaven should preach a gospel contrary to the one we preached to you, let him be under a curse!",
    "lines": [
     {
-     "text": "Suppose Paul and those with him, or an angel from heaven, preached a gospel other than the one they preached to the Galatians.",
+     "text": "Paul preached a gospel to the Galatians.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
       15,
       16,
       17,
@@ -321,7 +304,22 @@
      ]
     },
     {
-     "text": "Then let that preacher be accursed.",
+     "text": "Suppose Paul preached a gospel against that one.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Then let him be under a curse.",
      "indices": [
       21,
       22,
@@ -332,25 +330,29 @@
      ]
     },
     {
-     "text": "Accursed = anathema — handed over to God's judgment.",
+     "text": "Suppose an angel from heaven preached a gospel against that one.",
      "indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Then let the angel be under a curse.",
+     "indices": [
+      21,
+      22,
+      23,
       24,
       25,
       26
-     ]
-    },
-    {
-     "text": "The gospel is not true because of who preaches it; even Paul must be tested by it.",
-     "indices": [
-      3,
-      12
-     ]
-    },
-    {
-     "text": "Brothers and sisters, a message that comes with wonders or visions is still tested by the gospel of Christ.",
-     "indices": [
-      6,
-      8
      ]
     }
    ]
@@ -362,13 +364,18 @@
    "scripture": "As we have said before, so now I say again: If anyone is preaching to you a gospel contrary to the one you received, let him be under a curse!",
    "lines": [
     {
-     "text": "Paul has said this before, and now Paul says it again.",
+     "text": "Paul said this before.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Now Paul says it again.",
+     "indices": [
       5,
       6,
       7,
@@ -377,7 +384,16 @@
      ]
     },
     {
-     "text": "Suppose anyone preaches to the Galatians a gospel other than the one they received.",
+     "text": "The Galatians received a gospel.",
+     "indices": [
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "Suppose anyone preaches to them a gospel against the one they received.",
      "indices": [
       10,
       11,
@@ -388,37 +404,17 @@
       16,
       17,
       18,
-      19,
-      20,
-      21,
-      22,
-      23
+      19
      ]
     },
     {
-     "text": "Then let that preacher be accursed.",
+     "text": "Then let him be under a curse.",
      "indices": [
       24,
       25,
       26,
       27,
       28,
-      29
-     ]
-    },
-    {
-     "text": "Saying it twice shows how serious this is: a false gospel cannot save.",
-     "indices": [
-      8,
-      9,
-      28,
-      29
-     ]
-    },
-    {
-     "text": "A warning like this is love: it aims to keep them in the grace of Christ.",
-     "indices": [
-      24,
       29
      ]
     }
@@ -431,7 +427,7 @@
    "scripture": "Am I now seeking the approval of men, or of God? Or am I striving to please men? If I were still trying to please men, I would not be a servant of Christ.",
    "lines": [
     {
-     "text": "Paul asks: is he now trying to win over people, or God?",
+     "text": "Paul asks, is he now seeking the approval of men?",
      "indices": [
       0,
       1,
@@ -440,14 +436,19 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Paul asks, is he seeking the approval of God?",
+     "indices": [
       8,
       9,
       10
      ]
     },
     {
-     "text": "Paul asks: is he trying to please people?",
+     "text": "Paul asks, is he striving, trying hard, to please men?",
      "indices": [
       11,
       12,
@@ -459,7 +460,17 @@
      ]
     },
     {
-     "text": "If Paul were still pleasing people, he would not be a slave of Christ.",
+     "text": "Paul is a servant of Christ.",
+     "indices": [
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "If Paul were still trying to please men, he would not be a servant of Christ.",
      "indices": [
       18,
       19,
@@ -471,26 +482,7 @@
       25,
       26,
       27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33
-     ]
-    },
-    {
-     "text": "A curse like the one in 1:8–9 is not how anyone wins applause.",
-     "indices": [
-      14,
-      15,
-      16
-     ]
-    },
-    {
-     "text": "Readers differ on “still”: it may look back to Paul's life before Christ, or answer a charge that he softens his message for people.",
-     "indices": [
-      21
+      28
      ]
     }
    ]
@@ -502,7 +494,7 @@
    "scripture": "For I certify to you, brothers, that the gospel I preached was not devised by man.",
    "lines": [
     {
-     "text": "Paul makes this known to them, brothers and sisters.",
+     "text": "Paul tells his brothers something sure.",
      "indices": [
       0,
       1,
@@ -513,23 +505,20 @@
      ]
     },
     {
-     "text": "The gospel Paul preached is not a human message.",
+     "text": "Paul preached the gospel.",
      "indices": [
       6,
       7,
       8,
       9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15
+      10
      ]
     },
     {
-     "text": "Not human = kata anthrōpon — not shaped by human thinking or human standards.",
+     "text": "Man did not devise, make up, the gospel Paul preached.",
      "indices": [
+      11,
+      12,
       13,
       14,
       15
@@ -544,7 +533,7 @@
    "scripture": "I did not receive it from any man, nor was I taught it; rather, I received it by revelation from Jesus Christ.",
    "lines": [
     {
-     "text": "Paul did not receive the gospel from any human being.",
+     "text": "Paul did not receive the gospel from any man.",
      "indices": [
       0,
       1,
@@ -567,28 +556,13 @@
      ]
     },
     {
-     "text": "Paul received the gospel through a revelation of Jesus Christ.",
+     "text": "Paul received the gospel by revelation, by being shown it, from Jesus Christ.",
      "indices": [
       13,
       14,
       15,
       16,
       17,
-      18,
-      19,
-      20,
-      21
-     ]
-    },
-    {
-     "text": "Revelation = apokalypsis — an unveiling, God showing what was hidden.",
-     "indices": [
-      18
-     ]
-    },
-    {
-     "text": "Readers differ: Jesus Christ revealed the gospel to Paul, or God revealed Jesus Christ to Paul (as in 1:16).",
-     "indices": [
       18,
       19,
       20,
@@ -604,13 +578,14 @@
    "scripture": "For you have heard of my former way of life in Judaism, how severely I persecuted the church of God and tried to destroy it.",
    "lines": [
     {
-     "text": "The Galatians have heard how Paul once lived in Judaism.",
+     "text": "Judaism is the religion of the Jews.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
+      11
+     ]
+    },
+    {
+     "text": "Paul once lived in Judaism.",
+     "indices": [
       5,
       6,
       7,
@@ -621,16 +596,31 @@
      ]
     },
     {
-     "text": "Paul persecuted the church of God beyond measure.",
+     "text": "The Galatians have heard how Paul lived.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Paul persecuted, hurt and hunted, the church of God.",
      "indices": [
       12,
-      13,
       14,
       15,
       16,
       17,
       18,
       19
+     ]
+    },
+    {
+     "text": "Paul persecuted the church severely.",
+     "indices": [
+      13
      ]
     },
     {
@@ -642,26 +632,6 @@
       23,
       24
      ]
-    },
-    {
-     "text": "Destroy = portheō — to lay waste, as an army ravages a city.",
-     "indices": [
-      23
-     ]
-    },
-    {
-     "text": "Acts 8:3 tells it too: Saul dragged men and women off to prison.",
-     "indices": [
-      15,
-      23
-     ]
-    },
-    {
-     "text": "Paul's point: a man so set against the church did not learn the gospel from the church.",
-     "indices": [
-      10,
-      11
-     ]
     }
    ]
   },
@@ -672,7 +642,13 @@
    "scripture": "I was advancing in Judaism beyond many of my contemporaries and was extremely zealous for the traditions of my fathers.",
    "lines": [
     {
-     "text": "Paul was advancing in Judaism beyond many his own age among his people.",
+     "text": "Paul's contemporaries were the people his own age.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "Paul was advancing in Judaism beyond many of his contemporaries.",
      "indices": [
       0,
       1,
@@ -682,18 +658,12 @@
       5,
       6,
       7,
-      8,
-      9
+      8
      ]
     },
     {
-     "text": "Paul was far more zealous for the traditions of his fathers.",
+     "text": "Paul's fathers had traditions, ways handed down.",
      "indices": [
-      10,
-      11,
-      12,
-      13,
-      14,
       15,
       16,
       17,
@@ -702,17 +672,13 @@
      ]
     },
     {
-     "text": "Zealous = zēlōtēs — burning with devotion, ready to fight for it.",
+     "text": "Paul was very zealous, eager, for the traditions of his fathers.",
      "indices": [
-      13
-     ]
-    },
-    {
-     "text": "Paul knew this way of life from the inside; Paul did not leave it out of ignorance.",
-     "indices": [
-      2,
-      4,
-      16
+      10,
+      11,
+      12,
+      13,
+      14
      ]
     }
    ]
@@ -728,8 +694,6 @@
     {
      "text": "God set Paul apart from his mother's womb.",
      "indices": [
-      0,
-      1,
       2,
       3,
       4,
@@ -742,15 +706,7 @@
      ]
     },
     {
-     "text": "Jeremiah heard the same from God: “Before you were born I set you apart” (Jeremiah 1:5).",
-     "indices": [
-      4,
-      6,
-      10
-     ]
-    },
-    {
-     "text": "God called Paul through His grace.",
+     "text": "God called Paul by His grace.",
      "indices": [
       11,
       12,
@@ -763,6 +719,8 @@
     {
      "text": "God was pleased to reveal His Son in Paul.",
      "indices": [
+      0,
+      1,
       17,
       18,
       19,
@@ -774,7 +732,13 @@
      ]
     },
     {
-     "text": "God did this so that Paul would preach the Son among the Gentiles.",
+     "text": "Gentiles are people who are not Jews.",
+     "indices": [
+      33
+     ]
+    },
+    {
+     "text": "God did this so that Paul might preach His Son among the Gentiles.",
      "indices": [
       25,
       26,
@@ -783,18 +747,19 @@
       29,
       30,
       31,
-      32,
-      33
+      32
      ]
     },
     {
-     "text": "Gentiles = ethnē — the nations: everyone who is not Jewish.",
+     "text": "Flesh and blood means human beings.",
      "indices": [
-      33
+      41,
+      42,
+      43
      ]
     },
     {
-     "text": "Then Paul did not at once consult with any human being.",
+     "text": "Then Paul did not rush to consult with flesh and blood.",
      "indices": [
       34,
       35,
@@ -802,14 +767,21 @@
       37,
       38,
       39,
-      40,
-      41,
-      42,
-      43
+      40
      ]
     },
     {
-     "text": "Paul did not go up to Jerusalem to those who were apostles before him.",
+     "text": "Some men were apostles before Paul.",
+     "indices": [
+      53,
+      54,
+      55,
+      56,
+      57
+     ]
+    },
+    {
+     "text": "Paul did not go up to Jerusalem to those apostles.",
      "indices": [
       44,
       45,
@@ -819,33 +791,27 @@
       49,
       50,
       51,
-      52,
-      53,
-      54,
-      55,
-      56,
-      57
+      52
      ]
     },
     {
-     "text": "Paul went away into Arabia, and then returned to Damascus.",
+     "text": "Paul went into Arabia.",
      "indices": [
       58,
       59,
       60,
       61,
-      62,
+      62
+     ]
+    },
+    {
+     "text": "Later Paul returned to Damascus.",
+     "indices": [
       63,
       64,
       65,
       66,
       67
-     ]
-    },
-    {
-     "text": "Many read Arabia here as the Nabatean kingdom near Damascus; Paul does not say what he did there.",
-     "indices": [
-      62
      ]
     }
    ]
@@ -857,12 +823,17 @@
    "scripture": "Only after three years did I go up to Jerusalem to confer with Cephas, and I stayed with him fifteen days.",
    "lines": [
     {
-     "text": "Only after three years did Paul go up to Jerusalem.",
+     "text": "Three years passed.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Then Paul went up to Jerusalem.",
+     "indices": [
       4,
       5,
       6,
@@ -872,36 +843,27 @@
      ]
     },
     {
-     "text": "Paul went to get to know Cephas.",
+     "text": "Cephas is another name for Peter.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "Paul went to confer, to talk, with Cephas.",
      "indices": [
       10,
       11,
-      12,
-      13
+      12
      ]
     },
     {
-     "text": "Get to know = historeō — to visit and learn from someone; Cephas is Peter's Aramaic name.",
-     "indices": [
-      11,
-      13
-     ]
-    },
-    {
-     "text": "Paul stayed with Peter fifteen days.",
+     "text": "Paul stayed with Cephas fifteen days.",
      "indices": [
       14,
       15,
       16,
       17,
       18,
-      19,
-      20
-     ]
-    },
-    {
-     "text": "Fifteen days is a visit, not years of training; Paul's gospel did not come from Peter.",
-     "indices": [
       19,
       20
      ]
@@ -928,33 +890,18 @@
      ]
     },
     {
-     "text": "Paul saw only James, the brother of the Lord.",
+     "text": "Paul saw James.",
      "indices": [
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "James is the Lord's brother.",
+     "indices": [
       10,
       11,
       12
-     ]
-    },
-    {
-     "text": "Readers differ on whether Paul counts James as an apostle here.",
-     "indices": [
-      7,
-      8,
-      9
-     ]
-    },
-    {
-     "text": "Readers differ on “brother”: a son of Mary and Joseph, a cousin, or a son of Joseph from before; Mark 6:3 names him among Jesus' brothers.",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "Jesus' brothers did not believe in Him at first (John 7:5); the risen Jesus appeared to James (1 Corinthians 15:7).",
-     "indices": [
-      9
      ]
     }
    ]
@@ -966,7 +913,18 @@
    "scripture": "I assure you before God that what I am writing to you is no lie.",
    "lines": [
     {
-     "text": "Paul tells them before God: what he writes is no lie.",
+     "text": "Paul is writing to the Galatians.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Before God, Paul assures them that what he writes is no lie.",
      "indices": [
       0,
       1,
@@ -974,22 +932,9 @@
       3,
       4,
       5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
       12,
       13,
       14
-     ]
-    },
-    {
-     "text": "Paul calls God as witness; many note how much rests on where Paul's gospel came from.",
-     "indices": [
-      3,
-      4
      ]
     }
    ]
@@ -1001,7 +946,7 @@
    "scripture": "Later I went to the regions of Syria and Cilicia.",
    "lines": [
     {
-     "text": "Then Paul went into the regions of Syria and Cilicia.",
+     "text": "Later Paul went to the regions of Syria.",
      "indices": [
       0,
       1,
@@ -1010,14 +955,13 @@
       4,
       5,
       6,
-      7,
-      8,
-      9
+      7
      ]
     },
     {
-     "text": "Cilicia held Tarsus, Paul's home city (Acts 9:30; 22:3), far from Jerusalem.",
+     "text": "Later Paul went to the regions of Cilicia.",
      "indices": [
+      8,
       9
      ]
     }
@@ -1030,15 +974,8 @@
    "scripture": "I was personally unknown, however, to the churches of Judea that are in Christ.",
    "lines": [
     {
-     "text": "The churches of Judea in Christ did not know Paul by face.",
+     "text": "Judea had churches in Christ.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
       7,
       8,
       9,
@@ -1049,11 +986,15 @@
      ]
     },
     {
-     "text": "Paul was not trained by the Judean churches; most of them had never seen him.",
+     "text": "The churches of Judea did not know Paul's face.",
      "indices": [
+      0,
+      1,
       2,
       3,
-      9
+      4,
+      5,
+      6
      ]
     }
    ]
@@ -1065,29 +1006,18 @@
    "scripture": "They only heard the account: “The man who formerly persecuted us is now preaching the faith he once tried to destroy.”",
    "lines": [
     {
-     "text": "The Judean churches only kept hearing a report about Paul.",
+     "text": "Paul once persecuted the churches.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4
-     ]
-    },
-    {
-     "text": "The report said: “The man who once persecuted us now preaches the good news of the faith he once tried to destroy.”",
-     "indices": [
-      5,
       6,
       7,
       8,
       9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
+      10
+     ]
+    },
+    {
+     "text": "Paul once tried to destroy the faith.",
+     "indices": [
       16,
       17,
       18,
@@ -1096,9 +1026,24 @@
      ]
     },
     {
-     "text": "The same word portheō, “destroy,” from 1:13 returns: the destroyer became the preacher.",
+     "text": "Now Paul preaches the faith.",
      "indices": [
-      20
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "The churches of Judea only heard the account of this.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
      ]
     }
    ]
@@ -1110,7 +1055,7 @@
    "scripture": "And they glorified God because of me.",
    "lines": [
     {
-     "text": "The Judean churches glorified God because of Paul.",
+     "text": "The churches glorified God because of Paul.",
      "indices": [
       0,
       1,
@@ -1119,20 +1064,6 @@
       4,
       5,
       6
-     ]
-    },
-    {
-     "text": "They praised God, not Paul: the change in Paul was God's work.",
-     "indices": [
-      2,
-      3
-     ]
-    },
-    {
-     "text": "Many read this as Paul's answer to the troublers in Galatia: the churches of Judea praised God for him.",
-     "indices": [
-      1,
-      2
      ]
     }
    ]

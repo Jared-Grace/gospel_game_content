@@ -8,11 +8,8 @@
    "scripture": "For the choirmaster. A Maskil of David. After Doeg the Edomite went to Saul and told him, “David has gone to the house of Ahimelech.”",
    "lines": [
     {
-     "text": "The psalm’s title says, “For the choirmaster. A Maskil of David.” — in Hebrew, “lamnatstsēaḥ maśkîl ledāwid,” for the leader, a teaching song of David. “Maśkîl” comes from the verb “to be wise, to understand.” This psalm teaches what becomes of a man who trusts in his own power.",
+     "text": "This psalm is a Maskil of David, a song that teaches.",
      "indices": [
-      0,
-      1,
-      2,
       3,
       4,
       5,
@@ -20,15 +17,39 @@
      ]
     },
     {
-     "text": "The psalm’s title says, “After Doeg the Edomite went to Saul and told him, ‘David has gone to the house of Ahimelech.’” — in Hebrew, “bebôʾ dôʾēg hāʾădōmî wayyaggēd leshāʾûl wayyōʾmer lô bāʾ dāwid ʾel-bêt ʾăḥîmelek,” when Doeg the Edomite came and told Saul and said to him, David came to Ahimelech’s house. Doeg was a servant of King Saul. Ahimelech was a priest who had helped David. Doeg informed on them to the king, and his words brought great harm to the innocent.",
+     "text": "It was given to the choirmaster, the leader of the singers.",
      "indices": [
-      7,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Doeg was an Edomite, a man from Edom.",
+     "indices": [
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Saul was the king.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "David wrote it after Doeg went to Saul.",
+     "indices": [
+      7,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Doeg told Saul, \"David has gone to the house of Ahimelech.\"",
+     "indices": [
       14,
       15,
       16,
@@ -51,7 +72,7 @@
    "scripture": "Why do you boast of evil, O mighty man? The loving devotion of God endures all day long.",
    "lines": [
     {
-     "text": "The psalm says, “Why do you boast of evil, O mighty man?” — in Hebrew, “mah-titthallēl berāʿāh haggibbôr,” why do you praise yourself in evil, you hero? “Gibbôr” is a warrior, a strong man. Here it is said with irony. His “strength” was in betraying the innocent.",
+     "text": "David asks, \"Why do you boast of evil, O mighty man?\"",
      "indices": [
       0,
       1,
@@ -65,7 +86,7 @@
      ]
     },
     {
-     "text": "The psalm says, “The loving devotion of God endures all day long.” — in Hebrew, “ḥesed ʾēl kol-hayyôm,” the steadfast love of God is all the day. The BSB adds “endures.” Against the boaster stands God’s faithful love. His boasting will end; God’s love does not.",
+     "text": "The loving devotion of God endures all day long.",
      "indices": [
       9,
       10,
@@ -87,7 +108,22 @@
    "scripture": "Your tongue devises destruction like a sharpened razor, O worker of deceit.",
    "lines": [
     {
-     "text": "The psalm says, “Your tongue devises destruction like a sharpened razor, O worker of deceit.” — in Hebrew, “hawwôt taḥshōb leshônekā ketaʿar meluṭṭāsh ʿōśēh remiyyāh,” your tongue plans ruin, like a whetted razor, you doer of deceit. The tongue “plans” — words are weapons he thinks out ahead. A razor cuts quietly and deeply. Compare “their tongues practice deceit.” (5:9).",
+     "text": "Deceit means lying and tricking.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "The mighty man is a worker of deceit.",
+     "indices": [
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "His tongue devises, plans, destruction like a sharpened razor.",
      "indices": [
       0,
       1,
@@ -96,11 +132,7 @@
       4,
       5,
       6,
-      7,
-      8,
-      9,
-      10,
-      11
+      7
      ]
     }
    ]
@@ -113,14 +145,19 @@
    "scripture": "You love evil more than good, falsehood more than speaking truth. Selah You love every word that devours, O deceitful tongue.",
    "lines": [
     {
-     "text": "The psalm says, “You love evil more than good, falsehood more than speaking truth.” — in Hebrew, “ʾāhabtā rāʿ miṭṭôb sheqer middabbēr tsedeq,” you love bad over good, a lie over speaking what is right. The problem is in what he loves. He was not tricked into evil. He prefers it.",
+     "text": "He loves evil more than good.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "He loves falsehood, lies, more than speaking truth.",
+     "indices": [
       6,
       7,
       8,
@@ -129,23 +166,28 @@
      ]
     },
     {
-     "text": "\"Selah\" — in Hebrew, \"selāh,\" a pause. A pause to let the charge stand.",
+     "text": "Selah is a pause in the song.",
      "indices": [
       11
      ]
     },
     {
-     "text": "The psalm says, “You love every word that devours, O deceitful tongue.” — in Hebrew, “ʾāhabtā kol-dibrê-bālaʿ leshôn mirmāh,” you love all words that swallow up, you tongue of deceit. “Bālaʿ” is to swallow whole. His words swallowed up innocent lives. The man and his tongue have become the same thing.",
+     "text": "His tongue is deceitful.",
+     "indices": [
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "He loves every word that devours, that destroys.",
      "indices": [
       12,
       13,
       14,
       15,
       16,
-      17,
-      18,
-      19,
-      20
+      17
      ]
     }
    ]
@@ -159,7 +201,7 @@
    "scripture": "Surely God will bring you down to everlasting ruin; He will snatch you up and tear you away from your tent; He will uproot you from the land of the living. Selah The righteous will see and fear; they will mock the evildoer, saying, “Look at the man who did not make God his refuge, but trusted in the abundance of his wealth and strengthened himself by destruction.”",
    "lines": [
     {
-     "text": "The psalm says, “Surely God will bring you down to everlasting ruin” — in Hebrew, “gam-ʾēl yittātsekā lāneṣaḥ,” God too will tear you down forever. “Gam,” also: he tore down others; God also will tear him down. “Nātats” is to pull down a building. The judgment is God’s, not David’s.",
+     "text": "God will bring him down to everlasting ruin.",
      "indices": [
       0,
       1,
@@ -173,7 +215,7 @@
      ]
     },
     {
-     "text": "The psalm says, “He will snatch you up and tear you away from your tent; He will uproot you from the land of the living.” — in Hebrew, “yaḥtekā weyissāḥăkā mēʾōhel weshērešekā mēʾerets ḥayyîm,” He will seize you and pluck you from the tent, and root you out of the land of the living. Four strong verbs: tear down, seize, pluck, uproot. He felt secure. God removes him like a weed. Compare “to see the goodness of the LORD in the land of the living.” (27:13).",
+     "text": "God will snatch him up and tear him away from his tent.",
      "indices": [
       9,
       10,
@@ -186,7 +228,12 @@
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "God will uproot him from the land of the living.",
+     "indices": [
       21,
       22,
       23,
@@ -200,13 +247,13 @@
      ]
     },
     {
-     "text": "\"Selah\" — in Hebrew, \"selāh,\" a pause. A pause, and the watchers speak.",
+     "text": "Selah is a pause in the song.",
      "indices": [
       31
      ]
     },
     {
-     "text": "The psalm says, “The righteous will see and fear” — in Hebrew, “weyirʾû tsaddîqîm weyîrāʾû,” the righteous will see and they will fear. The two verbs sound almost the same: “yirʾû” and “yîrāʾû.” Seeing God’s justice makes them stand in awe of Him. Compare “Many will see and fear and put their trust in the LORD.” (40:3).",
+     "text": "The righteous will see and fear.",
      "indices": [
       32,
       33,
@@ -217,19 +264,19 @@
      ]
     },
     {
-     "text": "The psalm says, “they will mock the evildoer, saying” — in Hebrew, “wʿālāyw yiśḥāqû,” and over him they will laugh. The BSB adds “the evildoer, saying.” This is not cruel glee. It is seeing how foolish it is to trust anything but God. Compare “The One enthroned in heaven laughs” (2:4).",
+     "text": "The righteous will mock the evildoer.",
      "indices": [
       38,
       39,
       40,
       41,
-      42,
-      43
+      42
      ]
     },
     {
-     "text": "The psalm says, “Look at the man who did not make God his refuge” — in Hebrew, “hinnēh haggeber lōʾ yāśîm ʾĕlōhîm māʿûzzô,” look, the man who would not make God his stronghold. That is the root of it. He had a refuge. It just was not God.",
+     "text": "They will say, \"Look at the man who did not make God his refuge.\"",
      "indices": [
+      43,
       44,
       45,
       46,
@@ -244,7 +291,7 @@
      ]
     },
     {
-     "text": "The psalm says, “but trusted in the abundance of his wealth and strengthened himself by destruction.” — in Hebrew, “wayyibṭaḥ berōb ʿoshrô yāʿōz behawwātô,” and trusted in the greatness of his riches, grew strong in his ruinous deeds. “Hawwāh,” destruction, is the same word as in 52:2. What he planned for others, he built his life on. Compare “They trust in their wealth and boast in their great riches.” (49:6).",
+     "text": "He trusted in the abundance of his wealth.",
      "indices": [
       55,
       56,
@@ -253,7 +300,12 @@
       59,
       60,
       61,
-      62,
+      62
+     ]
+    },
+    {
+     "text": "He strengthened himself by destruction.",
+     "indices": [
       63,
       64,
       65,
@@ -270,7 +322,7 @@
    "scripture": "But I am like an olive tree flourishing in the house of God; I trust in the loving devotion of God forever and ever.",
    "lines": [
     {
-     "text": "The psalm says, “But I am like an olive tree flourishing in the house of God” — in Hebrew, “waʾănî kezayit raʿănān bebêt ʾĕlōhîm,” but I am like a green olive tree in God’s house. The wicked man is uprooted (52:5). David is planted. Olive trees live for centuries and keep bearing fruit. Compare “He is like a tree planted by streams of water” (1:3).",
+     "text": "David is like an olive tree flourishing, growing well, in the house of God.",
      "indices": [
       0,
       1,
@@ -288,7 +340,7 @@
      ]
     },
     {
-     "text": "The psalm says, “I trust in the loving devotion of God forever and ever.” — in Hebrew, “bāṭaḥtî beḥesed-ʾĕlōhîm ʿôlām wāʿed,” I trust in God’s steadfast love always and forever. The same verb “trust” as 52:7. The wicked man trusted his wealth. David trusts God’s faithful love — the love that “endures all day long” (52:1).",
+     "text": "David trusts in the loving devotion of God forever and ever.",
      "indices": [
       13,
       14,
@@ -312,14 +364,8 @@
    "scripture": "I will praise You forever, because You have done it. I will wait on Your name— for it is good— in the presence of Your saints.",
    "lines": [
     {
-     "text": "The psalm says, “I will praise You forever, because You have done it.” — in Hebrew, “ʾôdekā leʿôlām kî ʿāśîtā,” I will thank You forever, for You have acted. The wicked man boasted in himself (52:1). David thanks God. “You have done it” — God did what David could not.",
+     "text": "God has done it.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
       6,
       7,
       8,
@@ -327,14 +373,36 @@
      ]
     },
     {
-     "text": "The psalm says, “I will wait on Your name, for it is good, in the presence of Your saints.” — in Hebrew, “waʾăqawweh shimkā kî-ṭôb neged ḥăsîdêkā,” I will hope in Your name, for it is good, before Your faithful ones. “Qāwāh” is to wait with hope, like a stretched cord. He waits with God’s people, not alone.",
+     "text": "David will praise God forever, because God has done it.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "David will wait on God's name.",
      "indices": [
       10,
       11,
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "Saints are God's holy people.",
+     "indices": [
+      25
+     ]
+    },
+    {
+     "text": "God's name is good in the presence of His saints.",
+     "indices": [
       16,
       17,
       18,

@@ -10,10 +10,15 @@
    "scripture": "The elder, To the chosen lady and her children, whom I love in the truth—and not I alone, but also all who know the truth— because of the truth that abides in us and will be with us forever: Grace, mercy, and peace from God the Father and from Jesus Christ, the Son of the Father, will be with us in truth and love.",
    "lines": [
     {
-     "text": "The elder writes to the chosen lady and to her children.",
+     "text": "The elder writes this letter.",
      "indices": [
       0,
-      1,
+      1
+     ]
+    },
+    {
+     "text": "He writes to the chosen lady and her children.",
+     "indices": [
       2,
       3,
       4,
@@ -24,32 +29,28 @@
      ]
     },
     {
-     "text": "Elder = presbyteros — an older leader who cares for the church; many hold this elder to be the apostle John.",
-     "indices": [
-      1
-     ]
-    },
-    {
-     "text": "Many read “the chosen lady and her children” as a church and its members; some read a real woman and her family.",
-     "indices": [
-      4,
-      5,
-      8
-     ]
-    },
-    {
-     "text": "The elder loves them in truth, and so does everyone who has come to know the truth.",
+     "text": "The elder loves them in the truth.",
      "indices": [
       9,
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "He is not alone in this.",
+     "indices": [
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "All who know the truth love them too.",
+     "indices": [
       19,
       20,
       21,
@@ -60,7 +61,7 @@
      ]
     },
     {
-     "text": "This love is because of the truth that remains in us and will be with us forever.",
+     "text": "The truth abides, stays, in us.",
      "indices": [
       26,
       27,
@@ -69,7 +70,12 @@
       30,
       31,
       32,
-      33,
+      33
+     ]
+    },
+    {
+     "text": "It will be with us forever.",
+     "indices": [
       34,
       35,
       36,
@@ -79,16 +85,34 @@
      ]
     },
     {
-     "text": "Grace, mercy and peace will be with us from God the Father and from Jesus Christ, the Son of the Father.",
+     "text": "Grace, mercy and peace will be with us in truth and love.",
      "indices": [
       40,
       41,
       42,
       43,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64
+     ]
+    },
+    {
+     "text": "They come from God the Father.",
+     "indices": [
       44,
       45,
       46,
-      47,
+      47
+     ]
+    },
+    {
+     "text": "They come from Jesus Christ, the Son of the Father.",
+     "indices": [
       48,
       49,
       50,
@@ -97,36 +121,7 @@
       53,
       54,
       55,
-      56,
-      57,
-      58,
-      59,
-      60
-     ]
-    },
-    {
-     "text": "Grace, mercy and peace will be with us in truth and love.",
-     "indices": [
-      61,
-      62,
-      63,
-      64
-     ]
-    },
-    {
-     "text": "Grace comes from the Father and from the Son equally: the Son is God with the Father.",
-     "indices": [
-      44,
-      45,
-      49,
-      53
-     ]
-    },
-    {
-     "text": "Truth and love belong together: truth without love is harsh, and love without truth is empty.",
-     "indices": [
-      62,
-      64
+      56
      ]
     }
    ]
@@ -138,25 +133,7 @@
    "scripture": "I was overjoyed to find some of your children walking in the truth, just as the Father has commanded us.",
    "lines": [
     {
-     "text": "The elder rejoiced greatly to find some of the lady's children walking in the truth.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "Walking in the truth is just as we received a command from the Father.",
+     "text": "The Father has commanded us to walk in the truth.",
      "indices": [
       13,
       14,
@@ -168,16 +145,26 @@
      ]
     },
     {
-     "text": "To walk in the truth is to live it every day, not only to believe it.",
+     "text": "Some of your children are walking in the truth.",
      "indices": [
+      5,
+      6,
+      7,
+      8,
       9,
+      10,
+      11,
       12
      ]
     },
     {
-     "text": "“Some” of the children: the elder rejoices over those who are faithful and keeps hoping for the rest.",
+     "text": "The elder was overjoyed to find this.",
      "indices": [
-      5
+      0,
+      1,
+      2,
+      3,
+      4
      ]
     }
    ]
@@ -189,7 +176,7 @@
    "scripture": "And now I urge you, dear lady—not as a new commandment to you, but one we have had from the beginning—that we love one another.",
    "lines": [
     {
-     "text": "The elder wrote, “Now I ask you, lady, that we love one another.”",
+     "text": "Now the elder urges you, dear lady.",
      "indices": [
       0,
       1,
@@ -197,16 +184,11 @@
       3,
       4,
       5,
-      6,
-      22,
-      23,
-      24,
-      25,
-      26
+      6
      ]
     },
     {
-     "text": "The elder wrote, “I am not writing you a new command, but one we have had from the beginning.”",
+     "text": "This is not a new commandment to you.",
      "indices": [
       7,
       8,
@@ -214,7 +196,12 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "We have had it from the beginning.",
+     "indices": [
       14,
       15,
       16,
@@ -226,18 +213,13 @@
      ]
     },
     {
-     "text": "Jesus said, “A new commandment I give to you, that you love one another: just as I have loved you.”",
+     "text": "We must love one another.",
      "indices": [
+      22,
+      23,
       24,
       25,
       26
-     ]
-    },
-    {
-     "text": "It was new when Jesus gave it; by now it was old, heard from the very start of their faith.",
-     "indices": [
-      10,
-      21
      ]
     }
    ]
@@ -249,7 +231,7 @@
    "scripture": "And this is love, that we walk according to His commandments. This is the very commandment you have heard from the beginning, that you must walk in love.",
    "lines": [
     {
-     "text": "This is love: that we walk according to God's commands.",
+     "text": "This is love, that we walk according to His commandments.",
      "indices": [
       0,
       1,
@@ -265,7 +247,7 @@
      ]
     },
     {
-     "text": "This is the command, just as you heard from the beginning: that you walk in love.",
+     "text": "You have heard this very commandment from the beginning.",
      "indices": [
       11,
       12,
@@ -277,29 +259,18 @@
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "You must walk in love.",
+     "indices": [
       22,
       23,
       24,
       25,
       26,
       27
-     ]
-    },
-    {
-     "text": "Love and obedience go in a circle: love keeps God's commands, and God's command is to love.",
-     "indices": [
-      3,
-      10,
-      15,
-      27
-     ]
-    },
-    {
-     "text": "Jesus said, “If you love Me, you will keep My commandments.”",
-     "indices": [
-      3,
-      10
      ]
     }
    ]
@@ -325,7 +296,7 @@
      ]
     },
     {
-     "text": "The deceivers do not confess Jesus Christ coming in the flesh.",
+     "text": "They refuse to confess that Jesus Christ came in the flesh, in a human body.",
      "indices": [
       9,
       10,
@@ -341,36 +312,22 @@
      ]
     },
     {
-     "text": "Such a person is the deceiver and the antichrist.",
+     "text": "Any such person is the deceiver.",
      "indices": [
       20,
       21,
       22,
       23,
       24,
-      25,
+      25
+     ]
+    },
+    {
+     "text": "Any such person is the antichrist, one against Christ.",
+     "indices": [
       26,
       27,
       28
-     ]
-    },
-    {
-     "text": "Antichrist = antichristos — one who stands against Christ, or puts something false in Christ's place.",
-     "indices": [
-      28
-     ]
-    },
-    {
-     "text": "Some taught that God's Son only seemed to have a body; John insists Jesus truly became human and stayed fully God.",
-     "indices": [
-      17,
-      19
-     ]
-    },
-    {
-     "text": "John wrote, “The Word became flesh and dwelt among us.”",
-     "indices": [
-      19
      ]
     }
    ]
@@ -382,17 +339,8 @@
    "scripture": "Watch yourselves, so that you do not lose what we have worked for, but that you may be fully rewarded.",
    "lines": [
     {
-     "text": "The elder wrote, “Watch yourselves, so that you do not lose what we have worked for.”",
+     "text": "The elder and those with him have worked for you.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
       9,
       10,
       11,
@@ -400,27 +348,32 @@
      ]
     },
     {
-     "text": "The elder wrote, “Watch yourselves, so that you receive a full reward.”",
-     "indices": [
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19
-     ]
-    },
-    {
-     "text": "“Watch yourselves” comes first: before judging deceivers, check your own steps.",
+     "text": "Watch yourselves.",
      "indices": [
       0,
       1
      ]
     },
     {
-     "text": "The reward here is what faithful work earns; salvation itself is God's free gift.",
+     "text": "Then you will not lose what they have worked for.",
      "indices": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Then you may be fully rewarded.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
       18,
       19
      ]
@@ -434,7 +387,7 @@
    "scripture": "Anyone who runs ahead without remaining in the teaching of Christ does not have God. Whoever remains in His teaching has both the Father and the Son.",
    "lines": [
     {
-     "text": "Everyone who goes ahead and does not remain in the teaching of Christ does not have God.",
+     "text": "Some run ahead without remaining in the teaching of Christ.",
      "indices": [
       0,
       1,
@@ -446,7 +399,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "They do not have God.",
+     "indices": [
       11,
       12,
       13,
@@ -454,7 +412,7 @@
      ]
     },
     {
-     "text": "The one who remains in the teaching has both the Father and the Son.",
+     "text": "Whoever remains in His teaching has both the Father and the Son.",
      "indices": [
       15,
       16,
@@ -469,20 +427,6 @@
       25,
       26
      ]
-    },
-    {
-     "text": "“Going ahead” means claiming to have moved beyond Jesus to something more advanced; real growth goes deeper into Christ, never past Christ.",
-     "indices": [
-      2,
-      3
-     ]
-    },
-    {
-     "text": "No one can have the Father without the Son: Jesus said, “No one comes to the Father except through Me.”",
-     "indices": [
-      23,
-      26
-     ]
     }
    ]
   },
@@ -493,7 +437,7 @@
    "scripture": "If anyone comes to you but does not bring this teaching, do not receive him into your home or even greet him.",
    "lines": [
     {
-     "text": "The elder wrote, “If anyone comes to you and does not bring this teaching, do not receive that person into your house.”",
+     "text": "Someone may come to you but not bring this teaching.",
      "indices": [
       0,
       1,
@@ -505,7 +449,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Do not receive him into your home.",
+     "indices": [
       11,
       12,
       13,
@@ -516,40 +465,12 @@
      ]
     },
     {
-     "text": "The elder wrote, “Do not even give that person a greeting.”",
+     "text": "Do not even greet him.",
      "indices": [
       18,
       19,
       20,
       21
-     ]
-    },
-    {
-     "text": "This is about traveling teachers who came to spread a false Christ, not about neighbors or unbelievers who need kindness.",
-     "indices": [
-      1,
-      2,
-      8,
-      10
-     ]
-    },
-    {
-     "text": "Churches met in homes, so to host such a teacher was to give that teacher a pulpit.",
-     "indices": [
-      13,
-      17
-     ]
-    },
-    {
-     "text": "In 3 John the elder praised welcoming true workers; here the elder warns against sponsoring false ones.",
-     "indices": [
-      13
-     ]
-    },
-    {
-     "text": "Jesus still calls us to love enemies and pray for them: refusing a platform is not refusing love.",
-     "indices": [
-      20
      ]
     }
    ]
@@ -561,7 +482,7 @@
    "scripture": "Whoever greets such a person shares in his evil deeds.",
    "lines": [
     {
-     "text": "The one who greets such a teacher shares in that teacher's evil works.",
+     "text": "Whoever greets such a person shares in his evil deeds.",
      "indices": [
       0,
       1,
@@ -574,18 +495,6 @@
       8,
       9
      ]
-    },
-    {
-     "text": "The greeting here is a public welcome that blesses the teacher's mission, not ordinary politeness.",
-     "indices": [
-      1
-     ]
-    },
-    {
-     "text": "Shares = koinōneō — to be a partner in something.",
-     "indices": [
-      5
-     ]
     }
    ]
   },
@@ -596,7 +505,7 @@
    "scripture": "I have many things to write to you, but I would prefer not to do so with paper and ink. Instead, I hope to come and speak with you face to face, so that our joy may be complete.",
    "lines": [
     {
-     "text": "The elder wrote, “I have many things to write to you, but I did not want to use paper and ink.”",
+     "text": "The elder has many things to write to you.",
      "indices": [
       0,
       1,
@@ -605,7 +514,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "He would prefer not to do so with paper and ink.",
+     "indices": [
       8,
       9,
       10,
@@ -621,7 +535,7 @@
      ]
     },
     {
-     "text": "The elder wrote, “I hope to come to you and speak mouth to mouth, so that our joy may be full.”",
+     "text": "Instead, he hopes to come and speak with you face to face.",
      "indices": [
       20,
       21,
@@ -634,7 +548,12 @@
       28,
       29,
       30,
-      31,
+      31
+     ]
+    },
+    {
+     "text": "Then our joy may be complete.",
+     "indices": [
       32,
       33,
       34,
@@ -642,21 +561,6 @@
       36,
       37,
       38
-     ]
-    },
-    {
-     "text": "John wrote in his first letter, “We are writing these things so that our joy may be complete.”",
-     "indices": [
-      35,
-      38
-     ]
-    },
-    {
-     "text": "Joy is made full by being together in person, not only by sending words.",
-     "indices": [
-      29,
-      31,
-      35
      ]
     }
    ]
@@ -668,30 +572,21 @@
    "scripture": "The children of your elect sister send you greetings.",
    "lines": [
     {
-     "text": "The children of your chosen sister greet you.",
+     "text": "You have an elect, chosen, sister.",
      "indices": [
-      0,
-      1,
-      2,
       3,
-      4,
-      5,
-      6,
-      7,
-      8
-     ]
-    },
-    {
-     "text": "Many read the “chosen sister” as the elder's own church, greeting a sister church.",
-     "indices": [
       4,
       5
      ]
     },
     {
-     "text": "Churches far apart are one family in God, sisters who greet each other.",
+     "text": "Her children send you greetings.",
      "indices": [
-      5,
+      0,
+      1,
+      2,
+      6,
+      7,
       8
      ]
     }

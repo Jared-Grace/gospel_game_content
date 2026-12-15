@@ -8,18 +8,34 @@
    "scripture": "A Maskil of David, when he was in the cave. A prayer.",
    "lines": [
     {
-     "text": "The psalm’s title says, “A Maskil of David, when he was in the cave. A prayer.” — in Hebrew, “maśkîl ledāwid bihyôtô bammeʿārāh tepillāh,” an instructive song of David, when he was in the cave; a prayer. David was hiding in a cave from men hunting his life. Dark, alone, cornered. This is what he prayed there.",
+     "text": "A Maskil is a song that teaches.",
+     "indices": [
+      1
+     ]
+    },
+    {
+     "text": "This Maskil is by David.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "He wrote it when he was in the cave.",
+     "indices": [
       4,
       5,
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "It is a prayer.",
+     "indices": [
       10,
       11
      ]
@@ -33,14 +49,19 @@
    "scripture": "I cry aloud to the LORD; I lift my voice to the LORD for mercy.",
    "lines": [
     {
-     "text": "The psalm says, “I cry aloud to the LORD; I lift my voice to the LORD for mercy.” — in Hebrew, “qôlî ʾel-yhwh ʾezʿāq qôlî ʾel-yhwh ʾetḥannān,” with my voice to the LORD I cry out; with my voice to the LORD I plead for grace. He prays out loud, even in hiding. When you are this desperate, quiet words are not enough.",
+     "text": "David cries aloud to the LORD.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "He lifts his voice to the LORD for mercy.",
+     "indices": [
       6,
       7,
       8,
@@ -61,7 +82,7 @@
    "scripture": "I pour out my complaint before Him; I reveal my trouble to Him.",
    "lines": [
     {
-     "text": "The psalm says, “I pour out my complaint before Him; I reveal my trouble to Him.” — in Hebrew, “ʾeshpōk lepānāyw śîḥî tsārātî lepānāyw ʾaggîd,” I pour out before Him my complaint; my distress before Him I tell. God already knows. But David tells Him everything anyway, holding nothing back. Honest complaint brought to God is a form of trust.",
+     "text": "David pours out his complaint before the LORD.",
      "indices": [
       0,
       1,
@@ -69,7 +90,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "He tells his trouble to Him.",
+     "indices": [
       7,
       8,
       9,
@@ -87,7 +113,7 @@
    "scripture": "Although my spirit grows faint within me, You know my way. Along the path I travel they have hidden a snare for me.",
    "lines": [
     {
-     "text": "The psalm says, “Although my spirit grows faint within me, You know my way.” — in Hebrew, “behitʿaṭṭēp ʿālay rûḥî weʾattāh yādaʿtā netîbātî,” when my spirit grows faint over me, You know my path. David’s strength is gone. He no longer knows where to go. But God knows the way, and that is enough.",
+     "text": "David's spirit grows faint within him.",
      "indices": [
       0,
       1,
@@ -95,7 +121,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "The LORD knows his way.",
+     "indices": [
       7,
       8,
       9,
@@ -103,7 +134,7 @@
      ]
     },
     {
-     "text": "The psalm says, “Along the path I travel they have hidden a snare for me.” — in Hebrew, “beʾōraḥ-zû ʾăhallēk ṭāmenû paḥ lî,” in the path where I walk they have hidden a trap for me. Danger waits on the road ahead. But the God who knows the way also knows where the traps are.",
+     "text": "Enemies have hidden a snare, a trap, along the path he travels.",
      "indices": [
       11,
       12,
@@ -128,7 +159,7 @@
    "scripture": "Look to my right and see; no one attends to me. There is no refuge for me; no one cares for my soul.",
    "lines": [
     {
-     "text": "The psalm says, “Look to my right and see; no one attends to me.” — in Hebrew, “habbêṭ yāmîn ûreʾēh weʾên-lî makkîr,” look to the right and see: there is no one who recognizes me. A helper or defender stood at the right side in court. David looks there and finds no one. No one will even admit they know him.",
+     "text": "No one at David's right hand cares for him.",
      "indices": [
       0,
       1,
@@ -144,14 +175,19 @@
      ]
     },
     {
-     "text": "The psalm says, “There is no refuge for me; no one cares for my soul.” — in Hebrew, “ʾābad mānôs mimmennî ʾên dôrēsh lenapshî,” escape has perished from me; there is no one seeking after my soul. This is loneliness at its worst. Not one person asks how he is. But he is still talking to God.",
+     "text": "There is no refuge for him.",
      "indices": [
       11,
       12,
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "No one cares for his soul.",
+     "indices": [
       17,
       18,
       19,
@@ -169,18 +205,28 @@
    "scripture": "I cry to You, O LORD: “You are my refuge, my portion in the land of the living.”",
    "lines": [
     {
-     "text": "The psalm says, “I cry to You, O LORD: “You are my refuge, my portion in the land of the living.”” — in Hebrew, “zāʿaqtî ʾēlêkā yhwh ʾāmartî ʾattāh maḥsî ḥelqî beʾerets haḥayyîm,” I cried to You, LORD; I said, You are my refuge, my share in the land of the living. “No refuge,” he said. Now he says, “You are my refuge.” When every person is gone, God is still there. He is David’s share in life, worth more than land.",
+     "text": "David cries to the LORD.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "He says the LORD is his refuge.",
+     "indices": [
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "The LORD is his portion in the land of the living.",
+     "indices": [
       10,
       11,
       12,
@@ -200,12 +246,17 @@
    "scripture": "Listen to my cry, for I am brought quite low. Rescue me from my pursuers, for they are too strong for me.",
    "lines": [
     {
-     "text": "The psalm says, “Listen to my cry, for I am brought quite low.” — in Hebrew, “haqshîbāh ʾel-rinnātî kî-dallôtî meʾōd,” pay attention to my cry, for I am brought very low. David is weak, poor, at the bottom. That is the very reason he gives for God to listen.",
+     "text": "David asks the LORD to listen to his cry.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "He is brought very low.",
+     "indices": [
       4,
       5,
       6,
@@ -215,13 +266,18 @@
      ]
     },
     {
-     "text": "The psalm says, “Rescue me from my pursuers, for they are too strong for me.” — in Hebrew, “hatstsîlēnî mērōdepay kî ʾāmetsû mimmennî,” deliver me from those chasing me, for they are stronger than I. David admits it plainly. He is not strong enough. Admitting weakness is where trusting God begins.",
+     "text": "He asks the LORD to rescue him from his pursuers.",
      "indices": [
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "They are too strong for him.",
+     "indices": [
       15,
       16,
       17,
@@ -240,13 +296,18 @@
    "scripture": "Free my soul from prison, that I may praise Your name. The righteous will gather around me because of Your goodness to me.",
    "lines": [
     {
-     "text": "The psalm says, “Free my soul from prison, that I may praise Your name.” — in Hebrew, “hôtsîʾāh mimmasgēr napshî lehôdôt ʾet-shemekā,” bring my soul out of the prison to thank Your name. The cave had become a prison. David wants out, and he already knows what he will do when he is free: give thanks.",
+     "text": "David asks the LORD to free his soul from prison.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Then he may praise the LORD's name.",
+     "indices": [
       5,
       6,
       7,
@@ -256,14 +317,19 @@
      ]
     },
     {
-     "text": "The psalm says, “The righteous will gather around me because of Your goodness to me.” — in Hebrew, “bî yaktirû tsaddîqîm kî tigmōl ʿālāy,” the righteous will surround me, for You will deal fully with me. In verse 4, no one stood at his side. Now he sees a day when the righteous will crowd around him. The loneliness will not last.",
+     "text": "The righteous will gather around him.",
      "indices": [
       11,
       12,
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "They will do it because of the LORD's goodness to him.",
+     "indices": [
       17,
       18,
       19,

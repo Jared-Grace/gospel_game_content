@@ -8,7 +8,7 @@
    "scripture": "Now there were also false prophets among the people, just as there will be false teachers among you. They will secretly introduce destructive heresies, even denying the Master who bought them—bringing swift destruction on themselves.",
    "lines": [
     {
-     "text": "There were false prophets among God's people Israel.",
+     "text": "There were false prophets among the people.",
      "indices": [
       0,
       1,
@@ -22,7 +22,7 @@
      ]
     },
     {
-     "text": "In the same way, there will be false teachers among you.",
+     "text": "There will be false teachers among you.",
      "indices": [
       9,
       10,
@@ -36,7 +36,7 @@
      ]
     },
     {
-     "text": "The false teachers will slip in destructive heresies.",
+     "text": "They will secretly bring in destructive heresies, false teachings that destroy.",
      "indices": [
       18,
       19,
@@ -47,11 +47,8 @@
      ]
     },
     {
-     "text": "The false teachers even deny the Master who bought them.",
+     "text": "The Master bought them.",
      "indices": [
-      24,
-      25,
-      26,
       27,
       28,
       29,
@@ -59,32 +56,21 @@
      ]
     },
     {
-     "text": "The false teachers bring swift destruction on themselves.",
+     "text": "They will even deny the Master.",
+     "indices": [
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "They bring swift destruction on themselves.",
      "indices": [
       31,
       32,
       33,
       34,
       35
-     ]
-    },
-    {
-     "text": "Heresy = hairesis — a chosen faction; teaching that splits people away from the truth.",
-     "indices": [
-      23
-     ]
-    },
-    {
-     "text": "Master = despotēs — owner and Lord; Jesus bought His people with His own blood.",
-     "indices": [
-      27,
-      29
-     ]
-    },
-    {
-     "text": "This warning is love: Peter warns so that no one is carried away to destruction.",
-     "indices": [
-      33
      ]
     }
    ]
@@ -96,7 +82,7 @@
    "scripture": "Many will follow in their depravity, and because of them the way of truth will be defamed.",
    "lines": [
     {
-     "text": "Many will follow the false teachers' sensual ways.",
+     "text": "Many will follow their depravity, their evil ways.",
      "indices": [
       0,
       1,
@@ -107,7 +93,7 @@
      ]
     },
     {
-     "text": "Because of these followers, the way of truth will be slandered.",
+     "text": "Because of them the way of truth will be defamed, spoken badly of.",
      "indices": [
       6,
       7,
@@ -119,20 +105,6 @@
       13,
       14,
       15,
-      16
-     ]
-    },
-    {
-     "text": "Depravity = aselgeia — open, shameless indulgence with no restraint.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "When people who claim Jesus live shamefully, outsiders blame the faith itself.",
-     "indices": [
-      11,
-      13,
       16
      ]
     }
@@ -145,14 +117,19 @@
    "scripture": "In their greed, these false teachers will exploit you with deceptive words. The longstanding verdict against them remains in force, and their destruction does not sleep.",
    "lines": [
     {
-     "text": "In greed, the false teachers will exploit you with made-up words.",
+     "text": "These false teachers are greedy.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "They will exploit you, use you, with deceptive words.",
+     "indices": [
       6,
       7,
       8,
@@ -162,39 +139,30 @@
      ]
     },
     {
-     "text": "The false teachers' judgment from long ago is not idle.",
+     "text": "A verdict against them was given long ago.",
      "indices": [
       12,
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "That verdict remains in force.",
+     "indices": [
       17,
       18,
       19
      ]
     },
     {
-     "text": "The false teachers' destruction is not asleep.",
+     "text": "Their destruction does not sleep.",
      "indices": [
       20,
       21,
       22,
       23,
-      24,
-      25
-     ]
-    },
-    {
-     "text": "Exploit = emporeuomai — to trade in; treating people as merchandise for profit.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "A delay in judgment is not God forgetting; God sees, and justice is coming.",
-     "indices": [
-      17,
       24,
       25
      ]
@@ -213,14 +181,8 @@
    "scripture": "For if God did not spare the angels when they sinned, but cast them deep into hell, placing them in chains of darkness to be held for judgment; if He did not spare the ancient world when He brought the flood on its ungodly people, but preserved Noah, a preacher of righteousness, among the eight; if He condemned the cities of Sodom and Gomorrah to destruction, reducing them to ashes as an example of what is coming on the ungodly; and if He rescued Lot, a righteous man distressed by the depraved conduct of the lawless (for that righteous man, living among them day after day, was tormented in his righteous soul by the lawless deeds he saw and heard)— if all this is so, then the Lord knows how to rescue the godly from trials and to hold the unrighteous for punishment on the day of judgment.",
    "lines": [
     {
-     "text": "God did not spare angels who sinned.",
+     "text": "The angels sinned.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
       6,
       7,
       8,
@@ -229,20 +191,41 @@
      ]
     },
     {
-     "text": "God cast the angels who sinned into Tartarus and handed them over to chains of gloom, kept for judgment.",
+     "text": "God did not spare them.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "He cast them deep into hell.",
      "indices": [
       11,
       12,
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "He placed them in chains of darkness.",
+     "indices": [
       17,
       18,
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "They are held for judgment.",
+     "indices": [
       23,
       24,
       25,
@@ -251,59 +234,59 @@
      ]
     },
     {
-     "text": "Cast into hell = tartaroō — thrown into Tartarus, the deepest prison of the lost.",
+     "text": "The ancient world had ungodly people.",
      "indices": [
-      14,
-      15,
-      16
-     ]
-    },
-    {
-     "text": "God did not spare the ancient world when God brought a flood on the world of ungodly people.",
-     "indices": [
-      28,
-      29,
-      30,
-      31,
-      32,
       33,
       34,
       35,
-      36,
-      37,
-      38,
-      39,
-      40,
-      41,
       42,
       43,
       44
      ]
     },
     {
-     "text": "God kept Noah safe, a preacher of righteousness, with seven others.",
+     "text": "God brought the flood on them.",
      "indices": [
-      45,
-      46,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    },
+    {
+     "text": "He did not spare the ancient world.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "Noah was a preacher of righteousness.",
+     "indices": [
       47,
       48,
       49,
       50,
-      51,
+      51
+     ]
+    },
+    {
+     "text": "God preserved Noah among the eight.",
+     "indices": [
+      45,
+      46,
       52,
       53,
       54
      ]
     },
     {
-     "text": "Noah preached while he built: God warned the world before the flood came.",
-     "indices": [
-      49,
-      51
-     ]
-    },
-    {
-     "text": "God condemned the cities of Sodom and Gomorrah to destruction, turning them to ashes.",
+     "text": "God condemned the cities of Sodom and Gomorrah to destruction.",
      "indices": [
       55,
       56,
@@ -315,7 +298,12 @@
       62,
       63,
       64,
-      65,
+      65
+     ]
+    },
+    {
+     "text": "He reduced them to ashes.",
+     "indices": [
       66,
       67,
       68,
@@ -323,7 +311,7 @@
      ]
     },
     {
-     "text": "God made Sodom and Gomorrah an example of what is coming to the ungodly.",
+     "text": "They are an example of what is coming on the ungodly.",
      "indices": [
       70,
       71,
@@ -338,16 +326,17 @@
      ]
     },
     {
-     "text": "God rescued righteous Lot, who was worn down by the shameless conduct of lawless people.",
+     "text": "Lot was a righteous man.",
      "indices": [
-      80,
-      81,
-      82,
-      83,
       84,
       85,
       86,
-      87,
+      87
+     ]
+    },
+    {
+     "text": "Lot was distressed by the depraved conduct of the lawless.",
+     "indices": [
       88,
       89,
       90,
@@ -359,7 +348,7 @@
      ]
     },
     {
-     "text": "Living among them day after day, righteous Lot tormented his righteous soul over the lawless deeds he saw and heard.",
+     "text": "Lot lived among them day after day.",
      "indices": [
       96,
       97,
@@ -370,13 +359,12 @@
       102,
       103,
       104,
-      105,
-      106,
-      107,
-      108,
-      109,
-      110,
-      111,
+      105
+     ]
+    },
+    {
+     "text": "He saw and heard their lawless deeds.",
+     "indices": [
       112,
       113,
       114,
@@ -388,28 +376,38 @@
      ]
     },
     {
-     "text": "Genesis shows Lot's failures too; God still counted Lot righteous, and God rescued Lot.",
+     "text": "His righteous soul was tormented by them.",
      "indices": [
-      86,
-      98,
-      110
-     ]
-    },
-    {
-     "text": "Grieving over evil, not getting used to it, is a mark of a righteous heart.",
-     "indices": [
+      106,
       107,
+      108,
+      109,
+      110,
       111
      ]
     },
     {
-     "text": "So the Lord knows how to rescue the godly from trial.",
+     "text": "God rescued Lot.",
+     "indices": [
+      80,
+      81,
+      82,
+      83
+     ]
+    },
+    {
+     "text": "All this is so.",
      "indices": [
       120,
       121,
       122,
       123,
-      124,
+      124
+     ]
+    },
+    {
+     "text": "So the Lord knows how to rescue the godly from trials.",
+     "indices": [
       125,
       126,
       127,
@@ -424,7 +422,7 @@
      ]
     },
     {
-     "text": "The Lord knows how to keep the unrighteous under punishment for the day of judgment.",
+     "text": "He knows how to hold the unrighteous for punishment on the day of judgment.",
      "indices": [
       136,
       137,
@@ -439,14 +437,6 @@
       146,
       147
      ]
-    },
-    {
-     "text": "Two truths together: God judges evil, and God rescues God's people.",
-     "indices": [
-      128,
-      131,
-      142
-     ]
     }
    ]
   },
@@ -457,14 +447,8 @@
    "scripture": "Such punishment is specially reserved for those who indulge the corrupt desires of the flesh and despise authority. Bold and self-willed, they are unafraid to slander glorious beings.",
    "lines": [
     {
-     "text": "The Lord keeps punishment especially for those who go after the flesh in polluting desire.",
+     "text": "Some indulge the corrupt desires of the flesh.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
       6,
       7,
       8,
@@ -477,7 +461,7 @@
      ]
     },
     {
-     "text": "This punishment is also for those who despise authority.",
+     "text": "They despise authority.",
      "indices": [
       15,
       16,
@@ -485,37 +469,35 @@
      ]
     },
     {
-     "text": "The false teachers are bold and self-willed.",
+     "text": "Such punishment is specially reserved for them.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "They are bold and self-willed, wanting their own way.",
      "indices": [
       18,
       19,
       20,
-      21
+      21,
+      22,
+      23
      ]
     },
     {
-     "text": "The false teachers do not tremble to slander glorious ones.",
+     "text": "They are unafraid to slander, to speak evil of, glorious beings.",
      "indices": [
-      22,
-      23,
       24,
       25,
       26,
       27,
       28
-     ]
-    },
-    {
-     "text": "Many read “glorious ones” as angelic beings; some read it as human leaders in the church.",
-     "indices": [
-      27,
-      28
-     ]
-    },
-    {
-     "text": "Authority = kyriotēs — lordship; many read it as the Lord Jesus's own authority.",
-     "indices": [
-      17
      ]
     }
    ]
@@ -527,9 +509,8 @@
    "scripture": "Yet not even angels, though greater in strength and power, dare to bring such slanderous charges against them before the Lord.",
    "lines": [
     {
-     "text": "Angels are greater in strength and power than the false teachers.",
+     "text": "Angels are greater in strength and power.",
      "indices": [
-      0,
       3,
       4,
       5,
@@ -540,8 +521,9 @@
      ]
     },
     {
-     "text": "Yet angels do not bring a slanderous judgment against the glorious ones before the Lord.",
+     "text": "Yet not even angels dare to bring such slanderous charges against them before the Lord.",
      "indices": [
+      0,
       1,
       2,
       10,
@@ -554,21 +536,6 @@
       17,
       18,
       19,
-      20
-     ]
-    },
-    {
-     "text": "Jude wrote that the archangel Michael said only, “The Lord rebuke you.”",
-     "indices": [
-      14,
-      18,
-      20
-     ]
-    },
-    {
-     "text": "Judgment belongs to the Lord: even mighty angels leave it with God.",
-     "indices": [
-      15,
       20
      ]
     }
@@ -581,17 +548,27 @@
    "scripture": "These men are like irrational animals, creatures of instinct, born to be captured and destroyed. They blaspheme in matters they do not understand, and like such creatures, they too will be destroyed.",
    "lines": [
     {
-     "text": "The false teachers are like unreasoning animals, creatures of instinct, born to be caught and destroyed.",
+     "text": "These men are like irrational animals, animals that do not reason.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Such animals are creatures of instinct.",
+     "indices": [
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Such animals are born to be captured and destroyed.",
+     "indices": [
       9,
       10,
       11,
@@ -601,7 +578,7 @@
      ]
     },
     {
-     "text": "The false teachers slander what they do not understand.",
+     "text": "These men blaspheme, speak evil, in matters they do not understand.",
      "indices": [
       15,
       16,
@@ -614,7 +591,7 @@
      ]
     },
     {
-     "text": "In their destruction, the false teachers will also be destroyed, like such creatures.",
+     "text": "Like such creatures, they too will be destroyed.",
      "indices": [
       23,
       24,
@@ -624,20 +601,6 @@
       28,
       29,
       30,
-      31
-     ]
-    },
-    {
-     "text": "Living only by appetite makes a person less than human, not more free.",
-     "indices": [
-      4,
-      8
-     ]
-    },
-    {
-     "text": "The same Greek word for destruction is used three times: corruption chosen ends in corruption suffered.",
-     "indices": [
-      14,
       31
      ]
     }
@@ -650,14 +613,19 @@
    "scripture": "The harm they will suffer is the wages of their wickedness. They consider it a pleasure to carouse in broad daylight. They are blots and blemishes, reveling in their deception as they feast with you.",
    "lines": [
     {
-     "text": "The false teachers will suffer harm as the wages of their harm-doing.",
+     "text": "They will suffer harm.",
      "indices": [
-      0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "That harm is the wages of their wickedness.",
+     "indices": [
+      0,
       6,
       7,
       8,
@@ -666,7 +634,7 @@
      ]
     },
     {
-     "text": "The false teachers count it pleasure to indulge in the daytime.",
+     "text": "They consider it a pleasure to carouse, to party wildly, in broad daylight.",
      "indices": [
       11,
       12,
@@ -681,7 +649,7 @@
      ]
     },
     {
-     "text": "The false teachers are stains and blemishes.",
+     "text": "They are blots and blemishes, stains.",
      "indices": [
       21,
       22,
@@ -691,12 +659,8 @@
      ]
     },
     {
-     "text": "The false teachers revel in their deceptions while they feast with you.",
+     "text": "They feast with you.",
      "indices": [
-      26,
-      27,
-      28,
-      29,
       30,
       31,
       32,
@@ -705,17 +669,12 @@
      ]
     },
     {
-     "text": "Feasting together was the church's shared meal, often with the Lord's Supper; they joined it to use it.",
+     "text": "They revel in their deception.",
      "indices": [
-      32,
-      33
-     ]
-    },
-    {
-     "text": "Jesus's people are meant to be without spot; these teachers were the spots.",
-     "indices": [
-      23,
-      25
+      26,
+      27,
+      28,
+      29
      ]
     }
    ]
@@ -727,7 +686,7 @@
    "scripture": "Their eyes are full of adultery; their desire for sin is never satisfied; they seduce the unstable. They are accursed children with hearts trained in greed.",
    "lines": [
     {
-     "text": "The false teachers have eyes full of adultery.",
+     "text": "Their eyes are full of adultery.",
      "indices": [
       0,
       1,
@@ -738,7 +697,7 @@
      ]
     },
     {
-     "text": "The false teachers never stop sinning.",
+     "text": "Their desire for sin is never satisfied.",
      "indices": [
       6,
       7,
@@ -750,7 +709,7 @@
      ]
     },
     {
-     "text": "The false teachers lure unsteady souls.",
+     "text": "They seduce, lead astray, the unstable.",
      "indices": [
       13,
       14,
@@ -759,17 +718,7 @@
      ]
     },
     {
-     "text": "The false teachers have a heart trained in greed.",
-     "indices": [
-      21,
-      22,
-      23,
-      24,
-      25
-     ]
-    },
-    {
-     "text": "The false teachers are children of a curse.",
+     "text": "They are accursed children.",
      "indices": [
       17,
       18,
@@ -778,21 +727,13 @@
      ]
     },
     {
-     "text": "Seduce = deleazō — to bait a hook; the unsteady are the ones caught.",
+     "text": "Their hearts are trained in greed.",
      "indices": [
-      14
-     ]
-    },
-    {
-     "text": "“Trained” is the word for an athlete's exercise: greed practiced becomes a habit of the heart.",
-     "indices": [
-      23
-     ]
-    },
-    {
-     "text": "The protection is to be made firm in the truth, as Peter said in chapter 1.",
-     "indices": [
-      16
+      21,
+      22,
+      23,
+      24,
+      25
      ]
     }
    ]
@@ -804,27 +745,19 @@
    "scripture": "They have left the straight way and wandered off to follow the way of Balaam son of Beor, who loved the wages of wickedness.",
    "lines": [
     {
-     "text": "The false teachers left the straight way and wandered off.",
+     "text": "They have left the straight way.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
-      6,
-      7,
-      8
+      5
      ]
     },
     {
-     "text": "The false teachers followed the way of Balaam son of Beor.",
+     "text": "Balaam was the son of Beor.",
      "indices": [
-      9,
-      10,
-      11,
-      12,
-      13,
       14,
       15,
       16,
@@ -832,7 +765,7 @@
      ]
     },
     {
-     "text": "Balaam loved the wages of wrongdoing.",
+     "text": "Balaam loved the wages of wickedness.",
      "indices": [
       18,
       19,
@@ -843,18 +776,16 @@
      ]
     },
     {
-     "text": "In Numbers, King Balak hired the prophet Balaam to curse Israel for pay.",
+     "text": "They wandered off to follow the way of Balaam.",
      "indices": [
-      14,
-      21
-     ]
-    },
-    {
-     "text": "Left “the straight way” means they once knew the way; that is why this warning is so serious.",
-     "indices": [
-      2,
-      4,
-      5
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
      ]
     }
    ]
@@ -866,7 +797,7 @@
    "scripture": "But he was rebuked for his transgression by a donkey, otherwise without speech, that spoke with a man’s voice and restrained the prophet’s madness.",
    "lines": [
     {
-     "text": "Balaam was rebuked for his own lawbreaking.",
+     "text": "Balaam was rebuked for his transgression, his wrongdoing.",
      "indices": [
       0,
       1,
@@ -878,14 +809,24 @@
      ]
     },
     {
-     "text": "A donkey that could not talk spoke with a human voice.",
+     "text": "A donkey rebuked him.",
      "indices": [
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "A donkey is otherwise without speech.",
+     "indices": [
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "It spoke with a man’s voice.",
+     "indices": [
       13,
       14,
       15,
@@ -895,19 +836,12 @@
      ]
     },
     {
-     "text": "The donkey held back the prophet Balaam's madness.",
+     "text": "It restrained, held back, the prophet’s madness.",
      "indices": [
       19,
       20,
       21,
       22,
-      23
-     ]
-    },
-    {
-     "text": "Greed made a prophet see less than his own donkey saw.",
-     "indices": [
-      9,
       23
      ]
     }
@@ -920,7 +854,7 @@
    "scripture": "These men are springs without water and mists driven by a storm. Blackest darkness is reserved for them.",
    "lines": [
     {
-     "text": "The false teachers are springs without water.",
+     "text": "These men are springs without water.",
      "indices": [
       0,
       1,
@@ -931,7 +865,7 @@
      ]
     },
     {
-     "text": "The false teachers are mists driven by a storm.",
+     "text": "They are mists driven by a storm.",
      "indices": [
       6,
       7,
@@ -942,7 +876,7 @@
      ]
     },
     {
-     "text": "The gloom of darkness has been kept for the false teachers.",
+     "text": "Blackest darkness is reserved for them.",
      "indices": [
       12,
       13,
@@ -950,14 +884,6 @@
       15,
       16,
       17
-     ]
-    },
-    {
-     "text": "They promise refreshment and give none; Jesus said, “Whoever drinks the water I give will never thirst.”",
-     "indices": [
-      3,
-      4,
-      5
      ]
     }
    ]
@@ -969,17 +895,22 @@
    "scripture": "With lofty but empty words, they appeal to the sensual passions of the flesh and entice those who are just escaping from others who live in error.",
    "lines": [
     {
-     "text": "The false teachers speak swelling words of emptiness.",
+     "text": "Their words are lofty, high-sounding.",
      "indices": [
       0,
       1,
-      2,
-      3,
       4
      ]
     },
     {
-     "text": "With the desires of the flesh and shameless indulgence, the false teachers lure people.",
+     "text": "Their words are empty.",
+     "indices": [
+      2,
+      3
+     ]
+    },
+    {
+     "text": "They appeal to the sensual passions of the flesh.",
      "indices": [
       5,
       6,
@@ -989,20 +920,12 @@
       10,
       11,
       12,
-      13,
-      14,
-      15
+      13
      ]
     },
     {
-     "text": "The false teachers lure those who are barely escaping from people who live in error.",
+     "text": "Some live in error.",
      "indices": [
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
       22,
       23,
       24,
@@ -1011,10 +934,21 @@
      ]
     },
     {
-     "text": "New believers need protecting most; the bait was aimed at them.",
+     "text": "Some are just escaping from those who live in error.",
      "indices": [
+      16,
+      17,
+      18,
       19,
-      20
+      20,
+      21
+     ]
+    },
+    {
+     "text": "They entice, they lure, those who are just escaping.",
+     "indices": [
+      14,
+      15
      ]
     }
    ]
@@ -1026,7 +960,7 @@
    "scripture": "They promise them freedom, while they themselves are slaves to depravity. For a man is a slave to whatever has mastered him.",
    "lines": [
     {
-     "text": "The false teachers promise freedom to those they lure.",
+     "text": "They promise them freedom.",
      "indices": [
       0,
       1,
@@ -1035,7 +969,7 @@
      ]
     },
     {
-     "text": "The false teachers themselves are slaves of corruption.",
+     "text": "They themselves are slaves to depravity.",
      "indices": [
       4,
       5,
@@ -1047,7 +981,7 @@
      ]
     },
     {
-     "text": "Whatever overcomes a person, that person is enslaved to it.",
+     "text": "A man is a slave to whatever has mastered him.",
      "indices": [
       11,
       12,
@@ -1061,19 +995,6 @@
       20,
       21
      ]
-    },
-    {
-     "text": "Jesus said, “Everyone who sins is a slave to sin. If the Son sets you free, you will be free indeed.”",
-     "indices": [
-      3,
-      16
-     ]
-    },
-    {
-     "text": "True freedom is freedom from sin to love God and neighbor, not freedom to sin.",
-     "indices": [
-      3
-     ]
     }
    ]
   },
@@ -1084,7 +1005,7 @@
    "scripture": "If indeed they have escaped the corruption of the world through the knowledge of our Lord and Savior Jesus Christ, only to be entangled and overcome by it again, their final condition is worse than it was at first.",
    "lines": [
     {
-     "text": "Some escaped the defilements of the world through knowing the Lord and Savior Jesus Christ.",
+     "text": "Suppose they have escaped the corruption of the world.",
      "indices": [
       0,
       1,
@@ -1095,7 +1016,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "They escaped through the knowledge of our Lord and Savior Jesus Christ.",
+     "indices": [
       10,
       11,
       12,
@@ -1109,17 +1035,27 @@
      ]
     },
     {
-     "text": "If they are tangled up in those defilements again and overcome, the last state has become worse for them than the first.",
+     "text": "Then they are entangled in it again.",
      "indices": [
       20,
       21,
       22,
       23,
       24,
-      25,
-      26,
       27,
-      28,
+      28
+     ]
+    },
+    {
+     "text": "They are overcome by it.",
+     "indices": [
+      25,
+      26
+     ]
+    },
+    {
+     "text": "Their final condition is worse than it was at first.",
+     "indices": [
       29,
       30,
       31,
@@ -1131,27 +1067,6 @@
       37,
       38
      ]
-    },
-    {
-     "text": "Jesus said that when an unclean spirit returns with seven others, the last state of that person is worse than the first.",
-     "indices": [
-      30,
-      33,
-      38
-     ]
-    },
-    {
-     "text": "Many read “they” as the false teachers; some read it as the people the false teachers lured.",
-     "indices": [
-      2
-     ]
-    },
-    {
-     "text": "Whether such people were ever truly born again is debated; the warning is plain: do not turn back.",
-     "indices": [
-      4,
-      28
-     ]
     }
    ]
   },
@@ -1161,6 +1076,18 @@
    ],
    "scripture": "It would have been better for them not to have known the way of righteousness than to have known it and then to turn away from the holy commandment passed on to them.",
    "lines": [
+    {
+     "text": "The holy commandment was passed on to them.",
+     "indices": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    },
     {
      "text": "It would have been better for them not to have known the way of righteousness.",
      "indices": [
@@ -1182,7 +1109,7 @@
      ]
     },
     {
-     "text": "That would be better than knowing it and turning back from the holy command handed on to them.",
+     "text": "That is better than to have known it and then turned away from the holy commandment.",
      "indices": [
       15,
       16,
@@ -1194,28 +1121,7 @@
       22,
       23,
       24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30,
-      31,
-      32
-     ]
-    },
-    {
-     "text": "More light brings more responsibility; Jesus said, “To whom much was given, much will be required.”",
-     "indices": [
-      4,
-      18
-     ]
-    },
-    {
-     "text": "The door back is still open while life lasts: Peter himself denied Jesus and was restored.",
-     "indices": [
-      23,
-      24
+      25
      ]
     }
    ]
@@ -1227,7 +1133,7 @@
    "scripture": "Of them the proverbs are true: “A dog returns to its vomit,” and, “A sow that is washed goes back to her wallowing in the mud.”",
    "lines": [
     {
-     "text": "The true proverb has happened to them.",
+     "text": "The proverbs, the wise sayings, are true of them.",
      "indices": [
       0,
       1,
@@ -1238,7 +1144,7 @@
      ]
     },
     {
-     "text": "Proverbs says, “A dog returns to its own vomit.”",
+     "text": "One says, “A dog returns to its vomit.”",
      "indices": [
       6,
       7,
@@ -1249,7 +1155,13 @@
      ]
     },
     {
-     "text": "Another saying goes, “A washed sow returns to wallowing in the mud.”",
+     "text": "A sow is a female pig.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "Another says, “A sow that is washed goes back to her wallowing in the mud.”",
      "indices": [
       12,
       13,
@@ -1265,13 +1177,6 @@
       23,
       24,
       25
-     ]
-    },
-    {
-     "text": "Washing the outside did not change the sow's nature; only a new heart from God changes a person.",
-     "indices": [
-      17,
-      22
      ]
     }
    ]

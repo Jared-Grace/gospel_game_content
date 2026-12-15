@@ -8,14 +8,19 @@
    "scripture": "Praise the LORD, all you nations! Extol Him, all you peoples!",
    "lines": [
     {
-     "text": "The psalm says, “Praise the LORD, all you nations! Extol Him, all you peoples!” — in Hebrew, “halelû ʾet-yhwh kol-gôyim shabbeḥûhû kol-hāʾummîm,” praise the LORD, all nations; laud Him, all peoples. This is the shortest psalm. Yet it reaches the widest. Every nation on earth is called to praise Israel’s God.",
+     "text": "Praise the LORD, all you nations!",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Extol Him, praise Him highly, all you peoples!",
+     "indices": [
       6,
       7,
       8,
@@ -32,7 +37,7 @@
    "scripture": "For great is His loving devotion toward us, and the faithfulness of the LORD endures forever. Hallelujah!",
    "lines": [
     {
-     "text": "The psalm says, “For great is His loving devotion toward us, and the faithfulness of the LORD endures forever.” — in Hebrew, “kî gābar ʿālênû ḥasdô weʾĕmet-yhwh leʿôlām,” for His covenant love has prevailed over us, and the truth of the LORD is forever. “Gābar” means to be strong, to win. His love has overpowered us. The nations should praise Him because of what He did for Israel: His love to one people is good news for all.",
+     "text": "His loving devotion toward us is great.",
      "indices": [
       0,
       1,
@@ -41,7 +46,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "The faithfulness of the LORD endures forever.",
+     "indices": [
       8,
       9,
       10,
@@ -53,7 +63,7 @@
      ]
     },
     {
-     "text": "The psalm says, “Hallelujah!” — in Hebrew, “halelû-yāh,” praise the LORD. Two verses are enough. His love and faithfulness are reason to praise without end.",
+     "text": "Hallelujah means praise the LORD!",
      "indices": [
       16
      ]

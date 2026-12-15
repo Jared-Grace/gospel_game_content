@@ -8,7 +8,7 @@
    "scripture": "Jesus went on from there and came to His hometown, accompanied by His disciples.",
    "lines": [
     {
-     "text": "Jesus went out from there.",
+     "text": "Jesus went on from there.",
      "indices": [
       0,
       1,
@@ -18,13 +18,13 @@
      ]
     },
     {
-     "text": "A hometown is the town where a person grew up; Jesus grew up in Nazareth.",
+     "text": "A hometown is the town where someone grew up.",
      "indices": [
       9
      ]
     },
     {
-     "text": "Jesus came into His hometown.",
+     "text": "He came to His hometown.",
      "indices": [
       5,
       6,
@@ -34,7 +34,7 @@
      ]
     },
     {
-     "text": "The disciples of Jesus followed Him.",
+     "text": "His disciples went with Him.",
      "indices": [
       10,
       11,
@@ -51,17 +51,18 @@
    "scripture": "When the Sabbath came, He began to teach in the synagogue, and many who heard Him were astonished. “Where did this man get these ideas?” they asked. “What is this wisdom He has been given? And how can He perform such miracles?",
    "lines": [
     {
-     "text": "The Sabbath came.",
+     "text": "The Sabbath is the day of rest.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "On the Sabbath, Jesus began to teach in the synagogue.",
      "indices": [
       0,
       1,
       2,
-      3
-     ]
-    },
-    {
-     "text": "Jesus began to teach in the synagogue in His hometown.",
-     "indices": [
+      3,
       4,
       5,
       6,
@@ -72,7 +73,7 @@
      ]
     },
     {
-     "text": "Many people heard Jesus and were astonished.",
+     "text": "Many who heard Him were astonished.",
      "indices": [
       11,
       12,
@@ -84,14 +85,7 @@
      ]
     },
     {
-     "text": "The people of His hometown said:",
-     "indices": [
-      25,
-      26
-     ]
-    },
-    {
-     "text": "\"Where did this man get these things?\"",
+     "text": "They asked, \"Where did this man get these ideas?\"",
      "indices": [
       18,
       19,
@@ -99,15 +93,13 @@
       21,
       22,
       23,
-      24
+      24,
+      25,
+      26
      ]
     },
     {
-     "text": "The people of His hometown said:",
-     "indices": []
-    },
-    {
-     "text": "\"What is the wisdom given to this man?\"",
+     "text": "They asked, \"What is this wisdom He has been given?\"",
      "indices": [
       27,
       28,
@@ -120,11 +112,7 @@
      ]
     },
     {
-     "text": "The people of His hometown said:",
-     "indices": []
-    },
-    {
-     "text": "\"What works of power are done by His hands!\"",
+     "text": "They asked, \"How can He do such miracles?\"",
      "indices": [
       35,
       36,
@@ -144,26 +132,32 @@
    "scripture": "Isn’t this the carpenter, the son of Mary and the brother of James, Joses, Judas, and Simon? Aren’t His sisters here with us as well?” And they took offense at Him.",
    "lines": [
     {
-     "text": "A carpenter is a man who builds things with wood.",
+     "text": "A carpenter is a man who builds with wood.",
      "indices": [
       3
      ]
     },
     {
-     "text": "The people of His hometown said:",
-     "indices": []
-    },
-    {
-     "text": "\"Is this not the carpenter, the son of Mary, and the brother of James, Joses, Judas, and Simon?\"",
+     "text": "They asked, \"Isn't this the carpenter?\"",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "They asked, \"Isn't He the son of Mary?\"",
+     "indices": [
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "They asked, \"Isn't He the brother of James, Joses, Judas, and Simon?\"",
+     "indices": [
       8,
       9,
       10,
@@ -176,11 +170,7 @@
      ]
     },
     {
-     "text": "The people of His hometown said:",
-     "indices": []
-    },
-    {
-     "text": "\"Are not His sisters here with us?\"",
+     "text": "They asked, \"Aren't His sisters here with us?\"",
      "indices": [
       17,
       18,
@@ -193,7 +183,7 @@
      ]
     },
     {
-     "text": "The people of His hometown took offense at Jesus.",
+     "text": "They took offense at Him; they turned against Him.",
      "indices": [
       25,
       26,
@@ -212,47 +202,52 @@
    "scripture": "Then Jesus said to them, “Only in his hometown, among his relatives, and in his own household is a prophet without honor.”",
    "lines": [
     {
-     "text": "A prophet is a person who speaks the words of God to people.",
+     "text": "A prophet is someone who speaks God's message.",
      "indices": [
       19
      ]
     },
     {
-     "text": "To honor someone means to respect that person.",
+     "text": "Honor is respect.",
      "indices": [
       21
      ]
     },
     {
-     "text": "Jesus said to the people of His hometown:",
+     "text": "Jesus said a prophet is without honor in his hometown.",
      "indices": [
       0,
       1,
       2,
       3,
-      4
-     ]
-    },
-    {
-     "text": "\"A prophet is not without honor, except in his hometown, among his relatives, and in his own house.\"",
-     "indices": [
+      4,
       5,
       6,
       7,
       8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
       17,
       18,
       19,
       20,
       21
+     ]
+    },
+    {
+     "text": "A prophet is without honor among his relatives.",
+     "indices": [
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "A prophet is without honor in his own household.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16
      ]
     }
    ]
@@ -264,7 +259,7 @@
    "scripture": "So He could not perform any miracles there, except to lay His hands on a few of the sick and heal them.",
    "lines": [
     {
-     "text": "Jesus was not able to do any work of power in His hometown.",
+     "text": "So Jesus could not do any miracles there.",
      "indices": [
       0,
       1,
@@ -277,7 +272,7 @@
      ]
     },
     {
-     "text": "Jesus only laid His hands on a few sick people and healed them.",
+     "text": "He only laid His hands on a few sick people.",
      "indices": [
       8,
       9,
@@ -289,7 +284,12 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "He healed them.",
+     "indices": [
       19,
       20,
       21
@@ -304,7 +304,13 @@
    "scripture": "And He was amazed at their unbelief. And He went around from village to village, teaching the people.",
    "lines": [
     {
-     "text": "Jesus was amazed because the people of His hometown did not believe.",
+     "text": "Unbelief is not believing.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "Jesus was amazed at their unbelief.",
      "indices": [
       0,
       1,
@@ -316,7 +322,7 @@
      ]
     },
     {
-     "text": "Jesus went around the villages in a circle, teaching.",
+     "text": "He went around from village to village.",
      "indices": [
       7,
       8,
@@ -325,7 +331,12 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "He taught the people.",
+     "indices": [
       15,
       16,
       17
@@ -340,7 +351,7 @@
    "scripture": "Then Jesus called the Twelve to Him and began to send them out two by two, giving them authority over unclean spirits.",
    "lines": [
     {
-     "text": "Jesus called the twelve to Him.",
+     "text": "Jesus called the Twelve to Him.",
      "indices": [
       0,
       1,
@@ -352,7 +363,7 @@
      ]
     },
     {
-     "text": "Jesus began to send the twelve out two by two.",
+     "text": "He began to send them out two by two.",
      "indices": [
       7,
       8,
@@ -366,7 +377,7 @@
      ]
     },
     {
-     "text": "Jesus gave the twelve authority over the unclean spirits.",
+     "text": "He gave them authority over unclean spirits.",
      "indices": [
       16,
       17,
@@ -386,13 +397,13 @@
    "scripture": "He instructed them to take nothing but a staff for the journey—no bread, no bag, no money in their belts— and to wear sandals, but not a second tunic.",
    "lines": [
     {
-     "text": "A staff is a long walking stick.",
+     "text": "A staff is a walking stick.",
      "indices": [
       8
      ]
     },
     {
-     "text": "Jesus commanded the twelve to take nothing for the way except a staff.",
+     "text": "Jesus told them to take nothing for the journey but a staff.",
      "indices": [
       0,
       1,
@@ -409,16 +420,21 @@
      ]
     },
     {
-     "text": "Jesus commanded the twelve to take no bread and no bag.",
+     "text": "They were to take no bread.",
      "indices": [
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "They were to take no bag.",
+     "indices": [
       14,
       15
      ]
     },
     {
-     "text": "Jesus commanded the twelve to take no money in their belts.",
+     "text": "They were to take no money in their belts.",
      "indices": [
       16,
       17,
@@ -428,7 +444,7 @@
      ]
     },
     {
-     "text": "Jesus commanded the twelve to wear sandals.",
+     "text": "They were to wear sandals.",
      "indices": [
       21,
       22,
@@ -437,17 +453,13 @@
      ]
     },
     {
-     "text": "A tunic is a shirt worn under the outer clothes.",
+     "text": "A tunic is a long shirt.",
      "indices": [
       29
      ]
     },
     {
-     "text": "Jesus said to the twelve:",
-     "indices": []
-    },
-    {
-     "text": "\"Do not put on two tunics.\"",
+     "text": "They were not to wear a second tunic.",
      "indices": [
       25,
       26,
@@ -465,24 +477,24 @@
    "scripture": "And He told them, “When you enter a house, stay there until you leave that area.",
    "lines": [
     {
-     "text": "Jesus said to the twelve:",
+     "text": "Jesus said, \"When you enter a house, stay there.\"",
      "indices": [
       0,
       1,
       2,
-      3
-     ]
-    },
-    {
-     "text": "\"Wherever you go into a house, stay there until you go out from that place.\"",
-     "indices": [
+      3,
       4,
       5,
       6,
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "They were to stay until they left that area.",
+     "indices": [
       11,
       12,
       13,
@@ -499,18 +511,19 @@
    "scripture": "If anyone will not welcome you or listen to you, shake the dust off your feet when you leave that place, as a testimony against them.”",
    "lines": [
     {
-     "text": "Jesus said to the twelve:",
-     "indices": []
-    },
-    {
-     "text": "\"Some place may not welcome you or listen to you.\"",
+     "text": "Some people may not welcome you.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Some people may not listen to you.",
+     "indices": [
       6,
       7,
       8,
@@ -518,11 +531,7 @@
      ]
     },
     {
-     "text": "Jesus said to the twelve:",
-     "indices": []
-    },
-    {
-     "text": "\"As you go out from there, shake off the dust under your feet as a testimony to them.\"",
+     "text": "Then shake the dust off your feet when you leave that place.",
      "indices": [
       10,
       11,
@@ -534,7 +543,18 @@
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "A testimony is a witness to what is true.",
+     "indices": [
+      23
+     ]
+    },
+    {
+     "text": "It will be a testimony against them.",
+     "indices": [
       21,
       22,
       23,
@@ -551,7 +571,7 @@
    "scripture": "So they set out and preached that the people should repent.",
    "lines": [
     {
-     "text": "The twelve went out.",
+     "text": "So they set out.",
      "indices": [
       0,
       1,
@@ -560,7 +580,13 @@
      ]
     },
     {
-     "text": "The twelve preached that people should repent — turn from sin back to God.",
+     "text": "To repent is to turn away from sin.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "They preached that the people should repent.",
      "indices": [
       4,
       5,
@@ -580,7 +606,7 @@
    "scripture": "They also drove out many demons and healed many of the sick, anointing them with oil.",
    "lines": [
     {
-     "text": "The twelve drove out many demons.",
+     "text": "They drove out many demons.",
      "indices": [
       0,
       1,
@@ -591,16 +617,14 @@
      ]
     },
     {
-     "text": "To anoint means to rub or pour oil on someone.",
+     "text": "To anoint is to put oil on someone.",
      "indices": [
       12
      ]
     },
     {
-     "text": "The twelve anointed many sick people with oil and healed them.",
+     "text": "They anointed many sick people with oil.",
      "indices": [
-      6,
-      7,
       8,
       9,
       10,
@@ -609,6 +633,17 @@
       13,
       14,
       15
+     ]
+    },
+    {
+     "text": "They healed many of the sick.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
      ]
     }
    ]
@@ -620,25 +655,7 @@
    "scripture": "Now King Herod heard about this, for Jesus’ name had become well known, and people were saying, “John the Baptist has risen from the dead! That is why miraculous powers are at work in him.”",
    "lines": [
     {
-     "text": "Herod was the king who ruled over Galilee.",
-     "indices": [
-      1,
-      2
-     ]
-    },
-    {
-     "text": "King Herod heard about Jesus.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5
-     ]
-    },
-    {
-     "text": "The name of Jesus had become known.",
+     "text": "Jesus' name had become well known.",
      "indices": [
       6,
       7,
@@ -650,17 +667,34 @@
      ]
     },
     {
-     "text": "Some people were saying:",
+     "text": "King Herod heard about this.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "John the Baptist had died.",
+     "indices": [
+      17,
+      18,
+      19,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "People were saying, \"John the Baptist has risen from the dead!\"",
      "indices": [
       13,
       14,
       15,
-      16
-     ]
-    },
-    {
-     "text": "\"John the Baptizer has been raised from the dead.\"",
-     "indices": [
+      16,
       17,
       18,
       19,
@@ -672,11 +706,7 @@
      ]
     },
     {
-     "text": "Some people were saying:",
-     "indices": []
-    },
-    {
-     "text": "\"That is why these powers are at work in him.\"",
+     "text": "They said that was why miraculous powers were at work in him.",
      "indices": [
       25,
       26,
@@ -699,38 +729,28 @@
    "scripture": "Others were saying, “He is Elijah,” and still others, “He is a prophet, like one of the prophets of old.”",
    "lines": [
     {
-     "text": "Elijah was a prophet of God who lived long before.",
+     "text": "Elijah was a prophet long ago.",
      "indices": [
       5
      ]
     },
     {
-     "text": "Other people were saying about Jesus:",
+     "text": "Others were saying, \"He is Elijah.\"",
      "indices": [
       0,
       1,
-      2
-     ]
-    },
-    {
-     "text": "\"He is Elijah.\"",
-     "indices": [
+      2,
       3,
       4,
       5
      ]
     },
     {
-     "text": "Still other people were saying about Jesus:",
+     "text": "Still others said, \"He is a prophet, like one of the prophets of old.\"",
      "indices": [
       6,
       7,
-      8
-     ]
-    },
-    {
-     "text": "\"He is a prophet, like one of the prophets.\"",
-     "indices": [
+      8,
       9,
       10,
       11,
@@ -753,7 +773,7 @@
    "scripture": "But when Herod heard this, he said, “John, whom I beheaded, has risen from the dead!”",
    "lines": [
     {
-     "text": "King Herod heard what the people were saying about Jesus.",
+     "text": "Herod heard this.",
      "indices": [
       0,
       1,
@@ -763,21 +783,16 @@
      ]
     },
     {
-     "text": "To behead someone means to cut off that person's head.",
+     "text": "To behead is to cut off the head.",
      "indices": [
       10
      ]
     },
     {
-     "text": "King Herod said:",
+     "text": "Herod said, \"John, whom I beheaded, has risen from the dead!\"",
      "indices": [
       5,
-      6
-     ]
-    },
-    {
-     "text": "\"John, whom I beheaded, he has been raised!\"",
-     "indices": [
+      6,
       7,
       8,
       9,
@@ -798,40 +813,9 @@
    "scripture": "For Herod himself had ordered that John be arrested and bound and imprisoned, on account of his brother Philip’s wife Herodias, whom Herod had married.",
    "lines": [
     {
-     "text": "Before this, King Herod himself had sent men to seize John.",
+     "text": "Herodias was the wife of Herod's brother Philip.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8
-     ]
-    },
-    {
-     "text": "King Herod had tied up John in prison.",
-     "indices": [
-      9,
-      10,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "Herod did this because of Herodias.",
-     "indices": [
-      13,
-      14,
       15,
-      20
-     ]
-    },
-    {
-     "text": "Herodias was the wife of Philip, the brother of Herod.",
-     "indices": [
       16,
       17,
       18,
@@ -847,6 +831,36 @@
       23,
       24
      ]
+    },
+    {
+     "text": "Herod himself had ordered John to be arrested.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "John was bound and put in prison.",
+     "indices": [
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "This was because of Herodias.",
+     "indices": [
+      13,
+      14
+     ]
     }
    ]
   },
@@ -857,19 +871,20 @@
    "scripture": "For John had been telling Herod, “It is not lawful for you to have your brother’s wife!”",
    "lines": [
     {
-     "text": "John had been saying to King Herod:",
+     "text": "Lawful means allowed by God's law.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "John had been telling Herod, \"It is not lawful for you to have your brother's wife!\"",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5
-     ]
-    },
-    {
-     "text": "\"It is not lawful for you to have the wife of your brother.\"",
-     "indices": [
+      5,
       6,
       7,
       8,
@@ -893,7 +908,13 @@
    "scripture": "So Herodias held a grudge against John and wanted to kill him. But she had been unable, because Herod feared John and protected him, knowing that he was a righteous and holy man. When he heard John’s words, he was greatly perplexed; yet he listened to him gladly.",
    "lines": [
     {
-     "text": "Herodias held a grudge against John.",
+     "text": "A grudge is anger kept for a long time.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "So Herodias held a grudge against John.",
      "indices": [
       0,
       1,
@@ -905,13 +926,18 @@
      ]
     },
     {
-     "text": "Herodias wanted to kill John, but she was not able to.",
+     "text": "She wanted to kill him.",
      "indices": [
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "But she had not been able to.",
+     "indices": [
       12,
       13,
       14,
@@ -920,37 +946,16 @@
      ]
     },
     {
-     "text": "A righteous man is a man who does what is right before God.",
-     "indices": [
-      29
-     ]
-    },
-    {
-     "text": "A holy man is a man set apart for God.",
-     "indices": [
-      31
-     ]
-    },
-    {
-     "text": "King Herod feared John, because Herod knew John was a righteous and holy man.",
+     "text": "Herod feared John.",
      "indices": [
       17,
       18,
       19,
-      20,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30,
-      31,
-      32
+      20
      ]
     },
     {
-     "text": "King Herod kept John safe.",
+     "text": "Herod protected John.",
      "indices": [
       21,
       22,
@@ -958,7 +963,26 @@
      ]
     },
     {
-     "text": "When King Herod heard John, Herod was very confused.",
+     "text": "Herod knew John was a righteous man, a man who did right.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      32
+     ]
+    },
+    {
+     "text": "Herod knew John was a holy man.",
+     "indices": [
+      30,
+      31
+     ]
+    },
+    {
+     "text": "When Herod heard John's words, he was greatly perplexed, confused.",
      "indices": [
       33,
       34,
@@ -972,7 +996,7 @@
      ]
     },
     {
-     "text": "Yet King Herod was glad to listen to John.",
+     "text": "Yet he listened to John gladly.",
      "indices": [
       42,
       43,
@@ -991,19 +1015,25 @@
    "scripture": "On Herod’s birthday, her opportunity arose. Herod held a banquet for his nobles and military commanders and the leading men of Galilee.",
    "lines": [
     {
-     "text": "A good day came for Herodias.",
+     "text": "Herodias got her chance on Herod's birthday.",
      "indices": [
+      0,
+      1,
+      2,
       3,
       4,
       5
      ]
     },
     {
-     "text": "On his birthday, King Herod made a feast.",
+     "text": "A banquet is a large feast.",
      "indices": [
-      0,
-      1,
-      2,
+      9
+     ]
+    },
+    {
+     "text": "Herod held a banquet.",
+     "indices": [
       6,
       7,
       8,
@@ -1011,14 +1041,30 @@
      ]
     },
     {
-     "text": "King Herod made the feast for his great men, his army commanders, and the leading men of Galilee.",
+     "text": "Nobles are important men in a kingdom.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "The banquet was for his nobles.",
      "indices": [
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "It was for his army commanders.",
+     "indices": [
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "It was for the leading men of Galilee.",
+     "indices": [
       16,
       17,
       18,
@@ -1036,7 +1082,7 @@
    "scripture": "When the daughter of Herodias came and danced, she pleased Herod and his guests, and the king said to the girl, “Ask me for whatever you wish, and I will give it to you.”",
    "lines": [
     {
-     "text": "The daughter of Herodias came in and danced.",
+     "text": "The daughter of Herodias came and danced.",
      "indices": [
       0,
       1,
@@ -1049,7 +1095,7 @@
      ]
     },
     {
-     "text": "The dance of the girl pleased King Herod and the men eating with him.",
+     "text": "She pleased Herod and his guests.",
      "indices": [
       8,
       9,
@@ -1060,7 +1106,7 @@
      ]
     },
     {
-     "text": "King Herod said to the girl:",
+     "text": "The king said to the girl, \"Ask me for whatever you wish.\"",
      "indices": [
       14,
       15,
@@ -1068,18 +1114,18 @@
       17,
       18,
       19,
-      20
-     ]
-    },
-    {
-     "text": "\"Ask me for whatever you want, and I will give it to you.\"",
-     "indices": [
+      20,
       21,
       22,
       23,
       24,
       25,
-      26,
+      26
+     ]
+    },
+    {
+     "text": "He said, \"I will give it to you.\"",
+     "indices": [
       27,
       28,
       29,
@@ -1098,24 +1144,19 @@
    "scripture": "And he swore to her, “Whatever you ask of me, I will give you, up to half my kingdom!”",
    "lines": [
     {
-     "text": "To swear means to make a strong promise.",
+     "text": "To swear is to make a strong promise.",
      "indices": [
       2
      ]
     },
     {
-     "text": "King Herod swore to the girl again and again:",
+     "text": "He swore to her, \"Whatever you ask of me, I will give you.\"",
      "indices": [
       0,
       1,
       2,
       3,
-      4
-     ]
-    },
-    {
-     "text": "\"Whatever you ask me, I will give you, up to half of my kingdom.\"",
-     "indices": [
+      4,
       5,
       6,
       7,
@@ -1124,7 +1165,12 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "He would give up to half his kingdom.",
+     "indices": [
       14,
       15,
       16,
@@ -1141,21 +1187,21 @@
    "scripture": "Then she went out and asked her mother, “What should I request?” And her mother answered, “The head of John the Baptist.”",
    "lines": [
     {
-     "text": "The girl went out and said to her mother Herodias:",
+     "text": "She went out.",
      "indices": [
       0,
       1,
       2,
-      3,
-      4,
-      5,
-      6,
-      7
+      3
      ]
     },
     {
-     "text": "\"What should I ask for?\"",
+     "text": "She asked her mother, \"What should I ask for?\"",
      "indices": [
+      4,
+      5,
+      6,
+      7,
       8,
       9,
       10,
@@ -1163,17 +1209,12 @@
      ]
     },
     {
-     "text": "Herodias said to the girl:",
+     "text": "Her mother answered, \"The head of John the Baptist.\"",
      "indices": [
       12,
       13,
       14,
-      15
-     ]
-    },
-    {
-     "text": "\"The head of John the Baptizer.\"",
-     "indices": [
+      15,
       16,
       17,
       18,
@@ -1191,7 +1232,7 @@
    "scripture": "At once the girl hurried back to the king with her request: “I want you to give me the head of John the Baptist on a platter immediately.”",
    "lines": [
     {
-     "text": "Immediately the girl hurried in to King Herod.",
+     "text": "At once the girl hurried back to the king.",
      "indices": [
       0,
       1,
@@ -1201,25 +1242,20 @@
       5,
       6,
       7,
-      8
-     ]
-    },
-    {
-     "text": "A platter is a large flat plate.",
-     "indices": [
-      26
-     ]
-    },
-    {
-     "text": "The girl asked King Herod:",
-     "indices": [
+      8,
       9,
       10,
       11
      ]
     },
     {
-     "text": "\"I want you to give me at once the head of John the Baptist on a platter.\"",
+     "text": "A platter is a large plate.",
+     "indices": [
+      26
+     ]
+    },
+    {
+     "text": "She said, \"I want you to give me the head of John the Baptist on a platter.\"",
      "indices": [
       12,
       13,
@@ -1235,7 +1271,12 @@
       23,
       24,
       25,
-      26,
+      26
+     ]
+    },
+    {
+     "text": "She wanted it right away.",
+     "indices": [
       27
      ]
     }
@@ -1248,7 +1289,7 @@
    "scripture": "The king was consumed with sorrow, but because of his oaths and his guests, he did not want to refuse her.",
    "lines": [
     {
-     "text": "King Herod became very sad.",
+     "text": "The king was filled with sorrow.",
      "indices": [
       0,
       1,
@@ -1259,27 +1300,20 @@
      ]
     },
     {
-     "text": "An oath is a strong promise that a person swears.",
+     "text": "He had made oaths, strong promises.",
      "indices": [
+      9,
       10
      ]
     },
     {
-     "text": "King Herod had sworn oaths, and his guests were eating with him.",
+     "text": "Because of his oaths, he did not want to refuse her.",
      "indices": [
+      6,
       7,
       8,
       9,
       10,
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "Because of the oaths and the guests, King Herod did not want to refuse the girl.",
-     "indices": [
-      6,
       14,
       15,
       16,
@@ -1287,6 +1321,14 @@
       18,
       19,
       20
+     ]
+    },
+    {
+     "text": "Because of his guests, he did not want to refuse her.",
+     "indices": [
+      11,
+      12,
+      13
      ]
     }
    ]
@@ -1298,22 +1340,13 @@
    "scripture": "So without delay, the king commanded that John’s head be brought in. He sent an executioner, who went and beheaded him in the prison.",
    "lines": [
     {
-     "text": "Immediately King Herod sent a soldier of his guard.",
+     "text": "So at once the king commanded that John's head be brought in.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      12,
-      13,
-      14,
-      15
-     ]
-    },
-    {
-     "text": "King Herod commanded the soldier to bring the head of John.",
-     "indices": [
       5,
       6,
       7,
@@ -1324,7 +1357,22 @@
      ]
     },
     {
-     "text": "The soldier went and beheaded John in the prison.",
+     "text": "An executioner is a man who puts people to death.",
+     "indices": [
+      15
+     ]
+    },
+    {
+     "text": "He sent an executioner.",
+     "indices": [
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "The executioner beheaded John in the prison.",
      "indices": [
       16,
       17,
@@ -1345,7 +1393,7 @@
    "scripture": "The man brought John’s head on a platter and presented it to the girl, who gave it to her mother.",
    "lines": [
     {
-     "text": "The soldier brought the head of John on a platter.",
+     "text": "The man brought John's head on a platter.",
      "indices": [
       0,
       1,
@@ -1358,7 +1406,7 @@
      ]
     },
     {
-     "text": "The soldier gave the head to the girl.",
+     "text": "He gave it to the girl.",
      "indices": [
       8,
       9,
@@ -1369,7 +1417,7 @@
      ]
     },
     {
-     "text": "The girl gave the head to her mother Herodias.",
+     "text": "She gave it to her mother.",
      "indices": [
       14,
       15,
@@ -1388,7 +1436,7 @@
    "scripture": "When John’s disciples heard about this, they came and took his body and placed it in a tomb.",
    "lines": [
     {
-     "text": "The disciples of John heard about this.",
+     "text": "John's disciples heard about this.",
      "indices": [
       0,
       1,
@@ -1399,7 +1447,7 @@
      ]
     },
     {
-     "text": "The disciples of John came and took up the dead body of John.",
+     "text": "They came and took his body.",
      "indices": [
       6,
       7,
@@ -1410,7 +1458,7 @@
      ]
     },
     {
-     "text": "The disciples of John laid the body in a tomb.",
+     "text": "They placed it in a tomb.",
      "indices": [
       12,
       13,
@@ -1429,7 +1477,7 @@
    "scripture": "Meanwhile, the apostles gathered around Jesus and brought Him news of all they had done and taught.",
    "lines": [
     {
-     "text": "The apostles gathered together to Jesus.",
+     "text": "Meanwhile, the apostles gathered around Jesus.",
      "indices": [
       0,
       1,
@@ -1440,7 +1488,7 @@
      ]
     },
     {
-     "text": "The apostles told Jesus all that they had done and all that they had taught.",
+     "text": "They told Him all they had done.",
      "indices": [
       6,
       7,
@@ -1450,7 +1498,12 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "They told Him all they had taught.",
+     "indices": [
       15,
       16
      ]
@@ -1464,36 +1517,6 @@
    "scripture": "And He said to them, “Come with Me privately to a solitary place, and let us rest for a while.” For many people were coming and going, and they did not even have time to eat.",
    "lines": [
     {
-     "text": "Jesus said to the apostles:",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4
-     ]
-    },
-    {
-     "text": "\"Come away, you alone, to a lonely place, and rest a little while.\"",
-     "indices": [
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19
-     ]
-    },
-    {
      "text": "Many people were coming and going.",
      "indices": [
       20,
@@ -1506,7 +1529,7 @@
      ]
     },
     {
-     "text": "The apostles did not even have time to eat.",
+     "text": "They did not even have time to eat.",
      "indices": [
       27,
       28,
@@ -1518,6 +1541,43 @@
       34,
       35
      ]
+    },
+    {
+     "text": "A solitary place is a quiet place away from people.",
+     "indices": [
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Jesus said, \"Come with Me privately to a solitary place.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "He said, \"Let us rest for a while.\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
     }
    ]
   },
@@ -1528,7 +1588,7 @@
    "scripture": "So they went away in a boat by themselves to a solitary place.",
    "lines": [
     {
-     "text": "Jesus and the apostles went away alone in the boat to a lonely place.",
+     "text": "So they went away by themselves in a boat to a solitary place.",
      "indices": [
       0,
       1,
@@ -1554,7 +1614,7 @@
    "scripture": "But many people saw them leaving and recognized them. They ran together on foot from all the towns and arrived before them.",
    "lines": [
     {
-     "text": "Many people saw Jesus and the apostles going.",
+     "text": "Many people saw them leaving.",
      "indices": [
       0,
       1,
@@ -1565,7 +1625,7 @@
      ]
     },
     {
-     "text": "Many people knew who they were.",
+     "text": "They recognized them.",
      "indices": [
       6,
       7,
@@ -1573,7 +1633,7 @@
      ]
     },
     {
-     "text": "The people ran together there on foot from all the towns.",
+     "text": "They ran together on foot from all the towns.",
      "indices": [
       9,
       10,
@@ -1587,7 +1647,7 @@
      ]
     },
     {
-     "text": "The people got there before Jesus and the apostles.",
+     "text": "They arrived first.",
      "indices": [
       18,
       19,
@@ -1604,12 +1664,17 @@
    "scripture": "When Jesus stepped ashore and saw a large crowd, He had compassion on them, because they were like sheep without a shepherd. And He began to teach them many things.",
    "lines": [
     {
-     "text": "Jesus got out of the boat and saw a large crowd.",
+     "text": "Jesus stepped ashore.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "He saw a large crowd.",
+     "indices": [
       4,
       5,
       6,
@@ -1618,7 +1683,13 @@
      ]
     },
     {
-     "text": "Jesus was moved with compassion for the people in the crowd.",
+     "text": "Compassion is a deep care that wants to help.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "He had compassion on them.",
      "indices": [
       9,
       10,
@@ -1628,13 +1699,13 @@
      ]
     },
     {
-     "text": "A shepherd is a man who leads, feeds, and protects sheep.",
+     "text": "A shepherd is someone who cares for sheep.",
      "indices": [
       21
      ]
     },
     {
-     "text": "The people in the crowd were like sheep that have no shepherd.",
+     "text": "They were like sheep without a shepherd.",
      "indices": [
       14,
       15,
@@ -1647,7 +1718,7 @@
      ]
     },
     {
-     "text": "Jesus began to teach the people in the crowd many things.",
+     "text": "He began to teach them many things.",
      "indices": [
       22,
       23,
@@ -1668,7 +1739,7 @@
    "scripture": "By now the hour was already late. So the disciples came to Jesus and said, “This is a desolate place, and the hour is already late.",
    "lines": [
     {
-     "text": "It was already late in the day.",
+     "text": "By now it was already late.",
      "indices": [
       0,
       1,
@@ -1680,26 +1751,37 @@
      ]
     },
     {
-     "text": "The disciples of Jesus came to Him and said:",
+     "text": "So the disciples came to Jesus.",
      "indices": [
       7,
       8,
       9,
       10,
       11,
-      12,
-      13,
-      14
+      12
      ]
     },
     {
-     "text": "\"This place is lonely, and it is already late.\"",
+     "text": "A desolate place is an empty place.",
      "indices": [
+      18
+     ]
+    },
+    {
+     "text": "They said, \"This is a desolate place.\"",
+     "indices": [
+      13,
+      14,
       15,
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "They said, \"The hour is already late.\"",
+     "indices": [
       20,
       21,
       22,
@@ -1717,15 +1799,16 @@
    "scripture": "Dismiss the crowd so they can go to the surrounding countryside and villages and buy themselves something to eat.”",
    "lines": [
     {
-     "text": "The disciples said to Jesus:",
-     "indices": []
-    },
-    {
-     "text": "\"Send the people away, so that they can go into the fields and villages around here and buy themselves something to eat.\"",
+     "text": "They said, \"Send the crowd away.\"",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "Then the people could go to the countryside and villages around.",
+     "indices": [
       3,
       4,
       5,
@@ -1735,7 +1818,12 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "They could buy themselves something to eat.",
+     "indices": [
       13,
       14,
       15,
@@ -1753,17 +1841,12 @@
    "scripture": "But Jesus told them, “You give them something to eat.” They asked Him, “Should we go out and spend two hundred denarii to give all of them bread to eat?”",
    "lines": [
     {
-     "text": "Jesus answered the disciples:",
+     "text": "But Jesus told them, \"You give them something to eat.\"",
      "indices": [
       0,
       1,
       2,
-      3
-     ]
-    },
-    {
-     "text": "\"You give them something to eat.\"",
-     "indices": [
+      3,
       4,
       5,
       6,
@@ -1773,22 +1856,17 @@
      ]
     },
     {
-     "text": "A denarius was a silver coin, about the pay for one day of work.",
+     "text": "A denarius was a coin, about one day's pay.",
      "indices": [
       21
      ]
     },
     {
-     "text": "The disciples said to Jesus:",
+     "text": "They asked, \"Should we spend two hundred denarii to give them all bread to eat?\"",
      "indices": [
       10,
       11,
-      12
-     ]
-    },
-    {
-     "text": "\"Shall we go and buy two hundred denarii worth of bread and give it to them to eat?\"",
-     "indices": [
+      12,
       13,
       14,
       15,
@@ -1817,15 +1895,13 @@
    "scripture": "“Go and see how many loaves you have,” He told them. And after checking, they said, “Five—and two fish.”",
    "lines": [
     {
-     "text": "Jesus said to the disciples:",
+     "text": "A loaf is a piece of baked bread.",
      "indices": [
-      8,
-      9,
-      10
+      5
      ]
     },
     {
-     "text": "\"How many loaves of bread do you have? Go and see.\"",
+     "text": "Jesus told them, \"Go and see how many loaves you have.\"",
      "indices": [
       0,
       1,
@@ -1834,11 +1910,14 @@
       4,
       5,
       6,
-      7
+      7,
+      8,
+      9,
+      10
      ]
     },
     {
-     "text": "The disciples found out.",
+     "text": "They checked.",
      "indices": [
       11,
       12,
@@ -1846,15 +1925,10 @@
      ]
     },
     {
-     "text": "The disciples said to Jesus:",
+     "text": "They said, \"Five loaves and two fish.\"",
      "indices": [
       14,
-      15
-     ]
-    },
-    {
-     "text": "\"Five, and two fish.\"",
-     "indices": [
+      15,
       16,
       17,
       18,
@@ -1870,7 +1944,7 @@
    "scripture": "Then Jesus directed them to have the people sit in groups on the green grass.",
    "lines": [
     {
-     "text": "Jesus commanded the disciples to have all the people sit down in groups on the green grass.",
+     "text": "Jesus told them to have the people sit in groups on the green grass.",
      "indices": [
       0,
       1,
@@ -1898,7 +1972,7 @@
    "scripture": "So they sat down in groups of hundreds and fifties.",
    "lines": [
     {
-     "text": "The people sat down in groups, by hundreds and by fifties.",
+     "text": "So they sat down in groups of hundreds and fifties.",
      "indices": [
       0,
       1,
@@ -1934,7 +2008,7 @@
      ]
     },
     {
-     "text": "Jesus looked up to heaven.",
+     "text": "He looked up to heaven.",
      "indices": [
       8,
       9,
@@ -1944,18 +2018,17 @@
      ]
     },
     {
-     "text": "A blessing is a prayer that praises God and thanks God.",
-     "indices": [
-      16
-     ]
-    },
-    {
-     "text": "Jesus spoke a blessing and broke the loaves.",
+     "text": "He spoke a blessing.",
      "indices": [
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "He broke the loaves.",
+     "indices": [
       17,
       18,
       19,
@@ -1963,7 +2036,7 @@
      ]
     },
     {
-     "text": "Jesus kept giving the loaves to His disciples, so that the disciples would set them before the people.",
+     "text": "He gave them to His disciples to set before the people.",
      "indices": [
       21,
       22,
@@ -1980,7 +2053,7 @@
      ]
     },
     {
-     "text": "Jesus also divided the two fish among all the people.",
+     "text": "He divided the two fish among them all.",
      "indices": [
       33,
       34,
@@ -2003,18 +2076,23 @@
    "scripture": "They all ate and were satisfied, and the disciples picked up twelve basketfuls of broken pieces of bread and fish.",
    "lines": [
     {
-     "text": "All the people ate, and all the people were filled.",
+     "text": "They all ate.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "They were satisfied, full.",
+     "indices": [
       3,
       4,
       5
      ]
     },
     {
-     "text": "Afterward, the broken pieces of bread were picked up, and they filled twelve baskets.",
+     "text": "The disciples picked up twelve baskets full of broken pieces of bread and fish.",
      "indices": [
       6,
       7,
@@ -2027,12 +2105,7 @@
       14,
       15,
       16,
-      17
-     ]
-    },
-    {
-     "text": "Pieces of the fish were picked up too.",
-     "indices": [
+      17,
       18,
       19
      ]
@@ -2046,7 +2119,7 @@
    "scripture": "And there were five thousand men who had eaten the loaves.",
    "lines": [
     {
-     "text": "Five thousand men ate the loaves.",
+     "text": "Five thousand men had eaten the loaves.",
      "indices": [
       0,
       1,
@@ -2070,13 +2143,7 @@
    "scripture": "Immediately Jesus made His disciples get into the boat and go on ahead of Him to Bethsaida, while He dismissed the crowd.",
    "lines": [
     {
-     "text": "Bethsaida was a town on the shore of the Sea of Galilee.",
-     "indices": [
-      16
-     ]
-    },
-    {
-     "text": "Immediately Jesus made His disciples get into the boat.",
+     "text": "At once Jesus made His disciples get into the boat.",
      "indices": [
       0,
       1,
@@ -2090,7 +2157,7 @@
      ]
     },
     {
-     "text": "Jesus made His disciples go ahead of Him to the other side of the sea, toward Bethsaida.",
+     "text": "They were to go ahead of Him to Bethsaida.",
      "indices": [
       9,
       10,
@@ -2103,7 +2170,7 @@
      ]
     },
     {
-     "text": "Meanwhile Jesus Himself sent the crowd away.",
+     "text": "Meanwhile He sent the crowd away.",
      "indices": [
       17,
       18,
@@ -2121,7 +2188,7 @@
    "scripture": "After bidding them farewell, He went up on the mountain to pray.",
    "lines": [
     {
-     "text": "Jesus said goodbye to the people.",
+     "text": "He said goodbye to them.",
      "indices": [
       0,
       1,
@@ -2130,7 +2197,7 @@
      ]
     },
     {
-     "text": "Then Jesus went away up the mountain to pray.",
+     "text": "He went up on the mountain to pray.",
      "indices": [
       4,
       5,
@@ -2159,7 +2226,7 @@
      ]
     },
     {
-     "text": "The boat with the disciples was in the middle of the sea.",
+     "text": "The boat was in the middle of the sea.",
      "indices": [
       3,
       4,
@@ -2173,7 +2240,7 @@
      ]
     },
     {
-     "text": "Jesus was alone on the land.",
+     "text": "Jesus was alone on land.",
      "indices": [
       12,
       13,
@@ -2194,7 +2261,18 @@
    "scripture": "He could see that the disciples were straining to row, because the wind was against them. About the fourth watch of the night, Jesus went out to them, walking on the sea. He intended to pass by them, but when they saw Him walking on the sea, they cried out, thinking He was a ghost— for they all saw Him and were terrified. But Jesus spoke up at once: “Take courage! It is I. Do not be afraid.”",
    "lines": [
     {
-     "text": "Jesus saw the disciples being tormented as they rowed the boat.",
+     "text": "The wind was against the disciples.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Jesus could see them straining to row.",
      "indices": [
       0,
       1,
@@ -2209,25 +2287,18 @@
      ]
     },
     {
-     "text": "The wind was blowing against the disciples.",
+     "text": "The fourth watch of the night is the time just before dawn.",
      "indices": [
-      10,
-      11,
-      12,
-      13,
-      14,
-      15
-     ]
-    },
-    {
-     "text": "The night was split into four watches. The fourth watch was the last part of the night, before morning.",
-     "indices": [
+      17,
       18,
-      19
+      19,
+      20,
+      21,
+      22
      ]
     },
     {
-     "text": "About the fourth watch of the night, Jesus came to the disciples.",
+     "text": "About the fourth watch of the night, Jesus went out to them.",
      "indices": [
       16,
       17,
@@ -2244,7 +2315,7 @@
      ]
     },
     {
-     "text": "Jesus came walking on the sea.",
+     "text": "He was walking on the sea.",
      "indices": [
       28,
       29,
@@ -2253,7 +2324,7 @@
      ]
     },
     {
-     "text": "Jesus wanted to pass by the disciples.",
+     "text": "He meant to pass by them.",
      "indices": [
       32,
       33,
@@ -2264,7 +2335,7 @@
      ]
     },
     {
-     "text": "The disciples saw Jesus walking on the sea.",
+     "text": "They saw Him walking on the sea.",
      "indices": [
       38,
       39,
@@ -2278,13 +2349,7 @@
      ]
     },
     {
-     "text": "A ghost is the spirit of a dead person that people think they see.",
-     "indices": [
-      54
-     ]
-    },
-    {
-     "text": "The disciples thought that Jesus was a ghost.",
+     "text": "They thought He was a ghost.",
      "indices": [
       50,
       51,
@@ -2294,7 +2359,7 @@
      ]
     },
     {
-     "text": "The disciples cried out.",
+     "text": "They cried out.",
      "indices": [
       47,
       48,
@@ -2302,7 +2367,7 @@
      ]
     },
     {
-     "text": "All the disciples saw Jesus, and all the disciples were terrified.",
+     "text": "They all saw Him and were terrified.",
      "indices": [
       55,
       56,
@@ -2315,28 +2380,29 @@
      ]
     },
     {
-     "text": "Immediately Jesus spoke with the disciples.",
+     "text": "At once Jesus spoke up, \"Take courage!\"",
      "indices": [
       63,
       64,
       65,
       66,
       67,
-      68
+      68,
+      69,
+      70
      ]
     },
     {
-     "text": "Jesus said to the disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"Take courage! It is I. Do not fear.\"",
+     "text": "He said, \"It is I.\"",
      "indices": [
-      69,
-      70,
       71,
       72,
-      73,
+      73
+     ]
+    },
+    {
+     "text": "He said, \"Do not be afraid.\"",
+     "indices": [
       74,
       75,
       76,
@@ -2353,7 +2419,7 @@
    "scripture": "Then He climbed into the boat with them, and the wind died down. And the disciples were utterly astounded, for they had not understood about the loaves, but their hearts had been hardened.",
    "lines": [
     {
-     "text": "Jesus went up into the boat to the disciples.",
+     "text": "Then He climbed into the boat with them.",
      "indices": [
       0,
       1,
@@ -2366,7 +2432,7 @@
      ]
     },
     {
-     "text": "The wind stopped.",
+     "text": "The wind died down.",
      "indices": [
       8,
       9,
@@ -2376,7 +2442,7 @@
      ]
     },
     {
-     "text": "The disciples were amazed within themselves, very much, beyond measure.",
+     "text": "The disciples were completely astounded, amazed.",
      "indices": [
       13,
       14,
@@ -2387,7 +2453,7 @@
      ]
     },
     {
-     "text": "The disciples had not understood what happened with the loaves.",
+     "text": "They had not understood about the loaves.",
      "indices": [
       19,
       20,
@@ -2400,7 +2466,7 @@
      ]
     },
     {
-     "text": "Instead, the hearts of the disciples were hardened.",
+     "text": "Their hearts had been hardened, made stubborn.",
      "indices": [
       27,
       28,
@@ -2419,19 +2485,18 @@
    "scripture": "When they had crossed over, they landed at Gennesaret and moored the boat.",
    "lines": [
     {
-     "text": "Gennesaret was a plain on the shore of the Sea of Galilee.",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "Jesus and the disciples crossed over to the land and came to Gennesaret.",
+     "text": "They crossed over.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "They landed at Gennesaret.",
+     "indices": [
       5,
       6,
       7,
@@ -2439,7 +2504,7 @@
      ]
     },
     {
-     "text": "Jesus and the disciples tied up the boat at the shore.",
+     "text": "They tied up the boat.",
      "indices": [
       9,
       10,
@@ -2457,7 +2522,7 @@
    "scripture": "As soon as they got out of the boat, the people recognized Jesus and ran through that whole region, carrying the sick on mats to wherever they heard He was.",
    "lines": [
     {
-     "text": "Jesus and the disciples got out of the boat.",
+     "text": "They got out of the boat.",
      "indices": [
       0,
       1,
@@ -2471,7 +2536,7 @@
      ]
     },
     {
-     "text": "Immediately the people knew who Jesus was.",
+     "text": "At once the people recognized Jesus.",
      "indices": [
       9,
       10,
@@ -2480,7 +2545,7 @@
      ]
     },
     {
-     "text": "The people ran around that whole region.",
+     "text": "They ran through that whole region.",
      "indices": [
       13,
       14,
@@ -2491,7 +2556,7 @@
      ]
     },
     {
-     "text": "The people began to carry sick people on mats to wherever they heard Jesus was.",
+     "text": "They carried the sick on mats to wherever they heard He was.",
      "indices": [
       19,
       20,
@@ -2515,9 +2580,8 @@
    "scripture": "And wherever He went—villages and towns and countrysides—they laid the sick in the marketplaces and begged Him just to let them touch the fringe of His cloak. And all who touched Him were healed.",
    "lines": [
     {
-     "text": "Jesus went into villages, towns, and the countryside.",
+     "text": "Jesus went into villages, towns, and countryside.",
      "indices": [
-      0,
       1,
       2,
       3,
@@ -2529,8 +2593,12 @@
      ]
     },
     {
-     "text": "Wherever Jesus went, the people laid sick people in the marketplaces.",
+     "text": "Wherever He went, they laid the sick in the marketplaces.",
      "indices": [
+      0,
+      1,
+      2,
+      3,
       9,
       10,
       11,
@@ -2541,7 +2609,13 @@
      ]
     },
     {
-     "text": "The people begged Jesus to let the sick people touch even just the edge of His clothes.",
+     "text": "The fringe is the edge of a cloak.",
+     "indices": [
+      25
+     ]
+    },
+    {
+     "text": "They begged Him to let them just touch the fringe of His cloak.",
      "indices": [
       16,
       17,
@@ -2559,7 +2633,7 @@
      ]
     },
     {
-     "text": "All the sick people who touched Jesus were saved.",
+     "text": "All who touched Him were healed.",
      "indices": [
       29,
       30,

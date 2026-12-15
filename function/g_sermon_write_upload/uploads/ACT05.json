@@ -8,7 +8,7 @@
    "scripture": "Now a man named Ananias, together with his wife Sapphira, also sold a piece of property.",
    "lines": [
     {
-     "text": "Now a man named Ananias, together with his wife Sapphira, also sold a piece of property, as Barnabas had done.",
+     "text": "A man named Ananias had a wife named Sapphira.",
      "indices": [
       0,
       1,
@@ -19,7 +19,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "Ananias and Sapphira sold a piece of property.",
+     "indices": [
       10,
       11,
       12,
@@ -37,13 +42,8 @@
    "scripture": "With his wife’s full knowledge, he kept back some of the proceeds for himself, but brought a portion and laid it at the apostles’ feet.",
    "lines": [
     {
-     "text": "With his wife Sapphira’s full knowledge, Ananias kept back some of the proceeds for himself — the Greek word means to secretly take for yourself.",
+     "text": "Ananias kept back some of the money for himself.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
       5,
       6,
       7,
@@ -56,12 +56,27 @@
      ]
     },
     {
-     "text": "But Ananias brought a portion and laid it at the apostles’ feet, as if it were the whole price.",
+     "text": "His wife fully knew about it.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "He brought only a part of the money.",
      "indices": [
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "He laid it at the apostles' feet.",
+     "indices": [
       18,
       19,
       20,
@@ -80,18 +95,17 @@
    "scripture": "Then Peter said, “Ananias, how is it that Satan has filled your heart to lie to the Holy Spirit and withhold some of the proceeds from the land?",
    "lines": [
     {
-     "text": "Satan is the devil, the enemy of God, who tempts people to sin.",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "Then Peter said, “Ananias, how is it that Satan has filled your heart to lie to the Holy Spirit and withhold some of the proceeds from the land?”",
+     "text": "Peter spoke to Ananias.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Peter asked how Satan had filled Ananias's heart.",
+     "indices": [
       4,
       5,
       6,
@@ -100,13 +114,23 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "Ananias lied to the Holy Spirit.",
+     "indices": [
       13,
       14,
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "Ananias kept back some of the money from the land.",
+     "indices": [
       19,
       20,
       21,
@@ -116,16 +140,6 @@
       25,
       26,
       27
-     ]
-    },
-    {
-     "text": "Ananias told his lie to the apostles, but Peter said it was a lie to the Holy Spirit.",
-     "indices": [
-      14,
-      15,
-      16,
-      17,
-      18
      ]
     }
    ]
@@ -137,7 +151,7 @@
    "scripture": "Did it not belong to you before it was sold? And after it was sold, was it not at your disposal? How could you conceive such a deed in your heart? You have not lied to men, but to God!”",
    "lines": [
     {
-     "text": "Peter said to Ananias, “Did it not belong to you before it was sold? And after it was sold, was it not at your disposal?” — at your disposal means yours to use as you chose.",
+     "text": "The land belonged to Ananias before it was sold.",
      "indices": [
       0,
       1,
@@ -148,7 +162,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "After it was sold, the money was his to use as he chose.",
+     "indices": [
       10,
       11,
       12,
@@ -163,17 +182,7 @@
      ]
     },
     {
-     "text": "Ananias was free to keep the land or the money; his sin was the lie.",
-     "indices": [
-      3,
-      18,
-      19,
-      20,
-      34
-     ]
-    },
-    {
-     "text": "Peter said, “How could you conceive such a deed in your heart? You have not lied to men, but to God!”",
+     "text": "Peter asked how Ananias could plan such a deed in his heart.",
      "indices": [
       21,
       22,
@@ -184,13 +193,23 @@
       27,
       28,
       29,
-      30,
+      30
+     ]
+    },
+    {
+     "text": "Ananias had not lied to men.",
+     "indices": [
       31,
       32,
       33,
       34,
       35,
-      36,
+      36
+     ]
+    },
+    {
+     "text": "Ananias had lied to God.",
+     "indices": [
       37,
       38,
       39
@@ -205,12 +224,17 @@
    "scripture": "On hearing these words, Ananias fell down and died. And great fear came over all who heard what had happened.",
    "lines": [
     {
-     "text": "On hearing Peter’s words, Ananias fell down and died.",
+     "text": "Ananias heard these words.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Ananias fell down and died.",
+     "indices": [
       4,
       5,
       6,
@@ -219,7 +243,7 @@
      ]
     },
     {
-     "text": "And great fear came over all who heard what had happened — the same Greek word as the awe that came on everyone after Pentecost.",
+     "text": "Great fear came over all who heard what had happened.",
      "indices": [
       9,
       10,
@@ -243,18 +267,28 @@
    "scripture": "Then the young men stepped forward, wrapped up his body, and carried him out and buried him.",
    "lines": [
     {
-     "text": "Then the young men stepped forward, wrapped up Ananias’s body, and carried him out and buried him.",
+     "text": "The young men stepped forward.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "They wrapped up his body.",
+     "indices": [
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "They carried him out and buried him.",
+     "indices": [
       10,
       11,
       12,
@@ -273,7 +307,7 @@
    "scripture": "About three hours later his wife also came in, unaware of what had happened.",
    "lines": [
     {
-     "text": "About three hours later Ananias’s wife Sapphira also came in, unaware of what had happened to her husband.",
+     "text": "About three hours later his wife came in.",
      "indices": [
       0,
       1,
@@ -283,7 +317,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "She did not know what had happened.",
+     "indices": [
       9,
       10,
       11,
@@ -300,7 +339,7 @@
    "scripture": "“Tell me,” said Peter, “is this the price you and your husband got for the land?” “Yes,” she answered, “that is the price.”",
    "lines": [
     {
-     "text": "Peter said to Sapphira, “Tell me, is this the price you and your husband got for the land?”",
+     "text": "Peter asked Sapphira if this was the price she and her husband got for the land.",
      "indices": [
       0,
       1,
@@ -321,23 +360,11 @@
      ]
     },
     {
-     "text": "Sapphira answered, “Yes, that is the price.”",
+     "text": "She answered, \"Yes, that is the price.\"",
      "indices": [
       16,
       17,
       18,
-      19,
-      20,
-      21,
-      22
-     ]
-    },
-    {
-     "text": "Sapphira could have told Peter the truth, but she told the same lie as her husband.",
-     "indices": [
-      0,
-      1,
-      16,
       19,
       20,
       21,
@@ -353,7 +380,7 @@
    "scripture": "“How could you agree to test the Spirit of the Lord?” Peter replied. “Look, the feet of the men who buried your husband are at the door, and they will carry you out also.”",
    "lines": [
     {
-     "text": "Peter replied to Sapphira, “How could you and your husband agree to test the Spirit of the Lord?”",
+     "text": "Peter asked how she could agree to test the Spirit of the Lord.",
      "indices": [
       0,
       1,
@@ -371,18 +398,7 @@
      ]
     },
     {
-     "text": "To test the Lord means to dare God by doing wrong against Him.",
-     "indices": [
-      5,
-      6,
-      7,
-      8,
-      9,
-      10
-     ]
-    },
-    {
-     "text": "Peter said, “Look, the feet of the men who buried your husband are at the door, and they will carry you out also.”",
+     "text": "The men who buried her husband were at the door.",
      "indices": [
       13,
       14,
@@ -397,7 +413,12 @@
       23,
       24,
       25,
-      26,
+      26
+     ]
+    },
+    {
+     "text": "They would carry her out also.",
+     "indices": [
       27,
       28,
       29,
@@ -416,7 +437,7 @@
    "scripture": "At that instant she fell down at his feet and died. Then the young men came in and, finding her dead, carried her out and buried her beside her husband.",
    "lines": [
     {
-     "text": "At that instant Sapphira fell down at Peter’s feet and died.",
+     "text": "At that moment she fell down at Peter's feet and died.",
      "indices": [
       0,
       1,
@@ -432,7 +453,7 @@
      ]
     },
     {
-     "text": "Then the young men came in and, finding Sapphira dead, carried her out and buried her beside her husband Ananias.",
+     "text": "The young men came in and found her dead.",
      "indices": [
       11,
       12,
@@ -443,7 +464,12 @@
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "They carried her out and buried her beside her husband.",
+     "indices": [
       21,
       22,
       23,
@@ -464,13 +490,7 @@
    "scripture": "And great fear came over the whole church and all who heard about these events.",
    "lines": [
     {
-     "text": "The church means the gathering of all who believe in Jesus — the people, not a building.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "And great fear came over the whole church and all who heard about the deaths of Ananias and Sapphira.",
+     "text": "Great fear came over the whole church.",
      "indices": [
       0,
       1,
@@ -479,7 +499,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Great fear came over all who heard about these events.",
+     "indices": [
       8,
       9,
       10,
@@ -498,7 +523,7 @@
    "scripture": "The apostles performed many signs and wonders among the people, and with one accord the believers gathered together in Solomon’s Colonnade.",
    "lines": [
     {
-     "text": "The apostles performed many signs and wonders among the people — the Greek says these were done through the apostles’ hands.",
+     "text": "The apostles did many signs and wonders among the people.",
      "indices": [
       0,
       1,
@@ -513,7 +538,7 @@
      ]
     },
     {
-     "text": "And with one accord the believers gathered together in Solomon’s Colonnade, the covered walkway along the temple courts.",
+     "text": "The believers gathered together in Solomon's Colonnade with one accord, all agreeing.",
      "indices": [
       10,
       11,
@@ -537,14 +562,19 @@
    "scripture": "Although the people regarded them highly, no one else dared to join them.",
    "lines": [
     {
-     "text": "Although the people regarded the believers gathered in Solomon’s Colonnade highly, no one else dared to join them.",
+     "text": "The people thought highly of the believers.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "No one else dared to join them.",
+     "indices": [
       6,
       7,
       8,
@@ -563,7 +593,7 @@
    "scripture": "Yet more and more believers were brought to the Lord—large numbers of both men and women.",
    "lines": [
     {
-     "text": "Yet more and more believers were brought to the Lord — large numbers of both men and women.",
+     "text": "Yet more and more believers were brought to the Lord.",
      "indices": [
       0,
       1,
@@ -574,7 +604,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "Large numbers of both men and women believed.",
+     "indices": [
       10,
       11,
       12,
@@ -593,7 +628,7 @@
    "scripture": "As a result, people brought the sick into the streets and laid them on cots and mats, so that at least Peter’s shadow might fall on some of them as he passed by.",
    "lines": [
     {
-     "text": "As a result of the many signs and wonders the apostles did, people brought the sick into the streets and laid them on cots and mats — a cot is a small, light bed.",
+     "text": "People brought the sick into the streets.",
      "indices": [
       0,
       1,
@@ -604,7 +639,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "They laid them on cots and mats.",
+     "indices": [
       10,
       11,
       12,
@@ -615,7 +655,7 @@
      ]
     },
     {
-     "text": "The people hoped that at least Peter’s shadow might fall on some of the sick as Peter passed by.",
+     "text": "They hoped at least Peter's shadow might fall on some of them as he passed by.",
      "indices": [
       17,
       18,
@@ -644,14 +684,7 @@
    "scripture": "Crowds also gathered from the towns around Jerusalem, bringing the sick and those tormented by unclean spirits, and all of them were healed.",
    "lines": [
     {
-     "text": "Unclean spirits are evil spirits, also called demons, who torment people.",
-     "indices": [
-      15,
-      16
-     ]
-    },
-    {
-     "text": "Crowds also gathered from the towns around Jerusalem, bringing the sick and those tormented by unclean spirits, and all of them were healed.",
+     "text": "Crowds also gathered from the towns around Jerusalem.",
      "indices": [
       0,
       1,
@@ -660,16 +693,31 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "They brought the sick.",
+     "indices": [
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "They brought those tormented by unclean spirits.",
+     "indices": [
       11,
       12,
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "All of them were healed.",
+     "indices": [
       17,
       18,
       19,
@@ -688,13 +736,13 @@
    "scripture": "Then the high priest and all his associates, who belonged to the party of the Sadducees, were filled with jealousy. They went out and arrested the apostles and put them in the public jail.",
    "lines": [
     {
-     "text": "A party here means a group within the Jews who held the same beliefs.",
+     "text": "The Sadducees were a group of Jewish leaders.",
      "indices": [
-      12
+      15
      ]
     },
     {
-     "text": "Then the high priest and all his associates, who belonged to the party of the Sadducees, were filled with jealousy — the Greek word can also mean fierce zeal.",
+     "text": "The high priest and his associates belonged to the party of the Sadducees.",
      "indices": [
       0,
       1,
@@ -711,7 +759,12 @@
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "They were filled with jealousy.",
+     "indices": [
       16,
       17,
       18,
@@ -719,7 +772,7 @@
      ]
     },
     {
-     "text": "The high priest and the Sadducees went out and arrested the apostles and put them in the public jail.",
+     "text": "They arrested the apostles.",
      "indices": [
       20,
       21,
@@ -727,7 +780,12 @@
       23,
       24,
       25,
-      26,
+      26
+     ]
+    },
+    {
+     "text": "They put the apostles in the public jail.",
+     "indices": [
       27,
       28,
       29,
@@ -747,13 +805,7 @@
    "scripture": "But during the night an angel of the Lord opened the doors of the jail and brought them out, saying, “Go, stand in the temple courts and tell the people the full message of this new life.”",
    "lines": [
     {
-     "text": "An angel is a messenger sent from God, a spirit who serves Him.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "But during the night an angel of the Lord opened the doors of the jail and brought the apostles out.",
+     "text": "During the night an angel of the Lord opened the jail doors.",
      "indices": [
       0,
       1,
@@ -769,7 +821,12 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "The angel brought the apostles out.",
+     "indices": [
       15,
       16,
       17,
@@ -777,7 +834,7 @@
      ]
     },
     {
-     "text": "The angel said to the apostles, “Go, stand in the temple courts and tell the people the full message of this new life.”",
+     "text": "The angel told them to go and stand in the temple courts.",
      "indices": [
       19,
       20,
@@ -785,7 +842,12 @@
       22,
       23,
       24,
-      25,
+      25
+     ]
+    },
+    {
+     "text": "The angel told them to tell the people the full message of this new life.",
+     "indices": [
       26,
       27,
       28,
@@ -794,14 +856,6 @@
       31,
       32,
       33,
-      34,
-      35,
-      36
-     ]
-    },
-    {
-     "text": "The Greek says simply “this Life” — the life the apostles were preaching about.",
-     "indices": [
       34,
       35,
       36
@@ -816,7 +870,7 @@
    "scripture": "At daybreak the apostles entered the temple courts as they had been told and began to teach the people. When the high priest and his associates arrived, they convened the Sanhedrin—the full assembly of the elders of Israel—and sent to the jail for the apostles.",
    "lines": [
     {
-     "text": "At daybreak the apostles entered the temple courts as the angel had told them and began to teach the people.",
+     "text": "At daybreak the apostles went into the temple courts as they were told.",
      "indices": [
       0,
       1,
@@ -830,7 +884,12 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "They began to teach the people.",
+     "indices": [
       13,
       14,
       15,
@@ -840,7 +899,7 @@
      ]
     },
     {
-     "text": "When the high priest and his associates arrived, they convened the Sanhedrin and the full assembly of the elders of Israel — convened means called together.",
+     "text": "The high priest and his associates arrived.",
      "indices": [
       19,
       20,
@@ -849,7 +908,12 @@
       23,
       24,
       25,
-      26,
+      26
+     ]
+    },
+    {
+     "text": "They called together the Sanhedrin, the full council of the elders of Israel.",
+     "indices": [
       27,
       28,
       29,
@@ -865,7 +929,7 @@
      ]
     },
     {
-     "text": "Then the high priest and his associates sent men to the jail to bring the apostles.",
+     "text": "They sent to the jail for the apostles.",
      "indices": [
       39,
       40,
@@ -887,7 +951,7 @@
    "scripture": "But on arriving at the jail, the officers did not find them there. So they returned with the report: “We found the jail securely locked, with the guards posted at the doors; but when we opened them, we found no one inside.”",
    "lines": [
     {
-     "text": "But on arriving at the jail, the officers did not find the apostles there — the officers were the servants the high priest had sent to bring them.",
+     "text": "The officers went to the jail.",
      "indices": [
       0,
       1,
@@ -896,7 +960,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "They did not find the apostles there.",
+     "indices": [
       8,
       9,
       10,
@@ -905,27 +974,42 @@
      ]
     },
     {
-     "text": "So the officers returned to the Sanhedrin with the report: “We found the jail securely locked, with the guards posted at the doors; but when we opened the doors, we found no one inside.”",
+     "text": "The officers went back and reported.",
      "indices": [
       13,
       14,
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "The jail was securely locked.",
+     "indices": [
       19,
       20,
       21,
       22,
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "The guards were standing at the doors.",
+     "indices": [
       25,
       26,
       27,
       28,
       29,
       30,
-      31,
+      31
+     ]
+    },
+    {
+     "text": "The officers opened the doors and found no one inside.",
+     "indices": [
       32,
       33,
       34,
@@ -947,224 +1031,7 @@
    "scripture": "When the captain of the temple guard and the chief priests heard this account, they were perplexed as to what was happening.",
    "lines": [
     {
-     "text": "When the captain of the temple guard and the chief priests heard the officers’ account of the empty jail, they were perplexed as to what was happening.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21
-     ]
-    },
-    {
-     "text": "Perplexed means puzzled, not knowing what to think; the Greek also says they wondered what this would lead to.",
-     "indices": [
-      16,
-      19,
-      20,
-      21
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "25"
-   ],
-   "scripture": "Then someone came in and announced, “Look, the men you put in jail are standing in the temple courts teaching the people!”",
-   "lines": [
-    {
-     "text": "Then someone came in and announced to the leaders, “Look, the men you put in jail are standing in the temple courts teaching the people!”",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "26"
-   ],
-   "scripture": "At that point, the captain went with the officers and brought the apostles—but not by force, for fear the people would stone them.",
-   "lines": [
-    {
-     "text": "To stone someone means to throw stones at that person until he is badly hurt or killed.",
-     "indices": [
-      22
-     ]
-    },
-    {
-     "text": "At that point, the captain of the temple guard went with the officers and brought the apostles.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "The captain and the officers were afraid the people would stone them, so they brought the apostles without force.",
-     "indices": [
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "27"
-   ],
-   "scripture": "They brought them in and made them stand before the Sanhedrin, where the high priest interrogated them.",
-   "lines": [
-    {
-     "text": "The captain and the officers brought the apostles in and made them stand before the Sanhedrin, where the high priest interrogated them — interrogated means questioned closely.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "28"
-   ],
-   "scripture": "“We gave you strict orders not to teach in this name,” he said. “Yet you have filled Jerusalem with your teaching and are determined to make us responsible for this man’s blood.”",
-   "lines": [
-    {
-     "text": "The high priest said to the apostles, “We gave you strict orders not to teach in this name” — the name of Jesus, which the high priest did not say aloud.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "The high priest said, “Yet you have filled Jerusalem with your teaching and are determined to make us responsible for this man’s blood.”",
-     "indices": [
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30,
-      31
-     ]
-    },
-    {
-     "text": "To be responsible for a man’s blood means to be guilty of his death — here, the death of Jesus.",
-     "indices": [
-      27,
-      28,
-      29,
-      30,
-      31
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "29"
-   ],
-   "scripture": "But Peter and the other apostles replied, “We must obey God rather than men.",
-   "lines": [
-    {
-     "text": "But Peter and the other apostles replied to the high priest, “We must obey God rather than men.”",
+     "text": "The captain of the temple guard and the chief priests heard this report.",
      "indices": [
       0,
       1,
@@ -1183,7 +1050,222 @@
      ]
     },
     {
-     "text": "God’s angel had told the apostles to teach the people, and the high priest had ordered them not to teach — so the apostles obeyed God.",
+     "text": "They were perplexed, puzzled about what was happening.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "25"
+   ],
+   "scripture": "Then someone came in and announced, “Look, the men you put in jail are standing in the temple courts teaching the people!”",
+   "lines": [
+    {
+     "text": "Someone came in with news.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "The men they put in jail were standing in the temple courts.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "The apostles were teaching the people.",
+     "indices": [
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "26"
+   ],
+   "scripture": "At that point, the captain went with the officers and brought the apostles—but not by force, for fear the people would stone them.",
+   "lines": [
+    {
+     "text": "The captain went with the officers and brought the apostles.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "They did not use force.",
+     "indices": [
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "They feared the people would stone them.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "27"
+   ],
+   "scripture": "They brought them in and made them stand before the Sanhedrin, where the high priest interrogated them.",
+   "lines": [
+    {
+     "text": "They made the apostles stand before the Sanhedrin.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "The high priest questioned them.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "28"
+   ],
+   "scripture": "“We gave you strict orders not to teach in this name,” he said. “Yet you have filled Jerusalem with your teaching and are determined to make us responsible for this man’s blood.”",
+   "lines": [
+    {
+     "text": "The high priest said they had given the apostles strict orders not to teach in this name.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Yet the apostles filled Jerusalem with their teaching.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "The high priest said the apostles wanted to blame the leaders for this man's blood.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "29"
+   ],
+   "scripture": "But Peter and the other apostles replied, “We must obey God rather than men.",
+   "lines": [
+    {
+     "text": "Peter and the other apostles replied.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "We must obey God rather than men.",
      "indices": [
       7,
       8,
@@ -1203,7 +1285,7 @@
    "scripture": "The God of our fathers raised up Jesus, whom you had killed by hanging Him on a tree.",
    "lines": [
     {
-     "text": "Peter and the apostles said, “The God of our fathers raised up Jesus, whom you had killed by hanging Him on a tree.”",
+     "text": "The God of their fathers raised up Jesus.",
      "indices": [
       0,
       1,
@@ -1212,7 +1294,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "The leaders had killed Jesus by hanging Him on a tree.",
+     "indices": [
       8,
       9,
       10,
@@ -1220,14 +1307,6 @@
       12,
       13,
       14,
-      15,
-      16,
-      17
-     ]
-    },
-    {
-     "text": "The Greek word for tree means wood — here, the wooden cross on which Jesus was crucified.",
-     "indices": [
       15,
       16,
       17
@@ -1242,7 +1321,7 @@
    "scripture": "God exalted Him to His right hand as Prince and Savior, in order to grant repentance and forgiveness of sins to Israel.",
    "lines": [
     {
-     "text": "Peter and the apostles said, “God exalted Him to His right hand as Prince and Savior” — Him means Jesus.",
+     "text": "God lifted Jesus up to His right hand.",
      "indices": [
       0,
       1,
@@ -1250,7 +1329,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Jesus is Prince and Savior.",
+     "indices": [
       7,
       8,
       9,
@@ -1258,26 +1342,24 @@
      ]
     },
     {
-     "text": "Prince is the same Greek word Peter used when he called Jesus the Author of life — the leader who goes first.",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "A Savior is one who saves — who rescues people from danger, and here from their sins.",
-     "indices": [
-      10,
-      19
-     ]
-    },
-    {
-     "text": "Peter and the apostles said, God exalted Jesus “in order to grant repentance and forgiveness of sins to Israel.”",
+     "text": "God did this to give Israel repentance, a turning away from sin.",
      "indices": [
       11,
       12,
       13,
       14,
       15,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "God did this to give Israel forgiveness of sins.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
       16,
       17,
       18,
@@ -1295,20 +1377,30 @@
    "scripture": "We are witnesses of these things, and so is the Holy Spirit, whom God has given to those who obey Him.”",
    "lines": [
     {
-     "text": "Peter and the apostles said, “We are witnesses of these things, and so is the Holy Spirit, whom God has given to those who obey Him.”",
+     "text": "The apostles are witnesses of these things.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "The Holy Spirit is also a witness.",
+     "indices": [
       6,
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "God has given the Holy Spirit to those who obey Him.",
+     "indices": [
       12,
       13,
       14,
@@ -1318,19 +1410,6 @@
       18,
       19,
       20
-     ]
-    },
-    {
-     "text": "These things are what the apostles had just said about Jesus — that God raised Him up and exalted Him after He was killed.",
-     "indices": [
-      4,
-      5
-     ]
-    },
-    {
-     "text": "Obey is the same Greek word the apostles used when they said, “We must obey God rather than men.”",
-     "indices": [
-      19
      ]
     }
    ]
@@ -1342,21 +1421,26 @@
    "scripture": "When the Council members heard this, they were enraged, and they resolved to put the apostles to death.",
    "lines": [
     {
-     "text": "When the Council members of the Sanhedrin heard what the apostles said, they were enraged — the Greek word means cut through, as if their hearts were sawn by fury.",
+     "text": "The Council members heard this.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "They were filled with rage.",
+     "indices": [
       6,
       7,
       8
      ]
     },
     {
-     "text": "And the Council members resolved to put the apostles to death — the Greek means they were planning to kill them.",
+     "text": "They decided to put the apostles to death.",
      "indices": [
       9,
       10,
@@ -1378,13 +1462,13 @@
    "scripture": "But a Pharisee named Gamaliel, a teacher of the law who was honored by all the people, stood up in the Sanhedrin and ordered that the men be put outside for a short time.",
    "lines": [
     {
-     "text": "A Pharisee was a member of a Jewish party who kept God’s law and the teachings of their elders very strictly; unlike the Sadducees, the Pharisees believed the dead will rise.",
+     "text": "A Pharisee was a member of a strict Jewish group.",
      "indices": [
       2
      ]
     },
     {
-     "text": "But a Pharisee named Gamaliel, a teacher of the law who was honored by all the people, stood up in the Sanhedrin.",
+     "text": "Gamaliel was a Pharisee and a teacher of the law.",
      "indices": [
       0,
       1,
@@ -1395,14 +1479,24 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "All the people honored Gamaliel.",
+     "indices": [
       10,
       11,
       12,
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "Gamaliel stood up in the Sanhedrin.",
+     "indices": [
       17,
       18,
       19,
@@ -1411,7 +1505,7 @@
      ]
     },
     {
-     "text": "Gamaliel ordered that the apostles be put outside for a short time.",
+     "text": "He ordered that the apostles be put outside for a short time.",
      "indices": [
       22,
       23,
@@ -1436,13 +1530,18 @@
    "scripture": "“Men of Israel,” he said, “consider carefully what you are about to do to these men.",
    "lines": [
     {
-     "text": "Gamaliel said to the Council, “Men of Israel, consider carefully what you are about to do to these men” — these men are the apostles.",
+     "text": "Gamaliel spoke to the men of Israel.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "He told them to think carefully about what they were about to do to these men.",
+     "indices": [
       5,
       6,
       7,
@@ -1455,13 +1554,6 @@
       14,
       15
      ]
-    },
-    {
-     "text": "The Greek for consider carefully means take care for yourselves — be on guard.",
-     "indices": [
-      5,
-      6
-     ]
     }
    ]
   },
@@ -1472,18 +1564,28 @@
    "scripture": "Some time ago Theudas rose up, claiming to be somebody, and about four hundred men joined him. He was killed, all his followers were dispersed, and it all came to nothing.",
    "lines": [
     {
-     "text": "Gamaliel said, “Some time ago Theudas rose up, claiming to be somebody, and about four hundred men joined him.”",
+     "text": "Some time ago a man named Theudas rose up.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Theudas claimed to be somebody important.",
+     "indices": [
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "About four hundred men joined him.",
+     "indices": [
       10,
       11,
       12,
@@ -1494,16 +1596,26 @@
      ]
     },
     {
-     "text": "Gamaliel said, “Theudas was killed, all his followers were dispersed, and it all came to nothing” — dispersed means scattered.",
+     "text": "Theudas was killed.",
      "indices": [
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "All his followers were scattered.",
+     "indices": [
       20,
       21,
       22,
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "It all came to nothing.",
+     "indices": [
       25,
       26,
       27,
@@ -1521,13 +1633,13 @@
    "scripture": "After him, Judas the Galilean appeared in the days of the census and drew away people after him. He too perished, and all his followers were scattered.",
    "lines": [
     {
-     "text": "A census is an official count and listing of the people, made by the rulers to collect taxes.",
+     "text": "A census is a count of the people.",
      "indices": [
       11
      ]
     },
     {
-     "text": "Gamaliel said, “After Theudas, Judas the Galilean appeared in the days of the census and drew away people after him” — this Judas is a different man from Judas Iscariot.",
+     "text": "After Theudas, Judas the Galilean appeared in the days of the census.",
      "indices": [
       0,
       1,
@@ -1540,7 +1652,12 @@
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Judas drew people away after him.",
+     "indices": [
       12,
       13,
       14,
@@ -1550,11 +1667,16 @@
      ]
     },
     {
-     "text": "Gamaliel said, “Judas too perished, and all his followers were scattered.”",
+     "text": "Judas also died.",
      "indices": [
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "All his followers were scattered.",
+     "indices": [
       21,
       22,
       23,
@@ -1572,7 +1694,7 @@
    "scripture": "So in the present case I advise you: Leave these men alone. Let them go! For if their purpose or endeavor is of human origin, it will fail.",
    "lines": [
     {
-     "text": "Gamaliel said to the Council, “So in the present case I advise you: Leave these men alone. Let them go!” — these men are the apostles.",
+     "text": "Gamaliel advised the council to leave these men alone.",
      "indices": [
       0,
       1,
@@ -1585,14 +1707,19 @@
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Gamaliel said to let them go.",
+     "indices": [
       12,
       13,
       14
      ]
     },
     {
-     "text": "Gamaliel said, “For if their purpose or endeavor is of human origin, it will fail” — endeavor means work, and of human origin means started by people, not by God.",
+     "text": "If their plan or work is of human origin, it will fail.",
      "indices": [
       15,
       16,
@@ -1601,17 +1728,6 @@
       19,
       20,
       21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27
-     ]
-    },
-    {
-     "text": "Theudas and Judas, whom Gamaliel had just named, were two such cases: both died, and their followers were scattered.",
-     "indices": [
       22,
       23,
       24,
@@ -1629,7 +1745,7 @@
    "scripture": "But if it is from God, you will not be able to stop them. You may even find yourselves fighting against God.”",
    "lines": [
     {
-     "text": "Gamaliel said, “But if the apostles’ work is from God, you will not be able to stop them.”",
+     "text": "If it is from God, the council will not be able to stop them.",
      "indices": [
       0,
       1,
@@ -1648,7 +1764,7 @@
      ]
     },
     {
-     "text": "Gamaliel said, “You may even find yourselves fighting against God” — in Greek this is one word, God-fighters.",
+     "text": "The council might even find themselves fighting against God.",
      "indices": [
       14,
       15,
@@ -1669,7 +1785,7 @@
    "scripture": "At this, they yielded to Gamaliel. They called the apostles in and had them flogged. Then they ordered them not to speak in the name of Jesus, and released them.",
    "lines": [
     {
-     "text": "At this, the Council yielded to Gamaliel — yielded means they were persuaded and agreed with him.",
+     "text": "The council agreed with Gamaliel.",
      "indices": [
       0,
       1,
@@ -1680,7 +1796,7 @@
      ]
     },
     {
-     "text": "The Council called the apostles in and had them flogged — to flog is to beat someone with a whip.",
+     "text": "They called the apostles in and had them flogged, beaten with whips.",
      "indices": [
       6,
       7,
@@ -1694,7 +1810,7 @@
      ]
     },
     {
-     "text": "Then the Council ordered the apostles not to speak in the name of Jesus, and released them.",
+     "text": "They ordered the apostles not to speak in the name of Jesus.",
      "indices": [
       15,
       16,
@@ -1707,7 +1823,12 @@
       23,
       24,
       25,
-      26,
+      26
+     ]
+    },
+    {
+     "text": "Then they let the apostles go.",
+     "indices": [
       27,
       28,
       29
@@ -1722,13 +1843,18 @@
    "scripture": "The apostles left the Sanhedrin, rejoicing that they had been counted worthy of suffering disgrace for the Name.",
    "lines": [
     {
-     "text": "The apostles left the Sanhedrin, rejoicing that they had been counted worthy of suffering disgrace for the Name — disgrace means shame and dishonor.",
+     "text": "The apostles left the Sanhedrin.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "They rejoiced that they were counted worthy to suffer shame for the Name of Jesus.",
+     "indices": [
       5,
       6,
       7,
@@ -1740,13 +1866,6 @@
       13,
       14,
       15,
-      16,
-      17
-     ]
-    },
-    {
-     "text": "The Name is the name of Jesus, which the Council had ordered the apostles not to speak in.",
-     "indices": [
       16,
       17
      ]
@@ -1760,16 +1879,7 @@
    "scripture": "Every day, in the temple courts and from house to house, they did not stop teaching and proclaiming the good news that Jesus is the Christ.",
    "lines": [
     {
-     "text": "The good news is the message about Jesus — one Greek word, from which English gets the word evangelize.",
-     "indices": [
-      17,
-      18,
-      19,
-      20
-     ]
-    },
-    {
-     "text": "Every day, in the temple courts and from house to house, the apostles did not stop teaching and proclaiming the good news that Jesus is the Christ.",
+     "text": "Every day the apostles taught in the temple courts.",
      "indices": [
       0,
       1,
@@ -1777,16 +1887,26 @@
       3,
       4,
       5,
+      11,
+      15
+     ]
+    },
+    {
+     "text": "They taught from house to house.",
+     "indices": [
       6,
       7,
       8,
       9,
-      10,
-      11,
+      10
+     ]
+    },
+    {
+     "text": "They did not stop telling the good news that Jesus is the Christ.",
+     "indices": [
       12,
       13,
       14,
-      15,
       16,
       17,
       18,
@@ -1797,15 +1917,6 @@
       23,
       24,
       25
-     ]
-    },
-    {
-     "text": "The Council had ordered the apostles not to speak in the name of Jesus, but the apostles did not stop.",
-     "indices": [
-      11,
-      12,
-      13,
-      14
      ]
     }
    ]

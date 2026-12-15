@@ -8,11 +8,16 @@
    "scripture": "“Brothers and fathers, listen now to my defense before you.”",
    "lines": [
     {
-     "text": "Paul said to the crowd at the temple, “Brothers and fathers, listen now to my defense before you” — Stephen opened with the same words, “Brothers and fathers, listen” (7:2), and defense is apologia, as in 19:33.",
+     "text": "Paul called the crowd brothers and fathers.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "Paul asked them to listen now to his defense.",
+     "indices": [
       3,
       4,
       5,
@@ -32,7 +37,7 @@
    "scripture": "When they heard him speak to them in Hebrew, they became even more silent. Then Paul declared, “I am a Jew, born in Tarsus of Cilicia, but raised in this city. I was educated at the feet of Gamaliel in strict conformity to the law of our fathers. I am just as zealous for God as any of you here today.",
    "lines": [
     {
-     "text": "When the crowd heard Paul speak to them in Hebrew, the crowd became even more silent — in Greek, “they gave more quiet.”",
+     "text": "The crowd heard Paul speak to them in Hebrew.",
      "indices": [
       0,
       1,
@@ -42,7 +47,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "They became even more silent.",
+     "indices": [
       9,
       10,
       11,
@@ -51,7 +61,7 @@
      ]
     },
     {
-     "text": "Then Paul declared, “I am a Jew, born in Tarsus of Cilicia, but raised in this city” — this city is Jerusalem, and in Greek, “I am a man, a Jew.”",
+     "text": "Paul declared that he was a Jew.",
      "indices": [
       14,
       15,
@@ -59,12 +69,22 @@
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "Paul was born in Tarsus of Cilicia.",
+     "indices": [
       21,
       22,
       23,
       24,
-      25,
+      25
+     ]
+    },
+    {
+     "text": "Paul was raised in Jerusalem.",
+     "indices": [
       26,
       27,
       28,
@@ -73,7 +93,7 @@
      ]
     },
     {
-     "text": "Paul said, “I was educated at the feet of Gamaliel in strict conformity to the law of our fathers” — a Pharisee named Gamaliel, a teacher of the law, also spoke in the Sanhedrin (5:34), and in Greek, strict conformity is “exactness.”",
+     "text": "Paul was educated by Gamaliel, at his feet.",
      "indices": [
       31,
       32,
@@ -82,7 +102,12 @@
       35,
       36,
       37,
-      38,
+      38
+     ]
+    },
+    {
+     "text": "Paul was taught to follow the law of their fathers strictly.",
+     "indices": [
       39,
       40,
       41,
@@ -95,7 +120,7 @@
      ]
     },
     {
-     "text": "Paul said, “I am just as zealous for God as any of you here today” — in Greek, “being a zealot of God, just as all of you are today,” and zealot is the same word as in 21:20.",
+     "text": "Paul was as zealous for God as any of them there that day.",
      "indices": [
       48,
       49,
@@ -122,7 +147,7 @@
    "scripture": "I persecuted this Way even to the death, detaining both men and women and throwing them into prison, as the high priest and the whole Council can testify about me. I even obtained letters from them to their brothers in Damascus, and I was on my way to apprehend these people and bring them to Jerusalem to be punished.",
    "lines": [
     {
-     "text": "Paul said, “I persecuted this Way even to the death, detaining both men and women and throwing them into prison” — in Greek, detaining is “binding,” and throwing them into is “handing them over to,” the same word as when Saul dragged off men and women (8:3).",
+     "text": "Paul persecuted the Way, the followers of Jesus, even to the death.",
      "indices": [
       0,
       1,
@@ -131,12 +156,22 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Paul arrested both men and women.",
+     "indices": [
       8,
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "Paul threw them into prison.",
+     "indices": [
       13,
       14,
       15,
@@ -145,7 +180,7 @@
      ]
     },
     {
-     "text": "Paul said the high priest and the whole Council can testify about him — in Greek, Council is “the body of elders.”",
+     "text": "The high priest and the whole Council can testify about this.",
      "indices": [
       18,
       19,
@@ -162,7 +197,7 @@
      ]
     },
     {
-     "text": "Paul said, “I even obtained letters from them to their brothers in Damascus” — Saul had requested letters from the high priest to the synagogues in Damascus (9:2).",
+     "text": "Paul even got letters from them to their brothers in Damascus.",
      "indices": [
       30,
       31,
@@ -178,7 +213,7 @@
      ]
     },
     {
-     "text": "Paul said, “I was on my way to apprehend these people and bring them to Jerusalem to be punished” — in Greek, “to bring also those who were there, bound, to Jerusalem.”",
+     "text": "Paul was on his way to arrest these people.",
      "indices": [
       41,
       42,
@@ -189,7 +224,12 @@
       47,
       48,
       49,
-      50,
+      50
+     ]
+    },
+    {
+     "text": "Paul would bring them to Jerusalem to be punished.",
+     "indices": [
       51,
       52,
       53,
@@ -209,7 +249,7 @@
    "scripture": "About noon as I was approaching Damascus, suddenly a bright light from heaven flashed around me.",
    "lines": [
     {
-     "text": "Paul said, “About noon as I was approaching Damascus, suddenly a bright light from heaven flashed around me” — flashed is the same word for lightning shining all around as in 9:3, and in Greek, bright is “great” or “considerable.”",
+     "text": "About noon Paul was approaching Damascus.",
      "indices": [
       0,
       1,
@@ -217,7 +257,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Suddenly a bright light from heaven flashed around Paul.",
+     "indices": [
       7,
       8,
       9,
@@ -238,13 +283,18 @@
    "scripture": "I fell to the ground and heard a voice say to me, ‘Saul, Saul, why do you persecute Me?’",
    "lines": [
     {
-     "text": "Paul said, “I fell to the ground and heard a voice say to me, ‘Saul, Saul, why do you persecute Me?’” — the same words the voice said in 9:4, and here too the Greek spells the name the Hebrew way, Saoul.",
+     "text": "Paul fell to the ground.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Paul heard a voice say to him, \"Saul, Saul, why do you persecute Me?\"",
+     "indices": [
       5,
       6,
       7,
@@ -270,7 +320,7 @@
    "scripture": "‘Who are You, Lord?’ I asked. ‘I am Jesus of Nazareth, whom you are persecuting,’ He replied.",
    "lines": [
     {
-     "text": "Paul said, “‘Who are You, Lord?’ I asked” — the same question Saul asked in 9:5.",
+     "text": "Paul asked, \"Who are You, Lord?\"",
      "indices": [
       0,
       1,
@@ -281,7 +331,7 @@
      ]
     },
     {
-     "text": "Paul said Jesus replied, “I am Jesus of Nazareth, whom you are persecuting” — in Greek, of Nazareth is “the Nazarene.”",
+     "text": "He replied, \"I am Jesus of Nazareth, whom you are persecuting.\"",
      "indices": [
       6,
       7,
@@ -305,13 +355,18 @@
    "scripture": "My companions saw the light, but they could not understand the voice of the One speaking to me.",
    "lines": [
     {
-     "text": "Paul said, “My companions saw the light, but they could not understand the voice of the One speaking to me” — in Greek, my companions is “those who were with me,” and could not understand is “did not hear.”",
+     "text": "Paul's companions saw the light.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "They could not understand the voice of the One speaking to Paul.",
+     "indices": [
       5,
       6,
       7,
@@ -336,7 +391,7 @@
    "scripture": "Then I asked, ‘What should I do, Lord?’ ‘Get up and go into Damascus,’ He told me. ‘There you will be told all that you have been appointed to do.’",
    "lines": [
     {
-     "text": "Paul said, “Then I asked, ‘What should I do, Lord?’”",
+     "text": "Paul asked, \"What should I do, Lord?\"",
      "indices": [
       0,
       1,
@@ -349,7 +404,7 @@
      ]
     },
     {
-     "text": "Paul said the Lord told him, “Get up and go into Damascus” — in Greek, “the Lord said to me.”",
+     "text": "The Lord told Paul to get up and go into Damascus.",
      "indices": [
       8,
       9,
@@ -363,7 +418,7 @@
      ]
     },
     {
-     "text": "Paul said the Lord told him, “There you will be told all that you have been appointed to do” — in Greek, appointed is “set in place,” the same word as in “all who were appointed for eternal life” (13:48).",
+     "text": "There Paul would be told all he was appointed to do.",
      "indices": [
       17,
       18,
@@ -389,7 +444,7 @@
    "scripture": "Because the brilliance of the light had blinded me, my companions led me by the hand into Damascus.",
    "lines": [
     {
-     "text": "Paul said, “Because the brilliance of the light had blinded me, my companions led me by the hand into Damascus” — in Greek, “since I could not see from the glory of that light,” and the men traveling with Saul led him by the hand into Damascus in 9:8 too.",
+     "text": "The brightness of the light had blinded Paul.",
      "indices": [
       0,
       1,
@@ -399,7 +454,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Paul's companions led him by the hand into Damascus.",
+     "indices": [
       9,
       10,
       11,
@@ -421,19 +481,29 @@
    "scripture": "There a man named Ananias, a devout observer of the law who was highly regarded by all the Jews living there, came and stood beside me. ‘Brother Saul,’ he said, ‘receive your sight.’ And at that moment I could see him.",
    "lines": [
     {
-     "text": "Paul said, “There a man named Ananias, a devout observer of the law who was highly regarded by all the Jews living there, came and stood beside me” — in Greek, devout is the same word as the God-fearing men who buried Stephen (8:2), and highly regarded is “borne witness to,” as was said of Cornelius (10:22).",
+     "text": "A man named Ananias lived in Damascus.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Ananias was devout; he carefully kept the law.",
+     "indices": [
       5,
       6,
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "All the Jews living there thought highly of Ananias.",
+     "indices": [
       11,
       12,
       13,
@@ -443,7 +513,12 @@
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "Ananias came and stood beside Paul.",
+     "indices": [
       21,
       22,
       23,
@@ -452,7 +527,7 @@
      ]
     },
     {
-     "text": "Paul said Ananias told him, “Brother Saul, receive your sight” — in Greek, receive your sight is “look up again.”",
+     "text": "Ananias said, \"Brother Saul, receive your sight.\"",
      "indices": [
       26,
       27,
@@ -464,7 +539,7 @@
      ]
     },
     {
-     "text": "Paul said, “And at that moment I could see him” — in Greek, “in that very hour I looked up at him.”",
+     "text": "At that moment Paul could see Ananias.",
      "indices": [
       33,
       34,
@@ -485,7 +560,7 @@
    "scripture": "Then he said, ‘The God of our fathers has appointed you to know His will, and to see the Righteous One, and to hear His voice.",
    "lines": [
     {
-     "text": "Paul said Ananias then told him, “The God of our fathers has appointed you to know His will, and to see the Righteous One, and to hear His voice” — the Righteous One is the name Peter (3:14) and Stephen (7:52) also used for Jesus, and in Greek, appointed is “chosen beforehand,” and His voice is “a voice from His mouth.”",
+     "text": "Ananias said the God of their fathers had appointed Paul.",
      "indices": [
       0,
       1,
@@ -497,17 +572,35 @@
       7,
       8,
       9,
+      10
+     ]
+    },
+    {
+     "text": "God appointed Paul to know His will.",
+     "indices": [
+      8,
+      9,
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "God appointed Paul to see the Righteous One.",
+     "indices": [
       15,
       16,
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "God appointed Paul to hear His voice.",
+     "indices": [
       21,
       22,
       23,
@@ -524,7 +617,7 @@
    "scripture": "You will be His witness to everyone of what you have seen and heard.",
    "lines": [
     {
-     "text": "Paul said Ananias told him, “You will be His witness to everyone of what you have seen and heard” — Peter and John spoke about “what we have seen and heard” (4:20), and in Greek, everyone is “all people.”",
+     "text": "Paul would be God's witness to everyone.",
      "indices": [
       0,
       1,
@@ -532,7 +625,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Paul would tell what he had seen and heard.",
+     "indices": [
       7,
       8,
       9,
@@ -551,7 +649,7 @@
    "scripture": "And now what are you waiting for? Get up, be baptized, and wash your sins away, calling on His name.’",
    "lines": [
     {
-     "text": "Paul said Ananias told him, “And now what are you waiting for?” — in Greek, “why are you delaying?”",
+     "text": "Ananias asked, \"What are you waiting for?\"",
      "indices": [
       0,
       1,
@@ -563,12 +661,17 @@
      ]
     },
     {
-     "text": "Paul said Ananias told him, “Get up, be baptized, and wash your sins away, calling on His name” — calling on His name is the same word as “everyone who calls on the name of the Lord will be saved” (2:21), and in Greek, wash away is “wash off.”",
+     "text": "Ananias told Paul to get up and be baptized.",
      "indices": [
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Ananias told Paul to wash his sins away, calling on the Lord's name.",
+     "indices": [
       11,
       12,
       13,
@@ -590,7 +693,7 @@
    "scripture": "Later, when I had returned to Jerusalem and was praying at the temple, I fell into a trance and saw the Lord saying to me, ‘Hurry! Leave Jerusalem quickly, because the people here will not accept your testimony about Me.’",
    "lines": [
     {
-     "text": "Paul said, “Later, when I had returned to Jerusalem and was praying at the temple, I fell into a trance” — trance is the same word as when Peter fell into a trance (10:10), and in Greek, “I came to be in a trance.”",
+     "text": "Later Paul returned to Jerusalem.",
      "indices": [
       0,
       1,
@@ -598,13 +701,23 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Paul was praying at the temple.",
+     "indices": [
       7,
       8,
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "Paul fell into a trance, a state like a dream while awake.",
+     "indices": [
       13,
       14,
       15,
@@ -613,7 +726,7 @@
      ]
     },
     {
-     "text": "Paul said he saw the Lord saying to him, “Hurry! Leave Jerusalem quickly” — in Greek, “I saw Him saying to me,” so the Lord is added by the translation.",
+     "text": "Paul saw the Lord speaking to him.",
      "indices": [
       18,
       19,
@@ -621,7 +734,12 @@
       21,
       22,
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "The Lord told Paul to hurry and leave Jerusalem quickly.",
+     "indices": [
       25,
       26,
       27,
@@ -629,7 +747,7 @@
      ]
     },
     {
-     "text": "Paul said the Lord told him, “because the people here will not accept your testimony about Me” — the people here is added by the translation; in Greek, “they will not accept.”",
+     "text": "The people there would not accept Paul's testimony about the Lord.",
      "indices": [
       29,
       30,
@@ -653,7 +771,7 @@
    "scripture": "‘Lord,’ I answered, ‘they know very well that in one synagogue after another I imprisoned and beat those who believed in You.",
    "lines": [
     {
-     "text": "Paul said, “‘Lord,’ I answered, ‘they know very well that in one synagogue after another I imprisoned and beat those who believed in You’” — in Greek, beat is the same word as when the Council had the apostles flogged (5:40), and they know very well is “they themselves understand.”",
+     "text": "Paul answered, \"Lord, they know very well what I did.\"",
      "indices": [
       0,
       1,
@@ -662,7 +780,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "In one synagogue after another Paul imprisoned those who believed in the Lord.",
+     "indices": [
       8,
       9,
       10,
@@ -670,13 +793,21 @@
       12,
       13,
       14,
-      15,
-      16,
       17,
       18,
       19,
       20,
       21
+     ]
+    },
+    {
+     "text": "Paul beat those who believed.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19
      ]
     }
    ]
@@ -688,24 +819,40 @@
    "scripture": "And when the blood of Your witness Stephen was shed, I stood there giving my approval and watching over the garments of those who killed him.’",
    "lines": [
     {
-     "text": "Paul said to the Lord, “And when the blood of Your witness Stephen was shed, I stood there giving my approval and watching over the garments of those who killed him” — giving my approval is the same word as Saul agreeing with the killing of Stephen (8:1), and the witnesses laid their garments at the feet of a young man named Saul (7:58).",
+     "text": "Stephen was the Lord's witness.",
+     "indices": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Stephen's blood was shed.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
-      6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "Paul stood there and gave his approval.",
+     "indices": [
       10,
       11,
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "Paul watched over the garments of those who killed Stephen.",
+     "indices": [
       16,
       17,
       18,
@@ -727,14 +874,19 @@
    "scripture": "Then He said to me, ‘Go! I will send you far away to the Gentiles.’ ”",
    "lines": [
     {
-     "text": "Paul said the Lord then told him, “Go! I will send you far away to the Gentiles” — in 9:15 the Lord had told Ananias that Saul would carry His name before the Gentiles, and in Greek, far away is the same word as “all who are far off” (2:39).",
+     "text": "Then the Lord said to Paul, \"Go!\"",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "The Lord would send Paul far away to the Gentiles, people who are not Jews.",
+     "indices": [
       6,
       7,
       8,
@@ -756,7 +908,7 @@
    "scripture": "The crowd listened to Paul until he made this statement. Then they lifted up their voices and shouted, “Rid the earth of him! He is not fit to live!”",
    "lines": [
     {
-     "text": "The crowd listened to Paul until Paul made this statement about being sent to the Gentiles — in Greek, “until this word.”",
+     "text": "The crowd listened to Paul until he said this.",
      "indices": [
       0,
       1,
@@ -771,7 +923,7 @@
      ]
     },
     {
-     "text": "Then the crowd lifted up their voices and shouted, “Rid the earth of him! He is not fit to live!” — in Greek, rid is “take away,” the same cry as “Away with him!” (21:36), and him is “such a one.”",
+     "text": "Then they raised their voices and shouted.",
      "indices": [
       10,
       11,
@@ -780,12 +932,24 @@
       14,
       15,
       16,
+      17
+     ]
+    },
+    {
+     "text": "They shouted, \"Rid the earth of him!\"",
+     "indices": [
       17,
       18,
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "They shouted, \"He is not fit to live!\"",
+     "indices": [
+      17,
       23,
       24,
       25,
@@ -804,7 +968,7 @@
    "scripture": "As they were shouting and throwing off their cloaks and tossing dust into the air, the commander ordered that Paul be brought into the barracks. He directed that Paul be flogged and interrogated to determine the reason for this outcry against him.",
    "lines": [
     {
-     "text": "The crowd was shouting and throwing off their cloaks and tossing dust into the air — in Greek, throwing off is “flinging about.”",
+     "text": "The crowd was shouting and throwing off their cloaks.",
      "indices": [
       0,
       1,
@@ -814,7 +978,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "They were tossing dust into the air.",
+     "indices": [
       9,
       10,
       11,
@@ -824,7 +993,7 @@
      ]
     },
     {
-     "text": "The commander ordered that Paul be brought into the barracks.",
+     "text": "The commander ordered Paul to be brought into the barracks.",
      "indices": [
       15,
       16,
@@ -839,7 +1008,13 @@
      ]
     },
     {
-     "text": "The commander directed that Paul be flogged and interrogated to determine the reason for this outcry against him — in Greek, flogged and interrogated is “examined with whips,” a different word from the flogging of the apostles (5:40).",
+     "text": "Flogging is whipping a person.",
+     "indices": [
+      30
+     ]
+    },
+    {
+     "text": "The commander directed that Paul be flogged and questioned.",
      "indices": [
       25,
       26,
@@ -848,7 +1023,12 @@
       29,
       30,
       31,
-      32,
+      32
+     ]
+    },
+    {
+     "text": "The commander wanted to know why they shouted against Paul.",
+     "indices": [
       33,
       34,
       35,
@@ -869,7 +1049,7 @@
    "scripture": "But as they stretched him out to strap him down, Paul said to the centurion standing there, “Is it lawful for you to flog a Roman citizen without a trial?”",
    "lines": [
     {
-     "text": "As Paul was being stretched out to be strapped down, Paul said to the centurion standing there, “Is it lawful for you to flog a Roman citizen without a trial?” — in Greek, “a man who is a Roman and uncondemned,” the same words Paul used in Philippi (16:37), and to strap him down is “with the straps.”",
+     "text": "They stretched Paul out to strap him down.",
      "indices": [
       0,
       1,
@@ -880,14 +1060,24 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "Paul spoke to the centurion, an officer, standing there.",
+     "indices": [
       10,
       11,
       12,
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "Paul asked, \"Is it lawful for you to flog a Roman citizen without a trial?\"",
+     "indices": [
       17,
       18,
       19,
@@ -912,13 +1102,18 @@
    "scripture": "On hearing this, the centurion went and reported it to the commander. “What are you going to do?” he said. “This man is a Roman citizen.”",
    "lines": [
     {
-     "text": "On hearing this, the centurion went and reported it to the commander.",
+     "text": "The centurion heard this.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "The centurion went and reported it to the commander.",
+     "indices": [
       5,
       6,
       7,
@@ -929,7 +1124,7 @@
      ]
     },
     {
-     "text": "The centurion said to the commander, “What are you going to do? This man is a Roman citizen” — in Greek, “this man is a Roman”; citizen is added by the translation.",
+     "text": "The centurion asked, \"What are you going to do?\"",
      "indices": [
       12,
       13,
@@ -938,7 +1133,12 @@
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "The centurion said, \"This man is a Roman citizen.\"",
+     "indices": [
       20,
       21,
       22,
@@ -956,13 +1156,18 @@
    "scripture": "The commander went to Paul and asked, “Tell me, are you a Roman citizen?” “Yes,” he answered.",
    "lines": [
     {
-     "text": "The commander went to Paul and asked, “Tell me, are you a Roman citizen?” — in Greek, “are you a Roman?”",
+     "text": "The commander went to Paul.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "The commander asked, \"Are you a Roman citizen?\"",
+     "indices": [
       5,
       6,
       7,
@@ -975,7 +1180,7 @@
      ]
     },
     {
-     "text": "Paul answered the commander, “Yes.”",
+     "text": "Paul answered, \"Yes.\"",
      "indices": [
       14,
       15,
@@ -991,7 +1196,7 @@
    "scripture": "“I paid a high price for my citizenship,” said the commander. “But I was born a citizen,” Paul replied.",
    "lines": [
     {
-     "text": "The commander said, “I paid a high price for my citizenship” — in Greek, “I acquired this citizenship for a large sum.”",
+     "text": "The commander paid a high price for his citizenship.",
      "indices": [
       0,
       1,
@@ -1007,7 +1212,7 @@
      ]
     },
     {
-     "text": "Paul replied to the commander, “But I was born a citizen” — in Greek, “but I have even been born,” and a citizen is added by the translation.",
+     "text": "Paul was born a citizen.",
      "indices": [
       11,
       12,
@@ -1028,7 +1233,7 @@
    "scripture": "Then those who were about to interrogate Paul stepped back, and the commander himself was alarmed when he realized that he had put a Roman citizen in chains.",
    "lines": [
     {
-     "text": "Then those who were about to interrogate Paul stepped back — in Greek, “at once they withdrew from him,” and interrogate is the same word as “examined with whips” (22:24).",
+     "text": "Those about to question Paul stepped back.",
      "indices": [
       0,
       1,
@@ -1043,17 +1248,8 @@
      ]
     },
     {
-     "text": "The commander himself was alarmed when the commander realized that he had put a Roman citizen in chains — in Greek, alarmed is “afraid,” and put in chains is “bound,” as Paul was bound with two chains (21:33).",
+     "text": "The commander had put a Roman citizen in chains.",
      "indices": [
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
       19,
       20,
       21,
@@ -1063,6 +1259,20 @@
       25,
       26,
       27
+     ]
+    },
+    {
+     "text": "The commander himself was alarmed when he realized this.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
      ]
     }
    ]
@@ -1074,7 +1284,7 @@
    "scripture": "The next day the commander, wanting to learn the real reason Paul was accused by the Jews, released him and ordered the chief priests and the whole Sanhedrin to assemble. Then he brought Paul down and had him stand before them.",
    "lines": [
     {
-     "text": "The next day the commander, wanting to learn the real reason Paul was accused by the Jews, released Paul — in Greek, the real reason is “the certain thing,” as in 21:34, and released is “loosed.”",
+     "text": "The commander wanted to learn the real reason the Jews accused Paul.",
      "indices": [
       0,
       1,
@@ -1092,9 +1302,22 @@
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "The next day the commander released Paul.",
+     "indices": [
+      1,
+      2,
       17,
       18
+     ]
+    },
+    {
+     "text": "The Sanhedrin was the Jewish ruling council.",
+     "indices": [
+      27
      ]
     },
     {
@@ -1114,7 +1337,7 @@
      ]
     },
     {
-     "text": "Then the commander brought Paul down and had Paul stand before the Sanhedrin.",
+     "text": "Then he brought Paul down to stand before them.",
      "indices": [
       30,
       31,

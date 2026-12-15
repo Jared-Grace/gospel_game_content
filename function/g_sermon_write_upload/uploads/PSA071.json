@@ -8,7 +8,13 @@
    "scripture": "In You, O LORD, I have taken refuge; let me never be put to shame.",
    "lines": [
     {
-     "text": "The psalm says, “In You, O LORD, I have taken refuge; let me never be put to shame.” — in Hebrew, “bekā-yhwh ḥāsîtî ʾal-ʾēbôshāh leʿôlām,” in You, LORD, I have sheltered; let me not be ashamed forever. This psalm has no title. It is the prayer of an old man (71:9, 71:18). He opens with words he learned long ago. Compare “let me never be put to shame” (31:1).",
+     "text": "A refuge is a safe place to hide.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "The psalmist has taken refuge in the LORD.",
      "indices": [
       0,
       1,
@@ -17,7 +23,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "The psalmist asked never to be put to shame.",
+     "indices": [
       8,
       9,
       10,
@@ -36,18 +47,51 @@
    "scripture": "In Your justice, rescue and deliver me; incline Your ear and save me.",
    "lines": [
     {
-     "text": "The psalm says, “In Your justice, rescue and deliver me; incline Your ear and save me.” — in Hebrew, “betsidqātekā tatstsîlēnî ûtepalleṭēnî haṭṭēh-ʾēlay ʾoznekā wehôshîʿēnî,” in Your righteousness snatch me out and let me escape; bend Your ear to me and save me. He appeals to God’s “tsedāqāh,” His rightness. God doing right means God keeping His promises to His people.",
+     "text": "Justice means doing what is fair and right.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "The psalmist asked God in His justice to rescue him.",
      "indices": [
       0,
       1,
       2,
       3,
+      6
+     ]
+    },
+    {
+     "text": "The psalmist asked God in His justice to deliver him.",
+     "indices": [
+      0,
+      1,
+      2,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "To incline the ear is to bend down to listen.",
+     "indices": [
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "The psalmist asked God to incline His ear.",
+     "indices": [
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "The psalmist asked God to save him.",
+     "indices": [
       10,
       11,
       12
@@ -62,13 +106,18 @@
    "scripture": "Be my rock of refuge, where I can always go. Give the command to save me, for You are my rock and my fortress.",
    "lines": [
     {
-     "text": "The psalm says, “Be my rock of refuge, where I can always go.” — in Hebrew, “hĕyēh lî letsûr māʿôn lābôʾ tāmîd,” be to me a rock of dwelling, to come into always. “Māʿôn” is a home, a dwelling place. Not just a shelter for one storm, but a house he can always walk into. Compare “Be my rock of refuge, the stronghold of my deliverance.” (31:2).",
+     "text": "The psalmist asked God to be his rock of refuge.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "The psalmist can always go there.",
+     "indices": [
       5,
       6,
       7,
@@ -77,19 +126,37 @@
      ]
     },
     {
-     "text": "The psalm says, “Give the command to save me, for You are my rock and my fortress.” — in Hebrew, “tsiwwîtā lehôshîʿēnî kî-salʿî ûmetsûdātî ʾāttāh,” You have commanded to save me, for my crag and my stronghold are You. The Hebrew reads “You have commanded,” as if the order is already given. He trusts it as done.",
+     "text": "The psalmist asked God to give the command to save him.",
      "indices": [
       10,
       11,
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "God is the psalmist's rock.",
+     "indices": [
       16,
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "A fortress is a strong place that keeps people safe.",
+     "indices": [
+      23
+     ]
+    },
+    {
+     "text": "God is the psalmist's fortress.",
+     "indices": [
+      17,
+      18,
       21,
       22,
       23
@@ -104,7 +171,7 @@
    "scripture": "Deliver me, O my God, from the hand of the wicked, from the grasp of the unjust and ruthless.",
    "lines": [
     {
-     "text": "The psalm says, “Deliver me, O my God, from the hand of the wicked, from the grasp of the unjust and ruthless.” — in Hebrew, “ʾĕlōhay palleṭēnî miyyad rāshāʿ mikkap meʿawwēl weḥômēts,” my God, let me escape from the hand of the wicked, from the palm of the wrongdoer and the cruel. “Ḥômēts” comes from the word for sour, like vinegar. A soured, harsh man. He is old and weak; they are grabbing at him.",
+     "text": "The psalmist asked God to deliver him from the hand of the wicked.",
      "indices": [
       0,
       1,
@@ -116,7 +183,20 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Ruthless means cruel, without mercy.",
+     "indices": [
+      18
+     ]
+    },
+    {
+     "text": "The psalmist asked God to deliver him from the grasp of the unjust and ruthless.",
+     "indices": [
+      0,
+      1,
       11,
       12,
       13,
@@ -136,7 +216,7 @@
    "scripture": "For You are my hope, O Lord GOD, my confidence from my youth.",
    "lines": [
     {
-     "text": "The psalm says, “For You are my hope, O Lord GOD, my confidence from my youth.” — in Hebrew, “kî-ʾattāh tiqwātî ʾădōnāy yhwh mibṭaḥî minneʿûray,” for You are my hope, Lord GOD, my trust from my young days. He has trusted God since he was young. Now old, he draws on a lifetime of trust.",
+     "text": "The Lord GOD is the psalmist's hope.",
      "indices": [
       0,
       1,
@@ -145,7 +225,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "God has been the psalmist's confidence from his youth.",
+     "indices": [
       8,
       9,
       10,
@@ -162,7 +247,7 @@
    "scripture": "I have leaned on You since birth; You pulled me from my mother’s womb. My praise is always for You.",
    "lines": [
     {
-     "text": "The psalm says, “I have leaned on You since birth; You pulled me from my mother’s womb.” — in Hebrew, “ʿāleykā nismaktî mibbeṭen mimmeʿê ʾimmî ʾattāh gôzî,” on You I have been propped since the belly; from my mother’s insides You cut me loose. Before he could choose, God was holding him. His trust began before he knew it. Compare “from my mother’s womb You have been my God.” (22:10).",
+     "text": "The psalmist has leaned on God since birth.",
      "indices": [
       0,
       1,
@@ -170,7 +255,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "God pulled the psalmist from his mother's womb.",
+     "indices": [
       7,
       8,
       9,
@@ -181,7 +271,7 @@
      ]
     },
     {
-     "text": "The psalm says, “My praise is always for You.” — in Hebrew, “bekā tehillātî tāmîd,” in You is my praise continually. A whole life, birth to old age, held by God. So a whole life of praise.",
+     "text": "The psalmist's praise is always for God.",
      "indices": [
       14,
       15,
@@ -200,7 +290,13 @@
    "scripture": "I have become a portent to many, but You are my strong refuge.",
    "lines": [
     {
-     "text": "The psalm says, “I have become a portent to many, but You are my strong refuge.” — in Hebrew, “kemôpēt hāyîtî lerabbîm weʾattāh maḥăsî-ʿōz,” like a sign I have been to many, and You are my strong shelter. “Môpēt” is a sign, a wonder. Readers take it two ways: a warning sign of trouble, or a wonder of God’s care. Either way, people watched his life. And God was his refuge through it.",
+     "text": "A portent is a sign that warns or amazes people.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "The psalmist has become a portent to many.",
      "indices": [
       0,
       1,
@@ -208,7 +304,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "But God is the psalmist's strong refuge.",
+     "indices": [
       7,
       8,
       9,
@@ -226,7 +327,7 @@
    "scripture": "My mouth is filled with Your praise and with Your splendor all day long.",
    "lines": [
     {
-     "text": "The psalm says, “My mouth is filled with Your praise and with Your splendor all day long.” — in Hebrew, “yimmālēʾ pî tehillātekā kol-hayyôm tipʾartekā,” let my mouth be full of Your praise, all the day of Your beauty. “Tipʾeret” is glory, beauty. A full mouth leaves no room for complaint.",
+     "text": "The psalmist's mouth is filled with God's praise all day long.",
      "indices": [
       0,
       1,
@@ -235,6 +336,24 @@
       4,
       5,
       6,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Splendor is shining greatness.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "The psalmist's mouth is filled with God's splendor all day long.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
       7,
       8,
       9,
@@ -253,7 +372,7 @@
    "scripture": "Do not discard me in my old age; do not forsake me when my strength fails.",
    "lines": [
     {
-     "text": "The psalm says, “Do not discard me in my old age; do not forsake me when my strength fails.” — in Hebrew, “ʾal-tashlîkēnî leʿēt ziqnāh kiklôt kōḥî ʾal-taʿazbēnî,” do not throw me away at the time of old age; when my strength is used up, do not leave me. “Shālak” is to throw away, like something no longer useful. The old fear being cast aside. He asks God never to treat him that way.",
+     "text": "The psalmist asked God not to discard him in his old age.",
      "indices": [
       0,
       1,
@@ -262,7 +381,18 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "To forsake is to leave someone alone.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "The psalmist asked God not to forsake him when his strength fails.",
+     "indices": [
       8,
       9,
       10,
@@ -283,15 +413,19 @@
    "scripture": "For my enemies speak against me, and those who lie in wait for my life conspire, saying, “God has forsaken him; pursue him and seize him, for there is no one to rescue him.”",
    "lines": [
     {
-     "text": "The psalm says, “For my enemies speak against me, and those who lie in wait for my life conspire” — in Hebrew, “kî-ʾāmerû ʾôyebay lî weshōmerê napshî nôʿătsû yaḥdāw,” for my enemies talk about me, and those watching my soul plot together. They watch him like hunters watching prey. They see an old man and think he is easy.",
+     "text": "The psalmist's enemies speak against him.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
-      6,
+      5
+     ]
+    },
+    {
+     "text": "Some lie in wait for his life, hiding to attack him.",
+     "indices": [
       7,
       8,
       9,
@@ -299,23 +433,47 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "To conspire is to plan evil together.",
+     "indices": [
       15
      ]
     },
     {
-     "text": "The psalm says, “saying, “God has forsaken him; pursue him and seize him, for there is no one to rescue him.”” — in Hebrew, “lēʾmōr ʾĕlōhîm ʿăzābô ridpû weṭipśûhû kî-ʾên matstsîl,” saying, God has left him; chase and grab him, for there is no rescuer. Their whole plan rests on one lie: that God left him. He just prayed “do not forsake me” (71:9). God answers that prayer; their lie fails.",
+     "text": "They conspire.",
+     "indices": [
+      6,
+      15
+     ]
+    },
+    {
+     "text": "They say, \"God has forsaken him.\"",
      "indices": [
       16,
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "They say, \"Pursue him and seize him.\"",
+     "indices": [
+      16,
       21,
       22,
       23,
       24,
-      25,
+      25
+     ]
+    },
+    {
+     "text": "They say, \"There is no one to rescue him.\"",
+     "indices": [
+      16,
       26,
       27,
       28,
@@ -335,7 +493,7 @@
    "scripture": "Be not far from me, O God. Hurry, O my God, to help me.",
    "lines": [
     {
-     "text": "The psalm says, “Be not far from me, O God. Hurry, O my God, to help me.” — in Hebrew, “ʾĕlōhîm ʾal-tirḥaq mimmennî ʾĕlōhay leʿezrātî ḥîshāh,” God, do not be far from me; my God, to my help hurry. They say God left him. He answers by calling Him “my God.” Compare “Be not far from me” (22:11).",
+     "text": "The psalmist asked God not to be far from him.",
      "indices": [
       0,
       1,
@@ -343,7 +501,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "The psalmist asked God to hurry to help him.",
+     "indices": [
       7,
       8,
       9,
@@ -362,7 +525,17 @@
    "scripture": "May the accusers of my soul be ashamed and consumed; may those who seek my harm be covered with scorn and disgrace.",
    "lines": [
     {
-     "text": "The psalm says, “May the accusers of my soul be ashamed and consumed; may those who seek my harm be covered with scorn and disgrace.” — in Hebrew, “yēbōshû yiklû śōṭenê napshî yaʿăṭû ḥerpāh ûkelimmāh mebaqshê rāʿātî,” let the adversaries of my soul be ashamed and come to an end; let those seeking my harm wrap themselves in reproach and dishonor. “Śāṭan” is to accuse, to oppose. He asks that shame, not he, be their covering. The outcome is left with God.",
+     "text": "Some people accuse the psalmist's soul.",
+     "indices": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The psalmist prayed that his accusers be ashamed and consumed.",
      "indices": [
       0,
       1,
@@ -373,7 +546,28 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "Some people seek the psalmist's harm.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Scorn is mocking and contempt.",
+     "indices": [
+      19
+     ]
+    },
+    {
+     "text": "The psalmist prayed that they be covered with scorn and disgrace.",
+     "indices": [
       10,
       11,
       12,
@@ -397,13 +591,18 @@
    "scripture": "But I will always hope and will praise You more and more.",
    "lines": [
     {
-     "text": "The psalm says, “But I will always hope and will praise You more and more.” — in Hebrew, “waʾănî tāmîd ʾăyaḥēl wehôsaptî ʿal-kol-tehillātekā,” but I will wait in hope always, and I will add to all Your praise. “Yāsap” is to add. He has praised God all his life. In old age he means to add more, not less. Age does not shrink his praise.",
+     "text": "But the psalmist will always hope.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "The psalmist will praise God more and more.",
+     "indices": [
       5,
       6,
       7,
@@ -422,7 +621,7 @@
    "scripture": "My mouth will declare Your righteousness and Your salvation all day long, though I cannot know their full measure.",
    "lines": [
     {
-     "text": "The psalm says, “My mouth will declare Your righteousness and Your salvation all day long, though I cannot know their full measure.” — in Hebrew, “pî yesappēr tsidqātekā kol-hayyôm teshûʿātekā kî lōʾ yādaʿtî seprôt,” my mouth will recount Your righteousness, all the day Your salvation, for I do not know the numbers. “Sāpar” is to count, to tell. He will tell God’s deeds all day, yet he can never count them all. There is always more to tell.",
+     "text": "The psalmist's mouth will declare God's righteousness all day long.",
      "indices": [
       0,
       1,
@@ -430,12 +629,29 @@
       3,
       4,
       5,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "The psalmist's mouth will declare God's salvation all day long.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
       6,
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "The psalmist cannot know their full measure.",
+     "indices": [
       12,
       13,
       14,
@@ -454,7 +670,7 @@
    "scripture": "I will enter in the strength of the Lord GOD; I will proclaim Your righteousness—Yours alone.",
    "lines": [
     {
-     "text": "The psalm says, “I will enter in the strength of the Lord GOD; I will proclaim Your righteousness—Yours alone.” — in Hebrew, “ʾābôʾ bigbûrôt ʾădōnāy yhwh ʾazkîr tsidqātekā lebaddekā,” I will come with the mighty deeds of the Lord GOD; I will bring to mind Your righteousness, Yours only. His strength is gone (71:9). He comes in God’s strength instead. And he will boast of no righteousness but God’s.",
+     "text": "The psalmist will enter in the strength of the Lord GOD.",
      "indices": [
       0,
       1,
@@ -465,7 +681,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "The psalmist will proclaim God's righteousness, His alone.",
+     "indices": [
       10,
       11,
       12,
@@ -484,7 +705,7 @@
    "scripture": "O God, You have taught me from my youth, and to this day I proclaim Your marvelous deeds.",
    "lines": [
     {
-     "text": "The psalm says, “O God, You have taught me from my youth, and to this day I proclaim Your marvelous deeds.” — in Hebrew, “ʾĕlōhîm limmadtanî minneʿûray weʿad-hēnnāh ʾaggîd niplʾôteykā,” God, You have taught me from my youth, and until now I tell Your wonders. God was his teacher all his life. A lifelong student becomes a lifelong witness.",
+     "text": "God has taught the psalmist from his youth.",
      "indices": [
       0,
       1,
@@ -494,7 +715,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "To this day the psalmist proclaims God's marvelous deeds.",
+     "indices": [
       9,
       10,
       11,
@@ -515,15 +741,20 @@
    "scripture": "Even when I am old and gray, do not forsake me, O God, until I proclaim Your power to the next generation, Your might to all who are to come.",
    "lines": [
     {
-     "text": "The psalm says, “Even when I am old and gray, do not forsake me, O God” — in Hebrew, “wegam ʿad-ziqnāh weśêbāh ʾĕlōhîm ʾal-taʿazbēnî,” and even to old age and gray hair, God, do not leave me. “Śêbāh” is gray hair. He asks God to stay with him to the very end.",
+     "text": "The psalmist will be old and gray.",
+     "indices": [
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Even then he asked God not to forsake him.",
      "indices": [
       0,
       1,
       2,
-      3,
-      4,
-      5,
-      6,
       7,
       8,
       9,
@@ -533,7 +764,7 @@
      ]
     },
     {
-     "text": "The psalm says, “until I proclaim Your power to the next generation, Your might to all who are to come.” — in Hebrew, “ʿad-ʾaggîd zerôʿăkā ledôr lekol-yābôʾ gebûrātekā,” until I tell Your arm to a generation, to everyone who is to come, Your might. “Zerôaʿ” is the arm, God’s strength in action. He does not ask to live for his own sake. He asks to live long enough to pass the faith on. That is the work of the old: tell the young.",
+     "text": "He wants to proclaim God's power to the next generation.",
      "indices": [
       13,
       14,
@@ -543,7 +774,15 @@
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "He wants to proclaim God's might to all who are to come.",
+     "indices": [
+      13,
+      14,
+      15,
       22,
       23,
       24,
@@ -563,7 +802,7 @@
    "scripture": "Your righteousness reaches to the heavens, O God, You who have done great things. Who, O God, is like You?",
    "lines": [
     {
-     "text": "The psalm says, “Your righteousness reaches to the heavens, O God, You who have done great things.” — in Hebrew, “wetsidqātekā ʾĕlōhîm ʿad-mārôm ʾăsher-ʿāśîtā gedōlôt,” and Your righteousness, God, is up to the heights; You who have done great things. “Mārôm” is the high place. God’s rightness is as high as the sky.",
+     "text": "God's righteousness reaches to the heavens.",
      "indices": [
       0,
       1,
@@ -572,7 +811,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "God has done great things.",
+     "indices": [
       8,
       9,
       10,
@@ -582,7 +826,7 @@
      ]
     },
     {
-     "text": "The psalm says, “Who, O God, is like You?” — in Hebrew, “ʾĕlōhîm mî kāmôkā,” God, who is like You? No one. After a long life, his answer to every comparison is the same. Nothing and no one compares to God.",
+     "text": "Who, O God, is like You?",
      "indices": [
       14,
       15,
@@ -601,7 +845,13 @@
    "scripture": "Though You have shown me many troubles and misfortunes, You will revive me once again. Even from the depths of the earth You will bring me back up.",
    "lines": [
     {
-     "text": "The psalm says, “Though You have shown me many troubles and misfortunes, You will revive me once again.” — in Hebrew, “ʾăsher hirʾîtanû tsārôt rabbôt werāʿôt tāshûb teḥayyēnû,” You who have made us see many troubles and evils, You will again make us live. Readers differ: the written Hebrew says “us,” the traditional reading says “me”; the BSB follows “me.” He does not pretend God had no hand in his troubles. But the same God will give him life again.",
+     "text": "Misfortunes are bad things that happen.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "God has shown the psalmist many troubles and misfortunes.",
      "indices": [
       0,
       1,
@@ -611,7 +861,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "God will revive the psalmist, make him live, once again.",
+     "indices": [
       9,
       10,
       11,
@@ -621,7 +876,7 @@
      ]
     },
     {
-     "text": "The psalm says, “Even from the depths of the earth You will bring me back up.” — in Hebrew, “ûmittehōmôt hāʾārets tāshûb taʿălēnî,” and from the deeps of the earth You will again bring me up. “Tehôm” is the deep, the abyss. Even from as low as one can go, God can lift him. Old age near the grave is not beyond God’s reach.",
+     "text": "Even from the depths of the earth God will bring him back up.",
      "indices": [
       15,
       16,
@@ -647,13 +902,20 @@
    "scripture": "You will increase my honor and comfort me once again.",
    "lines": [
     {
-     "text": "The psalm says, “You will increase my honor and comfort me once again.” — in Hebrew, “terebgedullātî wetissōb tenaḥămēnî,” You will multiply my greatness, and turn and comfort me. “Sābab” is to turn around. God turns toward him. The old man expected to be thrown away (71:9). God gives him more honor, not less.",
+     "text": "God will increase the psalmist's honor.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "God will comfort the psalmist once again.",
+     "indices": [
+      0,
+      1,
       5,
       6,
       7,
@@ -670,7 +932,14 @@
    "scripture": "So I will praise You with the harp for Your faithfulness, O my God; I will sing praise to You with the lyre, O Holy One of Israel.",
    "lines": [
     {
-     "text": "The psalm says, “So I will praise You with the harp for Your faithfulness, O my God” — in Hebrew, “gam-ʾănî ʾôdekā bikli-nebel ʾămittekā ʾĕlōhāy,” I too will thank You with the instrument of the harp, Your truth, my God. “ʾĔmet” is faithfulness, being true. God kept faith with him from birth to gray hair. So he plays for God’s faithfulness.",
+     "text": "A harp and a lyre are stringed instruments.",
+     "indices": [
+      7,
+      22
+     ]
+    },
+    {
+     "text": "The psalmist will praise God with the harp for His faithfulness.",
      "indices": [
       0,
       1,
@@ -689,7 +958,17 @@
      ]
     },
     {
-     "text": "The psalm says, “I will sing praise to You with the lyre, O Holy One of Israel.” — in Hebrew, “ʾăzammerāh lekā bekinnôr qedôsh yiśrāʾēl,” I will make music to You on the lyre, Holy One of Israel. “Holy One of Israel” is rare in the psalms. The one he sings to is set apart from all others, yet He belongs to Israel.",
+     "text": "God is the Holy One of Israel.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "The psalmist will sing praise to God with the lyre.",
      "indices": [
       14,
       15,
@@ -699,12 +978,7 @@
       19,
       20,
       21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27
+      22
      ]
     }
    ]
@@ -716,7 +990,23 @@
    "scripture": "When I sing praise to You my lips will shout for joy, along with my soul, which You have redeemed.",
    "lines": [
     {
-     "text": "The psalm says, “When I sing praise to You my lips will shout for joy, along with my soul, which You have redeemed.” — in Hebrew, “terannēnnāh śepātay kî ʾăzammerāh-llāk wenapshî ʾăsher pādîtā,” my lips will ring out when I make music to You, and my soul which You ransomed. “Pādāh” is to ransom, to pay to set free. Lips and soul sing together. The praise is not only on the outside.",
+     "text": "To redeem is to buy back and set free.",
+     "indices": [
+      19
+     ]
+    },
+    {
+     "text": "God has redeemed the psalmist's soul.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "When the psalmist sings praise to God, his lips will shout for joy.",
      "indices": [
       0,
       1,
@@ -729,15 +1019,16 @@
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "His soul will shout for joy along with his lips.",
+     "indices": [
       12,
       13,
       14,
-      15,
-      16,
-      17,
-      18,
-      19
+      15
      ]
     }
    ]
@@ -749,7 +1040,7 @@
    "scripture": "My tongue will indeed proclaim Your righteousness all day long, for those who seek my harm are disgraced and confounded.",
    "lines": [
     {
-     "text": "The psalm says, “My tongue will indeed proclaim Your righteousness all day long” — in Hebrew, “gam-leshônî kol-hayyôm tehgeh tsidqātekā,” my tongue too all the day will murmur Your righteousness. “Hāgāh” is to murmur, to talk over quietly. Lips, soul, and now tongue. His whole self is given to praise.",
+     "text": "The psalmist's tongue will indeed proclaim God's righteousness all day long.",
      "indices": [
       0,
       1,
@@ -764,7 +1055,7 @@
      ]
     },
     {
-     "text": "The psalm says, “for those who seek my harm are disgraced and confounded.” — in Hebrew, “kî-bōshû kî-ḥāpherû mebaqshê rāʿātî,” for they are ashamed, for they blush, those seeking my harm. He prayed this in 71:13. Now he speaks of it as done. Faith speaks of God’s answer before it is seen.",
+     "text": "Those who seek his harm are disgraced and confounded, confused.",
      "indices": [
       10,
       11,

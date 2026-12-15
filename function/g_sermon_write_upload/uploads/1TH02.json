@@ -8,12 +8,26 @@
    "scripture": "You yourselves know, brothers, that our visit to you was not in vain.",
    "lines": [
     {
-     "text": "Paul wrote, “You yourselves know, brothers and sisters, that our visit to you was not empty.”",
+     "text": "Paul visited the Thessalonians.",
+     "indices": [
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "The Thessalonian brothers know it themselves.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Paul's visit was not in vain, not wasted.",
+     "indices": [
       4,
       5,
       6,
@@ -22,12 +36,6 @@
       9,
       10,
       11,
-      12
-     ]
-    },
-    {
-     "text": "Vain = kenos — empty-handed, without result; the visit bore real fruit (1:9).",
-     "indices": [
       12
      ]
     }
@@ -40,7 +48,13 @@
    "scripture": "As you are aware, we had already endured suffering and shameful treatment in Philippi. But in the face of strong opposition, we were bold in our God to speak to you the gospel of God.",
    "lines": [
     {
-     "text": "As the Thessalonians knew, Paul's team had already suffered and been shamefully treated in Philippi.",
+     "text": "Philippi is a city.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "Paul had suffered in Philippi.",
      "indices": [
       0,
       1,
@@ -51,6 +65,13 @@
       6,
       7,
       8,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Paul had been treated shamefully in Philippi.",
+     "indices": [
       9,
       10,
       11,
@@ -59,14 +80,7 @@
      ]
     },
     {
-     "text": "In Philippi Paul and Silas were beaten and thrown into prison (Acts 16:22–24).",
-     "indices": [
-      10,
-      13
-     ]
-    },
-    {
-     "text": "Even so, in the middle of a hard struggle, they were bold in our God to tell the Thessalonians the gospel of God.",
+     "text": "Paul faced strong opposition.",
      "indices": [
       14,
       15,
@@ -74,13 +88,23 @@
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "In God, Paul was bold.",
+     "indices": [
       21,
       22,
       23,
       24,
       25,
-      26,
+      26
+     ]
+    },
+    {
+     "text": "Paul boldly spoke the gospel of God to them.",
+     "indices": [
       27,
       28,
       29,
@@ -89,13 +113,6 @@
       32,
       33,
       34
-     ]
-    },
-    {
-     "text": "Bold = parrēsiazomai — to speak freely and openly; their boldness was “in our God”, not in themselves.",
-     "indices": [
-      23,
-      26
      ]
     }
    ]
@@ -107,7 +124,7 @@
    "scripture": "For our appeal does not arise from deceit or ulterior motives or trickery.",
    "lines": [
     {
-     "text": "Paul wrote that his team's appeal did not come from error or from impure motives.",
+     "text": "Paul's appeal did not come from deceit, lying.",
      "indices": [
       0,
       1,
@@ -116,23 +133,22 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "It did not come from hidden selfish motives.",
+     "indices": [
       8,
       9,
       10
      ]
     },
     {
-     "text": "Their appeal was not made with trickery.",
+     "text": "It did not come from trickery.",
      "indices": [
       11,
       12
-     ]
-    },
-    {
-     "text": "Deceit = planē — wandering from the truth; many read Paul as answering charges made against his team.",
-     "indices": [
-      7
      ]
     }
    ]
@@ -144,16 +160,20 @@
    "scripture": "Instead, we speak as those approved by God to be entrusted with the gospel, not in order to please men but God, who examines our hearts.",
    "lines": [
     {
-     "text": "Instead, God tested Paul's team and approved them to be trusted with the gospel, so that is how they speak.",
+     "text": "God approved Paul.",
      "indices": [
       0,
       1,
-      2,
       3,
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "God entrusted the gospel to Paul.",
+     "indices": [
       8,
       9,
       10,
@@ -163,32 +183,36 @@
      ]
     },
     {
-     "text": "They do not speak to please people, but to please God, who tests their hearts.",
+     "text": "So Paul speaks.",
+     "indices": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Paul does not speak to please men.",
      "indices": [
       14,
       15,
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "Paul speaks to please God.",
+     "indices": [
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "God examines our hearts.",
+     "indices": [
       22,
       23,
       24,
-      25
-     ]
-    },
-    {
-     "text": "Approved and examines are one Greek word, dokimazō — to test like metal; God tested them once and keeps testing their hearts.",
-     "indices": [
-      5,
-      23
-     ]
-    },
-    {
-     "text": "Only God sees the heart: a preacher answers to God, not to applause.",
-     "indices": [
       25
      ]
     }
@@ -201,7 +225,13 @@
    "scripture": "As you know, we never used words of flattery or any pretext for greed. God is our witness!",
    "lines": [
     {
-     "text": "As the Thessalonians knew, Paul's team never used flattering words.",
+     "text": "Flattery is praise that is not true or not meant.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "Paul never used words of flattery.",
      "indices": [
       0,
       1,
@@ -215,7 +245,7 @@
      ]
     },
     {
-     "text": "Paul's team never used a mask to hide greed.",
+     "text": "Paul never used a pretext for greed, a cover to get money.",
      "indices": [
       9,
       10,
@@ -225,20 +255,11 @@
      ]
     },
     {
-     "text": "Paul wrote, “God is witness.”",
+     "text": "God is Paul's witness.",
      "indices": [
       14,
       15,
       16,
-      17
-     ]
-    },
-    {
-     "text": "The people can judge words, so Paul says “you know”; only God sees motives, so Paul calls God as witness.",
-     "indices": [
-      1,
-      2,
-      14,
       17
      ]
     }
@@ -251,7 +272,7 @@
    "scripture": "Nor did we seek praise from you or from anyone else, although as apostles of Christ we had authority to demand it.",
    "lines": [
     {
-     "text": "Paul's team did not seek glory from people, whether from the Thessalonians or from anyone else.",
+     "text": "Paul did not seek praise from the Thessalonians.",
      "indices": [
       0,
       1,
@@ -259,7 +280,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Paul did not seek praise from anyone else.",
+     "indices": [
       7,
       8,
       9,
@@ -267,7 +293,15 @@
      ]
     },
     {
-     "text": "Yet as apostles of Christ they could have made their weight felt.",
+     "text": "An apostle is someone sent out by Christ.",
+     "indices": [
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "As apostles of Christ, Paul and those with him had authority to demand it.",
      "indices": [
       11,
       12,
@@ -281,13 +315,6 @@
       20,
       21
      ]
-    },
-    {
-     "text": "The Greek says “be in weight”: some read it as using authority, some as being a financial burden (verse 9); both fit the passage.",
-     "indices": [
-      18,
-      20
-     ]
     }
    ]
   },
@@ -298,7 +325,7 @@
    "scripture": "On the contrary, we were gentle among you, like a nursing mother caring for her children.",
    "lines": [
     {
-     "text": "Instead, Paul's team were gentle among the Thessalonians.",
+     "text": "Paul was gentle among them.",
      "indices": [
       0,
       1,
@@ -311,9 +338,8 @@
      ]
     },
     {
-     "text": "They were like a nursing mother who keeps her own children warm.",
+     "text": "A nursing mother cares for her children.",
      "indices": [
-      8,
       9,
       10,
       11,
@@ -324,15 +350,13 @@
      ]
     },
     {
-     "text": "Some ancient copies read “infants” (nēpioi) instead of “gentle” (ēpioi); the two words differ by one letter.",
+     "text": "Paul was gentle like a nursing mother.",
      "indices": [
-      5
-     ]
-    },
-    {
-     "text": "Caring = thalpō — to keep warm, to cherish; apostles with authority chose a mother's tenderness.",
-     "indices": [
-      12
+      5,
+      8,
+      9,
+      10,
+      11
      ]
     }
    ]
@@ -344,12 +368,17 @@
    "scripture": "We cared so deeply that we were delighted to share with you not only the gospel of God, but our own lives as well. That is how beloved you have become to us.",
    "lines": [
     {
-     "text": "Paul's team longed for the Thessalonians so much that they were glad to share with them not only the gospel of God.",
+     "text": "Paul cared for them deeply.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Paul was glad to share the gospel of God with them.",
+     "indices": [
       4,
       5,
       6,
@@ -358,8 +387,6 @@
       9,
       10,
       11,
-      12,
-      13,
       14,
       15,
       16,
@@ -367,8 +394,10 @@
      ]
     },
     {
-     "text": "They were glad to share their own lives as well.",
+     "text": "Paul was glad to share his own life with them too.",
      "indices": [
+      12,
+      13,
       18,
       19,
       20,
@@ -378,7 +407,7 @@
      ]
     },
     {
-     "text": "Paul wrote, “You had become dear to us.”",
+     "text": "The Thessalonians became beloved, dearly loved, by Paul.",
      "indices": [
       24,
       25,
@@ -390,13 +419,6 @@
       31,
       32
      ]
-    },
-    {
-     "text": "Cared deeply = homeiromai — a rare word for yearning; the gospel is passed on best by people who give themselves along with it.",
-     "indices": [
-      1,
-      21
-     ]
     }
    ]
   },
@@ -407,7 +429,7 @@
    "scripture": "Surely you recall, brothers, our labor and toil. We worked night and day so that we would not be a burden to anyone while we proclaimed to you the gospel of God.",
    "lines": [
     {
-     "text": "Paul wrote, “You remember, brothers and sisters, our labor and hardship.”",
+     "text": "The brothers recall Paul's hard labor.",
      "indices": [
       0,
       1,
@@ -420,13 +442,24 @@
      ]
     },
     {
-     "text": "Paul's team worked night and day so as not to be a burden to any of the Thessalonians.",
+     "text": "Paul worked night and day.",
      "indices": [
       8,
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "A burden is a heavy load.",
+     "indices": [
+      20
+     ]
+    },
+    {
+     "text": "Paul worked so he would not be a burden to anyone.",
+     "indices": [
       13,
       14,
       15,
@@ -440,7 +473,7 @@
      ]
     },
     {
-     "text": "While working, they preached the gospel of God to the Thessalonians.",
+     "text": "Paul worked while he proclaimed the gospel of God to them.",
      "indices": [
       23,
       24,
@@ -452,12 +485,6 @@
       30,
       31
      ]
-    },
-    {
-     "text": "Paul was a tentmaker by trade (Acts 18:3); he worked with his hands so the gospel would come free.",
-     "indices": [
-      9
-     ]
     }
    ]
   },
@@ -468,26 +495,13 @@
    "scripture": "You are witnesses, and so is God, of how holy, righteous, and blameless our conduct was among you who believed.",
    "lines": [
     {
-     "text": "Paul wrote, “You are witnesses, and so is God.”",
+     "text": "The believers saw how Paul lived among them.",
      "indices": [
       0,
       1,
       2,
-      3,
-      4,
-      5,
-      6
-     ]
-    },
-    {
-     "text": "They witnessed how holy, right and blameless the conduct of Paul's team was among the believers.",
-     "indices": [
       7,
       8,
-      9,
-      10,
-      11,
-      12,
       13,
       14,
       15,
@@ -498,9 +512,40 @@
      ]
     },
     {
-     "text": "Blameless is not sinless: it means no one could rightly bring a charge against them.",
+     "text": "God saw it too.",
      "indices": [
-      12
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Paul's conduct was holy.",
+     "indices": [
+      9,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Paul's conduct was righteous, right.",
+     "indices": [
+      10,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Paul's conduct was blameless.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15
      ]
     }
    ]
@@ -513,7 +558,18 @@
    "scripture": "For you know that we treated each of you as a father treats his own children— encouraging you, comforting you, and urging you to walk in a manner worthy of God, who calls you into His own kingdom and glory.",
    "lines": [
     {
-     "text": "As the Thessalonians knew, Paul's team dealt with each one of them as a father with his own children.",
+     "text": "A father treats his own children with care.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Paul treated each of them as a father treats his own children.",
      "indices": [
       0,
       1,
@@ -534,20 +590,25 @@
      ]
     },
     {
-     "text": "They encouraged them, comforted them, and urged them.",
+     "text": "Paul encouraged them.",
      "indices": [
       16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22
+      17
      ]
     },
     {
-     "text": "They urged them to live in a way worthy of God.",
+     "text": "Paul comforted them.",
      "indices": [
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Paul urged them to walk, to live, in a way worthy of God.",
+     "indices": [
+      20,
+      21,
+      22,
       23,
       24,
       25,
@@ -559,7 +620,24 @@
      ]
     },
     {
-     "text": "God calls them into His own kingdom and glory.",
+     "text": "God has His own kingdom.",
+     "indices": [
+      35,
+      36,
+      37
+     ]
+    },
+    {
+     "text": "God has His own glory.",
+     "indices": [
+      35,
+      36,
+      38,
+      39
+     ]
+    },
+    {
+     "text": "God calls them into His kingdom and glory.",
      "indices": [
       31,
       32,
@@ -571,25 +649,6 @@
       38,
       39
      ]
-    },
-    {
-     "text": "A mother's tenderness (verse 7) and a father's urging (verse 11): the church needs both.",
-     "indices": [
-      11
-     ]
-    },
-    {
-     "text": "“Each one”: Paul's care was personal, not only for the crowd.",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "The calling comes first and the worthy life follows; the life does not earn the call.",
-     "indices": [
-      28,
-      32
-     ]
     }
    ]
   },
@@ -600,22 +659,8 @@
    "scripture": "And we continually thank God because, when you received the word of God that you heard from us, you accepted it not as the word of men, but as the true word of God—the word which is now at work in you who believe.",
    "lines": [
     {
-     "text": "So Paul's team also thank God without stopping.",
+     "text": "The Thessalonians heard the word of God from Paul.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4
-     ]
-    },
-    {
-     "text": "The Thessalonians received God's word, which they heard from Paul's team.",
-     "indices": [
-      5,
-      6,
-      7,
-      8,
       9,
       10,
       11,
@@ -628,7 +673,15 @@
      ]
     },
     {
-     "text": "They welcomed it not as a human word, but as what it truly is, the word of God.",
+     "text": "They received it.",
+     "indices": [
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "They did not accept it as the word of men.",
      "indices": [
       18,
       19,
@@ -638,18 +691,28 @@
       23,
       24,
       25,
-      26,
+      26
+     ]
+    },
+    {
+     "text": "They accepted it as the word of God.",
+     "indices": [
       27,
       28,
       29,
-      30,
       31,
       32,
       33
      ]
     },
     {
-     "text": "This word is at work in those who believe.",
+     "text": "It truly is the word of God.",
+     "indices": [
+      30
+     ]
+    },
+    {
+     "text": "This word is now at work in those who believe.",
      "indices": [
       34,
       35,
@@ -665,9 +728,14 @@
      ]
     },
     {
-     "text": "At work = energeō — to be active, to work with power; God's word does not just inform, it changes people.",
+     "text": "So Paul kept thanking God.",
      "indices": [
-      40
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
      ]
     }
    ]
@@ -681,20 +749,25 @@
    "scripture": "For you, brothers, became imitators of the churches of God in Judea that are in Christ Jesus. You suffered from your own countrymen the very things they suffered from the Jews, who killed both the Lord Jesus and their own prophets, and drove us out as well. They are displeasing to God and hostile to all men, hindering us from telling the Gentiles how they may be saved. As a result, they continue to heap up their sins to full capacity; the utmost wrath has come upon them.",
    "lines": [
     {
-     "text": "Paul wrote that the Thessalonians had become imitators of God's churches in Judea, which are in Christ Jesus.",
+     "text": "Judea is the land of the Jews.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
+      11
+     ]
+    },
+    {
+     "text": "There were churches of God in Judea.",
+     "indices": [
       6,
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Those churches are in Christ Jesus.",
+     "indices": [
       12,
       13,
       14,
@@ -703,14 +776,30 @@
      ]
     },
     {
-     "text": "The Thessalonians suffered from their own countrymen the same things the Judean churches suffered from those Judeans who opposed them.",
+     "text": "The Thessalonian brothers became imitators of those churches.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Their own countrymen made the Thessalonians suffer.",
      "indices": [
       17,
       18,
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "Some Jews made those churches suffer the same things.",
+     "indices": [
       23,
       24,
       25,
@@ -722,18 +811,28 @@
      ]
     },
     {
-     "text": "Paul wrote that those opponents killed the Lord Jesus and the prophets, and drove out Paul's team.",
+     "text": "Those Jews killed the Lord Jesus.",
      "indices": [
       31,
       32,
       33,
       34,
       35,
-      36,
+      36
+     ]
+    },
+    {
+     "text": "They killed their own prophets.",
+     "indices": [
       37,
       38,
       39,
-      40,
+      40
+     ]
+    },
+    {
+     "text": "They drove Paul out too.",
+     "indices": [
       41,
       42,
       43,
@@ -743,13 +842,18 @@
      ]
     },
     {
-     "text": "Paul wrote that they did not please God and stood against all people.",
+     "text": "They displease God.",
      "indices": [
       47,
       48,
       49,
       50,
-      51,
+      51
+     ]
+    },
+    {
+     "text": "They are hostile, against, all men.",
+     "indices": [
       52,
       53,
       54,
@@ -758,7 +862,13 @@
      ]
     },
     {
-     "text": "They tried to stop Paul's team from speaking to the Gentiles so that the Gentiles could be saved.",
+     "text": "Gentiles are people who are not Jews.",
+     "indices": [
+      62
+     ]
+    },
+    {
+     "text": "They hinder Paul from telling the Gentiles how to be saved.",
      "indices": [
       57,
       58,
@@ -774,7 +884,7 @@
      ]
     },
     {
-     "text": "Paul wrote that in this way they kept filling up the measure of their sins.",
+     "text": "So they keep heaping up their sins to the full.",
      "indices": [
       68,
       69,
@@ -792,7 +902,7 @@
      ]
     },
     {
-     "text": "Paul wrote that wrath had come upon them at last.",
+     "text": "God's utmost wrath, His full anger, has come upon them.",
      "indices": [
       81,
       82,
@@ -801,33 +911,6 @@
       85,
       86,
       87
-     ]
-    },
-    {
-     "text": "Paul was himself a Jew, and so were the Judean churches; many read Paul as speaking of particular persecutors, not of a whole people.",
-     "indices": [
-      30
-     ]
-    },
-    {
-     "text": "The same Paul wished he could be cut off for his own people's sake (Romans 9:3) and wrote that God has not rejected His people (Romans 11:1).",
-     "indices": [
-      22,
-      30
-     ]
-    },
-    {
-     "text": "Readers differ on “wrath has come at last”: some read a past event, some the coming judgment, some “wrath to the full”.",
-     "indices": [
-      83,
-      87
-     ]
-    },
-    {
-     "text": "Jesus prayed for those who crucified Him, “Father, forgive them” (Luke 23:34): this is a warning, given in love.",
-     "indices": [
-      32,
-      36
      ]
     }
    ]
@@ -839,7 +922,7 @@
    "scripture": "Brothers, although we were torn away from you for a short time (in person, not in heart), our desire to see you face to face was even more intense.",
    "lines": [
     {
-     "text": "Paul wrote, “Brothers and sisters, we were torn away from you for a short time.”",
+     "text": "Paul was torn away from the brothers for a short time.",
      "indices": [
       0,
       1,
@@ -856,17 +939,22 @@
      ]
     },
     {
-     "text": "Paul's team was apart from them in person, not in heart.",
+     "text": "Paul was away in person.",
      "indices": [
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Paul was not away in heart.",
+     "indices": [
       14,
       15,
       16
      ]
     },
     {
-     "text": "So Paul's team longed all the more, with great desire, to see the Thessalonians face to face.",
+     "text": "Paul wanted even more to see them face to face.",
      "indices": [
       17,
       18,
@@ -881,13 +969,6 @@
       27,
       28
      ]
-    },
-    {
-     "text": "Torn away = aporphanizō — to be orphaned; Paul felt the separation like a family loss.",
-     "indices": [
-      4,
-      5
-     ]
     }
    ]
   },
@@ -898,7 +979,7 @@
    "scripture": "For we wanted to come to you—indeed I, Paul, tried again and again—but Satan obstructed us.",
    "lines": [
     {
-     "text": "Paul's team wanted to come to the Thessalonians.",
+     "text": "Paul wanted to come to them.",
      "indices": [
       0,
       1,
@@ -906,15 +987,15 @@
       3,
       4,
       5,
-      6
+      6,
+      7,
+      8,
+      9
      ]
     },
     {
-     "text": "Paul wrote, “I, Paul, wanted to come more than once.”",
+     "text": "Paul tried again and again.",
      "indices": [
-      7,
-      8,
-      9,
       10,
       11,
       12,
@@ -922,24 +1003,12 @@
      ]
     },
     {
-     "text": "But Satan blocked their way.",
+     "text": "Satan obstructed, blocked, Paul.",
      "indices": [
       14,
       15,
       16,
       17
-     ]
-    },
-    {
-     "text": "Obstructed = enkoptō — to cut in, as by breaking up a road; Paul does not say how Satan did it.",
-     "indices": [
-      16
-     ]
-    },
-    {
-     "text": "Satan can block a road, but not the word: Paul sent a letter and Timothy instead (3:2).",
-     "indices": [
-      15
      ]
     }
    ]
@@ -951,31 +1020,17 @@
    "scripture": "After all, who is our hope, our joy, our crown of boasting, if it is not you yourselves in the presence of our Lord Jesus at His coming?",
    "lines": [
     {
-     "text": "Paul asked, “What is our hope, our joy, our crown to boast in?”",
+     "text": "Jesus will come.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11
+      24,
+      25,
+      26,
+      27
      ]
     },
     {
-     "text": "Paul answered, “Is it not you, before our Lord Jesus at His coming?”",
+     "text": "Paul will be in the presence of our Lord Jesus when He comes.",
      "indices": [
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
       18,
       19,
       20,
@@ -989,15 +1044,36 @@
      ]
     },
     {
-     "text": "Crown = stephanos — a victor's wreath; Paul's prize is not fame but people who stand with Jesus.",
+     "text": "Then the Thessalonians are Paul's hope.",
      "indices": [
-      9
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
      ]
     },
     {
-     "text": "Coming = parousia — the arrival of a king; the word Paul uses for the return of Jesus.",
+     "text": "Then they are Paul's joy.",
      "indices": [
-      27
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Then they are Paul's crown to boast of.",
+     "indices": [
+      8,
+      9,
+      10,
+      11
      ]
     }
    ]
@@ -1009,22 +1085,20 @@
    "scripture": "You are indeed our glory and our joy.",
    "lines": [
     {
-     "text": "Paul wrote, “You are our glory and our joy.”",
+     "text": "The Thessalonians are Paul's glory.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
-      5,
-      6,
-      7
+      4
      ]
     },
     {
-     "text": "Labor in people is never wasted: the people themselves are the reward.",
+     "text": "The Thessalonians are Paul's joy.",
      "indices": [
-      4,
+      5,
+      6,
       7
      ]
     }

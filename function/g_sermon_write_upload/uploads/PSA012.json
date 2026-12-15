@@ -8,7 +8,7 @@
    "scripture": "For the choirmaster. According to Sheminith. A Psalm of David.",
    "lines": [
     {
-     "text": "The psalm’s title says, “For the choirmaster.” — in Hebrew, “lamnatstsēaḥ,” the same word as “For the choirmaster” (11:0). A song given to the leader of the singing.",
+     "text": "This psalm is for the choirmaster, the leader of the singers.",
      "indices": [
       0,
       1,
@@ -16,7 +16,7 @@
      ]
     },
     {
-     "text": "The psalm’s title says, “According to Sheminith.” — in Hebrew, “ʿal-hasheminît,” upon the eighth, the same words as “according to Sheminith” (6:0). Readers differ on what “the eighth” means — a lyre of eight strings, a low voice, or a tune — but it tells how the song was to be sung or played.",
+     "text": "It is played according to Sheminith, a musical setting.",
      "indices": [
       3,
       4,
@@ -24,7 +24,7 @@
      ]
     },
     {
-     "text": "The psalm’s title says, “A Psalm of David.” — in Hebrew, “mizmôr ledāwid,” the same words as “A Psalm of David” (9:0). Another song carrying David’s name.",
+     "text": "It is a psalm of David.",
      "indices": [
       6,
       7,
@@ -41,7 +41,7 @@
    "scripture": "Help, O LORD, for the godly are no more; the faithful have vanished from among men.",
    "lines": [
     {
-     "text": "The psalm says, “Help, O LORD” — in Hebrew, “hôshîʿāh YHWH,” save, LORD! The same verb as “Save me, O my God!” (3:7). Two words in Hebrew: the shortest prayer there is.",
+     "text": "David asks the LORD for help.",
      "indices": [
       0,
       1,
@@ -49,7 +49,7 @@
      ]
     },
     {
-     "text": "The psalm says, “for the godly are no more” — in Hebrew, “kî-gāmar ḥāsîd,” for the godly one has come to an end, the same word as “Know that the LORD has set apart the godly for Himself” (4:3). It feels to him as if the last loyal man is gone.",
+     "text": "The godly are no more.",
      "indices": [
       3,
       4,
@@ -60,7 +60,7 @@
      ]
     },
     {
-     "text": "The psalm says, “the faithful have vanished from among men.” — in Hebrew, “kî-passû ʾĕmûnîm mibbenê ʾādām,” for the trustworthy have disappeared from the children of Adam. “ʾĔmûnîm” are people you can lean on, whose word holds. He looks around and cannot find one.",
+     "text": "The faithful have vanished from among men.",
      "indices": [
       9,
       10,
@@ -80,7 +80,7 @@
    "scripture": "They lie to one another; they speak with flattering lips and a double heart.",
    "lines": [
     {
-     "text": "The psalm says, “They lie to one another” — in Hebrew, “shāweʾ yedabberû ʾîsh ʾet-rēʿēhû,” emptiness they speak, each man with his neighbor. “Shāweʾ” is a word for what is hollow, with nothing true inside it. The lie is not told to an enemy but to a friend.",
+     "text": "They lie to one another.",
      "indices": [
       0,
       1,
@@ -90,13 +90,21 @@
      ]
     },
     {
-     "text": "The psalm says, “they speak with flattering lips and a double heart.” — in Hebrew, “sepat ḥălāqôt,” a lip of smooth things, from the same root as “their tongues practice deceit” (5:9), “belēb wālēb yedabbērû,” with a heart and a heart they speak. One heart is shown; the other is kept hidden.",
+     "text": "They speak with flattering lips, with false praise.",
      "indices": [
       5,
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "They speak with a double heart, saying one thing and meaning another.",
+     "indices": [
+      5,
+      6,
+      7,
       10,
       11,
       12,
@@ -112,7 +120,7 @@
    "scripture": "May the LORD cut off all flattering lips and every boastful tongue.",
    "lines": [
     {
-     "text": "The psalm says, “May the LORD cut off all flattering lips” — in Hebrew, “yakrēt YHWH kol-siptê ḥălāqôt,” may the LORD cut off every pair of smooth lips, the same “smooth lips” as “they speak with flattering lips” (12:2). David does not cut them off himself; he asks the LORD to.",
+     "text": "May the LORD cut off all flattering lips.",
      "indices": [
       0,
       1,
@@ -125,8 +133,13 @@
      ]
     },
     {
-     "text": "The psalm says, “and every boastful tongue.” — in Hebrew, “lāshôn medabberet gedōlôt,” a tongue speaking great things — big talk. The same tongue as “trouble and malice are under his tongue” (10:7): the mouth that flatters is also the mouth that boasts.",
+     "text": "May the LORD cut off every boastful tongue.",
      "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
       8,
       9,
       10,
@@ -142,7 +155,7 @@
    "scripture": "They say, “With our tongues we will prevail. We own our lips—who can be our master?”",
    "lines": [
     {
-     "text": "The psalm says, “They say, “With our tongues we will prevail.” — in Hebrew, “ʾăsher ʾāmerû lilshōnēnû nagbîr,” who have said, by our tongue we will be mighty. The wicked man of Psalm 10 said things “to himself” (10:6); these men say them out loud. They trust their words the way a soldier trusts a sword.",
+     "text": "They say, \"With our tongues we will prevail.\"",
      "indices": [
       0,
       1,
@@ -155,12 +168,17 @@
      ]
     },
     {
-     "text": "The psalm says, “We own our lips — who can be our master?”” — in Hebrew, “sepātênû ʾittānû,” our lips are with us, “mî ʾādôn lānû,” who is lord over us? “ʾĀdôn” is the same word as “O LORD, our Lord” (8:1). They ask who is Lord; Psalm 8 has already given the answer.",
+     "text": "They say, \"We own our lips.\"",
      "indices": [
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "They ask, \"Who can be our master?\"",
+     "indices": [
       12,
       13,
       14,
@@ -177,7 +195,7 @@
    "scripture": "“For the cause of the oppressed and for the groaning of the needy, I will now arise,” says the LORD. “I will bring safety to him who yearns.”",
    "lines": [
     {
-     "text": "The psalm says, ““For the cause of the oppressed and for the groaning of the needy” — in Hebrew, “mishshōd ʿănîyyîm,” because of the ruin of the lowly, “mēʾanqat ʾebyônîm,” because of the groan of the poor, the same word as “For the needy will not always be forgotten” (9:18). The men of 12:4 trust their loud talk; God hears a groan.",
+     "text": "The LORD says He will now arise for the cause of the oppressed.",
      "indices": [
       0,
       1,
@@ -185,18 +203,6 @@
       3,
       4,
       5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "The psalm says, “I will now arise,” says the LORD.” — in Hebrew, “ʿattāh ʾāqûm yōʾmar YHWH,” now I will rise, says the LORD, the same verb David prayed in “Arise, O LORD!” (10:12). Here the psalm stops praying and lets God speak, and God answers the very word He was asked.",
-     "indices": [
       13,
       14,
       15,
@@ -207,7 +213,19 @@
      ]
     },
     {
-     "text": "The psalm says, ““I will bring safety to him who yearns.”” — in Hebrew, “ʾāshît beyēshaʿ,” I will set him in salvation, from the same root as “Help, O LORD” (12:1). David cried “save!”; the LORD says, I will put him in saving.",
+     "text": "He will arise for the groaning of the needy.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "The LORD says, \"I will bring safety to him who yearns.\"",
      "indices": [
       20,
       21,
@@ -218,10 +236,6 @@
       26,
       27
      ]
-    },
-    {
-     "text": "Readers differ on “yāpîaḥ lô”: the English reads “him who yearns” — who pants for it; others read the same word as in “he sneers at all his foes” (10:5), so “I will set him in safety from the one who sneers at him.” What is plain: the LORD rises to put the poor man in safety.",
-     "indices": []
     }
    ]
   },
@@ -232,7 +246,7 @@
    "scripture": "The words of the LORD are flawless, like silver refined in a furnace, like gold purified sevenfold.",
    "lines": [
     {
-     "text": "The psalm says, “The words of the LORD are flawless” — in Hebrew, “ʾimărôt YHWH ʾămārôt ṭehōrôt,” the sayings of the LORD are pure sayings, from the same root as “They say, “With our tongues we will prevail” (12:4). Men’s words in this psalm are empty and double (12:2); the LORD’s words have nothing false mixed in.",
+     "text": "The words of the LORD are flawless.",
      "indices": [
       0,
       1,
@@ -244,7 +258,7 @@
      ]
     },
     {
-     "text": "The psalm says, “like silver refined in a furnace” — in Hebrew, “kesep tsārûp baʿălîl lāʾārets,” silver melted down in a crucible of earth. Silver is heated until all the dross is drawn off; what is left is only silver.",
+     "text": "They are like silver refined in a furnace.",
      "indices": [
       7,
       8,
@@ -255,7 +269,7 @@
      ]
     },
     {
-     "text": "The psalm says, “like gold purified sevenfold.” — in Hebrew, “mezuqqāq shibʿātāyim,” strained clean seven times over. The Hebrew has no word for gold here; the English adds it to carry the picture. Seven times is refining that leaves nothing more to remove.",
+     "text": "They are like gold purified sevenfold, seven times.",
      "indices": [
       13,
       14,
@@ -272,7 +286,7 @@
    "scripture": "You, O LORD, will keep us; You will forever guard us from this generation.",
    "lines": [
     {
-     "text": "The psalm says, “You, O LORD, will keep us” — in Hebrew, “ʾattāh-YHWH tishmerēm,” You, LORD, will keep them, hedge them in, guard them. The men of 12:4 said, “We own our lips”; David answers with “You”: it is the LORD who keeps.",
+     "text": "The LORD will keep us.",
      "indices": [
       0,
       1,
@@ -283,7 +297,7 @@
      ]
     },
     {
-     "text": "The psalm says, “You will forever guard us from this generation.” — in Hebrew, “titstserennû min-haddôr zû leʿôlām,” You will watch over him from this generation for all time. “Dôr” is the same word as “from age to age I am free of distress” (10:6). The wicked man thought his safety lasted from generation to generation; the LORD’s keeping lasts forever.",
+     "text": "He will forever guard us from this generation.",
      "indices": [
       6,
       7,
@@ -294,10 +308,6 @@
       12,
       13
      ]
-    },
-    {
-     "text": "Readers differ: the Hebrew says “keep them” and “guard him,” not “us.” Many take “them” and “him” as the poor and needy of 12:5; others take “them” as the LORD’s pure words of 12:6, kept safe forever. The old Greek reads “us,” as the English does. What is plain: what the LORD keeps, no generation can take away.",
-     "indices": []
     }
    ]
   },
@@ -308,7 +318,7 @@
    "scripture": "The wicked wander freely, and vileness is exalted among men.",
    "lines": [
     {
-     "text": "The psalm says, “The wicked wander freely” — in Hebrew, “sābîb reshāʿîm yithallākûn,” all around, the wicked walk about. “Sābîb” is the same word as “the myriads set against me on every side” (3:6), and “walk” from the same root as “who does not walk in the counsel of the wicked” (1:1). They stroll wherever they like, on every side.",
+     "text": "The wicked wander freely.",
      "indices": [
       0,
       1,
@@ -317,7 +327,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and vileness is exalted among men.” — in Hebrew, “kerum zullût libnê ʾādām,” when what is worthless is lifted high among the children of Adam, the same “among men” as “the faithful have vanished from among men” (12:1). “Rum,” lifted, is from the same root as “my glory, and the One who lifts my head” (3:3). The psalm ends where it began: the world as it is now, with the LORD’s promise (12:5) standing over it.",
+     "text": "Vileness, what is shameful, is exalted among men.",
      "indices": [
       4,
       5,

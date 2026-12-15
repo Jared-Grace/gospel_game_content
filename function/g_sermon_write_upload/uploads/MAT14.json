@@ -9,20 +9,13 @@
    "scripture": "At that time Herod the tetrarch heard the reports about Jesus and said to his servants, “This is John the Baptist; he has risen from the dead! That is why miraculous powers are at work in him.”",
    "lines": [
     {
-     "text": "This Herod was a son of the King Herod who ruled when Jesus was born. That king had died.",
+     "text": "A tetrarch was a ruler over part of a land.",
      "indices": [
-      3
-     ]
-    },
-    {
-     "text": "A tetrarch was a ruler over one part of a land, under the Roman emperor. This Herod ruled Galilee.",
-     "indices": [
-      4,
       5
      ]
     },
     {
-     "text": "At that time Herod the tetrarch heard the news about Jesus.",
+     "text": "At that time Herod the tetrarch heard the reports about Jesus.",
      "indices": [
       0,
       1,
@@ -38,13 +31,7 @@
      ]
     },
     {
-     "text": "\"The news\" is the word in \"The news about Jesus went out into all Syria.\"",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "Herod said to his servants:",
+     "text": "Herod spoke to his servants.",
      "indices": [
       11,
       12,
@@ -54,13 +41,100 @@
      ]
     },
     {
-     "text": "\"This is John the Baptist. He has been raised from the dead, and that is why these miracles are at work in him.\"",
+     "text": "Herod said, \"This is John the Baptist.\"",
      "indices": [
       16,
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "Herod said, \"He has risen from the dead!\"",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "Miraculous means done by God's power.",
+     "indices": [
+      30
+     ]
+    },
+    {
+     "text": "Herod said this is why miraculous powers are at work in him.",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3",
+    "4"
+   ],
+   "scripture": "Now Herod had arrested John and bound him and put him in prison on account of Herodias, his brother Philip’s wife, because John had been telling him, “It is not lawful for you to have her.”",
+   "lines": [
+    {
+     "text": "Herod had arrested John.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Herod had bound John and put him in prison.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Herodias was the wife of Herod's brother Philip.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "Herod did this because of Herodias.",
+     "indices": [
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "John had been telling Herod, \"It is not lawful for you to have her.\"",
+     "indices": [
       21,
       22,
       23,
@@ -75,131 +149,7 @@
       32,
       33,
       34,
-      35,
-      36
-     ]
-    },
-    {
-     "text": "\"Raised\" is the word in \"the dead are raised.\" \"Miracles\" is the word in \"Where did this man get this wisdom and these miracles?\"",
-     "indices": [
-      23,
-      30,
-      31
-     ]
-    },
-    {
-     "text": "Herod's words show that John had died. Herod thought Jesus was John, come back to life.",
-     "indices": [
-      18,
-      23,
-      26
-     ]
-    },
-    {
-     "text": "Herod was wrong about who Jesus is. But he could not deny that God's power was at work.",
-     "indices": [
-      16,
-      30,
-      31
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "3",
-    "4"
-   ],
-   "scripture": "Now Herod had arrested John and bound him and put him in prison on account of Herodias, his brother Philip’s wife, because John had been telling him, “It is not lawful for you to have her.”",
-   "lines": [
-    {
-     "text": "Matthew now tells what had happened to John before this.",
-     "indices": [
-      0
-     ]
-    },
-    {
-     "text": "Herod had taken hold of John, tied him up, and put him away in prison.",
-     "indices": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "\"Taken hold\" is the word in \"will not take hold of it and lift it out.\" \"Tied up\" is the word in \"unless he first ties up the strong man.\"",
-     "indices": [
-      3,
-      6
-     ]
-    },
-    {
-     "text": "Herod did this because of Herodias, the wife of his brother Philip.",
-     "indices": [
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20
-     ]
-    },
-    {
-     "text": "Herod had taken Herodias, his brother's wife, as his own.",
-     "indices": [
-      16,
-      20
-     ]
-    },
-    {
-     "text": "John had been saying to Herod:",
-     "indices": [
-      21,
-      22,
-      23,
-      24,
-      25,
-      26
-     ]
-    },
-    {
-     "text": "\"It is not allowed for you to have her.\"",
-     "indices": [
-      27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33,
-      34,
       35
-     ]
-    },
-    {
-     "text": "\"Not allowed\" is the word in \"Your disciples are doing what is not allowed on the Sabbath.\" God's law did not allow a man to marry his brother's wife while that brother was alive.",
-     "indices": [
-      29,
-      30
-     ]
-    },
-    {
-     "text": "John spoke God's truth to a powerful ruler, knowing it could cost him. He warned Herod because God's law is for Herod's good.",
-     "indices": [
-      22,
-      25,
-      30
      ]
     }
    ]
@@ -211,20 +161,36 @@
    "scripture": "Although Herod wanted to kill John, he was afraid of the people, because they regarded John as a prophet.",
    "lines": [
     {
-     "text": "Herod wanted to kill John, but he feared the crowd, because the people held John to be a prophet.",
+     "text": "Herod wanted to kill John.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "But Herod was afraid of the people.",
+     "indices": [
       6,
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "A prophet is a person who speaks for God.",
+     "indices": [
+      18
+     ]
+    },
+    {
+     "text": "The people regarded John as a prophet.",
+     "indices": [
       12,
       13,
       14,
@@ -232,26 +198,6 @@
       16,
       17,
       18
-     ]
-    },
-    {
-     "text": "\"Wanted\" is the word in \"I desire mercy, and not sacrifice.\" Herod's desire was to kill.",
-     "indices": [
-      2
-     ]
-    },
-    {
-     "text": "A prophet is someone who speaks God's message. The crowds saw John as one, and they were right.",
-     "indices": [
-      18
-     ]
-    },
-    {
-     "text": "Herod did not fear God. He feared people. Fear of what others think can keep a person from doing evil, but it cannot make the heart right.",
-     "indices": [
-      7,
-      8,
-      11
      ]
     }
    ]
@@ -264,34 +210,45 @@
    "scripture": "On Herod’s birthday, however, the daughter of Herodias danced before them and pleased Herod so much that he promised with an oath to give to her whatever she asked.",
    "lines": [
     {
-     "text": "Herod held a feast on his birthday.",
+     "text": "Herod had a birthday.",
      "indices": [
       0,
       1,
-      2
+      2,
+      3
      ]
     },
     {
-     "text": "The daughter of Herodias danced in front of the guests, and she pleased Herod.",
+     "text": "The daughter of Herodias danced before them.",
      "indices": [
-      3,
       4,
       5,
       6,
       7,
       8,
       9,
-      10,
-      11,
-      12,
-      13
+      10
      ]
     },
     {
-     "text": "So Herod promised with an oath to give her whatever she asked.",
+     "text": "She pleased Herod very much.",
      "indices": [
+      11,
+      12,
+      13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "An oath is a solemn, serious, promise.",
+     "indices": [
+      21
+     ]
+    },
+    {
+     "text": "Herod promised with an oath to give her whatever she asked.",
+     "indices": [
       16,
       17,
       18,
@@ -306,26 +263,6 @@
       27,
       28
      ]
-    },
-    {
-     "text": "An oath is a promise made in God's name. \"Oath\" is the word in \"You shall not break your oath.\"",
-     "indices": [
-      21
-     ]
-    },
-    {
-     "text": "\"Promised\" is the word in \"everyone who acknowledges Me before people.\" Here it means Herod said it out loud, before everyone.",
-     "indices": [
-      18
-     ]
-    },
-    {
-     "text": "Jesus taught, \"Do not swear at all.\" Herod made a careless oath, without knowing what she would ask.",
-     "indices": [
-      18,
-      21,
-      26
-     ]
     }
    ]
   },
@@ -336,7 +273,7 @@
    "scripture": "Prompted by her mother, she said, “Give me here on a platter the head of John the Baptist.”",
    "lines": [
     {
-     "text": "The girl was urged on by her mother, Herodias.",
+     "text": "Her mother prompted, urged, her.",
      "indices": [
       0,
       1,
@@ -345,21 +282,16 @@
      ]
     },
     {
-     "text": "A platter is a large flat dish for serving food.",
+     "text": "A platter is a large plate.",
      "indices": [
       11
      ]
     },
     {
-     "text": "The daughter of Herodias said to Herod:",
+     "text": "She said, \"Give me here on a platter the head of John the Baptist.\"",
      "indices": [
       4,
-      5
-     ]
-    },
-    {
-     "text": "\"Give me here, on a platter, the head of John the Baptist.\"",
-     "indices": [
+      5,
       6,
       7,
       8,
@@ -373,21 +305,6 @@
       16,
       17
      ]
-    },
-    {
-     "text": "John had said Herod was not allowed to have Herodias. Now Herodias used her daughter to ask for John's death.",
-     "indices": [
-      0,
-      3,
-      13
-     ]
-    },
-    {
-     "text": "Sin that is not repented of grows. Herodias did not turn from her sin; she tried to silence the one who named it.",
-     "indices": [
-      0,
-      3
-     ]
     }
    ]
   },
@@ -399,19 +316,23 @@
    "scripture": "The king was grieved, but because of his oaths and his guests, he ordered that her wish be granted and sent to have John beheaded in the prison.",
    "lines": [
     {
-     "text": "Matthew calls Herod \"the king\" here. People called him king, though he ruled only a part of the land.",
+     "text": "Grieved means very sad.",
      "indices": [
-      0,
-      1
+      3
      ]
     },
     {
-     "text": "The king was grieved. Yet because of his oaths and the guests reclining at the meal with him, he gave orders for it to be given.",
+     "text": "The king was grieved.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "But the king had made oaths, and his guests were there.",
+     "indices": [
       4,
       5,
       6,
@@ -419,7 +340,12 @@
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "So he ordered that her wish be granted.",
+     "indices": [
       12,
       13,
       14,
@@ -430,14 +356,13 @@
      ]
     },
     {
-     "text": "\"Gave orders\" is the word in \"Jesus gave orders to go over to the other side.\" \"Reclining\" is the word for guests lying at a meal: \"Jesus was reclining at a meal in the house.\"",
+     "text": "To behead is to cut off the head.",
      "indices": [
-      11,
-      13
+      24
      ]
     },
     {
-     "text": "Herod sent men, and they cut off John's head in the prison.",
+     "text": "He sent men to have John beheaded in the prison.",
      "indices": [
       19,
       20,
@@ -449,21 +374,6 @@
       26,
       27
      ]
-    },
-    {
-     "text": "Herod was sad, but he feared shame before his guests more than he feared doing wrong. Keeping an evil oath is worse than breaking it.",
-     "indices": [
-      3,
-      8,
-      11
-     ]
-    },
-    {
-     "text": "John died for speaking God's truth. He was faithful to the end.",
-     "indices": [
-      23,
-      24
-     ]
     }
    ]
   },
@@ -474,7 +384,7 @@
    "scripture": "John’s head was brought in on a platter and presented to the girl, who carried it to her mother.",
    "lines": [
     {
-     "text": "John's head was brought on a platter and given to the girl.",
+     "text": "John's head was brought in on a platter.",
      "indices": [
       0,
       1,
@@ -483,7 +393,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "It was presented, given, to the girl.",
+     "indices": [
       8,
       9,
       10,
@@ -492,7 +407,7 @@
      ]
     },
     {
-     "text": "The girl brought it to her mother.",
+     "text": "The girl carried it to her mother.",
      "indices": [
       13,
       14,
@@ -500,19 +415,6 @@
       16,
       17,
       18
-     ]
-    },
-    {
-     "text": "\"Girl\" is the word for the ruler's daughter: \"the girl is not dead but sleeping.\"",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "Matthew tells it plainly. A faithful prophet was killed at a birthday feast, because of a careless oath and a mother's request.",
-     "indices": [
-      1,
-      7
      ]
     }
    ]
@@ -524,7 +426,7 @@
    "scripture": "Then John’s disciples came and took his body and buried it. And they went and informed Jesus.",
    "lines": [
     {
-     "text": "John's disciples came, took away his body, and buried him.",
+     "text": "Then John's disciples came and took his body.",
      "indices": [
       0,
       1,
@@ -533,33 +435,24 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "They buried it.",
+     "indices": [
       8,
       9,
       10
      ]
     },
     {
-     "text": "Then John's disciples went and told Jesus.",
+     "text": "They went and informed, told, Jesus.",
      "indices": [
       11,
       12,
       13,
       14,
-      15,
-      16
-     ]
-    },
-    {
-     "text": "\"Told\" is the word in \"Go and tell John what you hear and see.\" Once John's disciples brought Jesus' answer to John. Now they bring the news of John's death to Jesus.",
-     "indices": [
-      15
-     ]
-    },
-    {
-     "text": "In their grief, John's disciples went to Jesus. That is where to take our sorrow too.",
-     "indices": [
-      13,
       15,
       16
      ]
@@ -573,13 +466,24 @@
    "scripture": "When Jesus heard about John, He withdrew by boat privately to a solitary place. But the crowds found out about it and followed Him on foot from the towns.",
    "lines": [
     {
-     "text": "When Jesus heard this, He went away from there by boat to a lonely place, by Himself.",
+     "text": "Jesus heard about John.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Solitary means alone, away from people.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "Jesus withdrew by boat privately to a solitary place.",
+     "indices": [
       5,
       6,
       7,
@@ -592,19 +496,7 @@
      ]
     },
     {
-     "text": "\"Went away\" is the word used when Jesus heard John had been handed over: \"Jesus went away to Galilee.\"",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "\"Lonely\" is the word for the wilderness where John the Baptist preached: an empty place, with no town.",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "The crowds heard of it and followed Jesus on foot from the towns.",
+     "text": "But the crowds found out about it.",
      "indices": [
       14,
       15,
@@ -612,7 +504,12 @@
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "They followed Him on foot from the towns.",
+     "indices": [
       21,
       22,
       23,
@@ -621,14 +518,6 @@
       26,
       27,
       28
-     ]
-    },
-    {
-     "text": "Jesus heard the news of John's death and sought a place apart. Even so, the crowds came after Him.",
-     "indices": [
-      2,
-      9,
-      22
      ]
     }
    ]
@@ -640,12 +529,17 @@
    "scripture": "When He stepped ashore and saw a large crowd, He had compassion on them and healed their sick.",
    "lines": [
     {
-     "text": "Jesus got out of the boat and saw a large crowd.",
+     "text": "Jesus stepped ashore, onto the land.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Jesus saw a large crowd.",
+     "indices": [
       4,
       5,
       6,
@@ -654,31 +548,28 @@
      ]
     },
     {
-     "text": "Jesus had compassion on them and healed their sick.",
-     "indices": [
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17
-     ]
-    },
-    {
-     "text": "\"Compassion\" is the word in \"Jesus saw the crowds and had compassion on the crowds.\" It is a deep love that feels another's pain from inside.",
+     "text": "Compassion is a deep feeling of love for someone who hurts.",
      "indices": [
       11
      ]
     },
     {
-     "text": "Jesus had gone away to be alone, in grief. Yet when the crowd came, He did not send them away. He cared for them.",
+     "text": "Jesus had compassion on them.",
      "indices": [
-      5,
+      9,
+      10,
       11,
-      15
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Jesus healed their sick.",
+     "indices": [
+      14,
+      15,
+      16,
+      17
      ]
     }
    ]
@@ -690,11 +581,16 @@
    "scripture": "When evening came, the disciples came to Him and said, “This is a desolate place, and the hour is already late. Dismiss the crowds so they can go to the villages and buy themselves some food.”",
    "lines": [
     {
-     "text": "When evening came, the disciples came to Jesus.",
+     "text": "Evening came.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "The disciples came to Jesus.",
+     "indices": [
       3,
       4,
       5,
@@ -703,15 +599,16 @@
      ]
     },
     {
-     "text": "The disciples said to Jesus:",
+     "text": "Desolate means empty, with no one living there.",
      "indices": [
-      8,
-      9
+      13
      ]
     },
     {
-     "text": "\"This place is lonely, and the hour is already past. Send the crowds away, so they can go into the villages and buy food for themselves.\"",
+     "text": "They said, \"This is a desolate place, and the hour is already late.\"",
      "indices": [
+      8,
+      9,
       10,
       11,
       12,
@@ -722,7 +619,18 @@
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "To dismiss is to send away.",
+     "indices": [
+      21
+     ]
+    },
+    {
+     "text": "They said, \"Dismiss the crowds so they can go to the villages and buy themselves some food.\"",
+     "indices": [
       21,
       22,
       23,
@@ -737,20 +645,6 @@
       32,
       33,
       34,
-      35
-     ]
-    },
-    {
-     "text": "\"Lonely\" is the same word as before: a wilderness place, with no town and no food to buy.",
-     "indices": [
-      13
-     ]
-    },
-    {
-     "text": "The disciples saw a real problem: many hungry people and nothing to feed them. Their answer was to send the people away.",
-     "indices": [
-      21,
-      23,
       35
      ]
     }
@@ -763,14 +657,7 @@
    "scripture": "“They do not need to go away,” Jesus replied. “You give them something to eat.”",
    "lines": [
     {
-     "text": "Jesus said to the disciples:",
-     "indices": [
-      7,
-      8
-     ]
-    },
-    {
-     "text": "\"They have no need to go away. You give them something to eat.\"",
+     "text": "Jesus replied, \"They do not need to go away.\"",
      "indices": [
       0,
       1,
@@ -779,25 +666,19 @@
       4,
       5,
       6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Jesus said, \"You give them something to eat.\"",
+     "indices": [
       9,
       10,
       11,
       12,
       13,
       14
-     ]
-    },
-    {
-     "text": "In the Greek, \"you\" is stressed: you yourselves give them food.",
-     "indices": [
-      9
-     ]
-    },
-    {
-     "text": "The disciples wanted to send the need away. Jesus told them to meet it.",
-     "indices": [
-      3,
-      10
      ]
     }
    ]
@@ -809,14 +690,13 @@
    "scripture": "“We have here only five loaves of bread and two fish,” they answered.",
    "lines": [
     {
-     "text": "The disciples said to Jesus:",
+     "text": "Loaves are breads baked in a shape.",
      "indices": [
-      11,
-      12
+      5
      ]
     },
     {
-     "text": "\"We have nothing here except five loaves of bread and two fish.\"",
+     "text": "They answered, \"We have here only five loaves of bread and two fish.\"",
      "indices": [
       0,
       1,
@@ -828,21 +708,9 @@
       7,
       8,
       9,
-      10
-     ]
-    },
-    {
-     "text": "A loaf here is a small, flat round of bread, enough for about one person's meal.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "The disciples counted what they had and called it nothing. It was far too little for such a crowd.",
-     "indices": [
-      3,
-      4,
-      9
+      10,
+      11,
+      12
      ]
     }
    ]
@@ -854,27 +722,15 @@
    "scripture": "“Bring them here to Me,” Jesus said.",
    "lines": [
     {
-     "text": "Jesus said to the disciples:",
-     "indices": [
-      5,
-      6
-     ]
-    },
-    {
-     "text": "\"Bring them here to Me.\"",
+     "text": "Jesus said, \"Bring them here to Me.\"",
      "indices": [
       0,
       1,
       2,
       3,
-      4
-     ]
-    },
-    {
-     "text": "What looks like nothing in our hands is different once it is given to Jesus.",
-     "indices": [
-      0,
-      4
+      4,
+      5,
+      6
      ]
     }
    ]
@@ -886,7 +742,7 @@
    "scripture": "And He directed the crowds to sit down on the grass. Taking the five loaves and the two fish and looking up to heaven, He spoke a blessing. Then He broke the loaves and gave them to the disciples, and the disciples gave them to the people.",
    "lines": [
     {
-     "text": "Jesus gave orders for the crowds to recline on the grass.",
+     "text": "Jesus directed the crowds to sit down on the grass.",
      "indices": [
       0,
       1,
@@ -902,19 +758,7 @@
      ]
     },
     {
-     "text": "\"Gave orders\" is the word Herod used. A king gave orders to kill; Jesus gives orders to feed.",
-     "indices": [
-      2
-     ]
-    },
-    {
-     "text": "\"Grass\" is the word in \"If God dresses the grass of the field like this.\"",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "Jesus took the five loaves and the two fish, looked up to heaven, and blessed.",
+     "text": "Jesus took the five loaves and the two fish.",
      "indices": [
       11,
       12,
@@ -923,12 +767,28 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "Jesus looked up to heaven.",
+     "indices": [
       19,
       20,
       21,
       22,
-      23,
+      23
+     ]
+    },
+    {
+     "text": "A blessing is words of thanks and praise to God.",
+     "indices": [
+      27
+     ]
+    },
+    {
+     "text": "Jesus spoke a blessing.",
+     "indices": [
       24,
       25,
       26,
@@ -936,15 +796,7 @@
      ]
     },
     {
-     "text": "To bless here is to give thanks and praise to God for the food.",
-     "indices": [
-      25,
-      26,
-      27
-     ]
-    },
-    {
-     "text": "Jesus broke the loaves and gave them to the disciples, and the disciples gave them to the crowds.",
+     "text": "Then Jesus broke the loaves and gave them to the disciples.",
      "indices": [
       28,
       29,
@@ -956,7 +808,12 @@
       35,
       36,
       37,
-      38,
+      38
+     ]
+    },
+    {
+     "text": "The disciples gave them to the people.",
+     "indices": [
       39,
       40,
       41,
@@ -965,14 +822,6 @@
       44,
       45,
       46
-     ]
-    },
-    {
-     "text": "Jesus told the disciples, \"You give them something to eat.\" Now He gives the bread to them, and they give it out.",
-     "indices": [
-      34,
-      38,
-      42
      ]
     }
    ]
@@ -984,7 +833,7 @@
    "scripture": "They all ate and were satisfied, and the disciples picked up twelve basketfuls of broken pieces that were left over.",
    "lines": [
     {
-     "text": "They all ate and were filled.",
+     "text": "They all ate and were satisfied, full.",
      "indices": [
       0,
       1,
@@ -995,13 +844,7 @@
      ]
     },
     {
-     "text": "\"Filled\" is the word in \"Blessed are those who hunger and thirst for righteousness, for they will be filled.\"",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "The disciples picked up what was more than enough of the broken pieces: twelve baskets full.",
+     "text": "The disciples picked up twelve basketfuls of broken pieces that were left over.",
      "indices": [
       6,
       7,
@@ -1018,21 +861,6 @@
       18,
       19
      ]
-    },
-    {
-     "text": "\"More than enough\" is the word in \"he will have more than enough.\"",
-     "indices": [
-      18,
-      19
-     ]
-    },
-    {
-     "text": "Five loaves were called nothing. In Jesus' hands they fed everyone, and more was left over than there was at the start.",
-     "indices": [
-      1,
-      11,
-      12
-     ]
     }
    ]
   },
@@ -1043,35 +871,24 @@
    "scripture": "About five thousand men were fed, in addition to women and children.",
    "lines": [
     {
-     "text": "Those who ate were about five thousand men, besides women and children.",
+     "text": "About five thousand men were fed.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Women and children were fed too.",
+     "indices": [
       6,
       7,
       8,
       9,
       10,
-      11
-     ]
-    },
-    {
-     "text": "In that time, crowds were often counted by the men. The women and children were there too, so the whole crowd was much larger.",
-     "indices": [
-      3,
-      9,
-      11
-     ]
-    },
-    {
-     "text": "Jesus fed every one of them: men, women, and children alike.",
-     "indices": [
-      5,
-      9,
       11
      ]
     }
@@ -1084,7 +901,7 @@
    "scripture": "Immediately Jesus made the disciples get into the boat and go on ahead of Him to the other side, while He dismissed the crowds.",
    "lines": [
     {
-     "text": "Right away Jesus made the disciples get into the boat and go ahead of Him to the other side.",
+     "text": "Immediately Jesus made the disciples get into the boat.",
      "indices": [
       0,
       1,
@@ -1094,7 +911,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "They went on ahead of Him to the other side.",
+     "indices": [
       9,
       10,
       11,
@@ -1108,25 +930,13 @@
      ]
     },
     {
-     "text": "\"Made\" here is a strong word: Jesus urged them, and would not let them stay.",
-     "indices": [
-      2
-     ]
-    },
-    {
-     "text": "Meanwhile Jesus sent the crowds away.",
+     "text": "Meanwhile Jesus dismissed the crowds.",
      "indices": [
       19,
       20,
       21,
       22,
       23
-     ]
-    },
-    {
-     "text": "\"Sent away\" is the word the disciples used: \"Send the crowds away.\" Now, after feeding them, Jesus Himself sends them home.",
-     "indices": [
-      21
      ]
     }
    ]
@@ -1139,14 +949,19 @@
    "scripture": "After He had sent them away, He went up on the mountain by Himself to pray. When evening came, He was there alone, but the boat was already far from land, buffeted by the waves because the wind was against it.",
    "lines": [
     {
-     "text": "After sending the crowds away, Jesus went up on the mountain by Himself to pray.",
+     "text": "Jesus sent them away.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Jesus went up on the mountain by Himself to pray.",
+     "indices": [
       6,
       7,
       8,
@@ -1172,15 +987,7 @@
      ]
     },
     {
-     "text": "Jesus had just fed thousands. Then He went to be alone with His Father in prayer.",
-     "indices": [
-      13,
-      15,
-      22
-     ]
-    },
-    {
-     "text": "By now the boat was many stadia away from land. A stadion is about two hundred meters, so the boat was far out on the sea.",
+     "text": "The boat was already far from land.",
      "indices": [
       23,
       24,
@@ -1193,30 +1000,29 @@
      ]
     },
     {
-     "text": "The boat was being tormented by the waves, for the wind was against it.",
+     "text": "Buffeted means hit again and again.",
+     "indices": [
+      31
+     ]
+    },
+    {
+     "text": "The boat was buffeted by the waves.",
      "indices": [
       31,
       32,
       33,
-      34,
+      34
+     ]
+    },
+    {
+     "text": "The wind was against the boat.",
+     "indices": [
       35,
       36,
       37,
       38,
       39,
       40
-     ]
-    },
-    {
-     "text": "\"Tormented\" is the word used of the centurion's servant, suffering terribly. The waves beat hard against the boat.",
-     "indices": [
-      31
-     ]
-    },
-    {
-     "text": "\"Waves\" is the word in \"a great storm arose on the sea, so that the waves were covering the boat.\" That time Jesus was in the boat. This time the disciples were out there without Him.",
-     "indices": [
-      34
      ]
     }
    ]
@@ -1228,21 +1034,13 @@
    "scripture": "During the fourth watch of the night, Jesus went out to them, walking on the sea.",
    "lines": [
     {
-     "text": "The night was split into four watches, the times when guards kept watch. The fourth watch was the last part of the night, before dawn.",
-     "indices": [
-      2,
-      3,
-      6
-     ]
-    },
-    {
-     "text": "\"Watch\" is the same Greek word as \"prison,\" where John was kept. Both mean a place or time of guarding.",
+     "text": "A watch was one part of the night.",
      "indices": [
       3
      ]
     },
     {
-     "text": "In the fourth watch of the night, Jesus came to the disciples, walking on the sea.",
+     "text": "During the fourth watch of the night, Jesus went out to them.",
      "indices": [
       0,
       1,
@@ -1255,18 +1053,15 @@
       8,
       9,
       10,
-      11,
-      12,
-      13,
-      14,
-      15
+      11
      ]
     },
     {
-     "text": "The disciples had struggled against the wind all night. Jesus came to them, walking on the very waves that beat against them.",
+     "text": "Jesus was walking on the sea.",
      "indices": [
-      10,
       12,
+      13,
+      14,
       15
      ]
     }
@@ -1279,7 +1074,7 @@
    "scripture": "When the disciples saw Him walking on the sea, they were terrified. “It’s a ghost!” they said, and cried out in fear.",
    "lines": [
     {
-     "text": "The disciples saw Jesus walking on the sea, and they were troubled.",
+     "text": "The disciples saw Jesus walking on the sea.",
      "indices": [
       0,
       1,
@@ -1289,49 +1084,34 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "They were terrified.",
+     "indices": [
       9,
       10,
       11
      ]
     },
     {
-     "text": "\"Troubled\" is the word in \"King Herod was troubled.\" It means shaken and stirred up with fear.",
+     "text": "They said, \"It's a ghost!\"",
      "indices": [
-      11
-     ]
-    },
-    {
-     "text": "A ghost is a spirit of the dead that people thought could appear.",
-     "indices": [
-      14
-     ]
-    },
-    {
-     "text": "The disciples cried out in fear:",
-     "indices": [
+      12,
+      13,
+      14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "They cried out in fear.",
+     "indices": [
       17,
       18,
       19,
       20,
-      21
-     ]
-    },
-    {
-     "text": "\"It is a ghost!\"",
-     "indices": [
-      12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "In the dark, on the stormy sea, the disciples did not know Jesus. They thought their Helper was something to fear.",
-     "indices": [
-      3,
-      14,
       21
      ]
     }
@@ -1344,7 +1124,7 @@
    "scripture": "But Jesus spoke up at once: “Take courage! It is I. Do not be afraid.”",
    "lines": [
     {
-     "text": "Right away Jesus spoke to the disciples.",
+     "text": "But Jesus spoke up at once.",
      "indices": [
       0,
       1,
@@ -1355,32 +1135,14 @@
      ]
     },
     {
-     "text": "Jesus said to the disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"Take heart. It is I. Do not be afraid.\"",
-     "indices": [
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "\"Take heart\" is the word in Jesus' words to the paralyzed man: \"Take heart, child. Your sins are forgiven.\"",
+     "text": "Jesus said, \"Take courage!\"",
      "indices": [
       6,
       7
      ]
     },
     {
-     "text": "In Greek, \"It is I\" is two words: \"I am.\" Readers differ here. Some hear only, \"It is I, Jesus, not a ghost.\" Others also hear God's name, \"I AM,\" which God told Moses.",
+     "text": "Jesus said, \"It is I.\"",
      "indices": [
       8,
       9,
@@ -1388,10 +1150,11 @@
      ]
     },
     {
-     "text": "Jesus did not leave them in their fear. His first words were courage, His name, and peace.",
+     "text": "Jesus said, \"Do not be afraid.\"",
      "indices": [
-      6,
-      10,
+      11,
+      12,
+      13,
       14
      ]
     }
@@ -1404,20 +1167,15 @@
    "scripture": "“Lord, if it is You,” Peter replied, “command me to come to You on the water.”",
    "lines": [
     {
-     "text": "Peter answered Jesus:",
-     "indices": [
-      5,
-      6
-     ]
-    },
-    {
-     "text": "\"Lord, if it is You, order me to come to You on the waters.\"",
+     "text": "Peter replied, \"Lord, if it is You, command me to come to You on the water.\"",
      "indices": [
       0,
       1,
       2,
       3,
       4,
+      5,
+      6,
       7,
       8,
       9,
@@ -1427,20 +1185,6 @@
       13,
       14,
       15
-     ]
-    },
-    {
-     "text": "\"Order\" is the word for Jesus giving orders to the crowds to recline on the grass.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "Peter did not ask to walk on water for show. He asked Jesus to call him, and wanted to be where Jesus was.",
-     "indices": [
-      7,
-      10,
-      12
      ]
     }
    ]
@@ -1452,20 +1196,15 @@
    "scripture": "“Come,” said Jesus. Then Peter got down out of the boat, walked on the water, and came toward Jesus.",
    "lines": [
     {
-     "text": "Jesus said to Peter:",
+     "text": "Jesus said, \"Come.\"",
      "indices": [
+      0,
       1,
       2
      ]
     },
     {
-     "text": "\"Come.\"",
-     "indices": [
-      0
-     ]
-    },
-    {
-     "text": "Peter got down from the boat and walked on the waters, and came toward Jesus.",
+     "text": "Then Peter got down out of the boat.",
      "indices": [
       3,
       4,
@@ -1474,30 +1213,22 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Peter walked on the water.",
+     "indices": [
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "Peter came toward Jesus.",
+     "indices": [
       15,
-      16,
-      17,
-      18
-     ]
-    },
-    {
-     "text": "Peter asked for one word from Jesus, and Jesus gave it: \"Come.\" On that one word, Peter stepped out onto the sea.",
-     "indices": [
-      0,
-      5,
-      6,
-      11
-     ]
-    },
-    {
-     "text": "Peter walked the same way Jesus walked, because Jesus called him and he went toward Jesus.",
-     "indices": [
-      11,
       16,
       17,
       18
@@ -1512,7 +1243,7 @@
    "scripture": "But when he saw the strength of the wind, he was afraid, and beginning to sink, cried out, “Lord, save me!”",
    "lines": [
     {
-     "text": "But Peter saw the strong wind, and he was afraid.",
+     "text": "Peter saw the strength of the wind.",
      "indices": [
       0,
       1,
@@ -1522,7 +1253,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Peter was afraid.",
+     "indices": [
       9,
       10,
       11
@@ -1538,37 +1274,10 @@
      ]
     },
     {
-     "text": "Peter cried out:",
+     "text": "Peter cried out, \"Lord, save me!\"",
      "indices": [
       16,
-      17
-     ]
-    },
-    {
-     "text": "\"Lord, save me!\"",
-     "indices": [
-      18,
-      19,
-      20
-     ]
-    },
-    {
-     "text": "\"Save\" is the word the disciples cried in the storm: \"Lord, save us! We are perishing!\"",
-     "indices": [
-      19
-     ]
-    },
-    {
-     "text": "Peter walked while he went toward Jesus. He sank when he looked at the wind.",
-     "indices": [
-      3,
-      8,
-      15
-     ]
-    },
-    {
-     "text": "Even sinking, Peter did the right thing: he called on Jesus as Lord. A short prayer from a sinking person is still heard.",
-     "indices": [
+      17,
       18,
       19,
       20
@@ -1583,7 +1292,7 @@
    "scripture": "Immediately Jesus reached out His hand and took hold of Peter. “You of little faith,” He said, “why did you doubt?”",
    "lines": [
     {
-     "text": "Right away Jesus reached out His hand and caught hold of Peter.",
+     "text": "Immediately Jesus reached out His hand and took hold of Peter.",
      "indices": [
       0,
       1,
@@ -1599,55 +1308,29 @@
      ]
     },
     {
-     "text": "\"Reached out His hand\" is how Jesus touched the leper. The same hand that healed the leper now holds up a sinking man.",
-     "indices": [
-      2,
-      3,
-      4,
-      5
-     ]
-    },
-    {
-     "text": "Jesus said to Peter:",
-     "indices": [
-      15,
-      16
-     ]
-    },
-    {
-     "text": "\"You of little faith, why did you doubt?\"",
+     "text": "Jesus said, \"You of little faith.\"",
      "indices": [
       11,
       12,
       13,
       14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "To doubt is to not be sure.",
+     "indices": [
+      20
+     ]
+    },
+    {
+     "text": "Jesus asked, \"Why did you doubt?\"",
+     "indices": [
       17,
       18,
       19,
       20
-     ]
-    },
-    {
-     "text": "\"You of little faith\" is what Jesus said to the disciples in the storm: \"Why are you afraid, you of little faith?\"",
-     "indices": [
-      11,
-      12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "To doubt here is to be split two ways: one step toward Jesus, one look at the wind.",
-     "indices": [
-      20
-     ]
-    },
-    {
-     "text": "Jesus rescued Peter first, and only then asked him why. Little faith still had a Savior holding its hand.",
-     "indices": [
-      0,
-      7,
-      17
      ]
     }
    ]
@@ -1659,7 +1342,7 @@
    "scripture": "And when they had climbed back into the boat, the wind died down.",
    "lines": [
     {
-     "text": "Jesus and Peter went up into the boat, and the wind stopped.",
+     "text": "They climbed back into the boat.",
      "indices": [
       0,
       1,
@@ -1669,17 +1352,13 @@
       5,
       6,
       7,
-      8,
-      9,
-      10,
-      11,
-      12
+      8
      ]
     },
     {
-     "text": "The wind that frightened Peter could not stay once Jesus was in the boat.",
+     "text": "Then the wind died down.",
      "indices": [
-      8,
+      9,
       10,
       11,
       12
@@ -1694,7 +1373,13 @@
    "scripture": "Then those who were in the boat worshiped Him, saying, “Truly You are the Son of God!”",
    "lines": [
     {
-     "text": "Those in the boat bowed down to Jesus.",
+     "text": "To worship is to honor and praise as God.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "Then those in the boat worshiped Jesus.",
      "indices": [
       0,
       1,
@@ -1708,41 +1393,13 @@
      ]
     },
     {
-     "text": "\"Bow down\" is the word in \"You shall bow down to the Lord your God, and serve Him alone.\" The disciples give Jesus what belongs to God alone.",
+     "text": "They said, \"Truly You are the Son of God!\"",
      "indices": [
-      7
-     ]
-    },
-    {
-     "text": "Those in the boat said to Jesus:",
-     "indices": [
-      9
-     ]
-    },
-    {
-     "text": "\"Truly You are the Son of God.\"",
-     "indices": [
+      9,
       10,
       11,
       12,
       13,
-      14,
-      15,
-      16
-     ]
-    },
-    {
-     "text": "In the first storm the disciples asked, \"What kind of one is this?\" Now they answer it: the Son of God.",
-     "indices": [
-      14,
-      15,
-      16
-     ]
-    },
-    {
-     "text": "The devil said, \"If You are the Son of God.\" The disciples say, \"Truly.\"",
-     "indices": [
-      10,
       14,
       15,
       16
@@ -1757,19 +1414,18 @@
    "scripture": "When they had crossed over, they landed at Gennesaret.",
    "lines": [
     {
-     "text": "Gennesaret was a fertile plain on the west shore of the Sea of Galilee.",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "Jesus and the disciples crossed over and came to land at Gennesaret.",
+     "text": "They crossed over.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "They landed at Gennesaret.",
+     "indices": [
       5,
       6,
       7,
@@ -1786,7 +1442,7 @@
    "scripture": "And when the men of that place recognized Jesus, they sent word to all the surrounding region. People brought all the sick to Him and begged Him just to let them touch the fringe of His cloak. And all who touched Him were healed.",
    "lines": [
     {
-     "text": "The men of that place recognized Jesus, and they sent word into all the region around.",
+     "text": "The men of that place recognized Jesus.",
      "indices": [
       0,
       1,
@@ -1796,7 +1452,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "They sent word to all the surrounding region.",
+     "indices": [
       9,
       10,
       11,
@@ -1808,7 +1469,7 @@
      ]
     },
     {
-     "text": "People brought to Jesus all who were sick.",
+     "text": "People brought all the sick to Jesus.",
      "indices": [
       17,
       18,
@@ -1820,7 +1481,13 @@
      ]
     },
     {
-     "text": "The people begged Jesus that they might only touch the fringe of His garment.",
+     "text": "A fringe is the edge of a garment.",
+     "indices": [
+      33
+     ]
+    },
+    {
+     "text": "They begged Him just to let them touch the fringe of His cloak.",
      "indices": [
       24,
       25,
@@ -1838,13 +1505,7 @@
      ]
     },
     {
-     "text": "The fringe is the tassels on the garment's corners, the same fringe the bleeding woman touched.",
-     "indices": [
-      33
-     ]
-    },
-    {
-     "text": "All who touched it were brought safely through, made completely well.",
+     "text": "All who touched Him were healed.",
      "indices": [
       37,
       38,
@@ -1853,20 +1514,6 @@
       41,
       42,
       43
-     ]
-    },
-    {
-     "text": "\"Made completely well\" is the word \"saved\" with a prefix meaning \"all the way through.\" It is the word Jesus used to the woman: \"Your faith has saved you.\"",
-     "indices": [
-      42,
-      43
-     ]
-    },
-    {
-     "text": "Before, one woman touched the fringe in faith. Now a whole region comes the same way, and not one is turned away.",
-     "indices": [
-      33,
-      38
      ]
     }
    ]

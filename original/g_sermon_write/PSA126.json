@@ -8,7 +8,7 @@
    "scripture": "A song of ascents.",
    "lines": [
     {
-     "text": "The psalm’s title says, “A song of ascents.” — in Hebrew, “shîr hammaʿălôt,” a song of the goings-up. This seventh song of the road remembers a great day of joy. Then it asks God to do it again.",
+     "text": "This is a song of ascents, a song sung going up to Jerusalem.",
      "indices": [
       0,
       1,
@@ -25,7 +25,13 @@
    "scripture": "When the LORD restored the captives of Zion, we were like dreamers.",
    "lines": [
     {
-     "text": "The psalm says, “When the LORD restored the captives of Zion, we were like dreamers.” — in Hebrew, “beshûb yhwh ʾet-shîbat tsiyyôn hāyînû keḥōlemîm,” when the LORD turned back the turning of Zion, we were like those dreaming. The Hebrew phrase can mean bringing back captives or restoring fortunes. The BSB chose captives. Either way, God turned things around. It was so good it felt like a dream.",
+     "text": "Zion is Jerusalem.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "The LORD restored the captives of Zion.",
      "indices": [
       0,
       1,
@@ -34,7 +40,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "We were like dreamers.",
+     "indices": [
       8,
       9,
       10,
@@ -50,7 +61,7 @@
    "scripture": "Then our mouths were filled with laughter, our tongues with shouts of joy. Then it was said among the nations, “The LORD has done great things for them.”",
    "lines": [
     {
-     "text": "The psalm says, “Then our mouths were filled with laughter, our tongues with shouts of joy.” — in Hebrew, “ʾāz yimmālēʾ śeḥôq pînû ûleshônēnû rinnāh,” then our mouth was filled with laughter and our tongue with a ringing cry. Grief had kept them silent. Now joy filled their mouths until it spilled out as laughter and song.",
+     "text": "Then our mouths were filled with laughter.",
      "indices": [
       0,
       1,
@@ -58,7 +69,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Our tongues were filled with shouts of joy.",
+     "indices": [
       7,
       8,
       9,
@@ -68,7 +84,7 @@
      ]
     },
     {
-     "text": "The psalm says, “Then it was said among the nations, ‘The LORD has done great things for them.’” — in Hebrew, “ʾāz yōʾmerû baggôyim higdîl yhwh laʿăśôt ʿim-ʾēlleh,” then they said among the nations, “The LORD has made great what He did with these.” Even outsiders could see it. What God did for Israel was a witness to the world.",
+     "text": "Then the nations said, \"The LORD has done great things for them.\"",
      "indices": [
       13,
       14,
@@ -96,7 +112,7 @@
    "scripture": "The LORD has done great things for us; we are filled with joy.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD has done great things for us; we are filled with joy.” — in Hebrew, “higdîl yhwh laʿăśôt ʿimmānû hāyînû śemēḥîm,” the LORD has made great what He did with us; we were glad. The people take the nations’ words and make them their own. “For them” becomes “for us.” Praise is agreeing with what is true about God.",
+     "text": "The LORD has done great things for us.",
      "indices": [
       0,
       1,
@@ -105,7 +121,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "We are filled with joy.",
+     "indices": [
       8,
       9,
       10,
@@ -122,7 +143,13 @@
    "scripture": "Restore our captives, O LORD, like streams in the Negev.",
    "lines": [
     {
-     "text": "The psalm says, “Restore our captives, O LORD, like streams in the Negev.” — in Hebrew, “shûbāh yhwh ʾet-shebîtēnû kaʾăpîqîm bannegeb,” turn back, LORD, our captivity, like stream beds in the Negev. Now the song turns to the present. The work is not finished. The Negev is a dry southern land. Its empty streambeds can suddenly fill with water after rain. They ask God to bring life back that suddenly.",
+     "text": "The Negev is a dry land in the south.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "We ask the LORD to restore our captives like streams in the Negev.",
      "indices": [
       0,
       1,
@@ -145,7 +172,7 @@
    "scripture": "Those who sow in tears will reap with shouts of joy.",
    "lines": [
     {
-     "text": "The psalm says, “Those who sow in tears will reap with shouts of joy.” — in Hebrew, “hazzōreʿîm bedimʿāh berinnāh yiqtsōrû,” those sowing in tears will reap with a ringing cry. In hard years, a farmer had to bury seed he could have eaten. That was a costly act of hope. God promises that a harvest of joy will follow.",
+     "text": "Those who sow, who plant seed, in tears will reap with shouts of joy.",
      "indices": [
       0,
       1,
@@ -169,7 +196,7 @@
    "scripture": "He who goes out weeping, bearing a trail of seed, will surely return with shouts of joy, carrying sheaves of grain.",
    "lines": [
     {
-     "text": "The psalm says, “He who goes out weeping, bearing a trail of seed, will surely return with shouts of joy, carrying sheaves of grain.” — in Hebrew, “hālôk yēlēk ûbākōh nōśēʾ meshek-hazzāraʿ bōʾ-yābōʾ berinnāh nōśēʾ ʾălummōtāyw,” going he goes and weeping, carrying the bag of seed; coming he will come with a ringing cry, carrying his sheaves. He went out with a small bag of seed and tears. He comes home with arms full of grain. The tears are real, but they are not the end.",
+     "text": "He who goes out weeping carries seed to sow.",
      "indices": [
       0,
       1,
@@ -180,14 +207,24 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "He will surely return with shouts of joy.",
+     "indices": [
       10,
       11,
       12,
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "He will carry sheaves, bundles, of grain.",
+     "indices": [
       17,
       18,
       19,

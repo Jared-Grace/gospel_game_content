@@ -8,7 +8,7 @@
    "scripture": "Now for the matters you wrote about: It is good to abstain from sexual relations.",
    "lines": [
     {
-     "text": "Paul writes to the church in Corinth, “Now for the matters you wrote about” — the church had written Paul a letter, and he now answers it.",
+     "text": "Paul answers the matters you wrote about.",
      "indices": [
       0,
       1,
@@ -20,20 +20,7 @@
      ]
     },
     {
-     "text": "Paul writes, “It is good to abstain from sexual relations” — in Greek, “it is good for a man not to touch a woman”: to touch here means to lie with her.",
-     "indices": [
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "Readers differ: some say “It is good to abstain from sexual relations” quotes the church’s letter, as in 6:12–13; others say it is Paul’s own word, which he then limits. What is plain: Paul is answering what they wrote to him.",
+     "text": "It is good to abstain, hold back, from sexual relations.",
      "indices": [
       7,
       8,
@@ -54,7 +41,7 @@
    "scripture": "But because there is so much sexual immorality, each man should have his own wife, and each woman her own husband.",
    "lines": [
     {
-     "text": "Paul writes, “But because there is so much sexual immorality” — in Greek, “because of the sexual immoralities,” plural, the same word as in 6:18; so much is added.",
+     "text": "There is so much sexual immorality.",
      "indices": [
       0,
       1,
@@ -67,7 +54,7 @@
      ]
     },
     {
-     "text": "Paul writes, “each man should have his own wife, and each woman her own husband” — in Greek, “let each have,” a command, and it is given the same way to the man and to the woman.",
+     "text": "So each man should have his own wife.",
      "indices": [
       8,
       9,
@@ -75,7 +62,12 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "Each woman should have her own husband.",
+     "indices": [
       15,
       16,
       17,
@@ -93,7 +85,7 @@
    "scripture": "The husband should fulfill his marital duty to his wife, and likewise the wife to her husband.",
    "lines": [
     {
-     "text": "Paul writes, “The husband should fulfill his marital duty to his wife” — in Greek, “let the husband pay back to the wife what is owed,” a debt; marital is added. Manuscripts differ here: some read “the kindness that is due.”",
+     "text": "The husband should fulfill his marital duty to his wife.",
      "indices": [
       0,
       1,
@@ -108,7 +100,7 @@
      ]
     },
     {
-     "text": "Paul writes, “and likewise the wife to her husband” — likewise is “in the same way”: each owes the other the same debt.",
+     "text": "Likewise the wife should fulfill her duty to her husband.",
      "indices": [
       10,
       11,
@@ -128,7 +120,7 @@
    "scripture": "The wife does not have authority over her own body, but the husband. Likewise the husband does not have authority over his own body, but the wife.",
    "lines": [
     {
-     "text": "Paul writes, “The wife does not have authority over her own body, but the husband” — in Greek, have authority is the same verb as “I will not be mastered by anything” (6:12), and body is the same word as “glorify God with your body” (6:20).",
+     "text": "The wife does not have authority over her own body, but the husband does.",
      "indices": [
       0,
       1,
@@ -146,7 +138,7 @@
      ]
     },
     {
-     "text": "Paul writes, “Likewise the husband does not have authority over his own body, but the wife” — the same words, turned around: neither one rules his or her own body alone.",
+     "text": "Likewise the husband does not have authority over his own body, but the wife does.",
      "indices": [
       13,
       14,
@@ -173,7 +165,7 @@
    "scripture": "Do not deprive each other, except by mutual consent and for a time, so you may devote yourselves to prayer. Then come together again, so that Satan will not tempt you through your lack of self-control.",
    "lines": [
     {
-     "text": "Paul writes, “Do not deprive each other” — in Greek, deprive is the same word as “Why not rather be cheated?” (6:7), “rob”: to hold back from the other is to rob them of what is owed (7:3).",
+     "text": "Do not deprive each other, hold yourselves back from each other.",
      "indices": [
       0,
       1,
@@ -183,7 +175,14 @@
      ]
     },
     {
-     "text": "Paul writes, “except by mutual consent and for a time, so you may devote yourselves to prayer” — in Greek, mutual consent is “from agreeing together,” and devote yourselves is “have free time for” prayer.",
+     "text": "Mutual consent means both agree.",
+     "indices": [
+      7,
+      8
+     ]
+    },
+    {
+     "text": "You may stop only by mutual consent and for a time.",
      "indices": [
       5,
       6,
@@ -192,7 +191,12 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "This is so you may devote yourselves to prayer.",
+     "indices": [
       13,
       14,
       15,
@@ -203,7 +207,7 @@
      ]
     },
     {
-     "text": "Paul writes, “Then come together again” — in Greek, “and be together again in the same place.” Manuscripts differ here: some add “fasting and” before prayer.",
+     "text": "Then come together again.",
      "indices": [
       20,
       21,
@@ -212,7 +216,7 @@
      ]
     },
     {
-     "text": "Paul writes, “so that Satan will not tempt you through your lack of self-control” — in Greek, Satan is the same word as in 5:5, tempt is “test” or “try,” and lack of self-control is “not having power over oneself.”",
+     "text": "Then Satan will not tempt you through your lack of self control.",
      "indices": [
       24,
       25,
@@ -238,7 +242,13 @@
    "scripture": "I say this as a concession, not as a command.",
    "lines": [
     {
-     "text": "Paul writes, “I say this as a concession, not as a command” — in Greek, concession is “with understanding,” allowing it, and command is “an order laid on you.”",
+     "text": "A concession is something allowed, not ordered.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "Paul says this as a concession, not as a command.",
      "indices": [
       0,
       1,
@@ -251,12 +261,6 @@
       8,
       9
      ]
-    },
-    {
-     "text": "Readers differ on what “this” is: some say the time apart for prayer (7:5); others say the whole word on marriage (7:2–5). What is plain: Paul marks it as allowed, not ordered.",
-     "indices": [
-      2
-     ]
     }
    ]
   },
@@ -267,7 +271,7 @@
    "scripture": "I wish that all men were as I am. But each man has his own gift from God; one has this gift, another has that.",
    "lines": [
     {
-     "text": "Paul writes, “I wish that all men were as I am” — in Greek, “all people,” men and women; and as I am is “as even myself,” without saying here what that is.",
+     "text": "Paul wishes that all men were as he is.",
      "indices": [
       0,
       1,
@@ -281,7 +285,7 @@
      ]
     },
     {
-     "text": "Paul writes, “But each man has his own gift from God; one has this gift, another has that” — in Greek, gift is the same word as “you do not lack any spiritual gift” (1:7), a gift of grace; and “one this way, another that way,” so the second gift is added.",
+     "text": "Each man has his own gift from God.",
      "indices": [
       9,
       10,
@@ -291,7 +295,12 @@
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "One has this gift, another has that.",
+     "indices": [
       18,
       19,
       20,
@@ -310,11 +319,13 @@
    "scripture": "Now to the unmarried and widows I say this: It is good for them to remain unmarried, as I am.",
    "lines": [
     {
-     "text": "A widow is a woman whose husband has died.",
-     "indices": []
+     "text": "Widows are women whose husbands have died.",
+     "indices": [
+      5
+     ]
     },
     {
-     "text": "Paul writes, “Now to the unmarried and widows I say this” — in Greek, unmarried is “not married,” a word for men and women.",
+     "text": "Paul speaks to the unmarried and widows.",
      "indices": [
       0,
       1,
@@ -328,7 +339,7 @@
      ]
     },
     {
-     "text": "Paul writes, “It is good for them to remain unmarried, as I am” — in Greek, “if they remain as I also,” so the second unmarried is added; good is the same word as “It is good to abstain” (7:1).",
+     "text": "It is good for them to remain unmarried, as Paul is.",
      "indices": [
       9,
       10,
@@ -352,7 +363,7 @@
    "scripture": "But if they cannot control themselves, let them marry. For it is better to marry than to burn with passion.",
    "lines": [
     {
-     "text": "Paul writes, “But if they cannot control themselves, let them marry” — in Greek, “if they are not holding themselves in,” from the same root as “lack of self-control” (7:5), and let them marry is a command.",
+     "text": "If they cannot control themselves, let them marry.",
      "indices": [
       0,
       1,
@@ -366,7 +377,7 @@
      ]
     },
     {
-     "text": "Paul writes, “For it is better to marry than to burn with passion” — in Greek, “than to be set on fire,” so with passion is added: to burn on inside with desire.",
+     "text": "It is better to marry than to burn with passion, strong desire.",
      "indices": [
       9,
       10,
@@ -390,7 +401,7 @@
    "scripture": "To the married I give this command (not I, but the Lord): A wife must not separate from her husband.",
    "lines": [
     {
-     "text": "Paul writes, “To the married I give this command (not I, but the Lord)” — in Greek, command is “I charge,” and here Paul passes on a command the Lord Himself gave, not a concession of his own (7:6).",
+     "text": "This command to the married is from the Lord, not from Paul.",
      "indices": [
       0,
       1,
@@ -407,7 +418,7 @@
      ]
     },
     {
-     "text": "Paul writes, “A wife must not separate from her husband” — in Greek, separate is “be parted,” the word also used for leaving a marriage.",
+     "text": "A wife must not separate from her husband.",
      "indices": [
       12,
       13,
@@ -428,11 +439,7 @@
    "scripture": "But if she does, she must remain unmarried or else be reconciled to her husband. And a husband must not divorce his wife.",
    "lines": [
     {
-     "text": "To be reconciled is to be made friends again after being apart.",
-     "indices": []
-    },
-    {
-     "text": "Paul writes, “But if she does, she must remain unmarried or else be reconciled to her husband” — in Greek, “if she is indeed parted,” the same word as “must not separate” (7:10), and unmarried is the same word as “to the unmarried” (7:8). Two roads only: stay unmarried, or go back.",
+     "text": "If she does separate, she must remain unmarried.",
      "indices": [
       0,
       1,
@@ -441,7 +448,18 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Reconciled means brought back together in peace.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "Or else she must be reconciled to her husband.",
+     "indices": [
       8,
       9,
       10,
@@ -452,7 +470,7 @@
      ]
     },
     {
-     "text": "Paul writes, “And a husband must not divorce his wife” — in Greek, divorce is “send away,” let go; the Lord’s command binds the husband too.",
+     "text": "A husband must not divorce his wife.",
      "indices": [
       15,
       16,
@@ -473,7 +491,7 @@
    "scripture": "To the rest I say this (I, not the Lord): If a brother has an unbelieving wife and she is willing to live with him, he must not divorce her.",
    "lines": [
     {
-     "text": "Paul writes, “To the rest I say this (I, not the Lord)” — the turn from “not I, but the Lord” (7:10): these next words are Paul’s own, not a command he passes on from the Lord.",
+     "text": "Paul says this to the rest, not the Lord.",
      "indices": [
       0,
       1,
@@ -488,7 +506,7 @@
      ]
     },
     {
-     "text": "Paul writes, “If a brother has an unbelieving wife and she is willing to live with him, he must not divorce her” — in Greek, unbelieving is the same word as “in front of unbelievers” (6:6), willing is “agrees gladly,” and divorce is the same word as in 7:11, “send away.”",
+     "text": "A brother may have an unbelieving wife who is willing to live with him.",
      "indices": [
       10,
       11,
@@ -504,7 +522,12 @@
       21,
       22,
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "Then he must not divorce her.",
+     "indices": [
       25,
       26,
       27,
@@ -521,7 +544,7 @@
    "scripture": "And if a woman has an unbelieving husband and he is willing to live with her, she must not divorce him.",
    "lines": [
     {
-     "text": "Paul writes, “And if a woman has an unbelieving husband and he is willing to live with her, she must not divorce him” — the same words as 7:12, turned around: the believing wife must not send him away either.",
+     "text": "A woman may have an unbelieving husband who is willing to live with her.",
      "indices": [
       0,
       1,
@@ -538,7 +561,12 @@
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "Then she must not divorce him.",
+     "indices": [
       16,
       17,
       18,
@@ -555,7 +583,7 @@
    "scripture": "For the unbelieving husband is sanctified through his believing wife, and the unbelieving wife is sanctified through her believing husband. Otherwise your children would be unclean, but now they are holy.",
    "lines": [
     {
-     "text": "Paul writes, “For the unbelieving husband is sanctified through his believing wife” — in Greek, “in the wife,” so believing is added; sanctified is the same word as “you were sanctified” (6:11), “made holy, set apart.”",
+     "text": "The unbelieving husband is sanctified, set apart, through his believing wife.",
      "indices": [
       0,
       1,
@@ -570,7 +598,7 @@
      ]
     },
     {
-     "text": "Paul writes, “and the unbelieving wife is sanctified through her believing husband” — in Greek, “in the brother,” the same word as “If a brother has an unbelieving wife” (7:12). Manuscripts differ here: some read “in the husband.”",
+     "text": "The unbelieving wife is sanctified through her believing husband.",
      "indices": [
       10,
       11,
@@ -585,21 +613,19 @@
      ]
     },
     {
-     "text": "Readers differ on what sanctified means here: some say set apart by being joined to a believer; others say brought near to God’s holy people. What is plain: the unbeliever is still called unbelieving, and the marriage is not unclean to God.",
-     "indices": [
-      5,
-      15
-     ]
-    },
-    {
-     "text": "Paul writes, “Otherwise your children would be unclean, but now they are holy” — in Greek, unclean is “not clean,” and holy is the same root as sanctified.",
+     "text": "Otherwise your children would be unclean.",
      "indices": [
       20,
       21,
       22,
       23,
       24,
-      25,
+      25
+     ]
+    },
+    {
+     "text": "But now they are holy.",
+     "indices": [
       26,
       27,
       28,
@@ -616,7 +642,7 @@
    "scripture": "But if the unbeliever leaves, let him go. The believing brother or sister is not bound in such cases. God has called you to live in peace.",
    "lines": [
     {
-     "text": "Paul writes, “But if the unbeliever leaves, let him go” — in Greek, leaves is the same word as “must not separate” (7:10), “is parted,” and “let him be parted.”",
+     "text": "If the unbeliever leaves, let him go.",
      "indices": [
       0,
       1,
@@ -629,7 +655,7 @@
      ]
     },
     {
-     "text": "Paul writes, “The believing brother or sister is not bound in such cases” — in Greek, believing is added, and bound is “enslaved”: the believer is not a slave in such cases.",
+     "text": "The believing brother or sister is not bound, tied, in such cases.",
      "indices": [
       8,
       9,
@@ -645,15 +671,7 @@
      ]
     },
     {
-     "text": "Readers differ on “not bound”: some say the believer is free to marry again; others say only free from having to hold on to the one who leaves. What is plain: when the unbeliever leaves, the believer is not enslaved.",
-     "indices": [
-      13,
-      14,
-      15
-     ]
-    },
-    {
-     "text": "Paul writes, “God has called you to live in peace” — in Greek, “in peace God has called you,” so to live is added; called is the same word as “God, who has called you into fellowship with His Son” (1:9). Manuscripts differ here: some read “us.”",
+     "text": "God has called you to live in peace.",
      "indices": [
       19,
       20,
@@ -674,7 +692,7 @@
    "scripture": "How do you know, wife, whether you will save your husband? Or how do you know, husband, whether you will save your wife?",
    "lines": [
     {
-     "text": "Paul asks, “How do you know, wife, whether you will save your husband?” — in Greek, “for what do you know,” and save is the same word as “so that his spirit may be saved” (5:5).",
+     "text": "Wife, how do you know whether you will save your husband?",
      "indices": [
       0,
       1,
@@ -690,7 +708,7 @@
      ]
     },
     {
-     "text": "Paul asks, “Or how do you know, husband, whether you will save your wife?” — the same question, turned around.",
+     "text": "Husband, how do you know whether you will save your wife?",
      "indices": [
       11,
       12,
@@ -705,20 +723,6 @@
       21,
       22
      ]
-    },
-    {
-     "text": "Readers differ: some say Paul means “you cannot know, so let them go in peace” (7:15); others say “you may well save them, so stay” (7:12–14). What is plain: the believer does not know how it will end.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      11,
-      12,
-      13,
-      14,
-      15
-     ]
     }
    ]
   },
@@ -729,7 +733,7 @@
    "scripture": "Regardless, each one should lead the life that the Lord has assigned to him and to which God has called him. This is what I prescribe in all the churches.",
    "lines": [
     {
-     "text": "Paul writes, “Regardless, each one should lead the life that the Lord has assigned to him and to which God has called him” — in Greek, “only, as the Lord has divided out to each,” the same word as “Is Christ divided?” (1:13), and lead the life is “let him walk.”",
+     "text": "Each one should lead the life that the Lord has assigned to him.",
      "indices": [
       0,
       1,
@@ -744,7 +748,12 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Each one should lead the life to which God has called him.",
+     "indices": [
       14,
       15,
       16,
@@ -755,7 +764,7 @@
      ]
     },
     {
-     "text": "Paul writes, “This is what I prescribe in all the churches” — in Greek, prescribe is “I set in order,” the same rule everywhere, as in “which is exactly what I teach everywhere in every church” (4:17).",
+     "text": "Paul prescribes, orders, this in all the churches.",
      "indices": [
       21,
       22,
@@ -777,11 +786,13 @@
    "scripture": "Was a man already circumcised when he was called? He should not become uncircumcised. Was a man still uncircumcised when called? He should not be circumcised.",
    "lines": [
     {
-     "text": "Circumcision is the cutting away of a boy’s or man’s foreskin, the mark God gave Abraham’s family, the Jews; uncircumcised means without that mark, as the Gentiles were.",
-     "indices": []
+     "text": "Circumcision is a cut made on a Jewish boy as a sign of God's covenant.",
+     "indices": [
+      4
+     ]
     },
     {
-     "text": "Paul asks, “Was a man already circumcised when he was called? He should not become uncircumcised” — in Greek, become uncircumcised is “let him not draw over,” try to hide the mark; called is the same word as in 7:17.",
+     "text": "A man may have been circumcised when he was called.",
      "indices": [
       0,
       1,
@@ -791,7 +802,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "He should not become uncircumcised.",
+     "indices": [
       9,
       10,
       11,
@@ -800,7 +816,7 @@
      ]
     },
     {
-     "text": "Paul asks, “Was a man still uncircumcised when called? He should not be circumcised” — in Greek, “in uncircumcision,” the state of being without the mark.",
+     "text": "A man may have been uncircumcised when called.",
      "indices": [
       14,
       15,
@@ -808,7 +824,12 @@
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "He should not be circumcised.",
+     "indices": [
       21,
       22,
       23,
@@ -825,11 +846,16 @@
    "scripture": "Circumcision is nothing and uncircumcision is nothing. Keeping God’s commandments is what counts.",
    "lines": [
     {
-     "text": "Paul writes, “Circumcision is nothing and uncircumcision is nothing” — in Greek, nothing is “not one thing”: neither one is what counts.",
+     "text": "Circumcision is nothing.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "Uncircumcision is nothing.",
+     "indices": [
       3,
       4,
       5,
@@ -837,7 +863,7 @@
      ]
     },
     {
-     "text": "Paul writes, “Keeping God’s commandments is what counts” — in Greek, “but keeping of the commandments of God,” so is what counts is added; keeping is “guarding” them.",
+     "text": "Keeping God's commandments is what counts.",
      "indices": [
       7,
       8,
@@ -856,7 +882,7 @@
    "scripture": "Each one should remain in the situation he was in when he was called.",
    "lines": [
     {
-     "text": "Paul writes, “Each one should remain in the situation he was in when he was called” — in Greek, “in the calling in which he was called,” so situation is “calling,” the same word as “consider the time of your calling” (1:26), and remain is the same word as “to remain unmarried” (7:8).",
+     "text": "Each one should remain in the situation he was in when he was called.",
      "indices": [
       0,
       1,
@@ -883,11 +909,7 @@
    "scripture": "Were you a slave when you were called? Do not let it concern you—but if you can gain your freedom, take the opportunity.",
    "lines": [
     {
-     "text": "A slave is a person owned by a master and made to work for him; a free man is one no one owns.",
-     "indices": []
-    },
-    {
-     "text": "Paul asks, “Were you a slave when you were called? Do not let it concern you” — in Greek, slave is from the same root as “is not bound” (7:15), “enslaved,” and concern is “let it not be a care to you.”",
+     "text": "Were you a slave when you were called?",
      "indices": [
       0,
       1,
@@ -896,7 +918,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Do not let it concern, worry, you.",
+     "indices": [
       8,
       9,
       10,
@@ -906,7 +933,7 @@
      ]
     },
     {
-     "text": "Paul writes, “but if you can gain your freedom, take the opportunity” — in Greek, “rather make use of it,” so the opportunity is added.",
+     "text": "If you can gain your freedom, take the opportunity.",
      "indices": [
       14,
       15,
@@ -915,14 +942,6 @@
       18,
       19,
       20,
-      21,
-      22,
-      23
-     ]
-    },
-    {
-     "text": "Readers differ: most say “make use of” the freedom; others say “make use of” being a slave, staying as one was called (7:20). What is plain: a slave who is called is not to let it trouble him.",
-     "indices": [
       21,
       22,
       23
@@ -938,10 +957,12 @@
    "lines": [
     {
      "text": "A freedman is a slave who has been set free.",
-     "indices": []
+     "indices": [
+      16
+     ]
     },
     {
-     "text": "Paul writes, “For he who was a slave when he was called by the Lord is the Lord’s freedman” — in Greek, “called in the Lord,” and freedman is “one freed out of slavery”: the Lord has set him free.",
+     "text": "He who was a slave when called by the Lord is the Lord's freedman.",
      "indices": [
       0,
       1,
@@ -963,7 +984,7 @@
      ]
     },
     {
-     "text": "Paul writes, “Conversely, he who was a free man when he was called is Christ’s slave” — in Greek, conversely is “likewise,” and slave is the same word as “Were you a slave” (7:21): the free man now belongs to Christ.",
+     "text": "He who was a free man when called is Christ's slave.",
      "indices": [
       17,
       18,
@@ -990,7 +1011,7 @@
    "scripture": "You were bought at a price; do not become slaves of men.",
    "lines": [
     {
-     "text": "Paul writes, “You were bought at a price” — the same words as in 6:20: they belong to the One who bought them.",
+     "text": "You were bought at a price.",
      "indices": [
       0,
       1,
@@ -1001,7 +1022,7 @@
      ]
     },
     {
-     "text": "Paul writes, “do not become slaves of men” — in Greek, slaves is the same word as “is Christ’s slave” (7:22): bought by Christ, they are not to give themselves over to men.",
+     "text": "Do not become slaves of men.",
      "indices": [
       6,
       7,
@@ -1020,7 +1041,7 @@
    "scripture": "Brothers, each one should remain in the situation he was in when God called him.",
    "lines": [
     {
-     "text": "Paul writes, “Brothers, each one should remain in the situation he was in when God called him” — in Greek, “in what he was called, in this let him remain with God,” the same words as 7:20, with one added: with God, beside Him.",
+     "text": "Brothers, each one should remain in the situation he was in when God called him.",
      "indices": [
       0,
       1,
@@ -1048,11 +1069,13 @@
    "scripture": "Now about virgins, I have no command from the Lord, but I give a judgment as one who by the Lord’s mercy is trustworthy.",
    "lines": [
     {
-     "text": "A virgin is one who has never lain with a man or woman; here it means those not yet married.",
-     "indices": []
+     "text": "Virgins are people who have never married.",
+     "indices": [
+      2
+     ]
     },
     {
-     "text": "Paul writes, “Now about virgins, I have no command from the Lord” — in Greek, command is the same word as “not as a command” (7:6), an order laid on them.",
+     "text": "About virgins, Paul has no command from the Lord.",
      "indices": [
       0,
       1,
@@ -1067,13 +1090,18 @@
      ]
     },
     {
-     "text": "Paul writes, “but I give a judgment as one who by the Lord’s mercy is trustworthy” — in Greek, judgment is the same word as “the same mind and the same judgment” (1:10), and trustworthy is the same word as “that they be found faithful” (4:2).",
+     "text": "Paul gives a judgment, his opinion.",
      "indices": [
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "By the Lord's mercy Paul is trustworthy.",
+     "indices": [
       15,
       16,
       17,
@@ -1094,25 +1122,19 @@
    "scripture": "Because of the present crisis, I think it is good for a man to remain as he is.",
    "lines": [
     {
-     "text": "Paul writes, “Because of the present crisis” — in Greek, “because of the distress standing here now,” a pressing hardship; the letter does not here say what it is.",
+     "text": "A crisis is a time of trouble.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "Because of the present crisis, Paul thinks it is good for a man to remain as he is.",
      "indices": [
       0,
       1,
       2,
       3,
-      4
-     ]
-    },
-    {
-     "text": "Readers differ on the present crisis: some say a hardship then pressing on the church; others say the troubles of the last days before the Lord comes. What is plain: Paul gives this judgment because of it.",
-     "indices": [
-      3,
-      4
-     ]
-    },
-    {
-     "text": "Paul writes, “I think it is good for a man to remain as he is” — in Greek, “it is good for a person to be so,” so remain is added, and good is the same word as in 7:1 and 7:8.",
-     "indices": [
+      4,
       5,
       6,
       7,
@@ -1137,14 +1159,19 @@
    "scripture": "Are you committed to a wife? Do not seek to be released. Are you free of commitment? Do not look for a wife.",
    "lines": [
     {
-     "text": "Paul asks, “Are you committed to a wife? Do not seek to be released” — in Greek, committed is “bound,” tied, a different word from “not bound” (7:15), which is “enslaved”; released is “a loosing.”",
+     "text": "Are you committed to a wife?",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Do not seek to be released.",
+     "indices": [
       6,
       7,
       8,
@@ -1154,29 +1181,24 @@
      ]
     },
     {
-     "text": "Paul asks, “Are you free of commitment? Do not look for a wife” — in Greek, “have you been loosed from a woman?”, the same root as released.",
-     "indices": [
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22
-     ]
-    },
-    {
-     "text": "Readers differ on “free of commitment”: some say never married or betrothed; others say once married and now loosed. What is plain: Paul’s word is to stay as one is (7:26).",
+     "text": "Are you free of commitment?",
      "indices": [
       12,
       13,
       14,
       15,
       16
+     ]
+    },
+    {
+     "text": "Do not look for a wife.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
      ]
     }
    ]
@@ -1188,7 +1210,7 @@
    "scripture": "But if you do marry, you have not sinned. And if a virgin marries, she has not sinned. But those who marry will face troubles in this life, and I want to spare you this.",
    "lines": [
     {
-     "text": "Paul writes, “But if you do marry, you have not sinned. And if a virgin marries, she has not sinned” — in Greek, sinned is the same word as “sins against his own body” (6:18): marrying is not that.",
+     "text": "If you do marry, you have not sinned.",
      "indices": [
       0,
       1,
@@ -1198,7 +1220,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "If a virgin marries, she has not sinned.",
+     "indices": [
       9,
       10,
       11,
@@ -1211,7 +1238,7 @@
      ]
     },
     {
-     "text": "Paul writes, “But those who marry will face troubles in this life” — in Greek, “such ones will have pressure in the flesh”: troubles is “pressing, squeezing,” and in this life is “in the flesh.”",
+     "text": "Those who marry will face troubles in this life.",
      "indices": [
       18,
       19,
@@ -1226,7 +1253,7 @@
      ]
     },
     {
-     "text": "Paul writes, “and I want to spare you this” — in Greek, “and I am sparing you,” holding back from laying it on you; this is added.",
+     "text": "Paul wants to spare you this.",
      "indices": [
       28,
       29,
@@ -1248,7 +1275,7 @@
    "scripture": "What I am saying, brothers, is that the time is short. From now on those who have wives should live as if they had none; those who weep, as if they did not; those who are joyful, as if they were not; those who make a purchase, as if they had nothing; and those who use the things of this world, as if not dependent on them. For this world in its present form is passing away.",
    "lines": [
     {
-     "text": "Paul writes, “What I am saying, brothers, is that the time is short” — in Greek, short is “drawn together,” pressed in close: little of it is left.",
+     "text": "Brothers, the time is short.",
      "indices": [
       0,
       1,
@@ -1264,7 +1291,7 @@
      ]
     },
     {
-     "text": "Paul writes, “From now on those who have wives should live as if they had none” — in Greek, “that even those having wives be as not having”: they are still married (7:27), yet not held by it.",
+     "text": "From now on those who have wives should live as if they had none.",
      "indices": [
       11,
       12,
@@ -1283,7 +1310,7 @@
      ]
     },
     {
-     "text": "Paul writes, “those who weep, as if they did not; those who are joyful, as if they were not” — weeping and joy are real, but neither one is to hold them.",
+     "text": "Those who weep should live as if they did not.",
      "indices": [
       25,
       26,
@@ -1292,7 +1319,12 @@
       29,
       30,
       31,
-      32,
+      32
+     ]
+    },
+    {
+     "text": "Those who are joyful should live as if they were not.",
+     "indices": [
       33,
       34,
       35,
@@ -1305,7 +1337,7 @@
      ]
     },
     {
-     "text": "Paul writes, “those who make a purchase, as if they had nothing” — in Greek, purchase is “buy,” the same word as “you were bought at a price” (7:23), and “as not holding on to it.”",
+     "text": "Those who make a purchase should live as if they had nothing.",
      "indices": [
       42,
       43,
@@ -1320,7 +1352,7 @@
      ]
     },
     {
-     "text": "Paul writes, “and those who use the things of this world, as if not dependent on them” — in Greek, “those using the world as not using it to the full,” and use is the same word as “take the opportunity” (7:21).",
+     "text": "Those who use the things of this world should live as if not dependent on them.",
      "indices": [
       52,
       53,
@@ -1340,7 +1372,7 @@
      ]
     },
     {
-     "text": "Paul writes, “For this world in its present form is passing away” — in Greek, form is “outward shape,” and passing away is “going by,” already on its way out; world is the same word as “or the world or life or death or the present or the future” (3:22).",
+     "text": "This world in its present form is passing away.",
      "indices": [
       67,
       68,
@@ -1363,7 +1395,7 @@
    "scripture": "I want you to be free from concern. The unmarried man is concerned about the work of the Lord, how he can please the Lord.",
    "lines": [
     {
-     "text": "Paul writes, “I want you to be free from concern” — in Greek, “without cares,” not pulled apart by worry; a different word from “Do not let it concern you” (7:21).",
+     "text": "Paul wants you to be free from concern, from worry.",
      "indices": [
       0,
       1,
@@ -1376,7 +1408,7 @@
      ]
     },
     {
-     "text": "Paul writes, “The unmarried man is concerned about the work of the Lord, how he can please the Lord” — in Greek, concerned is the same root as “free from concern,” here a care that is good; “the things of the Lord,” so the work is added; and please is “be pleasing to.”",
+     "text": "The unmarried man is concerned about the work of the Lord.",
      "indices": [
       8,
       9,
@@ -1388,7 +1420,12 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "He is concerned about how he can please the Lord.",
+     "indices": [
       19,
       20,
       21,
@@ -1407,7 +1444,7 @@
    "scripture": "But the married man is concerned about the affairs of this world, how he can please his wife, and his interests are divided. The unmarried woman or virgin is concerned about the work of the Lord, how she can be holy in both body and spirit. But the married woman is concerned about the affairs of this world, how she can please her husband.",
    "lines": [
     {
-     "text": "Paul writes, “But the married man is concerned about the affairs of this world, how he can please his wife” — in Greek, “the things of the world,” the same word as “this world in its present form” (7:31); this is added. To please his wife is not a sin (7:28); it is a second care.",
+     "text": "The married man is concerned about the affairs of this world.",
      "indices": [
       0,
       1,
@@ -1420,7 +1457,12 @@
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "He is concerned about how he can please his wife.",
+     "indices": [
       12,
       13,
       14,
@@ -1430,7 +1472,7 @@
      ]
     },
     {
-     "text": "Paul writes, “and his interests are divided” — in Greek, “and he has been divided,” the same word as “Is Christ divided?” (1:13) and “assigned” (7:17); interests is added.",
+     "text": "His interests are divided.",
      "indices": [
       18,
       19,
@@ -1440,7 +1482,7 @@
      ]
     },
     {
-     "text": "Paul writes, “The unmarried woman or virgin is concerned about the work of the Lord, how she can be holy in both body and spirit” — in Greek, “that she may be holy,” the same root as “now they are holy” (7:14), and body is the same word as in 6:20.",
+     "text": "The unmarried woman or virgin is concerned about the work of the Lord.",
      "indices": [
       23,
       24,
@@ -1454,7 +1496,12 @@
       32,
       33,
       34,
-      35,
+      35
+     ]
+    },
+    {
+     "text": "She is concerned about how she can be holy in both body and spirit.",
+     "indices": [
       36,
       37,
       38,
@@ -1468,7 +1515,7 @@
      ]
     },
     {
-     "text": "Paul writes, “But the married woman is concerned about the affairs of this world, how she can please her husband” — the same words as for the married man, turned around.",
+     "text": "The married woman is concerned about the affairs of this world.",
      "indices": [
       46,
       47,
@@ -1481,23 +1528,18 @@
       54,
       55,
       56,
-      57,
+      57
+     ]
+    },
+    {
+     "text": "She is concerned about how she can please her husband.",
+     "indices": [
       58,
       59,
       60,
       61,
       62,
       63
-     ]
-    },
-    {
-     "text": "Manuscripts differ here on where “divided” belongs: some read “and the wife and the virgin are divided,” as two different women.",
-     "indices": [
-      18,
-      19,
-      20,
-      21,
-      22
      ]
     }
    ]
@@ -1509,7 +1551,7 @@
    "scripture": "I am saying this for your own good, not to restrict you, but in order to promote proper decorum and undivided devotion to the Lord.",
    "lines": [
     {
-     "text": "Paul writes, “I am saying this for your own good” — in Greek, good is from the same root as “not everything is beneficial” (6:12), what helps.",
+     "text": "Paul says this for your own good.",
      "indices": [
       0,
       1,
@@ -1522,7 +1564,7 @@
      ]
     },
     {
-     "text": "Paul writes, “not to restrict you” — in Greek, “not to throw a noose on you,” a rope to catch and hold.",
+     "text": "Paul does not say this to restrict you, to hold you back.",
      "indices": [
       8,
       9,
@@ -1531,7 +1573,13 @@
      ]
     },
     {
-     "text": "Paul writes, “but in order to promote proper decorum and undivided devotion to the Lord” — in Greek, proper decorum is “what is well-shaped,” fitting; devotion is “sitting well beside” the Lord; and undivided is “without being pulled around,” the opposite of the man who is divided (7:34).",
+     "text": "Decorum means fitting, good order.",
+     "indices": [
+      18
+     ]
+    },
+    {
+     "text": "Paul says this to promote proper decorum.",
      "indices": [
       12,
       13,
@@ -1539,7 +1587,12 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "Paul says this to promote undivided devotion to the Lord.",
+     "indices": [
       19,
       20,
       21,
@@ -1557,11 +1610,13 @@
    "scripture": "However, if someone thinks he is acting inappropriately toward his betrothed, and if she is beyond her youth and they ought to marry, let him do as he wishes; he is not sinning; they should get married.",
    "lines": [
     {
-     "text": "To be betrothed is to be promised in marriage, before the wedding.",
-     "indices": []
+     "text": "Betrothed means promised in marriage.",
+     "indices": [
+      10
+     ]
     },
     {
-     "text": "Paul writes, “However, if someone thinks he is acting inappropriately toward his betrothed” — in Greek, “toward his virgin,” the same word as “Now about virgins” (7:25), and acting inappropriately is “acting out of shape,” the opposite of “proper decorum” (7:35).",
+     "text": "Someone may think he is acting inappropriately toward his betrothed.",
      "indices": [
       0,
       1,
@@ -1577,14 +1632,7 @@
      ]
     },
     {
-     "text": "Readers differ on who “his virgin” is: most say the woman a man is promised to; others say a father’s unmarried daughter, whom he gives in marriage. What is plain: whoever he is, marrying is no sin.",
-     "indices": [
-      9,
-      10
-     ]
-    },
-    {
-     "text": "Paul writes, “and if she is beyond her youth and they ought to marry” — in Greek, beyond her youth is “past the peak”; some take it of the man, “if his passion is strong.” And they ought to marry is “and so it ought to happen.”",
+     "text": "She may be beyond her youth, and they ought to marry.",
      "indices": [
       11,
       12,
@@ -1601,18 +1649,28 @@
      ]
     },
     {
-     "text": "Paul writes, “let him do as he wishes; he is not sinning; they should get married” — in Greek, sinning is the same word as “you have not sinned” (7:28).",
+     "text": "Then let him do as he wishes.",
      "indices": [
       23,
       24,
       25,
       26,
       27,
-      28,
+      28
+     ]
+    },
+    {
+     "text": "He is not sinning.",
+     "indices": [
       29,
       30,
       31,
-      32,
+      32
+     ]
+    },
+    {
+     "text": "They should get married.",
+     "indices": [
       33,
       34,
       35,
@@ -1628,7 +1686,7 @@
    "scripture": "But the man who is firmly established in his heart and under no constraint, with control over his will and resolve in his heart not to marry the virgin, he will do well.",
    "lines": [
     {
-     "text": "Paul writes, “But the man who is firmly established in his heart and under no constraint” — in Greek, “who stands settled in his heart, not having necessity,” and constraint is the same word as “the present crisis” (7:26), “distress, pressure.”",
+     "text": "A man may be firmly established in his heart.",
      "indices": [
       0,
       1,
@@ -1639,7 +1697,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "He may be under no constraint, no pressure.",
+     "indices": [
       10,
       11,
       12,
@@ -1647,13 +1710,18 @@
      ]
     },
     {
-     "text": "Paul writes, “with control over his will and resolve in his heart not to marry the virgin” — in Greek, control is “authority,” the same root as “does not have authority over her own body” (7:4); resolve is “has judged”; and not to marry is “to keep his own virgin.”",
+     "text": "He may have control over his will.",
      "indices": [
       14,
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "He may resolve in his heart not to marry the virgin.",
+     "indices": [
       19,
       20,
       21,
@@ -1667,7 +1735,7 @@
      ]
     },
     {
-     "text": "Paul writes, “he will do well” — in Greek, “he will do finely,” the same root as “It is good” (7:1).",
+     "text": "That man will do well.",
      "indices": [
       29,
       30,
@@ -1684,7 +1752,7 @@
    "scripture": "So then, he who marries the virgin does well, but he who does not marry her does even better.",
    "lines": [
     {
-     "text": "Paul writes, “So then, he who marries the virgin does well” — in Greek, marries is “gives in marriage,” a word that can mean either to marry or to give a daughter to be married (7:36); does well is the same as “he will do well” (7:37).",
+     "text": "He who marries the virgin does well.",
      "indices": [
       0,
       1,
@@ -1698,7 +1766,7 @@
      ]
     },
     {
-     "text": "Paul writes, “but he who does not marry her does even better” — in Greek, better is the same word as “it is better to marry than to burn with passion” (7:9): both roads are good, one is better.",
+     "text": "He who does not marry her does even better.",
      "indices": [
       9,
       10,
@@ -1721,7 +1789,7 @@
    "scripture": "A wife is bound to her husband as long as he lives. But if her husband dies, she is free to marry anyone she wishes, as long as he belongs to the Lord.",
    "lines": [
     {
-     "text": "Paul writes, “A wife is bound to her husband as long as he lives” — in Greek, bound is the same word as “Are you committed to a wife?” (7:27), “tied.” Manuscripts differ here: some add “by law.”",
+     "text": "A wife is bound to her husband as long as he lives.",
      "indices": [
       0,
       1,
@@ -1738,7 +1806,7 @@
      ]
     },
     {
-     "text": "Paul writes, “But if her husband dies, she is free to marry anyone she wishes” — in Greek, dies is “falls asleep,” and free is the same word as “if you can gain your freedom” (7:21).",
+     "text": "If her husband dies, she is free to marry anyone she wishes.",
      "indices": [
       12,
       13,
@@ -1756,7 +1824,7 @@
      ]
     },
     {
-     "text": "Paul writes, “as long as he belongs to the Lord” — in Greek, “only in the Lord,” so as long as he belongs is added: her freedom has one limit.",
+     "text": "He must belong to the Lord.",
      "indices": [
       25,
       26,
@@ -1777,7 +1845,7 @@
    "scripture": "In my judgment, however, she is happier if she remains as she is. And I think that I too have the Spirit of God.",
    "lines": [
     {
-     "text": "Paul writes, “In my judgment, however, she is happier if she remains as she is” — in Greek, judgment is the same word as “I give a judgment” (7:25), and happier is “more blessed.”",
+     "text": "In Paul's judgment, she is happier if she remains as she is.",
      "indices": [
       0,
       1,
@@ -1795,7 +1863,7 @@
      ]
     },
     {
-     "text": "Paul writes, “And I think that I too have the Spirit of God” — the Spirit of God is the same words as “no one knows the thoughts of God except the Spirit of God” (2:11).",
+     "text": "Paul thinks that he too has the Spirit of God.",
      "indices": [
       13,
       14,

@@ -8,7 +8,7 @@
    "scripture": "When Jesus came down from the mountain, large crowds followed Him.",
    "lines": [
     {
-     "text": "When Jesus came down from the mountain, large crowds followed Him.",
+     "text": "Jesus came down from the mountain.",
      "indices": [
       0,
       1,
@@ -16,19 +16,16 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Large crowds followed Jesus.",
+     "indices": [
       7,
       8,
       9,
       10
-     ]
-    },
-    {
-     "text": "Jesus had finished His teaching on the mountain. Now the crowds will see Him act.",
-     "indices": [
-      2,
-      3,
-      6
      ]
     }
    ]
@@ -40,19 +37,13 @@
    "scripture": "Suddenly a leper came and knelt before Him, saying, “Lord, if You are willing, You can make me clean.”",
    "lines": [
     {
-     "text": "A leper was someone with leprosy, a serious skin disease that forced them to live apart from other people.",
+     "text": "A leper is a person with leprosy, a skin disease that made people unclean.",
      "indices": [
       2
      ]
     },
     {
-     "text": "The law of Moses said leprosy made someone unclean. To be made clean was to be healed and welcomed back among God's people.",
-     "indices": [
-      18
-     ]
-    },
-    {
-     "text": "A leper came to Jesus and bowed down before Him.",
+     "text": "Suddenly a leper came and knelt before Jesus.",
      "indices": [
       0,
       1,
@@ -65,7 +56,7 @@
      ]
     },
     {
-     "text": "The leper said to Jesus, \"Lord, if You are willing, You can make me clean.\"",
+     "text": "The leper said, \"Lord, if You are willing, You can make me clean.\"",
      "indices": [
       8,
       9,
@@ -79,19 +70,6 @@
       17,
       18
      ]
-    },
-    {
-     "text": "\"Bowed down\" is the word used of the Magi bowing to the child Jesus.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "The leper does not doubt that Jesus can. He only asks if Jesus is willing.",
-     "indices": [
-      13,
-      15
-     ]
     }
    ]
   },
@@ -102,13 +80,18 @@
    "scripture": "Jesus reached out His hand and touched the man. “I am willing,” He said. “Be clean!” And immediately his leprosy was cleansed.",
    "lines": [
     {
-     "text": "Jesus reached out His hand and touched the leper.",
+     "text": "Jesus reached out His hand.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Jesus touched the man.",
+     "indices": [
       5,
       6,
       7,
@@ -116,19 +99,24 @@
      ]
     },
     {
-     "text": "Jesus said to the leper, \"I am willing. Be clean!\"",
+     "text": "Jesus said, \"I am willing.\"",
      "indices": [
       9,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Jesus said, \"Be clean!\"",
+     "indices": [
       14,
       15
      ]
     },
     {
-     "text": "At once the man's leprosy was made clean.",
+     "text": "Right away the man's leprosy was cleansed, made clean.",
      "indices": [
       16,
       17,
@@ -136,19 +124,6 @@
       19,
       20,
       21
-     ]
-    },
-    {
-     "text": "Nobody touched a leper. Touching made you unclean too. But when Jesus touched the leper, the leper became clean.",
-     "indices": [
-      6,
-      21
-     ]
-    },
-    {
-     "text": "The leper asked, \"If You are willing.\" Jesus answered with the leper's own word: \"I am willing.\"",
-     "indices": [
-      11
      ]
     }
    ]
@@ -160,25 +135,7 @@
    "scripture": "Then Jesus instructed him, “See that you don’t tell anyone. But go, show yourself to the priest and offer the gift prescribed by Moses, as a testimony to them.”",
    "lines": [
     {
-     "text": "The law of Moses told a healed leper to show himself to a priest. The priest checked the skin and declared the person clean.",
-     "indices": [
-      16,
-      23
-     ]
-    },
-    {
-     "text": "The gift was the offering the law of Moses commanded for a leper made clean.",
-     "indices": [
-      20,
-      21
-     ]
-    },
-    {
-     "text": "Jesus said to the man who had been healed:",
-     "indices": []
-    },
-    {
-     "text": "\"See that you tell no one. But go, show yourself to the priest, and offer the gift that Moses commanded, as a testimony to them.\"",
+     "text": "Jesus told the man, \"See that you don't tell anyone.\"",
      "indices": [
       0,
       1,
@@ -189,41 +146,55 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "Jesus told the man to go and show himself to the priest.",
+     "indices": [
       10,
       11,
       12,
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "Moses had prescribed, commanded, a gift for a healed leper.",
+     "indices": [
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "Jesus told the man to offer the gift Moses commanded.",
+     "indices": [
       17,
       18,
       19,
       20,
       21,
       22,
-      23,
+      23
+     ]
+    },
+    {
+     "text": "A testimony is a proof that tells what happened.",
+     "indices": [
+      26
+     ]
+    },
+    {
+     "text": "The gift would be a testimony to them.",
+     "indices": [
       24,
       25,
       26,
       27,
       28
-     ]
-    },
-    {
-     "text": "A testimony is proof that speaks for itself. Matthew does not say why Jesus told the man to tell no one.",
-     "indices": [
-      4,
-      8,
-      26
-     ]
-    },
-    {
-     "text": "Jesus said He came not to abolish the law but to fulfill it. Here He sends the healed man to keep the law of Moses.",
-     "indices": [
-      21,
-      23
      ]
     }
    ]
@@ -236,25 +207,24 @@
    "scripture": "When Jesus had entered Capernaum, a centurion came and pleaded with Him, “Lord, my servant lies at home, paralyzed and in terrible agony.”",
    "lines": [
     {
-     "text": "A centurion was a Roman army officer in command of about a hundred soldiers. He was a Gentile, not a Jew.",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "Capernaum was the town by the Sea of Galilee where Jesus made His home.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "When Jesus went into Capernaum, a centurion came to Jesus, begging Him.",
+     "text": "Jesus entered Capernaum.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "A centurion was a Roman officer over a hundred soldiers.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "A centurion came and pleaded with Jesus.",
+     "indices": [
       5,
       6,
       7,
@@ -265,32 +235,29 @@
      ]
     },
     {
-     "text": "The centurion said to Jesus, \"Lord, my servant is lying at home paralyzed, suffering terribly.\"",
+     "text": "The centurion said, \"Lord, my servant lies at home.\"",
      "indices": [
       12,
       13,
       14,
       15,
       16,
-      17,
-      18,
+      17
+     ]
+    },
+    {
+     "text": "The servant was paralyzed, he could not move.",
+     "indices": [
+      18
+     ]
+    },
+    {
+     "text": "The servant was in terrible agony, great pain.",
+     "indices": [
       19,
       20,
       21,
       22
-     ]
-    },
-    {
-     "text": "The Greek word for servant can also mean boy. It may have been a young servant, or the centurion's own son.",
-     "indices": [
-      14
-     ]
-    },
-    {
-     "text": "A Roman officer had power over the Jews. Yet this one comes to a Jewish teacher, begging, and calls Him Lord.",
-     "indices": [
-      9,
-      12
      ]
     }
    ]
@@ -302,7 +269,7 @@
    "scripture": "“I will go and heal him,” Jesus replied.",
    "lines": [
     {
-     "text": "Jesus said to the centurion, \"I will come and heal him.\"",
+     "text": "Jesus replied, \"I will go and heal him.\"",
      "indices": [
       0,
       1,
@@ -312,20 +279,6 @@
       5,
       6,
       7
-     ]
-    },
-    {
-     "text": "The Greek can also be read as a question: \"Shall I come and heal him?\" Readers are divided.",
-     "indices": [
-      0,
-      1,
-      2
-     ]
-    },
-    {
-     "text": "A Jew who entered a Gentile's house was counted unclean by many Jews of that time. Jesus offers to go anyway.",
-     "indices": [
-      2
      ]
     }
    ]
@@ -337,7 +290,7 @@
    "scripture": "The centurion answered, “Lord, I am not worthy to have You come under my roof. But just say the word, and my servant will be healed.",
    "lines": [
     {
-     "text": "The centurion answered Jesus, \"Lord, I am not worthy for You to come under my roof.\"",
+     "text": "The centurion said, \"Lord, I am not worthy to have You come under my roof.\"",
      "indices": [
       0,
       1,
@@ -357,33 +310,24 @@
      ]
     },
     {
-     "text": "The centurion said to Jesus, \"But only say the word, and my servant will be healed.\"",
+     "text": "The centurion said, \"Just say the word.\"",
      "indices": [
       15,
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "The centurion said, \"My servant will be healed.\"",
+     "indices": [
       20,
       21,
       22,
       23,
       24,
       25
-     ]
-    },
-    {
-     "text": "\"Not worthy\" is what John the Baptist said: he was not worthy to carry the sandals of the One coming after him.",
-     "indices": [
-      6,
-      7
-     ]
-    },
-    {
-     "text": "The centurion believes a word from Jesus is enough. Jesus does not need to be there.",
-     "indices": [
-      17,
-      19
      ]
     }
    ]
@@ -395,13 +339,13 @@
    "scripture": "For I myself am a man under authority, with soldiers under me. I tell one to go, and he goes; and another to come, and he comes. I tell my servant to do something, and he does it.”",
    "lines": [
     {
-     "text": "Authority is the right to give orders that must be obeyed.",
+     "text": "Authority is the right to give orders.",
      "indices": [
       7
      ]
     },
     {
-     "text": "The centurion said to Jesus, \"For I too am a man under authority, with soldiers under me.\"",
+     "text": "The centurion was a man under authority.",
      "indices": [
       0,
       1,
@@ -410,7 +354,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "The centurion had soldiers under him.",
+     "indices": [
       8,
       9,
       10,
@@ -418,7 +367,7 @@
      ]
     },
     {
-     "text": "The centurion said to Jesus, \"I say to one, 'Go,' and he goes, and to another, 'Come,' and he comes.\"",
+     "text": "The centurion told one soldier to go, and the soldier went.",
      "indices": [
       12,
       13,
@@ -427,7 +376,12 @@
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "The centurion told another soldier to come, and that soldier came.",
+     "indices": [
       20,
       21,
       22,
@@ -438,7 +392,7 @@
      ]
     },
     {
-     "text": "The centurion said to Jesus, \"And I say to my slave, 'Do this,' and he does it.\"",
+     "text": "The centurion told his servant to do something, and the servant did it.",
      "indices": [
       27,
       28,
@@ -452,12 +406,6 @@
       36,
       37
      ]
-    },
-    {
-     "text": "The crowds were amazed that Jesus taught with authority. The centurion believes Jesus' word has authority even over sickness.",
-     "indices": [
-      7
-     ]
     }
    ]
   },
@@ -468,22 +416,34 @@
    "scripture": "When Jesus heard this, He marveled and said to those following Him, “Truly I tell you, I have not found anyone in Israel with such great faith.",
    "lines": [
     {
-     "text": "When Jesus heard the centurion's words, Jesus was amazed.",
+     "text": "Jesus heard this.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Jesus marveled, He was amazed.",
+     "indices": [
       4,
       5
      ]
     },
     {
-     "text": "Jesus said to those following Him:",
-     "indices": []
+     "text": "Jesus spoke to those following Him.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
     },
     {
-     "text": "\"Truly I tell you, with no one in Israel have I found such faith.\"",
+     "text": "Truly, Jesus had not found anyone in Israel with such great faith.",
      "indices": [
       12,
       13,
@@ -501,19 +461,6 @@
       25,
       26
      ]
-    },
-    {
-     "text": "Faith is trusting God and taking Him at His word.",
-     "indices": [
-      26
-     ]
-    },
-    {
-     "text": "Israel was God's own people, who had God's law and prophets. Yet the greatest faith Jesus found was in a Gentile soldier.",
-     "indices": [
-      22,
-      26
-     ]
     }
    ]
   },
@@ -524,26 +471,7 @@
    "scripture": "I say to you that many will come from the east and the west to share the banquet with Abraham, Isaac, and Jacob in the kingdom of heaven.",
    "lines": [
     {
-     "text": "Abraham, Isaac and Jacob were the fathers of Israel, the first to whom God made His promises.",
-     "indices": [
-      19,
-      20,
-      22
-     ]
-    },
-    {
-     "text": "To recline at table is how people ate at a feast in those days: lying on cushions around a low table.",
-     "indices": [
-      15,
-      17
-     ]
-    },
-    {
-     "text": "Jesus said to those following Him:",
-     "indices": []
-    },
-    {
-     "text": "\"I tell you, many will come from the east and the west and recline at table with Abraham, Isaac and Jacob in the kingdom of heaven.\"",
+     "text": "Many will come from the east and the west.",
      "indices": [
       0,
       1,
@@ -558,7 +486,18 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "A banquet is a great feast.",
+     "indices": [
+      17
+     ]
+    },
+    {
+     "text": "They will share the banquet with Abraham, Isaac, and Jacob in the kingdom of heaven.",
+     "indices": [
       14,
       15,
       16,
@@ -574,20 +513,6 @@
       26,
       27
      ]
-    },
-    {
-     "text": "\"From the east\" is how the Magi came, Gentiles who bowed down to the child Jesus.",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "Right after a Gentile's great faith, Jesus speaks of many from far lands at the feast. Most read this as Gentiles welcomed in.",
-     "indices": [
-      5,
-      10,
-      13
-     ]
     }
    ]
   },
@@ -598,25 +523,7 @@
    "scripture": "But the sons of the kingdom will be thrown into the outer darkness, where there will be weeping and gnashing of teeth.”",
    "lines": [
     {
-     "text": "\"Sons of the kingdom\" means those who seemed to belong to the kingdom by birth, as its heirs. Daughters are included.",
-     "indices": [
-      2,
-      5
-     ]
-    },
-    {
-     "text": "Gnashing teeth means grinding them together in pain and bitter anger.",
-     "indices": [
-      19,
-      21
-     ]
-    },
-    {
-     "text": "Jesus warned those following Him:",
-     "indices": []
-    },
-    {
-     "text": "\"But the sons of the kingdom will be thrown out into the outer darkness. There will be weeping and gnashing of teeth.\"",
+     "text": "The sons of the kingdom will be thrown into the outer darkness.",
      "indices": [
       0,
       1,
@@ -630,29 +537,32 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "There will be weeping there.",
+     "indices": [
       13,
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "To gnash teeth is to grind them in pain or anger.",
+     "indices": [
+      19
+     ]
+    },
+    {
+     "text": "There will be gnashing of teeth there.",
+     "indices": [
       18,
       19,
       20,
       21
-     ]
-    },
-    {
-     "text": "John the Baptist warned: do not say, \"We have Abraham as our father.\" Being born into God's people does not save anyone.",
-     "indices": [
-      2
-     ]
-    },
-    {
-     "text": "Jesus gives this warning now, so that no one is left outside.",
-     "indices": [
-      11,
-      12
      ]
     }
    ]
@@ -664,7 +574,7 @@
    "scripture": "Then Jesus said to the centurion, “Go! As you have believed, so will it be done for you.” And his servant was healed at that very hour.",
    "lines": [
     {
-     "text": "Jesus said to the centurion, \"Go. As you have believed, let it be done for you.\"",
+     "text": "Jesus said to the centurion, \"Go!\"",
      "indices": [
       0,
       1,
@@ -672,7 +582,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Jesus said, \"As you have believed, so will it be done for you.\"",
+     "indices": [
       7,
       8,
       9,
@@ -687,7 +602,7 @@
      ]
     },
     {
-     "text": "And the centurion's servant was healed at that very hour.",
+     "text": "The centurion's servant was healed at that very hour.",
      "indices": [
       18,
       19,
@@ -699,21 +614,6 @@
       25,
       26
      ]
-    },
-    {
-     "text": "\"Let it be done\" is the word in the prayer Jesus taught: \"Your will be done.\"",
-     "indices": [
-      14,
-      15
-     ]
-    },
-    {
-     "text": "Jesus never went to the house. He only said the word, just as the centurion believed He could.",
-     "indices": [
-      7,
-      10,
-      22
-     ]
     }
    ]
   },
@@ -724,13 +624,7 @@
    "scripture": "When Jesus arrived at Peter’s house, He saw Peter’s mother-in-law sick in bed with a fever.",
    "lines": [
     {
-     "text": "Peter was the fisherman Simon, one of the first disciples Jesus called.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "Jesus came into Peter's house.",
+     "text": "Jesus came to Peter's house.",
      "indices": [
       0,
       1,
@@ -741,7 +635,15 @@
      ]
     },
     {
-     "text": "Jesus saw Peter's mother-in-law lying sick with a fever.",
+     "text": "A mother-in-law is the mother of your wife or husband.",
+     "indices": [
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Jesus saw Peter's mother-in-law sick in bed with a fever.",
      "indices": [
       6,
       7,
@@ -756,22 +658,6 @@
       16,
       17
      ]
-    },
-    {
-     "text": "\"Lying\" is the same word used of the centurion's servant, lying paralyzed at home.",
-     "indices": [
-      12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "Peter had a wife. Her mother lived in their home.",
-     "indices": [
-      9,
-      10,
-      11
-     ]
     }
    ]
   },
@@ -782,13 +668,18 @@
    "scripture": "So He touched her hand, and the fever left her, and she got up and began to serve them.",
    "lines": [
     {
-     "text": "Jesus touched the hand of Peter's mother-in-law, and the fever left her.",
+     "text": "Jesus touched her hand.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "The fever left her.",
+     "indices": [
       5,
       6,
       7,
@@ -797,38 +688,22 @@
      ]
     },
     {
-     "text": "Peter's mother-in-law got up and began to serve Jesus.",
+     "text": "She got up.",
      "indices": [
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "She began to serve them.",
+     "indices": [
       14,
       15,
       16,
       17,
       18
-     ]
-    },
-    {
-     "text": "\"Left\" is the word for \"forgive\", to let go. The fever let go of her.",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "\"Serve\" is the word used of the angels who came and served Jesus in the wilderness. In Greek it is \"Him\": she served Jesus.",
-     "indices": [
-      17,
-      18
-     ]
-    },
-    {
-     "text": "Again Jesus touches, and again the sickness leaves at once. She uses her new strength to serve Him.",
-     "indices": [
-      2,
-      12,
-      13
      ]
     }
    ]
@@ -840,18 +715,22 @@
    "scripture": "When evening came, many who were demon-possessed were brought to Jesus, and He drove out the spirits with a word and healed all the sick.",
    "lines": [
     {
-     "text": "To be demon-possessed was to be held under the power of a demon, an evil spirit.",
-     "indices": [
-      6,
-      7
-     ]
-    },
-    {
-     "text": "When evening came, people brought to Jesus many who were demon-possessed.",
+     "text": "Evening came.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "A demon is an evil spirit.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "Many who had demons in them were brought to Jesus.",
+     "indices": [
       3,
       4,
       5,
@@ -878,26 +757,13 @@
      ]
     },
     {
-     "text": "Jesus healed all who were sick.",
+     "text": "Jesus healed all the sick.",
      "indices": [
       21,
       22,
       23,
       24,
       25
-     ]
-    },
-    {
-     "text": "\"With a word\": the centurion said, \"Only say the word.\" Now Jesus does just that, for many.",
-     "indices": [
-      19,
-      20
-     ]
-    },
-    {
-     "text": "Not some of the sick, but all. No one brought to Jesus was turned away.",
-     "indices": [
-      23
      ]
     }
    ]
@@ -909,7 +775,7 @@
    "scripture": "This was to fulfill what was spoken through the prophet Isaiah: “He took on our infirmities and carried our diseases.”",
    "lines": [
     {
-     "text": "This happened so that what was said through the prophet Isaiah would be fulfilled.",
+     "text": "This fulfilled what was spoken through the prophet Isaiah.",
      "indices": [
       0,
       1,
@@ -925,34 +791,28 @@
      ]
     },
     {
-     "text": "Isaiah wrote:",
-     "indices": []
+     "text": "Infirmities are weaknesses and sicknesses.",
+     "indices": [
+      15
+     ]
     },
     {
-     "text": "\"He took our weaknesses and carried our diseases.\"",
+     "text": "He took on our infirmities.",
      "indices": [
       11,
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "He carried our diseases.",
+     "indices": [
       16,
       17,
       18,
       19
-     ]
-    },
-    {
-     "text": "Isaiah wrote this about God's Servant, who would carry what belonged to others.",
-     "indices": [
-      11,
-      17
-     ]
-    },
-    {
-     "text": "\"Carried\" is the word John used: he was not worthy to carry the sandals of the One coming after him. Yet that One carries our diseases.",
-     "indices": [
-      17
      ]
     }
    ]
@@ -964,53 +824,7 @@
    "scripture": "When Jesus saw a large crowd around Him, He gave orders to cross to the other side of the sea.",
    "lines": [
     {
-     "text": "When Jesus saw a crowd around Him, Jesus gave orders to go over to the other side of the Sea of Galilee.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19
-     ]
-    },
-    {
-     "text": "Jesus did not stay where the crowds were biggest. He moved on.",
-     "indices": [
-      5,
-      12
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "19"
-   ],
-   "scripture": "And one of the scribes came to Him and said, “Teacher, I will follow You wherever You go.”",
-   "lines": [
-    {
-     "text": "The scribes were the teachers of the law of Moses.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "A scribe came to Jesus.",
+     "text": "Jesus saw a large crowd around Him.",
      "indices": [
       0,
       1,
@@ -1023,7 +837,51 @@
      ]
     },
     {
-     "text": "The scribe said to Jesus, \"Teacher, I will follow You wherever You go.\"",
+     "text": "Jesus gave orders to cross to the other side of the sea.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19"
+   ],
+   "scripture": "And one of the scribes came to Him and said, “Teacher, I will follow You wherever You go.”",
+   "lines": [
+    {
+     "text": "Scribes were teachers of God's law.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "One of the scribes came to Jesus.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "The scribe said, \"Teacher, I will follow You wherever You go.\"",
      "indices": [
       8,
       9,
@@ -1036,18 +894,6 @@
       16,
       17
      ]
-    },
-    {
-     "text": "A teacher of the law calls Jesus \"Teacher\". The centurion and the leper called Jesus \"Lord\".",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "The scribe makes a big promise: wherever You go.",
-     "indices": [
-      15
-     ]
     }
    ]
   },
@@ -1058,39 +904,39 @@
    "scripture": "Jesus replied, “Foxes have dens and birds of the air have nests, but the Son of Man has no place to lay His head.”",
    "lines": [
     {
-     "text": "Jesus called Himself the Son of Man — Mary gave birth to Jesus and Mary is ultimately from the man Adam.",
-     "indices": [
-      14,
-      15,
-      16
-     ]
-    },
-    {
-     "text": "Foxes are wild animals that live in holes in the ground.",
-     "indices": [
-      2,
-      4
-     ]
-    },
-    {
-     "text": "Jesus said to the scribe:",
-     "indices": []
-    },
-    {
-     "text": "\"Foxes have holes, and the birds of the sky have nests, but the Son of Man has nowhere to lay His head.\"",
+     "text": "Foxes have dens, homes in the ground.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Birds of the air have nests.",
+     "indices": [
       5,
       6,
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "The Son of Man is a name Jesus used for Himself.",
+     "indices": [
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "The Son of Man has no place to lay His head.",
+     "indices": [
       12,
       13,
       14,
@@ -1104,14 +950,6 @@
       22,
       23
      ]
-    },
-    {
-     "text": "Jesus does not refuse the scribe. He tells him the cost: following Jesus may mean having no home of your own.",
-     "indices": [
-      17,
-      18,
-      19
-     ]
     }
    ]
   },
@@ -1122,13 +960,18 @@
    "scripture": "Another of His disciples requested, “Lord, first let me go and bury my father.”",
    "lines": [
     {
-     "text": "Another of Jesus' disciples said to Jesus, \"Lord, let me first go and bury my father.\"",
+     "text": "Another disciple spoke to Jesus.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "The disciple said, \"Lord, first let me go and bury my father.\"",
+     "indices": [
       5,
       6,
       7,
@@ -1138,26 +981,6 @@
       11,
       12,
       13
-     ]
-    },
-    {
-     "text": "Burying a father was one of the most sacred duties a Jewish son had.",
-     "indices": [
-      11,
-      13
-     ]
-    },
-    {
-     "text": "The text does not say whether the father had just died, or whether the son meant to stay home until his father died. Readers are divided.",
-     "indices": [
-      11,
-      13
-     ]
-    },
-    {
-     "text": "\"First\" is the word Jesus used: seek first the kingdom of God. This disciple wants something else first.",
-     "indices": [
-      6
      ]
     }
    ]
@@ -1169,18 +992,19 @@
    "scripture": "But Jesus told him, “Follow Me, and let the dead bury their own dead.”",
    "lines": [
     {
-     "text": "Jesus said to the disciple:",
-     "indices": []
-    },
-    {
-     "text": "\"Follow Me, and leave the dead to bury their own dead.\"",
+     "text": "Jesus told him, \"Follow Me.\"",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Jesus said, \"Let the dead bury their own dead.\"",
+     "indices": [
       6,
       7,
       8,
@@ -1189,33 +1013,6 @@
       11,
       12,
       13
-     ]
-    },
-    {
-     "text": "\"Follow Me\" is what Jesus said to Peter and Andrew by the sea, and they left their nets at once.",
-     "indices": [
-      4,
-      5
-     ]
-    },
-    {
-     "text": "\"Leave\" is the word for \"let go\", the word used for forgiving.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "Most read the first \"dead\" as people who do not have life from God. Jesus does not explain it here.",
-     "indices": [
-      8,
-      9
-     ]
-    },
-    {
-     "text": "Jesus asks for first place, above even the most sacred family duty.",
-     "indices": [
-      4,
-      5
      ]
     }
    ]
@@ -1227,24 +1024,23 @@
    "scripture": "When He got into the boat, His disciples followed Him.",
    "lines": [
     {
-     "text": "Jesus got into the boat, and Jesus' disciples followed Him.",
+     "text": "Jesus got into the boat.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "His disciples followed Him.",
+     "indices": [
       6,
       7,
       8,
       9
-     ]
-    },
-    {
-     "text": "\"Followed\" is the word Jesus just used: \"Follow Me.\" Here the disciples do it, into a boat.",
-     "indices": [
-      8
      ]
     }
    ]
@@ -1256,14 +1052,7 @@
    "scripture": "Suddenly a violent storm came up on the sea, so that the boat was engulfed by the waves; but Jesus was sleeping.",
    "lines": [
     {
-     "text": "The word for storm here means a great shaking. It is the word used for an earthquake.",
-     "indices": [
-      2,
-      3
-     ]
-    },
-    {
-     "text": "A great storm arose on the sea, so that the waves were covering the boat.",
+     "text": "Suddenly a violent storm came up on the sea.",
      "indices": [
       0,
       1,
@@ -1273,7 +1062,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "The waves covered the boat.",
+     "indices": [
       9,
       10,
       11,
@@ -1293,19 +1087,6 @@
       20,
       21
      ]
-    },
-    {
-     "text": "The disciples had just followed Jesus into the boat. Following Jesus led them straight into a storm.",
-     "indices": [
-      3,
-      12
-     ]
-    },
-    {
-     "text": "Jesus had no place to lay His head. Here He sleeps in a boat, in the middle of the storm.",
-     "indices": [
-      21
-     ]
     }
    ]
   },
@@ -1316,7 +1097,7 @@
    "scripture": "The disciples went and woke Him, saying, “Lord, save us! We are perishing!”",
    "lines": [
     {
-     "text": "The disciples came and woke Jesus.",
+     "text": "The disciples woke Jesus.",
      "indices": [
       0,
       1,
@@ -1327,34 +1108,20 @@
      ]
     },
     {
-     "text": "The disciples said to Jesus, \"Lord, save us! We are perishing!\"",
+     "text": "The disciples said, \"Lord, save us!\"",
      "indices": [
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "The disciples said, \"We are perishing, dying!\"",
+     "indices": [
       10,
       11,
       12
-     ]
-    },
-    {
-     "text": "\"Save\" is the word in Jesus' name: the angel said, \"He will save His people from their sins.\"",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "\"Perishing\" is from the same family as \"destruction\" and \"lose\": being ruined and lost.",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "In their fear the disciples still do the right thing: they turn to Jesus and call Him Lord.",
-     "indices": [
-      7,
-      8
      ]
     }
    ]
@@ -1366,18 +1133,19 @@
    "scripture": "“You of little faith,” Jesus replied, “why are you so afraid?” Then He got up and rebuked the winds and the sea, and it was perfectly calm.",
    "lines": [
     {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"Why are you afraid, you of little faith?\"",
+     "text": "Jesus said, \"You of little faith.\"",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Jesus asked, \"Why are you so afraid?\"",
+     "indices": [
       6,
       7,
       8,
@@ -1386,20 +1154,23 @@
      ]
     },
     {
-     "text": "\"You of little faith\" is what Jesus called those who worry about food and clothing.",
-     "indices": [
-      1,
-      2,
-      3
-     ]
-    },
-    {
-     "text": "Then Jesus got up and rebuked the winds and the sea.",
+     "text": "Jesus got up.",
      "indices": [
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "To rebuke is to speak sharply against.",
+     "indices": [
+      16
+     ]
+    },
+    {
+     "text": "Jesus rebuked the winds and the sea.",
+     "indices": [
       15,
       16,
       17,
@@ -1410,20 +1181,13 @@
      ]
     },
     {
-     "text": "And there was a great calm.",
+     "text": "The sea became perfectly calm.",
      "indices": [
       22,
       23,
       24,
       25,
       26
-     ]
-    },
-    {
-     "text": "A great storm, then a great calm. To rebuke is to give a sharp command. Jesus speaks to wind and water as a master speaks to a servant.",
-     "indices": [
-      16,
-      25
      ]
     }
    ]
@@ -1435,7 +1199,7 @@
    "scripture": "The men were amazed and asked, “What kind of man is this? Even the winds and the sea obey Him!”",
    "lines": [
     {
-     "text": "The men in the boat were amazed.",
+     "text": "The men were amazed.",
      "indices": [
       0,
       1,
@@ -1444,7 +1208,7 @@
      ]
     },
     {
-     "text": "The men in the boat said, \"What kind of one is this, that even the winds and the sea obey Him?\"",
+     "text": "The men asked, \"What kind of man is this?\"",
      "indices": [
       4,
       5,
@@ -1453,7 +1217,12 @@
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Even the winds and the sea obey Jesus!",
+     "indices": [
       12,
       13,
       14,
@@ -1462,26 +1231,6 @@
       17,
       18,
       19
-     ]
-    },
-    {
-     "text": "\"Amazed\" is the word used when Jesus was amazed at the centurion's faith.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "The centurion said his soldiers obey his word. Now the wind and the sea obey Jesus' word.",
-     "indices": [
-      18
-     ]
-    },
-    {
-     "text": "In the Psalms, it is God who stills the sea and calms its waves. Matthew leaves the disciples' question open for the reader.",
-     "indices": [
-      6,
-      7,
-      11
      ]
     }
    ]
@@ -1493,19 +1242,7 @@
    "scripture": "When Jesus arrived on the other side in the region of the Gadarenes, He was met by two demon-possessed men coming from the tombs. They were so violent that no one could pass that way.",
    "lines": [
     {
-     "text": "The Gadarenes were the people of Gadara, a town of mostly Gentiles, southeast of the Sea of Galilee.",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "Tombs were caves or rooms cut in rock for the dead. The law of Moses said touching the dead made someone unclean.",
-     "indices": [
-      24
-     ]
-    },
-    {
-     "text": "Jesus came to the other side of the sea, to the region of the Gadarenes.",
+     "text": "Jesus came to the other side, to the land of the Gadarenes.",
      "indices": [
       0,
       1,
@@ -1523,12 +1260,14 @@
      ]
     },
     {
-     "text": "Two demon-possessed men came out of the tombs and met Jesus.",
+     "text": "Tombs are places where the dead are buried.",
      "indices": [
-      13,
-      14,
-      15,
-      16,
+      24
+     ]
+    },
+    {
+     "text": "Two men with demons in them came from the tombs.",
+     "indices": [
       17,
       18,
       19,
@@ -1540,12 +1279,26 @@
      ]
     },
     {
-     "text": "The two men were so violent that no one could pass along that road.",
+     "text": "The two men met Jesus.",
+     "indices": [
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "The men were very violent.",
      "indices": [
       25,
       26,
       27,
-      28,
+      28
+     ]
+    },
+    {
+     "text": "No one could pass that way.",
+     "indices": [
       29,
       30,
       31,
@@ -1553,13 +1306,6 @@
       33,
       34,
       35
-     ]
-    },
-    {
-     "text": "Everyone else stayed away from them. Jesus came straight to their shore.",
-     "indices": [
-      15,
-      33
      ]
     }
    ]
@@ -1571,14 +1317,7 @@
    "scripture": "“What do You want with us, Son of God?” they shouted. “Have You come here to torture us before the appointed time?”",
    "lines": [
     {
-     "text": "The demons cried out through the two men:",
-     "indices": [
-      9,
-      10
-     ]
-    },
-    {
-     "text": "\"What do we have to do with You, Son of God? Have You come here to torment us before the time?\"",
+     "text": "They shouted, \"What do You want with us, Son of God?\"",
      "indices": [
       0,
       1,
@@ -1589,6 +1328,13 @@
       6,
       7,
       8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "They asked, \"Have You come here to torture us before the appointed time?\"",
+     "indices": [
       11,
       12,
       13,
@@ -1601,35 +1347,6 @@
       20,
       21
      ]
-    },
-    {
-     "text": "\"Torment\" is the word used of the centurion's servant, suffering terribly.",
-     "indices": [
-      16
-     ]
-    },
-    {
-     "text": "\"The time\" means the time God has set to judge evil spirits. The demons know that day is coming.",
-     "indices": [
-      20,
-      21
-     ]
-    },
-    {
-     "text": "The disciples asked, \"What kind of one is this?\" The demons already know: the Son of God.",
-     "indices": [
-      6,
-      7,
-      8
-     ]
-    },
-    {
-     "text": "The devil said, \"If You are the Son of God.\" These demons say it with no \"if\".",
-     "indices": [
-      6,
-      7,
-      8
-     ]
     }
    ]
   },
@@ -1640,7 +1357,7 @@
    "scripture": "In the distance a large herd of pigs was feeding.",
    "lines": [
     {
-     "text": "Some way off from the men, a large herd of pigs was feeding.",
+     "text": "A large herd of pigs was feeding in the distance.",
      "indices": [
       0,
       1,
@@ -1653,12 +1370,6 @@
       8,
       9
      ]
-    },
-    {
-     "text": "God's law called pigs unclean, so Jews did not keep them. A herd of pigs shows this was Gentile land.",
-     "indices": [
-      7
-     ]
     }
    ]
   },
@@ -1669,7 +1380,7 @@
    "scripture": "So the demons begged Jesus, “If You drive us out, send us into the herd of pigs.”",
    "lines": [
     {
-     "text": "The demons begged Jesus:",
+     "text": "The demons begged Jesus.",
      "indices": [
       0,
       1,
@@ -1679,7 +1390,7 @@
      ]
     },
     {
-     "text": "\"If You drive us out, send us into the herd of pigs.\"",
+     "text": "The demons said, \"If You drive us out, send us into the herd of pigs.\"",
      "indices": [
       5,
       6,
@@ -1694,19 +1405,6 @@
       15,
       16
      ]
-    },
-    {
-     "text": "\"Begged\" is the word used of the centurion begging Jesus. Here even demons must beg.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "The demons do not ask whether Jesus will drive them out. They know He has the power. They only ask where to go.",
-     "indices": [
-      5,
-      7
-     ]
     }
    ]
   },
@@ -1717,7 +1415,7 @@
    "scripture": "“Go!” He told them. So they came out and went into the pigs, and the whole herd rushed down the steep bank into the sea and died in the waters.",
    "lines": [
     {
-     "text": "Jesus said to the demons, \"Go!\"",
+     "text": "Jesus told them, \"Go!\"",
      "indices": [
       0,
       1,
@@ -1726,12 +1424,17 @@
      ]
     },
     {
-     "text": "The demons came out of the two men and went into the pigs.",
+     "text": "The demons came out.",
      "indices": [
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "The demons went into the pigs.",
+     "indices": [
       8,
       9,
       10,
@@ -1740,7 +1443,7 @@
      ]
     },
     {
-     "text": "The whole herd rushed down the steep bank into the sea and died in the waters.",
+     "text": "The whole herd rushed down the steep bank into the sea.",
      "indices": [
       13,
       14,
@@ -1753,25 +1456,17 @@
       21,
       22,
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "The pigs died in the waters.",
+     "indices": [
       25,
       26,
       27,
       28,
       29
-     ]
-    },
-    {
-     "text": "\"Go!\" is the word Jesus said to the devil in the wilderness: \"Go away, Satan!\" One word from Jesus, and the demons must leave.",
-     "indices": [
-      0
-     ]
-    },
-    {
-     "text": "The demons destroyed the pigs in moments. That was the power Jesus set the two men free from.",
-     "indices": [
-      17,
-      26
      ]
     }
    ]
@@ -1783,26 +1478,31 @@
    "scripture": "Those tending the pigs ran off into the town and reported all this, including the account of the demon-possessed men.",
    "lines": [
     {
-     "text": "The men tending the pigs ran away.",
+     "text": "Those tending, caring for, the pigs ran off into the town.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5
+      5,
+      6,
+      7,
+      8
      ]
     },
     {
-     "text": "The herdsmen went into the town and told everything, including what had happened to the demon-possessed men.",
+     "text": "They reported all this.",
      "indices": [
-      6,
-      7,
-      8,
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "They told what happened to the men with demons.",
+     "indices": [
       13,
       14,
       15,
@@ -1822,7 +1522,7 @@
    "scripture": "Then the whole town went out to meet Jesus. And when they saw Him, they begged Him to leave their region.",
    "lines": [
     {
-     "text": "The whole town came out to meet Jesus.",
+     "text": "The whole town went out to meet Jesus.",
      "indices": [
       0,
       1,
@@ -1836,13 +1536,18 @@
      ]
     },
     {
-     "text": "When the people of the town saw Jesus, they begged Him to leave their region.",
+     "text": "They saw Jesus.",
      "indices": [
       9,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "They begged Jesus to leave their region, their land.",
+     "indices": [
       14,
       15,
       16,
@@ -1850,18 +1555,6 @@
       18,
       19,
       20
-     ]
-    },
-    {
-     "text": "\"Begged\" again. The centurion begged Jesus to heal. The demons begged to be sent away. Now a whole town begs Jesus to go.",
-     "indices": [
-      15
-     ]
-    },
-    {
-     "text": "Matthew does not say why the town wanted Jesus gone. Two men were set free, and a herd of pigs was lost.",
-     "indices": [
-      18
      ]
     }
    ]

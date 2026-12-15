@@ -8,9 +8,14 @@
    "scripture": "Hallelujah! Give thanks to the LORD, for He is good; His loving devotion endures forever.",
    "lines": [
     {
-     "text": "The psalm says, “Hallelujah! Give thanks to the LORD, for He is good; His loving devotion endures forever.” — in Hebrew, “halelû-yāh hôdû layhwh kî-ṭôb kî leʿôlām ḥasdô,” praise the LORD; thank the LORD, for He is good, for His covenant love is forever. Psalm 105 told God’s faithfulness. This psalm tells Israel’s unfaithfulness. It still opens with thanks, because God’s love outlasts their sin. Compare “For the LORD is good, and His loving devotion endures forever; His faithfulness continues to all generations.” (100:5).",
+     "text": "Hallelujah means praise the LORD!",
      "indices": [
-      0,
+      0
+     ]
+    },
+    {
+     "text": "Give thanks to the LORD, for He is good.",
+     "indices": [
       1,
       2,
       3,
@@ -19,7 +24,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "His loving devotion endures forever.",
+     "indices": [
       10,
       11,
       12,
@@ -36,7 +46,7 @@
    "scripture": "Who can describe the mighty acts of the LORD or fully proclaim His praise?",
    "lines": [
     {
-     "text": "The psalm says, “Who can describe the mighty acts of the LORD or fully proclaim His praise?” — in Hebrew, “mî yemallēl gebûrôt yhwh yashmîaʿ kol-tehillātô,” who can speak the mighty deeds of the LORD, make heard all His praise? No one can tell it all. Our praise always falls short of what He deserves.",
+     "text": "No one can fully describe the mighty acts of the LORD.",
      "indices": [
       0,
       1,
@@ -46,7 +56,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "No one can fully proclaim His praise.",
+     "indices": [
       9,
       10,
       11,
@@ -63,14 +78,19 @@
    "scripture": "Blessed are those who uphold justice, who practice righteousness at all times.",
    "lines": [
     {
-     "text": "The psalm says, “Blessed are those who uphold justice, who practice righteousness at all times.” — in Hebrew, “ʾashrê shōmerê mishpāṭ ʿōśēh tsedāqāh bekol-ʿēt,” happy are those keeping justice, doing righteousness at every time. “At all times” is the key. The rest of the psalm shows a people who did right only now and then.",
+     "text": "Blessed are those who uphold justice.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Blessed are those who practice righteousness at all times.",
+     "indices": [
       6,
       7,
       8,
@@ -89,7 +109,7 @@
    "scripture": "Remember me, O LORD, in Your favor to Your people; visit me with Your salvation, that I may see the prosperity of Your chosen ones, and rejoice in the gladness of Your nation, and give glory with Your inheritance.",
    "lines": [
     {
-     "text": "The psalm says, “Remember me, O LORD, in Your favor to Your people; visit me with Your salvation” — in Hebrew, “zokrēnî yhwh birtsôn ʿammekā poqdēnî bîshûʿātekā,” remember me, LORD, with the favor of Your people; attend to me with Your salvation. The singer asks to share in the kindness God shows His people. He does not ask to be treated apart from them.",
+     "text": "The psalmist asks the LORD to remember him in His favor to His people.",
      "indices": [
       0,
       1,
@@ -100,7 +120,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "He asks the LORD to visit him with His salvation.",
+     "indices": [
       10,
       11,
       12,
@@ -109,7 +134,7 @@
      ]
     },
     {
-     "text": "The psalm says, “that I may see the prosperity of Your chosen ones, and rejoice in the gladness of Your nation, and give glory with Your inheritance.” — in Hebrew, “lirʾôt beṭôbat beḥîrêkā liśmōaḥ beśimḥat gôyekā lehithallēl ʿim-naḥălātekā,” to see the good of Your chosen, to be glad in the gladness of Your nation, to boast with Your inheritance. His joy is tied to theirs. Praise is meant to be shared.",
+     "text": "Then he may see the prosperity, the good, of God's chosen ones.",
      "indices": [
       15,
       16,
@@ -120,7 +145,12 @@
       21,
       22,
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "Then he may rejoice in the gladness of God's nation.",
+     "indices": [
       25,
       26,
       27,
@@ -128,7 +158,12 @@
       29,
       30,
       31,
-      32,
+      32
+     ]
+    },
+    {
+     "text": "Then he may give glory with God's inheritance, His own people.",
+     "indices": [
       33,
       34,
       35,
@@ -146,14 +181,19 @@
    "scripture": "We have sinned like our fathers; we have done wrong and acted wickedly.",
    "lines": [
     {
-     "text": "The psalm says, “We have sinned like our fathers; we have done wrong and acted wickedly.” — in Hebrew, “ḥāṭāʾnû ʿim-ʾăbôtênû heʿĕwînû hirshāʿnû,” we sinned with our fathers; we did wrong; we acted wickedly. Three words for sin, all in the past. The singer does not blame only the ancestors. He confesses “we.” Honest confession comes before the history.",
+     "text": "We have sinned like our fathers.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "We have done wrong and acted wickedly.",
+     "indices": [
       6,
       7,
       8,
@@ -172,7 +212,7 @@
    "scripture": "Our fathers in Egypt did not grasp Your wonders or remember Your abundant kindness; but they rebelled by the sea, there at the Red Sea.",
    "lines": [
     {
-     "text": "The psalm says, “Our fathers in Egypt did not grasp Your wonders or remember Your abundant kindness; but they rebelled by the sea, there at the Red Sea.” — in Hebrew, “ʾăbôtênû bemitsrayim lōʾ-hiśkîlû niplʾôtêkā lōʾ zākerû ʾet-rōb ḥăsādêkā wayyamrû ʿal-yām beyam-sûp,” our fathers in Egypt did not understand Your wonders, did not remember the multitude of Your kindnesses, and rebelled at the sea, at the Sea of Reeds. They saw the plagues but did not take them in. Forgetting led straight to rebellion.",
+     "text": "Our fathers in Egypt did not grasp, understand, God's wonders.",
      "indices": [
       0,
       1,
@@ -182,12 +222,22 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "They did not remember His abundant kindness.",
+     "indices": [
       9,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "They rebelled by the sea, at the Red Sea.",
+     "indices": [
       14,
       15,
       16,
@@ -210,7 +260,7 @@
    "scripture": "Yet He saved them for the sake of His name, to make His power known.",
    "lines": [
     {
-     "text": "The psalm says, “Yet He saved them for the sake of His name, to make His power known.” — in Hebrew, “wayyôshîʿēm lemaʿan shemô lehôdîaʿ ʾet-gebûrātô,” and He saved them for His name’s sake, to make known His might. They did not deserve it. God saved them because of who He is, not because of who they were.",
+     "text": "Yet He saved them for the sake of His name.",
      "indices": [
       0,
       1,
@@ -221,7 +271,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "He saved them to make His power known.",
+     "indices": [
       10,
       11,
       12,
@@ -238,7 +293,7 @@
    "scripture": "He rebuked the Red Sea, and it dried up; He led them through the depths as through a desert.",
    "lines": [
     {
-     "text": "The psalm says, “He rebuked the Red Sea, and it dried up; He led them through the depths as through a desert.” — in Hebrew, “wayyigʿar beyam-sûp wayyeḥĕrāb wayyôlîkēm battehōmôt kammidbār,” He rebuked the Sea of Reeds and it dried, and He led them in the deeps as in a wilderness. God scolded the sea like a servant. The deep became dry ground under their feet.",
+     "text": "He rebuked the Red Sea, and it dried up.",
      "indices": [
       0,
       1,
@@ -248,7 +303,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "He led them through the depths as through a desert.",
+     "indices": [
       9,
       10,
       11,
@@ -270,7 +330,7 @@
    "scripture": "He saved them from the hand that hated them; He redeemed them from the hand of the enemy.",
    "lines": [
     {
-     "text": "The psalm says, “He saved them from the hand that hated them; He redeemed them from the hand of the enemy.” — in Hebrew, “wayyôshîʿēm miyyad śônēʾ wayyigʾālēm miyyad ʾôyēb,” He saved them from the hand of a hater and redeemed them from the hand of an enemy. “Gāʾal” is what a near relative does: buy back a family member. God acted as their kinsman.",
+     "text": "He saved them from the hand that hated them.",
      "indices": [
       0,
       1,
@@ -280,7 +340,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "He redeemed, rescued, them from the hand of the enemy.",
+     "indices": [
       9,
       10,
       11,
@@ -301,13 +366,18 @@
    "scripture": "The waters covered their foes; not one of them remained.",
    "lines": [
     {
-     "text": "The psalm says, “The waters covered their foes; not one of them remained.” — in Hebrew, “wayekassû-mayim tsārêhem ʾeḥād mēhem lōʾ nôtār,” and waters covered their adversaries; one of them was not left. The rescue was complete. The threat behind them was gone.",
+     "text": "The waters covered their foes.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Not one of the foes remained.",
+     "indices": [
       5,
       6,
       7,
@@ -324,13 +394,18 @@
    "scripture": "Then they believed His promises and sang His praise.",
    "lines": [
     {
-     "text": "The psalm says, “Then they believed His promises and sang His praise.” — in Hebrew, “wayyaʾămînû bidbārāyw yāshîrû tehillātô,” and they believed His words; they sang His praise. After the sea, they believed. But belief that waits for a miracle can fade when the miracle is past.",
+     "text": "Then they believed His promises.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "They sang His praise.",
+     "indices": [
       5,
       6,
       7,
@@ -346,14 +421,19 @@
    "scripture": "Yet they soon forgot His works and failed to wait for His counsel.",
    "lines": [
     {
-     "text": "The psalm says, “Yet they soon forgot His works and failed to wait for His counsel.” — in Hebrew, “mihărû shākeḥû maʿăśāyw lōʾ-ḥikkû laʿătsātô,” they hurried, they forgot His works; they did not wait for His counsel. “They hurried” to forget. Impatience was the root. They would not wait for God to lead.",
+     "text": "Yet they soon forgot His works.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "They failed to wait for His counsel, His advice.",
+     "indices": [
       6,
       7,
       8,
@@ -372,14 +452,19 @@
    "scripture": "They craved intensely in the wilderness and tested God in the desert.",
    "lines": [
     {
-     "text": "The psalm says, “They craved intensely in the wilderness and tested God in the desert.” — in Hebrew, “wayyitʾawwû taʾăwāh bammidbār wayenassû-ʾēl bîshîmôn,” and they lusted a lust in the wilderness and tested God in the wasteland. The doubled word shows how strong the craving was. Compare “They willfully tested God by demanding the food they craved.” (78:18).",
+     "text": "They craved, wanted, intensely in the wilderness.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "They tested God in the desert.",
+     "indices": [
       6,
       7,
       8,
@@ -397,13 +482,18 @@
    "scripture": "So He granted their request, but sent a wasting disease upon them.",
    "lines": [
     {
-     "text": "The psalm says, “So He granted their request, but sent a wasting disease upon them.” — in Hebrew, “wayyittēn lāhem sheʾēlātām wayeshallaḥ rāzôn benapshām,” and He gave them their request, and sent leanness into their soul. They got what they demanded and lost what mattered. A full stomach and a starved soul. Getting our wish is not always a blessing.",
+     "text": "So He granted their request.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "But He sent a wasting disease upon them.",
+     "indices": [
       5,
       6,
       7,
@@ -422,14 +512,25 @@
    "scripture": "In the camp they envied Moses, as well as Aaron, the holy one of the LORD.",
    "lines": [
     {
-     "text": "The psalm says, “In the camp they envied Moses, as well as Aaron, the holy one of the LORD.” — in Hebrew, “wayeqanneʾû lemōsheh bammaḥăneh leʾahărōn qedôsh yhwh,” and they were jealous of Moses in the camp, of Aaron, the holy one of the LORD. They envied the leaders God had chosen. Envy of God’s servants was really a quarrel with God.",
+     "text": "To envy is to be jealous of someone.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "In the camp they envied Moses.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "They envied Aaron, the holy one of the LORD.",
+     "indices": [
       6,
       7,
       8,
@@ -451,7 +552,7 @@
    "scripture": "The earth opened up and swallowed Dathan; it covered the assembly of Abiram.",
    "lines": [
     {
-     "text": "The psalm says, “The earth opened up and swallowed Dathan; it covered the assembly of Abiram.” — in Hebrew, “tiptaḥ-ʾerets wattiblaʿ dātān wattekas ʿal-ʿădat ʾăbîrām,” the earth opened and swallowed Dathan, and covered over the company of Abiram. These men led the revolt against Moses. The ground itself took God’s side.",
+     "text": "The earth opened up and swallowed Dathan.",
      "indices": [
       0,
       1,
@@ -459,7 +560,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "It covered the assembly, the group, of Abiram.",
+     "indices": [
       7,
       8,
       9,
@@ -477,14 +583,19 @@
    "scripture": "Then fire blazed through their company; flames consumed the wicked.",
    "lines": [
     {
-     "text": "The psalm says, “Then fire blazed through their company; flames consumed the wicked.” — in Hebrew, “wattibʿar-ʾēsh baʿădātām lehābāh telahēṭ reshāʿîm,” and fire burned in their company; a flame set the wicked ablaze. The rebels had claimed the right to serve as priests. The fire answered their claim.",
+     "text": "Then fire blazed through their company.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Flames consumed the wicked.",
+     "indices": [
       6,
       7,
       8,
@@ -500,14 +611,26 @@
    "scripture": "At Horeb they made a calf and worshiped a molten image.",
    "lines": [
     {
-     "text": "The psalm says, “At Horeb they made a calf and worshiped a molten image.” — in Hebrew, “yaʿăśû-ʿēgel beḥōrēb wayyishtaḥăwû lemassēkāh,” they made a calf at Horeb and bowed down to a cast image. Horeb is the mountain where God gave His law. They broke it at the very place they received it.",
+     "text": "At Horeb they made a calf.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "A molten image is an idol made of melted metal.",
+     "indices": [
+      9,
+      10
+     ]
+    },
+    {
+     "text": "They worshiped a molten image.",
+     "indices": [
       6,
       7,
       8,
@@ -524,7 +647,14 @@
    "scripture": "They exchanged their Glory for the image of a grass-eating ox.",
    "lines": [
     {
-     "text": "The psalm says, “They exchanged their Glory for the image of a grass eating ox.” — in Hebrew, “wayyāmîrû ʾet-kebôdām betabnît shôr ʾōkēl ʿēśeb,” and they exchanged their glory for the likeness of an ox eating grass. God was their “glory.” They traded Him for a statue of an animal that eats grass. The psalm shows how foolish that trade was.",
+     "text": "God was their Glory.",
+     "indices": [
+      2,
+      3
+     ]
+    },
+    {
+     "text": "They exchanged their Glory for the image of a grass-eating ox.",
      "indices": [
       0,
       1,
@@ -550,26 +680,41 @@
    "scripture": "They forgot God their Savior, who did great things in Egypt, wondrous works in the land of Ham, and awesome deeds by the Red Sea.",
    "lines": [
     {
-     "text": "The psalm says, “They forgot God their Savior, who did great things in Egypt, wondrous works in the land of Ham, and awesome deeds by the Red Sea.” — in Hebrew, “shākeḥû ʾēl môshîʿām ʿōśeh gedōlôt bemitsrāyim niplāʾôt beʾerets ḥām nôrāʾôt ʿal-yam-sûp,” they forgot God their Savior, doing great things in Egypt, wonders in the land of Ham, fearful things at the Sea of Reeds. Forgetting is the thread of this psalm. They forgot not a rule, but a Person who had rescued them.",
+     "text": "They forgot God their Savior.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "God did great things in Egypt.",
+     "indices": [
       5,
       6,
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "God did wondrous works in the land of Ham.",
+     "indices": [
       11,
       12,
       13,
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "God did awesome deeds by the Red Sea.",
+     "indices": [
       18,
       19,
       20,
@@ -588,7 +733,7 @@
    "scripture": "So He said He would destroy them— had not Moses His chosen one stood before Him in the breach to divert His wrath from destroying them.",
    "lines": [
     {
-     "text": "The psalm says, “So He said He would destroy them had not Moses His chosen one stood before Him in the breach to divert His wrath from destroying them.” — in Hebrew, “wayyōʾmer lehashmîdām lûlê mōsheh beḥîrô ʿāmad bappereṣ lepānāyw lehāshîb ḥămātô mēhashḥît,” and He said He would destroy them, had not Moses His chosen stood in the breach before Him to turn back His wrath from ruin. A “breach” is a gap in a city wall. Moses stood in the gap and prayed. God answered a praying man.",
+     "text": "So He said He would destroy them.",
      "indices": [
       0,
       1,
@@ -596,7 +741,18 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "A breach is a gap in a wall.",
+     "indices": [
+      18
+     ]
+    },
+    {
+     "text": "Moses His chosen one stood before Him in the breach.",
+     "indices": [
       7,
       8,
       9,
@@ -608,7 +764,12 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "Moses turned aside His wrath from destroying them.",
+     "indices": [
       19,
       20,
       21,
@@ -627,13 +788,18 @@
    "scripture": "They despised the pleasant land; they did not believe His promise.",
    "lines": [
     {
-     "text": "The psalm says, “They despised the pleasant land; they did not believe His promise.” — in Hebrew, “wayyimʾasû beʾerets ḥemdāh lōʾ-heʾĕmînû lidbārô,” and they rejected the desirable land; they did not believe His word. They had not seen it yet. They refused it because they did not trust the One who promised it.",
+     "text": "They despised the pleasant land.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "They did not believe His promise.",
+     "indices": [
       5,
       6,
       7,
@@ -651,13 +817,18 @@
    "scripture": "They grumbled in their tents and did not listen to the voice of the LORD.",
    "lines": [
     {
-     "text": "The psalm says, “They grumbled in their tents and did not listen to the voice of the LORD.” — in Hebrew, “wayyērāgenû beʾohŏlêhem lōʾ shāmeʿû beqôl yhwh,” and they muttered in their tents; they did not hear the voice of the LORD. Grumbling happened in private, in their tents. But God heard it. And they would not hear Him.",
+     "text": "They grumbled in their tents.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "They did not listen to the voice of the LORD.",
+     "indices": [
       5,
       6,
       7,
@@ -680,7 +851,7 @@
    "scripture": "So He raised His hand and swore to cast them down in the wilderness, to disperse their offspring among the nations and scatter them throughout the lands.",
    "lines": [
     {
-     "text": "The psalm says, “So He raised His hand and swore to cast them down in the wilderness, to disperse their offspring among the nations and scatter them throughout the lands.” — in Hebrew, “wayyiśśāʾ yādô lāhem lehappîl ʾôtām bammidbār ûlehappîl zarʿām baggôyim ûlezārôtām bāʾărātsôt,” and He lifted His hand to them, to make them fall in the wilderness, and to make their seed fall among the nations, and to scatter them in the lands. A raised hand was how an oath was sworn. The unbelieving generation died in the desert. The warning of exile reached further still.",
+     "text": "So He raised His hand and swore to cast them down in the wilderness.",
      "indices": [
       0,
       1,
@@ -695,14 +866,24 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "He swore to disperse, spread out, their offspring among the nations.",
+     "indices": [
       14,
       15,
       16,
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "He swore to scatter them throughout the lands.",
+     "indices": [
       21,
       22,
       23,
@@ -720,7 +901,15 @@
    "scripture": "They yoked themselves to Baal of Peor and ate sacrifices offered to lifeless gods.",
    "lines": [
     {
-     "text": "The psalm says, “They yoked themselves to Baal of Peor and ate sacrifices offered to lifeless gods.” — in Hebrew, “wayyitsāmedû lebaʿal peʿôr wayyōʾkelû zibḥê mētîm,” and they joined themselves to Baal of Peor and ate the sacrifices of the dead. “Of the dead” may mean dead gods, or offerings for the dead. Either way, they turned from the living God.",
+     "text": "Baal of Peor was a false god.",
+     "indices": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "They yoked, joined, themselves to Baal of Peor.",
      "indices": [
       0,
       1,
@@ -728,7 +917,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "They ate sacrifices offered to lifeless gods.",
+     "indices": [
       7,
       8,
       9,
@@ -747,7 +941,7 @@
    "scripture": "So they provoked the LORD to anger with their deeds, and a plague broke out among them.",
    "lines": [
     {
-     "text": "The psalm says, “So they provoked the LORD to anger with their deeds, and a plague broke out among them.” — in Hebrew, “wayyakʿîsû bemaʿalelêhem wattiprots-bām maggēpāh,” and they provoked Him with their deeds, and a plague burst out among them. “Burst out” is the same root as the “breach” of verse 23. Sin broke a gap, and judgment poured through.",
+     "text": "They provoked the LORD to anger with their deeds.",
      "indices": [
       0,
       1,
@@ -758,7 +952,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "A plague broke out among them.",
+     "indices": [
       10,
       11,
       12,
@@ -777,13 +976,18 @@
    "scripture": "But Phinehas stood and intervened, and the plague was restrained.",
    "lines": [
     {
-     "text": "The psalm says, “But Phinehas stood and intervened, and the plague was restrained.” — in Hebrew, “wayyaʿămōd pînḥās wayepallēl wattēʿātsar hammaggēpāh,” and Phinehas stood up and intervened, and the plague was stopped. “Pālal” can mean to judge or to pray. Like Moses, he “stood” in the gap. One man’s zeal for God turned back the plague.",
+     "text": "But Phinehas stood and intervened, stepped in.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "The plague was restrained, held back.",
+     "indices": [
       5,
       6,
       7,
@@ -800,7 +1004,7 @@
    "scripture": "It was credited to him as righteousness for endless generations to come.",
    "lines": [
     {
-     "text": "The psalm says, “It was credited to him as righteousness for endless generations to come.” — in Hebrew, “wattēḥāsheb lô litsdāqāh ledōr wādōr ʿad-ʿôlām,” and it was counted to him as righteousness, to generation and generation, forever. God remembered what Phinehas did. A covenant of priesthood was given to his line.",
+     "text": "It was credited to Phinehas as righteousness.",
      "indices": [
       0,
       1,
@@ -808,7 +1012,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "This was for endless generations to come.",
+     "indices": [
       7,
       8,
       9,
@@ -825,7 +1034,7 @@
    "scripture": "At the waters of Meribah they angered the LORD, and trouble came to Moses because of them.",
    "lines": [
     {
-     "text": "The psalm says, “At the waters of Meribah they angered the LORD, and trouble came to Moses because of them.” — in Hebrew, “wayyaqtsîpû ʿal-mê merîbāh wayyēraʿ lemōsheh baʿăbûrām,” and they angered Him at the waters of Meribah, and it went badly for Moses on their account. “Meribah” means quarrel. Compare “as you did at Meribah, in the day at Massah in the wilderness” (95:8).",
+     "text": "At the waters of Meribah they angered the LORD.",
      "indices": [
       0,
       1,
@@ -835,7 +1044,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Trouble came to Moses because of them.",
+     "indices": [
       9,
       10,
       11,
@@ -855,14 +1069,19 @@
    "scripture": "For they rebelled against His Spirit, and Moses spoke rashly with his lips.",
    "lines": [
     {
-     "text": "The psalm says, “For they rebelled against His Spirit, and Moses spoke rashly with his lips.” — in Hebrew, “kî-himrû ʾet-rûḥô wayebaṭṭēʾ bispātāyw,” for they embittered his spirit, and he spoke rashly with his lips. Readers differ: “his spirit” may be God’s Spirit or Moses’ own spirit. Either way, the people’s rebellion pushed even Moses into sin. He lost his entry to the land.",
+     "text": "They rebelled against His Spirit.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Moses spoke rashly, without thinking, with his lips.",
+     "indices": [
       6,
       7,
       8,
@@ -882,7 +1101,7 @@
    "scripture": "They did not destroy the peoples as the LORD had commanded them, but they mingled with the nations and adopted their customs.",
    "lines": [
     {
-     "text": "The psalm says, “They did not destroy the peoples as the LORD had commanded them, but they mingled with the nations and adopted their customs.” — in Hebrew, “lōʾ-hishmîdû ʾet-hāʿammîm ʾăsher ʾāmar yhwh lāhem wayyitʿārebû baggôyim wayyilmedû maʿăśêhem,” they did not destroy the peoples as the LORD told them, and they mixed with the nations and learned their works. Half obedience became no obedience. What they let stay, they learned from.",
+     "text": "They did not destroy the peoples as the LORD had commanded them.",
      "indices": [
       0,
       1,
@@ -895,13 +1114,23 @@
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "They mingled, mixed, with the nations.",
+     "indices": [
       12,
       13,
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "They adopted their customs.",
+     "indices": [
       18,
       19,
       20,
@@ -917,12 +1146,17 @@
    "scripture": "They worshiped their idols, which became a snare to them.",
    "lines": [
     {
-     "text": "The psalm says, “They worshiped their idols, which became a snare to them.” — in Hebrew, “wayyaʿabdû ʾet-ʿătsabbêhem wayyihyû lāhem lemôqēsh,” and they served their idols, and they became a trap to them. An idol promises help. In the end it catches the one who serves it.",
+     "text": "They worshiped their idols.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "The idols became a snare, a trap, to them.",
+     "indices": [
       4,
       5,
       6,
@@ -940,7 +1174,7 @@
    "scripture": "They sacrificed their sons and their daughters to demons.",
    "lines": [
     {
-     "text": "The psalm says, “They sacrificed their sons and their daughters to demons.” — in Hebrew, “wayyizbeḥû ʾet-benêhem weʾet-benôtêhem lashshēdîm,” and they sacrificed their sons and their daughters to demons. This is the lowest point. Behind the idols stood evil spirits. Idolatry ended in killing their own children.",
+     "text": "They sacrificed their sons and their daughters to demons.",
      "indices": [
       0,
       1,
@@ -962,7 +1196,7 @@
    "scripture": "They shed innocent blood— the blood of their sons and daughters, whom they sacrificed to the idols of Canaan, and the land was polluted with blood.",
    "lines": [
     {
-     "text": "The psalm says, “They shed innocent blood the blood of their sons and daughters, whom they sacrificed to the idols of Canaan, and the land was polluted with blood.” — in Hebrew, “wayyishpekû dām nāqî dam-benêhem ûbenôtêhem ʾăsher zibbeḥû leʿătsabbê kenāʿan watteḥĕnap hāʾārets baddāmîm,” and they poured out innocent blood, the blood of their sons and daughters whom they sacrificed to the idols of Canaan, and the land was defiled with bloods. The children were innocent. Their blood made the promised land itself unclean.",
+     "text": "They shed innocent blood, the blood of their sons and daughters.",
      "indices": [
       0,
       1,
@@ -974,7 +1208,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "They sacrificed them to the idols of Canaan.",
+     "indices": [
       11,
       12,
       13,
@@ -982,7 +1221,12 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "The land was polluted with blood.",
+     "indices": [
       19,
       20,
       21,
@@ -1001,14 +1245,19 @@
    "scripture": "They defiled themselves by their actions and prostituted themselves by their deeds.",
    "lines": [
     {
-     "text": "The psalm says, “They defiled themselves by their actions and prostituted themselves by their deeds.” — in Hebrew, “wayyiṭmeʾû bemaʿăśêhem wayyiznû bemaʿalelêhem,” and they became unclean by their works and played the harlot by their deeds. God was Israel’s husband. Turning to idols was unfaithfulness in a marriage.",
+     "text": "They defiled, made unclean, themselves by their actions.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "They prostituted themselves, were unfaithful to God, by their deeds.",
+     "indices": [
       6,
       7,
       8,
@@ -1026,7 +1275,7 @@
    "scripture": "So the anger of the LORD burned against His people, and He abhorred His own inheritance.",
    "lines": [
     {
-     "text": "The psalm says, “So the anger of the LORD burned against His people, and He abhorred His own inheritance.” — in Hebrew, “wayyiḥar-ʾap yhwh beʿammô wayetaʿēb ʾet-naḥălātô,” and the anger of the LORD burned against His people, and He loathed His inheritance. They were still “His people” and “His inheritance.” His anger was the anger of a wounded owner, not of a stranger.",
+     "text": "So the anger of the LORD burned against His people.",
      "indices": [
       0,
       1,
@@ -1037,7 +1286,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "He abhorred, hated, His own inheritance.",
+     "indices": [
       10,
       11,
       12,
@@ -1055,7 +1309,7 @@
    "scripture": "He delivered them into the hand of the nations, and those who hated them ruled over them.",
    "lines": [
     {
-     "text": "The psalm says, “He delivered them into the hand of the nations, and those who hated them ruled over them.” — in Hebrew, “wayyittenēm beyad-gôyim wayyimshelû bāhem śōneʾêhem,” and He gave them into the hand of nations, and their haters ruled them. God had saved them “from the hand that hated them” (verse 10). Now He handed them back. They had chosen the nations’ gods, and got the nations’ rule.",
+     "text": "He delivered them into the hand of the nations.",
      "indices": [
       0,
       1,
@@ -1065,7 +1319,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Those who hated them ruled over them.",
+     "indices": [
       9,
       10,
       11,
@@ -1085,12 +1344,17 @@
    "scripture": "Their enemies oppressed them, and subdued them under their hand.",
    "lines": [
     {
-     "text": "The psalm says, “Their enemies oppressed them, and subdued them under their hand.” — in Hebrew, “wayyilḥātsûm ʾôyebêhem wayyikkānʿû taḥat yādām,” and their enemies pressed them, and they were humbled under their hand. Suffering humbled them. That humbling was meant to turn them back to God.",
+     "text": "Their enemies oppressed them.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Their enemies subdued, conquered, them under their hand.",
+     "indices": [
       4,
       5,
       6,
@@ -1108,19 +1372,29 @@
    "scripture": "Many times He rescued them, but they were bent on rebellion and sank down in their iniquity.",
    "lines": [
     {
-     "text": "The psalm says, “Many times He rescued them, but they were bent on rebellion and sank down in their iniquity.” — in Hebrew, “peʿāmîm rabbôt yatstsîlēm wehēmmāh yamrû baʿătsātām wayyāmōkkû baʿăwōnām,” many times He delivered them, but they rebelled in their counsel and were brought low in their iniquity. The pattern repeated again and again: rescue, rebellion, ruin. God’s patience was longer than their stubbornness.",
+     "text": "Many times He rescued them.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "But they were bent on rebellion.",
+     "indices": [
       5,
       6,
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "They sank down in their iniquity, their sin.",
+     "indices": [
       11,
       12,
       13,
@@ -1138,13 +1412,18 @@
    "scripture": "Nevertheless He heard their cry; He took note of their distress.",
    "lines": [
     {
-     "text": "The psalm says, “Nevertheless He heard their cry; He took note of their distress.” — in Hebrew, “wayyarʾ batstsar lāhem beshomʿô ʾet-rinnātām,” and He looked on their distress when He heard their cry. “Nevertheless” is the turn of the whole psalm. After all their sin, one cry was enough for God to look.",
+     "text": "Nevertheless He heard their cry.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "He took note of their distress.",
+     "indices": [
       5,
       6,
       7,
@@ -1162,7 +1441,13 @@
    "scripture": "And He remembered His covenant with them, and relented by the abundance of His loving devotion.",
    "lines": [
     {
-     "text": "The psalm says, “And He remembered His covenant with them, and relented by the abundance of His loving devotion.” — in Hebrew, “wayyizkōr lāhem berîtô wayyinnāḥēm kerōb ḥăsādāyw,” and He remembered for them His covenant, and relented according to the multitude of His kindnesses. They did not remember His kindness (verse 7). He did remember His covenant. Their forgetting did not cancel His memory.",
+     "text": "A covenant is a binding agreement.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "He remembered His covenant with them.",
      "indices": [
       0,
       1,
@@ -1170,7 +1455,18 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "To relent means to hold back punishment.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "He relented by the abundance of His loving devotion.",
+     "indices": [
       7,
       8,
       9,
@@ -1191,7 +1487,7 @@
    "scripture": "He made them objects of compassion to all who held them captive.",
    "lines": [
     {
-     "text": "The psalm says, “He made them objects of compassion to all who held them captive.” — in Hebrew, “wayyittēn ʾôtām leraḥămîm lipnê kol-shôbêhem,” and He gave them to mercy before all their captors. God softened even the hearts of their captors. His mercy reached them in exile.",
+     "text": "He made them objects of compassion to all who held them captive.",
      "indices": [
       0,
       1,
@@ -1216,20 +1512,30 @@
    "scripture": "Save us, O LORD our God, and gather us from the nations, that we may give thanks to Your holy name, that we may glory in Your praise.",
    "lines": [
     {
-     "text": "The psalm says, “Save us, O LORD our God, and gather us from the nations, that we may give thanks to Your holy name, that we may glory in Your praise.” — in Hebrew, “hôshîʿēnû yhwh ʾĕlōhênû weqabbetsēnû min-haggôyim lehōdôt leshēm qodshekā lehishtabbēaḥ bithillātekā,” save us, LORD our God, and gather us from the nations, to thank Your holy name, to triumph in Your praise. The scattered people pray to be gathered. They want to come home in order to praise.",
+     "text": "Save us, O LORD our God.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Gather us from the nations.",
+     "indices": [
       6,
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Then we may give thanks to Your holy name.",
+     "indices": [
       12,
       13,
       14,
@@ -1238,7 +1544,12 @@
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "Then we may glory in Your praise.",
+     "indices": [
       21,
       22,
       23,
@@ -1257,7 +1568,14 @@
    "scripture": "Blessed be the LORD, the God of Israel, from everlasting to everlasting. Let all the people say, “Amen!” Hallelujah!",
    "lines": [
     {
-     "text": "The psalm says, “Blessed be the LORD, the God of Israel, from everlasting to everlasting. Let all the people say, “Amen!” Hallelujah!” — in Hebrew, “bārûk-yhwh ʾĕlōhê yiśrāʾēl min-hāʿôlām weʿad hāʿôlām weʾāmar kol-hāʿām ʾāmēn halelû-yāh,” blessed be the LORD, God of Israel, from forever to forever, and let all the people say amen; praise the LORD. This verse closes the fourth book of the Psalms. Compare “Blessed be the LORD, the God of Israel, from everlasting to everlasting.” (41:13). Everyone joins in the amen.",
+     "text": "Everlasting means without end.",
+     "indices": [
+      9,
+      11
+     ]
+    },
+    {
+     "text": "Blessed be the LORD, the God of Israel, from everlasting to everlasting.",
      "indices": [
       0,
       1,
@@ -1270,13 +1588,29 @@
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Amen means so be it.",
+     "indices": [
+      17
+     ]
+    },
+    {
+     "text": "Let all the people say, \"Amen!\"",
+     "indices": [
       12,
       13,
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "Hallelujah!",
+     "indices": [
       18
      ]
     }

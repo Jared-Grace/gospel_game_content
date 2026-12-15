@@ -8,7 +8,13 @@
    "scripture": "A Maskil of Asaph.",
    "lines": [
     {
-     "text": "The psalm’s title says, “A Maskil of Asaph.” — in Hebrew, “maśkîl leʾāsāp,” a teaching song of Asaph. This is the long history psalm. It retells Israel’s story so the next generation will trust God and not repeat their fathers’ sins.",
+     "text": "A Maskil is a kind of psalm, perhaps a teaching song.",
+     "indices": [
+      1
+     ]
+    },
+    {
+     "text": "This is a Maskil of Asaph.",
      "indices": [
       0,
       1,
@@ -25,7 +31,7 @@
    "scripture": "Give ear, O my people, to my instruction; listen to the words of my mouth.",
    "lines": [
     {
-     "text": "The psalm says, “Give ear, O my people, to my instruction; listen to the words of my mouth.” — in Hebrew, “haʾăzînāh ʿammî tôrātî haṭṭû ʾoznekem leʾimrê-pî,” listen, my people, to my teaching; bend your ear to the sayings of my mouth. “Tôrāh” here is teaching. The singer speaks like a teacher to his own people. Bend your ear: lean in and listen.",
+     "text": "Asaph told his people to give ear, to listen, to his instruction.",
      "indices": [
       0,
       1,
@@ -34,7 +40,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Asaph told them to listen to the words of his mouth.",
+     "indices": [
       8,
       9,
       10,
@@ -54,7 +65,13 @@
    "scripture": "I will open my mouth in parables; I will utter things hidden from the beginning, that we have heard and known and our fathers have relayed to us.",
    "lines": [
     {
-     "text": "The psalm says, “I will open my mouth in parables; I will utter things hidden from the beginning” — in Hebrew, “ʾeptehāh bemāshāl pî ʾabbîʿāh ḥîdôt minnî-qedem,” I will open my mouth in a proverb; I will pour out riddles from of old. “Māshāl” is a saying with a lesson; “ḥîdāh” is a riddle. History holds a puzzle: why did people who saw God’s wonders still turn away?",
+     "text": "A parable is a story or saying that teaches a lesson.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "Asaph will open his mouth in parables.",
      "indices": [
       0,
       1,
@@ -62,7 +79,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Asaph will utter things hidden from the beginning.",
+     "indices": [
       7,
       8,
       9,
@@ -74,14 +96,19 @@
      ]
     },
     {
-     "text": "The psalm says, “that we have heard and known and our fathers have relayed to us.” — in Hebrew, “ʾăsher shāmaʿnû wannēdāʿēm waʾăbôtênû sipperû-lānû,” which we heard and knew, and our fathers told us. Nothing here is new. It is the old story, handed down by fathers. Faith travels from one generation to the next by telling.",
+     "text": "We have heard and known these things.",
      "indices": [
       15,
       16,
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "Our fathers have relayed, passed on, these things to us.",
+     "indices": [
       21,
       22,
       23,
@@ -100,7 +127,7 @@
    "scripture": "We will not hide them from their children, but will declare to the next generation the praises of the LORD and His might, and the wonders He has performed.",
    "lines": [
     {
-     "text": "The psalm says, “We will not hide them from their children, but will declare to the next generation the praises of the LORD and His might, and the wonders He has performed.” — in Hebrew, “lōʾ nekaḥēd mibbenêhem ledôr ʾaḥărôn mesapperîm tehillôt yhwh weʿezûzô wenipleʾôtāyw ʾăsher ʿāśāh,” we will not conceal it from their sons; telling a later generation the praises of the LORD, His strength, and the wonders He did. Silence would be a kind of hiding. Parents owe children the story of God.",
+     "text": "We will not hide them from their children.",
      "indices": [
       0,
       1,
@@ -109,7 +136,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "We will declare to the next generation the praises of the LORD.",
+     "indices": [
       8,
       9,
       10,
@@ -121,10 +153,20 @@
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "We will declare the LORD's might.",
+     "indices": [
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "We will declare the wonders the LORD has performed.",
+     "indices": [
       23,
       24,
       25,
@@ -144,7 +186,13 @@
    "scripture": "For He established a testimony in Jacob and appointed a law in Israel, which He commanded our fathers to teach to their children, that the coming generation would know them— even children yet to be born— to arise and tell their own children that they should put their confidence in God, not forgetting His works, but keeping His commandments.",
    "lines": [
     {
-     "text": "The psalm says, “For He established a testimony in Jacob and appointed a law in Israel, which He commanded our fathers to teach to their children” — in Hebrew, “wayyāqem ʿēdût beyaʿăqōb wetôrāh śām beyiśrāʾēl ʾăsher tsiwwāh ʾet-ʾăbôtênû lehôdîʿām libnêhem,” He raised up a witness in Jacob and set a law in Israel, which He commanded our fathers to make known to their sons. Teaching children was not a hobby. It was God’s command.",
+     "text": "A testimony is God's witness, His word that tells what is true.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "God established a testimony in Jacob.",
      "indices": [
       0,
       1,
@@ -152,13 +200,23 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "God appointed a law in Israel.",
+     "indices": [
       7,
       8,
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "God commanded our fathers to teach it to their children.",
+     "indices": [
       13,
       14,
       15,
@@ -172,7 +230,7 @@
      ]
     },
     {
-     "text": "The psalm says, “that the coming generation would know them—even children yet to be born—to arise and tell their own children” — in Hebrew, “lemaʿan yēdeʿû dôr ʾaḥărôn bānîm yiwwālēdû yāqumû wîsapperû libnêhem,” so that a later generation would know, sons to be born, who will rise and tell their sons. Count the generations: fathers, children, children not yet born, and their children. The chain must not break.",
+     "text": "Then the coming generation would know them.",
      "indices": [
       23,
       24,
@@ -180,13 +238,23 @@
       26,
       27,
       28,
-      29,
+      29
+     ]
+    },
+    {
+     "text": "Even children yet to be born would know them.",
+     "indices": [
       30,
       31,
       32,
       33,
       34,
-      35,
+      35
+     ]
+    },
+    {
+     "text": "They would arise and tell their own children.",
+     "indices": [
       36,
       37,
       38,
@@ -197,7 +265,7 @@
      ]
     },
     {
-     "text": "The psalm says, “that they should put their confidence in God, not forgetting His works, but keeping His commandments.” — in Hebrew, “weyāśîmû bēʾlōhîm kislām welōʾ yishkeḥû maʿallê-ʾēl ûmitswōtāyw yintsōrû,” and they will set their hope in God, and not forget the deeds of God, and keep His commands. Three aims: trust God, remember what He did, obey what He says. Memory feeds both trust and obedience.",
+     "text": "They should put their confidence in God.",
      "indices": [
       43,
       44,
@@ -206,11 +274,21 @@
       47,
       48,
       49,
-      50,
+      50
+     ]
+    },
+    {
+     "text": "They should not forget God's works.",
+     "indices": [
       51,
       52,
       53,
-      54,
+      54
+     ]
+    },
+    {
+     "text": "They should keep God's commandments.",
+     "indices": [
       55,
       56,
       57,
@@ -226,14 +304,8 @@
    "scripture": "Then they will not be like their fathers, a stubborn and rebellious generation, whose heart was not loyal, whose spirit was not faithful to God.",
    "lines": [
     {
-     "text": "The psalm says, “Then they will not be like their fathers, a stubborn and rebellious generation” — in Hebrew, “welōʾ yihyû kaʾăbôtām dôr sôrēr ûmōreh,” and they will not be like their fathers, a generation stubborn and defiant. The fathers are honored for passing on the story. But their own example is a warning. Children should learn from their parents’ failures as well as their faith.",
+     "text": "Their fathers were a stubborn and rebellious generation.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
       6,
       7,
       8,
@@ -244,13 +316,18 @@
      ]
     },
     {
-     "text": "The psalm says, “whose heart was not loyal, whose spirit was not faithful to God.” — in Hebrew, “dôr lōʾ-hēkîn libbô welōʾ-neʾemnāh ʾet-ʾēl rûḥô,” a generation that did not make its heart firm, and its spirit was not faithful with God. “Kûn” is to set firm. Their hearts were not fixed on God. They went with whatever came.",
+     "text": "Their fathers' heart was not loyal.",
      "indices": [
       13,
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "Their fathers' spirit was not faithful to God.",
+     "indices": [
       18,
       19,
       20,
@@ -258,6 +335,17 @@
       22,
       23,
       24
+     ]
+    },
+    {
+     "text": "Then the children will not be like their fathers.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
      ]
     }
    ]
@@ -269,7 +357,19 @@
    "scripture": "The archers of Ephraim turned back on the day of battle.",
    "lines": [
     {
-     "text": "The psalm says, “The archers of Ephraim turned back on the day of battle.” — in Hebrew, “benê-ʾeprayim nôsheqê rômê-qāshet hāpekû beyôm qerāb,” the sons of Ephraim, armed bowmen, turned back in the day of battle. Ephraim was the strongest northern tribe. They were armed and ready, yet they ran. Readers differ on which battle is meant. The point is clear: weapons are no help to those who have forgotten God.",
+     "text": "Ephraim is a tribe of Israel.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "Archers are soldiers who shoot arrows.",
+     "indices": [
+      1
+     ]
+    },
+    {
+     "text": "The archers of Ephraim turned back on the day of battle.",
      "indices": [
       0,
       1,
@@ -293,14 +393,25 @@
    "scripture": "They failed to keep God’s covenant and refused to live by His law.",
    "lines": [
     {
-     "text": "The psalm says, “They failed to keep God’s covenant and refused to live by His law.” — in Hebrew, “lōʾ shāmerû berît ʾĕlōhîm ûbetôrātô mēʾănû lāleket,” they did not keep the covenant of God, and in His law they refused to walk. “Mēʾēn” is to refuse. It was not that they could not. They would not.",
+     "text": "A covenant is a binding agreement.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "They failed to keep God's covenant.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "They refused to live by God's law.",
+     "indices": [
       6,
       7,
       8,
@@ -319,14 +430,19 @@
    "scripture": "They forgot what He had done, the wonders He had shown them.",
    "lines": [
     {
-     "text": "The psalm says, “They forgot what He had done, the wonders He had shown them.” — in Hebrew, “wayyishkeḥû ʿălîlôtāyw wenipleʾôtāyw ʾăsher herʾām,” and they forgot His deeds and His wonders that He had shown them. Here is the root of the trouble. They forgot. The whole psalm is written so that the children will remember.",
+     "text": "They forgot what God had done.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "They forgot the wonders God had shown them.",
+     "indices": [
       6,
       7,
       8,
@@ -344,7 +460,7 @@
    "scripture": "He worked wonders before their fathers in the land of Egypt, in the region of Zoan.",
    "lines": [
     {
-     "text": "The psalm says, “He worked wonders before their fathers in the land of Egypt, in the region of Zoan.” — in Hebrew, “neged ʾăbôtām ʿāśāh peleʾ beʾerets mitsrayim śedēh-tsōʿan,” in front of their fathers He did a wonder, in the land of Egypt, the field of Zoan. Zoan was a royal city in Egypt. The wonders were done in plain sight, at the center of Pharaoh’s power.",
+     "text": "God worked wonders before their fathers in the land of Egypt.",
      "indices": [
       0,
       1,
@@ -356,7 +472,18 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Zoan is a city in Egypt.",
+     "indices": [
+      15
+     ]
+    },
+    {
+     "text": "God worked wonders in the region of Zoan.",
+     "indices": [
       11,
       12,
       13,
@@ -373,16 +500,26 @@
    "scripture": "He split the sea and brought them through; He set the waters upright like a wall.",
    "lines": [
     {
-     "text": "The psalm says, “He split the sea and brought them through; He set the waters upright like a wall.” — in Hebrew, “bāqaʿ yām wayyaʿăbîrēm wayyatstseb-mayim kemô-nēd,” He split the sea and made them pass through, and He made the waters stand like a heap. “Nēd” is a heap, a mound. Water that always flows stood still for God’s people.",
+     "text": "God split the sea.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "God brought them through the sea.",
+     "indices": [
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "God set the waters upright like a wall.",
+     "indices": [
       8,
       9,
       10,
@@ -402,7 +539,7 @@
    "scripture": "He led them with a cloud by day and with a light of fire all night.",
    "lines": [
     {
-     "text": "The psalm says, “He led them with a cloud by day and with a light of fire all night.” — in Hebrew, “wayyanḥēm beʿānān yômām wekol-hallaylāh beʾôr ʾēsh,” He guided them with a cloud by day, and all the night with the light of fire. Day and night, God showed the way. They never had to guess where He was leading.",
+     "text": "God led them with a cloud by day.",
      "indices": [
       0,
       1,
@@ -411,7 +548,15 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "God led them with a light of fire all night.",
+     "indices": [
+      0,
+      1,
+      2,
       8,
       9,
       10,
@@ -431,7 +576,7 @@
    "scripture": "He split the rocks in the wilderness and gave them drink as abundant as the seas.",
    "lines": [
     {
-     "text": "The psalm says, “He split the rocks in the wilderness and gave them drink as abundant as the seas.” — in Hebrew, “yebaqqaʿ tsurîm bammidbār wayyashq kithōmôt rabbāh,” He split rocks in the desert and gave drink as from the great deep. He split the sea to let them walk (78:13). Now He splits rock to let them drink. Same power, different need.",
+     "text": "God split the rocks in the wilderness, the desert.",
      "indices": [
       0,
       1,
@@ -439,7 +584,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "God gave them drink as abundant as the seas.",
+     "indices": [
       7,
       8,
       9,
@@ -460,14 +610,19 @@
    "scripture": "He brought streams from the stone and made water flow down like rivers.",
    "lines": [
     {
-     "text": "The psalm says, “He brought streams from the stone and made water flow down like rivers.” — in Hebrew, “wayyôtsiʾ nôzelîm missālaʿ wayyôred kannehārôt māyim,” He brought out streams from the cliff and made water run down like rivers. Not a trickle. Rivers. God’s gifts were more than enough.",
+     "text": "God brought streams from the stone.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "God made water flow down like rivers.",
+     "indices": [
       6,
       7,
       8,
@@ -486,7 +641,7 @@
    "scripture": "But they continued to sin against Him, rebelling in the desert against the Most High.",
    "lines": [
     {
-     "text": "The psalm says, “But they continued to sin against Him, rebelling in the desert against the Most High.” — in Hebrew, “wayyôsîpû ʿôd laḥăṭōʾ-lô lamrôt ʿelyôn batstsiyyāh,” and they added still more to sin against Him, to defy the Most High in the dry land. “Yôsîpû,” they added. The more He gave, the more they sinned. In the very desert where He gave them water, they rebelled.",
+     "text": "But they continued to sin against God.",
      "indices": [
       0,
       1,
@@ -494,7 +649,19 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "The Most High is a name for God.",
+     "indices": [
+      13,
+      14
+     ]
+    },
+    {
+     "text": "They rebelled in the desert against the Most High.",
+     "indices": [
       7,
       8,
       9,
@@ -514,7 +681,16 @@
    "scripture": "They willfully tested God by demanding the food they craved.",
    "lines": [
     {
-     "text": "The psalm says, “They willfully tested God by demanding the food they craved.” — in Hebrew, “wayenassû-ʾēl bilbābām lishʾāl-ʾōkel lenapshām,” and they tested God in their heart, asking food for their appetite. “Nāsāh” is to test, to put on trial. Asking God for food is not wrong. Demanding it, to see if He would deliver, was. It put God on trial.",
+     "text": "They craved food; they wanted it badly.",
+     "indices": [
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "They willfully tested God by demanding the food they craved.",
      "indices": [
       0,
       1,
@@ -537,12 +713,17 @@
    "scripture": "They spoke against God, saying, “Can God really prepare a table in the wilderness?",
    "lines": [
     {
-     "text": "The psalm says, “They spoke against God, saying, “Can God really prepare a table in the wilderness?” — in Hebrew, “waydabberû bēʾlōhîm ʾāmerû hăyûkal ʾēl laʿărōk shulḥān bammidbār,” and they spoke against God; they said, Is God able to set a table in the desert? The question sounds innocent. It was doubt dressed as a question. Compare “You prepare a table before me in the presence of my enemies.” (23:5).",
+     "text": "They spoke against God.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "They said, \"Can God really prepare a table in the wilderness?\"",
+     "indices": [
       4,
       5,
       6,
@@ -564,30 +745,51 @@
    "scripture": "When He struck the rock, water gushed out and torrents raged. But can He also give bread or supply His people with meat?”",
    "lines": [
     {
-     "text": "The psalm says, “When He struck the rock, water gushed out and torrents raged.” — in Hebrew, “hēn hikkāh-tsûr wayyāzûbû mayim ûneḥālîm yishṭōpû,” look, He struck the rock, and waters flowed and streams overflowed. They admit the miracle. They saw it themselves.",
+     "text": "God struck the rock.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Water gushed out.",
+     "indices": [
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Torrents are rushing floods of water.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "Torrents raged.",
+     "indices": [
       8,
       9,
       10
      ]
     },
     {
-     "text": "The psalm says, “But can He also give bread or supply His people with meat?”” — in Hebrew, “hăgam-lehem yûkal tēt ʾim-yākîn sheʾēr leʿammô,” can He also give bread, or provide meat for His people? Yesterday’s miracle did not make them trust for today. Each new need, they doubted again. Memory of God’s past help is meant to build trust for the next need.",
+     "text": "They said, \"But can He also give bread?\"",
      "indices": [
       11,
       12,
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "They said, \"Can He supply His people with meat?\"",
+     "indices": [
       17,
       18,
       19,
@@ -606,7 +808,13 @@
    "scripture": "Therefore the LORD heard and was filled with wrath; so a fire was kindled against Jacob, and His anger flared against Israel, because they did not believe God or rely on His salvation.",
    "lines": [
     {
-     "text": "The psalm says, “Therefore the LORD heard and was filled with wrath; so a fire was kindled against Jacob, and His anger flared against Israel” — in Hebrew, “lākēn shāmaʿ yhwh wayyitʿabbār weʾēsh nissheqāh beyaʿăqōb wegam-ʾap ʿālāh beyiśrāʾēl,” therefore the LORD heard and was furious; and fire was lit in Jacob, and anger also rose in Israel. God heard their grumbling. Words spoken against Him are not lost in the air.",
+     "text": "Wrath is God's strong anger against sin.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "So the LORD heard and was filled with wrath.",
      "indices": [
       0,
       1,
@@ -616,14 +824,24 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "A fire was kindled, lit, against Jacob.",
+     "indices": [
       9,
       10,
       11,
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "God's anger flared against Israel.",
+     "indices": [
       16,
       17,
       18,
@@ -633,14 +851,22 @@
      ]
     },
     {
-     "text": "The psalm says, “because they did not believe God or rely on His salvation.” — in Hebrew, “kî lōʾ heʾĕmînû bēʾlōhîm welōʾ bāṭeḥû bîshûʿātô,” because they did not believe in God and did not trust in His saving. Here is the real sin under the grumbling: unbelief. They had seen Him save, and still would not lean on it.",
+     "text": "They did not believe God.",
      "indices": [
       22,
       23,
       24,
       25,
       26,
-      27,
+      27
+     ]
+    },
+    {
+     "text": "They did not rely on God's salvation.",
+     "indices": [
+      23,
+      24,
+      25,
       28,
       29,
       30,
@@ -657,14 +883,19 @@
    "scripture": "Yet He commanded the clouds above and opened the doors of the heavens.",
    "lines": [
     {
-     "text": "The psalm says, “Yet He commanded the clouds above and opened the doors of the heavens.” — in Hebrew, “waytsaw sheḥāqîm mimmāʿal wedaltê shāmayim pātāḥ,” and He commanded the skies above and opened the doors of heaven. “Yet.” They doubted, and still He gave. God’s kindness kept going even in His anger.",
+     "text": "Yet God commanded the clouds above.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "God opened the doors of the heavens.",
+     "indices": [
       6,
       7,
       8,
@@ -683,7 +914,13 @@
    "scripture": "He rained down manna for them to eat; He gave them grain from heaven.",
    "lines": [
     {
-     "text": "The psalm says, “He rained down manna for them to eat; He gave them grain from heaven.” — in Hebrew, “wayyamṭēr ʿălêhem mān leʾĕkōl ûdegan-shāmayim nātan lāmô,” He rained on them manna to eat, and grain of heaven He gave them. They asked if God could give bread. He rained it from the sky, every morning.",
+     "text": "Manna is the bread God sent from heaven in the desert.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "God rained down manna for them to eat.",
      "indices": [
       0,
       1,
@@ -692,7 +929,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "God gave them grain from heaven.",
+     "indices": [
       8,
       9,
       10,
@@ -710,14 +952,19 @@
    "scripture": "Man ate the bread of angels; He sent them food in abundance.",
    "lines": [
     {
-     "text": "The psalm says, “Man ate the bread of angels; He sent them food in abundance.” — in Hebrew, “leḥem ʾabbîrîm ʾākal ʾîsh tsêdāh shālaḥ lāhem lāśōbaʿ,” bread of the mighty ones each man ate; provisions He sent them to the full. “ʾAbbîrîm” are mighty ones; the BSB reads “angels.” Readers differ: it may mean food fit for heaven’s mighty ones. Doubters ate heaven’s bread.",
+     "text": "Man ate the bread of angels.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "God sent them food in abundance, in plenty.",
+     "indices": [
       6,
       7,
       8,
@@ -735,7 +982,7 @@
    "scripture": "He stirred the east wind from the heavens and drove the south wind by His might.",
    "lines": [
     {
-     "text": "The psalm says, “He stirred the east wind from the heavens and drove the south wind by His might.” — in Hebrew, “yassaʿ qādîm bashshāmāyim waynahēg beʿuzzô têmān,” He set the east wind moving in the sky and led the south wind by His strength. They asked if He could give meat. He steered the winds to bring it.",
+     "text": "God stirred the east wind from the heavens.",
      "indices": [
       0,
       1,
@@ -744,7 +991,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "God drove the south wind by His might.",
+     "indices": [
       8,
       9,
       10,
@@ -764,7 +1016,7 @@
    "scripture": "He rained meat on them like dust, and winged birds like the sand of the sea.",
    "lines": [
     {
-     "text": "The psalm says, “He rained meat on them like dust, and winged birds like the sand of the sea.” — in Hebrew, “wayyamṭēr ʿălêhem keʿāpār sheʾēr ûkeḥôl yammîm ʿôp kānāp,” He rained meat on them like dust, and like the sand of the seas, winged birds. Dust and sand: too many to count. God answered their doubt with more than they could eat.",
+     "text": "God rained meat on them like dust.",
      "indices": [
       0,
       1,
@@ -772,7 +1024,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "God rained winged birds like the sand of the sea.",
+     "indices": [
       7,
       8,
       9,
@@ -793,7 +1050,7 @@
    "scripture": "He felled them in the midst of their camp, all around their dwellings.",
    "lines": [
     {
-     "text": "The psalm says, “He felled them in the midst of their camp, all around their dwellings.” — in Hebrew, “wayyappēl beqereb maḥănēhû sābîb lemishkenōtāyw,” He made them fall in the middle of His camp, all around His dwellings. The birds fell right at their tents. They did not have to hunt. God brought dinner to the door.",
+     "text": "God felled, brought down, the birds in the midst of their camp.",
      "indices": [
       0,
       1,
@@ -803,7 +1060,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "The birds fell all around their dwellings.",
+     "indices": [
       9,
       10,
       11,
@@ -819,7 +1081,7 @@
    "scripture": "So they ate and were well filled, for He gave them what they craved.",
    "lines": [
     {
-     "text": "The psalm says, “So they ate and were well filled, for He gave them what they craved.” — in Hebrew, “wayyōʾkelû wayyiśbeʿû meʾōd wetaʾăwātām yābiʾ lāhem,” and they ate and were very full, and their craving He brought to them. “Taʾăwāh” is craving, desire. Getting what we crave is not always a blessing. Sometimes God gives a demand as a warning.",
+     "text": "So they ate and were well filled.",
      "indices": [
       0,
       1,
@@ -827,7 +1089,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "God gave them what they craved.",
+     "indices": [
       7,
       8,
       9,
@@ -847,7 +1114,7 @@
    "scripture": "Yet before they had filled their desire, with the food still in their mouths, God’s anger flared against them, and He put to death their strongest and subdued the young men of Israel.",
    "lines": [
     {
-     "text": "The psalm says, “Yet before they had filled their desire, with the food still in their mouths” — in Hebrew, “lōʾ-zārû mittaʾăwātām ʿôd ʾoklām bepîhem,” they had not turned from their craving; their food was still in their mouth. Even full, they kept craving. Greed is never satisfied by more.",
+     "text": "They had not yet filled their desire.",
      "indices": [
       0,
       1,
@@ -855,7 +1122,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "The food was still in their mouths.",
+     "indices": [
       7,
       8,
       9,
@@ -866,20 +1138,30 @@
      ]
     },
     {
-     "text": "The psalm says, “God’s anger flared against them, and He put to death their strongest and subdued the young men of Israel.” — in Hebrew, “weʾap ʾĕlōhîm ʿālāh bāhem wayyahărōg bemishmannêhem ûbaḥûrê yiśrāʾēl hikrîaʿ,” and the anger of God rose against them, and He killed among their fattest, and the young men of Israel He struck down. Their strength and youth did not save them. Judgment came while the meal was still going.",
+     "text": "Then God's anger flared against them.",
      "indices": [
       14,
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "God put to death their strongest.",
+     "indices": [
       19,
       20,
       21,
       22,
       23,
       24,
-      25,
+      25
+     ]
+    },
+    {
+     "text": "God subdued, brought down, the young men of Israel.",
+     "indices": [
       26,
       27,
       28,
@@ -898,7 +1180,7 @@
    "scripture": "In spite of all this, they kept on sinning; despite His wonderful works, they did not believe.",
    "lines": [
     {
-     "text": "The psalm says, “In spite of all this, they kept on sinning; despite His wonderful works, they did not believe.” — in Hebrew, “bekol-zōʾt ḥāṭeʾû-ʿôd welōʾ-heʾĕmînû beniplʾôtāyw,” in all this they sinned still, and did not believe in His wonders. Gifts did not change them. Judgment did not change them. Wonders alone do not make faith.",
+     "text": "In spite of all this, they kept on sinning.",
      "indices": [
       0,
       1,
@@ -908,7 +1190,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Despite God's wonderful works, they did not believe.",
+     "indices": [
       9,
       10,
       11,
@@ -928,7 +1215,13 @@
    "scripture": "So He ended their days in futility, and their years in sudden terror.",
    "lines": [
     {
-     "text": "The psalm says, “So He ended their days in futility, and their years in sudden terror.” — in Hebrew, “waykal-bahebel yemêhem ûshenôtām babbehālāh,” and He finished their days in a breath, and their years in dismay. “Hebel” is a breath, vapor. A whole generation spent forty years wandering. Their lives came to nothing much, because they would not trust.",
+     "text": "Futility is emptiness, with nothing gained.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "So God ended their days in futility.",
      "indices": [
       0,
       1,
@@ -936,7 +1229,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "God ended their years in sudden terror.",
+     "indices": [
       7,
       8,
       9,
@@ -954,7 +1252,7 @@
    "scripture": "When He slew them, they would seek Him; they repented and searched for God.",
    "lines": [
     {
-     "text": "The psalm says, “When He slew them, they would seek Him; they repented and searched for God.” — in Hebrew, “ʾim-hărāgām ûderāshûhû weshābû weshiḥărû-ʾēl,” when He killed them, then they sought Him, and turned, and looked early for God. “Shiḥēr” is to seek early, eagerly. When death came close, they suddenly became eager. The next verses show how deep it went.",
+     "text": "When God slew them, they would seek Him.",
      "indices": [
       0,
       1,
@@ -963,7 +1261,18 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "To repent is to turn away from sin.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "They repented and searched for God.",
+     "indices": [
       8,
       9,
       10,
@@ -981,7 +1290,7 @@
    "scripture": "And they remembered that God was their Rock, that God Most High was their Redeemer.",
    "lines": [
     {
-     "text": "The psalm says, “And they remembered that God was their Rock, that God Most High was their Redeemer.” — in Hebrew, “wayyizkerû kî-ʾĕlōhîm tsûrām weʾēl ʿelyôn gōʾălām,” and they remembered that God was their rock and God Most High their redeemer. They did remember. They said the right words: Rock, Redeemer. Right words are a start, not the whole.",
+     "text": "They remembered that God was their Rock.",
      "indices": [
       0,
       1,
@@ -990,7 +1299,18 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "A Redeemer is one who buys back and sets free.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "They remembered that God Most High was their Redeemer.",
+     "indices": [
       8,
       9,
       10,
@@ -1009,7 +1329,7 @@
    "scripture": "But they deceived Him with their mouths, and lied to Him with their tongues.",
    "lines": [
     {
-     "text": "The psalm says, “But they deceived Him with their mouths, and lied to Him with their tongues.” — in Hebrew, “wayepattûhû bepîhem ûbilshônām yekazzebû-lô,” and they flattered Him with their mouth, and with their tongue they lied to Him. “Pātāh” is to coax, to flatter. They tried to sweet-talk God. Their prayers were real words with no heart behind them.",
+     "text": "But they deceived God with their mouths.",
      "indices": [
       0,
       1,
@@ -1017,7 +1337,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "They lied to God with their tongues.",
+     "indices": [
       7,
       8,
       9,
@@ -1036,14 +1361,19 @@
    "scripture": "Their hearts were disloyal to Him, and they were unfaithful to His covenant.",
    "lines": [
     {
-     "text": "The psalm says, “Their hearts were disloyal to Him, and they were unfaithful to His covenant.” — in Hebrew, “welibbām lōʾ-nākôn ʿimmô welōʾ neʾemnû bibrîtô,” and their heart was not firm with Him, and they were not faithful in His covenant. The same words as 78:8: a heart not firm, not faithful. Repentance in danger that fades when danger passes was never repentance of the heart.",
+     "text": "Their hearts were disloyal to God.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "They were unfaithful to God's covenant.",
+     "indices": [
       6,
       7,
       8,
@@ -1062,17 +1392,33 @@
    "scripture": "And yet He was compassionate; He forgave their iniquity and did not destroy them. He often restrained His anger and did not unleash His full wrath.",
    "lines": [
     {
-     "text": "The psalm says, “And yet He was compassionate; He forgave their iniquity and did not destroy them.” — in Hebrew, “wehûʾ raḥûm yekappēr ʿāwōn welōʾ-yashḥît,” but He, merciful, covers guilt and does not destroy. “Kippēr” is to cover, to atone. “But He.” After all their lying, the psalm turns to God’s mercy. Their unfaithfulness did not undo His.",
+     "text": "And yet God was compassionate, full of kind care.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Iniquity means sin.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "God forgave their iniquity.",
+     "indices": [
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "God did not destroy them.",
+     "indices": [
       9,
       10,
       11,
@@ -1081,13 +1427,18 @@
      ]
     },
     {
-     "text": "The psalm says, “He often restrained His anger and did not unleash His full wrath.” — in Hebrew, “wehirbāh lehāshîb ʾappô welōʾ-yāʿîr kol-ḥămātô,” and many times He turned back His anger and did not stir up all His fury. God held back again and again. What they deserved, they did not receive in full.",
+     "text": "God often restrained, held back, His anger.",
      "indices": [
       14,
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "God did not unleash His full wrath.",
+     "indices": [
       19,
       20,
       21,
@@ -1106,7 +1457,7 @@
    "scripture": "He remembered that they were but flesh, a passing breeze that does not return.",
    "lines": [
     {
-     "text": "The psalm says, “He remembered that they were but flesh, a passing breeze that does not return.” — in Hebrew, “wayyizkōr kî-bāśār hēmmāh rûaḥ hôlēk welōʾ yāshûb,” and He remembered that they were flesh, a wind that goes and does not come back. They forgot God. God did not forget them. He remembered how weak and short their lives were, and was gentle.",
+     "text": "God remembered that they were but flesh.",
      "indices": [
       0,
       1,
@@ -1114,7 +1465,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "They were a passing breeze that does not return.",
+     "indices": [
       7,
       8,
       9,
@@ -1133,7 +1489,7 @@
    "scripture": "How often they disobeyed Him in the wilderness and grieved Him in the desert!",
    "lines": [
     {
-     "text": "The psalm says, “How often they disobeyed Him in the wilderness and grieved Him in the desert!” — in Hebrew, “kammāh yamrûhû bammidbār yaʿătsîbûhû bîshîmôn,” how many times they defied Him in the wilderness, they pained Him in the wasteland! “ʿĀtsab” is to hurt, to grieve. Sin does not only break rules. It hurts God, who loves.",
+     "text": "How often they disobeyed God in the wilderness!",
      "indices": [
       0,
       1,
@@ -1142,7 +1498,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "How often they grieved God in the desert!",
+     "indices": [
       8,
       9,
       10,
@@ -1160,14 +1521,25 @@
    "scripture": "Again and again they tested God and provoked the Holy One of Israel.",
    "lines": [
     {
-     "text": "The psalm says, “Again and again they tested God and provoked the Holy One of Israel.” — in Hebrew, “wayyāshûbû waynassû ʾēl ûqedôsh yiśrāʾēl hitwû,” and they turned back and tested God, and the Holy One of Israel they pained. Readers differ on “hitwû”: it may mean “provoked” or “limited,” as if they set limits on what God could do. Doubting God shrinks Him in our minds.",
+     "text": "Again and again they tested God.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "To provoke is to stir someone to anger.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "They provoked the Holy One of Israel.",
+     "indices": [
       6,
       7,
       8,
@@ -1187,16 +1559,14 @@
    "scripture": "They did not remember His power — the day He redeemed them from the adversary, when He performed His signs in Egypt and His wonders in the fields of Zoan.",
    "lines": [
     {
-     "text": "The psalm says, “They did not remember His power—the day He redeemed them from the adversary” — in Hebrew, “lōʾ-zākerû ʾet-yādô yôm ʾăsher-pādām minnî-tsār,” they did not remember His hand, the day He ransomed them from the foe. “Yād,” His hand. “Pādāh” is to ransom, to buy free. Forgetting the day of rescue was the root of all the rest.",
+     "text": "An adversary is an enemy.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
+      13
+     ]
+    },
+    {
+     "text": "God redeemed them from the adversary.",
+     "indices": [
       8,
       9,
       10,
@@ -1206,7 +1576,20 @@
      ]
     },
     {
-     "text": "The psalm says, “when He performed His signs in Egypt and His wonders in the fields of Zoan.” — in Hebrew, “ʾăsher-śām bemitsrayim ʾōtôtāyw ûmôpetāyw bisdēh-tsōʿan,” when He set His signs in Egypt and His wonders in the field of Zoan. The psalm now goes back to Egypt to tell what they forgot, one plague at a time.",
+     "text": "They did not remember God's power that day.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "God performed His signs in Egypt.",
      "indices": [
       14,
       15,
@@ -1214,7 +1597,12 @@
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "God performed His wonders in the fields of Zoan.",
+     "indices": [
       21,
       22,
       23,
@@ -1234,14 +1622,19 @@
    "scripture": "He turned their rivers to blood, and from their streams they could not drink.",
    "lines": [
     {
-     "text": "The psalm says, “He turned their rivers to blood, and from their streams they could not drink.” — in Hebrew, “wayyahăpōk ledām yeʾōrêhem wenōzelêhem bal-yishtāyûn,” He turned their Niles to blood, and their streams they could not drink. “Yeʾōr” is the Nile. Egypt’s river was its life. God gave Israel water from a rock (78:16), and took water from Egypt.",
+     "text": "God turned their rivers to blood.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "They could not drink from their streams.",
+     "indices": [
       6,
       7,
       8,
@@ -1261,7 +1654,7 @@
    "scripture": "He sent swarms of flies that devoured them, and frogs that devastated them.",
    "lines": [
     {
-     "text": "The psalm says, “He sent swarms of flies that devoured them, and frogs that devastated them.” — in Hebrew, “yeshallaḥ bāhem ʿārōb wayyōʾkelēm ûtsepardēaʿ wattashḥîtēm,” He sent swarms among them that ate them, and frogs that ruined them. Small creatures, sent by God, brought a great empire low.",
+     "text": "God sent swarms of flies that devoured them.",
      "indices": [
       0,
       1,
@@ -1270,7 +1663,14 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "God sent frogs that devastated them.",
+     "indices": [
+      0,
+      1,
       8,
       9,
       10,
@@ -1287,7 +1687,7 @@
    "scripture": "He gave their crops to the grasshopper, the fruit of their labor to the locust.",
    "lines": [
     {
-     "text": "The psalm says, “He gave their crops to the grasshopper, the fruit of their labor to the locust.” — in Hebrew, “wayyittēn leḥāsîl yebûlām wîgîʿām lāʾarbeh,” He gave their produce to the caterpillar, and their toil to the locust. “Yegîaʿ” is hard work. A year of labor, eaten in a day. Without God, our work can vanish.",
+     "text": "God gave their crops to the grasshopper.",
      "indices": [
       0,
       1,
@@ -1295,7 +1695,18 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "A locust is an insect that eats crops.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "God gave the fruit of their labor to the locust.",
+     "indices": [
       7,
       8,
       9,
@@ -1315,14 +1726,31 @@
    "scripture": "He killed their vines with hailstones and their sycamore-figs with sleet.",
    "lines": [
     {
-     "text": "The psalm says, “He killed their vines with hailstones and their sycamore figs with sleet.” — in Hebrew, “yahărōg babbārād gapnām weshiqmôtām baḥănāmal,” He killed their vines with hail and their sycamores with frost. Readers differ on “ḥănāmal”: frost, sleet, or a flood. God rules the weather that Egypt trusted.",
+     "text": "Hailstones are balls of ice falling from the sky.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "God killed their vines with hailstones.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Sleet is icy rain.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "God killed their sycamore figs with sleet.",
+     "indices": [
       6,
       7,
       8,
@@ -1340,7 +1768,7 @@
    "scripture": "He abandoned their cattle to the hail and their livestock to bolts of lightning.",
    "lines": [
     {
-     "text": "The psalm says, “He abandoned their cattle to the hail and their livestock to bolts of lightning.” — in Hebrew, “wayyasgēr labbārād beʿîrām ûmiqnêhem lāreshāpîm,” He handed over their beasts to the hail and their flocks to the flames. “Reshep” is flame, the same word as the flaming arrows God broke in Psalm 76. Egypt’s wealth was in cattle. That was struck too.",
+     "text": "God abandoned their cattle to the hail.",
      "indices": [
       0,
       1,
@@ -1348,7 +1776,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "God abandoned their livestock to bolts of lightning.",
+     "indices": [
       7,
       8,
       9,
@@ -1367,18 +1800,40 @@
    "scripture": "He unleashed His fury against them, wrath, indignation, and calamity— a band of destroying angels.",
    "lines": [
     {
-     "text": "The psalm says, “He unleashed His fury against them, wrath, indignation, and calamity—a band of destroying angels.” — in Hebrew, “yeshallaḥ-bām ḥărôn ʾappô ʿebrāh wāzaʿam wetsārāh mishlaḥat malʾăkê rāʿîm,” He sent on them the heat of His anger, fury and rage and distress, a sending of messengers of harm. Four words for anger, then messengers sent to carry it out. Egypt’s judgment was God’s, not chance.",
+     "text": "God unleashed His fury against them.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Indignation is anger at what is wrong.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "Calamity is great disaster.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "God unleashed wrath, indignation, and calamity.",
+     "indices": [
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "It was a band of destroying angels.",
+     "indices": [
       10,
       11,
       12,
@@ -1395,7 +1850,7 @@
    "scripture": "He cleared a path for His anger; He did not spare them from death but delivered their lives to the plague.",
    "lines": [
     {
-     "text": "The psalm says, “He cleared a path for His anger; He did not spare them from death but delivered their lives to the plague.” — in Hebrew, “yepallēs nātîb leʾappô lōʾ-ḥāśak mimmāwet napshām weḥayyātām laddeber hisgîr,” He leveled a path for His anger; He did not hold back their soul from death, and their life He gave over to the plague. Egypt had long refused to let God’s people go. At last God let His judgment run its course.",
+     "text": "God cleared a path for His anger.",
      "indices": [
       0,
       1,
@@ -1403,14 +1858,30 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "God did not spare them from death.",
+     "indices": [
       7,
       8,
       9,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "A plague is a deadly sickness.",
+     "indices": [
+      20
+     ]
+    },
+    {
+     "text": "God delivered their lives to the plague.",
+     "indices": [
       14,
       15,
       16,
@@ -1429,7 +1900,13 @@
    "scripture": "He struck all the firstborn of Egypt, the virility in the tents of Ham.",
    "lines": [
     {
-     "text": "The psalm says, “He struck all the firstborn of Egypt, the virility in the tents of Ham.” — in Hebrew, “wayyak kol-bekôr bemitsrayim rēʾshît ʾônîm beʾohŏlê-ḥām,” He struck every firstborn in Egypt, the first of their strength in the tents of Ham. Ham is the father of Egypt in the old family lists. This was the last plague, the one that finally set Israel free.",
+     "text": "The firstborn is the first child born in a family.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "God struck all the firstborn of Egypt.",
      "indices": [
       0,
       1,
@@ -1437,7 +1914,24 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Ham is a name for Egypt here.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "Virility is the strength of young men.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "God struck the virility in the tents of Ham.",
+     "indices": [
       7,
       8,
       9,
@@ -1456,7 +1950,7 @@
    "scripture": "He led out His people like sheep and guided them like a flock in the wilderness.",
    "lines": [
     {
-     "text": "The psalm says, “He led out His people like sheep and guided them like a flock in the wilderness.” — in Hebrew, “wayyassaʿ katstsōʾn ʿammô waynahăgēm kaʿēder bammidbār,” He set out His people like sheep and drove them like a flock in the desert. After the storm of judgment, the gentle picture of a shepherd. Compare “You led Your people like a flock by the hand of Moses and Aaron.” (77:20).",
+     "text": "God led out His people like sheep.",
      "indices": [
       0,
       1,
@@ -1464,7 +1958,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "God guided them like a flock in the wilderness.",
+     "indices": [
       7,
       8,
       9,
@@ -1485,7 +1984,7 @@
    "scripture": "He led them safely, so they did not fear, but the sea engulfed their enemies.",
    "lines": [
     {
-     "text": "The psalm says, “He led them safely, so they did not fear, but the sea engulfed their enemies.” — in Hebrew, “wayyanḥēm lābeṭaḥ welōʾ pāḥādû weʾet-ʾôyebêhem kissāh hayyām,” He guided them in safety and they did not fear, and their enemies the sea covered. The same sea that opened for Israel closed over Pharaoh’s army. One sea, two endings.",
+     "text": "God led them safely, so they did not fear.",
      "indices": [
       0,
       1,
@@ -1495,7 +1994,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "But the sea engulfed, covered over, their enemies.",
+     "indices": [
       9,
       10,
       11,
@@ -1513,7 +2017,7 @@
    "scripture": "He brought them to His holy land, to the mountain His right hand had acquired.",
    "lines": [
     {
-     "text": "The psalm says, “He brought them to His holy land, to the mountain His right hand had acquired.” — in Hebrew, “waybîʾēm ʾel-gebûl qodshô har-zeh qānetāh yemînô,” He brought them to the border of His holy place, this mountain His right hand had gained. “Gebûl” is a border, a territory. The land and the mountain were His. He won them and gave them to His people.",
+     "text": "God brought them to His holy land.",
      "indices": [
       0,
       1,
@@ -1521,15 +2025,25 @@
       3,
       4,
       5,
-      6,
-      7,
-      8,
+      6
+     ]
+    },
+    {
+     "text": "God's right hand had acquired, gained, a mountain.",
+     "indices": [
       9,
       10,
       11,
       12,
       13,
       14
+     ]
+    },
+    {
+     "text": "God brought them to that mountain.",
+     "indices": [
+      7,
+      8
      ]
     }
    ]
@@ -1541,18 +2055,34 @@
    "scripture": "He drove out nations before them and apportioned their inheritance; He settled the tribes of Israel in their tents.",
    "lines": [
     {
-     "text": "The psalm says, “He drove out nations before them and apportioned their inheritance; He settled the tribes of Israel in their tents.” — in Hebrew, “waygāresh mippenêhem gôyim wayyappîlēm beḥebel naḥălāh wayyashkēn beʾohŏlêhem shibṭê yiśrāʾēl,” He drove out nations before them and allotted them an inheritance by measuring line, and made the tribes of Israel dwell in their tents. “Ḥebel” is a measuring cord. Every tribe got its share. God kept every promise.",
+     "text": "God drove out nations before them.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "To apportion is to divide and give out shares.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "God apportioned their inheritance.",
+     "indices": [
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "God settled the tribes of Israel in their tents.",
+     "indices": [
       10,
       11,
       12,
@@ -1573,7 +2103,7 @@
    "scripture": "But they tested and disobeyed God Most High, for they did not keep His decrees.",
    "lines": [
     {
-     "text": "The psalm says, “But they tested and disobeyed God Most High, for they did not keep His decrees.” — in Hebrew, “waynassû wayyamrû ʾet-ʾĕlōhîm ʿelyôn weʿēdôtāyw lōʾ shāmārû,” and they tested and defied God Most High, and His testimonies they did not keep. Now the story starts over in the land. New place, same heart. A change of address did not change them.",
+     "text": "But they tested and disobeyed God Most High.",
      "indices": [
       0,
       1,
@@ -1582,7 +2112,18 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Decrees are official commands.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "They did not keep God's decrees.",
+     "indices": [
       8,
       9,
       10,
@@ -1601,17 +2142,27 @@
    "scripture": "They turned back and were faithless like their fathers, twisted like a faulty bow.",
    "lines": [
     {
-     "text": "The psalm says, “They turned back and were faithless like their fathers, twisted like a faulty bow.” — in Hebrew, “wayyissōgû wayyibgedû kaʾăbôtām nehpekû keqeshet remiyyāh,” they turned away and betrayed like their fathers; they turned like a deceitful bow. A bad bow looks fine but sends the arrow wide. The children repeated the very thing 78:8 warned against.",
+     "text": "They turned back.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "They were faithless like their fathers.",
+     "indices": [
       3,
       4,
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "They were twisted like a faulty bow.",
+     "indices": [
       9,
       10,
       11,
@@ -1628,7 +2179,14 @@
    "scripture": "They enraged Him with their high places and provoked His jealousy with their idols.",
    "lines": [
     {
-     "text": "The psalm says, “They enraged Him with their high places and provoked His jealousy with their idols.” — in Hebrew, “wayyakʿîsûhû bebāmôtām ûbipsîlêhem yaqnîʾûhû,” they angered Him with their high places, and with their carved images they made Him jealous. “Bāmāh” is a hilltop shrine. God’s jealousy is not petty. It is the love of a husband betrayed.",
+     "text": "High places were hilltop places where people worshiped idols.",
+     "indices": [
+      5,
+      6
+     ]
+    },
+    {
+     "text": "They enraged God with their high places.",
      "indices": [
       0,
       1,
@@ -1636,7 +2194,18 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Idols are false gods people make.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "They provoked God's jealousy with their idols.",
+     "indices": [
       7,
       8,
       9,
@@ -1655,14 +2224,19 @@
    "scripture": "On hearing it, God was furious and rejected Israel completely.",
    "lines": [
     {
-     "text": "The psalm says, “On hearing it, God was furious and rejected Israel completely.” — in Hebrew, “shāmaʿ ʾĕlōhîm wayyitʿabbār wayyimʾas meʾōd beyiśrāʾēl,” God heard and was furious, and greatly rejected Israel. “Meʾōd” is very, greatly. “Israel” here likely means the northern tribes, as 78:67 will show. God hears more than words. He heard their worship of idols.",
+     "text": "On hearing it, God was furious.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "God rejected Israel completely.",
+     "indices": [
       6,
       7,
       8,
@@ -1678,14 +2252,25 @@
    "scripture": "He abandoned the tabernacle of Shiloh, the tent He had pitched among men.",
    "lines": [
     {
-     "text": "The psalm says, “He abandoned the tabernacle of Shiloh, the tent He had pitched among men.” — in Hebrew, “wayyiṭṭōsh mishkan shilô ʾōhel shikkēn bāʾādām,” He forsook the dwelling of Shiloh, the tent where He dwelt among men. Shiloh was where God’s tent first stood in the land. Even a holy place could be left. God’s presence is not tied to a building.",
+     "text": "A tabernacle is a holy tent where God was worshiped.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "God abandoned the tabernacle of Shiloh.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "It was the tent God had pitched among men.",
+     "indices": [
       6,
       7,
       8,
@@ -1704,14 +2289,25 @@
    "scripture": "He delivered His strength to captivity, and His splendor to the hand of the adversary.",
    "lines": [
     {
-     "text": "The psalm says, “He delivered His strength to captivity, and His splendor to the hand of the adversary.” — in Hebrew, “wayyittēn lashshebî ʿuzzô wetipʾartô beyad-tsār,” He gave His strength into captivity and His glory into the foe’s hand. “His strength” and “His splendor” most likely mean the ark of the covenant, taken by enemies in those days. God let the sign of His presence be captured, to show He would not be used as a charm.",
+     "text": "Captivity is being held as a prisoner.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "God delivered His strength to captivity.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "God delivered His splendor to the hand of the adversary.",
+     "indices": [
       6,
       7,
       8,
@@ -1732,7 +2328,7 @@
    "scripture": "He surrendered His people to the sword because He was enraged by His heritage.",
    "lines": [
     {
-     "text": "The psalm says, “He surrendered His people to the sword because He was enraged by His heritage.” — in Hebrew, “wayyasgēr laḥereb ʿammô ûbenaḥălātô hitʿabbār,” He handed His people over to the sword, and with His inheritance He was furious. They were still “His people,” still “His heritage.” He was angry with His own, the way a father is. That makes the loss sadder, not lighter.",
+     "text": "God surrendered His people to the sword.",
      "indices": [
       0,
       1,
@@ -1740,7 +2336,19 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "God's heritage is His own people.",
+     "indices": [
+      12,
+      13
+     ]
+    },
+    {
+     "text": "God was enraged by His heritage.",
+     "indices": [
       7,
       8,
       9,
@@ -1759,13 +2367,24 @@
    "scripture": "Fire consumed His young men, and their maidens were left without wedding songs.",
    "lines": [
     {
-     "text": "The psalm says, “Fire consumed His young men, and their maidens were left without wedding songs.” — in Hebrew, “baḥûrāyw ʾākelāh-ʾēsh ûbetûlōtāyw lōʾ hûllālû,” fire ate His young men, and His young women were not praised in song. With the young men dead, there were no weddings. Sin cost the next generation its joy.",
+     "text": "Fire consumed God's young men.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Maidens are young women.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "Their maidens were left without wedding songs.",
+     "indices": [
       5,
       6,
       7,
@@ -1785,14 +2404,25 @@
    "scripture": "His priests fell by the sword, but their widows could not lament.",
    "lines": [
     {
-     "text": "The psalm says, “His priests fell by the sword, but their widows could not lament.” — in Hebrew, “kōhănāyw baḥereb nāpālû weʾalmenōtāyw lōʾ tibkênāh,” His priests fell by the sword, and His widows did not weep. Loss came so fast and so wide there was no time even to mourn. Even the priests were not spared when the people turned from God.",
+     "text": "God's priests fell by the sword.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "To lament is to cry out in sorrow.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "But their widows could not lament.",
+     "indices": [
       6,
       7,
       8,
@@ -1810,7 +2440,7 @@
    "scripture": "Then the Lord awoke as from sleep, like a mighty warrior overcome by wine.",
    "lines": [
     {
-     "text": "The psalm says, “Then the Lord awoke as from sleep, like a mighty warrior overcome by wine.” — in Hebrew, “wayyiqats keyāshēn ʾădōnāy kegibbôr mitrônēn miyyāyin,” and the Lord awoke like one sleeping, like a warrior shouting from wine. “Mitrônēn” is to shout, to cry out; the BSB reads “overcome.” This is a picture, not a claim that God sleeps or drinks. To the people it felt as if God were asleep. Then He rose with a roar.",
+     "text": "Then the Lord awoke as from sleep.",
      "indices": [
       0,
       1,
@@ -1818,7 +2448,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "The Lord was like a mighty warrior overcome by wine.",
+     "indices": [
       7,
       8,
       9,
@@ -1837,13 +2472,18 @@
    "scripture": "He beat back His foes; He put them to everlasting shame.",
    "lines": [
     {
-     "text": "The psalm says, “He beat back His foes; He put them to everlasting shame.” — in Hebrew, “wayyak-tsārāyw ʾāḥôr ḥerpat ʿôlām nātan lāmô,” He struck His enemies backward; a lasting disgrace He gave them. Judgment on Israel was not the end. God turned again and defended His people. Discipline is not abandonment.",
+     "text": "God beat back His foes.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "God put them to everlasting shame.",
+     "indices": [
       5,
       6,
       7,
@@ -1861,14 +2501,19 @@
    "scripture": "He rejected the tent of Joseph and refused the tribe of Ephraim.",
    "lines": [
     {
-     "text": "The psalm says, “He rejected the tent of Joseph and refused the tribe of Ephraim.” — in Hebrew, “wayyimʾas beʾōhel yôsēp ûbeshēbeṭ ʾeprayim lōʾ bāḥār,” He rejected the tent of Joseph, and the tribe of Ephraim He did not choose. Shiloh was in Ephraim’s land. The psalm comes back to Ephraim, who turned back in battle (78:9). God moved the center of worship elsewhere.",
+     "text": "God rejected the tent of Joseph.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "God refused the tribe of Ephraim.",
+     "indices": [
       6,
       7,
       8,
@@ -1886,7 +2531,7 @@
    "scripture": "But He chose the tribe of Judah, Mount Zion, which He loved.",
    "lines": [
     {
-     "text": "The psalm says, “But He chose the tribe of Judah, Mount Zion, which He loved.” — in Hebrew, “wayyibḥar ʾet-shēbeṭ yehûdāh ʾet-har tsiyyôn ʾăsher ʾāhēb,” and He chose the tribe of Judah, Mount Zion which He loved. Choosing is God’s free love. Judah did not earn it. “Which He loved” is the only reason given.",
+     "text": "But God chose the tribe of Judah.",
      "indices": [
       0,
       1,
@@ -1894,7 +2539,14 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "God chose Mount Zion, which He loved.",
+     "indices": [
+      1,
+      2,
       7,
       8,
       9,
@@ -1911,7 +2563,13 @@
    "scripture": "He built His sanctuary like the heights, like the earth He has established forever.",
    "lines": [
     {
-     "text": "The psalm says, “He built His sanctuary like the heights, like the earth He has established forever.” — in Hebrew, “wayyiben kemô-rāmîm miqdāshô keʾerets yesādāh leʿôlām,” He built His holy place like the high places, like the earth He founded forever. Shiloh’s tent was left. Zion’s sanctuary was built firm like the mountains and the earth itself.",
+     "text": "A sanctuary is a holy place where God is worshiped.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "God built His sanctuary like the heights.",
      "indices": [
       0,
       1,
@@ -1919,7 +2577,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "God built it like the earth He has established forever.",
+     "indices": [
       7,
       8,
       9,
@@ -1939,13 +2602,29 @@
    "scripture": "He chose David His servant and took him from the sheepfolds; from tending the ewes He brought him to be shepherd of His people Jacob, of Israel His inheritance.",
    "lines": [
     {
-     "text": "The psalm says, “He chose David His servant and took him from the sheepfolds” — in Hebrew, “wayyibḥar bedāwid ʿabdô wayyiqqāḥēhû mimmiklʾōt tsōʾn,” He chose David His servant and took him from the pens of the flock. God chose a tribe, then a mountain, then a man. And He found that man among the sheep, not in a palace.",
+     "text": "David was God's servant.",
+     "indices": [
+      3,
+      4
+     ]
+    },
+    {
+     "text": "God chose David.",
      "indices": [
       0,
       1,
-      2,
-      3,
-      4,
+      2
+     ]
+    },
+    {
+     "text": "A sheepfold is a pen for sheep.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "God took David from the sheepfolds.",
+     "indices": [
       5,
       6,
       7,
@@ -1955,12 +2634,23 @@
      ]
     },
     {
-     "text": "The psalm says, “from tending the ewes He brought him to be shepherd of His people Jacob, of Israel His inheritance.” — in Hebrew, “mēʾaḥar ʿālôt hēbîʾô lirʿôt beyaʿăqōb ʿammô ûbeyiśrāʾēl naḥălātô,” from following the nursing ewes He brought him to shepherd Jacob His people and Israel His inheritance. Same job, bigger flock. Caring for lambs trained him to care for a nation.",
+     "text": "Ewes are female sheep.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "David was tending the ewes.",
      "indices": [
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "God brought David to be shepherd of His people Jacob.",
+     "indices": [
       15,
       16,
       17,
@@ -1970,7 +2660,12 @@
       21,
       22,
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "God brought David to be shepherd of Israel, His inheritance.",
+     "indices": [
       25,
       26,
       27,
@@ -1986,7 +2681,13 @@
    "scripture": "So David shepherded them with integrity of heart and guided them with skillful hands.",
    "lines": [
     {
-     "text": "The psalm says, “So David shepherded them with integrity of heart and guided them with skillful hands.” — in Hebrew, “wayyirʿēm ketōm lebābô ûbitbûnôt kappāyw yanḥēm,” and he shepherded them by the wholeness of his heart, and by the skill of his hands he led them. Heart and hands: a whole heart and real skill. The people had hearts that were not firm (78:8). God gave them a shepherd whose heart was whole.",
+     "text": "Integrity is being honest and whole.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "So David shepherded them with integrity of heart.",
      "indices": [
       0,
       1,
@@ -1995,7 +2696,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "David guided them with skillful hands.",
+     "indices": [
       8,
       9,
       10,

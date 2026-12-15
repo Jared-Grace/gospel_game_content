@@ -8,7 +8,7 @@
    "scripture": "Fourteen years later I went up again to Jerusalem, accompanied by Barnabas. I took Titus along also.",
    "lines": [
     {
-     "text": "After fourteen years Paul went up again to Jerusalem with Barnabas.",
+     "text": "Fourteen years later Paul went up to Jerusalem again.",
      "indices": [
       0,
       1,
@@ -18,7 +18,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Barnabas went with Paul.",
+     "indices": [
       9,
       10,
       11
@@ -33,19 +38,6 @@
       15,
       16
      ]
-    },
-    {
-     "text": "Readers differ on whether this visit is the famine visit of Acts 11:30 or the council of Acts 15.",
-     "indices": [
-      4,
-      8
-     ]
-    },
-    {
-     "text": "Titus was a Gentile believer (2:3), so his presence put the question in front of everyone.",
-     "indices": [
-      14
-     ]
     }
    ]
   },
@@ -56,11 +48,8 @@
    "scripture": "I went in response to a revelation and set before them the gospel that I preach among the Gentiles. But I spoke privately to those recognized as leaders, for fear that I was running or had already run in vain.",
    "lines": [
     {
-     "text": "Paul went up because of a revelation.",
+     "text": "God gave Paul a revelation, something God showed him.",
      "indices": [
-      0,
-      1,
-      2,
       3,
       4,
       5,
@@ -68,13 +57,16 @@
      ]
     },
     {
-     "text": "Paul laid before them the gospel he preaches among the Gentiles.",
+     "text": "Paul went because of the revelation.",
      "indices": [
-      7,
-      8,
-      9,
-      10,
-      11,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Paul preaches the gospel among the Gentiles.",
+     "indices": [
       12,
       13,
       14,
@@ -85,13 +77,18 @@
      ]
     },
     {
-     "text": "Paul did this in private with those who seemed to be leaders.",
+     "text": "Paul set that gospel before them.",
      "indices": [
-      19,
-      20,
-      21,
-      22,
-      23,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Some men were known as leaders.",
+     "indices": [
       24,
       25,
       26,
@@ -99,7 +96,17 @@
      ]
     },
     {
-     "text": "Paul did not want to be running, or to have run, in vain.",
+     "text": "Paul spoke to those leaders in private.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "Paul feared he might be running in vain, for nothing.",
      "indices": [
       28,
       29,
@@ -107,20 +114,17 @@
       31,
       32,
       33,
-      34,
-      35,
-      36,
-      37,
       38,
       39
      ]
     },
     {
-     "text": "Paul did not doubt his gospel (1:11–12); many read his fear as the danger of a split that would undo his work among the Gentiles.",
+     "text": "Paul feared he had already run in vain.",
      "indices": [
-      29,
-      38,
-      39
+      34,
+      35,
+      36,
+      37
      ]
     }
    ]
@@ -132,13 +136,17 @@
    "scripture": "Yet not even Titus, who was with me, was compelled to be circumcised, even though he was a Greek.",
    "lines": [
     {
-     "text": "Titus was with Paul, and Titus was a Greek.",
+     "text": "Titus was with Paul.",
      "indices": [
-      3,
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Titus was a Greek.",
+     "indices": [
       13,
       14,
       15,
@@ -148,30 +156,22 @@
      ]
     },
     {
-     "text": "Yet not even Titus was forced to be circumcised.",
+     "text": "Circumcision is cutting off a boy's foreskin, a sign God gave to Abraham's family.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "No one forced Titus to be circumcised.",
      "indices": [
       0,
       1,
       2,
+      3,
       8,
       9,
       10,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "Circumcision = peritomē — the cutting of the foreskin, the sign of God's covenant with Abraham (Genesis 17:10–11).",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "So the Jerusalem leaders did not require a Gentile believer to become a Jew first.",
-     "indices": [
-      3,
-      9,
-      18
+      11
      ]
     }
    ]
@@ -183,36 +183,8 @@
    "scripture": "This issue arose because some false brothers had come in under false pretenses to spy on our freedom in Christ Jesus, in order to enslave us.",
    "lines": [
     {
-     "text": "The question came up because of false brothers secretly brought in.",
+     "text": "We have freedom in Christ Jesus.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6
-     ]
-    },
-    {
-     "text": "False brothers = pseudadelphoi — people who claimed to be family in Christ but were not.",
-     "indices": [
-      5,
-      6
-     ]
-    },
-    {
-     "text": "The false brothers slipped in to spy on the freedom believers have in Christ Jesus.",
-     "indices": [
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
       16,
       17,
       18,
@@ -221,13 +193,35 @@
      ]
     },
     {
-     "text": "Freedom = eleutheria — the freedom of a free person, no longer a slave.",
+     "text": "Some false brothers came in.",
      "indices": [
-      17
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
      ]
     },
     {
-     "text": "The false brothers aimed to bring believers into slavery.",
+     "text": "They came in under false pretenses, by pretending.",
+     "indices": [
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "They came to spy on our freedom.",
+     "indices": [
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "They wanted to make us slaves.",
      "indices": [
       21,
       22,
@@ -237,10 +231,11 @@
      ]
     },
     {
-     "text": "Paul calls their demand slavery, set against freedom in Christ (5:1).",
+     "text": "That is how this issue arose.",
      "indices": [
-      17,
-      24
+      0,
+      1,
+      2
      ]
     }
    ]
@@ -252,7 +247,7 @@
    "scripture": "We did not give in to them for a moment, so that the truth of the gospel would remain with you.",
    "lines": [
     {
-     "text": "Paul and Barnabas did not yield to the false brothers in submission, not even for an hour.",
+     "text": "Paul did not give in to them for a moment.",
      "indices": [
       0,
       1,
@@ -267,7 +262,7 @@
      ]
     },
     {
-     "text": "They held firm so that the truth of the gospel would stay with the Galatians.",
+     "text": "Paul did this so the truth of the gospel would stay with the Galatians.",
      "indices": [
       10,
       11,
@@ -281,14 +276,6 @@
       19,
       20
      ]
-    },
-    {
-     "text": "Brothers and sisters, kindness bends on many things, but not on the truth of the gospel.",
-     "indices": [
-      3,
-      13,
-      16
-     ]
     }
    ]
   },
@@ -299,7 +286,7 @@
    "scripture": "But as for the highly esteemed—whatever they were makes no difference to me; God does not show favoritism —those leaders added nothing to me.",
    "lines": [
     {
-     "text": "Paul turns to those who seemed to be important.",
+     "text": "Some leaders were highly esteemed, thought of as great.",
      "indices": [
       0,
       1,
@@ -310,7 +297,7 @@
      ]
     },
     {
-     "text": "Whatever they once were makes no difference to Paul.",
+     "text": "What they once were makes no difference to Paul.",
      "indices": [
       6,
       7,
@@ -323,7 +310,7 @@
      ]
     },
     {
-     "text": "God does not judge by appearance.",
+     "text": "God does not show favoritism; God does not judge by how a person looks.",
      "indices": [
       14,
       15,
@@ -333,14 +320,7 @@
      ]
     },
     {
-     "text": "Favoritism here = prosōpon lambanei — literally “receives the face,” judging by rank or looks.",
-     "indices": [
-      17,
-      18
-     ]
-    },
-    {
-     "text": "Those leaders added nothing to Paul's gospel.",
+     "text": "Those leaders added nothing to Paul's message.",
      "indices": [
       19,
       20,
@@ -348,21 +328,6 @@
       22,
       23,
       24
-     ]
-    },
-    {
-     "text": "Many read “whatever they once were” as having walked with Jesus during His earthly life.",
-     "indices": [
-      6,
-      7,
-      8
-     ]
-    },
-    {
-     "text": "God does not let rank decide what is true, so Paul does not either.",
-     "indices": [
-      5,
-      14
      ]
     }
    ]
@@ -374,29 +339,21 @@
    "scripture": "On the contrary, they saw that I had been entrusted to preach the gospel to the uncircumcised, just as Peter had been to the circumcised.",
    "lines": [
     {
-     "text": "Instead, the Jerusalem leaders saw that God had entrusted Paul with the gospel for the uncircumcised.",
+     "text": "The circumcised means the Jews.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "The uncircumcised means the Gentiles.",
+     "indices": [
       15,
       16
      ]
     },
     {
-     "text": "God had entrusted Peter with the gospel for the circumcised.",
+     "text": "God entrusted Peter to preach the gospel to the circumcised.",
      "indices": [
       17,
       18,
@@ -409,16 +366,30 @@
      ]
     },
     {
-     "text": "The uncircumcised are the Gentiles; the circumcised are the Jews.",
+     "text": "God entrusted Paul to preach the gospel to the uncircumcised.",
      "indices": [
-      16,
-      24
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
      ]
     },
     {
-     "text": "It is one gospel, sent to two peoples.",
+     "text": "The leaders saw this.",
      "indices": [
-      13
+      0,
+      1,
+      2,
+      3,
+      4
      ]
     }
    ]
@@ -430,7 +401,14 @@
    "scripture": "For the One who was at work in Peter’s apostleship to the circumcised was also at work in my apostleship to the Gentiles.",
    "lines": [
     {
-     "text": "God worked in Peter for his mission as apostle to the circumcised.",
+     "text": "Apostleship is the work of an apostle.",
+     "indices": [
+      9,
+      19
+     ]
+    },
+    {
+     "text": "God was at work in Peter's apostleship to the circumcised.",
      "indices": [
       0,
       1,
@@ -448,7 +426,7 @@
      ]
     },
     {
-     "text": "The same God worked in Paul for his mission to the Gentiles.",
+     "text": "God was also at work in Paul's apostleship to the Gentiles.",
      "indices": [
       13,
       14,
@@ -461,13 +439,6 @@
       21,
       22
      ]
-    },
-    {
-     "text": "Worked = energeō — to be at work with power; the strength of both missions was God's.",
-     "indices": [
-      6,
-      16
-     ]
     }
    ]
   },
@@ -478,26 +449,9 @@
    "scripture": "And recognizing the grace that I had been given, James, Cephas, and John—those reputed to be pillars—gave me and Barnabas the right hand of fellowship, so that we should go to the Gentiles, and they to the circumcised.",
    "lines": [
     {
-     "text": "James, Cephas and John recognized the grace God had given to Paul.",
+     "text": "James was known as a pillar.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
       9,
-      10,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "James, Cephas and John were known as pillars.",
-     "indices": [
       13,
       14,
       15,
@@ -506,18 +460,42 @@
      ]
     },
     {
-     "text": "A pillar holds up a building; the church is God's temple (Ephesians 2:21).",
+     "text": "Cephas was known as a pillar.",
      "indices": [
-      17
+      10
      ]
     },
     {
-     "text": "They gave Paul and Barnabas the right hand of fellowship.",
+     "text": "John was known as a pillar.",
+     "indices": [
+      11,
+      12
+     ]
+    },
+    {
+     "text": "God had given Paul grace.",
+     "indices": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "James, Cephas and John recognized that grace.",
+     "indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "text": "They gave Paul the right hand of fellowship, a sign they were partners.",
      "indices": [
       18,
       19,
-      20,
-      21,
       22,
       23,
       24,
@@ -526,13 +504,14 @@
      ]
     },
     {
-     "text": "Fellowship = koinōnia — partnership, sharing one life and one work.",
+     "text": "They gave Barnabas the right hand of fellowship.",
      "indices": [
-      26
+      20,
+      21
      ]
     },
     {
-     "text": "They agreed that Paul and Barnabas would go to the Gentiles.",
+     "text": "Paul and Barnabas should go to the Gentiles.",
      "indices": [
       27,
       28,
@@ -545,7 +524,7 @@
      ]
     },
     {
-     "text": "James, Cephas and John would go to the circumcised.",
+     "text": "James, Cephas and John should go to the circumcised.",
      "indices": [
       35,
       36,
@@ -563,7 +542,7 @@
    "scripture": "They only asked us to remember the poor, the very thing I was eager to do.",
    "lines": [
     {
-     "text": "The pillars asked only one thing: that Paul and Barnabas remember the poor.",
+     "text": "They only asked Paul and Barnabas to remember the poor.",
      "indices": [
       0,
       1,
@@ -576,7 +555,7 @@
      ]
     },
     {
-     "text": "Paul was eager to do this very thing.",
+     "text": "Paul was eager to do that very thing.",
      "indices": [
       8,
       9,
@@ -586,20 +565,6 @@
       13,
       14,
       15
-     ]
-    },
-    {
-     "text": "Paul later gathered a gift from Gentile churches for the poor believers in Jerusalem (Romans 15:26).",
-     "indices": [
-      7,
-      13
-     ]
-    },
-    {
-     "text": "Brothers and sisters, the true gospel never forgets the poor.",
-     "indices": [
-      5,
-      7
      ]
     }
    ]
@@ -622,24 +587,7 @@
      ]
     },
     {
-     "text": "Antioch in Syria was the church where believers were first called Christians (Acts 11:26), with many Gentile believers.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "Paul opposed Peter to his face.",
-     "indices": [
-      6,
-      7,
-      8,
-      9,
-      10,
-      11
-     ]
-    },
-    {
-     "text": "Peter stood condemned by his own actions.",
+     "text": "Cephas stood condemned; he was in the wrong.",
      "indices": [
       12,
       13,
@@ -650,8 +598,11 @@
      ]
     },
     {
-     "text": "Paul did not speak behind Peter's back; Paul spoke to him openly.",
+     "text": "Paul opposed Cephas to his face.",
      "indices": [
+      6,
+      7,
+      8,
       9,
       10,
       11
@@ -666,15 +617,8 @@
    "scripture": "For before certain men came from James, he used to eat with the Gentiles. But when they arrived, he began to draw back and separate himself, for fear of those in the circumcision group.",
    "lines": [
     {
-     "text": "Before certain men came from James, Peter used to eat with the Gentile believers.",
+     "text": "Cephas used to eat with the Gentiles.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
       7,
       8,
       9,
@@ -685,15 +629,37 @@
      ]
     },
     {
-     "text": "Eating together showed acceptance; God had shown Peter not to call Gentiles unclean (Acts 10:28).",
+     "text": "Then certain men came from James.",
      "indices": [
-      10,
-      11,
-      13
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
      ]
     },
     {
-     "text": "When the men from James came, Peter began to draw back and separate himself.",
+     "text": "Some people were in the circumcision group.",
+     "indices": [
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "Cephas feared that group.",
+     "indices": [
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "When the men arrived, Cephas began to draw back from the Gentiles.",
      "indices": [
       14,
       15,
@@ -703,36 +669,15 @@
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "Cephas separated himself from the Gentiles.",
+     "indices": [
       23,
       24,
       25
-     ]
-    },
-    {
-     "text": "Separate = aphorizō — the same word as 1:15, where God set Paul apart; Peter now set himself apart from his brothers and sisters.",
-     "indices": [
-      24
-     ]
-    },
-    {
-     "text": "Peter did this because he feared those of the circumcision group.",
-     "indices": [
-      26,
-      27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33
-     ]
-    },
-    {
-     "text": "Paul does not say James sent them to do this; readers differ on what James himself wanted.",
-     "indices": [
-      5,
-      6
      ]
     }
    ]
@@ -744,27 +689,31 @@
    "scripture": "The other Jews joined him in his hypocrisy, so that by their hypocrisy even Barnabas was led astray.",
    "lines": [
     {
-     "text": "The other Jewish believers joined Peter in playing a part.",
+     "text": "Hypocrisy is acting different from what you believe.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
+      7
+     ]
+    },
+    {
+     "text": "Cephas acted in hypocrisy.",
+     "indices": [
       5,
       6,
       7
      ]
     },
     {
-     "text": "Hypocrisy = hypokrisis — acting on a stage behind a mask; outwardly showing what one does not truly hold.",
+     "text": "The other Jews joined him in it.",
      "indices": [
-      7,
-      12
+      0,
+      1,
+      2,
+      3,
+      4
      ]
     },
     {
-     "text": "Even Barnabas was carried away by their hypocrisy.",
+     "text": "Their hypocrisy led even Barnabas astray, off the right path.",
      "indices": [
       8,
       9,
@@ -774,14 +723,6 @@
       13,
       14,
       15,
-      16,
-      17
-     ]
-    },
-    {
-     "text": "Barnabas had worked beside Paul among the Gentiles; one leader's fear pulled even him along.",
-     "indices": [
-      14,
       16,
       17
      ]
@@ -795,11 +736,8 @@
    "scripture": "When I saw that they were not walking in line with the truth of the gospel, I said to Cephas in front of them all, “If you, who are a Jew, live like a Gentile and not like a Jew, how can you compel the Gentiles to live like Jews?”",
    "lines": [
     {
-     "text": "Paul saw that Peter and the others were not walking straight with the truth of the gospel.",
+     "text": "They were not walking in line with the truth of the gospel.",
      "indices": [
-      0,
-      1,
-      2,
       3,
       4,
       5,
@@ -816,11 +754,11 @@
      ]
     },
     {
-     "text": "Walking straight = orthopodeō — keeping the feet on a straight path.",
+     "text": "Paul saw this.",
      "indices": [
-      7,
-      8,
-      9
+      0,
+      1,
+      2
      ]
     },
     {
@@ -838,24 +776,19 @@
      ]
     },
     {
-     "text": "Many note that the wrong was public and misled many, so the correction was public too.",
-     "indices": [
-      20,
-      21,
-      22,
-      23,
-      24
-     ]
-    },
-    {
-     "text": "Paul said, “You are a Jew, yet you live like a Gentile and not like a Jew.”",
+     "text": "Paul said Cephas is a Jew.",
      "indices": [
       25,
       26,
       27,
       28,
       29,
-      30,
+      30
+     ]
+    },
+    {
+     "text": "Paul said Cephas lives like a Gentile, not like a Jew.",
+     "indices": [
       31,
       32,
       33,
@@ -868,7 +801,7 @@
      ]
     },
     {
-     "text": "Paul asked Peter, “How can you force the Gentiles to live like Jews?”",
+     "text": "Paul asked, how can you compel, force, the Gentiles to live like Jews?",
      "indices": [
       40,
       41,
@@ -881,12 +814,6 @@
       48,
       49
      ]
-    },
-    {
-     "text": "Many read the forcing as by example: pulling away from their table told Gentiles they must live like Jews to belong.",
-     "indices": [
-      43
-     ]
     }
    ]
   },
@@ -898,14 +825,19 @@
    "scripture": "We who are Jews by birth and not Gentile “sinners” know that a man is not justified by works of the law, but by faith in Jesus Christ. So we, too, have believed in Christ Jesus, that we may be justified by faith in Christ and not by works of the law, because by works of the law no one will be justified.",
    "lines": [
     {
-     "text": "Paul and Peter are Jews by birth, not “Gentile sinners,” a common Jewish label for Gentiles.",
+     "text": "Paul and Peter are Jews by birth.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "They are not Gentiles, whom Jews called \"sinners.\"",
+     "indices": [
       6,
       7,
       8,
@@ -913,7 +845,30 @@
      ]
     },
     {
-     "text": "Yet they know that a person is not justified by works of the law.",
+     "text": "The law means the law of Moses.",
+     "indices": [
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Works of the law are deeds the law commands.",
+     "indices": [
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "To be justified is to be put right with God.",
+     "indices": [
+      16
+     ]
+    },
+    {
+     "text": "They know a man is not justified by works of the law.",
      "indices": [
       10,
       11,
@@ -930,22 +885,7 @@
      ]
     },
     {
-     "text": "Justified = dikaioō — declared righteous, set right with God, as a judge declares someone in the right.",
-     "indices": [
-      16
-     ]
-    },
-    {
-     "text": "Works of the law = erga nomou — doing what the law of Moses commands; in this letter the disputes are over circumcision, shared meals and holy days (4:10).",
-     "indices": [
-      18,
-      19,
-      20,
-      21
-     ]
-    },
-    {
-     "text": "A person is justified only through faith in Jesus Christ.",
+     "text": "A man is justified by faith in Jesus Christ.",
      "indices": [
       22,
       23,
@@ -956,16 +896,7 @@
      ]
     },
     {
-     "text": "Some read “the faith of Jesus Christ,” His own faithfulness; many read faith placed in Him.",
-     "indices": [
-      24,
-      25,
-      26,
-      27
-     ]
-    },
-    {
-     "text": "So even Jews like Paul and Peter believed in Christ Jesus.",
+     "text": "So they too have believed in Christ Jesus.",
      "indices": [
       28,
       29,
@@ -978,7 +909,7 @@
      ]
     },
     {
-     "text": "They believed so that they would be justified by faith in Christ and not by works of the law.",
+     "text": "They believed to be justified by faith in Christ.",
      "indices": [
       36,
       37,
@@ -988,7 +919,12 @@
       41,
       42,
       43,
-      44,
+      44
+     ]
+    },
+    {
+     "text": "They believed to be justified not by works of the law.",
+     "indices": [
       45,
       46,
       47,
@@ -999,7 +935,7 @@
      ]
     },
     {
-     "text": "By works of the law no flesh will be justified.",
+     "text": "By works of the law no one will be justified.",
      "indices": [
       52,
       53,
@@ -1013,23 +949,6 @@
       61,
       62
      ]
-    },
-    {
-     "text": "Paul echoes Psalm 143:2: “No one living is righteous before You.”",
-     "indices": [
-      58,
-      59,
-      62
-     ]
-    },
-    {
-     "text": "Paul says it three times in one verse: not by works, but by faith in Christ.",
-     "indices": [
-      18,
-      24,
-      42,
-      48
-     ]
     }
    ]
   },
@@ -1040,9 +959,8 @@
    "scripture": "But if, while we seek to be justified in Christ, we ourselves are found to be sinners, does that make Christ a minister of sin? Certainly not!",
    "lines": [
     {
-     "text": "Jewish believers seek to be justified in Christ.",
+     "text": "We seek to be justified in Christ.",
      "indices": [
-      0,
       1,
       2,
       3,
@@ -1055,8 +973,9 @@
      ]
     },
     {
-     "text": "Suppose that, in doing so, they too are found to be “sinners” like the Gentiles.",
+     "text": "Suppose we ourselves are found to be sinners.",
      "indices": [
+      0,
       10,
       11,
       12,
@@ -1067,7 +986,15 @@
      ]
     },
     {
-     "text": "Does that make Christ a servant of sin?",
+     "text": "A minister of sin is a servant of sin.",
+     "indices": [
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Does that make Christ a minister of sin?",
      "indices": [
       17,
       18,
@@ -1080,25 +1007,10 @@
      ]
     },
     {
-     "text": "Never!",
+     "text": "Certainly not!",
      "indices": [
       25,
       26
-     ]
-    },
-    {
-     "text": "Never = mē genoito — “may it never be,” Paul's strongest no.",
-     "indices": [
-      25,
-      26
-     ]
-    },
-    {
-     "text": "Readers differ on this verse; many read it as answering a charge that eating with Gentiles, outside the law, turns Christ into a promoter of sin.",
-     "indices": [
-      16,
-      22,
-      24
      ]
     }
    ]
@@ -1110,7 +1022,7 @@
    "scripture": "If I rebuild what I have already torn down, I prove myself to be a lawbreaker.",
    "lines": [
     {
-     "text": "Suppose Paul builds up again what he tore down.",
+     "text": "Suppose Paul rebuilds what he already tore down.",
      "indices": [
       0,
       1,
@@ -1124,7 +1036,7 @@
      ]
     },
     {
-     "text": "Then Paul shows himself to be a transgressor.",
+     "text": "Then Paul proves himself a lawbreaker.",
      "indices": [
       9,
       10,
@@ -1132,20 +1044,6 @@
       12,
       13,
       14,
-      15
-     ]
-    },
-    {
-     "text": "Many read what was torn down as the law as the way to be right with God, and the wall it set between Jews and Gentiles.",
-     "indices": [
-      7,
-      8
-     ]
-    },
-    {
-     "text": "On that reading, rebuilding the wall, as Peter did at Antioch, is the real wrong, not eating with Gentiles.",
-     "indices": [
-      2,
       15
      ]
     }
@@ -1158,7 +1056,7 @@
    "scripture": "For through the law I died to the law so that I might live to God.",
    "lines": [
     {
-     "text": "Through the law, Paul died to the law.",
+     "text": "Through the law Paul died to the law.",
      "indices": [
       0,
       1,
@@ -1172,7 +1070,7 @@
      ]
     },
     {
-     "text": "Paul died to the law so that he might live for God.",
+     "text": "Paul died to the law so he might live to God.",
      "indices": [
       9,
       10,
@@ -1180,23 +1078,6 @@
       12,
       13,
       14,
-      15
-     ]
-    },
-    {
-     "text": "Many read “through the law” this way: the law's own sentence of death fell on Christ, and Paul died with Christ (2:20).",
-     "indices": [
-      1,
-      2,
-      3,
-      5
-     ]
-    },
-    {
-     "text": "Dying to the law does not mean living for sin; it means living for God.",
-     "indices": [
-      5,
-      13,
       15
      ]
     }
@@ -1209,6 +1090,13 @@
    "scripture": "I have been crucified with Christ, and I no longer live, but Christ lives in me. The life I live in the body, I live by faith in the Son of God, who loved me and gave Himself up for me.",
    "lines": [
     {
+     "text": "Christ was crucified, put to death on a cross.",
+     "indices": [
+      3,
+      5
+     ]
+    },
+    {
      "text": "Paul has been crucified with Christ.",
      "indices": [
       0,
@@ -1220,16 +1108,7 @@
      ]
     },
     {
-     "text": "Crucified with = systauroō — a perfect tense: it happened once and still stands.",
-     "indices": [
-      1,
-      2,
-      3,
-      4
-     ]
-    },
-    {
-     "text": "It is no longer Paul who lives.",
+     "text": "Paul no longer lives.",
      "indices": [
       6,
       7,
@@ -1249,7 +1128,7 @@
      ]
     },
     {
-     "text": "The life Paul now lives in the flesh, he lives by faith in the Son of God.",
+     "text": "Paul lives a life in the body.",
      "indices": [
       16,
       17,
@@ -1257,7 +1136,12 @@
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "Paul lives that life by faith in the Son of God.",
+     "indices": [
       23,
       24,
       25,
@@ -1287,16 +1171,6 @@
       39,
       40
      ]
-    },
-    {
-     "text": "Every believer can say this too: the Son of God loved me and gave Himself for me.",
-     "indices": [
-      33,
-      34,
-      36,
-      37,
-      40
-     ]
     }
    ]
   },
@@ -1321,10 +1195,9 @@
      ]
     },
     {
-     "text": "Set aside = atheteō — to reject, to treat as void.",
+     "text": "Righteousness is being right with God.",
      "indices": [
-      3,
-      4
+      11
      ]
     },
     {
@@ -1345,15 +1218,6 @@
       16,
       17,
       18,
-      19
-     ]
-    },
-    {
-     "text": "Brothers and sisters, adding anything to Christ as the way to be right with God treats His death as needless.",
-     "indices": [
-      6,
-      16,
-      17,
       19
      ]
     }

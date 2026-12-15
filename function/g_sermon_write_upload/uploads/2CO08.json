@@ -8,7 +8,7 @@
    "scripture": "Now, brothers, we want you to know about the grace that God has given the churches of Macedonia.",
    "lines": [
     {
-     "text": "Paul writes, “Now, brothers, we want you to know about the grace that God has given the churches of Macedonia” — in Greek, “we make known to you, brothers, the grace of God given in the churches of Macedonia”: given is perfect tense, given and still there, and grace is “charis,” free gift, favor. Paul tells them of a gift God has worked among the Macedonian churches.",
+     "text": "Paul wanted the brothers to know about God's grace.",
      "indices": [
       0,
       1,
@@ -19,7 +19,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "God had given grace to the churches of Macedonia.",
+     "indices": [
       10,
       11,
       12,
@@ -39,7 +44,7 @@
    "scripture": "In the terrible ordeal they suffered, their abundant joy and deep poverty overflowed into rich generosity.",
    "lines": [
     {
-     "text": "Paul writes, “In the terrible ordeal they suffered” — in Greek, “in much testing of pressure,” ordeal is “dokimē,” a proving, the word of “to see if you would stand the test” (2:9), and suffered is “thlipsis,” pressure, trouble. The Macedonians were tested under heavy pressure.",
+     "text": "The Macedonian churches suffered a terrible ordeal, a hard trial.",
      "indices": [
       0,
       1,
@@ -50,14 +55,24 @@
      ]
     },
     {
-     "text": "Paul writes, “their abundant joy and deep poverty overflowed into rich generosity” — in Greek, deep is “down to the depth,” rock-bottom, and generosity is “haplotēs,” singleness, a whole-hearted openness that holds nothing back. Out of great joy and great poverty, a wealth of open-handed giving spilled over.",
+     "text": "They had abundant joy.",
      "indices": [
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "They had deep poverty.",
+     "indices": [
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Their joy and poverty overflowed into rich generosity.",
+     "indices": [
       12,
       13,
       14,
@@ -74,18 +89,28 @@
    "scripture": "For I testify that they gave according to their ability and even beyond it. Of their own accord, they earnestly pleaded with us for the privilege of sharing in this service to the saints.",
    "lines": [
     {
-     "text": "Paul writes, “For I testify that they gave according to their ability and even beyond it” — in Greek, “according to power, I testify, and beyond power,” and they gave is added. Paul is a witness: they gave as far as they could, and past it.",
+     "text": "Paul testified about them.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "They gave as much as they were able.",
+     "indices": [
       4,
       5,
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "They gave even more than they were able.",
+     "indices": [
       10,
       11,
       12,
@@ -93,22 +118,28 @@
      ]
     },
     {
-     "text": "Paul writes, “Of their own accord, they earnestly pleaded with us” — in Greek, of their own accord is one word, “authairetoi,” self-choosing, earnestly is “with much appeal,” the comfort-and-appeal word of 7:4, and pleaded is the “implore” of “We implore you on behalf of Christ” (5:20). No one asked them; they begged Paul.",
+     "text": "They gave of their own accord, by their own choice.",
      "indices": [
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "Saints means God's holy people.",
+     "indices": [
+      33
+     ]
+    },
+    {
+     "text": "They pleaded hard for the privilege of serving the saints.",
+     "indices": [
       18,
       19,
       20,
       21,
-      22
-     ]
-    },
-    {
-     "text": "Paul writes, “for the privilege of sharing in this service to the saints” — in Greek, privilege is “charis,” the grace of 8:1, sharing is “koinōnia,” the fellowship of 6:14, and service is “diakonia,” the ministry of 6:3. They begged for the grace of a share in serving God’s people.",
-     "indices": [
+      22,
       23,
       24,
       25,
@@ -131,7 +162,7 @@
    "scripture": "And not only did they do as we expected, but they gave themselves first to the Lord and then to us, because it was the will of God.",
    "lines": [
     {
-     "text": "Paul writes, “And not only did they do as we expected” — in Greek, “and not as we hoped,” and only and did they do are added: what they did went past what Paul hoped for. Their giving outran Paul’s hope.",
+     "text": "They did more than Paul expected.",
      "indices": [
       0,
       1,
@@ -141,24 +172,34 @@
       5,
       6,
       7,
-      8
+      8,
+      9
      ]
     },
     {
-     "text": "Paul writes, “but they gave themselves first to the Lord and then to us, because it was the will of God” — in Greek, then is added, and because it was is “through,” the “by” of “Paul, an apostle of Christ Jesus by the will of God” (1:1). They gave their very selves: first to the Lord, then to Paul, through God’s will.",
+     "text": "First, they gave themselves to the Lord.",
      "indices": [
-      9,
       10,
       11,
       12,
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "Then they gave themselves to Paul.",
+     "indices": [
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "This was the will of God.",
+     "indices": [
       21,
       22,
       23,
@@ -177,15 +218,8 @@
    "scripture": "So we urged Titus to help complete your act of grace, just as he had started it.",
    "lines": [
     {
-     "text": "Paul writes, “So we urged Titus to help complete your act of grace, just as he had started it” — in Greek, urged is the appeal word of 8:4, complete is “epitelesē,” bring to its end, the verb of “perfecting holiness” (7:1), help and act are added, and grace is “charis,” as in 8:1 and 8:4. Titus began this work of grace among them; Paul asked him to finish it.",
+     "text": "Titus had started the Corinthians' act of grace, their gift.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
       7,
       8,
       9,
@@ -197,6 +231,18 @@
       15,
       16
      ]
+    },
+    {
+     "text": "So Paul urged Titus to help them finish it.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
     }
    ]
   },
@@ -207,7 +253,7 @@
    "scripture": "But just as you excel in everything—in faith, in speech, in knowledge, in complete earnestness, and in the love we inspired in you —see that you also excel in this grace of giving.",
    "lines": [
     {
-     "text": "Paul writes, “But just as you excel in everything—in faith, in speech, in knowledge, in complete earnestness, and in the love we inspired in you” — in Greek, excel is “perisseuete,” you overflow, the verb of “overflowed into rich generosity” (8:2), earnestness is the word of 7:11, and the love is “the love from us in you,” inspired being added. They overflow in many things.",
+     "text": "They excelled in everything.",
      "indices": [
       0,
       1,
@@ -215,16 +261,41 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "They excelled in faith.",
+     "indices": [
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "They excelled in speech.",
+     "indices": [
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "They excelled in knowledge.",
+     "indices": [
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "They excelled in complete earnestness.",
+     "indices": [
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "They excelled in the love Paul inspired in them.",
+     "indices": [
       16,
       17,
       18,
@@ -236,11 +307,7 @@
      ]
     },
     {
-     "text": "Manuscripts differ here: many read “the love from us in you”; others read “your love for us.” Either way, love is one of the things they overflow in.",
-     "indices": []
-    },
-    {
-     "text": "Paul writes, “see that you also excel in this grace of giving” — in Greek, “that you may overflow in this grace also,” see is added, and of giving is added: the Greek just says “this grace,” the grace of 8:1–6. They are to overflow in this grace too.",
+     "text": "So they should also excel in the grace of giving.",
      "indices": [
       24,
       25,
@@ -263,7 +330,7 @@
    "scripture": "I am not making a demand, but I am testing the sincerity of your love in comparison to the earnestness of others.",
    "lines": [
     {
-     "text": "Paul writes, “I am not making a demand” — in Greek, “I do not speak by way of command,” and command is “epitagē,” an order given from above. Paul is not giving them an order.",
+     "text": "Paul was not making a demand.",
      "indices": [
       0,
       1,
@@ -274,7 +341,7 @@
      ]
     },
     {
-     "text": "Paul writes, “but I am testing the sincerity of your love in comparison to the earnestness of others” — in Greek, testing is “dokimazōn,” proving, the root of “ordeal” (8:2), sincerity is “gnēsion,” what is genuine, true-born, and in comparison to is “through,” through the earnestness of others. The eagerness of others is the measure by which their love can show itself genuine.",
+     "text": "Paul was testing whether their love was sincere, real.",
      "indices": [
       6,
       7,
@@ -284,7 +351,12 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "He compared it with the earnestness of others.",
+     "indices": [
       15,
       16,
       17,
@@ -303,7 +375,7 @@
    "scripture": "For you know the grace of our Lord Jesus Christ, that though He was rich, yet for your sakes He became poor, so that you through His poverty might become rich.",
    "lines": [
     {
-     "text": "Paul writes, “For you know the grace of our Lord Jesus Christ” — in Greek, grace is “charis,” the word Paul has used for the giving of 8:1–7. Now he names the grace behind every other: the grace of the Lord Jesus Christ.",
+     "text": "You know the grace of our Lord Jesus Christ.",
      "indices": [
       0,
       1,
@@ -318,13 +390,18 @@
      ]
     },
     {
-     "text": "Paul writes, “that though He was rich, yet for your sakes He became poor” — in Greek, was rich is a present form, “being rich,” and became poor is a single past act, “eptōcheusen,” He made Himself a beggar, the root of “deep poverty” (8:2). Being rich, for their sake He became poor.",
+     "text": "Jesus was rich.",
      "indices": [
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "For your sakes, Jesus became poor.",
+     "indices": [
       15,
       16,
       17,
@@ -335,7 +412,7 @@
      ]
     },
     {
-     "text": "Paul writes, “so that you through His poverty might become rich” — in Greek, you is stressed, and His is “that one’s,” pointing back to Him. As in “poor, yet making many rich” (6:10), His poverty is what makes them rich.",
+     "text": "Through His poverty, you might become rich.",
      "indices": [
       22,
       23,
@@ -357,7 +434,7 @@
    "scripture": "And this is my opinion about what is helpful for you in this matter: Last year you were the first not only to give, but even to have such a desire.",
    "lines": [
     {
-     "text": "Paul writes, “And this is my opinion about what is helpful for you in this matter” — in Greek, opinion is “gnōmē,” a judgment given as advice, not the “command” of 8:8, and helpful is “sympherei,” what brings together for good, what profits. Paul gives counsel for their good.",
+     "text": "Paul gave his opinion about what would help them.",
      "indices": [
       0,
       1,
@@ -376,7 +453,7 @@
      ]
     },
     {
-     "text": "Paul writes, “Last year you were the first not only to give, but even to have such a desire” — in Greek, were the first is “proenērxasthe,” you began beforehand, the verb of “just as he had started it” (8:6), give is “to do,” and desire is “to will.” A year ago they started, both in doing and in wanting to.",
+     "text": "Last year they were the first to give.",
      "indices": [
       14,
       15,
@@ -387,7 +464,12 @@
       20,
       21,
       22,
-      23,
+      23
+     ]
+    },
+    {
+     "text": "They were even the first to want to give.",
+     "indices": [
       24,
       25,
       26,
@@ -406,7 +488,7 @@
    "scripture": "Now finish the work, so that you may complete it just as eagerly as you began, according to your means.",
    "lines": [
     {
-     "text": "Paul writes, “Now finish the work” — in Greek, “now also complete the doing,” and finish is “epitelesate,” the “complete” of 8:6. What they began doing, they are now to bring to its end.",
+     "text": "Now they should finish the work.",
      "indices": [
       0,
       1,
@@ -415,7 +497,7 @@
      ]
     },
     {
-     "text": "Paul writes, “so that you may complete it just as eagerly as you began, according to your means” — in Greek, “that as there was the readiness to will, so also the completing, out of what you have”: eagerly is “prothymia,” readiness, forward-mindedness, and according to your means is “out of the having.” The finishing should match the willingness, and come from what they have.",
+     "text": "They should finish as eagerly as they began.",
      "indices": [
       4,
       5,
@@ -428,7 +510,12 @@
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "They should give according to their means, what they have.",
+     "indices": [
       16,
       17,
       18,
@@ -444,14 +531,19 @@
    "scripture": "For if the eagerness is there, the gift is acceptable according to what one has, not according to what he does not have.",
    "lines": [
     {
-     "text": "Paul writes, “For if the eagerness is there, the gift is acceptable according to what one has, not according to what he does not have” — in Greek, eagerness is the “readiness” of 8:11, is there is “prokeitai,” lies ready, set out, the gift is added, and acceptable is “euprosdektos,” well-welcomed, the word of “Behold, now is the time of favor” (6:2). Where readiness is there, what a person has is welcome; no one is measured by what they lack.",
+     "text": "Eagerness to give must be there first.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Then the gift is acceptable according to what one has.",
+     "indices": [
       6,
       7,
       8,
@@ -460,7 +552,12 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "The gift is not measured by what one does not have.",
+     "indices": [
       15,
       16,
       17,
@@ -480,7 +577,7 @@
    "scripture": "It is not our intention that others may be relieved while you are burdened, but that there may be equality.",
    "lines": [
     {
-     "text": "Paul writes, “It is not our intention that others may be relieved while you are burdened, but that there may be equality” — in Greek, “for not that to others relief, to you pressure, but out of equality,” with no verbs: relieved is “anesis,” the “rest” of 7:5, burdened is “thlipsis,” pressure, and equality is “isotēs,” evenness, fairness. Paul is not trading one group’s ease for another’s strain; he is after evenness.",
+     "text": "Paul did not want others relieved while the Corinthians were burdened.",
      "indices": [
       0,
       1,
@@ -495,7 +592,12 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Paul wanted equality, a fair balance.",
+     "indices": [
       14,
       15,
       16,
@@ -513,7 +615,13 @@
    "scripture": "At the present time, your surplus will meet their need, so that in turn their surplus will meet your need. Then there will be equality.",
    "lines": [
     {
-     "text": "Paul writes, “At the present time, your surplus will meet their need” — in Greek, time is “kairos,” the “time of favor” of 6:2, surplus is “perisseuma,” overflow, the root of “excel” (8:7), and need is “hysterēma,” what falls short, and will meet is “into”: your overflow into their lack. Now their overflow goes to fill what others lack.",
+     "text": "A surplus is more than you need.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "Right now, your surplus will meet their need.",
      "indices": [
       0,
       1,
@@ -528,7 +636,7 @@
      ]
     },
     {
-     "text": "Paul writes, “so that in turn their surplus will meet your need. Then there will be equality” — in Greek, “that their overflow also may come to be into your lack, so that there may be equality,” and in turn is added. One day it may run the other way; either way it ends in evenness.",
+     "text": "Later, their surplus will meet your need.",
      "indices": [
       10,
       11,
@@ -539,7 +647,12 @@
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "Then there will be equality.",
+     "indices": [
       20,
       21,
       22,
@@ -556,7 +669,7 @@
    "scripture": "As it is written: “He who gathered much had no excess, and he who gathered little had no shortfall.”",
    "lines": [
     {
-     "text": "Paul writes, “As it is written: “He who gathered much had no excess, and he who gathered little had no shortfall.”” — in Greek, Paul quotes Exodus 16:18, gathered is added both times, “the one with much” and “the one with little,” excess is “epleonasen,” had more than enough, and shortfall is “ēlattonēsen,” came up short. Scripture already shows the evenness Paul is after: no one too much, no one too little.",
+     "text": "It is written, \"He who gathered much had no excess, nothing extra.\"",
      "indices": [
       0,
       1,
@@ -568,7 +681,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "It is written, \"He who gathered little had no shortfall, nothing missing.\"",
+     "indices": [
       11,
       12,
       13,
@@ -588,13 +706,18 @@
    "scripture": "But thanks be to God, who put into the heart of Titus the same devotion I have for you.",
    "lines": [
     {
-     "text": "Paul writes, “But thanks be to God, who put into the heart of Titus the same devotion I have for you” — in Greek, thanks is “charis,” grace, as in “But thanks be to God, who always leads us triumphantly as captives in Christ” (2:14), put is a present form, “who keeps giving,” devotion is the “earnestness” of 8:7–8, and I have is added. God is the one giving Titus the same eagerness for them.",
+     "text": "Paul had devotion, deep care, for the Corinthians.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "God put the same devotion into the heart of Titus.",
+     "indices": [
       5,
       6,
       7,
@@ -603,12 +726,17 @@
       10,
       11,
       12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18
+      13
+     ]
+    },
+    {
+     "text": "Thanks be to God for this.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
      ]
     }
    ]
@@ -620,7 +748,7 @@
    "scripture": "For not only did he welcome our appeal, but he is eagerly coming to you of his own volition.",
    "lines": [
     {
-     "text": "Paul writes, “For not only did he welcome our appeal” — in Greek, appeal is “paraklēsis,” the urging of “So we urged Titus” (8:6), our is added, and welcome is the “welcomed” of 7:15. Titus took Paul’s urging gladly.",
+     "text": "Titus welcomed Paul's appeal, his request.",
      "indices": [
       0,
       1,
@@ -633,7 +761,7 @@
      ]
     },
     {
-     "text": "Paul writes, “but he is eagerly coming to you of his own volition” — in Greek, eagerly is “more earnest,” being all the more eager, is coming is a past tense, “he went out,” written from where the readers will stand, and of his own volition is “authairetos,” self-choosing, the word used of the Macedonians (8:3). Titus comes because he chose to.",
+     "text": "Titus was eagerly coming to them.",
      "indices": [
       8,
       9,
@@ -641,7 +769,12 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "He came by his own volition, his own choice.",
+     "indices": [
       15,
       16,
       17,
@@ -657,7 +790,7 @@
    "scripture": "Along with Titus we are sending the brother who is praised by all the churches for his work in the gospel.",
    "lines": [
     {
-     "text": "Paul writes, “Along with Titus we are sending the brother who is praised by all the churches for his work in the gospel” — in Greek, “we sent with him the brother whose praise is in the gospel through all the churches”: are sending is a past tense, written from where the readers will stand, Titus and his work are added, and praise is “epainos.” Paul does not name him; he names only his good report in the gospel among all the churches.",
+     "text": "Paul was sending another brother with Titus.",
      "indices": [
       0,
       1,
@@ -666,7 +799,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "All the churches praised this brother for his work in the gospel.",
+     "indices": [
       8,
       9,
       10,
@@ -691,7 +829,7 @@
    "scripture": "More than that, this brother was chosen by the churches to accompany us with the offering —the gracious gift we administer to honor the Lord Himself and to show our eagerness to help.",
    "lines": [
     {
-     "text": "Paul writes, “More than that, this brother was chosen by the churches to accompany us with the offering” — in Greek, chosen is “cheirotonētheis,” chosen by a show of hands, accompany us is one word, “synekdēmos,” a fellow traveler, and the offering is “this grace,” the grace of 8:6–7. The churches themselves picked him to travel with Paul and this gift.",
+     "text": "The churches chose this brother to travel with Paul.",
      "indices": [
       0,
       1,
@@ -705,25 +843,35 @@
       9,
       10,
       11,
-      12,
-      13,
-      14,
-      15
+      12
      ]
     },
     {
-     "text": "Paul writes, “the gracious gift we administer to honor the Lord Himself and to show our eagerness to help” — in Greek, the gracious gift is added, administer is “diakonoumenē,” being served, the root of “service” (8:4), honor is “glory,” and eagerness is the “readiness” of 8:11–12, with to help added. The gift is served for the Lord’s glory and shows Paul’s readiness.",
+     "text": "The offering was a gracious gift that Paul was in charge of.",
      "indices": [
+      13,
+      14,
+      15,
       16,
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "This gift honors the Lord Himself.",
+     "indices": [
       21,
       22,
       23,
       24,
-      25,
+      25
+     ]
+    },
+    {
+     "text": "It shows Paul's eagerness to help.",
+     "indices": [
       26,
       27,
       28,
@@ -742,7 +890,18 @@
    "scripture": "We hope to avoid any criticism of the way we administer this generous gift.",
    "lines": [
     {
-     "text": "Paul writes, “We hope to avoid any criticism of the way we administer this generous gift” — in Greek, avoid is “stellomenoi,” drawing back from, guarding against, criticism is the verb of “so that no one can discredit our ministry” (6:3), and generous gift is “hadrotēs,” abundance, a rich amount. With so large a gift in hand, Paul takes care that no one can find fault.",
+     "text": "Paul was in charge of this generous gift.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Paul hoped to avoid any criticism, any blame, about how he handled it.",
      "indices": [
       0,
       1,
@@ -751,13 +910,7 @@
       4,
       5,
       6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13
+      7
      ]
     }
    ]
@@ -769,7 +922,7 @@
    "scripture": "For we are taking great care to do what is right, not only in the eyes of the Lord, but also in the eyes of men.",
    "lines": [
     {
-     "text": "Paul writes, “For we are taking great care to do what is right, not only in the eyes of the Lord, but also in the eyes of men” — in Greek, taking care is “pronooumen,” we think ahead, plan beforehand, right is “kala,” good, fine things, and in the eyes of is “enōpion,” before the face of. Paul plans ahead so that what he does is good both before the Lord and before people; the wording follows Proverbs 3:4.",
+     "text": "Paul took great care to do what is right.",
      "indices": [
       0,
       1,
@@ -781,7 +934,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Paul did what is right in the eyes of the Lord.",
+     "indices": [
       11,
       12,
       13,
@@ -789,7 +947,12 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "Paul also did what is right in the eyes of men.",
+     "indices": [
       19,
       20,
       21,
@@ -808,7 +971,7 @@
    "scripture": "And we are sending along with them our brother whose earnestness has been proven many times and in many ways, and now even more so by his great confidence in you.",
    "lines": [
     {
-     "text": "Paul writes, “And we are sending along with them our brother whose earnestness has been proven many times and in many ways” — in Greek, “whom we tested in many things, many times, being earnest,” and proven is the testing verb of 8:8. Paul sends one more brother, again unnamed, whose eagerness has stood many tests.",
+     "text": "Paul also sent another brother with them.",
      "indices": [
       0,
       1,
@@ -818,7 +981,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "This brother's earnestness had been proven many times, in many ways.",
+     "indices": [
       9,
       10,
       11,
@@ -833,7 +1001,7 @@
      ]
     },
     {
-     "text": "Paul writes, “and now even more so by his great confidence in you” — in Greek, “now much more earnest,” and confidence is “pepoithēsis,” trust, the word behind “Confident of this, I planned to visit you first” (1:15). His trust in them makes him more eager still.",
+     "text": "Now he was even more eager, because he trusted the Corinthians greatly.",
      "indices": [
       20,
       21,
@@ -857,7 +1025,7 @@
    "scripture": "As for Titus, he is my partner and fellow worker among you. As for our brothers, they are messengers of the churches, to the glory of Christ.",
    "lines": [
     {
-     "text": "Paul writes, “As for Titus, he is my partner and fellow worker among you” — in Greek, partner is “koinōnos,” a sharer, the root of “sharing” (8:4), and fellow worker is “synergos,” the word of “but we are fellow workers with you for your joy” (1:24). Titus shares Paul’s work and works with him for them.",
+     "text": "Titus was Paul's partner.",
      "indices": [
       0,
       1,
@@ -865,7 +1033,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Titus was Paul's fellow worker among them.",
+     "indices": [
       7,
       8,
       9,
@@ -874,7 +1047,7 @@
      ]
     },
     {
-     "text": "Paul writes, “As for our brothers, they are messengers of the churches, to the glory of Christ” — in Greek, messengers is “apostoloi,” sent ones, the word behind “apostle” (1:1), and to the glory of Christ is just “glory of Christ,” with no verb. The brothers are the churches’ sent men, and they are Christ’s glory.",
+     "text": "The brothers were messengers of the churches.",
      "indices": [
       12,
       13,
@@ -885,7 +1058,12 @@
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "They brought glory to Christ.",
+     "indices": [
       22,
       23,
       24,
@@ -902,14 +1080,8 @@
    "scripture": "In full view of the churches, then, show these men the proof of your love and the reason for our boasting about you.",
    "lines": [
     {
-     "text": "Paul writes, “In full view of the churches, then, show these men the proof of your love and the reason for our boasting about you” — in Greek, in full view is “into the face of,” proof and show are one root, “endeixis,” a pointing out, “point out the pointing-out,” and boasting is the word of “so our boasting to Titus has proved to be true as well” (7:14). Before the churches’ eyes, they are to make their love plain and show Paul’s boast true.",
+     "text": "Show these men the proof of your love.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
       6,
       7,
       8,
@@ -918,7 +1090,12 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "Show them why Paul boasted about you.",
+     "indices": [
       15,
       16,
       17,
@@ -927,6 +1104,17 @@
       20,
       21,
       22
+     ]
+    },
+    {
+     "text": "Do it in full view of the churches.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
      ]
     }
    ]

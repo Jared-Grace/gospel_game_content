@@ -8,16 +8,26 @@
    "scripture": "Hallelujah! Give praise, O servants of the LORD; praise the name of the LORD.",
    "lines": [
     {
-     "text": "The psalm says, “Hallelujah! Give praise, O servants of the LORD; praise the name of the LORD.” — in Hebrew, “halelû-yāh hallelû ʿabdê yhwh hallelû ʾet-shēm yhwh,” praise the LORD; praise, servants of the LORD; praise the name of the LORD. This psalm opens a group of praise songs, Psalms 113 to 118, that Israel sang at Passover. “Praise” is said three times in one verse. Servants are called first, since they know their Master best.",
+     "text": "Hallelujah means praise the LORD!",
      "indices": [
-      0,
+      0
+     ]
+    },
+    {
+     "text": "Servants of the LORD, give praise.",
+     "indices": [
       1,
       2,
       3,
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Praise the name of the LORD.",
+     "indices": [
       8,
       9,
       10,
@@ -35,7 +45,7 @@
    "scripture": "Blessed be the name of the LORD both now and forevermore.",
    "lines": [
     {
-     "text": "The psalm says, “Blessed be the name of the LORD both now and forevermore.” — in Hebrew, “yehî shēm yhwh mebōrāk mēʿattāh weʿad-ʿôlām,” let the name of the LORD be blessed from now and until forever. Praise has no end date. It starts today and never stops.",
+     "text": "Blessed be the name of the LORD both now and forevermore.",
      "indices": [
       0,
       1,
@@ -59,7 +69,7 @@
    "scripture": "From where the sun rises to where it sets, the name of the LORD is praised.",
    "lines": [
     {
-     "text": "The psalm says, “From where the sun rises to where it sets, the name of the LORD is praised.” — in Hebrew, “mimmizraḥ-shemesh ʿad-mebôʾô mehullāl shēm yhwh,” from the rising of the sun to its going in, praised is the name of the LORD. Verse 2 spoke of all time. This verse speaks of all places, from east to west. It may also mean from morning to evening.",
+     "text": "From where the sun rises to where it sets, the name of the LORD is praised.",
      "indices": [
       0,
       1,
@@ -88,7 +98,7 @@
    "scripture": "The LORD is exalted over all the nations, His glory above the heavens.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD is exalted over all the nations, His glory above the heavens.” — in Hebrew, “rām ʿal-kol-gôyim yhwh ʿal hashshāmayim kebôdô,” high over all nations is the LORD; above the heavens is His glory. He is above every nation and above the sky itself. Nothing is higher than He is.",
+     "text": "The LORD is exalted over all the nations.",
      "indices": [
       0,
       1,
@@ -97,7 +107,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "His glory is above the heavens.",
+     "indices": [
       8,
       9,
       10,
@@ -114,11 +129,8 @@
    "scripture": "Who is like the LORD our God, the One enthroned on high?",
    "lines": [
     {
-     "text": "The psalm says, “Who is like the LORD our God, the One enthroned on high?” — in Hebrew, “mî kayhwh ʾĕlōhênû hammagbîhî lāshābet,” who is like the LORD our God, who sets high His seat to sit? The answer is no one. His throne is as high as it can be.",
+     "text": "The LORD our God is enthroned on high.",
      "indices": [
-      0,
-      1,
-      2,
       3,
       4,
       5,
@@ -128,6 +140,18 @@
       9,
       10,
       11
+     ]
+    },
+    {
+     "text": "No one is like the LORD our God.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
      ]
     }
    ]
@@ -139,7 +163,7 @@
    "scripture": "He humbles Himself to behold the heavens and the earth.",
    "lines": [
     {
-     "text": "The psalm says, “He humbles Himself to behold the heavens and the earth.” — in Hebrew, “hammashpîlî lirʾôt bashshāmayim ûbāʾārets,” who sets low to look upon the heavens and the earth. He sits so high that He must bend down even to see the sky. Yet He does bend down. That is what makes Him unlike anyone else: the highest One stoops.",
+     "text": "He humbles Himself to behold, to look at, the heavens and the earth.",
      "indices": [
       0,
       1,
@@ -163,7 +187,7 @@
    "scripture": "He raises the poor from the dust and lifts the needy from the dump to seat them with nobles, with the princes of His people.",
    "lines": [
     {
-     "text": "The psalm says, “He raises the poor from the dust and lifts the needy from the dump” — in Hebrew, “meqîmî mēʿāpār dāl mēʾashpōt yārîm ʾebyôn,” who raises up from the dust the weak; from the ash heap He lifts the needy. “ʾAshpōt” is the town’s rubbish heap, where outcasts sat and begged. The God who bends down from the heavens bends down to them.",
+     "text": "He raises the poor from the dust.",
      "indices": [
       0,
       1,
@@ -171,7 +195,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "He lifts the needy from the dump.",
+     "indices": [
       7,
       8,
       9,
@@ -182,13 +211,24 @@
      ]
     },
     {
-     "text": "The psalm says, “to seat them with nobles, with the princes of His people.” — in Hebrew, “lehôshîbî ʿim-nedîbîm ʿim nedîbê ʿammô,” to seat him with nobles, with the nobles of His people. God sits on high (verse 5). He gives the poor a seat too, among princes. He does not only rescue. He honors.",
+     "text": "Nobles are people of high rank.",
+     "indices": [
+      18
+     ]
+    },
+    {
+     "text": "He seats them with nobles.",
      "indices": [
       14,
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "He seats them with the princes of His people.",
+     "indices": [
       19,
       20,
       21,
@@ -206,7 +246,14 @@
    "scripture": "He settles the barren woman in her home as a joyful mother to her children. Hallelujah!",
    "lines": [
     {
-     "text": "The psalm says, “He settles the barren woman in her home as a joyful mother to her children.” — in Hebrew, “môshîbî ʿăqeret habbayit ʾēm-habbānîm śemēḥāh,” who seats the barren woman of the house as a glad mother of sons. In that world a childless wife often felt shame. God sees her too. The poor man gets a seat with princes. The barren woman gets a home full of children.",
+     "text": "A barren woman is a woman who has no children.",
+     "indices": [
+      3,
+      4
+     ]
+    },
+    {
+     "text": "He settles the barren woman in her home.",
      "indices": [
       0,
       1,
@@ -215,7 +262,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "He makes her a joyful mother to her children.",
+     "indices": [
       8,
       9,
       10,
@@ -226,7 +278,7 @@
      ]
     },
     {
-     "text": "The psalm says, “Hallelujah!” — in Hebrew, “halelû-yāh,” praise the LORD. The psalm ends as it began. The great God who stoops to the lowly is worth all our praise.",
+     "text": "Hallelujah!",
      "indices": [
       15
      ]

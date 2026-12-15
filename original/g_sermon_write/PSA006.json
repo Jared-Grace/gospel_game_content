@@ -8,30 +8,26 @@
    "scripture": "For the choirmaster. With stringed instruments, according to Sheminith. A Psalm of David.",
    "lines": [
     {
-     "text": "The psalm’s title says, “For the choirmaster. With stringed instruments” — in Hebrew, “lamnatstsēaḥ binegînôt,” the same words as the title of Psalm 4, “For the choirmaster” and “With stringed instruments” (4:0). Another song for the leader, to be played on strings.",
+     "text": "This psalm is for the choirmaster, the leader of the singers.",
      "indices": [
       0,
       1,
-      2,
-      3,
-      4,
-      5
+      2
      ]
     },
     {
-     "text": "The psalm’s title says, “according to Sheminith” — in Hebrew, “ʿal-hasheminît,” upon the eighth. The word means “eighth.”",
+     "text": "It is played with stringed instruments, according to Sheminith, a musical setting.",
      "indices": [
+      3,
+      4,
+      5,
       6,
       7,
       8
      ]
     },
     {
-     "text": "Readers differ: “the eighth” may be a lyre with eight strings, a low setting of the voice, or the name of a tune. What is plain: it tells how the song was to be sung or played.",
-     "indices": []
-    },
-    {
-     "text": "The psalm’s title says, “A Psalm of David” — in Hebrew, “mizmôr ledāwid,” the same words as “A Psalm of David” (5:0). Another song carrying David’s name.",
+     "text": "It is a psalm of David.",
      "indices": [
       9,
       10,
@@ -48,7 +44,7 @@
    "scripture": "O LORD, do not rebuke me in Your anger or discipline me in Your wrath.",
    "lines": [
     {
-     "text": "The psalm says, “O LORD, do not rebuke me in Your anger” — in Hebrew, “beʾappekā,” in Your anger, the same word as “Then He rebukes them in His anger” (2:5), and rebuke is “tôkîḥēnî,” to set right, to correct. The nations met the LORD’s anger in Psalm 2; here a man asks not to meet it.",
+     "text": "David asks the LORD not to rebuke him in His anger.",
      "indices": [
       0,
       1,
@@ -62,7 +58,7 @@
      ]
     },
     {
-     "text": "The psalm says, “or discipline me in Your wrath.” — in Hebrew, discipline is “teyassērēnî,” to train by correcting, the same root as “be admonished, O judges of the earth” (2:10), and wrath is “ḥămātekā,” burning heat. He does not ask to escape correction; he asks that it not come in burning anger.",
+     "text": "David asks the LORD not to discipline him in His wrath.",
      "indices": [
       9,
       10,
@@ -81,14 +77,19 @@
    "scripture": "Be merciful to me, O LORD, for I am frail; heal me, O LORD, for my bones are in agony.",
    "lines": [
     {
-     "text": "The psalm says, “Be merciful to me, O LORD, for I am frail” — in Hebrew, be merciful is “ḥonnēnî,” the same word as “show me grace and hear my prayer” (4:1), and frail is “ʾumlal,” weak, withering. He has no strength to bring, only his weakness.",
+     "text": "David asks the LORD to be merciful to him.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "David is frail, weak.",
+     "indices": [
       6,
       7,
       8,
@@ -96,12 +97,17 @@
      ]
     },
     {
-     "text": "The psalm says, “heal me, O LORD, for my bones are in agony.” — in Hebrew, heal is “repāʾēnî,” mend me, and “are in agony” is “nibhalû,” shaken, terrified, the same root as “and terrifies them in His fury” (2:5). What shook the rebel nations now shakes him to the bone, and he asks the LORD to mend him.",
+     "text": "David asks the LORD to heal him.",
      "indices": [
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "David's bones are in agony.",
+     "indices": [
       14,
       15,
       16,
@@ -119,7 +125,7 @@
    "scripture": "My soul is deeply distressed. How long, O LORD, how long?",
    "lines": [
     {
-     "text": "The psalm says, “My soul is deeply distressed.” — in Hebrew, “wenapshî nibhălāh meʾōd,” my soul is shaken very much; “nibhălāh” is the same word as “my bones are in agony” (6:2). Not only his body shakes, but his very life within him.",
+     "text": "David's soul is deeply distressed.",
      "indices": [
       0,
       1,
@@ -129,7 +135,7 @@
      ]
     },
     {
-     "text": "The psalm says, “How long, O LORD, how long?” — in Hebrew, “weʾattāh YHWH ʿad-mātāy,” and You, O LORD — until when? The sentence breaks off. He does not finish the thought; he only asks how long it will last.",
+     "text": "David asks the LORD, \"How long?\"",
      "indices": [
       5,
       6,
@@ -148,7 +154,7 @@
    "scripture": "Turn, O LORD, and deliver my soul; save me because of Your loving devotion.",
    "lines": [
     {
-     "text": "The psalm says, “Turn, O LORD, and deliver my soul” — in Hebrew, turn is “shûbāh,” turn back, come back, and deliver is “ḥallətsāh,” pull out, draw free. It feels to him as if the LORD has turned away, and he asks Him to turn back and pull him out.",
+     "text": "David asks the LORD to turn and deliver his soul.",
      "indices": [
       0,
       1,
@@ -160,7 +166,7 @@
      ]
     },
     {
-     "text": "The psalm says, “save me because of Your loving devotion.” — in Hebrew, save me is “hôshîʿēnî,” the same word as “Save me, O my God!” (3:7), and “because of Your loving devotion” is “lemaʿan ḥasdekā,” for the sake of Your steadfast love, the same “ḥesed” as “by the abundance of Your loving devotion” (5:7). He gives no reason in himself; the reason is the LORD’s own love.",
+     "text": "David asks the LORD to save him because of His loving devotion.",
      "indices": [
       7,
       8,
@@ -180,7 +186,7 @@
    "scripture": "For there is no mention of You in death; who can praise You from Sheol?",
    "lines": [
     {
-     "text": "The psalm says, “For there is no mention of You in death” — in Hebrew, “bammāwet,” in death, and mention is “zikrekā,” remembrance of You, Your name spoken. In death no one speaks the LORD’s name among the living.",
+     "text": "In death there is no mention of the LORD.",
      "indices": [
       0,
       1,
@@ -194,7 +200,13 @@
      ]
     },
     {
-     "text": "The psalm says, “who can praise You from Sheol?” — in Hebrew, Sheol is “sheʾôl,” the place of the dead, and praise is “yôdeh,” to give thanks, to confess openly. He asks to live, so that he can keep thanking the LORD.",
+     "text": "Sheol is the place of the dead.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "David asks, \"Who can praise You from Sheol?\"",
      "indices": [
       9,
       10,
@@ -203,10 +215,6 @@
       13,
       14
      ]
-    },
-    {
-     "text": "Readers differ: some take this verse as saying the dead do not praise at all; others take it as speaking of praise on earth, in the gathering of the living, which the dead have left. What is plain: he wants to live so that the LORD may be praised.",
-     "indices": []
     }
    ]
   },
@@ -217,7 +225,7 @@
    "scripture": "I am weary from groaning; all night I flood my bed with weeping and drench my couch with tears.",
    "lines": [
     {
-     "text": "The psalm says, “I am weary from groaning” — in Hebrew, “yāgaʿtî,” I have worn myself out, gasping, “beʾanḥātî,” with my sighing. Grief itself has tired him out.",
+     "text": "David is weary from groaning.",
      "indices": [
       0,
       1,
@@ -227,7 +235,7 @@
      ]
     },
     {
-     "text": "The psalm says, “all night I flood my bed with weeping” — in Hebrew, “ʾasḥeh,” I make it swim, “bekol-laylāh,” all night long, “miṭṭātî,” my bed. In Psalm 4 he could say, “I will lie down and sleep in peace” (4:8); here the night brings no sleep, only tears.",
+     "text": "All night David floods his bed with weeping.",
      "indices": [
       5,
       6,
@@ -240,7 +248,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and drench my couch with tears.” — in Hebrew, “bedimʿātî,” with my tears, “ʿarsî,” my couch, “ʾamseh,” I melt it, soak it through. He tells his grief to the LORD without hiding how deep it goes.",
+     "text": "David drenches his couch with tears.",
      "indices": [
       13,
       14,
@@ -259,7 +267,7 @@
    "scripture": "My eyes fail from grief; they grow dim because of all my foes.",
    "lines": [
     {
-     "text": "The psalm says, “My eyes fail from grief” — in Hebrew, “ʿāsheshāh,” it has wasted away, “mikkaʿas,” from sorrow and vexation, “ʿênî,” my eye. Weeping has worn out his eyes.",
+     "text": "David's eyes fail from grief.",
      "indices": [
       0,
       1,
@@ -269,7 +277,7 @@
      ]
     },
     {
-     "text": "The psalm says, “they grow dim because of all my foes.” — in Hebrew, dim is “ʿātqāh,” grown old, and foes is “tsôrerāy,” those who hem me in, from the same root as “foes” in “O LORD, how my foes have increased!” (3:1). His eyes have aged with sorrow because of those who press him hard.",
+     "text": "His eyes grow dim because of all his foes.",
      "indices": [
       5,
       6,
@@ -290,7 +298,7 @@
    "scripture": "Depart from me, all you workers of iniquity, for the LORD has heard my weeping.",
    "lines": [
     {
-     "text": "The psalm says, “Depart from me, all you workers of iniquity” — in Hebrew, “sûrû mimmennî,” turn away from me, “kol-pōʿălê ʾāwen,” the same words as “You hate all workers of iniquity” (5:5). The man who was weeping now speaks up and sends the evildoers away.",
+     "text": "David tells all workers of iniquity, people who do evil, to depart from him.",
      "indices": [
       0,
       1,
@@ -303,7 +311,7 @@
      ]
     },
     {
-     "text": "The psalm says, “for the LORD has heard my weeping.” — in Hebrew, “shāmaʿ YHWH qôl bikyî,” the LORD has heard the sound of my weeping; “qôl” is the same word as “Attend to the sound of my cry” (5:2), and the verb is written as done. Nothing has changed yet that he can see, but he knows his tears were heard.",
+     "text": "The LORD has heard David's weeping.",
      "indices": [
       8,
       9,
@@ -323,7 +331,7 @@
    "scripture": "The LORD has heard my cry for mercy; the LORD accepts my prayer.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD has heard my cry for mercy” — in Hebrew, “shāmaʿ,” has heard, said a second time, and “teḥinnātî,” my plea for grace, from the same root as “Be merciful to me, O LORD” (6:2). He asked for grace; now he says the plea was heard.",
+     "text": "The LORD has heard David's cry for mercy.",
      "indices": [
       0,
       1,
@@ -336,7 +344,7 @@
      ]
     },
     {
-     "text": "The psalm says, “the LORD accepts my prayer.” — in Hebrew, “tepillātî yiqqāḥ,” my prayer He takes, He receives it; “tepillāh” is the same word as “show me grace and hear my prayer” (4:1). The prayer did not fall to the ground; the LORD took it up.",
+     "text": "The LORD accepts David's prayer.",
      "indices": [
       8,
       9,
@@ -354,7 +362,7 @@
    "scripture": "All my enemies will be ashamed and dismayed; they will turn back in sudden disgrace.",
    "lines": [
     {
-     "text": "The psalm says, “All my enemies will be ashamed and dismayed” — in Hebrew, “kol-ʾōyebāy,” all my enemies, the same words as “Strike all my enemies on the jaw” (3:7), and “weyibbāhălû meʾōd,” they will be shaken very much, the same words as “My soul is deeply distressed” (6:3). The shaking he felt passes over to those against him.",
+     "text": "All David's enemies will be ashamed and dismayed.",
      "indices": [
       0,
       1,
@@ -367,7 +375,7 @@
      ]
     },
     {
-     "text": "The psalm says, “they will turn back in sudden disgrace.” — in Hebrew, turn back is “yāshūbû,” the same word as “Turn, O LORD” (6:4), shame is “yēbōshû,” said a second time, and sudden is “rāgaʿ,” in a blink. He asked the LORD to turn back to him; now it is his enemies who turn back, and in a moment.",
+     "text": "They will turn back in sudden disgrace.",
      "indices": [
       8,
       9,

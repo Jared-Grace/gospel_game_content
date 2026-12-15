@@ -23,7 +23,7 @@
      ]
     },
     {
-     "text": "The mighty angel was wrapped in a cloud.",
+     "text": "The angel was wrapped in a cloud.",
      "indices": [
       10,
       11,
@@ -32,7 +32,7 @@
      ]
     },
     {
-     "text": "A rainbow was over the mighty angel's head.",
+     "text": "A rainbow was above his head.",
      "indices": [
       14,
       15,
@@ -43,7 +43,7 @@
      ]
     },
     {
-     "text": "The mighty angel's face was like the sun.",
+     "text": "His face was like the sun.",
      "indices": [
       20,
       21,
@@ -54,7 +54,13 @@
      ]
     },
     {
-     "text": "The mighty angel's legs were like pillars of fire.",
+     "text": "A pillar is a tall post.",
+     "indices": [
+      31
+     ]
+    },
+    {
+     "text": "His legs were like pillars of fire.",
      "indices": [
       26,
       27,
@@ -64,19 +70,6 @@
       31,
       32,
       33
-     ]
-    },
-    {
-     "text": "The rainbow recalls the rainbow around God's throne and God's promise of mercy to Noah.",
-     "indices": [
-      16
-     ]
-    },
-    {
-     "text": "Some read the mighty angel as Christ, and many read the mighty angel as an angel who carries Christ's glory.",
-     "indices": [
-      4,
-      5
      ]
     }
    ]
@@ -88,7 +81,13 @@
    "scripture": "He held in his hand a small scroll, which lay open. He placed his right foot on the sea and his left foot on the land.",
    "lines": [
     {
-     "text": "The mighty angel held a little scroll in the mighty angel's hand.",
+     "text": "A scroll is a long roll of paper for writing.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "He held a small scroll in his hand.",
      "indices": [
       0,
       1,
@@ -101,7 +100,7 @@
      ]
     },
     {
-     "text": "The little scroll had been opened.",
+     "text": "The scroll lay open.",
      "indices": [
       8,
       9,
@@ -109,7 +108,7 @@
      ]
     },
     {
-     "text": "The mighty angel set the right foot on the sea and the left foot on the land.",
+     "text": "He placed his right foot on the sea.",
      "indices": [
       11,
       12,
@@ -118,20 +117,18 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "He placed his left foot on the land.",
+     "indices": [
       19,
       20,
       21,
       22,
       23,
       24,
-      25
-     ]
-    },
-    {
-     "text": "Standing on sea and land shows that the message is for the whole world.",
-     "indices": [
-      18,
       25
      ]
     }
@@ -144,7 +141,7 @@
    "scripture": "Then he cried out in a loud voice like the roar of a lion. And when he cried out, the seven thunders sounded their voices.",
    "lines": [
     {
-     "text": "The mighty angel cried out with a loud voice, like a lion roars.",
+     "text": "He cried out in a loud voice.",
      "indices": [
       0,
       1,
@@ -153,7 +150,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "His voice was like the roar of a lion.",
+     "indices": [
       8,
       9,
       10,
@@ -163,7 +165,7 @@
      ]
     },
     {
-     "text": "When the mighty angel cried out, the seven thunders spoke with their own voices.",
+     "text": "When he cried out, the seven thunders sounded their voices.",
      "indices": [
       14,
       15,
@@ -177,19 +179,6 @@
       23,
       24
      ]
-    },
-    {
-     "text": "The prophet Amos wrote, “The lion has roared; who will not fear? The Lord God has spoken; who can but prophesy?”",
-     "indices": [
-      10,
-      13
-     ]
-    },
-    {
-     "text": "In the Psalms, the voice of the Lord is like thunder.",
-     "indices": [
-      21
-     ]
     }
    ]
   },
@@ -200,14 +189,19 @@
    "scripture": "When the seven thunders had spoken, I was about to put it in writing. But I heard a voice from heaven saying, “Seal up what the seven thunders have said, and do not write it down.”",
    "lines": [
     {
-     "text": "When the seven thunders spoke, John was about to write.",
+     "text": "The seven thunders spoke.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "John was about to write it down.",
+     "indices": [
       6,
       7,
       8,
@@ -219,7 +213,7 @@
      ]
     },
     {
-     "text": "John heard a voice from heaven.",
+     "text": "But John heard a voice from heaven.",
      "indices": [
       14,
       15,
@@ -227,13 +221,13 @@
       17,
       18,
       19,
-      20
+      20,
+      21
      ]
     },
     {
-     "text": "The voice from heaven said, “Seal up what the seven thunders said, and do not write it down.”",
+     "text": "The voice said, “Seal up, keep secret, what the seven thunders have said.”",
      "indices": [
-      21,
       22,
       23,
       24,
@@ -241,26 +235,18 @@
       26,
       27,
       28,
-      29,
+      29
+     ]
+    },
+    {
+     "text": "The voice said, “Do not write it down.”",
+     "indices": [
       30,
       31,
       32,
       33,
       34,
       35
-     ]
-    },
-    {
-     "text": "God does not reveal everything, and Moses wrote, “The secret things belong to the Lord our God.”",
-     "indices": [
-      22,
-      33
-     ]
-    },
-    {
-     "text": "What God has revealed is enough for us to trust God and obey God.",
-     "indices": [
-      24
      ]
     }
    ]
@@ -272,7 +258,7 @@
    "scripture": "Then the angel I had seen standing on the sea and on the land lifted up his right hand to heaven.",
    "lines": [
     {
-     "text": "John had seen the mighty angel standing on the sea and on the land.",
+     "text": "The angel stood on the sea and on the land.",
      "indices": [
       0,
       1,
@@ -291,7 +277,7 @@
      ]
     },
     {
-     "text": "The mighty angel raised the right hand toward heaven.",
+     "text": "The angel lifted up his right hand to heaven.",
      "indices": [
       14,
       15,
@@ -300,13 +286,6 @@
       18,
       19,
       20
-     ]
-    },
-    {
-     "text": "Raising the hand was the way a person took a solemn oath.",
-     "indices": [
-      14,
-      18
      ]
     }
    ]
@@ -318,7 +297,13 @@
    "scripture": "And he swore by Him who lives forever and ever, who created heaven and everything in it, the earth and everything in it, and the sea and everything in it: “There will be no more delay!",
    "lines": [
     {
-     "text": "The mighty angel swore by the One who lives forever and ever.",
+     "text": "To swear is to make a solemn promise.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "He swore by Him who lives forever and ever.",
      "indices": [
       0,
       1,
@@ -333,7 +318,7 @@
      ]
     },
     {
-     "text": "God created heaven and everything in heaven.",
+     "text": "God created heaven and everything in it.",
      "indices": [
       10,
       11,
@@ -345,7 +330,7 @@
      ]
     },
     {
-     "text": "God created the earth and everything on the earth.",
+     "text": "God created the earth and everything in it.",
      "indices": [
       17,
       18,
@@ -356,7 +341,7 @@
      ]
     },
     {
-     "text": "God created the sea and everything in the sea.",
+     "text": "God created the sea and everything in it.",
      "indices": [
       23,
       24,
@@ -368,26 +353,13 @@
      ]
     },
     {
-     "text": "The mighty angel swore, “There will be no more delay!”",
+     "text": "The angel said, “There will be no more delay!”",
      "indices": [
       30,
       31,
       32,
       33,
       34,
-      35
-     ]
-    },
-    {
-     "text": "The Creator of everything is the One who can bring history to its end.",
-     "indices": [
-      11
-     ]
-    },
-    {
-     "text": "The martyrs asked, “How long?”, and now the answer comes: no more delay.",
-     "indices": [
-      33,
       35
      ]
     }
@@ -400,7 +372,7 @@
    "scripture": "But in the days of the voice of the seventh angel, when he is about to sound his trumpet, the mystery of God will be fulfilled, just as He proclaimed to His servants the prophets.”",
    "lines": [
     {
-     "text": "In the days when the seventh angel is about to blow the seventh trumpet, the mystery of God is completed.",
+     "text": "The seventh angel is about to sound his trumpet.",
      "indices": [
       0,
       1,
@@ -420,7 +392,18 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "A mystery is a secret that God makes known.",
+     "indices": [
+      20
+     ]
+    },
+    {
+     "text": "In those days the mystery of God will be fulfilled.",
+     "indices": [
       19,
       20,
       21,
@@ -431,7 +414,13 @@
      ]
     },
     {
-     "text": "God announced this good news to God's own servants, the prophets.",
+     "text": "A prophet speaks messages from God.",
+     "indices": [
+      34
+     ]
+    },
+    {
+     "text": "God proclaimed this to His servants the prophets.",
      "indices": [
       26,
       27,
@@ -443,19 +432,6 @@
       33,
       34
      ]
-    },
-    {
-     "text": "The word for announced is the word for telling good news, the gospel.",
-     "indices": [
-      29
-     ]
-    },
-    {
-     "text": "God's plan to save and set all things right will be finished, as God promised.",
-     "indices": [
-      20,
-      25
-     ]
     }
    ]
   },
@@ -466,9 +442,8 @@
    "scripture": "Then the voice that I had heard from heaven spoke to me again, saying, “Go, take the small scroll that lies open in the hand of the angel standing on the sea and on the land.”",
    "lines": [
     {
-     "text": "The voice John had heard from heaven spoke to John again.",
+     "text": "John had heard a voice from heaven.",
      "indices": [
-      0,
       1,
       2,
       3,
@@ -476,22 +451,33 @@
       5,
       6,
       7,
-      8,
-      9,
-      10,
-      11,
-      12
+      8
      ]
     },
     {
-     "text": "The voice from heaven said, “Go, take the scroll that has been opened in the hand of the angel standing on the sea and on the land.”",
+     "text": "The voice spoke to John again.",
      "indices": [
-      13,
+      0,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "The voice said, “Go, take the small scroll.”",
+     "indices": [
       14,
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "The scroll lies open in the hand of the angel.",
+     "indices": [
       19,
       20,
       21,
@@ -500,7 +486,12 @@
       24,
       25,
       26,
-      27,
+      27
+     ]
+    },
+    {
+     "text": "The angel stands on the sea and on the land.",
+     "indices": [
       28,
       29,
       30,
@@ -509,13 +500,6 @@
       33,
       34,
       35
-     ]
-    },
-    {
-     "text": "God does not only show John the message; God hands the message to John to carry.",
-     "indices": [
-      15,
-      18
      ]
     }
    ]
@@ -527,14 +511,19 @@
    "scripture": "And I went to the angel and said, “Give me the small scroll.” “Take it and eat it,” he said. “It will make your stomach bitter, but in your mouth it will be as sweet as honey.”",
    "lines": [
     {
-     "text": "John went to the mighty angel and said, “Give me the little scroll.”",
+     "text": "John went to the angel.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "John said, “Give me the small scroll.”",
+     "indices": [
       6,
       7,
       8,
@@ -545,7 +534,7 @@
      ]
     },
     {
-     "text": "The mighty angel said to John, “Take the little scroll and eat the little scroll.”",
+     "text": "The angel said, “Take it and eat it.”",
      "indices": [
       13,
       14,
@@ -557,14 +546,19 @@
      ]
     },
     {
-     "text": "The mighty angel said, “The little scroll will make your stomach bitter, but in your mouth the little scroll will be sweet as honey.”",
+     "text": "The angel said, “It will make your stomach bitter.”",
      "indices": [
       20,
       21,
       22,
       23,
       24,
-      25,
+      25
+     ]
+    },
+    {
+     "text": "The angel said, “In your mouth it will be as sweet as honey.”",
+     "indices": [
       26,
       27,
       28,
@@ -577,19 +571,6 @@
       35,
       36
      ]
-    },
-    {
-     "text": "Ezekiel also ate a scroll from God, and the scroll was sweet as honey in Ezekiel's mouth.",
-     "indices": [
-      16,
-      36
-     ]
-    },
-    {
-     "text": "To eat the scroll is to take God's word deep inside before speaking God's word.",
-     "indices": [
-      16
-     ]
     }
    ]
   },
@@ -600,7 +581,7 @@
    "scripture": "So I took the small scroll from the angel’s hand and ate it; and it was as sweet as honey in my mouth, but when I had eaten it, my stomach turned bitter.",
    "lines": [
     {
-     "text": "John took the little scroll from the mighty angel's hand and ate the little scroll.",
+     "text": "John took the small scroll from the angel's hand.",
      "indices": [
       0,
       1,
@@ -611,14 +592,19 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "John ate it.",
+     "indices": [
       10,
       11,
       12
      ]
     },
     {
-     "text": "In John's mouth the little scroll was sweet as honey.",
+     "text": "It was as sweet as honey in John's mouth.",
      "indices": [
       13,
       14,
@@ -633,7 +619,7 @@
      ]
     },
     {
-     "text": "When John had eaten the little scroll, John's stomach was made bitter.",
+     "text": "After John had eaten it, his stomach turned bitter.",
      "indices": [
       23,
       24,
@@ -646,18 +632,6 @@
       31,
       32
      ]
-    },
-    {
-     "text": "Many read the sweetness as the joy of God's word and God's final victory.",
-     "indices": [
-      17
-     ]
-    },
-    {
-     "text": "Many read the bitterness as the pain of the judgment and the suffering the message brings.",
-     "indices": [
-      32
-     ]
     }
    ]
   },
@@ -668,7 +642,13 @@
    "scripture": "And they told me, “You must prophesy again about many peoples and nations and tongues and kings.”",
    "lines": [
     {
-     "text": "Voices said to John, “You must prophesy again about many peoples, nations, languages and kings.”",
+     "text": "To prophesy is to speak a message from God.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "They told John, “You must prophesy again.”",
      "indices": [
       0,
       1,
@@ -677,29 +657,36 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "John must prophesy about many peoples.",
+     "indices": [
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "John must prophesy about nations.",
+     "indices": [
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "John must prophesy about tongues, languages.",
+     "indices": [
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "John must prophesy about kings.",
+     "indices": [
       15,
       16
-     ]
-    },
-    {
-     "text": "Prophesy — to speak God's message that God has given, whether about now or about what is coming.",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "John's work is not finished; God's word must still reach the whole world.",
-     "indices": [
-      5,
-      7
      ]
     }
    ]

@@ -8,7 +8,13 @@
    "scripture": "A Maskil of Ethan the Ezrahite.",
    "lines": [
     {
-     "text": "The psalm’s title says, “A Maskil of Ethan the Ezrahite.” — in Hebrew, “maśkîl lêʾêtān hāʾezrāḥî,” a teaching psalm of Ethan the Ezrahite. This long psalm praises God’s promise to David, then grieves that the promise seems broken. It holds both together before God.",
+     "text": "A Maskil is a kind of psalm, perhaps a teaching song.",
+     "indices": [
+      1
+     ]
+    },
+    {
+     "text": "This is a Maskil of Ethan the Ezrahite.",
      "indices": [
       0,
       1,
@@ -27,7 +33,14 @@
    "scripture": "I will sing of the loving devotion of the LORD forever; with my mouth I will proclaim Your faithfulness to all generations.",
    "lines": [
     {
-     "text": "The psalm says, “I will sing of the loving devotion of the LORD forever; with my mouth I will proclaim Your faithfulness to all generations.” — in Hebrew, “ḥasdê yhwh ʿôlām ʾāshîrāh ledōr wādōr ʾôdîaʿ ʾĕmûnātekā bepî,” the steadfast loves of the LORD forever I will sing; to generation and generation I will make known Your faithfulness with my mouth. Two words lead this psalm: “ḥesed,” loyal love, and “ʾĕmûnāh,” faithfulness. Both come back again and again.",
+     "text": "Loving devotion is God's faithful, loyal love.",
+     "indices": [
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Ethan will sing of the loving devotion of the LORD forever.",
      "indices": [
       0,
       1,
@@ -39,7 +52,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "With his mouth Ethan will proclaim God's faithfulness to all generations.",
+     "indices": [
       11,
       12,
       13,
@@ -62,7 +80,7 @@
    "scripture": "For I have said, “Loving devotion is built up forever; in the heavens You establish Your faithfulness.”",
    "lines": [
     {
-     "text": "The psalm says, “For I have said, “Loving devotion is built up forever; in the heavens You establish Your faithfulness.”” — in Hebrew, “kî-ʾāmartî ʿôlām ḥesed yibbāneh shāmayim tākin ʾĕmûnātekā bāhem,” for I said, forever love will be built; the heavens, You set Your faithfulness in them. God’s love is pictured as a building that keeps rising. His faithfulness is as fixed as the sky.",
+     "text": "Ethan has said that loving devotion is built up forever.",
      "indices": [
       0,
       1,
@@ -73,7 +91,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "In the heavens God establishes His faithfulness.",
+     "indices": [
       10,
       11,
       12,
@@ -94,7 +117,13 @@
    "scripture": "You said, “I have made a covenant with My chosen one, I have sworn to David My servant: ‘I will establish your offspring forever and build up your throne for all generations.’ ” Selah The heavens praise Your wonders, O LORD— Your faithfulness as well— in the assembly of the holy ones.",
    "lines": [
     {
-     "text": "The psalm says, “You said, “I have made a covenant with My chosen one, I have sworn to David My servant” — in Hebrew, “kāratî berît libḥîrî nishbaʿtî ledāwid ʿabdî,” I cut a covenant with My chosen one; I swore to David My servant. The Hebrew has no “You said”; the BSB adds it to show God is speaking. A covenant is a binding promise. God swore it.",
+     "text": "A covenant is a binding agreement.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "God said, \"I have made a covenant with My chosen one.\"",
      "indices": [
       0,
       1,
@@ -106,7 +135,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "God said, \"I have sworn to David My servant.\"",
+     "indices": [
       11,
       12,
       13,
@@ -117,14 +151,25 @@
      ]
     },
     {
-     "text": "The psalm says, “‘I will establish your offspring forever and build up your throne for all generations.’ ” Selah” — in Hebrew, “ʿad-ʿôlām ʾākîn zarʿekā ûbānîtî ledōr-wādôr kisʾăkā selāh,” forever I will make firm your seed, and build your throne to all generations. The same word “build” as in verse 2. God’s love is built forever, and so is David’s throne.",
+     "text": "Offspring are children and descendants.",
+     "indices": [
+      22
+     ]
+    },
+    {
+     "text": "God swore, \"I will establish your offspring forever.\"",
      "indices": [
       18,
       19,
       20,
       21,
       22,
-      23,
+      23
+     ]
+    },
+    {
+     "text": "God swore, \"I will build up your throne for all generations.\"",
+     "indices": [
       24,
       25,
       26,
@@ -133,12 +178,17 @@
       29,
       30,
       31,
-      32,
+      32
+     ]
+    },
+    {
+     "text": "Selah is a word in the psalms that may mean pause.",
+     "indices": [
       33
      ]
     },
     {
-     "text": "The psalm says, “The heavens praise Your wonders, O LORD Your faithfulness as well in the assembly of the holy ones.” — in Hebrew, “weyôdû shāmayim pilʾăkā yhwh ʾap-ʾĕmûnātekā biqhal qedōshîm,” and the heavens will thank Your wonder, LORD, also Your faithfulness in the gathering of the holy ones. The holy ones are heavenly beings. Heaven itself praises God’s faithfulness.",
+     "text": "The heavens praise the LORD's wonders.",
      "indices": [
       34,
       35,
@@ -146,7 +196,19 @@
       37,
       38,
       39,
-      40,
+      40
+     ]
+    },
+    {
+     "text": "The holy ones are the beings of heaven around God.",
+     "indices": [
+      50,
+      51
+     ]
+    },
+    {
+     "text": "The LORD's faithfulness is praised in the assembly of the holy ones.",
+     "indices": [
       41,
       42,
       43,
@@ -169,7 +231,7 @@
    "scripture": "For who in the skies can compare with the LORD? Who among the heavenly beings is like the LORD?",
    "lines": [
     {
-     "text": "The psalm says, “For who in the skies can compare with the LORD? Who among the heavenly beings is like the LORD?” — in Hebrew, “kî mî vashshaḥaq yaʿărōk layhwh yidmeh layhwh bibnê ʾēlîm,” for who in the clouds can be ranked with the LORD, be like the LORD among the sons of the mighty? Even the highest heavenly beings are nothing beside Him.",
+     "text": "Who in the skies can compare with the LORD?",
      "indices": [
       0,
       1,
@@ -180,7 +242,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "Who among the heavenly beings is like the LORD?",
+     "indices": [
       10,
       11,
       12,
@@ -201,7 +268,13 @@
    "scripture": "In the council of the holy ones, God is greatly feared, and awesome above all who surround Him.",
    "lines": [
     {
-     "text": "The psalm says, “In the council of the holy ones, God is greatly feared, and awesome above all who surround Him.” — in Hebrew, “ʾēl naʿărāts besôd-qedōshîm rabbāh wenôrāʾ ʿal-kol-sebîbāyw,” God is dreaded in the council of the holy ones, great and feared above all around Him. Those closest to God fear Him most. Nearness to Him brings awe, not casualness.",
+     "text": "A council is a meeting of leaders.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "In the council of the holy ones, God is greatly feared.",
      "indices": [
       0,
       1,
@@ -213,7 +286,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "God is awesome above all who surround Him.",
+     "indices": [
       11,
       12,
       13,
@@ -232,7 +310,13 @@
    "scripture": "O LORD God of Hosts, who is like You? O mighty LORD, Your faithfulness surrounds You.",
    "lines": [
     {
-     "text": "The psalm says, “O LORD God of Hosts, who is like You? O mighty LORD, Your faithfulness surrounds You.” — in Hebrew, “yhwh ʾĕlōhê tsebāʾôt mî-kāmôkā ḥăsîn yāh weʾĕmûnātekā sebîbôtêkā,” LORD God of armies, who is like You, strong one, Yah? And Your faithfulness is all around You. Faithfulness is pictured like a robe or a guard around God. He is never without it.",
+     "text": "Hosts are armies, the armies of heaven.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "Who is like the LORD God of Hosts?",
      "indices": [
       0,
       1,
@@ -242,10 +326,20 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "The LORD is mighty.",
+     "indices": [
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "The LORD's faithfulness surrounds Him.",
+     "indices": [
       12,
       13,
       14,
@@ -261,13 +355,18 @@
    "scripture": "You rule the raging sea; when its waves mount up, You still them.",
    "lines": [
     {
-     "text": "The psalm says, “You rule the raging sea; when its waves mount up, You still them.” — in Hebrew, “ʾattāh môshēl begēʾût hayyām beśôʾ gallāyw ʾattāh teshabbeḥēm,” You rule over the pride of the sea; when its waves rise, You calm them. To the ancients, the sea was chaos. God commands it. Compare “You stilled the roaring of the seas, the pounding of their waves, and the tumult of the nations.” (65:7).",
+     "text": "God rules the raging sea.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "When its waves mount up, God stills them.",
+     "indices": [
       5,
       6,
       7,
@@ -287,21 +386,39 @@
    "scripture": "You crushed Rahab like a carcass; You scattered Your enemies with Your mighty arm.",
    "lines": [
     {
-     "text": "The psalm says, “You crushed Rahab like a carcass; You scattered Your enemies with Your mighty arm.” — in Hebrew, “ʾattāh dikkîtā kehālāl rāhab bizrôaʿ ʿuzzekā pizzartā ʾôyebêkā,” You crushed Rahab like one slain; with Your strong arm You scattered Your enemies. Readers differ on “Rahab” here: a picture of the sea’s chaos, or a name for Egypt, as in 87:4. Either way, no power can stand against God.",
+     "text": "Rahab here is a name for Egypt, or a sea monster.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "A carcass is a dead body.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "God crushed Rahab like a carcass.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "God scattered His enemies with His mighty arm.",
+     "indices": [
       6,
       7,
       8,
       9,
       10,
       11,
-      12
+      12,
+      13
      ]
     }
    ]
@@ -313,16 +430,26 @@
    "scripture": "The heavens are Yours, and also the earth. The earth and its fullness You founded.",
    "lines": [
     {
-     "text": "The psalm says, “The heavens are Yours, and also the earth. The earth and its fullness You founded.” — in Hebrew, “lekā shāmayim ʾap-lekā ʾārets tēbēl ûmelōʾāh ʾattāh yesadtām,” Yours are the heavens, also Yours is the earth; the world and all that fills it, You founded them. God owns everything because He made everything.",
+     "text": "The heavens are God's.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "The earth is also God's.",
+     "indices": [
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "God founded the earth and its fullness, all that fills it.",
+     "indices": [
       8,
       9,
       10,
@@ -341,13 +468,25 @@
    "scripture": "North and south You created; Tabor and Hermon shout for joy at Your name.",
    "lines": [
     {
-     "text": "The psalm says, “North and south You created; Tabor and Hermon shout for joy at Your name.” — in Hebrew, “tsāpôn weyāmîn ʾattāh berāʾtām tābôr weḥermôn beshimkā yerannēnû,” north and south, You created them; Tabor and Hermon sing for joy in Your name. Tabor and Hermon are two great mountains in Israel. Even mountains sing to their Maker.",
+     "text": "God created north and south.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Tabor and Hermon are mountains.",
+     "indices": [
+      5,
+      7
+     ]
+    },
+    {
+     "text": "Tabor and Hermon shout for joy at God's name.",
+     "indices": [
       5,
       6,
       7,
@@ -368,16 +507,32 @@
    "scripture": "Mighty is Your arm; strong is Your hand. Your right hand is exalted.",
    "lines": [
     {
-     "text": "The psalm says, “Mighty is Your arm; strong is Your hand. Your right hand is exalted.” — in Hebrew, “lekā zerôaʿ ʿim-gebûrāh tāʿōz yādekā tārûm yemînekā,” Yours is an arm with might; strong is Your hand, high is Your right hand. Arm, hand, right hand: three pictures of God’s power to act and to save.",
+     "text": "God's arm is mighty.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "God's hand is strong.",
+     "indices": [
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Exalted means lifted high.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "God's right hand is exalted.",
+     "indices": [
       8,
       9,
       10,
@@ -394,7 +549,7 @@
    "scripture": "Righteousness and justice are the foundation of Your throne; loving devotion and faithfulness go before You.",
    "lines": [
     {
-     "text": "The psalm says, “Righteousness and justice are the foundation of Your throne; loving devotion and faithfulness go before You.” — in Hebrew, “tsedeq ûmishpāṭ mekôn kisʾekā ḥesed weʾĕmet yeqaddemû pānêkā,” righteousness and justice are the base of Your throne; steadfast love and truth go before Your face. God’s power is never bare power. It rests on what is right, and love walks ahead of Him.",
+     "text": "Righteousness and justice are the foundation of God's throne.",
      "indices": [
       0,
       1,
@@ -404,7 +559,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Loving devotion and faithfulness go before God.",
+     "indices": [
       9,
       10,
       11,
@@ -423,7 +583,7 @@
    "scripture": "Blessed are those who know the joyful sound, who walk, O LORD, in the light of Your presence.",
    "lines": [
     {
-     "text": "The psalm says, “Blessed are those who know the joyful sound, who walk, O LORD, in the light of Your presence.” — in Hebrew, “ʾashrê hāʿām yôdeʿê terûʿāh yhwh beʾôr-pānêkā yehallēkûn,” happy is the people who know the shout; LORD, in the light of Your face they walk. “Terûʿāh” is the festival shout or trumpet blast. Happy are those who know how to rejoice in God, and live in His light.",
+     "text": "Blessed are those who know the joyful sound.",
      "indices": [
       0,
       1,
@@ -432,7 +592,14 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Blessed are those who walk in the light of the LORD's presence.",
+     "indices": [
+      0,
+      1,
       8,
       9,
       10,
@@ -454,7 +621,7 @@
    "scripture": "They rejoice in Your name all day long, and in Your righteousness they exult.",
    "lines": [
     {
-     "text": "The psalm says, “They rejoice in Your name all day long, and in Your righteousness they exult.” — in Hebrew, “beshimkā yegîlûn kol-hayyôm ûbetsidqātekā yārûmû,” in Your name they rejoice all the day, and in Your righteousness they are lifted up. Their joy is not in themselves. It is in who God is.",
+     "text": "They rejoice in God's name all day long.",
      "indices": [
       0,
       1,
@@ -463,7 +630,18 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "To exult is to rejoice greatly.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "They exult in God's righteousness.",
+     "indices": [
       8,
       9,
       10,
@@ -481,7 +659,7 @@
    "scripture": "For You are the glory of their strength, and by Your favor our horn is exalted.",
    "lines": [
     {
-     "text": "The psalm says, “For You are the glory of their strength, and by Your favor our horn is exalted.” — in Hebrew, “kî-tipʾeret ʿuzzāmô ʾāttāh ûbirtsōnekā tārûm qarnēnû,” for the beauty of their strength are You, and by Your favor our horn is raised. A horn is a picture of strength, like a bull’s horn held high. Their strength is a gift of God’s favor.",
+     "text": "God is the glory of their strength.",
      "indices": [
       0,
       1,
@@ -490,7 +668,18 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "A horn stands for strength.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "By God's favor our horn is exalted.",
+     "indices": [
       8,
       9,
       10,
@@ -510,7 +699,7 @@
    "scripture": "Surely our shield belongs to the LORD, and our king to the Holy One of Israel.",
    "lines": [
     {
-     "text": "The psalm says, “Surely our shield belongs to the LORD, and our king to the Holy One of Israel.” — in Hebrew, “kî layhwh māginnēnû weliqdôsh yiśrāʾēl malkēnû,” for to the LORD is our shield, and to the Holy One of Israel our king. “Our shield” is the king. Israel’s king belongs to God. That leads into the story of David.",
+     "text": "Surely our shield belongs to the LORD.",
      "indices": [
       0,
       1,
@@ -518,7 +707,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Our king belongs to the Holy One of Israel.",
+     "indices": [
       7,
       8,
       9,
@@ -539,7 +733,13 @@
    "scripture": "You once spoke in a vision; to Your godly ones You said, “I have bestowed help on a warrior; I have exalted one chosen from the people.",
    "lines": [
     {
-     "text": "The psalm says, “You once spoke in a vision; to Your godly ones You said” — in Hebrew, “ʾāz dibbartā beḥāzôn laḥăsîdêkā wattōʾmer,” then You spoke in a vision to Your faithful ones and said. Now the psalm tells the promise in God’s own words. It goes back to what God said through a prophet’s vision.",
+     "text": "A vision is something God shows a person, like a dream.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "God once spoke in a vision to His godly ones.",
      "indices": [
       0,
       1,
@@ -556,7 +756,13 @@
      ]
     },
     {
-     "text": "The psalm says, ““I have bestowed help on a warrior; I have exalted one chosen from the people.” — in Hebrew, “shiwwîtî ʿēzer ʿal-gibbôr hărîmôtî bāḥûr mēʿām,” I placed help on a mighty one; I lifted up a chosen one from the people. David came from among the people, a shepherd boy. God chose him and raised him.",
+     "text": "To bestow is to give.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "God said, \"I have bestowed help on a warrior.\"",
      "indices": [
       12,
       13,
@@ -564,7 +770,12 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "God said, \"I have exalted one chosen from the people.\"",
+     "indices": [
       19,
       20,
       21,
@@ -584,14 +795,25 @@
    "scripture": "I have found My servant David; with My sacred oil I have anointed him.",
    "lines": [
     {
-     "text": "The psalm says, “I have found My servant David; with My sacred oil I have anointed him.” — in Hebrew, “mātsāʾtî dāwid ʿabdî beshemen qodshî meshaḥtîw,” I found David My servant; with My holy oil I anointed him. Anointing with oil marked a king as chosen by God. “Anointed one” in Hebrew is “māshîaḥ.”",
+     "text": "God found His servant David.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "To anoint is to pour oil on someone to set him apart for God's work.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "God anointed David with His sacred oil.",
+     "indices": [
       6,
       7,
       8,
@@ -611,13 +833,24 @@
    "scripture": "My hand will sustain him; surely My arm will strengthen him.",
    "lines": [
     {
-     "text": "The psalm says, “My hand will sustain him; surely My arm will strengthen him.” — in Hebrew, “ʾăsher yādî tikkôn ʿimmô ʾap-zerôʿî teʾammetsennû,” with whom My hand will be firm; also My arm will strengthen him. The same arm and hand that rule the sea (89:13) now hold up God’s king.",
+     "text": "To sustain is to hold up and keep going.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "God's hand will sustain David.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Surely God's arm will strengthen David.",
+     "indices": [
       5,
       6,
       7,
@@ -635,18 +868,36 @@
    "scripture": "No enemy will exact tribute; no wicked man will oppress him.",
    "lines": [
     {
-     "text": "The psalm says, “No enemy will exact tribute; no wicked man will oppress him.” — in Hebrew, “lōʾ-yashshīʾ ʾôyēb bô ûben-ʿawlāh lōʾ yeʿannennû,” no enemy will trick him, and no son of wickedness will afflict him. Readers differ on “yashshîʾ”: to deceive or to demand payment. God promised to guard His king.",
+     "text": "Tribute is money a ruler is forced to pay.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "No enemy will exact, demand, tribute from David.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "To oppress is to crush with cruel power.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "No wicked man will oppress David.",
+     "indices": [
       5,
       6,
       7,
       8,
-      9
+      9,
+      10
      ]
     }
    ]
@@ -658,7 +909,7 @@
    "scripture": "I will crush his foes before him and strike down those who hate him.",
    "lines": [
     {
-     "text": "The psalm says, “I will crush his foes before him and strike down those who hate him.” — in Hebrew, “wekattôtî mippānāyw tsārāyw ûmeśanʾāyw ʾeggôp,” I will beat down his foes before him and strike those hating him. The fighting is God’s. He says “I will.” The king’s victory would be God’s doing.",
+     "text": "God will crush David's foes before him.",
      "indices": [
       0,
       1,
@@ -666,7 +917,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "God will strike down those who hate David.",
+     "indices": [
       7,
       8,
       9,
@@ -685,7 +941,7 @@
    "scripture": "My faithfulness and loving devotion will be with him, and through My name his horn will be exalted.",
    "lines": [
     {
-     "text": "The psalm says, “My faithfulness and loving devotion will be with him, and through My name his horn will be exalted.” — in Hebrew, “weʾĕmûnātî weḥasdî ʿimmô ûbishmî tārûm qarnô,” My faithfulness and My steadfast love will be with him, and in My name his horn will rise. The two great words of the psalm again. What the singer praised in God, God promises to give the king.",
+     "text": "God's faithfulness and loving devotion will be with David.",
      "indices": [
       0,
       1,
@@ -695,7 +951,18 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "A horn stands for strength.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "Through God's name David's horn will be exalted.",
+     "indices": [
       9,
       10,
       11,
@@ -716,7 +983,7 @@
    "scripture": "I will set his hand over the sea, and his right hand upon the rivers.",
    "lines": [
     {
-     "text": "The psalm says, “I will set his hand over the sea, and his right hand upon the rivers.” — in Hebrew, “weśamtî bayyām yādô ûbannehārôt yemînô,” I will put his hand on the sea and his right hand on the rivers. God rules the sea (89:9). Now He shares that rule with His king. The king’s reach would be wide, from sea to river.",
+     "text": "God will set David's hand over the sea.",
      "indices": [
       0,
       1,
@@ -725,7 +992,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "God will set David's right hand upon the rivers.",
+     "indices": [
       8,
       9,
       10,
@@ -744,7 +1016,7 @@
    "scripture": "He will call to Me, ‘You are my Father, my God, the Rock of my salvation.’",
    "lines": [
     {
-     "text": "The psalm says, “He will call to Me, ‘You are my Father, my God, the Rock of my salvation.’” — in Hebrew, “hûʾ yiqrāʾēnî ʾābî ʾāttāh ʾēlî wetsûr yeshûʿātî,” he will call Me, My Father are You, my God and the rock of my salvation. The king would be like a son to God. That is a close, family bond, not only a ruler and his lord.",
+     "text": "David will call to God, \"You are my Father.\"",
      "indices": [
       0,
       1,
@@ -754,7 +1026,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "David will call God his God, the Rock of his salvation.",
+     "indices": [
       9,
       10,
       11,
@@ -773,7 +1050,13 @@
    "scripture": "I will indeed appoint him as My firstborn, the highest of the kings of the earth.",
    "lines": [
     {
-     "text": "The psalm says, “I will indeed appoint him as My firstborn, the highest of the kings of the earth.” — in Hebrew, “ʾap-ʾānî bekôr ʾettenēhû ʿelyôn lemalkê-ʾārets,” I also will make him firstborn, highest of the kings of the earth. “Firstborn” means first in rank and honor, the heir. “ʿElyôn,” highest, is the word used for God as Most High. God shares honor with His king.",
+     "text": "The firstborn is the son with the first place and honor.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "God will indeed appoint David as His firstborn.",
      "indices": [
       0,
       1,
@@ -782,7 +1065,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "David will be the highest of the kings of the earth.",
+     "indices": [
       8,
       9,
       10,
@@ -802,7 +1090,7 @@
    "scripture": "I will forever preserve My loving devotion for him, and My covenant with him will stand fast.",
    "lines": [
     {
-     "text": "The psalm says, “I will forever preserve My loving devotion for him, and My covenant with him will stand fast.” — in Hebrew, “leʿôlām ʾeshmôr-lô ḥasdî ûberîtî neʾĕmenet lô,” forever I will keep for him My steadfast love, and My covenant will be firm for him. “Neʾĕmenet” is from the same root as faithfulness and amen. The covenant is reliable.",
+     "text": "God will forever preserve His loving devotion for David.",
      "indices": [
       0,
       1,
@@ -812,7 +1100,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "God's covenant with David will stand fast.",
+     "indices": [
       9,
       10,
       11,
@@ -832,14 +1125,25 @@
    "scripture": "I will establish his line forever, his throne as long as the heavens endure.",
    "lines": [
     {
-     "text": "The psalm says, “I will establish his line forever, his throne as long as the heavens endure.” — in Hebrew, “weśamtî lāʿad zarʿô wekisʾô kîmê shāmāyim,” I will set his seed forever, and his throne like the days of the heavens. As long as the sky lasts, so will David’s line. A promise as sure as heaven.",
+     "text": "David's line is his family of descendants.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "God will establish David's line forever.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "David's throne will last as long as the heavens endure.",
+     "indices": [
       6,
       7,
       8,
@@ -861,14 +1165,19 @@
    "scripture": "If his sons forsake My law and do not walk in My judgments, if they violate My statutes and fail to keep My commandments, I will attend to their transgression with the rod, and to their iniquity with stripes.",
    "lines": [
     {
-     "text": "The psalm says, “If his sons forsake My law and do not walk in My judgments” — in Hebrew, “ʾim-yaʿazbû bānāyw tôrātî ûbemishpāṭay lōʾ yēlēkûn,” if his sons forsake My instruction and do not walk in My rules. God knew David’s sons might fail. The promise was made with that in view.",
+     "text": "David's sons might forsake God's law.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "They might not walk in God's judgments.",
+     "indices": [
       6,
       7,
       8,
@@ -879,13 +1188,24 @@
      ]
     },
     {
-     "text": "The psalm says, “if they violate My statutes and fail to keep My commandments” — in Hebrew, “ʾim-ḥuqqōtay yeḥallēlû ûmitswōtay lōʾ yishmōrû,” if they profane My statutes and do not keep My commands. “Ḥillēl” is to profane, to treat holy things as common.",
+     "text": "Statutes are laws.",
+     "indices": [
+      17
+     ]
+    },
+    {
+     "text": "They might violate God's statutes.",
      "indices": [
       13,
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "They might fail to keep God's commandments.",
+     "indices": [
       18,
       19,
       20,
@@ -895,7 +1215,19 @@
      ]
     },
     {
-     "text": "The psalm says, “I will attend to their transgression with the rod, and to their iniquity with stripes.” — in Hebrew, “ûpāqadtî beshēbeṭ pishʿām ûbinegāʿîm ʿăwōnām,” I will visit their rebellion with a rod and their guilt with blows. God would discipline them like a father. Discipline is not the end of love. It is part of it.",
+     "text": "Transgression is breaking God's law.",
+     "indices": [
+      29
+     ]
+    },
+    {
+     "text": "A rod is a stick used to punish.",
+     "indices": [
+      32
+     ]
+    },
+    {
+     "text": "Then God will attend to their transgression with the rod.",
      "indices": [
       24,
       25,
@@ -905,7 +1237,24 @@
       29,
       30,
       31,
-      32,
+      32
+     ]
+    },
+    {
+     "text": "Iniquity means sin.",
+     "indices": [
+      36
+     ]
+    },
+    {
+     "text": "Stripes are the marks of beating.",
+     "indices": [
+      38
+     ]
+    },
+    {
+     "text": "God will attend to their iniquity with stripes.",
+     "indices": [
       33,
       34,
       35,
@@ -923,7 +1272,7 @@
    "scripture": "But I will not withdraw My loving devotion from him, nor ever betray My faithfulness.",
    "lines": [
     {
-     "text": "The psalm says, “But I will not withdraw My loving devotion from him, nor ever betray My faithfulness.” — in Hebrew, “weḥasdî lōʾ-ʾāpîr mēʿimmô welōʾ-ʾăshaqqēr beʾĕmûnātî,” but My steadfast love I will not break off from him, and I will not be false to My faithfulness. Here is the heart of the promise. Their sin brings the rod. It does not cancel God’s love.",
+     "text": "But God will not withdraw His loving devotion from David.",
      "indices": [
       0,
       1,
@@ -934,7 +1283,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "God will never betray His faithfulness.",
+     "indices": [
       10,
       11,
       12,
@@ -951,14 +1305,25 @@
    "scripture": "I will not violate My covenant or alter the utterance of My lips.",
    "lines": [
     {
-     "text": "The psalm says, “I will not violate My covenant or alter the utterance of My lips.” — in Hebrew, “lōʾ-ʾăḥallēl berîtî ûmôtsāʾ sepātay lōʾ ʾăshanneh,” I will not profane My covenant, and what went out of My lips I will not change. They might profane God’s statutes (89:31). God will not profane His covenant. His word does not change.",
+     "text": "God will not violate His covenant.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "An utterance is something spoken.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "God will not alter the utterance of His lips.",
+     "indices": [
       6,
       7,
       8,
@@ -980,7 +1345,7 @@
    "scripture": "Once and for all I have sworn by My holiness— I will not lie to David— his offspring shall endure forever, and his throne before Me like the sun, like the moon, established forever, a faithful witness in the sky.” Selah Now, however, You have spurned and rejected him; You are enraged by Your anointed one.",
    "lines": [
     {
-     "text": "The psalm says, “Once and for all I have sworn by My holiness I will not lie to David” — in Hebrew, “ʾaḥat nishbaʿtî beqodshî ʾim-ledāwid ʾăkazzēb,” once I swore by My holiness: I will not lie to David. God has no one higher to swear by. So He swears by His own holiness.",
+     "text": "Once and for all God has sworn by His holiness.",
      "indices": [
       0,
       1,
@@ -991,7 +1356,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "God will not lie to David.",
+     "indices": [
       10,
       11,
       12,
@@ -1001,13 +1371,18 @@
      ]
     },
     {
-     "text": "The psalm says, “his offspring shall endure forever, and his throne before Me like the sun, like the moon, established forever, a faithful witness in the sky.” Selah” — in Hebrew, “zarʿô leʿôlām yihyeh wekisʾô kashshemesh negdî keyārēaḥ yikkôn ʿôlām weʿēd bashshaḥaq neʾĕmān selāh,” his seed will be forever, and his throne like the sun before Me; like the moon it will be firm forever, a witness in the sky, faithful. Readers differ on whether the faithful witness is the moon or God Himself. Every night the sky testifies.",
+     "text": "David's offspring shall endure forever.",
      "indices": [
       16,
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "David's throne shall endure before God like the sun.",
+     "indices": [
       21,
       22,
       23,
@@ -1015,23 +1390,51 @@
       25,
       26,
       27,
-      28,
+      28
+     ]
+    },
+    {
+     "text": "It will be established forever like the moon.",
+     "indices": [
       29,
       30,
       31,
       32,
-      33,
+      33
+     ]
+    },
+    {
+     "text": "The moon is a faithful witness in the sky.",
+     "indices": [
       34,
       35,
       36,
       37,
       38,
-      39,
+      39
+     ]
+    },
+    {
+     "text": "Selah is a word in the psalms that may mean pause.",
+     "indices": [
       40
      ]
     },
     {
-     "text": "The psalm says, “Now, however, You have spurned and rejected him; You are enraged by Your anointed one.” — in Hebrew, “weʾattāh zānaḥtā wattimʾās hitʿabbartā ʿim-meshîḥekā,” but You, You rejected and refused; You became furious with Your anointed. Here the psalm turns sharply. After all the promises, the singer sees a fallen king. He speaks his pain to God.",
+     "text": "To spurn is to push away with scorn.",
+     "indices": [
+      45
+     ]
+    },
+    {
+     "text": "God's anointed is the king God chose and set apart.",
+     "indices": [
+      54,
+      55
+     ]
+    },
+    {
+     "text": "Now, however, Ethan says God has spurned and rejected His anointed king.",
      "indices": [
       41,
       42,
@@ -1040,7 +1443,12 @@
       45,
       46,
       47,
-      48,
+      48
+     ]
+    },
+    {
+     "text": "Ethan says God is enraged by His anointed one.",
+     "indices": [
       49,
       50,
       51,
@@ -1059,7 +1467,13 @@
    "scripture": "You have renounced the covenant with Your servant and sullied his crown in the dust.",
    "lines": [
     {
-     "text": "The psalm says, “You have renounced the covenant with Your servant and sullied his crown in the dust.” — in Hebrew, “nēʾartāh berît ʿabdekā ḥillaltā lāʾārets nizrô,” You spurned the covenant of Your servant; You profaned his crown to the ground. God had said, “I will not profane My covenant” (89:34). It looks to the singer as if God did. He holds God’s promise up to Him. That is bold, honest prayer.",
+     "text": "To renounce is to give up and turn away from.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "Ethan says God has renounced the covenant with His servant.",
      "indices": [
       0,
       1,
@@ -1068,7 +1482,18 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "To sully is to make dirty.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "Ethan says God has sullied the king's crown in the dust.",
+     "indices": [
       8,
       9,
       10,
@@ -1087,7 +1512,7 @@
    "scripture": "You have broken down all his walls; You have reduced his strongholds to rubble.",
    "lines": [
     {
-     "text": "The psalm says, “You have broken down all his walls; You have reduced his strongholds to rubble.” — in Hebrew, “pāratstā kol-gedērōtāyw śamtā mibtsārāyw meḥittāh,” You broke through all his walls; You made his fortresses a ruin. The king’s defenses are gone. The singer sees God’s hand behind the disaster.",
+     "text": "God has broken down all the king's walls.",
      "indices": [
       0,
       1,
@@ -1095,7 +1520,18 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Strongholds are strong, safe places.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "God has reduced his strongholds to rubble, broken stones.",
+     "indices": [
       7,
       8,
       9,
@@ -1114,14 +1550,31 @@
    "scripture": "All who pass by plunder him; he has become a reproach to his neighbors.",
    "lines": [
     {
-     "text": "The psalm says, “All who pass by plunder him; he has become a reproach to his neighbors.” — in Hebrew, “shassuhû kol-ʿōberê dārek hāyāh ḥerpāh lishkēnāyw,” all who pass on the road robbed him; he became a disgrace to his neighbors. A broken wall lets anyone walk in and take. The proud king is now a joke.",
+     "text": "To plunder is to rob by force.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "All who pass by plunder the king.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "A reproach is a shame and disgrace.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "The king has become a reproach to his neighbors.",
+     "indices": [
       6,
       7,
       8,
@@ -1141,7 +1594,7 @@
    "scripture": "You have exalted the right hand of his foes; You have made all his enemies rejoice.",
    "lines": [
     {
-     "text": "The psalm says, “You have exalted the right hand of his foes; You have made all his enemies rejoice.” — in Hebrew, “hărîmôtā yemîn tsārāyw hiśmaḥtā kol-ʾôyebāyw,” You raised the right hand of his foes; You made all his enemies glad. God had promised to raise the king’s right hand (89:25). Now it seems He raised the enemy’s instead.",
+     "text": "God has exalted the right hand of the king's foes.",
      "indices": [
       0,
       1,
@@ -1151,7 +1604,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "God has made all his enemies rejoice.",
+     "indices": [
       9,
       10,
       11,
@@ -1170,7 +1628,7 @@
    "scripture": "You have bent the edge of his sword and have not sustained him in battle.",
    "lines": [
     {
-     "text": "The psalm says, “You have bent the edge of his sword and have not sustained him in battle.” — in Hebrew, “ʾap-tāshîb tsûr ḥarbô welōʾ hăqēmōtô bammilḥāmāh,” also You turned back the edge of his sword, and did not make him stand in the battle. Readers differ on “tsûr” here: “edge” or “rock.” His weapon failed, and God did not hold him up.",
+     "text": "God has bent the edge of the king's sword.",
      "indices": [
       0,
       1,
@@ -1179,7 +1637,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "God has not sustained him in battle.",
+     "indices": [
       8,
       9,
       10,
@@ -1198,13 +1661,18 @@
    "scripture": "You have ended his splendor and cast his throne to the ground.",
    "lines": [
     {
-     "text": "The psalm says, “You have ended his splendor and cast his throne to the ground.” — in Hebrew, “hishbattā miṭṭehārô wekisʾô lāʾārets miggartāh,” You made his brightness cease and hurled his throne to the ground. The throne promised to last like the sun (89:36) now lies in the dust.",
+     "text": "God has ended the king's splendor.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "God has cast his throne to the ground.",
+     "indices": [
       5,
       6,
       7,
@@ -1224,7 +1692,7 @@
    "scripture": "You have cut short the days of his youth; You have covered him with shame. Selah How long, O LORD? Will You hide Yourself forever? Will Your wrath keep burning like fire?",
    "lines": [
     {
-     "text": "The psalm says, “You have cut short the days of his youth; You have covered him with shame. Selah” — in Hebrew, “hiqtsartā yemê ʿălûmāyw heʿĕṭîtā ʿālāyw bûshāh selāh,” You shortened the days of his youth; You wrapped him in shame. The king aged early or died young. Shame wrapped him like a cloak.",
+     "text": "God has cut short the days of the king's youth.",
      "indices": [
       0,
       1,
@@ -1234,28 +1702,54 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "God has covered him with shame.",
+     "indices": [
       9,
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "Selah is a word in the psalms that may mean pause.",
+     "indices": [
       15
      ]
     },
     {
-     "text": "The psalm says, “How long, O LORD? Will You hide Yourself forever? Will Your wrath keep burning like fire?” — in Hebrew, “ʿad-māh yhwh tissātēr lāneṣaḥ tibʿar kemô-ʾēsh ḥămātekā,” until when, LORD, will You hide Yourself forever, will Your wrath burn like fire? “How long” assumes there will be an end. Compare “How long, O LORD? Will You be angry forever? Will Your jealousy burn like fire?” (79:5).",
+     "text": "Ethan asked, \"How long, O LORD?\"",
      "indices": [
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "Ethan asked, \"Will You hide Yourself forever?\"",
+     "indices": [
       20,
       21,
       22,
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "Wrath is God's strong anger against sin.",
+     "indices": [
+      27
+     ]
+    },
+    {
+     "text": "Ethan asked, \"Will Your wrath keep burning like fire?\"",
+     "indices": [
       25,
       26,
       27,
@@ -1274,14 +1768,25 @@
    "scripture": "Remember the briefness of my lifespan! For what futility You have created all men!",
    "lines": [
     {
-     "text": "The psalm says, “Remember the briefness of my lifespan! For what futility You have created all men!” — in Hebrew, “zekor-ʾănî meh-ḥāled ʿal-mah-shāwʾ bārāʾtā kol-benê-ʾādām,” remember me, what my lifetime is; for what emptiness did You create all the sons of man? Life is short. If God waits too long, the singer will not see the promise kept. He asks God to act in time.",
+     "text": "Ethan asked God to remember how brief his lifespan is.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Futility is emptiness, with nothing gained.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "For what futility God has created all men!",
+     "indices": [
       6,
       7,
       8,
@@ -1302,7 +1807,7 @@
    "scripture": "What man can live and never see death? Can he deliver his soul from the power of Sheol? Selah Where, O Lord, is Your loving devotion of old, which You faithfully swore to David?",
    "lines": [
     {
-     "text": "The psalm says, “What man can live and never see death? Can he deliver his soul from the power of Sheol? Selah” — in Hebrew, “mî geber yiḥyeh welōʾ yirʾeh-māwet yemallēṭ napshô miyyad-sheʾôl selāh,” who is the man who will live and not see death, who will rescue his soul from the hand of Sheol? No one can save himself from death. Only God can.",
+     "text": "What man can live and never see death?",
      "indices": [
       0,
       1,
@@ -1311,60 +1816,18 @@
       4,
       5,
       6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18
+      7
      ]
     },
     {
-     "text": "The psalm says, “Where, O Lord, is Your loving devotion of old, which You faithfully swore to David?” — in Hebrew, “ʾayyēh ḥăsādêkā hāriʾshōnîm ʾădōnāy nishbaʿtā ledāwid beʾĕmûnātekā,” where are Your former steadfast loves, Lord, that You swore to David in Your faithfulness? The two great words again, now in a question. He still believes they are real. That is why he asks where they are.",
+     "text": "Sheol is the place of the dead.",
      "indices": [
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33
+      17
      ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "50",
-    "51"
-   ],
-   "scripture": "Remember, O Lord, the reproach of Your servants, which I bear in my heart from so many people— how Your enemies have taunted, O LORD, and have mocked every step of Your anointed one!",
-   "lines": [
+    },
     {
-     "text": "The psalm says, “Remember, O Lord, the reproach of Your servants, which I bear in my heart from so many people” — in Hebrew, “zekōr ʾădōnāy ḥerpat ʿăbādêkā śeʾētî beḥêqî kol-rabbîm ʿammîm,” remember, Lord, the scorn of Your servants; I carry in my chest all the many peoples. He carries the insults of the nations like a weight held close to his body.",
+     "text": "Can a man deliver his soul from the power of Sheol?",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
       8,
       9,
       10,
@@ -1378,7 +1841,81 @@
      ]
     },
     {
-     "text": "The psalm says, “how Your enemies have taunted, O LORD, and have mocked every step of Your anointed one!” — in Hebrew, “ʾăsher ḥērepû ʾôyebêkā yhwh ʾăsher ḥērepû ʿiqqebôt meshîḥekā,” with which Your enemies taunted, LORD, with which they taunted the footsteps of Your anointed. They mock everywhere the king walks. The singer calls them “Your enemies.” The shame touches God’s name, so he leaves it with God.",
+     "text": "Selah is a word in the psalms that may mean pause.",
+     "indices": [
+      18
+     ]
+    },
+    {
+     "text": "God faithfully swore His loving devotion to David.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "Ethan asked the Lord, \"Where is Your loving devotion of old?\"",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "50",
+    "51"
+   ],
+   "scripture": "Remember, O Lord, the reproach of Your servants, which I bear in my heart from so many people— how Your enemies have taunted, O LORD, and have mocked every step of Your anointed one!",
+   "lines": [
+    {
+     "text": "Ethan asked the Lord to remember the reproach of His servants.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Ethan bears in his heart the reproach from so many people.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "To taunt is to mock with cruel words.",
+     "indices": [
+      22
+     ]
+    },
+    {
+     "text": "The LORD's enemies have taunted.",
      "indices": [
       18,
       19,
@@ -1386,7 +1923,12 @@
       21,
       22,
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "They have mocked every step of the LORD's anointed one!",
+     "indices": [
       25,
       26,
       27,
@@ -1407,13 +1949,25 @@
    "scripture": "Blessed be the LORD forever! Amen and amen.",
    "lines": [
     {
-     "text": "The psalm says, “Blessed be the LORD forever! Amen and amen.” — in Hebrew, “bārûk yhwh leʿôlām ʾāmēn weʾāmēn,” blessed be the LORD forever, amen and amen. This blessing closes the third book of the Psalms. After all the questions, the last word is still praise. “ʾĀmēn” shares a root with faithfulness: it is true, it is firm.",
+     "text": "Blessed be the LORD forever!",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Amen means so be it.",
+     "indices": [
+      5,
+      7
+     ]
+    },
+    {
+     "text": "Amen and amen.",
+     "indices": [
       5,
       6,
       7

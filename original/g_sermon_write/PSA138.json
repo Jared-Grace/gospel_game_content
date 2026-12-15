@@ -8,7 +8,7 @@
    "scripture": "Of David.",
    "lines": [
     {
-     "text": "The psalm’s title says, “Of David.” — in Hebrew, “ledāwid,” of David. This begins the last group of psalms with David’s name, Psalms 138 to 145. After the songs of the exile, David’s voice of thanks returns.",
+     "text": "This psalm is by David.",
      "indices": [
       0,
       1
@@ -23,7 +23,7 @@
    "scripture": "I give You thanks with all my heart; before the gods I sing Your praises.",
    "lines": [
     {
-     "text": "The psalm says, “I give You thanks with all my heart; before the gods I sing Your praises.” — in Hebrew, “ʾôdkā bekol-libbî neged ʾĕlōhîm ʾăzammerekkā,” I thank You with all my heart; before gods I sing praise to You. Thanks with all the heart holds nothing back. “Before the gods” likely means boldly, in front of every rival power. David is not ashamed of his God.",
+     "text": "David gives the LORD thanks with all his heart.",
      "indices": [
       0,
       1,
@@ -32,7 +32,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Before the gods he sings the LORD's praises.",
+     "indices": [
       8,
       9,
       10,
@@ -51,7 +56,7 @@
    "scripture": "I bow down toward Your holy temple and give thanks to Your name for Your loving devotion and Your faithfulness; You have exalted Your name and Your word above all else.",
    "lines": [
     {
-     "text": "The psalm says, “I bow down toward Your holy temple and give thanks to Your name for Your loving devotion and Your faithfulness;” — in Hebrew, “ʾeshtaḥăweh ʾel-hêkal qodshekā weʾôdeh ʾet-shemekā ʿal-ḥasdekā weʿal-ʾămittekā,” I bow down toward Your holy temple and thank Your name for Your steadfast love and for Your truth. Love and faithfulness go together. God loves, and He keeps His word.",
+     "text": "David bows down toward the LORD's holy temple.",
      "indices": [
       0,
       1,
@@ -59,7 +64,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "He thanks the LORD's name for His loving devotion and His faithfulness.",
+     "indices": [
       7,
       8,
       9,
@@ -76,7 +86,7 @@
      ]
     },
     {
-     "text": "The psalm says, “You have exalted Your name and Your word above all else.” — in Hebrew, “kî-higdaltā ʿal-kol-shimkā ʾimrātekā,” for You have made great Your word above all Your name. The Hebrew is hard. It likely means God’s promise has gone beyond even all His fame. The BSB reads it as name and word lifted over everything. Either way, God did more than anyone expected.",
+     "text": "The LORD has exalted His name and His word above all else.",
      "indices": [
       20,
       21,
@@ -100,7 +110,7 @@
    "scripture": "On the day I called, You answered me; You emboldened me and strengthened my soul.",
    "lines": [
     {
-     "text": "The psalm says, “On the day I called, You answered me; You emboldened me and strengthened my soul.” — in Hebrew, “beyôm qārāʾtî wattaʿănēnî tarhibēnî benapshî ʿōz,” in the day I called, You answered me; You made me bold with strength in my soul. God did not always change the trouble right away. But He put strength inside David. Sometimes the answer is courage.",
+     "text": "On the day David called, the LORD answered him.",
      "indices": [
       0,
       1,
@@ -109,7 +119,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "The LORD made him bold and strengthened his soul.",
+     "indices": [
       8,
       9,
       10,
@@ -128,7 +143,7 @@
    "scripture": "All the kings of the earth will give You thanks, O LORD, when they hear the words of Your mouth.",
    "lines": [
     {
-     "text": "The psalm says, “All the kings of the earth will give You thanks, O LORD, when they hear the words of Your mouth.” — in Hebrew, “yôdûkā yhwh kol-malkê-ʾārets kî shāmeʿû ʾimrê-pîkā,” all the kings of the earth will thank You, LORD, for they have heard the words of Your mouth. David’s thanks will spread. One day every ruler will hear God’s word and thank Him too.",
+     "text": "All the kings of the earth will give the LORD thanks.",
      "indices": [
       0,
       1,
@@ -141,7 +156,12 @@
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "They will thank Him when they hear the words of His mouth.",
+     "indices": [
       12,
       13,
       14,
@@ -161,7 +181,7 @@
    "scripture": "They will sing of the ways of the LORD, for the glory of the LORD is great.",
    "lines": [
     {
-     "text": "The psalm says, “They will sing of the ways of the LORD, for the glory of the LORD is great.” — in Hebrew, “weyāshîrû bedarkê yhwh kî-gādôl kebôd yhwh,” and they will sing in the ways of the LORD, for great is the glory of the LORD. Kings who once sang of their own victories will sing of God’s ways instead.",
+     "text": "They will sing of the ways of the LORD.",
      "indices": [
       0,
       1,
@@ -171,7 +191,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "The glory of the LORD is great.",
+     "indices": [
       9,
       10,
       11,
@@ -191,14 +216,19 @@
    "scripture": "Though the LORD is on high, He attends to the lowly; but the proud He knows from afar.",
    "lines": [
     {
-     "text": "The psalm says, “Though the LORD is on high, He attends to the lowly;” — in Hebrew, “kî-rām yhwh weshāpāl yirʾeh,” for the LORD is high, and He sees the lowly. The highest One looks down to the lowest. Being small does not hide you from God. It draws His eyes.",
+     "text": "The LORD is on high.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "He cares for the lowly.",
+     "indices": [
       6,
       7,
       8,
@@ -207,7 +237,7 @@
      ]
     },
     {
-     "text": "The psalm says, “but the proud He knows from afar.” — in Hebrew, “wegābōah mimmerḥāq yêdāʿ,” but the haughty He knows from far away. God sees the proud too, but He keeps His distance from them. Pride pushes God away. Humility brings Him near.",
+     "text": "But He knows the proud from far away.",
      "indices": [
       11,
       12,
@@ -227,7 +257,7 @@
    "scripture": "If I walk in the midst of trouble, You preserve me from the anger of my foes; You extend Your hand, and Your right hand saves me.",
    "lines": [
     {
-     "text": "The psalm says, “If I walk in the midst of trouble, You preserve me from the anger of my foes;” — in Hebrew, “ʾim-ʾēlēk beqereb tsārāh teḥayyēnî ʿal ʾap ʾōyebay,” if I walk in the middle of distress, You keep me alive, against the anger of my enemies. David does not say trouble will never come. He says he will walk through it alive.",
+     "text": "David may walk in the middle of trouble.",
      "indices": [
       0,
       1,
@@ -236,7 +266,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "The LORD keeps him safe from the anger of his foes.",
+     "indices": [
       8,
       9,
       10,
@@ -249,12 +284,17 @@
      ]
     },
     {
-     "text": "The psalm says, “You extend Your hand, and Your right hand saves me.” — in Hebrew, “tishlaḥ yādekā wetôshîʿēnî yemînekā,” You send out Your hand, and Your right hand saves me. The right hand is the strong hand. God reaches out with His full strength to rescue one of His own.",
+     "text": "The LORD stretches out His hand.",
      "indices": [
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "The LORD's right hand saves David.",
+     "indices": [
       21,
       22,
       23,
@@ -272,7 +312,7 @@
    "scripture": "The LORD will fulfill His purpose for me. O LORD, Your loving devotion endures forever— do not abandon the works of Your hands.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD will fulfill His purpose for me.” — in Hebrew, “yhwh yigmōr baʿădî,” the LORD will complete it on my behalf. “Gāmar” is to finish. What God starts in a life, He brings to the end. David does not have to finish it himself.",
+     "text": "The LORD will fulfill His purpose for David.",
      "indices": [
       0,
       1,
@@ -285,7 +325,7 @@
      ]
     },
     {
-     "text": "The psalm says, “O LORD, Your loving devotion endures forever do not abandon the works of Your hands.” — in Hebrew, “yhwh ḥasdekā leʿôlām maʿăśê yādêkā ʾal-teref,” LORD, Your steadfast love is forever; do not let go of the works of Your hands. Compare “Give thanks to the LORD, for He is good. His loving devotion endures forever.” (136:1). David is God’s handiwork. He trusts that God will not drop what He has made.",
+     "text": "The LORD's loving devotion, His faithful love, endures forever.",
      "indices": [
       8,
       9,
@@ -293,7 +333,12 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "David asks the LORD not to abandon the works of His hands.",
+     "indices": [
       15,
       16,
       17,

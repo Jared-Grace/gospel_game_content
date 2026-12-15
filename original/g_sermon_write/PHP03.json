@@ -8,7 +8,7 @@
    "scripture": "Finally, my brothers, rejoice in the Lord. It is no trouble for me to write the same things to you again, and it is a safeguard for you.",
    "lines": [
     {
-     "text": "Paul wrote, “Finally, my brothers and sisters, rejoice in the Lord.”",
+     "text": "Finally, my brothers, rejoice in the Lord.",
      "indices": [
       0,
       1,
@@ -20,23 +20,8 @@
      ]
     },
     {
-     "text": "Joy “in the Lord” rests on Jesus, not on how things are going.",
+     "text": "Paul writes the same things to them again.",
      "indices": [
-      3,
-      4,
-      5,
-      6
-     ]
-    },
-    {
-     "text": "Writing the same things again is no burden to Paul.",
-     "indices": [
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
       13,
       14,
       15,
@@ -48,21 +33,31 @@
      ]
     },
     {
-     "text": "Repeating them keeps the Philippians safe.",
+     "text": "This is no trouble for Paul.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "A safeguard is something that keeps you safe.",
+     "indices": [
+      25
+     ]
+    },
+    {
+     "text": "It is a safeguard for them.",
      "indices": [
       21,
       22,
       23,
       24,
-      25,
       26,
       27
-     ]
-    },
-    {
-     "text": "Safeguard = asphalēs — firm, secure, keeping from a fall.",
-     "indices": [
-      25
      ]
     }
    ]
@@ -74,17 +69,7 @@
    "scripture": "Watch out for those dogs, those workers of evil, those mutilators of the flesh!",
    "lines": [
     {
-     "text": "Paul wrote, “Watch out for the dogs.”",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4
-     ]
-    },
-    {
-     "text": "Paul wrote, “Watch out for the evil workers.”",
+     "text": "Some people do evil work.",
      "indices": [
       5,
       6,
@@ -93,7 +78,7 @@
      ]
     },
     {
-     "text": "Paul wrote, “Watch out for the mutilation.”",
+     "text": "They mutilate, cut up, the flesh.",
      "indices": [
       9,
       10,
@@ -103,23 +88,18 @@
      ]
     },
     {
-     "text": "Mutilators = katatomē — a cutting-up; a play on peritomē, circumcision (verse 3).",
+     "text": "Paul calls them dogs.",
      "indices": [
-      10
+      3,
+      4
      ]
     },
     {
-     "text": "Many read these as teachers who said Gentile believers must be circumcised to be saved.",
+     "text": "Watch out for them!",
      "indices": [
-      4,
-      6,
-      10
-     ]
-    },
-    {
-     "text": "Paul's sharp words are a warning given in love: adding to Jesus' work takes away the gospel.",
-     "indices": [
-      0
+      0,
+      1,
+      2
      ]
     }
    ]
@@ -134,7 +114,13 @@
    "scripture": "For it is we who are the circumcision, we who worship by the Spirit of God, who glory in Christ Jesus, and who put no confidence in the flesh— though I myself could have such confidence. If anyone else thinks he has grounds for confidence in the flesh, I have more: circumcised on the eighth day, of the people of Israel, of the tribe of Benjamin; a Hebrew of Hebrews; as to the law, a Pharisee; as to zeal, persecuting the church; as to righteousness in the law, faultless.",
    "lines": [
     {
-     "text": "Paul wrote, “For we are the circumcision.”",
+     "text": "Circumcision is cutting off a boy's foreskin, a sign God gave to Abraham's family.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "Paul says we are the circumcision.",
      "indices": [
       0,
       1,
@@ -147,13 +133,7 @@
      ]
     },
     {
-     "text": "Circumcision = peritomē — the sign of God's covenant people; Paul says the true mark is a changed heart (Romans 2:29).",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "Believers worship by the Spirit of God.",
+     "text": "We worship by the Spirit of God.",
      "indices": [
       8,
       9,
@@ -166,7 +146,7 @@
      ]
     },
     {
-     "text": "Believers boast in Christ Jesus.",
+     "text": "We glory, boast, in Christ Jesus.",
      "indices": [
       16,
       17,
@@ -176,7 +156,7 @@
      ]
     },
     {
-     "text": "Believers put no confidence in the flesh.",
+     "text": "We put no confidence in the flesh.",
      "indices": [
       21,
       22,
@@ -189,13 +169,7 @@
      ]
     },
     {
-     "text": "Flesh = sarx; here, what a person is or does by human birth and effort.",
-     "indices": [
-      28
-     ]
-    },
-    {
-     "text": "Paul himself could have confidence in the flesh.",
+     "text": "Yet Paul himself could have such confidence.",
      "indices": [
       29,
       30,
@@ -207,7 +181,7 @@
      ]
     },
     {
-     "text": "If anyone else thinks he can trust in the flesh, Paul can more.",
+     "text": "Someone else may think he has reasons to trust in the flesh.",
      "indices": [
       36,
       37,
@@ -220,14 +194,19 @@
       44,
       45,
       46,
-      47,
+      47
+     ]
+    },
+    {
+     "text": "Paul has more.",
+     "indices": [
       48,
       49,
       50
      ]
     },
     {
-     "text": "Paul was circumcised on the eighth day, as God's law commanded (Leviticus 12:3).",
+     "text": "Paul was circumcised on the eighth day.",
      "indices": [
       51,
       52,
@@ -237,13 +216,18 @@
      ]
     },
     {
-     "text": "Paul was of the people of Israel, of the tribe of Benjamin.",
+     "text": "Paul is of the people of Israel.",
      "indices": [
       56,
       57,
       58,
       59,
-      60,
+      60
+     ]
+    },
+    {
+     "text": "Paul is of the tribe of Benjamin.",
+     "indices": [
       61,
       62,
       63,
@@ -252,12 +236,18 @@
      ]
     },
     {
-     "text": "Paul was a Hebrew born of Hebrews.",
+     "text": "Paul is a Hebrew of Hebrews.",
      "indices": [
       66,
       67,
       68,
       69
+     ]
+    },
+    {
+     "text": "A Pharisee is a Jew who kept the law very strictly.",
+     "indices": [
+      75
      ]
     },
     {
@@ -267,18 +257,11 @@
       71,
       72,
       73,
-      74,
-      75
+      74
      ]
     },
     {
-     "text": "Pharisee = Pharisaios — a member of a strict group who kept the law and its traditions with great care.",
-     "indices": [
-      75
-     ]
-    },
-    {
-     "text": "As to zeal, Paul persecuted the church.",
+     "text": "As to zeal, strong eagerness, Paul persecuted the church.",
      "indices": [
       76,
       77,
@@ -289,7 +272,7 @@
      ]
     },
     {
-     "text": "As to the righteousness that is in the law, Paul was blameless.",
+     "text": "As to righteousness in the law, Paul was faultless.",
      "indices": [
       82,
       83,
@@ -297,12 +280,6 @@
       85,
       86,
       87,
-      88
-     ]
-    },
-    {
-     "text": "Many read “blameless” as Paul's outward keeping of the law, which no one could fault.",
-     "indices": [
       88
      ]
     }
@@ -315,14 +292,19 @@
    "scripture": "But whatever was gain to me I count as loss for the sake of Christ.",
    "lines": [
     {
-     "text": "Whatever things were gain to Paul, he has counted them as loss because of Christ.",
+     "text": "Some things were gain to Paul.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Paul counts them as loss for the sake of Christ.",
+     "indices": [
       6,
       7,
       8,
@@ -332,13 +314,6 @@
       12,
       13,
       14
-     ]
-    },
-    {
-     "text": "Gain and loss are business words: Paul moved everything from the profit column to the loss column.",
-     "indices": [
-      3,
-      9
      ]
     }
    ]
@@ -351,24 +326,8 @@
    "scripture": "More than that, I count all things as loss compared to the surpassing excellence of knowing Christ Jesus my Lord, for whom I have lost all things. I consider them rubbish, that I may gain Christ and be found in Him, not having my own righteousness from the law, but that which is through faith in Christ, the righteousness from God on the basis of faith.",
    "lines": [
     {
-     "text": "More than that, Paul counts all things as loss.",
+     "text": "Knowing Christ Jesus as Lord is surpassing, far greater.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8
-     ]
-    },
-    {
-     "text": "Knowing Christ Jesus, Paul's Lord, is worth far more than everything else.",
-     "indices": [
-      9,
-      10,
       11,
       12,
       13,
@@ -381,13 +340,23 @@
      ]
     },
     {
-     "text": "Knowing = gnōsis — knowledge; here, knowing Jesus personally, not just facts about Him.",
+     "text": "More than that, Paul counts all things as loss compared to it.",
      "indices": [
-      15
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
      ]
     },
     {
-     "text": "For Jesus' sake Paul has lost all things.",
+     "text": "For Christ, Paul has lost all things.",
      "indices": [
       20,
       21,
@@ -399,12 +368,17 @@
      ]
     },
     {
-     "text": "Paul counts them as garbage, so that he may gain Christ.",
+     "text": "Paul considers them rubbish, garbage.",
      "indices": [
       27,
       28,
       29,
-      30,
+      30
+     ]
+    },
+    {
+     "text": "Paul wants to gain Christ.",
+     "indices": [
       31,
       32,
       33,
@@ -413,13 +387,7 @@
      ]
     },
     {
-     "text": "Rubbish = skybala — refuse, dung; a very strong word.",
-     "indices": [
-      30
-     ]
-    },
-    {
-     "text": "Paul wants to be found in Christ.",
+     "text": "Paul wants to be found in Him.",
      "indices": [
       36,
       37,
@@ -429,7 +397,13 @@
      ]
     },
     {
-     "text": "Paul does not want a righteousness of his own that comes from the law.",
+     "text": "Righteousness is being right with God.",
+     "indices": [
+      45
+     ]
+    },
+    {
+     "text": "Paul does not want his own righteousness from the law.",
      "indices": [
       41,
       42,
@@ -455,15 +429,7 @@
      ]
     },
     {
-     "text": "Faith in Christ = pistis Christou; some read it as “the faithfulness of Christ.”",
-     "indices": [
-      54,
-      55,
-      56
-     ]
-    },
-    {
-     "text": "This righteousness comes from God and rests on faith.",
+     "text": "That righteousness comes from God on the basis of faith.",
      "indices": [
       57,
       58,
@@ -474,12 +440,6 @@
       63,
       64,
       65
-     ]
-    },
-    {
-     "text": "Righteousness = dikaiosynē — being right with God; here it is God's gift, not our achievement.",
-     "indices": [
-      58
      ]
     }
    ]
@@ -492,6 +452,12 @@
    "scripture": "I want to know Christ and the power of His resurrection and the fellowship of His sufferings, being conformed to Him in His death, and so, somehow, to attain to the resurrection from the dead.",
    "lines": [
     {
+     "text": "Resurrection is rising from the dead.",
+     "indices": [
+      10
+     ]
+    },
+    {
      "text": "Paul wants to know Christ.",
      "indices": [
       0,
@@ -502,7 +468,7 @@
      ]
     },
     {
-     "text": "Paul wants to know the power of Jesus' resurrection.",
+     "text": "Paul wants to know the power of His resurrection.",
      "indices": [
       5,
       6,
@@ -513,7 +479,7 @@
      ]
     },
     {
-     "text": "Paul wants to share in Jesus' sufferings.",
+     "text": "Paul wants to share in His sufferings.",
      "indices": [
       11,
       12,
@@ -524,7 +490,7 @@
      ]
     },
     {
-     "text": "Paul wants to be shaped to be like Jesus in His death.",
+     "text": "Paul wants to become like Him in His death.",
      "indices": [
       17,
       18,
@@ -536,13 +502,7 @@
      ]
     },
     {
-     "text": "Conformed = symmorphizomenos — formed together with; again the word morphē (2:6–7).",
-     "indices": [
-      18
-     ]
-    },
-    {
-     "text": "So, somehow, Paul may reach the resurrection from among the dead.",
+     "text": "So, somehow, Paul wants to reach the resurrection from the dead.",
      "indices": [
       24,
       25,
@@ -556,12 +516,6 @@
       33,
       34
      ]
-    },
-    {
-     "text": "Many read “somehow” as humility about the path, not doubt about God's promise.",
-     "indices": [
-      26
-     ]
     }
    ]
   },
@@ -572,7 +526,7 @@
    "scripture": "Not that I have already obtained all this, or have already been made perfect, but I press on to take hold of that for which Christ Jesus took hold of me.",
    "lines": [
     {
-     "text": "Paul has not already received all this.",
+     "text": "Paul has not already obtained all this.",
      "indices": [
       0,
       1,
@@ -585,7 +539,7 @@
      ]
     },
     {
-     "text": "Paul has not already been made complete.",
+     "text": "Paul has not already been made perfect.",
      "indices": [
       8,
       9,
@@ -596,34 +550,7 @@
      ]
     },
     {
-     "text": "Perfect = teleioō — to bring to the goal, to finish.",
-     "indices": [
-      12,
-      13
-     ]
-    },
-    {
-     "text": "But Paul presses on to take hold of it.",
-     "indices": [
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21
-     ]
-    },
-    {
-     "text": "Press on = diōkō — to chase hard; the same word used for Paul persecuting the church (verse 6).",
-     "indices": [
-      16,
-      17
-     ]
-    },
-    {
-     "text": "Christ Jesus first took hold of Paul, for this very purpose.",
+     "text": "Christ Jesus took hold of Paul for a purpose.",
      "indices": [
       22,
       23,
@@ -634,6 +561,19 @@
       28,
       29,
       30
+     ]
+    },
+    {
+     "text": "Paul presses on to take hold of that.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
      ]
     }
    ]
@@ -646,7 +586,7 @@
    "scripture": "Brothers, I do not consider myself yet to have taken hold of it. But one thing I do: Forgetting what is behind and straining toward what is ahead, I press on toward the goal to win the prize of God’s heavenly calling in Christ Jesus.",
    "lines": [
     {
-     "text": "Paul wrote, “Brothers and sisters, I do not count myself as having taken hold of it yet.”",
+     "text": "Brothers, Paul does not think he has taken hold of it yet.",
      "indices": [
       0,
       1,
@@ -674,7 +614,7 @@
      ]
     },
     {
-     "text": "Paul forgets what lies behind.",
+     "text": "Paul forgets what is behind.",
      "indices": [
       18,
       19,
@@ -683,13 +623,7 @@
      ]
     },
     {
-     "text": "Many read “what lies behind” as Paul's old gains (verses 5–7); some include his past failures too.",
-     "indices": [
-      21
-     ]
-    },
-    {
-     "text": "Paul strains forward to what lies ahead.",
+     "text": "Paul strains toward what is ahead.",
      "indices": [
       22,
       23,
@@ -700,34 +634,7 @@
      ]
     },
     {
-     "text": "Straining = epekteinomai — stretching out, like a runner leaning toward the finish line.",
-     "indices": [
-      23
-     ]
-    },
-    {
-     "text": "Paul presses on toward the goal, for the prize.",
-     "indices": [
-      28,
-      29,
-      30,
-      31,
-      32,
-      33,
-      34,
-      35,
-      36,
-      37
-     ]
-    },
-    {
-     "text": "Prize = brabeion — the award given to the winner of a race.",
-     "indices": [
-      37
-     ]
-    },
-    {
-     "text": "The prize is God's upward call in Christ Jesus.",
+     "text": "God gives a heavenly calling in Christ Jesus.",
      "indices": [
       38,
       39,
@@ -736,6 +643,26 @@
       42,
       43,
       44
+     ]
+    },
+    {
+     "text": "That calling has a prize.",
+     "indices": [
+      36,
+      37
+     ]
+    },
+    {
+     "text": "Paul presses on toward the goal to win the prize.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
      ]
     }
    ]
@@ -747,14 +674,19 @@
    "scripture": "All of us who are mature should embrace this point of view. And if you think differently about some issue, God will reveal this to you as well.",
    "lines": [
     {
-     "text": "So all of us who are mature should think this way.",
+     "text": "Mature means grown up.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "All of us who are mature should hold this view.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
       6,
       7,
       8,
@@ -764,19 +696,7 @@
      ]
     },
     {
-     "text": "Mature = teleioi — grown up, complete; the same root as “made perfect” in verse 12.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "Mature believers know they are not yet finished.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "If you think differently about anything, God will make that clear to you too.",
+     "text": "You may think differently about some issue.",
      "indices": [
       12,
       13,
@@ -785,7 +705,12 @@
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "God will show this to you as well.",
+     "indices": [
       20,
       21,
       22,
@@ -805,14 +730,8 @@
    "scripture": "Nevertheless, we must live up to what we have already attained.",
    "lines": [
     {
-     "text": "Only, let us keep walking in line with what we have already reached.",
+     "text": "We have already reached some things.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
       6,
       7,
       8,
@@ -821,10 +740,14 @@
      ]
     },
     {
-     "text": "Live up to = stoicheō — to walk in step, like soldiers keeping in line.",
+     "text": "Even so, we must live up to them.",
      "indices": [
+      0,
+      1,
+      2,
       3,
-      4
+      4,
+      5
      ]
     }
    ]
@@ -836,7 +759,7 @@
    "scripture": "Join one another in following my example, brothers, and carefully observe those who walk according to the pattern we set for you.",
    "lines": [
     {
-     "text": "Paul wrote, “Brothers and sisters, join together in imitating me.”",
+     "text": "Brothers, join one another in following Paul's example.",
      "indices": [
       0,
       1,
@@ -849,24 +772,8 @@
      ]
     },
     {
-     "text": "Following my example = symmimētai — fellow imitators; Paul himself imitates Christ (1 Corinthians 11:1).",
+     "text": "Paul and his friends set a pattern for them.",
      "indices": [
-      4,
-      5,
-      6
-     ]
-    },
-    {
-     "text": "Keep your eyes on those who live this way, as you have Paul and his companions for a pattern.",
-     "indices": [
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
       16,
       17,
       18,
@@ -876,9 +783,16 @@
      ]
     },
     {
-     "text": "Pattern = typos — a model, like the mark left by a stamp.",
+     "text": "Carefully watch those who walk by that pattern.",
      "indices": [
-      17
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
      ]
     }
    ]
@@ -889,26 +803,6 @@
    ],
    "scripture": "For as I have often told you before, and now say again even with tears: Many live as enemies of the cross of Christ.",
    "lines": [
-    {
-     "text": "Paul has often told the Philippians this, and now says it again, even with tears.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14
-     ]
-    },
     {
      "text": "Many live as enemies of the cross of Christ.",
      "indices": [
@@ -924,8 +818,27 @@
      ]
     },
     {
-     "text": "Paul warns with tears, not with scorn: a true warning comes from love.",
+     "text": "Paul has often told them this before.",
      "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Now Paul says it again even with tears.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
       14
      ]
     }
@@ -938,7 +851,7 @@
    "scripture": "Their end is destruction, their god is their belly, and their glory is in their shame. Their minds are set on earthly things.",
    "lines": [
     {
-     "text": "The end of the enemies of the cross is destruction.",
+     "text": "Their end is destruction.",
      "indices": [
       0,
       1,
@@ -947,13 +860,7 @@
      ]
     },
     {
-     "text": "Destruction = apōleia — ruin, being lost; the same word as in 1:28.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "Their god is their belly.",
+     "text": "Their god is their belly, their stomach.",
      "indices": [
       4,
       5,
@@ -963,13 +870,7 @@
      ]
     },
     {
-     "text": "“Belly” stands for their own appetites and desires, served in place of God.",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "They take pride in what should make them ashamed.",
+     "text": "Their glory is in their shame.",
      "indices": [
       9,
       10,
@@ -991,12 +892,6 @@
       21,
       22
      ]
-    },
-    {
-     "text": "A warning like this is love: it calls people to turn back while there is time.",
-     "indices": [
-      3
-     ]
     }
    ]
   },
@@ -1008,7 +903,13 @@
    "scripture": "But our citizenship is in heaven, and we eagerly await a Savior from there, the Lord Jesus Christ, who, by the power that enables Him to subject all things to Himself, will transform our lowly bodies to be like His glorious body.",
    "lines": [
     {
-     "text": "Paul wrote, “But our citizenship is in heaven.”",
+     "text": "A citizen belongs to a country.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "Our citizenship is in heaven.",
      "indices": [
       0,
       1,
@@ -1019,13 +920,7 @@
      ]
     },
     {
-     "text": "Citizenship = politeuma — a homeland, a commonwealth; like Philippi was a colony of Rome, believers are a colony of heaven.",
-     "indices": [
-      2
-     ]
-    },
-    {
-     "text": "From heaven we eagerly wait for a Savior, the Lord Jesus Christ.",
+     "text": "We eagerly wait for a Savior from there.",
      "indices": [
       6,
       7,
@@ -1034,7 +929,12 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "The Savior is the Lord Jesus Christ.",
+     "indices": [
       14,
       15,
       16,
@@ -1042,32 +942,9 @@
      ]
     },
     {
-     "text": "Many note that in Roman cities, “Savior” and “Lord” were titles given to Caesar; Paul gives them to Jesus.",
-     "indices": [
-      11,
-      15
-     ]
-    },
-    {
-     "text": "Jesus will change our lowly bodies to be like His glorious body.",
+     "text": "Jesus has power to put all things under Himself.",
      "indices": [
       18,
-      31,
-      32,
-      33,
-      34,
-      35,
-      36,
-      37,
-      38,
-      39,
-      40,
-      41
-     ]
-    },
-    {
-     "text": "Jesus will do it by the power that lets Him put all things under Himself.",
-     "indices": [
       19,
       20,
       21,
@@ -1083,11 +960,24 @@
      ]
     },
     {
-     "text": "Only God rules over all things: Jesus is God.",
+     "text": "By that power He will change our lowly bodies.",
      "indices": [
-      26,
-      27,
-      28
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    },
+    {
+     "text": "Our bodies will be like His glorious body.",
+     "indices": [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
      ]
     }
    ]

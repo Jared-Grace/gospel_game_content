@@ -8,18 +8,23 @@
    "scripture": "It is for freedom that Christ has set us free. Stand firm, then, and do not be encumbered once more by a yoke of slavery.",
    "lines": [
     {
-     "text": "Christ set believers free so that they would live in freedom.",
+     "text": "Christ has set us free.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
       5,
       6,
       7,
       8,
       9
+     ]
+    },
+    {
+     "text": "Christ set us free for freedom.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
      ]
     },
     {
@@ -31,7 +36,13 @@
      ]
     },
     {
-     "text": "Do not be held again under a yoke of slavery.",
+     "text": "A yoke is a wooden bar put on the neck of a working animal.",
+     "indices": [
+      22
+     ]
+    },
+    {
+     "text": "Do not be weighed down again by a yoke of slavery.",
      "indices": [
       13,
       14,
@@ -46,12 +57,6 @@
       23,
       24
      ]
-    },
-    {
-     "text": "Yoke = zygos — the wooden bar on an ox's neck; Peter called the law a yoke no one could bear (Acts 15:10).",
-     "indices": [
-      22
-     ]
     }
    ]
   },
@@ -62,7 +67,13 @@
    "scripture": "Take notice: I, Paul, tell you that if you let yourselves be circumcised, Christ will be of no value to you at all.",
    "lines": [
     {
-     "text": "Paul says, “Look: I, Paul, tell you.”",
+     "text": "Circumcision is cutting off a boy's foreskin, a sign God gave to Abraham's family.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "Paul tells the Galatians to take notice.",
      "indices": [
       0,
       1,
@@ -73,7 +84,7 @@
      ]
     },
     {
-     "text": "If the Galatians receive circumcision, Christ will be of no benefit to them.",
+     "text": "Suppose they let themselves be circumcised.",
      "indices": [
       6,
       7,
@@ -81,7 +92,12 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "Then Christ will be of no value to them at all.",
+     "indices": [
       13,
       14,
       15,
@@ -93,19 +109,6 @@
       21,
       22
      ]
-    },
-    {
-     "text": "Paul himself had Timothy circumcised (Acts 16:3); the danger here is trusting circumcision to make one right with God (5:4).",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "This is a warning given in love: Christ plus anything else is no longer trusting Christ.",
-     "indices": [
-      13,
-      18
-     ]
     }
    ]
   },
@@ -116,7 +119,7 @@
    "scripture": "Again I testify to every man who gets himself circumcised that he is obligated to obey the whole law.",
    "lines": [
     {
-     "text": "Paul testifies again to every man who receives circumcision.",
+     "text": "Paul testifies again to every man who gets himself circumcised.",
      "indices": [
       0,
       1,
@@ -131,7 +134,7 @@
      ]
     },
     {
-     "text": "Such a man is a debtor, bound to do the whole law.",
+     "text": "That man is obligated, bound, to obey the whole law.",
      "indices": [
       10,
       11,
@@ -143,12 +146,6 @@
       17,
       18
      ]
-    },
-    {
-     "text": "Obligated = opheiletēs — a debtor; whoever takes the law as the way to God owes all of it (3:10).",
-     "indices": [
-      13
-     ]
     }
    ]
   },
@@ -159,7 +156,13 @@
    "scripture": "You who are trying to be justified by the law have been severed from Christ; you have fallen away from grace.",
    "lines": [
     {
-     "text": "Those who seek to be justified by the law have been cut off from Christ.",
+     "text": "To be justified is to be put right with God.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "Some are trying to be justified by the law.",
      "indices": [
       0,
       1,
@@ -170,18 +173,17 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "They have been severed, cut off, from Christ.",
+     "indices": [
       10,
       11,
       12,
       13,
       14
-     ]
-    },
-    {
-     "text": "Severed = katargeō — made idle, cut loose; the bond with Christ no longer works for them.",
-     "indices": [
-      12
      ]
     },
     {
@@ -194,19 +196,6 @@
       19,
       20
      ]
-    },
-    {
-     "text": "Grace = charis — God's undeserved favor; to trust the law is to step out of grace.",
-     "indices": [
-      20
-     ]
-    },
-    {
-     "text": "Readers differ on what this says about whether a true believer can finally be lost; all agree it is a serious warning.",
-     "indices": [
-      17,
-      18
-     ]
     }
    ]
   },
@@ -217,17 +206,14 @@
    "scripture": "But by faith we eagerly await through the Spirit the hope of righteousness.",
    "lines": [
     {
-     "text": "For believers, by the Spirit and by faith, eagerly wait for the hope of righteousness.",
+     "text": "Righteousness is being right with God.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
+      12
+     ]
+    },
+    {
+     "text": "We have the hope of righteousness.",
+     "indices": [
       9,
       10,
       11,
@@ -235,18 +221,27 @@
      ]
     },
     {
-     "text": "Eagerly await = apekdechomai — to wait with longing for something sure to come.",
+     "text": "We eagerly wait for that hope.",
      "indices": [
+      0,
+      3,
       4,
       5
      ]
     },
     {
-     "text": "Readers differ: the hope that righteousness gives, or the hoped-for verdict of righteous on the last day.",
+     "text": "We wait by faith.",
      "indices": [
-      10,
-      11,
-      12
+      1,
+      2
+     ]
+    },
+    {
+     "text": "We wait through the Spirit.",
+     "indices": [
+      6,
+      7,
+      8
      ]
     }
    ]
@@ -258,7 +253,7 @@
    "scripture": "For in Christ Jesus neither circumcision nor uncircumcision has any value. All that matters is faith, expressed through love.",
    "lines": [
     {
-     "text": "In Christ Jesus, circumcision has no power to accomplish anything.",
+     "text": "In Christ Jesus circumcision has no value.",
      "indices": [
       0,
       1,
@@ -272,29 +267,28 @@
      ]
     },
     {
-     "text": "Being uncircumcised has no power either.",
+     "text": "In Christ Jesus uncircumcision has no value.",
      "indices": [
       6,
       7
      ]
     },
     {
-     "text": "What counts is faith working through love.",
+     "text": "All that matters is faith.",
      "indices": [
       11,
       12,
       13,
       14,
-      15,
-      16,
-      17,
-      18
+      15
      ]
     },
     {
-     "text": "The word for working is the one used in 2:8; true faith is never idle, it shows itself in love.",
+     "text": "That faith is expressed, shown, through love.",
      "indices": [
-      16
+      16,
+      17,
+      18
      ]
     }
    ]
@@ -306,7 +300,7 @@
    "scripture": "You were running so well. Who has obstructed you from obeying the truth?",
    "lines": [
     {
-     "text": "The Galatians were running the race well.",
+     "text": "The Galatians were running so well.",
      "indices": [
       0,
       1,
@@ -316,7 +310,7 @@
      ]
     },
     {
-     "text": "Paul asks who cut in on them, so that they stopped obeying the truth.",
+     "text": "Paul asks who stopped them from obeying the truth.",
      "indices": [
       5,
       6,
@@ -326,12 +320,6 @@
       10,
       11,
       12
-     ]
-    },
-    {
-     "text": "Obstructed = enkoptō — to cut in on, like a runner blocking another in a race.",
-     "indices": [
-      7
      ]
     }
    ]
@@ -343,7 +331,127 @@
    "scripture": "Such persuasion does not come from the One who calls you.",
    "lines": [
     {
-     "text": "This persuasion does not come from God, the One who calls them.",
+     "text": "God calls the Galatians.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "This persuasion, this pushing to change their minds, does not come from God.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "A little leaven works through the whole batch of dough.",
+   "lines": [
+    {
+     "text": "Leaven is yeast that makes dough rise.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "A little leaven works through the whole batch of dough.",
+     "indices": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "I am confident in the Lord that you will take no other view. The one who is troubling you will bear the judgment, whoever he may be.",
+   "lines": [
+    {
+     "text": "Paul is confident in the Lord.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Paul trusts they will take no other view.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Someone is troubling them.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Whoever he is, he will bear the judgment.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "Now, brothers, if I am still preaching circumcision, why am I still being persecuted? In that case the offense of the cross has been abolished.",
+   "lines": [
+    {
+     "text": "Paul is still being persecuted, hurt for his faith.",
+     "indices": [
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Paul asks his brothers why he is still persecuted if he still preaches circumcision.",
      "indices": [
       0,
       1,
@@ -359,166 +467,24 @@
      ]
     },
     {
-     "text": "Persuasion = peismonē — being talked into something; Paul plays on “obeying” (peithō) in 5:7.",
+     "text": "The cross gives offense; it makes people stumble.",
      "indices": [
-      1
-     ]
-    },
-    {
-     "text": "God called them in the grace of Christ (1:6); this new teaching pulls the other way.",
-     "indices": [
-      7,
-      9
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "9"
-   ],
-   "scripture": "A little leaven works through the whole batch of dough.",
-   "lines": [
-    {
-     "text": "A little yeast spreads through the whole lump of dough.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9
-     ]
-    },
-    {
-     "text": "Leaven = zymē — yeast; a small amount of false teaching soon affects the whole church.",
-     "indices": [
-      2
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "10"
-   ],
-   "scripture": "I am confident in the Lord that you will take no other view. The one who is troubling you will bear the judgment, whoever he may be.",
-   "lines": [
-    {
-     "text": "Paul is confident in the Lord about the Galatians.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5
-     ]
-    },
-    {
-     "text": "Paul trusts they will think no other way.",
-     "indices": [
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "Paul's confidence rests in the Lord Jesus, not in the Galatians themselves.",
-     "indices": [
-      3,
-      4,
-      5
-     ]
-    },
-    {
-     "text": "The one stirring them up will carry God's judgment, whoever that person is.",
-     "indices": [
-      13,
-      14,
-      15,
-      16,
       17,
       18,
       19,
       20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26
+      21
      ]
     },
     {
-     "text": "Troubling = tarassō — to shake up, to throw into confusion (1:7).",
-     "indices": [
-      17
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "11"
-   ],
-   "scripture": "Now, brothers, if I am still preaching circumcision, why am I still being persecuted? In that case the offense of the cross has been abolished.",
-   "lines": [
-    {
-     "text": "Brothers and sisters, Paul asks: if he still preaches circumcision, why is he still persecuted?",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "Many read this as Paul answering a claim that he himself still preached circumcision.",
-     "indices": [
-      5,
-      6,
-      7
-     ]
-    },
-    {
-     "text": "If he did, the offense of the cross would be done away with.",
+     "text": "If Paul preached circumcision, the offense of the cross would be gone.",
      "indices": [
       14,
       15,
       16,
-      17,
-      18,
-      19,
-      20,
-      21,
       22,
       23,
       24
-     ]
-    },
-    {
-     "text": "Offense = skandalon — a stumbling block; the cross offends because it says no one can save himself.",
-     "indices": [
-      18
      ]
     }
    ]
@@ -530,7 +496,7 @@
    "scripture": "As for those who are agitating you, I wish they would proceed to emasculate themselves!",
    "lines": [
     {
-     "text": "Paul speaks of those unsettling the Galatians.",
+     "text": "Some are agitating, stirring up, the Galatians.",
      "indices": [
       0,
       1,
@@ -542,13 +508,7 @@
      ]
     },
     {
-     "text": "Agitating = anastatoō — to stir up trouble, to turn upside down.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "Paul wishes they would go all the way and cut themselves off.",
+     "text": "Paul wishes they would go on to emasculate themselves, to cut off their own private parts.",
      "indices": [
       7,
       8,
@@ -556,19 +516,6 @@
       10,
       11,
       12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "Emasculate = apokoptō — to cut off; Paul's bitter irony: if cutting saves, why stop at circumcision?",
-     "indices": [
-      13
-     ]
-    },
-    {
-     "text": "Some also hear a second sense: that they would cut themselves off from the church.",
-     "indices": [
       13,
       14
      ]
@@ -582,7 +529,7 @@
    "scripture": "For you, brothers, were called to freedom; but do not use your freedom as an opportunity for the flesh. Rather, serve one another in love.",
    "lines": [
     {
-     "text": "Brothers and sisters, the Galatians were called to freedom.",
+     "text": "You, brothers, were called to freedom.",
      "indices": [
       0,
       1,
@@ -594,7 +541,14 @@
      ]
     },
     {
-     "text": "But they must not use that freedom as a launching point for the flesh.",
+     "text": "The flesh is our sinful self.",
+     "indices": [
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Do not use your freedom as a chance for the flesh.",
      "indices": [
       7,
       8,
@@ -605,19 +559,11 @@
       13,
       14,
       15,
-      16,
-      17,
-      18
+      16
      ]
     },
     {
-     "text": "Opportunity = aphormē — a base of operations, a foothold; here, sinful desire.",
-     "indices": [
-      15
-     ]
-    },
-    {
-     "text": "Instead, through love, serve one another as slaves.",
+     "text": "Serve one another in love.",
      "indices": [
       19,
       20,
@@ -625,12 +571,6 @@
       22,
       23,
       24
-     ]
-    },
-    {
-     "text": "Serve = douleuō — to serve as a slave; freed from the law's yoke, believers freely take on love's service.",
-     "indices": [
-      20
      ]
     }
    ]
@@ -642,27 +582,13 @@
    "scripture": "The entire law is fulfilled in a single decree: “Love your neighbor as yourself.”",
    "lines": [
     {
-     "text": "The whole law is fulfilled in one word.",
+     "text": "A decree is a command.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
       8
      ]
     },
     {
-     "text": "Fulfilled = plēroō — filled full, brought to completion.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "Leviticus 19:18 says: “You shall love your neighbor as yourself.”",
+     "text": "The command says, \"Love your neighbor as yourself.\"",
      "indices": [
       9,
       10,
@@ -672,10 +598,16 @@
      ]
     },
     {
-     "text": "Jesus taught the same (Mark 12:31); love does what the law was aiming at.",
+     "text": "The entire law is fulfilled in that single command.",
      "indices": [
-      9,
-      11
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
      ]
     }
    ]
@@ -687,7 +619,7 @@
    "scripture": "But if you keep on biting and devouring one another, watch out, or you will be consumed by one another.",
    "lines": [
     {
-     "text": "But if the Galatians bite and devour one another,",
+     "text": "Suppose you keep biting one another.",
      "indices": [
       0,
       1,
@@ -695,14 +627,19 @@
       3,
       4,
       5,
-      6,
-      7,
       8,
       9
      ]
     },
     {
-     "text": "they should watch out, or they will be eaten up by one another.",
+     "text": "Suppose you keep devouring, eating up, one another.",
+     "indices": [
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Watch out, or you will be consumed by one another.",
      "indices": [
       10,
       11,
@@ -715,14 +652,6 @@
       18,
       19
      ]
-    },
-    {
-     "text": "Paul pictures wild animals tearing at each other until nothing is left; this is a warning given in love.",
-     "indices": [
-      5,
-      7,
-      16
-     ]
     }
    ]
   },
@@ -733,7 +662,7 @@
    "scripture": "So I say, walk by the Spirit, and you will not gratify the desires of the flesh.",
    "lines": [
     {
-     "text": "So Paul says: walk by the Spirit.",
+     "text": "Paul says, walk by the Spirit.",
      "indices": [
       0,
       1,
@@ -745,20 +674,8 @@
      ]
     },
     {
-     "text": "Walk = peripateō — to go about, to live day by day.",
+     "text": "The flesh has desires.",
      "indices": [
-      3
-     ]
-    },
-    {
-     "text": "Then they will by no means carry out what the flesh desires.",
-     "indices": [
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
       13,
       14,
       15,
@@ -766,10 +683,14 @@
      ]
     },
     {
-     "text": "Desires = epithymia — strong cravings; the Greek “ou mē” is a firm promise: surely not.",
+     "text": "Then you will not gratify, give in to, the desires of the flesh.",
      "indices": [
+      7,
+      8,
+      9,
       10,
-      13
+      11,
+      12
      ]
     }
    ]
@@ -781,7 +702,7 @@
    "scripture": "For the flesh craves what is contrary to the Spirit, and the Spirit what is contrary to the flesh. They are opposed to each other, so that you do not do what you want.",
    "lines": [
     {
-     "text": "For the flesh desires against the Spirit.",
+     "text": "The flesh craves what is against the Spirit.",
      "indices": [
       0,
       1,
@@ -796,7 +717,7 @@
      ]
     },
     {
-     "text": "And the Spirit desires against the flesh.",
+     "text": "The Spirit desires what is against the flesh.",
      "indices": [
       10,
       11,
@@ -810,7 +731,7 @@
      ]
     },
     {
-     "text": "These two are set against each other.",
+     "text": "The flesh and the Spirit are opposed to each other.",
      "indices": [
       19,
       20,
@@ -821,13 +742,7 @@
      ]
     },
     {
-     "text": "Opposed = antikeimai — to lie opposite, to stand as an enemy.",
-     "indices": [
-      21
-     ]
-    },
-    {
-     "text": "So believers do not simply do whatever they want.",
+     "text": "So you do not do what you want.",
      "indices": [
       25,
       26,
@@ -835,14 +750,6 @@
       28,
       29,
       30,
-      31,
-      32,
-      33
-     ]
-    },
-    {
-     "text": "Readers differ: the flesh blocks the good they want, or the Spirit blocks the evil they want; either way there is a real fight.",
-     "indices": [
       31,
       32,
       33
@@ -857,7 +764,7 @@
    "scripture": "But if you are led by the Spirit, you are not under the law.",
    "lines": [
     {
-     "text": "If the Galatians are led by the Spirit,",
+     "text": "Suppose you are led by the Spirit.",
      "indices": [
       0,
       1,
@@ -870,26 +777,13 @@
      ]
     },
     {
-     "text": "Led = agō — to lead or guide, as a shepherd leads.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "then they are not under the law.",
+     "text": "Then you are not under the law.",
      "indices": [
       8,
       9,
       10,
       11,
       12,
-      13
-     ]
-    },
-    {
-     "text": "The Spirit, not the guardian-law (3:24), now guides God's grown children.",
-     "indices": [
-      7,
       13
      ]
     }
@@ -904,7 +798,7 @@
    "scripture": "The acts of the flesh are obvious: sexual immorality, impurity, and debauchery; idolatry and sorcery; hatred, discord, jealousy, and rage; rivalries, divisions, factions, and envy; drunkenness, orgies, and the like. I warn you, as I did before, that those who practice such things will not inherit the kingdom of God.",
    "lines": [
     {
-     "text": "The works of the flesh are plain to see.",
+     "text": "The acts of the flesh are obvious.",
      "indices": [
       0,
       1,
@@ -916,102 +810,102 @@
      ]
     },
     {
-     "text": "Sexual immorality = porneia — any sex outside marriage.",
+     "text": "Sexual immorality is an act of the flesh.",
      "indices": [
       7,
       8
      ]
     },
     {
-     "text": "Impurity = akatharsia — moral uncleanness.",
+     "text": "Impurity, being unclean, is an act of the flesh.",
      "indices": [
       9
      ]
     },
     {
-     "text": "Debauchery = aselgeia — shameless indulgence without restraint.",
+     "text": "Debauchery, wild living with no shame, is an act of the flesh.",
      "indices": [
       10,
       11
      ]
     },
     {
-     "text": "Idolatry = worshiping anything other than God.",
+     "text": "Idolatry, worshiping idols, is an act of the flesh.",
      "indices": [
       12
      ]
     },
     {
-     "text": "Sorcery = pharmakeia — magic and witchcraft, often with drugs or potions.",
+     "text": "Sorcery, witchcraft, is an act of the flesh.",
      "indices": [
       13,
       14
      ]
     },
     {
-     "text": "Hatred = echthrai — hostilities, enmities.",
+     "text": "Hatred is an act of the flesh.",
      "indices": [
       15
      ]
     },
     {
-     "text": "Discord = eris — strife, quarreling.",
+     "text": "Discord, fighting, is an act of the flesh.",
      "indices": [
       16
      ]
     },
     {
-     "text": "Jealousy = zēlos — here, resentful rivalry.",
+     "text": "Jealousy is an act of the flesh.",
      "indices": [
       17
      ]
     },
     {
-     "text": "Rage = thymoi — outbursts of anger.",
+     "text": "Rage is an act of the flesh.",
      "indices": [
       18,
       19
      ]
     },
     {
-     "text": "Rivalries = eritheiai — selfish ambition, seeking one's own side.",
+     "text": "Rivalries are acts of the flesh.",
      "indices": [
       20
      ]
     },
     {
-     "text": "Divisions = dichostasiai — splitting people apart.",
+     "text": "Divisions are acts of the flesh.",
      "indices": [
       21
      ]
     },
     {
-     "text": "Factions = haireseis — parties formed around opinions.",
+     "text": "Factions, groups that split off, are acts of the flesh.",
      "indices": [
       22
      ]
     },
     {
-     "text": "Envy = phthonoi — wanting what another has and begrudging them for it.",
+     "text": "Envy is an act of the flesh.",
      "indices": [
       23,
       24
      ]
     },
     {
-     "text": "Drunkenness = methai.",
+     "text": "Drunkenness is an act of the flesh.",
      "indices": [
       25
      ]
     },
     {
-     "text": "Orgies = kōmoi — wild drunken partying.",
+     "text": "Orgies, wild drunken parties, are acts of the flesh.",
      "indices": [
       26
      ]
     },
     {
-     "text": "And things like these.",
+     "text": "Things like these are acts of the flesh.",
      "indices": [
       27,
       28,
@@ -1019,11 +913,8 @@
      ]
     },
     {
-     "text": "Paul warns them now, as he warned them before.",
+     "text": "Paul warned them before.",
      "indices": [
-      30,
-      31,
-      32,
       33,
       34,
       35,
@@ -1031,7 +922,15 @@
      ]
     },
     {
-     "text": "Those who keep practicing such things will not inherit the kingdom of God.",
+     "text": "Paul warns them again.",
+     "indices": [
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "Those who practice such things will not inherit the kingdom of God.",
      "indices": [
       37,
       38,
@@ -1047,12 +946,6 @@
       48,
       49
      ]
-    },
-    {
-     "text": "Practice = prassō, in the present tense — a settled way of life; this is a warning given in love, and forgiveness is open in Christ (1 Corinthians 6:11).",
-     "indices": [
-      40
-     ]
     }
    ]
   },
@@ -1064,73 +957,67 @@
    "scripture": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control. Against such things there is no law.",
    "lines": [
     {
-     "text": "But the fruit of the Spirit is this:",
+     "text": "The Spirit bears fruit.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
-      6
+      5
      ]
     },
     {
-     "text": "Fruit = karpos, singular: one harvest the Spirit grows, not works people produce.",
+     "text": "The fruit of the Spirit is love.",
      "indices": [
-      2
-     ]
-    },
-    {
-     "text": "Love = agapē — self-giving love that seeks another's good.",
-     "indices": [
+      6,
       7
      ]
     },
     {
-     "text": "Joy = chara — gladness rooted in God.",
+     "text": "The fruit of the Spirit is joy.",
      "indices": [
       8
      ]
     },
     {
-     "text": "Peace = eirēnē — wholeness, being at rest with God and others.",
+     "text": "The fruit of the Spirit is peace.",
      "indices": [
       9
      ]
     },
     {
-     "text": "Patience = makrothymia — slow to anger, long-suffering.",
+     "text": "The fruit of the Spirit is patience.",
      "indices": [
       10
      ]
     },
     {
-     "text": "Kindness = chrēstotēs — gentle goodness toward others.",
+     "text": "The fruit of the Spirit is kindness.",
      "indices": [
       11
      ]
     },
     {
-     "text": "Goodness = agathōsynē — moral goodness that acts.",
+     "text": "The fruit of the Spirit is goodness.",
      "indices": [
       12
      ]
     },
     {
-     "text": "Faithfulness = pistis — here, being trustworthy and loyal.",
+     "text": "The fruit of the Spirit is faithfulness.",
      "indices": [
       13
      ]
     },
     {
-     "text": "Gentleness = prautēs — strength under control, humble meekness.",
+     "text": "The fruit of the Spirit is gentleness.",
      "indices": [
       14
      ]
     },
     {
-     "text": "Self-control = enkrateia — mastery over one's desires.",
+     "text": "The fruit of the Spirit is self-control.",
      "indices": [
       15,
       16,
@@ -1138,20 +1025,13 @@
      ]
     },
     {
-     "text": "Against such things there is no law.",
+     "text": "There is no law against such things.",
      "indices": [
       18,
       19,
       20,
       21,
       22,
-      23,
-      24
-     ]
-    },
-    {
-     "text": "No law forbids these; the Spirit produces what the law could only require.",
-     "indices": [
       23,
       24
      ]
@@ -1165,24 +1045,19 @@
    "scripture": "Those who belong to Christ Jesus have crucified the flesh with its passions and desires.",
    "lines": [
     {
-     "text": "Those who belong to Christ Jesus have crucified the flesh.",
+     "text": "Some belong to Christ Jesus.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
-      6,
-      7,
-      8,
-      9
+      5
      ]
     },
     {
-     "text": "They crucified it along with its passions and desires.",
+     "text": "The flesh has passions and desires.",
      "indices": [
-      10,
       11,
       12,
       13,
@@ -1190,15 +1065,13 @@
      ]
     },
     {
-     "text": "Passions = pathēmata — overpowering feelings that drive a person.",
+     "text": "They have crucified, put to death, the flesh with its passions and desires.",
      "indices": [
-      12
-     ]
-    },
-    {
-     "text": "Paul speaks of this as done when they came to Christ (2:20); they now live out what is already true.",
-     "indices": [
-      7
+      6,
+      7,
+      8,
+      9,
+      10
      ]
     }
    ]
@@ -1210,7 +1083,7 @@
    "scripture": "Since we live by the Spirit, let us walk in step with the Spirit.",
    "lines": [
     {
-     "text": "Since believers live by the Spirit,",
+     "text": "We live by the Spirit.",
      "indices": [
       0,
       1,
@@ -1221,7 +1094,7 @@
      ]
     },
     {
-     "text": "let them also keep in step with the Spirit.",
+     "text": "Let us walk in step with the Spirit.",
      "indices": [
       6,
       7,
@@ -1231,21 +1104,6 @@
       11,
       12,
       13
-     ]
-    },
-    {
-     "text": "Walk in step = stoicheō — to walk in line, as soldiers march in rank.",
-     "indices": [
-      8,
-      9,
-      10
-     ]
-    },
-    {
-     "text": "The Spirit gave them life; now their daily steps should follow His lead.",
-     "indices": [
-      2,
-      8
      ]
     }
    ]
@@ -1257,7 +1115,7 @@
    "scripture": "Let us not become conceited, provoking and envying one another.",
    "lines": [
     {
-     "text": "Let believers not become conceited.",
+     "text": "Let us not become conceited, proud.",
      "indices": [
       0,
       1,
@@ -1267,25 +1125,17 @@
      ]
     },
     {
-     "text": "Conceited = kenodoxos — empty glory, hungry for praise.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "Let them not provoke one another or envy one another.",
+     "text": "Let us not provoke one another.",
      "indices": [
       5,
       6,
-      7,
       8,
       9
      ]
     },
     {
-     "text": "Provoking = prokaleomai — challenging someone to a contest; envy is the same root as in 5:21.",
+     "text": "Let us not envy one another.",
      "indices": [
-      5,
       7
      ]
     }

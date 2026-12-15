@@ -8,7 +8,7 @@
    "scripture": "A prayer of Moses the man of God.",
    "lines": [
     {
-     "text": "The psalm’s title says, “A prayer of Moses the man of God.” — in Hebrew, “tepillāh lemōsheh ʾîsh-hāʾĕlōhîm,” a prayer of Moses, the man of God. This opens the fourth book of the Psalms. It is the only psalm named for Moses. He led Israel through the desert, where a whole generation died. He knew how short life is.",
+     "text": "This is a prayer of Moses the man of God.",
      "indices": [
       0,
       1,
@@ -29,7 +29,7 @@
    "scripture": "Lord, You have been our dwelling place through all generations.",
    "lines": [
     {
-     "text": "The psalm says, “Lord, You have been our dwelling place through all generations.” — in Hebrew, “ʾădōnāy māʿôn ʾattāh hāyîtā lānû bedōr wādōr,” Lord, a home You have been for us in generation and generation. For people who wandered without a house, God Himself was their home. Every generation has lived in Him.",
+     "text": "The Lord has been our dwelling place through all generations.",
      "indices": [
       0,
       1,
@@ -52,13 +52,18 @@
    "scripture": "Before the mountains were born or You brought forth the earth and the world, from everlasting to everlasting You are God.",
    "lines": [
     {
-     "text": "The psalm says, “Before the mountains were born or You brought forth the earth and the world, from everlasting to everlasting You are God.” — in Hebrew, “beṭerem hārîm yulladû wattᵉḥôlēl ʾerets wetēbēl ûmēʿôlām ʿad-ʿôlām ʾattāh ʾēl,” before mountains were born and You gave birth to earth and world, from forever to forever You are God. The oldest things, the mountains, are young beside Him. He has no beginning and no end.",
+     "text": "God was before the mountains were born.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "God was before He brought forth the earth and the world.",
+     "indices": [
       5,
       6,
       7,
@@ -67,7 +72,18 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Everlasting means without beginning or end.",
+     "indices": [
+      15
+     ]
+    },
+    {
+     "text": "From everlasting to everlasting God is God.",
+     "indices": [
       14,
       15,
       16,
@@ -86,13 +102,24 @@
    "scripture": "You return man to dust, saying, “Return, O sons of mortals.”",
    "lines": [
     {
-     "text": "The psalm says, “You return man to dust, saying, “Return, O sons of mortals.”” — in Hebrew, “tāshēb ʾĕnôsh ʿad-dakkāʾ wattōʾmer shûbû benê-ʾādām,” You turn frail man back to crushed dust, and You say, return, sons of Adam. God is forever. Man is not. At God’s word, people go back to dust.",
+     "text": "God returns man to dust.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Mortals are people who die.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "God says, \"Return, O sons of mortals.\"",
+     "indices": [
       5,
       6,
       7,
@@ -110,7 +137,7 @@
    "scripture": "For in Your sight a thousand years are but a day that passes, or a watch of the night.",
    "lines": [
     {
-     "text": "The psalm says, “For in Your sight a thousand years are but a day that passes, or a watch of the night.” — in Hebrew, “kî ʾelep shānîm beʿênêkā keyôm ʾetmôl kî yaʿăbōr weʾashmûrāh ballāylāh,” for a thousand years in Your eyes are like yesterday when it has passed, and a watch in the night. A night watch was a few hours of guard duty, gone in a doze. A thousand years is that short to God.",
+     "text": "In God's sight a thousand years are but a day that passes.",
      "indices": [
       0,
       1,
@@ -124,7 +151,18 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "A watch of the night is a few hours of guard duty.",
+     "indices": [
+      15
+     ]
+    },
+    {
+     "text": "A thousand years are like a watch of the night to God.",
+     "indices": [
       13,
       14,
       15,
@@ -143,7 +181,7 @@
    "scripture": "You whisk them away in their sleep; they are like the new grass of the morning— in the morning it springs up new, but by evening it fades and withers.",
    "lines": [
     {
-     "text": "The psalm says, “You whisk them away in their sleep; they are like the new grass of the morning” — in Hebrew, “zeramtām shēnāh yihyû babbōqer keḥātsîr yaḥălōp,” You sweep them away; they are a sleep; in the morning they are like grass that sprouts. Readers differ on this hard line: swept away like a flood, or life itself a short sleep. Either way, life is brief.",
+     "text": "God whisks men away in their sleep.",
      "indices": [
       0,
       1,
@@ -151,7 +189,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "They are like the new grass of the morning.",
+     "indices": [
       7,
       8,
       9,
@@ -164,7 +207,7 @@
      ]
     },
     {
-     "text": "The psalm says, “in the morning it springs up new, but by evening it fades and withers.” — in Hebrew, “babbōqer yātsîts weḥālāp lāʿereb yemôlēl weyābēsh,” in the morning it flowers and sprouts; by evening it is cut and dries up. One day from green to dry. Compare “For they wither quickly like grass” (37:2).",
+     "text": "In the morning the grass springs up new.",
      "indices": [
       16,
       17,
@@ -172,7 +215,12 @@
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "By evening the grass fades and withers.",
+     "indices": [
       23,
       24,
       25,
@@ -191,7 +239,7 @@
    "scripture": "For we are consumed by Your anger and terrified by Your wrath.",
    "lines": [
     {
-     "text": "The psalm says, “For we are consumed by Your anger and terrified by Your wrath.” — in Hebrew, “kî-kālînû beʾappekā ûbaḥămātekā nibhālnû,” for we are finished by Your anger, and by Your heat we are shaken. Life is short not only by nature. Moses links it to God’s anger at sin.",
+     "text": "We are consumed by God's anger.",
      "indices": [
       0,
       1,
@@ -199,7 +247,18 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Wrath is God's strong anger against sin.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "We are terrified by God's wrath.",
+     "indices": [
       7,
       8,
       9,
@@ -216,7 +275,13 @@
    "scripture": "You have set our iniquities before You, our secret sins in the light of Your presence.",
    "lines": [
     {
-     "text": "The psalm says, “You have set our iniquities before You, our secret sins in the light of Your presence.” — in Hebrew, “shattāh ʿăwōnōtênû lenegdekā ʿălumēnû limʾôr pānêkā,” You have put our guilt in front of You, our hidden things in the light of Your face. Nothing is hidden from God. What we did in secret, He saw plainly.",
+     "text": "Iniquities are sins.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "God has set our iniquities before Him.",
      "indices": [
       0,
       1,
@@ -224,7 +289,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "God has set our secret sins in the light of His presence.",
+     "indices": [
       7,
       8,
       9,
@@ -245,7 +315,7 @@
    "scripture": "For all our days decline in Your fury; we finish our years with a sigh.",
    "lines": [
     {
-     "text": "The psalm says, “For all our days decline in Your fury; we finish our years with a sigh.” — in Hebrew, “kî kol-yāmênû pānû beʿebrātekā killînû shānênû kemô-hegeh,” for all our days turn away in Your wrath; we end our years like a murmur. “Hegeh” is a low sound, a sigh or a moan. A whole life can pass like one breath.",
+     "text": "All our days decline in God's fury.",
      "indices": [
       0,
       1,
@@ -254,7 +324,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "We finish our years with a sigh.",
+     "indices": [
       8,
       9,
       10,
@@ -273,7 +348,7 @@
    "scripture": "The length of our days is seventy years— or eighty if we are strong— yet their pride is but labor and sorrow, for they quickly pass, and we fly away.",
    "lines": [
     {
-     "text": "The psalm says, “The length of our days is seventy years or eighty if we are strong” — in Hebrew, “yemê-shenôtênû bāhem shibʿîm shānāh weʾim bigbûrōt shemônîm shānāh,” the days of our years in them are seventy years, and if in strength, eighty years. Even a long life is counted in a few tens of years.",
+     "text": "The length of our days is seventy years.",
      "indices": [
       0,
       1,
@@ -282,7 +357,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "It is eighty years if we are strong.",
+     "indices": [
       8,
       9,
       10,
@@ -292,7 +372,7 @@
      ]
     },
     {
-     "text": "The psalm says, “yet their pride is but labor and sorrow, for they quickly pass, and we fly away.” — in Hebrew, “werohbām ʿāmāl wāʾāwen kî-gāz ḥîsh wannāʿupāh,” and their pride is trouble and sorrow, for it is soon cut off, and we fly away. Even the best years carry toil. Then life is gone, like a bird. Compare “You, indeed, have made my days as handbreadths” (39:5).",
+     "text": "Yet their pride is but labor and sorrow.",
      "indices": [
       14,
       15,
@@ -301,7 +381,12 @@
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "Our days quickly pass, and we fly away.",
+     "indices": [
       22,
       23,
       24,
@@ -321,7 +406,7 @@
    "scripture": "Who knows the power of Your anger? Your wrath matches the fear You are due.",
    "lines": [
     {
-     "text": "The psalm says, “Who knows the power of Your anger? Your wrath matches the fear You are due.” — in Hebrew, “mî-yôdēaʿ ʿōz ʾappekā ûkeyirʾātekā ʿebrātekā,” who knows the strength of Your anger, and Your wrath as Your fear deserves? Few people take God’s anger at sin seriously. It is as great as the awe He deserves.",
+     "text": "Who knows the power of God's anger?",
      "indices": [
       0,
       1,
@@ -329,7 +414,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "God's wrath matches the fear He is due.",
+     "indices": [
       7,
       8,
       9,
@@ -349,7 +439,15 @@
    "scripture": "So teach us to number our days, that we may present a heart of wisdom.",
    "lines": [
     {
-     "text": "The psalm says, “So teach us to number our days, that we may present a heart of wisdom.” — in Hebrew, “limnôt yāmênû kēn hôdaʿ wenābiʾ lebab ḥokmāh,” to count our days, so make known, that we may bring in a heart of wisdom. This is the turning point. Life is short, so count each day. Counting our days well makes the heart wise.",
+     "text": "To number our days is to count how few they are.",
+     "indices": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Moses asked God to teach us to number our days.",
      "indices": [
       0,
       1,
@@ -357,7 +455,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Then we may present a heart of wisdom.",
+     "indices": [
       7,
       8,
       9,
@@ -377,16 +480,32 @@
    "scripture": "Return, O LORD! How long will it be? Have compassion on Your servants.",
    "lines": [
     {
-     "text": "The psalm says, “Return, O LORD! How long will it be? Have compassion on Your servants.” — in Hebrew, “shûbāh yhwh ʿad-mātāy wehinnāḥēm ʿal-ʿăbādêkā,” turn, LORD! Until when? And relent concerning Your servants. God told man, “Return” to dust (90:3). Now Moses tells God, “Return” to us in mercy. “Hinnāḥēm” means to change course, to be moved to pity.",
+     "text": "Moses asked the LORD to return.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "Moses asked, \"How long will it be?\"",
+     "indices": [
       3,
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Compassion is kind care for those who suffer.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "Moses asked the LORD to have compassion on His servants.",
+     "indices": [
       8,
       9,
       10,
@@ -403,7 +522,14 @@
    "scripture": "Satisfy us in the morning with Your loving devotion, that we may sing for joy and be glad all our days.",
    "lines": [
     {
-     "text": "The psalm says, “Satisfy us in the morning with Your loving devotion, that we may sing for joy and be glad all our days.” — in Hebrew, “śabbeʿēnû babbōqer ḥasdekā ûnerannenāh weniśmeḥāh bekol-yāmênû,” fill us in the morning with Your steadfast love, and we will shout for joy and be glad in all our days. Grass withers by evening (90:6). But God’s love can fill each morning. Then even short days are full of joy.",
+     "text": "Loving devotion is God's faithful, loyal love.",
+     "indices": [
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Moses asked God to satisfy us in the morning with His loving devotion.",
      "indices": [
       0,
       1,
@@ -413,7 +539,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Then we may sing for joy and be glad all our days.",
+     "indices": [
       9,
       10,
       11,
@@ -437,7 +568,13 @@
    "scripture": "Make us glad for as many days as You have afflicted us, for as many years as we have seen evil.",
    "lines": [
     {
-     "text": "The psalm says, “Make us glad for as many days as You have afflicted us, for as many years as we have seen evil.” — in Hebrew, “śammeḥēnû kîmôt ʿinnîtānû shenôt rāʾînû rāʿāh,” make us glad like the days You humbled us, the years we saw trouble. Moses asks for joy to match the years of hardship. A bold, simple request.",
+     "text": "Afflicted means made to suffer.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "Moses asked God to make us glad for as many days as He has afflicted us.",
      "indices": [
       0,
       1,
@@ -450,7 +587,12 @@
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Moses asked for gladness for as many years as we have seen evil.",
+     "indices": [
       12,
       13,
       14,
@@ -471,7 +613,7 @@
    "scripture": "May Your work be shown to Your servants, and Your splendor to their children.",
    "lines": [
     {
-     "text": "The psalm says, “May Your work be shown to Your servants, and Your splendor to their children.” — in Hebrew, “yērāʾeh ʾel-ʿăbādêkā pāʿŏlekā wahădārekā ʿal-benêhem,” let Your deed appear to Your servants, and Your majesty on their sons. If this generation cannot see the end, let their children see God’s glory.",
+     "text": "Moses prayed that God's work be shown to His servants.",
      "indices": [
       0,
       1,
@@ -480,7 +622,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Moses prayed that God's splendor be shown to their children.",
+     "indices": [
       8,
       9,
       10,
@@ -498,7 +645,13 @@
    "scripture": "May the favor of the Lord our God rest upon us; establish for us the work of our hands— yes, establish the work of our hands!",
    "lines": [
     {
-     "text": "The psalm says, “May the favor of the Lord our God rest upon us” — in Hebrew, “wîhî nōʿam ʾădōnāy ʾĕlōhênû ʿālênû,” and let the pleasantness of the Lord our God be on us. “Nōʿam” is kindness, beauty, delight. Moses asks that God’s beauty rest on short human lives.",
+     "text": "Favor is kindness and goodwill.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "Moses prayed that the favor of the Lord our God rest upon us.",
      "indices": [
       0,
       1,
@@ -514,7 +667,7 @@
      ]
     },
     {
-     "text": "The psalm says, “establish for us the work of our hands yes, establish the work of our hands!” — in Hebrew, “ûmaʿăśēh yādênû kônenāh ʿālênû ûmaʿăśēh yādênû kônenēhû,” and the work of our hands, make it firm for us; the work of our hands, make it firm. Our days pass like grass. But work God makes firm lasts. Moses asks it twice.",
+     "text": "Moses asked God to establish, make lasting, the work of our hands.",
      "indices": [
       11,
       12,
@@ -523,7 +676,12 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "Yes, Moses asked God to establish the work of our hands!",
+     "indices": [
       19,
       20,
       21,

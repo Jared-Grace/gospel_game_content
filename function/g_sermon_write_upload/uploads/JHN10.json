@@ -8,13 +8,24 @@
    "scripture": "“Truly, truly, I tell you, whoever does not enter the sheepfold by the gate, but climbs in some other way, is a thief and a robber.",
    "lines": [
     {
-     "text": "Jesus said, “Truly, truly, I tell you: anyone who does not go into the sheep pen through the door, but climbs in some other way, is a thief and a robber.”",
+     "text": "Jesus said, “Truly, truly, I tell you.”",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "A sheepfold is a pen with a wall where sheep are kept safe.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "Someone may not enter the sheepfold by the gate.",
+     "indices": [
       5,
       6,
       7,
@@ -23,31 +34,29 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "He may climb in some other way.",
+     "indices": [
       14,
       15,
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "That one is a thief and a robber.",
+     "indices": [
       20,
       21,
       22,
       23,
       24,
       25
-     ]
-    },
-    {
-     "text": "A sheep pen — a yard with walls, where sheep were kept safe at night.",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "Jesus said this right after the Pharisees threw out the man who had been blind.",
-     "indices": [
-      0
      ]
     }
    ]
@@ -59,7 +68,7 @@
    "scripture": "But the one who enters by the gate is the shepherd of the sheep.",
    "lines": [
     {
-     "text": "Jesus said, “But the one who goes in through the door is the shepherd of the sheep.”",
+     "text": "The one who enters by the gate is the shepherd of the sheep.",
      "indices": [
       0,
       1,
@@ -86,7 +95,7 @@
    "scripture": "The gatekeeper opens the gate for him, and the sheep listen for his voice. He calls his own sheep by name and leads them out.",
    "lines": [
     {
-     "text": "Jesus said, “The doorkeeper opens the door for the shepherd, and the sheep hear the voice of the shepherd.”",
+     "text": "The gatekeeper opens the gate for the shepherd.",
      "indices": [
       0,
       1,
@@ -94,7 +103,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "The sheep listen for his voice.",
+     "indices": [
       7,
       8,
       9,
@@ -105,7 +119,7 @@
      ]
     },
     {
-     "text": "Jesus said, “The shepherd calls his own sheep by name and leads the sheep out.”",
+     "text": "He calls his own sheep by name.",
      "indices": [
       14,
       15,
@@ -113,23 +127,15 @@
       17,
       18,
       19,
-      20,
-      21,
-      22,
-      23,
-      24
-     ]
-    },
-    {
-     "text": "Jesus knows each of His people by name.",
-     "indices": [
       20
      ]
     },
     {
-     "text": "Some read the leading out as Jesus leading the man who had been blind out of the synagogue.",
+     "text": "He leads them out.",
      "indices": [
+      21,
       22,
+      23,
       24
      ]
     }
@@ -142,7 +148,7 @@
    "scripture": "When he has brought out all his own, he goes on ahead of them, and his sheep follow him because they know his voice.",
    "lines": [
     {
-     "text": "Jesus said, “When the shepherd has brought out all his own sheep, the shepherd walks ahead of the sheep.”",
+     "text": "He brings out all his own.",
      "indices": [
       0,
       1,
@@ -151,7 +157,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "He goes on ahead of them.",
+     "indices": [
       8,
       9,
       10,
@@ -161,25 +172,23 @@
      ]
     },
     {
-     "text": "Jesus said, “The sheep follow the shepherd, because the sheep know the voice of the shepherd.”",
+     "text": "His sheep follow him.",
      "indices": [
       14,
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "They know his voice.",
+     "indices": [
       19,
       20,
       21,
       22,
       23
-     ]
-    },
-    {
-     "text": "The shepherd leads from the front, and does not drive the sheep from behind.",
-     "indices": [
-      9,
-      11
      ]
     }
    ]
@@ -191,7 +200,7 @@
    "scripture": "But they will never follow a stranger; in fact, they will flee from him because they do not recognize his voice.”",
    "lines": [
     {
-     "text": "Jesus said, “But the sheep will never follow a stranger.”",
+     "text": "The sheep will never follow a stranger.",
      "indices": [
       0,
       1,
@@ -203,7 +212,7 @@
      ]
     },
     {
-     "text": "Jesus said, “The sheep will run away from the stranger, because the sheep do not know the voice of strangers.”",
+     "text": "In fact, they will flee, run away, from him.",
      "indices": [
       7,
       8,
@@ -211,7 +220,12 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "They do not recognize the stranger's voice.",
+     "indices": [
       14,
       15,
       16,
@@ -219,13 +233,6 @@
       18,
       19,
       20
-     ]
-    },
-    {
-     "text": "The man who had been blind would not follow the Pharisees, but the man followed Jesus.",
-     "indices": [
-      4,
-      6
      ]
     }
    ]
@@ -237,7 +244,7 @@
    "scripture": "Jesus spoke to them using this illustration, but they did not understand what He was telling them.",
    "lines": [
     {
-     "text": "Jesus told the Pharisees this picture story.",
+     "text": "Jesus spoke to them using this word picture.",
      "indices": [
       0,
       1,
@@ -249,7 +256,7 @@
      ]
     },
     {
-     "text": "But the Pharisees did not understand what Jesus was saying to the Pharisees.",
+     "text": "They did not understand what He was telling them.",
      "indices": [
       7,
       8,
@@ -262,14 +269,6 @@
       15,
       16
      ]
-    },
-    {
-     "text": "Once again the Pharisees showed that the Pharisees did not see.",
-     "indices": [
-      9,
-      10,
-      11
-     ]
     }
    ]
   },
@@ -280,7 +279,7 @@
    "scripture": "So He said to them again, “Truly, truly, I tell you, I am the gate for the sheep.",
    "lines": [
     {
-     "text": "So Jesus said to the Pharisees again, “Truly, truly, I tell you: I am the door of the sheep.”",
+     "text": "So Jesus said to them again, “Truly, truly, I tell you.”",
      "indices": [
       0,
       1,
@@ -292,7 +291,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Jesus said, “I am the gate for the sheep.”",
+     "indices": [
       11,
       12,
       13,
@@ -300,12 +304,6 @@
       15,
       16,
       17
-     ]
-    },
-    {
-     "text": "The only way into the flock of God is through Jesus.",
-     "indices": [
-      14
      ]
     }
    ]
@@ -317,7 +315,7 @@
    "scripture": "All who came before Me were thieves and robbers, but the sheep did not listen to them.",
    "lines": [
     {
-     "text": "Jesus said, “All who came before Me are thieves and robbers.”",
+     "text": "All who came before Jesus were thieves and robbers.",
      "indices": [
       0,
       1,
@@ -331,7 +329,7 @@
      ]
     },
     {
-     "text": "Jesus said, “But the sheep did not listen to the thieves and robbers.”",
+     "text": "The sheep did not listen to them.",
      "indices": [
       9,
       10,
@@ -341,14 +339,6 @@
       14,
       15,
       16
-     ]
-    },
-    {
-     "text": "Jesus did not mean the true prophets God sent, but those who claimed to lead the people of God for their own gain.",
-     "indices": [
-      0,
-      2,
-      3
      ]
     }
    ]
@@ -360,7 +350,7 @@
    "scripture": "I am the gate. If anyone enters through Me, he will be saved. He will come in and go out and find pasture.",
    "lines": [
     {
-     "text": "Jesus said, “I am the door.”",
+     "text": "Jesus said, “I am the gate.”",
      "indices": [
       0,
       1,
@@ -369,13 +359,18 @@
      ]
     },
     {
-     "text": "Jesus said, “If anyone goes in through Me, that person will be saved.”",
+     "text": "Let us enter through Jesus.",
      "indices": [
       4,
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Then we will be saved.",
+     "indices": [
       9,
       10,
       11,
@@ -383,7 +378,7 @@
      ]
     },
     {
-     "text": "Jesus said, “That person will go in and go out and find pasture.”",
+     "text": "Then we will come in and go out.",
      "indices": [
       13,
       14,
@@ -391,23 +386,21 @@
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "Pasture is a field of grass where sheep eat.",
+     "indices": [
+      22
+     ]
+    },
+    {
+     "text": "Then we will find pasture.",
+     "indices": [
       20,
       21,
       22
-     ]
-    },
-    {
-     "text": "Pasture — open grassland where sheep eat.",
-     "indices": [
-      22
-     ]
-    },
-    {
-     "text": "Going in and out freely is a picture of safety and freedom with Jesus.",
-     "indices": [
-      15,
-      18
      ]
     }
    ]
@@ -419,7 +412,7 @@
    "scripture": "The thief comes only to steal and kill and destroy. I have come that they may have life, and have it in all its fullness.",
    "lines": [
     {
-     "text": "Jesus said, “The thief comes only to steal and kill and destroy.”",
+     "text": "The thief comes only to steal and kill and destroy.",
      "indices": [
       0,
       1,
@@ -434,7 +427,7 @@
      ]
     },
     {
-     "text": "Jesus said, “I came so that the sheep may have life, and have it to the full.”",
+     "text": "Jesus has come that they may have life.",
      "indices": [
       10,
       11,
@@ -443,20 +436,18 @@
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "They may have it in all its fullness, life to the full.",
+     "indices": [
       18,
       19,
       20,
       21,
       22,
       23,
-      24
-     ]
-    },
-    {
-     "text": "The life Jesus gives is eternal life, and it overflows even now.",
-     "indices": [
-      17,
       24
      ]
     }
@@ -479,7 +470,7 @@
      ]
     },
     {
-     "text": "Jesus said, “The good shepherd lays down His life for the sheep.”",
+     "text": "The good shepherd lays down His life for the sheep.",
      "indices": [
       5,
       6,
@@ -492,20 +483,6 @@
       13,
       14
      ]
-    },
-    {
-     "text": "Jesus did this when Jesus died on the cross for His people.",
-     "indices": [
-      8,
-      9,
-      11
-     ]
-    },
-    {
-     "text": "In the Old Testament, God called God Himself the shepherd of Israel.",
-     "indices": [
-      4
-     ]
     }
    ]
   },
@@ -516,7 +493,14 @@
    "scripture": "The hired hand is not the shepherd, and the sheep are not his own. When he sees the wolf coming, he abandons the sheep and runs away. Then the wolf pounces on them and scatters the flock.",
    "lines": [
     {
-     "text": "Jesus said, “The hired worker is not the shepherd, and the sheep do not belong to the hired worker.”",
+     "text": "A hired hand is a worker paid to do a job.",
+     "indices": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "The hired hand is not the shepherd.",
      "indices": [
       0,
       1,
@@ -524,7 +508,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "The sheep are not his own.",
+     "indices": [
       7,
       8,
       9,
@@ -535,14 +524,19 @@
      ]
     },
     {
-     "text": "Jesus said, “When the hired worker sees the wolf coming, the hired worker leaves the sheep and runs away.”",
+     "text": "He sees the wolf coming.",
      "indices": [
       14,
       15,
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "He leaves the sheep and runs away.",
+     "indices": [
       20,
       21,
       22,
@@ -553,25 +547,29 @@
      ]
     },
     {
-     "text": "Jesus said, “Then the wolf snatches the sheep and scatters the flock.”",
+     "text": "Then the wolf jumps on the sheep.",
      "indices": [
       27,
       28,
       29,
       30,
       31,
-      32,
-      33,
-      34,
-      35,
+      32
+     ]
+    },
+    {
+     "text": "A flock is a group of sheep.",
+     "indices": [
       36
      ]
     },
     {
-     "text": "The hired worker works for pay, but the good shepherd works out of love.",
+     "text": "The wolf scatters the flock.",
      "indices": [
-      1,
-      2
+      33,
+      34,
+      35,
+      36
      ]
     }
    ]
@@ -583,7 +581,7 @@
    "scripture": "The man runs away because he is a hired servant and is unconcerned for the sheep.",
    "lines": [
     {
-     "text": "Jesus said, “The hired worker runs away because the hired worker works only for pay and does not care about the sheep.”",
+     "text": "The man runs away because he is a hired servant.",
      "indices": [
       0,
       1,
@@ -594,7 +592,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "He does not care for the sheep.",
+     "indices": [
       10,
       11,
       12,
@@ -623,12 +626,17 @@
      ]
     },
     {
-     "text": "Jesus said, “I know My own, and My own know Me.”",
+     "text": "Jesus knows His sheep.",
      "indices": [
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "His sheep know Him.",
+     "indices": [
       9,
       10,
       11,
@@ -637,14 +645,19 @@
      ]
     },
     {
-     "text": "Jesus said, “It is just as the Father knows Me and I know the Father.”",
+     "text": "The Father knows Jesus.",
      "indices": [
       14,
       15,
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "Jesus knows the Father.",
+     "indices": [
       20,
       21,
       22,
@@ -653,7 +666,7 @@
      ]
     },
     {
-     "text": "Jesus said, “And I lay down My life for the sheep.”",
+     "text": "Jesus lays down His life for the sheep.",
      "indices": [
       25,
       26,
@@ -665,15 +678,6 @@
       32,
       33
      ]
-    },
-    {
-     "text": "Jesus invites His people into the same close love that Jesus shares with the Father.",
-     "indices": [
-      6,
-      12,
-      14,
-      15
-     ]
     }
    ]
   },
@@ -684,7 +688,7 @@
    "scripture": "I have other sheep that are not of this fold. I must bring them in as well, and they will listen to My voice. Then there will be one flock and one shepherd.",
    "lines": [
     {
-     "text": "Jesus said, “I have other sheep that are not from this sheep pen.”",
+     "text": "Jesus has other sheep that are not of this fold.",
      "indices": [
       0,
       1,
@@ -699,7 +703,7 @@
      ]
     },
     {
-     "text": "Jesus said, “I must bring those sheep too, and those sheep will hear My voice.”",
+     "text": "Jesus must bring them in as well.",
      "indices": [
       10,
       11,
@@ -707,7 +711,12 @@
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "They will listen to His voice.",
+     "indices": [
       17,
       18,
       19,
@@ -718,7 +727,7 @@
      ]
     },
     {
-     "text": "Jesus said, “And there will be one flock, one shepherd.”",
+     "text": "Then there will be one flock and one shepherd.",
      "indices": [
       24,
       25,
@@ -730,20 +739,6 @@
       31,
       32
      ]
-    },
-    {
-     "text": "The other sheep are people from the nations who are not Jewish.",
-     "indices": [
-      2,
-      3
-     ]
-    },
-    {
-     "text": "Jesus brings Jewish and non-Jewish believers together into one flock.",
-     "indices": [
-      28,
-      29
-     ]
     }
    ]
   },
@@ -754,14 +749,19 @@
    "scripture": "The reason the Father loves Me is that I lay down My life in order to take it up again.",
    "lines": [
     {
-     "text": "Jesus said, “This is why the Father loves Me: because I lay down My life, so that I may take My life back again.”",
+     "text": "The Father loves Jesus.",
      "indices": [
-      0,
-      1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "This is because Jesus lays down His life in order to take it up again.",
+     "indices": [
+      0,
+      1,
       6,
       7,
       8,
@@ -777,20 +777,6 @@
       18,
       19
      ]
-    },
-    {
-     "text": "Jesus spoke of His death and also of His rising from the dead.",
-     "indices": [
-      9,
-      16,
-      19
-     ]
-    },
-    {
-     "text": "The Father always loved the Son, and the Father delights in the Son's willing gift of His life.",
-     "indices": [
-      4
-     ]
     }
    ]
   },
@@ -801,14 +787,19 @@
    "scripture": "No one takes it from Me, but I lay it down of My own accord. I have authority to lay it down and authority to take it up again. This charge I have received from My Father.”",
    "lines": [
     {
-     "text": "Jesus said, “No one takes My life from Me, but I lay My life down by My own choice.”",
+     "text": "No one takes His life from Jesus.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Jesus lays it down of His own accord, by His own choice.",
+     "indices": [
       6,
       7,
       8,
@@ -821,7 +812,7 @@
      ]
     },
     {
-     "text": "Jesus said, “I have the authority to lay My life down, and I have the authority to take My life back again.”",
+     "text": "Jesus has authority to lay it down.",
      "indices": [
       15,
       16,
@@ -829,7 +820,12 @@
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "Jesus has authority to take it up again.",
+     "indices": [
       22,
       23,
       24,
@@ -840,7 +836,7 @@
      ]
     },
     {
-     "text": "Jesus said, “I received this command from My Father.”",
+     "text": "Jesus received this command from His Father.",
      "indices": [
       29,
       30,
@@ -850,15 +846,6 @@
       34,
       35,
       36
-     ]
-    },
-    {
-     "text": "Jesus was not a helpless victim; Jesus gave His life freely, out of love.",
-     "indices": [
-      0,
-      2,
-      13,
-      14
      ]
     }
    ]
@@ -870,7 +857,7 @@
    "scripture": "Again there was division among the Jews because of Jesus’ message.",
    "lines": [
     {
-     "text": "Again the Jewish people listening were divided because of these words of Jesus.",
+     "text": "Again the Jews were divided because of what Jesus said.",
      "indices": [
       0,
       1,
@@ -894,7 +881,7 @@
    "scripture": "Many of them said, “He is demon-possessed and insane. Why would you listen to Him?”",
    "lines": [
     {
-     "text": "Many of the people said, “Jesus has a demon and is out of His mind.”",
+     "text": "Many of them said, “He has a demon.”",
      "indices": [
       0,
       1,
@@ -903,13 +890,18 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "They said, “He is insane, out of His mind.”",
+     "indices": [
       8,
       9
      ]
     },
     {
-     "text": "Many of the people said, “Why listen to Jesus?”",
+     "text": "They asked, “Why would you listen to Him?”",
      "indices": [
       10,
       11,
@@ -928,7 +920,7 @@
    "scripture": "But others replied, “These are not the words of a man possessed by a demon. Can a demon open the eyes of the blind?”",
    "lines": [
     {
-     "text": "Other people said, “These are not the words of someone who has a demon.”",
+     "text": "Others replied, “These are not the words of a man who has a demon.”",
      "indices": [
       0,
       1,
@@ -948,7 +940,7 @@
      ]
     },
     {
-     "text": "Other people asked, “A demon cannot open the eyes of the blind, can it?”",
+     "text": "They asked, “Can a demon open the eyes of the blind?”",
      "indices": [
       15,
       16,
@@ -971,7 +963,15 @@
    "scripture": "At that time the Feast of Dedication took place in Jerusalem. It was winter, and Jesus was walking in the temple courts in Solomon’s Colonnade.",
    "lines": [
     {
-     "text": "Then the Feast of Dedication came in Jerusalem.",
+     "text": "The Feast of Dedication was a feast to remember when the temple was made holy again.",
+     "indices": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "At that time the Feast of Dedication took place in Jerusalem.",
      "indices": [
       0,
       1,
@@ -987,14 +987,6 @@
      ]
     },
     {
-     "text": "Feast of Dedication — the yearly feast remembering when the temple was cleansed and given back to God, after enemies had defiled the temple.",
-     "indices": [
-      4,
-      5,
-      6
-     ]
-    },
-    {
      "text": "It was winter.",
      "indices": [
       11,
@@ -1003,7 +995,13 @@
      ]
     },
     {
-     "text": "Jesus was walking in the temple, in the porch of Solomon.",
+     "text": "A colonnade is a long porch with a row of pillars.",
+     "indices": [
+      24
+     ]
+    },
+    {
+     "text": "Jesus was walking in the temple courts in Solomon's Colonnade.",
      "indices": [
       14,
       15,
@@ -1017,13 +1015,6 @@
       23,
       24
      ]
-    },
-    {
-     "text": "The porch of Solomon — a long covered walkway with pillars along the side of the temple.",
-     "indices": [
-      23,
-      24
-     ]
     }
    ]
   },
@@ -1034,7 +1025,7 @@
    "scripture": "So the Jews gathered around Him and demanded, “How long will You keep us in suspense? If You are the Christ, tell us plainly.”",
    "lines": [
     {
-     "text": "So the Jewish leaders gathered around Jesus.",
+     "text": "The Jews gathered around Jesus.",
      "indices": [
       0,
       1,
@@ -1045,7 +1036,7 @@
      ]
     },
     {
-     "text": "The Jewish leaders said to Jesus, “How long will You keep us in suspense?”",
+     "text": "They demanded, “How long will You keep us waiting to know?”",
      "indices": [
       6,
       7,
@@ -1060,7 +1051,7 @@
      ]
     },
     {
-     "text": "The Jewish leaders said, “If You are the Christ, tell us plainly.”",
+     "text": "They said, “If You are the Christ, tell us plainly.”",
      "indices": [
       16,
       17,
@@ -1081,7 +1072,7 @@
    "scripture": "“I already told you,” Jesus replied, “but you did not believe. The works I do in My Father’s name testify on My behalf.",
    "lines": [
     {
-     "text": "Jesus answered the Jewish leaders, “I told you, and you do not believe.”",
+     "text": "Jesus replied, “I already told you, but you did not believe.”",
      "indices": [
       0,
       1,
@@ -1097,7 +1088,7 @@
      ]
     },
     {
-     "text": "Jesus said, “The works I do in the name of My Father speak as witnesses about Me.”",
+     "text": "Jesus does works in His Father's name.",
      "indices": [
       11,
       12,
@@ -1106,7 +1097,12 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "Those works speak for Jesus.",
+     "indices": [
       19,
       20,
       21,
@@ -1122,7 +1118,7 @@
    "scripture": "But because you are not My sheep, you refuse to believe.",
    "lines": [
     {
-     "text": "Jesus said, “But you do not believe, because you are not My sheep.”",
+     "text": "Jesus said, “You are not My sheep.”",
      "indices": [
       0,
       1,
@@ -1130,18 +1126,16 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Jesus said, “So you refuse to believe.”",
+     "indices": [
       7,
       8,
       9,
       10
-     ]
-    },
-    {
-     "text": "Some read this as God choosing who will believe, and some as the people's own refusal showing whose sheep they were.",
-     "indices": [
-      1,
-      6
      ]
     }
    ]
@@ -1153,7 +1147,7 @@
    "scripture": "My sheep listen to My voice; I know them, and they follow Me.",
    "lines": [
     {
-     "text": "Jesus said, “My sheep hear My voice.”",
+     "text": "The sheep of Jesus listen to His voice.",
      "indices": [
       0,
       1,
@@ -1164,11 +1158,16 @@
      ]
     },
     {
-     "text": "Jesus said, “I know My sheep, and My sheep follow Me.”",
+     "text": "Jesus knows them.",
      "indices": [
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "They follow Jesus.",
+     "indices": [
       9,
       10,
       11,
@@ -1184,13 +1183,18 @@
    "scripture": "I give them eternal life, and they will never perish. No one can snatch them out of My hand.",
    "lines": [
     {
-     "text": "Jesus said, “I give My sheep eternal life, and My sheep will never perish.”",
+     "text": "Jesus gives them eternal life.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "They will never perish, never be lost.",
+     "indices": [
       5,
       6,
       7,
@@ -1199,7 +1203,7 @@
      ]
     },
     {
-     "text": "Jesus said, “No one will snatch My sheep out of My hand.”",
+     "text": "No one can snatch them out of the hand of Jesus.",
      "indices": [
       10,
       11,
@@ -1211,12 +1215,6 @@
       17,
       18
      ]
-    },
-    {
-     "text": "The same word “snatch” was used for the wolf, but no wolf can take the sheep from the hand of Jesus.",
-     "indices": [
-      13
-     ]
     }
    ]
   },
@@ -1227,7 +1225,7 @@
    "scripture": "My Father who has given them to Me is greater than all. No one can snatch them out of My Father’s hand.",
    "lines": [
     {
-     "text": "Jesus said, “What My Father has given Me is greater than all.”",
+     "text": "The Father has given them to Jesus.",
      "indices": [
       0,
       1,
@@ -1236,7 +1234,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "The Father is greater than all.",
+     "indices": [
       8,
       9,
       10,
@@ -1244,15 +1247,7 @@
      ]
     },
     {
-     "text": "Other old copies read, “My Father, who has given the sheep to Me, is greater than all.”",
-     "indices": [
-      1,
-      2,
-      9
-     ]
-    },
-    {
-     "text": "Jesus said, “No one can snatch the sheep out of the hand of the Father.”",
+     "text": "No one can snatch them out of the Father's hand.",
      "indices": [
       12,
       13,
@@ -1263,12 +1258,6 @@
       18,
       19,
       20,
-      21
-     ]
-    },
-    {
-     "text": "The sheep are held in the hand of Jesus and in the hand of the Father at once.",
-     "indices": [
       21
      ]
     }
@@ -1290,12 +1279,6 @@
       4,
       5
      ]
-    },
-    {
-     "text": "The word “one” here is not “one person” but “one thing”: the Son and the Father are two Persons, one God.",
-     "indices": [
-      5
-     ]
     }
    ]
   },
@@ -1306,7 +1289,7 @@
    "scripture": "At this, the Jews again picked up stones to stone Him.",
    "lines": [
     {
-     "text": "So the Jewish leaders again picked up stones to stone Jesus.",
+     "text": "At this, the Jews again picked up stones to stone Jesus.",
      "indices": [
       0,
       1,
@@ -1320,13 +1303,6 @@
       9,
       10
      ]
-    },
-    {
-     "text": "The Jewish leaders understood that Jesus was claiming to be God.",
-     "indices": [
-      0,
-      1
-     ]
     }
    ]
   },
@@ -1337,7 +1313,7 @@
    "scripture": "But Jesus responded, “I have shown you many good works from the Father. For which of these do you stone Me?”",
    "lines": [
     {
-     "text": "Jesus answered the Jewish leaders, “I have shown you many good works from the Father.”",
+     "text": "Jesus responded, “I have shown you many good works from the Father.”",
      "indices": [
       0,
       1,
@@ -1355,7 +1331,7 @@
      ]
     },
     {
-     "text": "Jesus asked, “For which of those works are you stoning Me?”",
+     "text": "Jesus asked, “For which of these do you stone Me?”",
      "indices": [
       13,
       14,
@@ -1376,110 +1352,7 @@
    "scripture": "“We are not stoning You for any good work,” said the Jews, “but for blasphemy, because You, who are a man, declare Yourself to be God.”",
    "lines": [
     {
-     "text": "The Jewish leaders answered Jesus, “We are not stoning You for a good work, but for blasphemy.”",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "Blasphemy — speaking against God or insulting God; the Law of Moses punished it by stoning.",
-     "indices": [
-      14
-     ]
-    },
-    {
-     "text": "The Jewish leaders said, “You, though You are a man, make Yourself God.”",
-     "indices": [
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25
-     ]
-    },
-    {
-     "text": "Jesus did not make Himself God; Jesus is God who became a man.",
-     "indices": [
-      20,
-      25
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "34"
-   ],
-   "scripture": "Jesus replied, “Is it not written in your Law: ‘I have said you are gods’?",
-   "lines": [
-    {
-     "text": "Jesus answered the Jewish leaders, “Is it not written in your Law, ‘I said, you are gods’?”",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "Jesus quoted a psalm where God called the judges of Israel “gods,” because those judges ruled in God's place.",
-     "indices": [
-      9,
-      10,
-      11,
-      12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "Here “Law” means the whole Old Testament, not only the books of Moses.",
-     "indices": [
-      8
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "35",
-    "36"
-   ],
-   "scripture": "If he called them gods to whom the word of God came—and the Scripture cannot be broken— then what about the One whom the Father sanctified and sent into the world? How then can you accuse Me of blasphemy for stating that I am the Son of God?",
-   "lines": [
-    {
-     "text": "Jesus said, “God called those people ‘gods’ to whom the word of God came.”",
+     "text": "The Jews said, “We are not stoning You for any good work.”",
      "indices": [
       0,
       1,
@@ -1496,7 +1369,91 @@
      ]
     },
     {
-     "text": "Jesus said, “And the Scripture cannot be broken.”",
+     "text": "Blasphemy is speaking against God.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "They said, “We are stoning You for blasphemy.”",
+     "indices": [
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "They said, “You, a man, declare Yourself to be God.”",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "34"
+   ],
+   "scripture": "Jesus replied, “Is it not written in your Law: ‘I have said you are gods’?",
+   "lines": [
+    {
+     "text": "Jesus replied, “Is it not written in your Law, ‘I have said you are gods’?”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "35",
+    "36"
+   ],
+   "scripture": "If he called them gods to whom the word of God came—and the Scripture cannot be broken— then what about the One whom the Father sanctified and sent into the world? How then can you accuse Me of blasphemy for stating that I am the Son of God?",
+   "lines": [
+    {
+     "text": "He called them gods to whom the word of God came.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "The Scripture cannot be broken.",
      "indices": [
       12,
       13,
@@ -1507,8 +1464,17 @@
      ]
     },
     {
-     "text": "Jesus said, “The Father set Me apart as holy and sent Me into the world.”",
+     "text": "To sanctify is to set apart as holy.",
      "indices": [
+      26
+     ]
+    },
+    {
+     "text": "The Father sanctified Jesus and sent Him into the world.",
+     "indices": [
+      18,
+      19,
+      20,
       21,
       22,
       23,
@@ -1523,19 +1489,8 @@
      ]
     },
     {
-     "text": "Jesus asked, “So why do you say to Me, ‘You blaspheme,’ because I said, ‘I am the Son of God’?”",
+     "text": "Jesus said that He is the Son of God.",
      "indices": [
-      18,
-      19,
-      20,
-      32,
-      33,
-      34,
-      35,
-      36,
-      37,
-      38,
-      39,
       40,
       41,
       42,
@@ -1548,17 +1503,16 @@
      ]
     },
     {
-     "text": "Jesus argued from the lesser to the greater: if judges could be called “gods,” how much more the Son whom the Father sent.",
+     "text": "Jesus asked, “How then can you accuse Me of blasphemy?”",
      "indices": [
-      0,
-      22
-     ]
-    },
-    {
-     "text": "Jesus trusted every word of Scripture as true and unbreakable.",
-     "indices": [
-      14,
-      17
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
      ]
     }
    ]
@@ -1570,7 +1524,7 @@
    "scripture": "If I am not doing the works of My Father, then do not believe Me.",
    "lines": [
     {
-     "text": "Jesus said, “If I am not doing the works of My Father, do not believe Me.”",
+     "text": "Jesus said, “If I am not doing the works of My Father, then do not believe Me.”",
      "indices": [
       0,
       1,
@@ -1598,7 +1552,7 @@
    "scripture": "But if I am doing them, even though you do not believe Me, believe the works themselves, so that you may know and understand that the Father is in Me, and I am in the Father.”",
    "lines": [
     {
-     "text": "Jesus said, “But if I am doing the works of My Father, even if you do not believe Me, believe the works.”",
+     "text": "Jesus said, “If I am doing them, believe the works themselves, even though you do not believe Me.”",
      "indices": [
       0,
       1,
@@ -1620,7 +1574,7 @@
      ]
     },
     {
-     "text": "Jesus said, “Then you will come to know, and keep on knowing, that the Father is in Me and I am in the Father.”",
+     "text": "Then you may know and understand that the Father is in Jesus.",
      "indices": [
       17,
       18,
@@ -1634,20 +1588,26 @@
       26,
       27,
       28,
-      29,
+      29
+     ]
+    },
+    {
+     "text": "Then you may know and understand that Jesus is in the Father.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
       30,
       31,
       32,
       33,
       34,
       35
-     ]
-    },
-    {
-     "text": "Jesus kept offering the Jewish leaders a way to believe, even while the Jewish leaders held stones.",
-     "indices": [
-      13,
-      15
      ]
     }
    ]
@@ -1659,7 +1619,7 @@
    "scripture": "At this, they tried again to seize Him, but He escaped their grasp.",
    "lines": [
     {
-     "text": "So the Jewish leaders tried again to arrest Jesus.",
+     "text": "At this, they tried again to seize Jesus.",
      "indices": [
       0,
       1,
@@ -1672,19 +1632,12 @@
      ]
     },
     {
-     "text": "But Jesus went out of the hands of the Jewish leaders.",
+     "text": "Jesus escaped their grasp.",
      "indices": [
       8,
       9,
       10,
       11,
-      12
-     ]
-    },
-    {
-     "text": "No one could take the sheep from the hand of Jesus, and no one could take Jesus before the Father's time.",
-     "indices": [
-      10,
       12
      ]
     }
@@ -1697,7 +1650,7 @@
    "scripture": "Then Jesus went back across the Jordan to the place where John had first been baptizing, and He stayed there.",
    "lines": [
     {
-     "text": "Jesus went away again across the Jordan River, to the place where John the Baptist had first been baptizing.",
+     "text": "Then Jesus went back across the Jordan River.",
      "indices": [
       0,
       1,
@@ -1705,7 +1658,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Jesus went to the place where John had first been baptizing.",
+     "indices": [
       7,
       8,
       9,
@@ -1735,7 +1693,7 @@
    "scripture": "Many came to Him and said, “Although John never performed a sign, everything he said about this man was true.”",
    "lines": [
     {
-     "text": "Many people came to Jesus.",
+     "text": "Many came to Jesus.",
      "indices": [
       0,
       1,
@@ -1744,7 +1702,7 @@
      ]
     },
     {
-     "text": "The people said, “John the Baptist did no sign.”",
+     "text": "They said, “John never did a sign.”",
      "indices": [
       4,
       5,
@@ -1757,7 +1715,7 @@
      ]
     },
     {
-     "text": "The people said, “But everything John the Baptist said about this man was true.”",
+     "text": "They said, “Everything John said about this man was true.”",
      "indices": [
       12,
       13,
@@ -1766,13 +1724,6 @@
       16,
       17,
       18,
-      19
-     ]
-    },
-    {
-     "text": "John the Baptist did no miracle, yet his faithful witness still pointed people to Jesus.",
-     "indices": [
-      8,
       19
      ]
     }
@@ -1785,7 +1736,7 @@
    "scripture": "And many in that place believed in Jesus.",
    "lines": [
     {
-     "text": "And many people believed in Jesus there.",
+     "text": "Many in that place believed in Jesus.",
      "indices": [
       0,
       1,
@@ -1795,13 +1746,6 @@
       5,
       6,
       7
-     ]
-    },
-    {
-     "text": "In Jerusalem the Jewish leaders picked up stones, but across the Jordan many people believed.",
-     "indices": [
-      1,
-      5
      ]
     }
    ]

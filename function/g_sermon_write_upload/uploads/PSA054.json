@@ -8,14 +8,8 @@
    "scripture": "For the choirmaster. With stringed instruments. A Maskil of David. When the Ziphites went to Saul and said, “Is David not hiding among us?”",
    "lines": [
     {
-     "text": "The psalm’s title says, “For the choirmaster. With stringed instruments. A Maskil of David.” — in Hebrew, “lamnatstsēaḥ binegînôt maśkîl ledāwid,” for the leader, on strings, a teaching song of David. This prayer was meant to be sung with harps and lyres.",
+     "text": "This psalm is a Maskil of David, a song that teaches.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
       6,
       7,
       8,
@@ -23,14 +17,47 @@
      ]
     },
     {
-     "text": "The psalm’s title says, “When the Ziphites went to Saul and said, ‘Is David not hiding among us?’” — in Hebrew, “bebôʾ hazzîpîm wayyōʾmerû leshāʾûl hălōʾ dāwid mistattēr ʿimmānû,” when the men of Ziph came and said to Saul, is not David hiding himself with us? The men of Ziph were David’s own people of Judah. They betrayed him to the king who wanted him dead. David was hunted, and his neighbors gave him away.",
+     "text": "It was given to the choirmaster, the leader of the singers.",
+     "indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "text": "It is played with stringed instruments.",
+     "indices": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The Ziphites were people from the town of Ziph.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "Saul was the king.",
+     "indices": [
+      15
+     ]
+    },
+    {
+     "text": "David wrote it when the Ziphites went to Saul.",
      "indices": [
       10,
       11,
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "The Ziphites said, \"Is David not hiding among us?\"",
+     "indices": [
       16,
       17,
       18,
@@ -50,7 +77,7 @@
    "scripture": "Save me, O God, by Your name, and vindicate me by Your might!",
    "lines": [
     {
-     "text": "The psalm says, “Save me, O God, by Your name” — in Hebrew, “ʾĕlōhîm beshimkā hôshîʿēnî,” God, by Your name save me. God’s “name” is who He is — His character, made known. David has no name to lean on. He is a hunted man. He leans on God’s name.",
+     "text": "David asks God to save him by His name.",
      "indices": [
       0,
       1,
@@ -62,7 +89,13 @@
      ]
     },
     {
-     "text": "The psalm says, “and vindicate me by Your might!” — in Hebrew, “ûbigbûrātekā tedînēnî,” and by Your strength judge my cause. “Dîn” is to judge, to plead a case. David asks God to be his judge and to declare him in the right. He does not take revenge himself. He brings his case to God.",
+     "text": "To vindicate means to show someone is in the right.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "David asks God to vindicate him by His might!",
      "indices": [
       7,
       8,
@@ -81,13 +114,18 @@
    "scripture": "Hear my prayer, O God; listen to the words of my mouth.",
    "lines": [
     {
-     "text": "The psalm says, “Hear my prayer, O God; listen to the words of my mouth.” — in Hebrew, “ʾĕlōhîm shemaʿ tepillātî haʾăzînāh leʾimrê-pî,” God, hear my prayer, give ear to the sayings of my mouth. “Haʾăzînāh” comes from “ʾōzen,” ear: turn Your ear to me. When people betray you, God still listens.",
+     "text": "David asks God to hear his prayer.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "David asks God to listen to the words of his mouth.",
+     "indices": [
       5,
       6,
       7,
@@ -107,14 +145,25 @@
    "scripture": "For strangers rise up against me, and ruthless men seek my life— men with no regard for God. Selah Surely God is my helper; the Lord is the sustainer of my soul.",
    "lines": [
     {
-     "text": "The psalm says, “For strangers rise up against me, and ruthless men seek my life” — in Hebrew, “kî zārîm qāmû ʿālay weʿārîtsîm biqshû napshî,” for strangers stood up against me, and violent men sought my life. The Ziphites were his own people, yet they acted like strangers. “ʿĀrîts” is one who strikes terror.",
+     "text": "Strangers rise up against David.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Ruthless means cruel, without pity.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "Ruthless men seek David's life.",
+     "indices": [
       6,
       7,
       8,
@@ -124,7 +173,7 @@
      ]
     },
     {
-     "text": "The psalm says, “men with no regard for God.” — in Hebrew, “lōʾ śāmû ʾĕlōhîm lenegdām,” they did not set God before them. That is the root of their cruelty. They never pictured God watching. Compare “Look at the man who did not make God his refuge” (52:7).",
+     "text": "They are men with no regard for God.",
      "indices": [
       12,
       13,
@@ -135,13 +184,13 @@
      ]
     },
     {
-     "text": "\"Selah\" — in Hebrew, \"selāh,\" a pause. A pause, and then the turn: “Surely.”",
+     "text": "Selah is a pause in the song.",
      "indices": [
       18
      ]
     },
     {
-     "text": "The psalm says, “Surely God is my helper” — in Hebrew, “hinnēh ʾĕlōhîm ʿōzēr lî,” look, God is a helper to me. “Hinnēh” is “look!” Men did not set God before them; David does. He looks and sees God beside him.",
+     "text": "God is David's helper.",
      "indices": [
       19,
       20,
@@ -151,7 +200,7 @@
      ]
     },
     {
-     "text": "The psalm says, “the Lord is the sustainer of my soul.” — in Hebrew, “ʾădōnāy besōmekê napshî,” the Lord is among those who uphold my life. “Sāmak” is to lean on, to hold up. They sought his life (54:3). God holds his life up.",
+     "text": "The Lord is the sustainer, the upholder, of David's soul.",
      "indices": [
       24,
       25,
@@ -172,7 +221,7 @@
    "scripture": "He will reward my enemies with evil. In Your faithfulness, destroy them.",
    "lines": [
     {
-     "text": "The psalm says, “He will reward my enemies with evil.” — in Hebrew, “yāshôb hāraʿ leshōreray,” the evil will return on those who watch me. “Shûb” is to turn back. The evil they planned will come back on them. That is God’s justice, not David’s revenge.",
+     "text": "God will reward David's enemies with evil.",
      "indices": [
       0,
       1,
@@ -184,7 +233,7 @@
      ]
     },
     {
-     "text": "The psalm says, “In Your faithfulness, destroy them.” — in Hebrew, “baʾămittekā hatsmîtēm,” in Your truth, silence them. “ʾĔmet” is truth, firmness, faithfulness. David asks God to act by His truth. He leaves the judging to God, who judges rightly.",
+     "text": "David asks God in His faithfulness to destroy them.",
      "indices": [
       7,
       8,
@@ -202,7 +251,7 @@
    "scripture": "Freely I will sacrifice to You; I will praise Your name, O LORD, for it is good.",
    "lines": [
     {
-     "text": "The psalm says, “Freely I will sacrifice to You” — in Hebrew, “bindābāh ʾezbeḥāh-lāk,” with a freewill offering I will sacrifice to You. “Nedābāh” is a gift no law demanded. David will give because he wants to. Thanks that is forced is not thanks.",
+     "text": "Freely David will sacrifice to the LORD.",
      "indices": [
       0,
       1,
@@ -213,7 +262,7 @@
      ]
     },
     {
-     "text": "The psalm says, “I will praise Your name, O LORD, for it is good.” — in Hebrew, “ʾôdeh shimkā yhwh kî-ṭôb,” I will thank Your name, LORD, for it is good. He began by asking to be saved “by Your name” (54:1). He ends by thanking that name. Compare “I will wait on Your name, for it is good, in the presence of Your saints.” (52:9).",
+     "text": "David will praise the LORD's name.",
      "indices": [
       6,
       7,
@@ -221,7 +270,12 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "The LORD's name is good.",
+     "indices": [
       13,
       14,
       15,
@@ -237,7 +291,7 @@
    "scripture": "For He has delivered me from every trouble, and my eyes have stared down my foes.",
    "lines": [
     {
-     "text": "The psalm says, “For He has delivered me from every trouble” — in Hebrew, “kî mikkol-tsārāh hitstsîlānî,” for from every distress He rescued me. David speaks as if it is already done. He was still hunted, yet he trusted God’s rescue as certain. “Tsārāh” is a tight place, a narrow squeeze.",
+     "text": "God has delivered David from every trouble.",
      "indices": [
       0,
       1,
@@ -250,7 +304,13 @@
      ]
     },
     {
-     "text": "The psalm says, “and my eyes have stared down my foes.” — in Hebrew, “ûbeʾōyebay rāʾătāh ʿênî,” and on my enemies my eye has looked. The BSB says “stared down”; the Hebrew says simply “looked on.” He will see them no longer able to harm him. The hunted man now stands and sees.",
+     "text": "Foes are enemies.",
+     "indices": [
+      15
+     ]
+    },
+    {
+     "text": "David's eyes have stared down his foes.",
      "indices": [
       8,
       9,

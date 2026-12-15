@@ -8,17 +8,19 @@
    "scripture": "A Miktam of David.",
    "lines": [
     {
-     "text": "The psalm’s title says, “A Miktam of David.” — in Hebrew, “miktām ledāwid,” a miktam, by or for David.",
+     "text": "A Miktam is a kind of psalm.",
+     "indices": [
+      1
+     ]
+    },
+    {
+     "text": "This is a Miktam of David.",
      "indices": [
       0,
       1,
       2,
       3
      ]
-    },
-    {
-     "text": "Readers differ: some take “miktām” from a word for gold, and so a precious song; others take it as an engraved or written-down poem, or a kind of song whose meaning is now lost. What is plain: it is a song, and it carries David’s name.",
-     "indices": []
     }
    ]
   },
@@ -29,7 +31,7 @@
    "scripture": "Preserve me, O God, for in You I take refuge.",
    "lines": [
     {
-     "text": "The psalm says, “Preserve me, O God” — in Hebrew, “shomrēnî ʾēl,” keep me, O Mighty One. “Shāmar” is the same verb as “You, O LORD, will keep us” (12:7): it means to hedge about, to watch over. “ʾĒl” is God named by His strength.",
+     "text": "David asks God to preserve him.",
      "indices": [
       0,
       1,
@@ -38,7 +40,7 @@
      ]
     },
     {
-     "text": "The psalm says, “for in You I take refuge.” — in Hebrew, “kî-ḥāsîtî bāk,” for I have fled to You for shelter. The same word as “O LORD my God, I take refuge in You” (7:1) and “In the LORD I take refuge” (11:1). He has already run to God; now he asks God to hold him there.",
+     "text": "David takes refuge in God.",
      "indices": [
       4,
       5,
@@ -57,7 +59,7 @@
    "scripture": "I said to the LORD, “You are my Lord; apart from You I have no good thing.”",
    "lines": [
     {
-     "text": "The psalm says, “I said to the LORD, “You are my Lord” — in Hebrew, “ʾāmart laYHWH ʾădōnāy ʾāttāh,” I have said to the LORD, my Lord are You. “ʾĂdōnāy” is the same word as “the Lord taunts them” (2:4): the master over all. David has already said it and stands by it: the LORD is the one he serves. The fool said in his heart “There is no God” (14:1); David says to God’s face, You are my Lord.",
+     "text": "David said to the LORD, \"You are my Lord.\"",
      "indices": [
       0,
       1,
@@ -71,11 +73,7 @@
      ]
     },
     {
-     "text": "Readers differ: the letters as written read “you said,” as if David speaks to his own soul; the way it is read aloud, and many copies, have “I said.” What is plain: these words are David’s own confession to the LORD.",
-     "indices": []
-    },
-    {
-     "text": "The psalm says, “apart from You I have no good thing.” — in Hebrew, “ṭôbātî bal-ʿāleykā,” my good is not at all beside You. Everything good he has rests on God and comes from God. Psalm 4 asked, “Who can show us the good?” (4:6); David answers: the good is the LORD Himself.",
+     "text": "Apart from the LORD, David has no good thing.",
      "indices": [
       9,
       10,
@@ -96,7 +94,7 @@
    "scripture": "As for the saints in the land, they are the excellence in whom all my delight resides.",
    "lines": [
     {
-     "text": "The psalm says, “As for the saints in the land” — in Hebrew, “liqdôshîm ʾăsher-bāʾārets hēmmāh,” to the holy ones who are in the land, they. “Qādôsh” is from the same root as “Who may dwell on Your holy mountain?” (15:1): people set apart for God, living on God’s earth.",
+     "text": "The saints, God's holy people, in the land are excellent.",
      "indices": [
       0,
       1,
@@ -104,16 +102,16 @@
       3,
       4,
       5,
-      6
-     ]
-    },
-    {
-     "text": "The psalm says, “they are the excellence in whom all my delight resides.” — in Hebrew, “weʾaddîrê kol-ḥeptsî-bām,” and the noble ones, all my delight is in them. “ʾAddîr” is the same word as “how majestic is Your name” (8:1), and “ḥēpets” the same word as “But his delight is in the Law of the LORD” (1:2). The one who delights in God delights in God’s people too.",
-     "indices": [
+      6,
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "All David's delight is in them.",
+     "indices": [
       11,
       12,
       13,
@@ -121,10 +119,6 @@
       15,
       16
      ]
-    },
-    {
-     "text": "Readers differ: the Hebrew of 16:3 is hard; most take “the holy ones” as God’s people whom David loves, as the English has it, while some join this verse to the next and take “holy ones” as the gods of the land that others chase after. What is plain: David has chosen the LORD and will not share his worship with any other.",
-     "indices": []
     }
    ]
   },
@@ -135,7 +129,7 @@
    "scripture": "Sorrows will multiply to those who chase other gods. I will not pour out their libations of blood, or speak their names with my lips.",
    "lines": [
     {
-     "text": "The psalm says, “Sorrows will multiply to those who chase other gods.” — in Hebrew, “yirbû ʿatstsebôtām ʾaḥēr māhārû,” their pains will grow many, who have hurried after another. “Yirbû” is the same verb as “O LORD, how my foes have increased!” (3:1). “ʿAtstsebet,” pain, sounds like “ʿātsāb,” an idol: run after an idol and you gather pain.",
+     "text": "Sorrows will multiply to those who chase other gods.",
      "indices": [
       0,
       1,
@@ -149,7 +143,13 @@
      ]
     },
     {
-     "text": "The psalm says, “I will not pour out their libations of blood” — in Hebrew, “bal-ʾassîk niskêhem middām,” I will not pour out their drink offerings of blood. He will not take part in their worship at all, not even its offerings.",
+     "text": "Libations are drink offerings poured out to a god.",
+     "indices": [
+      15
+     ]
+    },
+    {
+     "text": "David will not pour out their libations of blood.",
      "indices": [
       9,
       10,
@@ -163,7 +163,7 @@
      ]
     },
     {
-     "text": "The psalm says, “or speak their names with my lips.” — in Hebrew, “ûbal-ʾeśśāʾ ʾet-shemôtām ʿal-śepātāy,” and I will not lift up their names on my lips. Others said, “We own our lips — who can be our master?” (12:4); David’s lips belong to the LORD, and other gods’ names will not be carried on them.",
+     "text": "David will not speak their names with his lips.",
      "indices": [
       18,
       19,
@@ -183,7 +183,7 @@
    "scripture": "The LORD is my chosen portion and my cup; You have made my lot secure.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD is my chosen portion and my cup” — in Hebrew, “YHWH menāt-ḥelqî wekôsî,” the LORD is the share of my allotment and my cup. “Menāt” and “kôs” are the same words as “a scorching wind will be their portion” (11:6), where the wicked’s cup is burning wind. The wicked get a cup of wrath; David’s cup is the LORD Himself.",
+     "text": "The LORD is David's chosen portion and his cup.",
      "indices": [
       0,
       1,
@@ -197,7 +197,7 @@
      ]
     },
     {
-     "text": "The psalm says, “You have made my lot secure.” — in Hebrew, “ʾattāh tômîk gôrālî,” You are holding fast my lot. A “gôrāl” is a small stone thrown to divide land. What fell to David, God keeps in His hand, so no one can take it away.",
+     "text": "The LORD has made David's lot, his share, secure.",
      "indices": [
       9,
       10,
@@ -216,7 +216,7 @@
    "scripture": "The lines of my boundary have fallen in pleasant places; surely my inheritance is delightful.",
    "lines": [
     {
-     "text": "The psalm says, “The lines of my boundary have fallen in pleasant places” — in Hebrew, “ḥăbālîm nāpelû-lî bannᵉʿimîm,” measuring cords have fallen for me in lovely places. When land was shared out, a rope marked each family’s piece. “Nāpal,” fallen, is the same verb as “he has fallen into a pit of his own making” (7:15): the wicked man falls into a pit; David’s share falls in a lovely place.",
+     "text": "The lines of David's boundary have fallen in pleasant places.",
      "indices": [
       0,
       1,
@@ -231,7 +231,7 @@
      ]
     },
     {
-     "text": "The psalm says, “surely my inheritance is delightful.” — in Hebrew, “ʾap-naḥălāt shāperāh ʿālāy,” yes, the inheritance is beautiful to me. “Naḥălāh” is the same word as “Ask Me, and I will make the nations Your inheritance” (2:8). His inheritance is the LORD (16:5), and he finds it beautiful.",
+     "text": "Surely David's inheritance is delightful.",
      "indices": [
       10,
       11,
@@ -249,7 +249,7 @@
    "scripture": "I will bless the LORD who counsels me; even at night my conscience instructs me.",
    "lines": [
     {
-     "text": "The psalm says, “I will bless the LORD who counsels me” — in Hebrew, “ʾăbārēk ʾet-YHWH ʾăsher yeʿātsānî,” I will bless the LORD, who has given me counsel. “Yāʿats” is from the same root as “who does not walk in the counsel of the wicked” (1:1) and “How long must I wrestle in my soul” (13:2), where David turned over his own plans. Here the counsel comes from the LORD, and David blesses Him for it.",
+     "text": "David will bless the LORD who counsels him.",
      "indices": [
       0,
       1,
@@ -262,7 +262,7 @@
      ]
     },
     {
-     "text": "The psalm says, “even at night my conscience instructs me.” — in Hebrew, “ʾap-lêlôt yisserûnî kilyôtāy,” yes, in the nights my kidneys have corrected me. “Kilyôt,” the inmost self, is the same word as “O righteous God who searches hearts and minds” (7:9), and “yissēr” the same verb as “be admonished, O judges of the earth” (2:10). God teaches David from the inside, even in the dark hours.",
+     "text": "Even at night David's conscience instructs him.",
      "indices": [
       8,
       9,
@@ -282,7 +282,7 @@
    "scripture": "I have set the LORD always before me. Because He is at my right hand, I will not be shaken.",
    "lines": [
     {
-     "text": "The psalm says, “I have set the LORD always before me.” — in Hebrew, “shiwwîtî YHWH lenegdî tāmîd,” I have placed the LORD in front of me continually. It is done and it stays done: wherever David looks, the LORD is there first.",
+     "text": "David has set the LORD always before him.",
      "indices": [
       0,
       1,
@@ -295,7 +295,7 @@
      ]
     },
     {
-     "text": "The psalm says, “Because He is at my right hand, I will not be shaken.” — in Hebrew, “kî mîmînî bal-ʾemmôṭ,” because He is at my right, I will not totter. “Bal-ʾemmôṭ” is the very same words as the wicked man’s “I will not be moved” (10:6), and “ʾemmôṭ” is the word David used in “and my foes rejoice when I fall” (13:4). The wicked man said it trusting himself; David says it trusting the LORD at his side, as 15:5 promised: “He who does these things will never be shaken.”",
+     "text": "The LORD is at David's right hand.",
      "indices": [
       8,
       9,
@@ -303,7 +303,12 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "So David will not be shaken.",
+     "indices": [
       15,
       16,
       17,
@@ -320,13 +325,18 @@
    "scripture": "Therefore my heart is glad and my tongue rejoices; my body also will dwell securely.",
    "lines": [
     {
-     "text": "The psalm says, “Therefore my heart is glad and my tongue rejoices” — in Hebrew, “lākēn śāmaḥ libbî wayyāgel kebôdî,” therefore my heart has been glad, and my glory has rejoiced. “Śāmaḥ” and “gîl” are the same pair as “let Jacob rejoice, let Israel be glad!” (14:7). The Hebrew says “my glory,” the same word and form as “my glory, and the One who lifts my head” (3:3); the English “tongue” follows the old Greek.",
+     "text": "David's heart is glad.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "David's tongue rejoices.",
+     "indices": [
       5,
       6,
       7,
@@ -334,11 +344,7 @@
      ]
     },
     {
-     "text": "Readers differ: some take “my glory” as David’s inmost self, the whole man made in honor; others, with the old Greek, take it as the tongue, the part that gives God glory out loud. What is plain: all of David, inside and out, rejoices in the LORD.",
-     "indices": []
-    },
-    {
-     "text": "The psalm says, “my body also will dwell securely.” — in Hebrew, “ʾap-beśārî yishkōn lābeṭaḥ,” yes, my flesh will settle down in safety. “Yishkōn” is the same word as “Who may dwell on Your holy mountain?” (15:1), and “lābeṭaḥ” the same word as “make me dwell in safety” (4:8). Not only his heart but his body rests safe with the LORD.",
+     "text": "David's body also will dwell securely.",
      "indices": [
       9,
       10,
@@ -357,7 +363,13 @@
    "scripture": "For You will not abandon my soul to Sheol, nor will You let Your Holy One see decay.",
    "lines": [
     {
-     "text": "The psalm says, “For You will not abandon my soul to Sheol” — in Hebrew, “kî lōʾ-taʿăzōb napshî lishʾôl,” for You will not leave my life to the grave. “ʿĀzab” is the same verb as “for You, O LORD, have not forsaken those who seek You” (9:10). Sheol is the place of the dead: “The wicked will return to Sheol” (9:17), and David asked, “who can praise You from Sheol?” (6:5). God will not leave him there.",
+     "text": "Sheol is the place of the dead.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "God will not abandon David's soul to Sheol.",
      "indices": [
       0,
       1,
@@ -371,7 +383,7 @@
      ]
     },
     {
-     "text": "The psalm says, “nor will You let Your Holy One see decay.” — in Hebrew, “lōʾ-tittēn ḥăsîdekā lirʾôt shāḥat,” You will not give Your faithful one to see the pit. “Ḥāsîd” is the same word as “Know that the LORD has set apart the godly for Himself” (4:3) and “for the godly are no more” (12:1). “Shāḥat” is the same word as “he has fallen into a pit of his own making” (7:15): the wicked dig the pit and fall in; God’s faithful one will not see it.",
+     "text": "God will not let His Holy One see decay.",
      "indices": [
       9,
       10,
@@ -383,10 +395,6 @@
       16,
       17
      ]
-    },
-    {
-     "text": "Readers differ: “shāḥat” can mean the pit, the grave itself, or the rotting that happens there, which is how the old Greek took it, and so the English “decay.” What is plain: death will not keep God’s faithful one.",
-     "indices": []
     }
    ]
   },
@@ -397,7 +405,7 @@
    "scripture": "You have made known to me the path of life; You will fill me with joy in Your presence, with eternal pleasures at Your right hand.",
    "lines": [
     {
-     "text": "The psalm says, “You have made known to me the path of life” — in Hebrew, “tôdîʿēnî ʾōraḥ ḥayyîm,” You make known to me the road of life. “ʾŌraḥ” is the same word as “all that swim the paths of the seas” (8:8). God will not give him to Sheol (16:10); instead God shows him the road that leads to life.",
+     "text": "God has made known to David the path of life.",
      "indices": [
       0,
       1,
@@ -412,7 +420,7 @@
      ]
     },
     {
-     "text": "The psalm says, “You will fill me with joy in Your presence” — in Hebrew, “śōbaʿ śemāḥôt ʾet-pānêkā,” fullness of joys with Your face. “Śimḥāh” is the same word as “You have filled my heart with more joy” (4:7). In 13:1 David asked, “How long will You hide Your face from me?”; here he is filled with joy before that face, as “The upright will see His face” (11:7).",
+     "text": "God will fill David with joy in His presence.",
      "indices": [
       10,
       11,
@@ -426,7 +434,7 @@
      ]
     },
     {
-     "text": "The psalm says, “with eternal pleasures at Your right hand.” — in Hebrew, “neʿimôt bîmînekā netsaḥ,” delights in Your right hand, forever. “Neʿimôt” is the same word as “The lines of my boundary have fallen in pleasant places” (16:6), and “netsaḥ” the same word as “Will You forget me forever?” (13:1). David once feared being forgotten forever; now he is promised delight forever. The LORD at David’s right hand (16:8) holds pleasures in His own right hand.",
+     "text": "At God's right hand are eternal pleasures.",
      "indices": [
       19,
       20,

@@ -8,7 +8,13 @@
    "scripture": "When I came to you, brothers, I did not come with eloquence or wisdom as I proclaimed to you the testimony about God.",
    "lines": [
     {
-     "text": "Paul writes to the church in Corinth, “When I came to you, brothers, I did not come with eloquence or wisdom” — in Greek, eloquence or wisdom is “superiority of word or of wisdom.”",
+     "text": "Eloquence is fine, clever speaking.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "When Paul came to you, brothers, he did not come with eloquence or wisdom.",
      "indices": [
       0,
       1,
@@ -27,7 +33,7 @@
      ]
     },
     {
-     "text": "Paul writes that he came “as I proclaimed to you the testimony about God” — in Greek, the testimony about God is “the testimony of God,” the same word as “the testimony of Christ” (1:6).",
+     "text": "Paul proclaimed to you the testimony about God.",
      "indices": [
       14,
       15,
@@ -49,7 +55,7 @@
    "scripture": "For I resolved to know nothing while I was with you except Jesus Christ and Him crucified.",
    "lines": [
     {
-     "text": "Paul writes, “For I resolved to know nothing while I was with you except Jesus Christ and Him crucified” — Him is Jesus Christ; in Greek, resolved is “judged,” decided, and crucified is the same word as “we preach Christ crucified” (1:23).",
+     "text": "Paul resolved, made up his mind, to know nothing while with you except Jesus Christ.",
      "indices": [
       0,
       1,
@@ -64,7 +70,12 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Paul resolved to know Christ crucified.",
+     "indices": [
       14,
       15,
       16
@@ -79,16 +90,26 @@
    "scripture": "I came to you in weakness and fear, and with much trembling.",
    "lines": [
     {
-     "text": "Paul writes, “I came to you in weakness and fear, and with much trembling” — in Greek, came is “was,” “I was with you,” and weakness is from the same root as “the weakness of God” (1:25).",
+     "text": "Paul came to you in weakness.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Paul came to you in fear.",
+     "indices": [
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Paul came to you with much trembling.",
+     "indices": [
       8,
       9,
       10,
@@ -105,7 +126,7 @@
    "scripture": "My message and my preaching were not with persuasive words of wisdom, but with a demonstration of the Spirit’s power, so that your faith would not rest on men’s wisdom, but on God’s power.",
    "lines": [
     {
-     "text": "Paul writes, “My message and my preaching were not with persuasive words of wisdom” — in Greek, message is “word,” the same word as “the message of the cross” (1:18), and preaching is the same word as “the preaching” (1:21).",
+     "text": "Paul's message and preaching were not with persuasive words of wisdom.",
      "indices": [
       0,
       1,
@@ -122,7 +143,7 @@
      ]
     },
     {
-     "text": "Paul writes that his preaching was “with a demonstration of the Spirit’s power” — in Greek, demonstration is “showing proof,” and it is “of the Spirit and of power.”",
+     "text": "His preaching came with a demonstration, a clear showing, of the Spirit's power.",
      "indices": [
       12,
       13,
@@ -135,7 +156,7 @@
      ]
     },
     {
-     "text": "Paul writes, “so that your faith would not rest on men’s wisdom, but on God’s power” — in Greek, rest on is “be in,” and God’s power is the same words as “the power of God” (1:18, 1:24).",
+     "text": "So your faith would not rest on men's wisdom.",
      "indices": [
       20,
       21,
@@ -146,7 +167,12 @@
       26,
       27,
       28,
-      29,
+      29
+     ]
+    },
+    {
+     "text": "Your faith would rest on God's power.",
+     "indices": [
       30,
       31,
       32,
@@ -162,7 +188,13 @@
    "scripture": "Among the mature, however, we speak a message of wisdom—but not the wisdom of this age or of the rulers of this age, who are coming to nothing.",
    "lines": [
     {
-     "text": "Paul writes, “Among the mature, however, we speak a message of wisdom” — in Greek, mature is “complete,” full-grown, and “a message of” is added by the translation: “we speak wisdom.”",
+     "text": "The mature are those grown up in faith.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "Among the mature, Paul speaks a message of wisdom.",
      "indices": [
       0,
       1,
@@ -177,7 +209,7 @@
      ]
     },
     {
-     "text": "Paul writes, “but not the wisdom of this age or of the rulers of this age, who are coming to nothing” — in Greek, coming to nothing is the same verb as “to nullify the things that are” (1:28), and this age is the same words as “the philosopher of this age” (1:20).",
+     "text": "It is not the wisdom of this age.",
      "indices": [
       10,
       11,
@@ -185,14 +217,24 @@
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "It is not the wisdom of the rulers of this age.",
+     "indices": [
       17,
       18,
       19,
       20,
       21,
       22,
-      23,
+      23
+     ]
+    },
+    {
+     "text": "The rulers of this age are coming to nothing.",
+     "indices": [
       24,
       25,
       26,
@@ -209,7 +251,7 @@
    "scripture": "No, we speak of the mysterious and hidden wisdom of God, which He destined for our glory before time began.",
    "lines": [
     {
-     "text": "Paul writes, “No, we speak of the mysterious and hidden wisdom of God” — in Greek, “we speak God’s wisdom in a mystery, the wisdom that has been hidden.”",
+     "text": "Paul speaks of the mysterious and hidden wisdom of God.",
      "indices": [
       0,
       1,
@@ -225,7 +267,7 @@
      ]
     },
     {
-     "text": "Paul writes that God’s wisdom is the wisdom “which He destined for our glory before time began” — He is God; in Greek, destined is “marked out beforehand,” and before time began is “before the ages.”",
+     "text": "God destined this wisdom for our glory before time began.",
      "indices": [
       11,
       12,
@@ -247,7 +289,7 @@
    "scripture": "None of the rulers of this age understood it. For if they had, they would not have crucified the Lord of glory.",
    "lines": [
     {
-     "text": "Paul writes of God’s hidden wisdom, “None of the rulers of this age understood it” — in Greek, understood is “has known,” the same verb as “the world through its wisdom did not know Him” (1:21).",
+     "text": "None of the rulers of this age understood it.",
      "indices": [
       0,
       1,
@@ -261,7 +303,7 @@
      ]
     },
     {
-     "text": "Paul writes of the rulers of this age, “For if they had, they would not have crucified the Lord of glory” — had is “had known” God’s wisdom.",
+     "text": "If they had, they would not have crucified the Lord of glory.",
      "indices": [
       9,
       10,
@@ -287,7 +329,7 @@
    "scripture": "Rather, as it is written: “No eye has seen, no ear has heard, no heart has imagined, what God has prepared for those who love Him.”",
    "lines": [
     {
-     "text": "Paul writes, “Rather, as it is written: ‘No eye has seen, no ear has heard, no heart has imagined’” — the words are like Isaiah 64:4, and in Greek, no heart has imagined is “it has not gone up into the heart of man.”",
+     "text": "It is written that no eye has seen what God has prepared.",
      "indices": [
       0,
       1,
@@ -298,10 +340,24 @@
       6,
       7,
       8,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "No ear has heard it.",
+     "indices": [
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "No heart has imagined it.",
+     "indices": [
       13,
       14,
       15,
@@ -309,7 +365,7 @@
      ]
     },
     {
-     "text": "Paul writes of “what God has prepared for those who love Him” — Him is God.",
+     "text": "God has prepared it for those who love Him.",
      "indices": [
       17,
       18,
@@ -331,7 +387,7 @@
    "scripture": "But God has revealed it to us by the Spirit. The Spirit searches all things, even the deep things of God.",
    "lines": [
     {
-     "text": "Paul writes, “But God has revealed it to us by the Spirit” — in Greek, but is “for,” “it” is added by the translation, and revealed is the verb of “the revelation of our Lord Jesus Christ” (1:7).",
+     "text": "God has revealed it to us by the Spirit.",
      "indices": [
       0,
       1,
@@ -346,13 +402,18 @@
      ]
     },
     {
-     "text": "Paul writes, “The Spirit searches all things, even the deep things of God” — in Greek, searches is “examines closely,” and the deep things is “the depths.”",
+     "text": "The Spirit searches all things.",
      "indices": [
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "The Spirit searches even the deep things of God.",
+     "indices": [
       15,
       16,
       17,
@@ -370,7 +431,7 @@
    "scripture": "For who among men knows the thoughts of man except his own spirit within him? So too, no one knows the thoughts of God except the Spirit of God.",
    "lines": [
     {
-     "text": "Paul writes, “For who among men knows the thoughts of man except his own spirit within him?” — in Greek, the thoughts of man is “the things of the man,” and his own spirit is “the spirit of the man.”",
+     "text": "Who knows a man's thoughts except his own spirit within him?",
      "indices": [
       0,
       1,
@@ -390,7 +451,7 @@
      ]
     },
     {
-     "text": "Paul writes, “So too, no one knows the thoughts of God except the Spirit of God” — in Greek, the thoughts of God is “the things of God.”",
+     "text": "In the same way, no one knows the thoughts of God except the Spirit of God.",
      "indices": [
       15,
       16,
@@ -417,7 +478,7 @@
    "scripture": "We have not received the spirit of the world, but the Spirit who is from God, that we may understand what God has freely given us.",
    "lines": [
     {
-     "text": "Paul writes, “We have not received the spirit of the world, but the Spirit who is from God” — in Greek, “who is” is added by the translation: “the Spirit, the one from God.”",
+     "text": "We have not received the spirit of the world.",
      "indices": [
       0,
       1,
@@ -427,7 +488,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "We have received the Spirit who is from God.",
+     "indices": [
       9,
       10,
       11,
@@ -438,7 +504,7 @@
      ]
     },
     {
-     "text": "Paul writes, “that we may understand what God has freely given us” — in Greek, understand is “know,” and freely given is from the same root as grace.",
+     "text": "So we may understand what God has freely given us.",
      "indices": [
       16,
       17,
@@ -461,7 +527,7 @@
    "scripture": "And this is what we speak, not in words taught us by human wisdom, but in words taught by the Spirit, expressing spiritual truths in spiritual words.",
    "lines": [
     {
-     "text": "Paul writes, “And this is what we speak, not in words taught us by human wisdom, but in words taught by the Spirit” — in Greek, “these things we also speak,” and “us” is added by the translation.",
+     "text": "Paul does not speak in words taught by human wisdom.",
      "indices": [
       0,
       1,
@@ -476,7 +542,12 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Paul speaks in words taught by the Spirit.",
+     "indices": [
       14,
       15,
       16,
@@ -487,7 +558,7 @@
      ]
     },
     {
-     "text": "Paul writes, “expressing spiritual truths in spiritual words” — in Greek, expressing is “putting together,” and “truths” and “words” are added by the translation: “spiritual things with spiritual.”",
+     "text": "He expresses spiritual truths in spiritual words.",
      "indices": [
       21,
       22,
@@ -506,7 +577,14 @@
    "scripture": "The natural man does not accept the things that come from the Spirit of God. For they are foolishness to him, and he cannot understand them, because they are spiritually discerned.",
    "lines": [
     {
-     "text": "Paul writes, “The natural man does not accept the things that come from the Spirit of God” — in Greek, natural is from the word for “soul,” and “that come from” is added by the translation: “the things of the Spirit of God.”",
+     "text": "The natural man is a person without the Spirit.",
+     "indices": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "The natural man does not accept the things that come from the Spirit of God.",
      "indices": [
       0,
       1,
@@ -526,14 +604,19 @@
      ]
     },
     {
-     "text": "Paul writes of the natural man, “For they are foolishness to him, and he cannot understand them” — they are the things of the Spirit of God; in Greek, foolishness is the same word as in 1:18, and understand is “know.”",
+     "text": "They are foolishness to him.",
      "indices": [
       15,
       16,
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "He cannot understand them.",
+     "indices": [
       21,
       22,
       23,
@@ -542,7 +625,7 @@
      ]
     },
     {
-     "text": "Paul writes, “because they are spiritually discerned” — in Greek, discerned is “examined,” the same word as when the Jews of Berea “examined the Scriptures every day” (Acts 17:11).",
+     "text": "They are spiritually discerned, understood only with the Spirit's help.",
      "indices": [
       26,
       27,
@@ -560,14 +643,19 @@
    "scripture": "The spiritual man judges all things, but he himself is not subject to anyone’s judgment.",
    "lines": [
     {
-     "text": "Paul writes, “The spiritual man judges all things, but he himself is not subject to anyone’s judgment” — in Greek, judges and judgment are both “examines,” the same word as “spiritually discerned” (2:14): “he himself is examined by no one.”",
+     "text": "The spiritual man judges all things.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "He himself is not subject to anyone's judgment.",
+     "indices": [
       6,
       7,
       8,
@@ -588,7 +676,7 @@
    "scripture": "“For who has known the mind of the Lord, so as to instruct Him?” But we have the mind of Christ.",
    "lines": [
     {
-     "text": "Paul writes, “For who has known the mind of the Lord, so as to instruct Him?” — the words come from Isaiah 40:13, and in Greek, mind is the same word as “the same mind” (1:10), and instruct is “teach.”",
+     "text": "Who has known the mind of the Lord, so as to instruct Him?",
      "indices": [
       0,
       1,
@@ -607,7 +695,7 @@
      ]
     },
     {
-     "text": "Paul writes, “But we have the mind of Christ.”",
+     "text": "We have the mind of Christ.",
      "indices": [
       14,
       15,

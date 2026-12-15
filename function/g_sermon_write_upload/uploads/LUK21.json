@@ -9,12 +9,23 @@
    "scripture": "Then Jesus looked up and saw the rich putting their gifts into the treasury, and He saw a poor widow put in two small copper coins.",
    "lines": [
     {
-     "text": "Jesus looked up. He saw rich people putting their gifts into the treasury.",
+     "text": "Jesus looked up.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "The treasury was the place in the temple where gifts were given.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "He saw the rich putting their gifts into the treasury.",
+     "indices": [
       4,
       5,
       6,
@@ -28,7 +39,13 @@
      ]
     },
     {
-     "text": "Jesus also saw a poor widow putting two tiny coins there.",
+     "text": "A widow is a woman whose husband has died.",
+     "indices": [
+      19
+     ]
+    },
+    {
+     "text": "He saw a poor widow put in two small copper coins.",
      "indices": [
       14,
       15,
@@ -43,10 +60,6 @@
       24,
       25
      ]
-    },
-    {
-     "text": "The treasury was the place in the temple where people put their gifts. These two coins were the smallest coins people used.",
-     "indices": []
     }
    ]
   },
@@ -57,7 +70,7 @@
    "scripture": "“Truly I tell you,” He said, “this poor widow has put in more than all the others.",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “Truly I tell you, this poor widow has put in more than all of them.”",
+     "text": "He said, \"Truly I tell you, this poor widow has put in more than all the others.\"",
      "indices": [
       0,
       1,
@@ -87,7 +100,13 @@
    "scripture": "For they all contributed out of their surplus, but she out of her poverty has put in all she had to live on.”",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “I say this because all these people put gifts in out of what they had left over.”",
+     "text": "Surplus is what is left over.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "\"They all gave out of their surplus.\"",
      "indices": [
       0,
       1,
@@ -100,14 +119,25 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “But out of what she lacked, this widow put in all she had to live on.”",
+     "text": "Poverty is being poor.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "\"But she gave out of her poverty.\"",
      "indices": [
       8,
       9,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "\"She put in all she had to live on.\"",
+     "indices": [
       14,
       15,
       16,
@@ -129,7 +159,19 @@
    "scripture": "As some of the disciples were remarking how the temple was adorned with beautiful stones and consecrated gifts, Jesus said, “As for what you see here, the time will come when not one stone will be left on another; every one will be thrown down.”",
    "lines": [
     {
-     "text": "Some people were talking about the temple. They said it had been made beautiful with fine stones and with gifts given to God.",
+     "text": "A disciple is a follower who learns from a teacher.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "Adorned means decorated.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "Some of the disciples were remarking how the temple was adorned with beautiful stones.",
      "indices": [
       0,
       1,
@@ -145,14 +187,25 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "Consecrated means set apart for God.",
+     "indices": [
+      16
+     ]
+    },
+    {
+     "text": "It was adorned with consecrated gifts.",
+     "indices": [
       15,
       16,
       17
      ]
     },
     {
-     "text": "Jesus said to them, “Days will come when these things you see will be torn down.”",
+     "text": "Jesus said, \"As for what you see here, the time will come.\"",
      "indices": [
       18,
       19,
@@ -165,19 +218,13 @@
       26,
       27,
       28,
-      29,
-      30,
-      39,
-      40,
-      41,
-      42,
-      43,
-      44
+      29
      ]
     },
     {
-     "text": "Jesus said to them, “Not one stone will be left on another stone.”",
+     "text": "\"Then not one stone will be left on another.\"",
      "indices": [
+      30,
       31,
       32,
       33,
@@ -189,8 +236,15 @@
      ]
     },
     {
-     "text": "The Greek says only some, not disciples. The gifts were things people gave to God and hung in the temple.",
-     "indices": []
+     "text": "\"Every one will be thrown down.\"",
+     "indices": [
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+     ]
     }
    ]
   },
@@ -201,7 +255,7 @@
    "scripture": "“Teacher,” they asked, “when will these things happen? And what will be the sign that they are about to take place?”",
    "lines": [
     {
-     "text": "The people asked Jesus, “Teacher, so when will these things happen?”",
+     "text": "They asked, \"Teacher, when will these things happen?\"",
      "indices": [
       0,
       1,
@@ -214,7 +268,7 @@
      ]
     },
     {
-     "text": "The people asked Jesus, “What will be the sign when these things are about to happen?”",
+     "text": "\"What will be the sign that they are about to take place?\"",
      "indices": [
       8,
       9,
@@ -240,31 +294,16 @@
    "scripture": "Jesus answered, “See to it that you are not deceived. For many will come in My name, claiming, ‘I am He,’ and, ‘The time is near.’ Do not follow them.",
    "lines": [
     {
-     "text": "Jesus answered the people, “Many will come in My name. They will say, ‘I am He,’ and, ‘The time has come near.’”",
+     "text": "Deceived means fooled.",
      "indices": [
-      0,
-      1,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25
+      9
      ]
     },
     {
-     "text": "Jesus said to the people, “So keep watching, so that you are not led astray.”",
+     "text": "Jesus answered, \"See to it that you are not deceived.\"",
      "indices": [
+      0,
+      1,
       2,
       3,
       4,
@@ -276,17 +315,45 @@
      ]
     },
     {
-     "text": "Jesus said to the people, “Do not go after them.”",
+     "text": "\"Many will come in My name.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "\"They will claim, 'I am He.'\"",
+     "indices": [
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "\"They will claim, 'The time is near.'\"",
+     "indices": [
+      17,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "\"Do not follow them.\"",
      "indices": [
       26,
       27,
       28,
       29
      ]
-    },
-    {
-     "text": "I am He means a man claiming to be the Christ.",
-     "indices": []
     }
    ]
   },
@@ -297,7 +364,34 @@
    "scripture": "When you hear of wars and rebellions, do not be alarmed. These things must happen first, but the end is not imminent.”",
    "lines": [
     {
-     "text": "Jesus said to the people, “These things must happen first.”",
+     "text": "A rebellion is a fight against rulers.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "\"You will hear of wars and rebellions.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "\"Then do not be alarmed.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "\"These things must happen first.\"",
      "indices": [
       11,
       12,
@@ -307,23 +401,13 @@
      ]
     },
     {
-     "text": "Jesus said to the people, “So suppose you hear about wars and riots. Then do not be terrified.”",
+     "text": "Imminent means about to happen.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10
+      21
      ]
     },
     {
-     "text": "Jesus said to the people, “But the end does not come right away.”",
+     "text": "\"But the end is not imminent.\"",
      "indices": [
       16,
       17,
@@ -342,7 +426,7 @@
    "scripture": "Then He told them, “Nation will rise against nation, and kingdom against kingdom.",
    "lines": [
     {
-     "text": "Then Jesus kept telling the people, “Nation will rise up against nation, and kingdom against kingdom.”",
+     "text": "Then He told them, \"Nation will rise against nation.\"",
      "indices": [
       0,
       1,
@@ -352,7 +436,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "\"Kingdom will rise against kingdom.\"",
+     "indices": [
       9,
       10,
       11,
@@ -368,13 +457,33 @@
    "scripture": "There will be great earthquakes, famines, and pestilences in various places, along with fearful sights and great signs from heaven.",
    "lines": [
     {
-     "text": "Jesus said to the people, “There will be great earthquakes. In place after place there will be famines and diseases.”",
+     "text": "\"There will be great earthquakes.\"",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "A famine is a time with no food.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "A pestilence is a deadly sickness that spreads.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "\"There will be famines and pestilences in various places.\"",
+     "indices": [
+      0,
+      1,
+      2,
       5,
       6,
       7,
@@ -384,22 +493,23 @@
      ]
     },
     {
-     "text": "Jesus said to the people, “There will be terrifying things, and great signs from heaven.”",
+     "text": "\"There will be fearful sights.\"",
      "indices": [
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "\"There will be great signs from heaven.\"",
+     "indices": [
       15,
       16,
       17,
       18,
       19
      ]
-    },
-    {
-     "text": "A famine is a time when there is not enough food. In Greek the words for famines and diseases sound almost the same, limoi and loimoi.",
-     "indices": []
     }
    ]
   },
@@ -410,124 +520,7 @@
    "scripture": "But before all this, they will seize you and persecute you. On account of My name they will deliver you to the synagogues and prisons, and they will bring you before kings and governors.",
    "lines": [
     {
-     "text": "Jesus said to the people, “But before all these things, they will lay their hands on you and chase after you.”",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10
-     ]
-    },
-    {
-     "text": "Jesus said to the people, “They will hand you over to the synagogues and to prisons.”",
-     "indices": [
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24
-     ]
-    },
-    {
-     "text": "Jesus said to the people, “You will be led away to kings and governors because of My name.”",
-     "indices": [
-      11,
-      12,
-      13,
-      14,
-      15,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33
-     ]
-    },
-    {
-     "text": "Chase after means to hunt people down and hurt them for what they believe.",
-     "indices": []
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "13"
-   ],
-   "scripture": "This will be your opportunity to serve as witnesses.",
-   "lines": [
-    {
-     "text": "Jesus said to the people, “This will turn out for you as a witness.”",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8
-     ]
-    },
-    {
-     "text": "A witness here means telling the truth about Jesus to kings and governors. The Greek may also mean a witness against those who hurt them; readers take it both ways.",
-     "indices": []
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "14"
-   ],
-   "scripture": "So make up your mind not to worry beforehand how to defend yourselves.",
-   "lines": [
-    {
-     "text": "Jesus said to the people, “So put it in your hearts not to practice ahead of time how you will defend yourselves.”",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "Defend yourselves means answering in court when you are accused.",
-     "indices": []
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "15"
-   ],
-   "scripture": "For I will give you speech and wisdom that none of your adversaries will be able to resist or contradict.",
-   "lines": [
-    {
-     "text": "Jesus said to the people, “This is because I Myself will give you a mouth and wisdom.”",
+     "text": "\"But before all this, they will seize you.\"",
      "indices": [
       0,
       1,
@@ -540,11 +533,28 @@
      ]
     },
     {
-     "text": "Jesus said to the people, “All who oppose you will not be able to stand against that wisdom or speak against it.”",
+     "text": "To persecute is to hurt someone for what they believe.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "\"They will persecute you.\"",
      "indices": [
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "A synagogue is a meeting house for prayer and teaching.",
+     "indices": [
+      22
+     ]
+    },
+    {
+     "text": "\"They will deliver you to the synagogues and prisons on account of My name.\"",
+     "indices": [
       11,
       12,
       13,
@@ -553,23 +563,72 @@
       16,
       17,
       18,
-      19
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
      ]
     },
     {
-     "text": "A mouth here means the words to say.",
-     "indices": []
+     "text": "A governor is a ruler over a land.",
+     "indices": [
+      33
+     ]
+    },
+    {
+     "text": "\"They will bring you before kings and governors.\"",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
     }
    ]
   },
   {
    "verse_numbers": [
-    "16"
+    "13"
    ],
-   "scripture": "You will be betrayed even by parents and brothers and relatives and friends, and some of you will be put to death.",
+   "scripture": "This will be your opportunity to serve as witnesses.",
    "lines": [
     {
-     "text": "Jesus said to the people, “You will be handed over even by parents, brothers, relatives, and friends.”",
+     "text": "A witness is someone who tells what he has seen.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "\"This will be your opportunity to serve as witnesses.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "So make up your mind not to worry beforehand how to defend yourselves.",
+   "lines": [
+    {
+     "text": "\"So make up your mind not to worry beforehand how to defend yourselves.\"",
      "indices": [
       0,
       1,
@@ -585,9 +644,128 @@
       11,
       12
      ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "For I will give you speech and wisdom that none of your adversaries will be able to resist or contradict.",
+   "lines": [
+    {
+     "text": "\"I will give you speech and wisdom.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
     },
     {
-     "text": "Jesus said to the people, “They will put some of you to death.”",
+     "text": "An adversary is an enemy.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "\"None of your adversaries will be able to resist it.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "\"None of your adversaries will be able to contradict it.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "You will be betrayed even by parents and brothers and relatives and friends, and some of you will be put to death.",
+   "lines": [
+    {
+     "text": "Betrayed means handed over by someone who should be loyal.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "\"You will be betrayed even by parents.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "\"You will be betrayed by brothers.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "\"You will be betrayed by relatives.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "\"You will be betrayed by friends.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "\"Some of you will be put to death.\"",
      "indices": [
       13,
       14,
@@ -609,7 +787,7 @@
    "scripture": "And you will be hated by everyone because of My name.",
    "lines": [
     {
-     "text": "Jesus said to the people, “You will keep being hated by all people because of My name.”",
+     "text": "\"You will be hated by everyone because of My name.\"",
      "indices": [
       0,
       1,
@@ -633,7 +811,13 @@
    "scripture": "Yet not even a hair of your head will perish.",
    "lines": [
     {
-     "text": "Jesus said to the people, “And not a hair from your head will ever be destroyed.”",
+     "text": "Perish means be lost or destroyed.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "\"Yet not even a hair of your head will perish.\"",
      "indices": [
       0,
       1,
@@ -646,10 +830,6 @@
       8,
       9
      ]
-    },
-    {
-     "text": "Jesus has just said that some will be put to death. Some readers take this hair as safety for the soul and the life to come. Others take it as a promise that nothing is lost outside God's care.",
-     "indices": []
     }
    ]
   },
@@ -660,7 +840,13 @@
    "scripture": "By your patient endurance you will gain your souls.",
    "lines": [
     {
-     "text": "Jesus said to the people, “By your patient endurance, gain your souls.”",
+     "text": "Endurance is holding on through hard times.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "\"By your patient endurance you will gain your souls.\"",
      "indices": [
       0,
       1,
@@ -672,10 +858,6 @@
       7,
       8
      ]
-    },
-    {
-     "text": "Patient endurance means holding on and not giving up while you suffer. Some copies of the Greek have a command, gain your souls, and others a promise, you will gain your souls.",
-     "indices": []
     }
    ]
   },
@@ -686,7 +868,13 @@
    "scripture": "But when you see Jerusalem surrounded by armies, you will know that her desolation is near.",
    "lines": [
     {
-     "text": "Jesus said to the people, “But suppose you see Jerusalem being surrounded by armies. Then know that her emptying out has come near.”",
+     "text": "Desolation is being made empty and ruined.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "\"You will see Jerusalem surrounded by armies.\"",
      "indices": [
       0,
       1,
@@ -695,7 +883,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "\"Then you will know that her desolation is near.\"",
+     "indices": [
       8,
       9,
       10,
@@ -705,10 +898,6 @@
       14,
       15
      ]
-    },
-    {
-     "text": "Emptying out means the city will be laid waste and left empty of people. Many readers see this happening when the Roman army destroyed Jerusalem in the year 70.",
-     "indices": []
     }
    ]
   },
@@ -719,7 +908,13 @@
    "scripture": "Then let those who are in Judea flee to the mountains, let those in the city get out, and let those in the country stay out of the city.",
    "lines": [
     {
-     "text": "Jesus said to the people, “Then those in Judea must run away to the mountains.”",
+     "text": "Judea was the land around Jerusalem.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "\"Then let those who are in Judea flee to the mountains.\"",
      "indices": [
       0,
       1,
@@ -735,7 +930,7 @@
      ]
     },
     {
-     "text": "Jesus said to the people, “Those inside Jerusalem must get out of it.”",
+     "text": "\"Let those in the city get out.\"",
      "indices": [
       11,
       12,
@@ -747,7 +942,7 @@
      ]
     },
     {
-     "text": "Jesus said to the people, “Those out in the fields must not go into Jerusalem.”",
+     "text": "\"Let those in the country stay out of the city.\"",
      "indices": [
       18,
       19,
@@ -761,10 +956,6 @@
       27,
       28
      ]
-    },
-    {
-     "text": "Judea is the land around Jerusalem. The Greek says inside her and into her, and her is Jerusalem from the verse before.",
-     "indices": []
     }
    ]
   },
@@ -775,7 +966,13 @@
    "scripture": "For these are the days of vengeance, to fulfill all that is written.",
    "lines": [
     {
-     "text": "Jesus said to the people, “I say this because these are days of justice being paid back.”",
+     "text": "Vengeance is punishment paid back for wrong.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "\"These are the days of vengeance.\"",
      "indices": [
       0,
       1,
@@ -787,7 +984,7 @@
      ]
     },
     {
-     "text": "Jesus said to the people, “In those days all the things that have been written will be filled up.”",
+     "text": "\"They will fulfill all that is written.\"",
      "indices": [
       7,
       8,
@@ -796,10 +993,6 @@
       11,
       12
      ]
-    },
-    {
-     "text": "This Greek word for justice is from the same family as the widow's justice in 18:3-8. The things written are what the prophets wrote in the Scriptures.",
-     "indices": []
     }
    ]
   },
@@ -810,26 +1003,7 @@
    "scripture": "How miserable those days will be for pregnant and nursing mothers! For there will be great distress upon the land and wrath against this people.",
    "lines": [
     {
-     "text": "Jesus said to the people, “There will be great distress on the land, and wrath on this people.”",
-     "indices": [
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24
-     ]
-    },
-    {
-     "text": "Jesus said to the people, “So woe to women who are pregnant, and to women nursing babies, in those days!”",
+     "text": "\"How miserable those days will be for pregnant mothers!\"",
      "indices": [
       0,
       1,
@@ -839,14 +1013,62 @@
       5,
       6,
       7,
+      10
+     ]
+    },
+    {
+     "text": "\"How miserable those days will be for nursing mothers!\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
       8,
       9,
       10
      ]
     },
     {
-     "text": "Woe is a cry of deep sorrow over coming trouble. Pregnant women and mothers with babies could not run away quickly. The verse does not say whose wrath it is.",
-     "indices": []
+     "text": "Distress is great trouble and pain.",
+     "indices": [
+      16
+     ]
+    },
+    {
+     "text": "\"There will be great distress upon the land.\"",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Wrath is strong anger.",
+     "indices": [
+      21
+     ]
+    },
+    {
+     "text": "\"There will be wrath against this people.\"",
+     "indices": [
+      12,
+      13,
+      14,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
     }
    ]
   },
@@ -857,7 +1079,7 @@
    "scripture": "They will fall by the edge of the sword and be led captive into all the nations. And Jerusalem will be trodden down by the Gentiles, until the times of the Gentiles are fulfilled.",
    "lines": [
     {
-     "text": "Jesus said to the people, “They will fall by the mouth of the sword.”",
+     "text": "\"They will fall by the edge of the sword.\"",
      "indices": [
       0,
       1,
@@ -871,7 +1093,13 @@
      ]
     },
     {
-     "text": "Jesus said to the people, “They will be led away as prisoners into all the nations.”",
+     "text": "A captive is a prisoner taken away.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "\"They will be led captive into all the nations.\"",
      "indices": [
       9,
       10,
@@ -884,7 +1112,20 @@
      ]
     },
     {
-     "text": "Jesus said to the people, “Jerusalem will be trampled by the nations until the times of the nations are fulfilled.”",
+     "text": "Gentiles are people who are not Jews.",
+     "indices": [
+      25
+     ]
+    },
+    {
+     "text": "Trodden down means walked on and crushed.",
+     "indices": [
+      21,
+      22
+     ]
+    },
+    {
+     "text": "\"Jerusalem will be trodden down by the Gentiles.\"",
      "indices": [
       17,
       18,
@@ -894,7 +1135,12 @@
       22,
       23,
       24,
-      25,
+      25
+     ]
+    },
+    {
+     "text": "\"This will last until the times of the Gentiles are fulfilled.\"",
+     "indices": [
       26,
       27,
       28,
@@ -904,10 +1150,6 @@
       32,
       33
      ]
-    },
-    {
-     "text": "The mouth of the sword means its sharp edge. The nations here means the peoples who are not Jews. The verse does not say how long the times of the nations last.",
-     "indices": []
     }
    ]
   },
@@ -918,7 +1160,7 @@
    "scripture": "There will be signs in the sun and moon and stars, and on the earth dismay among the nations, bewildered by the roaring of the sea and the surging of the waves.",
    "lines": [
     {
-     "text": "Jesus said to the people, “There will be signs in the sun, the moon, and the stars.”",
+     "text": "\"There will be signs in the sun and moon and stars.\"",
      "indices": [
       0,
       1,
@@ -934,7 +1176,13 @@
      ]
     },
     {
-     "text": "Jesus said to the people, “On the earth the nations will be in anguish. They will not know what to do because of the roar of the sea and its tossing waves.”",
+     "text": "Dismay is fear and shock.",
+     "indices": [
+      15
+     ]
+    },
+    {
+     "text": "\"On the earth there will be dismay among the nations.\"",
      "indices": [
       11,
       12,
@@ -943,14 +1191,32 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "Bewildered means confused.",
+     "indices": [
+      19
+     ]
+    },
+    {
+     "text": "\"They will be bewildered by the roaring of the sea.\"",
+     "indices": [
       19,
       20,
       21,
       22,
       23,
       24,
-      25,
+      25
+     ]
+    },
+    {
+     "text": "\"They will be bewildered by the surging of the waves.\"",
+     "indices": [
+      19,
+      20,
       26,
       27,
       28,
@@ -968,21 +1234,13 @@
    "scripture": "Men will faint from fear and anxiety over what is coming upon the earth, for the powers of the heavens will be shaken.",
    "lines": [
     {
-     "text": "Jesus said to the people, “This is because the powers of the heavens will be shaken.”",
+     "text": "Anxiety is worry.",
      "indices": [
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22
+      6
      ]
     },
     {
-     "text": "Jesus said to the people, “So people will faint from fear as they wait for what is coming on the whole world.”",
+     "text": "\"Men will faint from fear and anxiety over what is coming upon the earth.\"",
      "indices": [
       0,
       1,
@@ -1001,8 +1259,18 @@
      ]
     },
     {
-     "text": "The powers of the heavens may mean the sun, moon, and stars, or spiritual powers; readers take it both ways.",
-     "indices": []
+     "text": "\"The powers of the heavens will be shaken.\"",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
     }
    ]
   },
@@ -1013,7 +1281,15 @@
    "scripture": "At that time they will see the Son of Man coming in a cloud with power and great glory.",
    "lines": [
     {
-     "text": "Jesus said to the people, “Then they will see the Son of Man coming in a cloud with power and much glory.”",
+     "text": "Jesus called Himself the Son of Man.",
+     "indices": [
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "\"At that time they will see the Son of Man coming in a cloud.\"",
      "indices": [
       0,
       1,
@@ -1028,17 +1304,18 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "\"He will come with power and great glory.\"",
+     "indices": [
       14,
       15,
       16,
       17,
       18
      ]
-    },
-    {
-     "text": "This echoes Daniel 7:13, where one like a son of man comes with the clouds of heaven.",
-     "indices": []
     }
    ]
   },
@@ -1049,24 +1326,18 @@
    "scripture": "When these things begin to happen, stand up and lift up your heads, because your redemption is drawing near.”",
    "lines": [
     {
-     "text": "Jesus said to the people, “Suppose these things begin to happen. Your setting free is coming near.”",
+     "text": "\"These things will begin to happen.\"",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18
+      5
      ]
     },
     {
-     "text": "Jesus said to the people, “So then straighten up and lift up your heads.”",
+     "text": "\"Then stand up and lift up your heads.\"",
      "indices": [
       6,
       7,
@@ -1078,8 +1349,21 @@
      ]
     },
     {
-     "text": "The Greek word for setting free was used for paying to free a slave or a prisoner. The word is often translated redemption.",
-     "indices": []
+     "text": "Redemption is being set free by a price paid.",
+     "indices": [
+      15
+     ]
+    },
+    {
+     "text": "\"Your redemption is drawing near.\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
     }
    ]
   },
@@ -1090,7 +1374,13 @@
    "scripture": "Then Jesus told them a parable: “Look at the fig tree and all the trees.",
    "lines": [
     {
-     "text": "Then Jesus told the people a parable.",
+     "text": "A parable is a story that teaches a truth.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "Then Jesus told them a parable.",
      "indices": [
       0,
       1,
@@ -1101,7 +1391,7 @@
      ]
     },
     {
-     "text": "Jesus said to the people, “Look at the fig tree and all the trees.”",
+     "text": "\"Look at the fig tree and all the trees.\"",
      "indices": [
       6,
       7,
@@ -1123,22 +1413,22 @@
    "scripture": "When they sprout leaves, you can see for yourselves and know that summer is near.",
    "lines": [
     {
-     "text": "Jesus said to the people, “Suppose the trees already put out their leaves. Then you see it for yourselves.”",
+     "text": "\"They sprout leaves.\"",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "\"Then you can see for yourselves and know that summer is near.\"",
+     "indices": [
       4,
       5,
       6,
       7,
-      8
-     ]
-    },
-    {
-     "text": "Jesus said to the people, “You know that summer is already near.”",
-     "indices": [
+      8,
       9,
       10,
       11,
@@ -1156,7 +1446,7 @@
    "scripture": "So also, when you see these things happening, know that the kingdom of God is near.",
    "lines": [
     {
-     "text": "Jesus said to the people, “It is the same with you. Suppose you see these things happening. Then know that the kingdom of God is near.”",
+     "text": "\"So also, you will see these things happening.\"",
      "indices": [
       0,
       1,
@@ -1165,7 +1455,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "\"Then know that the kingdom of God is near.\"",
+     "indices": [
       8,
       9,
       10,
@@ -1185,7 +1480,13 @@
    "scripture": "Truly I tell you, this generation will not pass away until all these things have happened.",
    "lines": [
     {
-     "text": "Jesus said to the people, “Truly I tell you, this generation will never pass away until all things have happened.”",
+     "text": "A generation is the people living at one time.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "\"Truly I tell you, this generation will not pass away until all these things have happened.\"",
      "indices": [
       0,
       1,
@@ -1204,10 +1505,6 @@
       14,
       15
      ]
-    },
-    {
-     "text": "Readers differ on what this generation means. Some say the people alive then, who saw Jerusalem fall. Others say the people who see the last signs, or the Jewish people as a whole.",
-     "indices": []
     }
    ]
   },
@@ -1218,7 +1515,7 @@
    "scripture": "Heaven and earth will pass away, but My words will never pass away.",
    "lines": [
     {
-     "text": "Jesus said to the people, “Heaven and earth will pass away.”",
+     "text": "\"Heaven and earth will pass away.\"",
      "indices": [
       0,
       1,
@@ -1229,7 +1526,7 @@
      ]
     },
     {
-     "text": "Jesus said to the people, “But My words will never pass away.”",
+     "text": "\"But My words will never pass away.\"",
      "indices": [
       6,
       7,
@@ -1249,7 +1546,7 @@
    "scripture": "But watch yourselves, or your hearts will be weighed down by dissipation, drunkenness, and the worries of life—and that day will spring upon you suddenly like a snare.",
    "lines": [
     {
-     "text": "Jesus said to the people, “But keep watching out for yourselves.”",
+     "text": "\"But watch yourselves.\"",
      "indices": [
       0,
       1,
@@ -1257,7 +1554,13 @@
      ]
     },
     {
-     "text": "Jesus said to the people, “Do not let your hearts be weighed down by wild partying, drunkenness, and the worries of this life.”",
+     "text": "Dissipation is wild living that wastes your life.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "\"Or your hearts will be weighed down by dissipation.\"",
      "indices": [
       3,
       4,
@@ -1267,8 +1570,30 @@
       8,
       9,
       10,
-      11,
-      12,
+      11
+     ]
+    },
+    {
+     "text": "\"Or they will be weighed down by drunkenness.\"",
+     "indices": [
+      3,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+     ]
+    },
+    {
+     "text": "\"Or they will be weighed down by the worries of life.\"",
+     "indices": [
+      3,
+      6,
+      7,
+      8,
+      9,
+      10,
       13,
       14,
       15,
@@ -1277,7 +1602,13 @@
      ]
     },
     {
-     "text": "Jesus said to the people, “Otherwise that day will come on you suddenly, like a trap.”",
+     "text": "A snare is a trap.",
+     "indices": [
+      28
+     ]
+    },
+    {
+     "text": "\"Then that day will spring upon you suddenly like a snare.\"",
      "indices": [
       18,
       19,
@@ -1291,10 +1622,6 @@
       27,
       28
      ]
-    },
-    {
-     "text": "The Greek word for wild partying first meant the headache after heavy drinking.",
-     "indices": []
     }
    ]
   },
@@ -1305,7 +1632,7 @@
    "scripture": "For it will come upon all who dwell on the face of all the earth.",
    "lines": [
     {
-     "text": "Jesus said to the people, “I say this because that day will come on all who live on the face of the whole earth.”",
+     "text": "\"It will come upon all who dwell on the face of all the earth.\"",
      "indices": [
       0,
       1,
@@ -1333,21 +1660,21 @@
    "scripture": "So keep watch at all times, and pray that you may have the strength to escape all that is about to happen and to stand before the Son of Man.”",
    "lines": [
     {
-     "text": "Jesus said to the people, “So keep staying awake at all times, and keep praying.”",
+     "text": "\"So keep watch at all times.\"",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
-      6,
-      7
+      5
      ]
     },
     {
-     "text": "Jesus said to the people, “Pray so that you may have strength to escape all these things that are about to happen.”",
+     "text": "\"Pray that you may have the strength to escape all that is about to happen.\"",
      "indices": [
+      6,
+      7,
       8,
       9,
       10,
@@ -1365,8 +1692,15 @@
      ]
     },
     {
-     "text": "Jesus said to the people, “Pray so that you may stand before the Son of Man.”",
+     "text": "\"Pray that you may have the strength to stand before the Son of Man.\"",
      "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
       22,
       23,
       24,
@@ -1376,10 +1710,6 @@
       28,
       29
      ]
-    },
-    {
-     "text": "Some copies say “be counted worthy to escape” instead of “have strength to escape.”",
-     "indices": []
     }
    ]
   },
@@ -1390,7 +1720,7 @@
    "scripture": "Every day Jesus taught at the temple, but every evening He went out to spend the night on the Mount of Olives.",
    "lines": [
     {
-     "text": "During the days Jesus kept teaching in the temple.",
+     "text": "Every day Jesus taught at the temple.",
      "indices": [
       0,
       1,
@@ -1402,7 +1732,15 @@
      ]
     },
     {
-     "text": "But at night He kept going out and spending the night on the mountain called the Mount of Olives.",
+     "text": "The Mount of Olives is a hill near Jerusalem.",
+     "indices": [
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "But every evening He went out to spend the night on the Mount of Olives.",
      "indices": [
       7,
       8,
@@ -1430,7 +1768,7 @@
    "scripture": "And early in the morning all the people would come to hear Him at the temple.",
    "lines": [
     {
-     "text": "All the people kept getting up early and coming to Jesus in the temple to hear Him.",
+     "text": "Early in the morning all the people would come to hear Him at the temple.",
      "indices": [
       0,
       1,

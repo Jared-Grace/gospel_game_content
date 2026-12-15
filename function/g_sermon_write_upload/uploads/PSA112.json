@@ -8,13 +8,13 @@
    "scripture": "Hallelujah! Blessed is the man who fears the LORD, who greatly delights in His commandments.",
    "lines": [
     {
-     "text": "The psalm says, “Hallelujah!” — in Hebrew, “halelû-yāh,” praise the LORD. Like Psalm 111, this is an alphabet poem. Psalm 111 praised God. This one shows the person who fears Him. He comes to look like the God he loves.",
+     "text": "Hallelujah means praise the LORD!",
      "indices": [
       0
      ]
     },
     {
-     "text": "The psalm says, “Blessed is the man who fears the LORD, who greatly delights in His commandments.” — in Hebrew, “ʾashrê-ʾîsh yārēʾ ʾet-yhwh bemitswōtāyw ḥāpēts meʾōd,” happy the man fearing the LORD; in His commands he delights greatly. Compare “The fear of the LORD is the beginning of wisdom; all who follow His precepts gain rich understanding.” (111:10). Psalm 111 ended with that fear. This psalm begins with it. He does not obey grudgingly. He delights in it.",
+     "text": "Blessed is the man who fears the LORD.",
      "indices": [
       1,
       2,
@@ -23,7 +23,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Blessed is the man who greatly delights in His commandments.",
+     "indices": [
       9,
       10,
       11,
@@ -41,7 +46,7 @@
    "scripture": "His descendants will be mighty in the land; the generation of the upright will be blessed.",
    "lines": [
     {
-     "text": "The psalm says, “His descendants will be mighty in the land; the generation of the upright will be blessed.” — in Hebrew, “gibbôr bāʾārets yihyeh zarʿô dôr yeshārîm yebōrāk,” mighty in the land will be his seed; the generation of the upright will be blessed. A godly life is a gift to children. Its good reaches those who come after.",
+     "text": "His descendants will be mighty in the land.",
      "indices": [
       0,
       1,
@@ -50,7 +55,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "The generation of the upright will be blessed.",
+     "indices": [
       8,
       9,
       10,
@@ -70,7 +80,7 @@
    "scripture": "Wealth and riches are in his house, and his righteousness endures forever.",
    "lines": [
     {
-     "text": "The psalm says, “Wealth and riches are in his house, and his righteousness endures forever.” — in Hebrew, “hôn-wāʿōsher bebêtô wetsidqātô ʿōmedet lāʿad,” wealth and riches in his house, and his righteousness stands forever. Compare “Splendid and majestic is His work; His righteousness endures forever.” (111:3). The very words said of God are now said of the man. Riches are not the point. They pass. His righteousness is what lasts.",
+     "text": "Wealth and riches are in his house.",
      "indices": [
       0,
       1,
@@ -78,7 +88,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "His righteousness endures forever.",
+     "indices": [
       7,
       8,
       9,
@@ -95,7 +110,7 @@
    "scripture": "Light dawns in the darkness for the upright— for the gracious, compassionate, and righteous.",
    "lines": [
     {
-     "text": "The psalm says, “Light dawns in the darkness for the upright—for the gracious, compassionate, and righteous.” — in Hebrew, “zāraḥ baḥōshek ʾôr layshārîm ḥannûn weraḥûm wetsaddîq,” light rose in the dark for the upright, gracious and compassionate and righteous. Compare “He has caused His wonders to be remembered; the LORD is gracious and compassionate.” (111:4). God is gracious and compassionate. Now the man is too. The godly still meet darkness. But light breaks through for them.",
+     "text": "Light dawns in the darkness for the upright.",
      "indices": [
       0,
       1,
@@ -104,7 +119,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Light dawns for the gracious, compassionate, and righteous.",
+     "indices": [
       8,
       9,
       10,
@@ -112,10 +132,6 @@
       12,
       13
      ]
-    },
-    {
-     "text": "Readers differ on who is “gracious, compassionate, and righteous” here. Some read it as the upright man. Others read it as God, who is the light that dawns. Either way, the man reflects the God he fears.",
-     "indices": []
     }
    ]
   },
@@ -126,7 +142,7 @@
    "scripture": "It is well with the man who is generous and lends freely, whose affairs are guided by justice.",
    "lines": [
     {
-     "text": "The psalm says, “It is well with the man who is generous and lends freely, whose affairs are guided by justice.” — in Hebrew, “ṭôb-ʾîsh ḥônēn ûmalweh yekalkēl debārāyw bemishpāṭ,” good is the man who shows grace and lends; he manages his matters with justice. He uses his wealth to help others. He is open-handed, and he is also fair.",
+     "text": "It is well with the man who is generous and lends freely.",
      "indices": [
       0,
       1,
@@ -139,7 +155,12 @@
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "His affairs, his dealings, are guided by justice.",
+     "indices": [
       12,
       13,
       14,
@@ -157,14 +178,19 @@
    "scripture": "Surely he will never be shaken; the righteous man will be remembered forever.",
    "lines": [
     {
-     "text": "The psalm says, “Surely he will never be shaken; the righteous man will be remembered forever.” — in Hebrew, “kî-leʿôlām lōʾ-yimmôṭ lezēker ʿôlām yihyeh tsaddîq,” for he will never totter; an everlasting memory the righteous will be. God made His wonders a memorial (111:4). The righteous man also leaves a memory that lasts.",
+     "text": "Surely he will never be shaken.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "The righteous man will be remembered forever.",
+     "indices": [
       6,
       7,
       8,
@@ -183,14 +209,19 @@
    "scripture": "He does not fear bad news; his heart is steadfast, trusting in the LORD.",
    "lines": [
     {
-     "text": "The psalm says, “He does not fear bad news; his heart is steadfast, trusting in the LORD.” — in Hebrew, “mishshemûʿāh rāʿāh lōʾ yîrāʾ nākôn libbô bāṭuaḥ bayhwh,” of an evil report he will not be afraid; his heart is firm, trusting in the LORD. He fears the LORD (verse 1), so he does not fear bad news. Fearing God rightly frees us from other fears.",
+     "text": "He does not fear bad news.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "His heart is steadfast, firm, trusting in the LORD.",
+     "indices": [
       6,
       7,
       8,
@@ -210,16 +241,26 @@
    "scripture": "His heart is assured; he does not fear, until he looks in triumph on his foes.",
    "lines": [
     {
-     "text": "The psalm says, “His heart is assured; he does not fear, until he looks in triumph on his foes.” — in Hebrew, “sāmûk libbô lōʾ yîrāʾ ʿad ʾăsher-yirʾeh betsārāyw,” his heart is upheld; he will not fear, until he sees his foes brought low. “Sāmûk” means propped up. It is the same word used of God’s precepts in Psalm 111, verse 8. His heart is held up, as God’s word is held up.",
+     "text": "His heart is assured, sure and calm.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "He does not fear.",
+     "indices": [
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "In the end he looks in triumph on his foes.",
+     "indices": [
       8,
       9,
       10,
@@ -239,7 +280,7 @@
    "scripture": "He has scattered abroad his gifts to the poor; his righteousness endures forever; his horn will be lifted high in honor.",
    "lines": [
     {
-     "text": "The psalm says, “He has scattered abroad his gifts to the poor; his righteousness endures forever; his horn will be lifted high in honor.” — in Hebrew, “pizzar nātan lāʾebyônîm tsidqātô ʿōmedet lāʿad qarnô tārûm bekābôd,” he scattered, he gave to the needy; his righteousness stands forever; his horn will be raised in glory. He gives widely, like a farmer scattering seed. The horn stands for strength. The one who gives himself away is the one God lifts up.",
+     "text": "He has scattered abroad his gifts to the poor.",
      "indices": [
       0,
       1,
@@ -249,11 +290,27 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "His righteousness endures forever.",
+     "indices": [
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "A horn is a picture of strength.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "His horn will be lifted high in honor.",
+     "indices": [
       13,
       14,
       15,
@@ -273,7 +330,7 @@
    "scripture": "The wicked man will see and be grieved; he will gnash his teeth and waste away; the desires of the wicked will perish.",
    "lines": [
     {
-     "text": "The psalm says, “The wicked man will see and be grieved; he will gnash his teeth and waste away; the desires of the wicked will perish.” — in Hebrew, “rāshāʿ yirʾeh wekāʿās shinnāyw yaḥărōq wenāmās taʾăwat reshāʿîm tōʾbēd,” the wicked will see and be angry; he will grind his teeth and melt away; the craving of the wicked will perish. The psalm ends with a warning. The righteous man’s good “stands forever.” The wicked man’s wants come to nothing. This is said so that he may turn while there is time.",
+     "text": "The wicked man will see and be grieved.",
      "indices": [
       0,
       1,
@@ -282,7 +339,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "He will gnash, grind, his teeth and waste away.",
+     "indices": [
       8,
       9,
       10,
@@ -290,7 +352,12 @@
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "The desires of the wicked will perish.",
+     "indices": [
       16,
       17,
       18,

@@ -8,12 +8,17 @@
    "scripture": "I love the LORD, for He has heard my voice— my appeal for mercy.",
    "lines": [
     {
-     "text": "The psalm says, “I love the LORD, for He has heard my voice—my appeal for mercy.” — in Hebrew, “ʾāhabtî kî-yishmaʿ yhwh ʾet-qôlî taḥănûnāy,” I love, because the LORD hears my voice, my pleas for grace. The Hebrew begins simply, “I love.” His love is an answer. God listened first, and love grew from it.",
+     "text": "The psalmist loves the LORD.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "The LORD has heard his voice, his appeal for mercy.",
+     "indices": [
       4,
       5,
       6,
@@ -35,7 +40,7 @@
    "scripture": "Because He has inclined His ear to me, I will call on Him as long as I live.",
    "lines": [
     {
-     "text": "The psalm says, “Because He has inclined His ear to me, I will call on Him as long as I live.” — in Hebrew, “kî-hiṭṭāh ʾoznô lî ûbeyāmay ʾeqrāʾ,” because He bent His ear to me, in my days I will call. God leaned down to listen, as one leans close to a weak voice. Having been heard once, he will keep praying all his life.",
+     "text": "The LORD has inclined, turned, His ear to the psalmist.",
      "indices": [
       0,
       1,
@@ -44,7 +49,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "So the psalmist will call on Him as long as he lives.",
+     "indices": [
       8,
       9,
       10,
@@ -66,20 +76,36 @@
    "scripture": "The ropes of death entangled me; the anguish of Sheol overcame me; I was confronted by trouble and sorrow.",
    "lines": [
     {
-     "text": "The psalm says, “The ropes of death entangled me; the anguish of Sheol overcame me; I was confronted by trouble and sorrow.” — in Hebrew, “ʾăpāpûnî ḥeblê-māwet ûmetsārê sheʾôl metsāʾûnî tsārāh weyāgôn ʾemtsāʾ,” the cords of death wrapped me, the straits of Sheol found me; trouble and grief I found. Sheol is the place of the dead. Compare “The cords of death encompassed me” (18:4). He was close to dying, tied up as if by ropes.",
+     "text": "The ropes of death entangled him.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Sheol is the place of the dead.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "The anguish, the great pain, of Sheol overcame him.",
+     "indices": [
       6,
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "He was confronted by trouble and sorrow.",
+     "indices": [
       12,
       13,
       14,
@@ -98,7 +124,7 @@
    "scripture": "Then I called on the name of the LORD: “O LORD, deliver my soul!”",
    "lines": [
     {
-     "text": "The psalm says, “Then I called on the name of the LORD: “O LORD, deliver my soul!”” — in Hebrew, “ûbeshēm-yhwh ʾeqrāʾ ʾānnāh yhwh mallṭāh napshî,” and on the name of the LORD I called: please, LORD, rescue my soul. His prayer was short. In danger, a few true words are enough. God heard them.",
+     "text": "Then he called on the name of the LORD.",
      "indices": [
       0,
       1,
@@ -108,7 +134,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "He prayed, \"O LORD, deliver my soul!\"",
+     "indices": [
       9,
       10,
       11,
@@ -125,14 +156,19 @@
    "scripture": "The LORD is gracious and righteous; our God is full of compassion.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD is gracious and righteous; our God is full of compassion.” — in Hebrew, “ḥannûn yhwh wetsaddîq wēʾlōhênû meraḥēm,” gracious is the LORD, and righteous; and our God shows compassion. He is kind, but He is also right. He does not save by bending what is just. Mercy and justice meet in Him.",
+     "text": "The LORD is gracious and righteous.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Our God is full of compassion.",
+     "indices": [
       6,
       7,
       8,
@@ -150,16 +186,26 @@
    "scripture": "The LORD preserves the simplehearted; I was helpless, and He saved me.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD preserves the simplehearted; I was helpless, and He saved me.” — in Hebrew, “shōmēr petāʾyim yhwh dallōtî welî yehôshîaʿ,” the LORD keeps the simple; I was brought low, and He saved me. “Petāʾyim” are simple people, without cunning or power to protect themselves. God watches over those who cannot watch over themselves.",
+     "text": "The LORD preserves, protects, the simplehearted.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "The psalmist was helpless.",
+     "indices": [
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "The LORD saved him.",
+     "indices": [
       8,
       9,
       10,
@@ -175,7 +221,7 @@
    "scripture": "Return to your rest, O my soul, for the LORD has been good to you.",
    "lines": [
     {
-     "text": "The psalm says, “Return to your rest, O my soul, for the LORD has been good to you.” — in Hebrew, “shûbî napshî limnûḥāyekî kî-yhwh gāmal ʿālāyekî,” return, my soul, to your resting places, for the LORD has dealt fully with you. He speaks to his own soul. The storm is past. He tells himself to stop being afraid and rest in God’s goodness.",
+     "text": "The psalmist tells his soul to return to its rest.",
      "indices": [
       0,
       1,
@@ -183,7 +229,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "The LORD has been good to his soul.",
+     "indices": [
       7,
       8,
       9,
@@ -203,7 +254,7 @@
    "scripture": "For You have delivered my soul from death, my eyes from tears, my feet from stumbling.",
    "lines": [
     {
-     "text": "The psalm says, “For You have delivered my soul from death, my eyes from tears, my feet from stumbling.” — in Hebrew, “kî ḥillatstā napshî mimmāwet ʾet-ʿênî min-dimʿāh ʾet-raglî middeḥî,” for You rescued my soul from death, my eye from tears, my foot from a push. Compare “For You have delivered my soul from death, and my feet from stumbling” (56:13). God saved his life, dried his eyes and steadied his walk. He cares for the whole person.",
+     "text": "The LORD has delivered his soul from death.",
      "indices": [
       0,
       1,
@@ -212,11 +263,21 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "The LORD has delivered his eyes from tears.",
+     "indices": [
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "The LORD has delivered his feet from stumbling.",
+     "indices": [
       12,
       13,
       14,
@@ -232,7 +293,7 @@
    "scripture": "I will walk before the LORD in the land of the living.",
    "lines": [
     {
-     "text": "The psalm says, “I will walk before the LORD in the land of the living.” — in Hebrew, “ʾethallēk lipnê yhwh beʾartsôt haḥayyîm,” I will walk about before the LORD in the lands of the living. Compare “that I may walk before God in the light of life.” (56:13). He was pulled back from death. Now each step he takes is lived in God’s sight.",
+     "text": "The psalmist will walk before the LORD in the land of the living.",
      "indices": [
       0,
       1,
@@ -257,10 +318,15 @@
    "scripture": "I believed, therefore I said, “I am greatly afflicted.”",
    "lines": [
     {
-     "text": "The psalm says, “I believed, therefore I said, “I am greatly afflicted.”” — in Hebrew, “heʾĕmantî kî ʾădabbēr ʾănî ʿānîtî meʾōd,” I believed, for I will speak; I was greatly afflicted. Readers differ on this hard line. Some read it: he kept trusting even while he said how much he suffered. Others read it: he trusted, even when he had to say, “I am in deep trouble.” Either way, faith and honest pain stood side by side.",
+     "text": "The psalmist believed.",
      "indices": [
       0,
-      1,
+      1
+     ]
+    },
+    {
+     "text": "Therefore he said, \"I am greatly afflicted.\"",
+     "indices": [
       2,
       3,
       4,
@@ -279,7 +345,7 @@
    "scripture": "In my alarm I said, “All men are liars!”",
    "lines": [
     {
-     "text": "The psalm says, “In my alarm I said, “All men are liars!”” — in Hebrew, “ʾănî ʾāmartî bephozî kol-hāʾādām kōzēb,” I said in my haste, every person is a liar. In panic he found that no human help held. People failed him. God did not.",
+     "text": "In his alarm, his fear, he said, \"All men are liars!\"",
      "indices": [
       0,
       1,
@@ -301,7 +367,17 @@
    "scripture": "How can I repay the LORD for all His goodness to me?",
    "lines": [
     {
-     "text": "The psalm says, “How can I repay the LORD for all His goodness to me?” — in Hebrew, “māh-ʾāshîb layhwh kol-tagmûlôhî ʿālāy,” what shall I return to the LORD for all His benefits to me? He knows he cannot pay God back. The next verses give his answer: he will receive more, and give thanks.",
+     "text": "The LORD has shown His goodness to the psalmist.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "He asks, \"How can I repay the LORD?\"",
      "indices": [
       0,
       1,
@@ -309,12 +385,7 @@
       3,
       4,
       5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11
+      6
      ]
     }
    ]
@@ -326,7 +397,7 @@
    "scripture": "I will lift the cup of salvation and call on the name of the LORD.",
    "lines": [
     {
-     "text": "The psalm says, “I will lift the cup of salvation and call on the name of the LORD.” — in Hebrew, “kôs-yeshûʿôt ʾeśśāʾ ûbeshēm yhwh ʾeqrāʾ,” the cup of salvations I will lift, and on the name of the LORD I will call. The way to repay God is to take more from Him. He lifts the cup in thanks, as at a feast. In verse 4 he called on God’s name for help. Now he calls on it in praise.",
+     "text": "He will lift the cup of salvation.",
      "indices": [
       0,
       1,
@@ -334,7 +405,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "He will call on the name of the LORD.",
+     "indices": [
       7,
       8,
       9,
@@ -354,7 +430,13 @@
    "scripture": "I will fulfill my vows to the LORD in the presence of all His people.",
    "lines": [
     {
-     "text": "The psalm says, “I will fulfill my vows to the LORD in the presence of all His people.” — in Hebrew, “nedāray layhwh ʾăshallēm negdāh-nnāʾ lekol-ʿammô,” my vows to the LORD I will pay, in front of all His people. In trouble he made promises to God. Now he keeps them, in public. Thanks given before others helps them trust God too.",
+     "text": "Vows are solemn promises.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "He will fulfill his vows to the LORD in the presence of all His people.",
      "indices": [
       0,
       1,
@@ -382,7 +464,13 @@
    "scripture": "Precious in the sight of the LORD is the death of His saints.",
    "lines": [
     {
-     "text": "The psalm says, “Precious in the sight of the LORD is the death of His saints.” — in Hebrew, “yāqār beʿênê yhwh hammāwetāh laḥăsîdāyw,” costly in the eyes of the LORD is the death of His faithful ones. “Yāqār” means precious, of great value. God does not let His people die cheaply. Their lives matter too much to Him. That is why He rescued this man.",
+     "text": "Saints are God's holy people.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "The death of His saints is precious in the sight of the LORD.",
      "indices": [
       0,
       1,
@@ -408,7 +496,7 @@
    "scripture": "Truly, O LORD, I am Your servant; I am Your servant, the son of Your maidservant; You have broken my bonds.",
    "lines": [
     {
-     "text": "The psalm says, “Truly, O LORD, I am Your servant; I am Your servant, the son of Your maidservant;” — in Hebrew, “ʾānnāh yhwh kî-ʾănî ʿabdekā ʾănî-ʿabdekā ben-ʾămātekā,” please, LORD, for I am Your servant; I am Your servant, son of Your handmaid. A servant born in the house belonged there from birth. He was God’s from the start, through his mother’s faith.",
+     "text": "Truly the psalmist is the LORD's servant.",
      "indices": [
       0,
       1,
@@ -420,7 +508,18 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "A maidservant is a female servant.",
+     "indices": [
+      15
+     ]
+    },
+    {
+     "text": "He is the son of the LORD's maidservant.",
+     "indices": [
       11,
       12,
       13,
@@ -429,7 +528,7 @@
      ]
     },
     {
-     "text": "The psalm says, “You have broken my bonds.” — in Hebrew, “pittaḥtā lemôsērāy,” You loosed my bonds. The ropes of death had tied him (verse 3). God untied them. Freed from death, he chooses to be God’s servant. That service is true freedom.",
+     "text": "The LORD has broken his bonds, his chains.",
      "indices": [
       16,
       17,
@@ -447,7 +546,7 @@
    "scripture": "I will offer to You a sacrifice of thanksgiving and call on the name of the LORD.",
    "lines": [
     {
-     "text": "The psalm says, “I will offer to You a sacrifice of thanksgiving and call on the name of the LORD.” — in Hebrew, “lekā-ʾezbaḥ zebaḥ tôdāh ûbeshēm yhwh ʾeqrāʾ,” to You I will sacrifice a sacrifice of thanks, and on the name of the LORD I will call. A thank offering was shared as a meal with others. His thanks becomes a feast for many.",
+     "text": "He will offer to the LORD a sacrifice of thanksgiving.",
      "indices": [
       0,
       1,
@@ -457,7 +556,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "He will call on the name of the LORD.",
+     "indices": [
       9,
       10,
       11,
@@ -478,7 +582,7 @@
    "scripture": "I will fulfill my vows to the LORD in the presence of all His people, in the courts of the LORD’s house, in your midst, O Jerusalem. Hallelujah!",
    "lines": [
     {
-     "text": "The psalm says, “I will fulfill my vows to the LORD in the presence of all His people,” — in Hebrew, “nedāray layhwh ʾăshallēm negdāh-nnāʾ lekol-ʿammô,” my vows to the LORD I will pay, in front of all His people. He repeats verse 14 word for word. He means it.",
+     "text": "He will fulfill his vows to the LORD in the presence of all His people.",
      "indices": [
       0,
       1,
@@ -498,7 +602,7 @@
      ]
     },
     {
-     "text": "The psalm says, “in the courts of the LORD’s house, in your midst, O Jerusalem. Hallelujah!” — in Hebrew, “beḥatsrôt bêt yhwh betôkēkî yerûshālāyim halelû-yāh,” in the courts of the house of the LORD, in your midst, Jerusalem; praise the LORD. He nearly went down to the grave. Instead he stands in God’s house with God’s people, giving thanks.",
+     "text": "He will do it in the courts of the LORD's house.",
      "indices": [
       15,
       16,
@@ -506,12 +610,22 @@
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "He will do it in the midst of Jerusalem.",
+     "indices": [
       22,
       23,
       24,
       25,
-      26,
+      26
+     ]
+    },
+    {
+     "text": "Hallelujah means praise the LORD!",
+     "indices": [
       27
      ]
     }

@@ -8,7 +8,7 @@
    "scripture": "A Psalm of Asaph.",
    "lines": [
     {
-     "text": "The psalm’s title says, “A Psalm of Asaph.” — in Hebrew, “mizmôr leʾāsāf,” a psalm of Asaph. Asaph led one of the temple choirs. This is the first of his psalms in the book. It is a courtroom scene: God comes to judge His own people.",
+     "text": "This is a psalm of Asaph.",
      "indices": [
       0,
       1,
@@ -25,19 +25,24 @@
    "scripture": "The Mighty One, God the LORD, speaks and summons the earth from where the sun rises to where it sets.",
    "lines": [
     {
-     "text": "The psalm says, “The Mighty One, God the LORD, speaks” — in Hebrew, “ʾēl ʾĕlōhîm YHWH dibber,” El, Elohim, the LORD has spoken. Three names of God in a row, like a herald announcing the judge. When He speaks, all must listen.",
+     "text": "God the LORD is the Mighty One.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "God speaks.",
+     "indices": [
       6
      ]
     },
     {
-     "text": "The psalm says, “and summons the earth from where the sun rises to where it sets.” — in Hebrew, “wayyiqrāʾ-ʾārets mimmizraḥ-shemesh ʿad-mebōʾô,” and He calls the earth from the sun’s rising to its going in. The whole world is called as witness. No corner is outside His court.",
+     "text": "God summons, calls, the earth from where the sun rises to where it sets.",
      "indices": [
       7,
       8,
@@ -63,13 +68,18 @@
    "scripture": "From Zion, perfect in beauty, God shines forth.",
    "lines": [
     {
-     "text": "The psalm says, “From Zion, perfect in beauty, God shines forth.” — in Hebrew, “mitstsiyyôn miklal-yōfî ʾĕlōhîm hôfîaʿ,” out of Zion, the perfection of beauty, God has shone. Zion is beautiful because God lives there. Compare “Beautiful in loftiness, the joy of all the earth” (48:2). He shines out like the sunrise of 50:1.",
+     "text": "Zion is perfect in beauty.",
      "indices": [
-      0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "From Zion God shines forth.",
+     "indices": [
+      0,
       5,
       6,
       7
@@ -84,11 +94,16 @@
    "scripture": "Our God approaches and will not be silent! Consuming fire precedes Him, and a tempest rages around Him.",
    "lines": [
     {
-     "text": "The psalm says, “Our God approaches and will not be silent!” — in Hebrew, “yābōʾ ʾĕlōhênû weʾal-yeḥĕrash,” our God comes and does not keep silent. People may have thought His silence meant He did not care (see 50:21). Now He speaks.",
+     "text": "Our God approaches.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "Our God will not be silent!",
+     "indices": [
       3,
       4,
       5,
@@ -97,12 +112,23 @@
      ]
     },
     {
-     "text": "The psalm says, “Consuming fire precedes Him, and a tempest rages around Him.” — in Hebrew, “ʾēsh-lefānāyw tōʾkēl ûsebîbāyw niśʿărāh meʾōd,” fire devours before Him, and around Him a great storm. Fire and storm show His holiness and power. Compare “and consuming fire came from His mouth” (18:8).",
+     "text": "Consuming fire precedes Him, goes before Him.",
      "indices": [
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "A tempest is a violent storm.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "A tempest rages around Him.",
+     "indices": [
       12,
       13,
       14,
@@ -121,7 +147,7 @@
    "scripture": "He summons the heavens above, and the earth, that He may judge His people: “Gather to Me My saints, who made a covenant with Me by sacrifice.”",
    "lines": [
     {
-     "text": "The psalm says, “He summons the heavens above, and the earth, that He may judge His people” — in Hebrew, “yiqrāʾ ʾel-hashshāmayim mēʿāl weʾel-hāʾārets lādîn ʿammô,” He calls to the heavens above and to the earth, to judge His people. Heaven and earth are the witnesses. The ones on trial are not the nations. They are God’s own people.",
+     "text": "God summons the heavens above, and the earth.",
      "indices": [
       0,
       1,
@@ -130,7 +156,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "God does this so He may judge His people.",
+     "indices": [
       8,
       9,
       10,
@@ -140,13 +171,30 @@
      ]
     },
     {
-     "text": "The psalm says, “Gather to Me My saints, who made a covenant with Me by sacrifice.” — in Hebrew, “ʾisfû-lî ḥăsîdāy kōretê berîtî ʿălê-zābaḥ,” gather to Me My faithful ones, who cut My covenant over sacrifice. “Ḥăsîdîm” are those bound to God in loyal love. The covenant was sealed with sacrifice. Now God asks whether they have kept it.",
+     "text": "Saints are God's holy people.",
+     "indices": [
+      18
+     ]
+    },
+    {
+     "text": "God says, \"Gather to Me My saints.\"",
      "indices": [
       14,
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "A covenant is a binding promise.",
+     "indices": [
+      22
+     ]
+    },
+    {
+     "text": "His saints made a covenant with Him by sacrifice.",
+     "indices": [
       19,
       20,
       21,
@@ -167,14 +215,19 @@
    "scripture": "And the heavens proclaim His righteousness, for God Himself is Judge. Selah “Hear, O My people, and I will speak, O Israel, and I will testify against you: I am God, your God.",
    "lines": [
     {
-     "text": "The psalm says, “And the heavens proclaim His righteousness, for God Himself is Judge.” — in Hebrew, “wayyaggîdû shāmayim tsidqô kî-ʾĕlōhîm shōfēṭ hûʾ,” and the heavens declare His righteousness, for God, He is judge. The same verb as “The heavens declare the glory of God” (19:1). Here they declare that He is just. The Judge Himself is fair.",
+     "text": "The heavens proclaim God's righteousness.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "God Himself is Judge.",
+     "indices": [
       6,
       7,
       8,
@@ -183,13 +236,13 @@
      ]
     },
     {
-     "text": "\"Selah\" — in Hebrew, \"selāh,\" a pause. A pause; the court falls silent, and the Judge begins.",
+     "text": "Selah is a pause in the song.",
      "indices": [
       11
      ]
     },
     {
-     "text": "The psalm says, “Hear, O My people, and I will speak, O Israel, and I will testify against you” — in Hebrew, “shimʿāh ʿammî waʾădabbērāh yiśrāʾēl weʾāʿîdāh bāk,” listen, My people, and let Me speak; Israel, let Me bear witness against you. God is both Judge and witness. Yet He still says “My people.” He corrects them as His own.",
+     "text": "God says, \"Hear, O My people, and I will speak.\"",
      "indices": [
       12,
       13,
@@ -198,7 +251,18 @@
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "To testify against is to speak as a witness against.",
+     "indices": [
+      25
+     ]
+    },
+    {
+     "text": "God says, \"O Israel, I will testify against you.\"",
+     "indices": [
       20,
       21,
       22,
@@ -210,7 +274,7 @@
      ]
     },
     {
-     "text": "The psalm says, “I am God, your God.” — in Hebrew, “ʾĕlōhîm ʾĕlōhêkā ʾānōkî,” God, your God, am I. This is the ground of the whole case. Because He is their God, He has the right to judge how they treat Him.",
+     "text": "God says, \"I am God, your God.\"",
      "indices": [
       28,
       29,
@@ -228,7 +292,13 @@
    "scripture": "I do not rebuke you for your sacrifices, and your burnt offerings are ever before Me.",
    "lines": [
     {
-     "text": "The psalm says, “I do not rebuke you for your sacrifices, and your burnt offerings are ever before Me.” — in Hebrew, “lōʾ ʿal-zebāḥêkā ʾôkîḥekā weʿôlōtêkā lenegdî tāmîd,” not for your sacrifices do I reprove you; your burnt offerings are always before Me. They have not missed any offerings. The problem is not the ritual. It is the heart behind it, as the rest of the psalm shows.",
+     "text": "To rebuke is to scold sharply.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "God does not rebuke Israel for their sacrifices.",
      "indices": [
       0,
       1,
@@ -237,7 +307,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Their burnt offerings are ever before God.",
+     "indices": [
       8,
       9,
       10,
@@ -258,7 +333,7 @@
    "scripture": "I have no need for a bull from your stall or goats from your pens, for every beast of the forest is Mine— the cattle on a thousand hills.",
    "lines": [
     {
-     "text": "The psalm says, “I have no need for a bull from your stall or goats from your pens” — in Hebrew, “lōʾ-ʾeqqaḥ mibbêtkā pār mimmikleʾōtêkā ʿattûdîm,” I will not take a bull from your house, or he-goats from your folds. They acted as if God needed their gifts. He does not.",
+     "text": "God has no need for a bull from their stall.",
      "indices": [
       0,
       1,
@@ -269,7 +344,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "God has no need for goats from their pens.",
+     "indices": [
       10,
       11,
       12,
@@ -278,7 +358,7 @@
      ]
     },
     {
-     "text": "The psalm says, “for every beast of the forest is Mine, the cattle on a thousand hills.” — in Hebrew, “kî-lî kol-ḥaytô-yāʿar behēmôt beharrê-ʾālef,” for every wild animal of the forest is Mine, the beasts on hills by the thousand. You cannot give God what is already His.",
+     "text": "Every beast of the forest belongs to God.",
      "indices": [
       15,
       16,
@@ -287,7 +367,12 @@
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "The cattle on a thousand hills belong to God.",
+     "indices": [
       23,
       24,
       25,
@@ -305,7 +390,7 @@
    "scripture": "I know every bird in the mountains, and the creatures of the field are Mine.",
    "lines": [
     {
-     "text": "The psalm says, “I know every bird in the mountains, and the creatures of the field are Mine.” — in Hebrew, “yādaʿtî kol-ʿôf hārîm wezîz śāday ʿimmādî,” I know every bird of the mountains, and what moves in the field is with Me. He does not just own them. He knows each one.",
+     "text": "God knows every bird in the mountains.",
      "indices": [
       0,
       1,
@@ -313,7 +398,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "The creatures of the field belong to God.",
+     "indices": [
       7,
       8,
       9,
@@ -333,7 +423,7 @@
    "scripture": "If I were hungry, I would not tell you, for the world is Mine, and the fullness thereof.",
    "lines": [
     {
-     "text": "The psalm says, “If I were hungry, I would not tell you” — in Hebrew, “ʾim-ʾerʿab lōʾ-ʾōmar lāk,” if I were hungry, I would not say so to you. Neighboring peoples thought their gods ate the sacrifices. God mocks the idea gently: even if He were hungry, He would not need to ask them.",
+     "text": "If God were hungry, He would not tell them.",
      "indices": [
       0,
       1,
@@ -347,13 +437,18 @@
      ]
     },
     {
-     "text": "The psalm says, “for the world is Mine, and the fullness thereof.” — in Hebrew, “kî-lî tēbēl ûmelōʾāh,” for Mine is the world and all that fills it. Compare “The earth is the LORD’s, and the fullness thereof” (24:1).",
+     "text": "The world belongs to God.",
      "indices": [
       9,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Everything that fills the world belongs to God.",
+     "indices": [
       14,
       15,
       16,
@@ -369,7 +464,7 @@
    "scripture": "Do I eat the flesh of bulls, or drink the blood of goats?",
    "lines": [
     {
-     "text": "The psalm says, “Do I eat the flesh of bulls, or drink the blood of goats?” — in Hebrew, “haʾôkal beśar ʾabbîrîm wedam ʿattûdîm ʾeshteh,” shall I eat the meat of mighty bulls, or the blood of goats shall I drink? The answer is plainly no. God is not fed by offerings. Offerings are for the worshiper’s heart, not for God’s stomach.",
+     "text": "God asks, \"Do I eat the flesh of bulls?\"",
      "indices": [
       0,
       1,
@@ -377,7 +472,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "God asks, \"Do I drink the blood of goats?\"",
+     "indices": [
       7,
       8,
       9,
@@ -395,7 +495,7 @@
    "scripture": "Sacrifice a thank offering to God, and fulfill your vows to the Most High.",
    "lines": [
     {
-     "text": "The psalm says, “Sacrifice a thank offering to God” — in Hebrew, “zebaḥ lēʾlōhîm tôdāh,” sacrifice to God thanksgiving. “Tôdāh” is both thanks and the thank offering. God still wants sacrifice, but the kind that comes with a grateful heart.",
+     "text": "Sacrifice a thank offering to God.",
      "indices": [
       0,
       1,
@@ -406,7 +506,13 @@
      ]
     },
     {
-     "text": "The psalm says, “and fulfill your vows to the Most High.” — in Hebrew, “weshallēm leʿelyôn nedārêkā,” and pay your vows to the Most High. Keep the promises you made to Him. Compare “I will fulfill my vows before those who fear You.” (22:25).",
+     "text": "Vows are solemn promises.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "Fulfill your vows to the Most High.",
      "indices": [
       6,
       7,
@@ -427,7 +533,7 @@
    "scripture": "Call upon Me in the day of trouble; I will deliver you, and you will honor Me.”",
    "lines": [
     {
-     "text": "The psalm says, “Call upon Me in the day of trouble” — in Hebrew, “ûqrāʾēnî beyôm tsārāh,” and call Me in the day of distress. What God wants most is not cattle. It is to be trusted and called on. Compare “May the LORD answer you in the day of trouble” (20:1).",
+     "text": "God says, \"Call upon Me in the day of trouble.\"",
      "indices": [
       0,
       1,
@@ -440,12 +546,17 @@
      ]
     },
     {
-     "text": "The psalm says, “I will deliver you, and you will honor Me.” — in Hebrew, “ʾăḥalletsekā wetekabbedēnî,” I will rescue you, and you will glorify Me. This is the true exchange. We call; He rescues; we give Him glory. He gives, and we thank. Not the other way around.",
+     "text": "God says, \"I will deliver you.\"",
      "indices": [
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "God says, \"You will honor Me.\"",
+     "indices": [
       12,
       13,
       14,
@@ -462,19 +573,20 @@
    "scripture": "To the wicked, however, God says, “What right have you to recite My statutes and to bear My covenant on your lips?",
    "lines": [
     {
-     "text": "The psalm says, “To the wicked, however, God says” — in Hebrew, “welārāshāʿ ʾāmar ʾĕlōhîm,” and to the wicked God says. A second charge begins. The first was against empty ritual. This one is against those who say the right words and live the opposite.",
+     "text": "Statutes are laws.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "God asks the wicked, \"What right have you to recite My statutes?\"",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5
-     ]
-    },
-    {
-     "text": "The psalm says, “What right have you to recite My statutes and to bear My covenant on your lips?” — in Hebrew, “mah-llekā lesappēr ḥuqqāy wattiśśāʾ berîtî ʿălê-fîkā,” what is it to you, to tell My laws and take My covenant on your mouth? They can quote God’s law well. But knowing it by heart is not the same as keeping it.",
-     "indices": [
+      5,
       6,
       7,
       8,
@@ -482,7 +594,12 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "God asks the wicked, \"What right have you to bear My covenant on your lips?\"",
+     "indices": [
       14,
       15,
       16,
@@ -502,13 +619,18 @@
    "scripture": "For you hate My instruction and cast My words behind you.",
    "lines": [
     {
-     "text": "The psalm says, “For you hate My instruction and cast My words behind you.” — in Hebrew, “weʾattāh śānēʾtā mûsār wattashlēk debāray ʾaḥărêkā,” and you hated discipline and threw My words behind you. “Mûsār” is correction, training. They spoke God’s words with their mouths and threw them over their shoulders in their lives.",
+     "text": "The wicked hate God's instruction.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "The wicked cast God's words behind them.",
+     "indices": [
       5,
       6,
       7,
@@ -526,7 +648,7 @@
    "scripture": "When you see a thief, you befriend him, and throw in your lot with adulterers.",
    "lines": [
     {
-     "text": "The psalm says, “When you see a thief, you befriend him” — in Hebrew, “ʾim-rāʾîtā gannāb wattirets ʿimmô,” when you saw a thief, you were pleased with him. They did not just steal. They liked those who did.",
+     "text": "When the wicked see a thief, they befriend him.",
      "indices": [
       0,
       1,
@@ -539,7 +661,13 @@
      ]
     },
     {
-     "text": "The psalm says, “and throw in your lot with adulterers.” — in Hebrew, “weʿim menāʾăfîm ḥelqekā,” and your portion was with adulterers. “Ḥēleq” is a share, a portion. They chose to share in the life of those who break marriages. The commandments they recited, they broke.",
+     "text": "Adulterers are people who are unfaithful in marriage.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "The wicked throw in their lot, join, with adulterers.",
      "indices": [
       8,
       9,
@@ -559,19 +687,31 @@
    "scripture": "You unleash your mouth for evil and unharness your tongue for deceit.",
    "lines": [
     {
-     "text": "The psalm says, “You unleash your mouth for evil and unharness your tongue for deceit.” — in Hebrew, “pîkā shālaḥtā berāʿāh ûleshônkā tatsmîd mirmāh,” you let your mouth loose for evil, and your tongue you yoke to deceit. “Tsāmad” is to harness, to yoke. The BSB says “unharness,” but the picture in Hebrew is the tongue hitched to deceit like an animal to a plow, pulling for it all day.",
+     "text": "The wicked unleash their mouth for evil.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Deceit means lying and tricking.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "The wicked unharness, let loose, their tongue for deceit.",
+     "indices": [
       6,
       7,
       8,
       9,
-      10
+      10,
+      11
      ]
     }
    ]
@@ -583,14 +723,25 @@
    "scripture": "You sit and malign your brother; you slander your own mother’s son.",
    "lines": [
     {
-     "text": "The psalm says, “You sit and malign your brother; you slander your own mother’s son.” — in Hebrew, “tēshēb beʾāḥîkā tedabbēr bebēn-ʾimmekā titten-dōfî,” you sit and speak against your brother; against your mother’s son you lay a fault. They sit at ease and tear down their own family. Compare “who has no slander on his tongue” (15:3) — the one who may dwell with God.",
+     "text": "To malign is to speak evil of someone.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "The wicked sit and malign their brother.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "The wicked slander their own mother's son.",
+     "indices": [
       6,
       7,
       8,
@@ -608,13 +759,18 @@
    "scripture": "You have done these things, and I kept silent; you thought I was just like you. But now I rebuke you and accuse you to your face.",
    "lines": [
     {
-     "text": "The psalm says, “You have done these things, and I kept silent” — in Hebrew, “ʾēlleh ʿāśîtā weheḥĕrashtî,” these you did, and I was silent. God waited. His silence was patience, giving time to turn back.",
+     "text": "The wicked have done these things.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "God kept silent.",
+     "indices": [
       5,
       6,
       7,
@@ -622,7 +778,7 @@
      ]
     },
     {
-     "text": "The psalm says, “you thought I was just like you.” — in Hebrew, “dimmîtā hĕyôt-ʾehyeh kāmôkā,” you imagined I was surely like you. They took His patience as approval. They made God in their own image: one who does not care about lies and theft.",
+     "text": "The wicked thought God was just like them.",
      "indices": [
       9,
       10,
@@ -634,13 +790,18 @@
      ]
     },
     {
-     "text": "The psalm says, “But now I rebuke you and accuse you to your face.” — in Hebrew, “ʾôkîḥăkā weʾeʿerkāh leʿênêkā,” I will reprove you and lay it out before your eyes. “ʿĀrak” is to set in order, as a case is laid out in court. The silence is over. This is “Our God approaches and will not be silent!” (50:3).",
+     "text": "But now God rebukes them.",
      "indices": [
       16,
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "God accuses them to their face.",
+     "indices": [
       21,
       22,
       23,
@@ -659,11 +820,8 @@
    "scripture": "Now consider this, you who forget God, lest I tear you to pieces, with no one to rescue you: He who sacrifices a thank offering honors Me, and to him who rights his way, I will show the salvation of God.”",
    "lines": [
     {
-     "text": "The psalm says, “Now consider this, you who forget God” — in Hebrew, “bînû-nāʾ zōʾt shōkḥê ʾĕlôah,” understand this, please, you who forget God. Even now, there is a “please.” The warning is a mercy. They can still turn.",
+     "text": "Some people forget God.",
      "indices": [
-      0,
-      1,
-      2,
       3,
       4,
       5,
@@ -671,7 +829,15 @@
      ]
     },
     {
-     "text": "The psalm says, “lest I tear you to pieces, with no one to rescue you” — in Hebrew, “pen-ʾeṭrōf weʾên matstsîl,” or else I will tear, and there will be no deliverer. The picture is a lion. The God who promised “I will deliver you” (50:15) warns that, for the one who refuses Him, no one else can deliver. Judgment belongs to Him.",
+     "text": "God says to those who forget Him, \"Now consider this.\"",
+     "indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Otherwise God will tear them to pieces, with no one to rescue them.",
      "indices": [
       7,
       8,
@@ -688,7 +854,7 @@
      ]
     },
     {
-     "text": "The psalm says, “He who sacrifices a thank offering honors Me” — in Hebrew, “zōbēaḥ tôdāh yekabbedānenî,” whoever sacrifices thanksgiving glorifies Me. The psalm ends where 50:14 began. A thankful heart is the sacrifice that honors God.",
+     "text": "He who sacrifices a thank offering honors God.",
      "indices": [
       19,
       20,
@@ -701,15 +867,20 @@
      ]
     },
     {
-     "text": "The psalm says, “and to him who rights his way, I will show the salvation of God.” — in Hebrew, “weśām derek ʾarʾennû beyēshaʿ ʾĕlōhîm,” and to him who sets his way, I will let him see the salvation of God. “Śām derek” is to set or prepare one’s path. The BSB reads it as putting one’s life right. Both answers are given: thanks for empty ritual, a right way for a crooked life. And then God shows him rescue.",
+     "text": "Some people right their way; they make it straight.",
      "indices": [
-      27,
-      28,
       29,
       30,
       31,
       32,
-      33,
+      33
+     ]
+    },
+    {
+     "text": "God will show the salvation of God to him who rights his way.",
+     "indices": [
+      27,
+      28,
       34,
       35,
       36,

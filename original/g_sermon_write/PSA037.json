@@ -8,7 +8,7 @@
    "scripture": "Of David.",
    "lines": [
     {
-     "text": "The psalm’s title says, “Of David.” — in Hebrew, “ledāwid,” belonging to David. This psalm is an acrostic: every second verse starts with the next letter of the Hebrew alphabet. It is not a prayer but teaching, from an old man to the young: “I once was young and now am old” (37:25). Its lesson: do not envy the wicked; wait for the LORD.",
+     "text": "This is a psalm of David.",
      "indices": [
       0,
       1
@@ -23,7 +23,13 @@
    "scripture": "Do not fret over those who do evil; do not envy those who do wrong.",
    "lines": [
     {
-     "text": "The psalm says, “Do not fret over those who do evil” — in Hebrew, “ʾal-titḥar bammerēʿîm,” do not get heated over evildoers. “Ḥārāh” is to burn, to grow hot with anger. Seeing the wicked do well makes a good man burn inside. The psalm’s first word is: do not.",
+     "text": "To fret means to worry and be upset.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "Do not fret over those who do evil.",
      "indices": [
       0,
       1,
@@ -36,7 +42,7 @@
      ]
     },
     {
-     "text": "The psalm says, “do not envy those who do wrong.” — in Hebrew, “ʾal-teqannēʾ beʿōśê ʿawlāh,” do not be jealous of doers of injustice. Anger and envy go together: we are angry they do well, and secretly we want what they have. The psalm forbids both.",
+     "text": "Do not envy those who do wrong.",
      "indices": [
       8,
       9,
@@ -56,7 +62,7 @@
    "scripture": "For they wither quickly like grass and wilt like tender plants.",
    "lines": [
     {
-     "text": "The psalm says, “For they wither quickly like grass” — in Hebrew, “kî keḥātsîr mehērāh yimmālû,” for like grass, quickly they are cut down. Here is the reason not to envy them. Their success is like grass: green today, dry tomorrow.",
+     "text": "Evildoers wither, dry up, quickly like grass.",
      "indices": [
       0,
       1,
@@ -67,7 +73,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and wilt like tender plants.” — in Hebrew, “ûkeyereq deshēʾ yibbôlûn,” and like green shoots they fade. The same verb as “whose leaf does not wither” (1:3), but turned around. The righteous man is a tree that does not wilt; the wicked are grass that does.",
+     "text": "Evildoers wilt like tender plants.",
      "indices": [
       6,
       7,
@@ -85,24 +91,34 @@
    "scripture": "Trust in the LORD and do good; dwell in the land and cultivate faithfulness.",
    "lines": [
     {
-     "text": "The psalm says, “Trust in the LORD and do good” — in Hebrew, “beṭaḥ baYHWH waʿăśēh-ṭôb,” trust in the LORD and do good. After two “do nots,” two “dos.” Instead of watching the wicked, look to God, and get on with doing good. The wicked man had “ceased to be wise and well-doing” (36:3).",
+     "text": "Trust in the LORD.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Do good.",
+     "indices": [
       4,
       5,
       6
      ]
     },
     {
-     "text": "The psalm says, “dwell in the land and cultivate faithfulness.” — in Hebrew, “shekon-ʾerets ûreʿēh ʾĕmûnāh,” live in the land and tend faithfulness. “Rāʿāh” is to shepherd or to graze. Readers take it two ways: feed on God’s faithfulness, or be a shepherd of faithfulness. Either way, stay put and keep faithful; do not run after what the wicked have.",
+     "text": "Dwell in the land.",
      "indices": [
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Cultivate, grow, faithfulness.",
+     "indices": [
       11,
       12,
       13
@@ -117,7 +133,7 @@
    "scripture": "Delight yourself in the LORD, and He will give you the desires of your heart.",
    "lines": [
     {
-     "text": "The psalm says, “Delight yourself in the LORD” — in Hebrew, “wehitʿannag ʿal-YHWH,” take your delight in the LORD. “ʿĀnag” is to be soft, to enjoy, as one enjoys rich food. The envious heart wants what the wicked have. The psalm says: find your joy in God Himself.",
+     "text": "Let us delight ourselves in the LORD.",
      "indices": [
       0,
       1,
@@ -127,7 +143,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and He will give you the desires of your heart.” — in Hebrew, “weyitten-lekā mishʾălōt libbekā,” and He will give you the requests of your heart. When God is your delight, your heart will ask for what He loves to give. Compare “May He give you the desires of your heart” (20:4). The promise is not that God will grant any wish, but that the heart that delights in Him will be filled.",
+     "text": "Then He will give us the desires of our heart.",
      "indices": [
       5,
       6,
@@ -150,7 +166,7 @@
    "scripture": "Commit your way to the LORD; trust in Him, and He will do it.",
    "lines": [
     {
-     "text": "The psalm says, “Commit your way to the LORD” — in Hebrew, “gôl ʿal-YHWH darkekā,” roll your way onto the LORD. “Gālal” is to roll, as one rolls a heavy stone. Roll your whole life onto Him and let Him carry it. The same verb as “He trusts in the LORD, let the LORD deliver him” (22:8), where mockers used it against the sufferer.",
+     "text": "Let us commit our way to the LORD.",
      "indices": [
       0,
       1,
@@ -161,11 +177,16 @@
      ]
     },
     {
-     "text": "The psalm says, “trust in Him, and He will do it.” — in Hebrew, “ûbeṭaḥ ʿālāyw wehûʾ yaʿăśeh,” and trust on Him, and He will act. “He will do it” has no object: He will do what needs doing. You do good (37:3); He does the rest.",
+     "text": "Let us trust in Him.",
      "indices": [
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Then He will do it.",
+     "indices": [
       9,
       10,
       11,
@@ -182,7 +203,7 @@
    "scripture": "He will bring forth your righteousness like the dawn, your justice like the noonday sun.",
    "lines": [
     {
-     "text": "The psalm says, “He will bring forth your righteousness like the dawn” — in Hebrew, “wehôtsîʾ kāʾôr tsidqekā,” He will bring out your righteousness like the light. If you are wronged, you do not need to defend yourself in anger. God will bring the truth into the open, as surely as morning comes.",
+     "text": "The LORD will bring forth your righteousness like the dawn.",
      "indices": [
       0,
       1,
@@ -196,7 +217,7 @@
      ]
     },
     {
-     "text": "The psalm says, “your justice like the noonday sun.” — in Hebrew, “ûmishpāṭekā katstsohŏrāyim,” and your just cause like the noon. Dawn grows into full noon. What is hidden now will one day be as clear as the midday sun.",
+     "text": "The LORD will bring forth your justice like the noonday sun.",
      "indices": [
       9,
       10,
@@ -215,13 +236,18 @@
    "scripture": "Be still before the LORD and wait patiently for Him; do not fret when men prosper in their ways, when they carry out wicked schemes.",
    "lines": [
     {
-     "text": "The psalm says, “Be still before the LORD and wait patiently for Him” — in Hebrew, “dôm laYHWH wehitḥôlēl lô,” be silent to the LORD and wait longingly for Him. “Dôm” is to be quiet, to stop talking. “Ḥûl” can mean to writhe, as in labor: waiting is not easy. Compare “on your bed, search your heart and be still” (4:4).",
+     "text": "Be still before the LORD.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Wait patiently for the LORD.",
+     "indices": [
       5,
       6,
       7,
@@ -230,7 +256,7 @@
      ]
     },
     {
-     "text": "The psalm says, “do not fret when men prosper in their ways, when they carry out wicked schemes.” — in Hebrew, “ʾal-titḥar bematslîaḥ darkô beʾîsh ʿōśeh mezimmôt,” do not get heated over one who prospers in his way, over a man who does schemes. The same “do not fret” as 37:1. The hardest thing to watch is a schemer whose plans work. The BSB adds “when they.”",
+     "text": "Do not fret when men prosper in their ways.",
      "indices": [
       10,
       11,
@@ -240,7 +266,12 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "Do not fret when men carry out wicked schemes.",
+     "indices": [
       19,
       20,
       21,
@@ -258,18 +289,29 @@
    "scripture": "Refrain from anger and abandon wrath; do not fret—it can only bring harm.",
    "lines": [
     {
-     "text": "The psalm says, “Refrain from anger and abandon wrath” — in Hebrew, “herep mēʾap waʿăzōb ḥēmāh,” let go of anger and leave wrath. “Rāpāh” is to let your hands drop, to loosen your grip. Anger at the wicked must be let go, not held.",
+     "text": "Refrain from anger; hold it back.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "Wrath is great anger.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "Abandon wrath.",
+     "indices": [
       3,
       4,
       5
      ]
     },
     {
-     "text": "The psalm says, “do not fret—it can only bring harm.” — in Hebrew, “ʾal-titḥar ʾak-lehārēaʿ,” do not get heated; it leads only to doing evil. “Do not fret” a third time (37:1, 37:7). The danger is that anger at evildoers makes you an evildoer. “Lehārēaʿ” is from the same root as “merēʿîm,” evildoers, in 37:1.",
+     "text": "Do not fret; it can only bring harm.",
      "indices": [
       6,
       7,
@@ -290,7 +332,7 @@
    "scripture": "For the evildoers will be cut off, but those who hope in the LORD will inherit the land.",
    "lines": [
     {
-     "text": "The psalm says, “For the evildoers will be cut off” — in Hebrew, “kî-merēʿîm yikkārētûn,” for evildoers will be cut off. “Kārat” is to cut, as a tree is cut down. You need not cut them down yourself. God will.",
+     "text": "The evildoers will be cut off.",
      "indices": [
       0,
       1,
@@ -302,7 +344,7 @@
      ]
     },
     {
-     "text": "The psalm says, “but those who hope in the LORD will inherit the land.” — in Hebrew, “weqōwê YHWH hēmmāh yîreshû-ʾārets,” but those who wait for the LORD, they will possess the land. The same word as “Surely none who wait for You will be put to shame” (25:3). The same promise as “and his descendants will inherit the land.” (25:13). This promise, inherit the land, comes again and again in this psalm.",
+     "text": "Those who hope in the LORD will inherit the land.",
      "indices": [
       7,
       8,
@@ -326,7 +368,7 @@
    "scripture": "Yet a little while, and the wicked will be no more; though you look for them, they will not be found.",
    "lines": [
     {
-     "text": "The psalm says, “Yet a little while, and the wicked will be no more” — in Hebrew, “weʿôd meʿaṭ weʾên rāshāʿ,” and yet a little, and no wicked. To the one waiting, it feels long. The psalm says it is only a little while.",
+     "text": "In a little while, the wicked will be no more.",
      "indices": [
       0,
       1,
@@ -342,7 +384,7 @@
      ]
     },
     {
-     "text": "The psalm says, “though you look for them, they will not be found.” — in Hebrew, “wehitbônantā ʿal-meqômô weʾênennû,” you will look carefully at his place, and he is not there. Where the proud man stood, there is an empty space. The one who was envied is simply gone.",
+     "text": "Though you look for them, they will not be found.",
      "indices": [
       11,
       12,
@@ -365,7 +407,13 @@
    "scripture": "But the meek will inherit the land and delight in abundant prosperity.",
    "lines": [
     {
-     "text": "The psalm says, “But the meek will inherit the land” — in Hebrew, “waʿănāwîm yîreshû-ʾārets,” but the humble will possess the land. “ʿĂnāwîm” are the lowly, who do not push themselves forward. The same word as “He guides the humble in what is right” (25:9). The grasping wicked lose the land; the humble who wait are given it.",
+     "text": "The meek are the gentle and humble.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "The meek will inherit the land.",
      "indices": [
       0,
       1,
@@ -377,7 +425,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and delight in abundant prosperity.” — in Hebrew, “wehitʿannegû ʿal-rōb shālôm,” and they will delight in much peace. The same verb as “Delight yourself in the LORD” (37:4). Those who delight in God will delight in His peace. “Shālôm” is more than money: it is wholeness and rest.",
+     "text": "The meek will delight in abundant prosperity, plenty of good.",
      "indices": [
       7,
       8,
@@ -396,7 +444,7 @@
    "scripture": "The wicked scheme against the righteous and gnash their teeth at them, but the Lord laughs, seeing that their day is coming.",
    "lines": [
     {
-     "text": "The psalm says, “The wicked scheme against the righteous” — in Hebrew, “zōmēm rāshāʿ latstsaddîq,” the wicked man plots against the righteous one. “Zāmam” is to plan in secret. The same root as the “wicked schemes” of 37:7.",
+     "text": "The wicked scheme against the righteous.",
      "indices": [
       0,
       1,
@@ -407,7 +455,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and gnash their teeth at them” — in Hebrew, “weḥōrēq ʿālāyw shinnāyw,” and grinds his teeth at him. The same picture as “they gnashed their teeth at me.” (35:16). The wicked man’s hatred is hot and close.",
+     "text": "The wicked gnash, grind, their teeth at the righteous.",
      "indices": [
       6,
       7,
@@ -418,7 +466,7 @@
      ]
     },
     {
-     "text": "The psalm says, “but the Lord laughs” — in Hebrew, “ʾădōnāy yiśḥaq-lô,” the Lord laughs at him. The same verb as “The One enthroned in heaven laughs” (2:4). The wicked man rages; the Lord is not afraid. His plots are small beside God.",
+     "text": "The Lord laughs.",
      "indices": [
       12,
       13,
@@ -427,7 +475,7 @@
      ]
     },
     {
-     "text": "The psalm says, “seeing that their day is coming.” — in Hebrew, “kî-rāʾāh kî-yābōʾ yômô,” for He sees that his day is coming. “His day” is the day of his fall. The wicked cannot see it, but God already sees it. That is why the righteous need not fret.",
+     "text": "The Lord sees that their day is coming.",
      "indices": [
       16,
       17,
@@ -446,7 +494,7 @@
    "scripture": "The wicked have drawn the sword and bent the bow to bring down the poor and needy, to slay those whose ways are upright.",
    "lines": [
     {
-     "text": "The psalm says, “The wicked have drawn the sword and bent the bow” — in Hebrew, “ḥereb pātheḥû reshāʿîm wedārekû qashtām,” the wicked open the sword and tread their bow. To bend a bow, an archer put his foot on it. The same words as “For behold, the wicked bend their bows.” (11:2). They are armed and ready.",
+     "text": "The wicked have drawn the sword and bent the bow.",
      "indices": [
       0,
       1,
@@ -461,7 +509,7 @@
      ]
     },
     {
-     "text": "The psalm says, “to bring down the poor and needy, to slay those whose ways are upright.” — in Hebrew, “lehappîl ʿānî weʾebyôn liṭbôaḥ yishrê-dārek,” to make fall the lowly and needy, to slaughter the straight of way. “Ṭābaḥ” is to butcher, as one kills an animal. Their weapons are aimed at the weakest and the most honest.",
+     "text": "They want to bring down the poor and needy.",
      "indices": [
       10,
       11,
@@ -469,7 +517,12 @@
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "They want to slay those whose ways are upright.",
+     "indices": [
       17,
       18,
       19,
@@ -488,7 +541,7 @@
    "scripture": "But their swords will pierce their own hearts, and their bows will be broken.",
    "lines": [
     {
-     "text": "The psalm says, “But their swords will pierce their own hearts” — in Hebrew, “ḥarbām tābôʾ belibbām,” their sword will go into their heart. The sword they drew (37:14) turns on them. As in 7:15–16 and 35:8, evil comes back on the one who made it.",
+     "text": "The swords of the wicked will pierce their own hearts.",
      "indices": [
       0,
       1,
@@ -501,7 +554,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and their bows will be broken.” — in Hebrew, “weqashshetôtām tishshābarnāh,” and their bows will be shattered. The bow they bent is snapped. The weapon meant for the poor never reaches them.",
+     "text": "The bows of the wicked will be broken.",
      "indices": [
       8,
       9,
@@ -520,7 +573,7 @@
    "scripture": "Better is the little of the righteous than the abundance of many who are wicked.",
    "lines": [
     {
-     "text": "The psalm says, “Better is the little of the righteous” — in Hebrew, “ṭôb-meʿaṭ latstsaddîq,” better a little to the righteous. A poor man who is right with God is richer than he looks. The wicked had “a little while” (37:10); the righteous have “a little,” and it is enough.",
+     "text": "The little of the righteous is better than the abundance of many who are wicked.",
      "indices": [
       0,
       1,
@@ -528,12 +581,7 @@
       3,
       4,
       5,
-      6
-     ]
-    },
-    {
-     "text": "The psalm says, “than the abundance of many who are wicked.” — in Hebrew, “mēhămôn reshāʿîm rabbîm,” than the wealth of many wicked. “Hāmôn” is a great heap, a noisy crowd of goods. All of it is worth less than a little held with God. The BSB adds “who are.”",
-     "indices": [
+      6,
       7,
       8,
       9,
@@ -553,7 +601,7 @@
    "scripture": "For the arms of the wicked will be broken, but the LORD upholds the righteous.",
    "lines": [
     {
-     "text": "The psalm says, “For the arms of the wicked will be broken” — in Hebrew, “kî zerôʿôt reshāʿîm tishshābarnāh,” for the arms of the wicked will be shattered. The arm is strength, the arm that bends the bow. The same verb as their bows in 37:15. As “Break the arm of the wicked and evildoer” (10:15) asked.",
+     "text": "The arms of the wicked will be broken.",
      "indices": [
       0,
       1,
@@ -567,7 +615,7 @@
      ]
     },
     {
-     "text": "The psalm says, “but the LORD upholds the righteous.” — in Hebrew, “wesômēk tsaddîqîm YHWH,” but the one holding up the righteous is the LORD. “Sāmak” is to lean on, to prop up. The wicked lean on their own arms, and those arms break. The righteous lean on the LORD, and He holds.",
+     "text": "The LORD upholds, holds up, the righteous.",
      "indices": [
       9,
       10,
@@ -586,7 +634,13 @@
    "scripture": "The LORD knows the days of the blameless, and their inheritance will last forever.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD knows the days of the blameless” — in Hebrew, “yôdēaʿ YHWH yemê temîmim,” the LORD knows the days of the whole-hearted. “Knows” means He watches over with care. The same words begin “For the LORD guards the path of the righteous” (1:6), where the Hebrew also says “the LORD knows.” Every day of their lives is in His sight.",
+     "text": "The blameless are those who live without fault.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "The LORD knows the days of the blameless.",
      "indices": [
       0,
       1,
@@ -599,7 +653,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and their inheritance will last forever.” — in Hebrew, “wenaḥălātām leʿôlām tihyeh,” and their inheritance will be forever. The wicked are grass for a season (37:2). What God gives the blameless does not wither.",
+     "text": "The inheritance of the blameless will last forever.",
      "indices": [
       8,
       9,
@@ -618,7 +672,7 @@
    "scripture": "In the time of evil they will not be ashamed, and in the days of famine they will be satisfied.",
    "lines": [
     {
-     "text": "The psalm says, “In the time of evil they will not be ashamed” — in Hebrew, “lōʾ-yēbōshû beʿēt rāʿāh,” they will not be put to shame in an evil time. Hard times come to the righteous too. The promise is not that trouble never comes, but that it will not shame them.",
+     "text": "In the time of evil the blameless will not be ashamed.",
      "indices": [
       0,
       1,
@@ -633,7 +687,13 @@
      ]
     },
     {
-     "text": "The psalm says, “and in the days of famine they will be satisfied.” — in Hebrew, “ûbîmê reʿābôn yiśbāʿû,” and in days of hunger they will be full. The same root as “and keep them alive in famine.” (33:19). When food runs out for others, God still feeds His own.",
+     "text": "A famine is a time with no food.",
+     "indices": [
+      15
+     ]
+    },
+    {
+     "text": "In the days of famine they will be satisfied.",
      "indices": [
       10,
       11,
@@ -656,36 +716,42 @@
    "scripture": "But the wicked and enemies of the LORD will perish like the glory of the fields. They will vanish; like smoke they will fade away.",
    "lines": [
     {
-     "text": "The psalm says, “But the wicked and enemies of the LORD will perish” — in Hebrew, “kî reshāʿîm yōʾbēdû weʾōyebê YHWH,” but the wicked will perish, and the enemies of the LORD. The same verb as “but the way of the wicked will perish” (1:6). Those who fight the righteous are fighting the LORD.",
+     "text": "The wicked are enemies of the LORD.",
      "indices": [
-      0,
       1,
       2,
       3,
       4,
       5,
       6,
-      7,
-      8,
-      9
+      7
      ]
     },
     {
-     "text": "Readers differ: “kîqar kārîm” may mean “like the glory of the pastures,” the flowers of the field that soon dry up, as the BSB has it. Others read “like the fat of lambs,” burnt on the altar until only smoke is left. What is plain: their splendor will not last; it ends in smoke.",
-     "indices": []
-    },
-    {
-     "text": "The psalm says, “like the glory of the fields. They will vanish; like smoke they will fade away.” — in Hebrew, “kîqar kārîm kālû beʿāshān kālû,” like the glory of the pastures; they are finished, in smoke they are finished. “Kālāh,” to come to an end, is said twice. Smoke rises and is gone.",
+     "text": "The wicked will perish like the glory of the fields.",
      "indices": [
+      0,
+      8,
+      9,
       10,
       11,
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "They will vanish.",
+     "indices": [
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "Like smoke they will fade away.",
+     "indices": [
       19,
       20,
       21,
@@ -703,7 +769,7 @@
    "scripture": "The wicked borrow and do not repay, but the righteous are gracious and giving.",
    "lines": [
     {
-     "text": "The psalm says, “The wicked borrow and do not repay” — in Hebrew, “lōweh rāshāʿ welōʾ yeshallēm,” the wicked man borrows and does not pay back. He takes and keeps. He may look rich, but he lives on what belongs to others. In 35:12 they “repay” evil for good; here they do not repay at all.",
+     "text": "The wicked borrow and do not repay.",
      "indices": [
       0,
       1,
@@ -715,7 +781,7 @@
      ]
     },
     {
-     "text": "The psalm says, “but the righteous are gracious and giving.” — in Hebrew, “wetsaddîq ḥônēn wenôtēn,” but the righteous one shows favor and gives. “Ḥānan” is to bend down in kindness. The righteous man has only “a little” (37:16), yet he gives it away. Generosity, not wealth, is the mark of the man God blesses.",
+     "text": "The righteous are gracious and giving.",
      "indices": [
       7,
       8,
@@ -735,7 +801,7 @@
    "scripture": "Surely those He blesses will inherit the land, but the cursed will be destroyed.",
    "lines": [
     {
-     "text": "The psalm says, “Surely those He blesses will inherit the land” — in Hebrew, “kî mebōrākāyw yîreshû ʾārets,” for His blessed ones will possess the land. The promise of the land a third time (37:9, 37:11). Those who give freely (37:21) are the ones God blesses.",
+     "text": "Those the LORD blesses will inherit the land.",
      "indices": [
       0,
       1,
@@ -748,7 +814,7 @@
      ]
     },
     {
-     "text": "The psalm says, “but the cursed will be destroyed.” — in Hebrew, “ûmequllālāyw yikkārētû,” and His cursed ones will be cut off. The same verb as 37:9, “cut off.” The psalm does not curse them; it says what God will do. Blessing and curse are His to give.",
+     "text": "The cursed will be destroyed.",
      "indices": [
       8,
       9,
@@ -767,7 +833,7 @@
    "scripture": "The steps of a man are ordered by the LORD who takes delight in his journey.",
    "lines": [
     {
-     "text": "The psalm says, “The steps of a man are ordered by the LORD” — in Hebrew, “mēYHWH mitsʿădê-geber kônānû,” from the LORD a man’s steps are made firm. “Kûn” is to set firm, to make stand. Each step, not only the whole road, is steadied by God. “Geber” is a strong man; even the strong need God to steady their feet.",
+     "text": "The steps of a man are ordered, directed, by the LORD.",
      "indices": [
       0,
       1,
@@ -782,7 +848,7 @@
      ]
     },
     {
-     "text": "The psalm says, “who takes delight in his journey.” — in Hebrew, “wedarkô yeḥpāts,” and in his way He delights. The Hebrew can mean the man delights in God’s way, or God delights in the man’s way. The BSB leaves it open. Either way, God and the man walk together. The BSB adds “who.”",
+     "text": "The LORD takes delight in his journey.",
      "indices": [
       10,
       11,
@@ -801,7 +867,19 @@
    "scripture": "Though he falls, he will not be overwhelmed, for the LORD is holding his hand.",
    "lines": [
     {
-     "text": "The psalm says, “Though he falls, he will not be overwhelmed” — in Hebrew, “kî-yippōl lōʾ-yûṭāl,” though he falls, he will not be thrown down headlong. The righteous man does stumble; the psalm does not pretend otherwise. But his fall is not the end. He is not hurled down for good.",
+     "text": "The LORD is holding his hand.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Though he falls, he will not be overwhelmed.",
      "indices": [
       0,
       1,
@@ -811,18 +889,6 @@
       5,
       6,
       7
-     ]
-    },
-    {
-     "text": "The psalm says, “for the LORD is holding his hand.” — in Hebrew, “kî-YHWH sômēk yādô,” for the LORD is propping up his hand. The same verb as “but the LORD upholds the righteous.” (37:17). Like a father holding a child’s hand, so the child may trip but not fall flat.",
-     "indices": [
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14
      ]
     }
    ]
@@ -834,7 +900,7 @@
    "scripture": "I once was young and now am old, yet never have I seen the righteous abandoned or their children begging for bread.",
    "lines": [
     {
-     "text": "The psalm says, “I once was young and now am old” — in Hebrew, “naʿar hāyîtî gam-zāqantî,” a boy I was, and also I have grown old. Here the teacher speaks from a whole life. What follows is not theory but what he has watched over many years.",
+     "text": "David once was young and now is old.",
      "indices": [
       0,
       1,
@@ -847,7 +913,7 @@
      ]
     },
     {
-     "text": "The psalm says, “yet never have I seen the righteous abandoned or their children begging for bread.” — in Hebrew, “welōʾ-rāʾîtî tsaddîq neʿĕzāb wezarʿô mebaqqesh-lāḥem,” and I have not seen a righteous man forsaken, or his seed seeking bread. This is one old man’s witness, not a law that no good person is ever poor. “Neʿĕzāb,” forsaken, is the word of “My God, my God, why have You forsaken me?” (22:1). The righteous may feel forsaken; this man never saw God truly leave them.",
+     "text": "David has never seen the righteous abandoned.",
      "indices": [
       8,
       9,
@@ -856,7 +922,12 @@
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "David has never seen their children begging for bread.",
+     "indices": [
       16,
       17,
       18,
@@ -874,12 +945,17 @@
    "scripture": "They are ever generous and quick to lend, and their children are a blessing.",
    "lines": [
     {
-     "text": "The psalm says, “They are ever generous and quick to lend” — in Hebrew, “kol-hayyôm ḥônēn ûmalweh,” all the day he is gracious and lends. The wicked borrow and keep (37:21); the righteous lend and give. Far from begging, the righteous man has enough to share.",
+     "text": "The righteous are ever generous.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "The righteous are quick to lend.",
+     "indices": [
       4,
       5,
       6,
@@ -887,7 +963,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and their children are a blessing.” — in Hebrew, “wezarʿô librākāh,” and his seed is for a blessing. His children do not beg (37:25); they bless others. A giving life passes good on to the next generation.",
+     "text": "Their children are a blessing.",
      "indices": [
       8,
       9,
@@ -906,7 +982,7 @@
    "scripture": "Turn away from evil and do good, so that you will abide forever.",
    "lines": [
     {
-     "text": "The psalm says, “Turn away from evil and do good” — in Hebrew, “sûr mērāʿ waʿăśēh-ṭôb,” turn aside from evil and do good. The same words as “Turn away from evil and do good” (34:14). The whole lesson in four words: do not fret at evil, turn from it.",
+     "text": "Let us turn away from evil and do good.",
      "indices": [
       0,
       1,
@@ -918,7 +994,7 @@
      ]
     },
     {
-     "text": "The psalm says, “so that you will abide forever.” — in Hebrew, “ûshekōn leʿôlām,” and dwell forever. The same verb as “dwell in the land” (37:3). The wicked vanish like smoke (37:20); the one who does good stays.",
+     "text": "Then we will abide, remain, forever.",
      "indices": [
       7,
       8,
@@ -937,7 +1013,7 @@
    "scripture": "For the LORD loves justice and will not forsake His saints. They are preserved forever, but the offspring of the wicked will be cut off.",
    "lines": [
     {
-     "text": "The psalm says, “For the LORD loves justice” — in Hebrew, “kî YHWH ʾōhēb mishpāṭ,” for the LORD loves justice. As “The LORD loves righteousness and justice” (33:5). Here is why the wicked will not win in the end: God loves what is right.",
+     "text": "The LORD loves justice.",
      "indices": [
       0,
       1,
@@ -947,7 +1023,13 @@
      ]
     },
     {
-     "text": "The psalm says, “and will not forsake His saints.” — in Hebrew, “welōʾ-yaʿăzōb ʾet-ḥăsîdāyw,” and will not abandon His faithful ones. “Ḥăsîdîm” are those who live by “ḥesed,” loyal love, as in “Love the LORD, all His saints.” (31:23). The same verb as 37:25: he never saw the righteous forsaken, because God does not forsake.",
+     "text": "Saints are God's holy people.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "The LORD will not forsake, abandon, His saints.",
      "indices": [
       5,
       6,
@@ -958,16 +1040,17 @@
      ]
     },
     {
-     "text": "Readers differ: this verse is where the letter ʿayin should begin a line of the acrostic. The Hebrew as we have it is “leʿôlām nishmārû,” forever they are kept. The old Greek reads “the lawless will be driven out,” which in Hebrew would begin with ʿayin. What is plain: God keeps His faithful ones, and the line of the wicked ends.",
-     "indices": []
-    },
-    {
-     "text": "The psalm says, “They are preserved forever, but the offspring of the wicked will be cut off.” — in Hebrew, “leʿôlām nishmārû wezeraʿ reshāʿîm nikrāt,” forever they are guarded, but the seed of the wicked is cut off. “Shāmar” is to guard, as a hedge around a field. The children of the righteous are a blessing (37:26); the line of the wicked comes to an end.",
+     "text": "His saints are preserved forever.",
      "indices": [
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "The offspring, the children, of the wicked will be cut off.",
+     "indices": [
       15,
       16,
       17,
@@ -989,14 +1072,19 @@
    "scripture": "The righteous will inherit the land and dwell in it forever.",
    "lines": [
     {
-     "text": "The psalm says, “The righteous will inherit the land and dwell in it forever.” — in Hebrew, “tsaddîqîm yîreshû-ʾārets weyishkenû lāʿad ʿālêhā,” the righteous will possess the land and live on it for all time. The promise of the land a fourth time (37:9, 37:11, 37:22). “Dwell” again, as in 37:3 and 37:27. What the wicked grab for a short time, the righteous are given to keep.",
+     "text": "The righteous will inherit the land.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "The righteous will dwell in the land forever.",
+     "indices": [
       6,
       7,
       8,
@@ -1013,7 +1101,7 @@
    "scripture": "The mouth of the righteous man utters wisdom, and his tongue speaks justice.",
    "lines": [
     {
-     "text": "The psalm says, “The mouth of the righteous man utters wisdom” — in Hebrew, “pî-tsaddîq yehgeh ḥokmāh,” the mouth of the righteous murmurs wisdom. “Hāgāh” is the verb of “and on His law he meditates day and night” (1:2). What he ponders inside comes out of his mouth. The wicked man’s words are trouble and deceit (36:3); his are wisdom.",
+     "text": "The mouth of the righteous man utters, speaks, wisdom.",
      "indices": [
       0,
       1,
@@ -1026,7 +1114,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and his tongue speaks justice.” — in Hebrew, “ûleshônô tedabbēr mishpāṭ,” and his tongue speaks what is right. The LORD loves justice (37:28), and so the man who loves the LORD speaks it. Compare “who speaks the truth from his heart” (15:2).",
+     "text": "His tongue speaks justice.",
      "indices": [
       8,
       9,
@@ -1044,7 +1132,7 @@
    "scripture": "The law of his God is in his heart; his steps do not falter.",
    "lines": [
     {
-     "text": "The psalm says, “The law of his God is in his heart” — in Hebrew, “tôrat ʾĕlōhāyw belibbô,” the teaching of his God is in his heart. Here is where his wise words come from (37:30). “Tôrāh” is God’s instruction, the law the blessed man delights in (1:2). It is not just on a page but inside him.",
+     "text": "The law of his God is in his heart.",
      "indices": [
       0,
       1,
@@ -1058,7 +1146,7 @@
      ]
     },
     {
-     "text": "The psalm says, “his steps do not falter.” — in Hebrew, “lōʾ timʿad ʾăshurāyw,” his steps do not slip. The same word for steps as “My steps have held to Your paths” (17:5). A heart full of God’s law keeps the feet steady. God orders his steps (37:23), and God’s word guides them.",
+     "text": "His steps do not falter, do not slip.",
      "indices": [
       9,
       10,
@@ -1077,7 +1165,7 @@
    "scripture": "Though the wicked lie in wait for the righteous, and seek to slay them, the LORD will not leave them in their power or let them be condemned under judgment.",
    "lines": [
     {
-     "text": "The psalm says, “Though the wicked lie in wait for the righteous, and seek to slay them” — in Hebrew, “tsôpeh rāshāʿ latstsaddîq ûmebaqqēsh lahămîtô,” the wicked man watches the righteous one and seeks to kill him. “Tsāpāh” is to watch closely, like a lookout. The righteous man seeks wisdom; the wicked man seeks his life.",
+     "text": "The wicked lie in wait for the righteous.",
      "indices": [
       0,
       1,
@@ -1087,7 +1175,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "The wicked seek to slay the righteous.",
+     "indices": [
       9,
       10,
       11,
@@ -1096,7 +1189,7 @@
      ]
     },
     {
-     "text": "The psalm says, “the LORD will not leave them in their power” — in Hebrew, “YHWH lōʾ-yaʿazbennû beyādô,” the LORD will not leave him in his hand. “Leave” is “ʿāzab,” forsake, again (37:25, 37:28). God does not abandon the righteous to the one hunting him.",
+     "text": "The LORD will not leave the righteous in their power.",
      "indices": [
       14,
       15,
@@ -1110,7 +1203,7 @@
      ]
     },
     {
-     "text": "The psalm says, “or let them be condemned under judgment.” — in Hebrew, “welōʾ yarshîʿennû behishshāpeṭô,” and will not declare him guilty when he is judged. Even if the wicked drag the righteous into court with lies, as in Psalm 35, God is the true Judge, and He will not call the innocent guilty.",
+     "text": "The LORD will not let the righteous be condemned under judgment.",
      "indices": [
       23,
       24,
@@ -1130,7 +1223,7 @@
    "scripture": "Wait for the LORD and keep His way, and He will raise you up to inherit the land. When the wicked are cut off, you will see it.",
    "lines": [
     {
-     "text": "The psalm says, “Wait for the LORD and keep His way” — in Hebrew, “qawwēh ʾel-YHWH ûshemōr darkô,” hope in the LORD and guard His road. The same words as “Wait patiently for the LORD” (27:14). Waiting is not doing nothing. It means staying on God’s way while you wait.",
+     "text": "Let us wait for the LORD and keep His way.",
      "indices": [
       0,
       1,
@@ -1143,7 +1236,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and He will raise you up to inherit the land.” — in Hebrew, “wîrômimkā lareshet ʾārets,” and He will lift you high to possess the land. The promise of the land a fifth time. You need not lift yourself up; God lifts the humble (37:11).",
+     "text": "Then He will raise us up to inherit the land.",
      "indices": [
       8,
       9,
@@ -1158,14 +1251,19 @@
      ]
     },
     {
-     "text": "The psalm says, “When the wicked are cut off, you will see it.” — in Hebrew, “behikkārēt reshāʿîm tirʾeh,” when the wicked are cut off, you will look on. You were told to look for them and they would not be found (37:10). The one who waits will live to see God’s justice done.",
+     "text": "The wicked will be cut off.",
      "indices": [
       18,
       19,
       20,
       21,
       22,
-      23,
+      23
+     ]
+    },
+    {
+     "text": "When the wicked are cut off, you will see it.",
+     "indices": [
       24,
       25,
       26,
@@ -1182,7 +1280,13 @@
    "scripture": "I have seen a wicked, ruthless man flourishing like a well-rooted native tree, yet he passed away and was no more; though I searched, he could not be found.",
    "lines": [
     {
-     "text": "The psalm says, “I have seen a wicked, ruthless man” — in Hebrew, “rāʾîtî rāshāʿ ʿārîts,” I have seen a wicked man, a tyrant. The old man speaks again from what he has seen (37:25). “ʿĀrîts” is one who makes others tremble. He was real, and he was strong.",
+     "text": "Ruthless means cruel, without pity.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "David has seen a wicked, ruthless man.",
      "indices": [
       0,
       1,
@@ -1194,7 +1298,7 @@
      ]
     },
     {
-     "text": "The psalm says, “flourishing like a well-rooted native tree” — in Hebrew, “ûmitʿāreh keʾezrāḥ raʿănān,” spreading himself like a green tree in its own soil. He looked like “whose leaf does not wither” (1:3). From outside, the wicked man seemed to be the blessed one. This is what made the faithful fret (37:1).",
+     "text": "The wicked man was flourishing like a well rooted native tree.",
      "indices": [
       7,
       8,
@@ -1206,7 +1310,7 @@
      ]
     },
     {
-     "text": "The psalm says, “yet he passed away and was no more” — in Hebrew, “wayyaʿăbōr wehinnēh ʾênennû,” and he passed on, and look, he was not there. The Hebrew says “look!” The tree that seemed so firm was simply gone.",
+     "text": "Yet he passed away and was no more.",
      "indices": [
       14,
       15,
@@ -1219,7 +1323,7 @@
      ]
     },
     {
-     "text": "The psalm says, “though I searched, he could not be found.” — in Hebrew, “wāʾăbaqshēhû welōʾ nimtsāʾ,” I sought him, and he was not found. This is the promise of 37:10 come true: “though you look for them, they will not be found.” The old man looked, and it was so.",
+     "text": "David searched for him, but he could not be found.",
      "indices": [
       22,
       23,
@@ -1240,11 +1344,16 @@
    "scripture": "Consider the blameless and observe the upright, for posterity awaits the man of peace.",
    "lines": [
     {
-     "text": "The psalm says, “Consider the blameless and observe the upright” — in Hebrew, “shemor-tām ûreʾēh yāshār,” watch the whole-hearted man and look at the upright. He has told us of the wicked man he watched (37:35–36). Now he says: watch the other man too, all the way to the end.",
+     "text": "Consider the blameless.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "Observe, watch, the upright.",
+     "indices": [
       3,
       4,
       5,
@@ -1252,11 +1361,13 @@
      ]
     },
     {
-     "text": "Readers differ: “ʾaḥărît” means the end, what comes after. Some take it as “posterity,” children who carry on, as the BSB has it. Others take it as “a future,” a good outcome to his life. What is plain: the man of peace does not end in nothing.",
-     "indices": []
+     "text": "Posterity means children and descendants.",
+     "indices": [
+      8
+     ]
     },
     {
-     "text": "The psalm says, “for posterity awaits the man of peace.” — in Hebrew, “kî-ʾaḥărît leʾîsh shālôm,” for there is an after for the man of peace. The BSB adds “awaits.” The wicked tree was not found (37:36); the man of peace has a tomorrow.",
+     "text": "Posterity awaits the man of peace.",
      "indices": [
       7,
       8,
@@ -1276,7 +1387,13 @@
    "scripture": "But the transgressors will all be destroyed; the future of the wicked will be cut off.",
    "lines": [
     {
-     "text": "The psalm says, “But the transgressors will all be destroyed” — in Hebrew, “ûfōsheʿîm nishmedû yaḥdāw,” and the rebels will be destroyed together. “Pāshaʿ” is to rebel, to break away from God. They stood together against Him; together they fall.",
+     "text": "Transgressors are those who break God's law.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "The transgressors will all be destroyed.",
      "indices": [
       0,
       1,
@@ -1288,7 +1405,7 @@
      ]
     },
     {
-     "text": "The psalm says, “the future of the wicked will be cut off.” — in Hebrew, “ʾaḥărît reshāʿîm nikrātāh,” the after of the wicked is cut off. The same word “ʾaḥărît” as in 37:37. The man of peace has an after; the wicked have none. “Cut off” once more, as in 37:9, 22, 28 and 34.",
+     "text": "The future of the wicked will be cut off.",
      "indices": [
       7,
       8,
@@ -1310,7 +1427,7 @@
    "scripture": "The salvation of the righteous is from the LORD; He is their stronghold in time of trouble.",
    "lines": [
     {
-     "text": "The psalm says, “The salvation of the righteous is from the LORD” — in Hebrew, “ûteshûʿat tsaddîqîm mēYHWH,” and the rescue of the righteous is from the LORD. The righteous do not save themselves by being good. Their rescue comes from God.",
+     "text": "The salvation of the righteous is from the LORD.",
      "indices": [
       0,
       1,
@@ -1324,7 +1441,7 @@
      ]
     },
     {
-     "text": "The psalm says, “He is their stronghold in time of trouble.” — in Hebrew, “māʿûzzām beʿēt tsārāh,” their fortress in the time of distress. The same word as “The LORD is the stronghold of my life” (27:1). Trouble still comes; God is the strong place they run to in it.",
+     "text": "The LORD is their stronghold in time of trouble.",
      "indices": [
       9,
       10,
@@ -1345,33 +1462,48 @@
    "scripture": "The LORD helps and delivers them; He rescues and saves them from the wicked, because they take refuge in Him.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD helps and delivers them; He rescues and saves them from the wicked” — in Hebrew, “wayyaʿzerēm YHWH wayfalleṭēm yefalleṭēm mēreshāʿîm weyôshîʿēm,” the LORD helps them and frees them; He frees them from the wicked and saves them. Four verbs of rescue pile up. “Pālaṭ,” to bring out safe, is said twice.",
+     "text": "The righteous take refuge in the LORD.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "The LORD helps them.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "The LORD delivers them.",
+     "indices": [
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "The LORD rescues them from the wicked.",
+     "indices": [
       6,
       7,
-      8,
-      9,
-      10,
       11,
       12,
       13
      ]
     },
     {
-     "text": "The psalm says, “because they take refuge in Him.” — in Hebrew, “kî-ḥāsû bô,” for they have fled to Him for shelter. As “He is a shield to all who take refuge in Him.” (18:30). The psalm began “Do not fret” (37:1). It ends here: not with fretting, but with hiding in God.",
+     "text": "The LORD saves them from the wicked, because they take refuge in Him.",
      "indices": [
-      14,
-      15,
-      16,
-      17,
-      18,
-      19
+      8,
+      9,
+      10,
+      14
      ]
     }
    ]

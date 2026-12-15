@@ -8,7 +8,7 @@
    "scripture": "A Psalm of David.",
    "lines": [
     {
-     "text": "The psalm’s title says, “A Psalm of David.” — in Hebrew, “ledāwid mizmôr,” of David, a psalm. It is short, but it speaks of a King higher than David himself. He is both king and priest, and he rules at God’s right hand.",
+     "text": "This is a psalm of David.",
      "indices": [
       0,
       1,
@@ -25,19 +25,35 @@
    "scripture": "The LORD said to my Lord: “Sit at My right hand until I make Your enemies a footstool for Your feet.”",
    "lines": [
     {
-     "text": "The psalm says, “The LORD said to my Lord: “Sit at My right hand until I make Your enemies a footstool for Your feet.”” — in Hebrew, “neʾum yhwh laʾdōnî shēb līmînî ʿad-ʾāshît ʾōyebêkā hădōm leraglêkā,” the declaration of the LORD to my lord: sit at My right hand until I set your enemies as a footstool for your feet. “Neʾum” is a word used for a prophet’s message. David, the king, calls this one “my lord.” So he is greater than David. The right hand is the place of highest honor beside God.",
+     "text": "The LORD spoke to David's Lord.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "The LORD said, \"Sit at My right hand.\"",
+     "indices": [
       6,
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "A footstool is a stool for the feet.",
+     "indices": [
+      17
+     ]
+    },
+    {
+     "text": "The LORD will make the enemies of David's Lord a footstool for His feet.",
+     "indices": [
       11,
       12,
       13,
@@ -59,7 +75,13 @@
    "scripture": "The LORD extends Your mighty scepter from Zion: “Rule in the midst of Your enemies.”",
    "lines": [
     {
-     "text": "The psalm says, “The LORD extends Your mighty scepter from Zion: “Rule in the midst of Your enemies.”” — in Hebrew, “maṭṭēh-ʿuzzekā yishlaḥ yhwh mitstsiyyôn rede beqereb ʾōyebêkā,” the rod of your strength the LORD sends out from Zion: rule in the midst of your enemies. He does not wait for the enemies to be gone. He rules right in the middle of them.",
+     "text": "A scepter is a king's rod of power.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "The LORD extends the mighty scepter of David's Lord from Zion.",
      "indices": [
       0,
       1,
@@ -68,7 +90,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "The LORD says, \"Rule in the midst of Your enemies.\"",
+     "indices": [
       8,
       9,
       10,
@@ -87,7 +114,7 @@
    "scripture": "Your people shall be willing on Your day of battle. Arrayed in holy splendor, from the womb of the dawn, to You belongs the dew of Your youth.",
    "lines": [
     {
-     "text": "The psalm says, “Your people shall be willing on Your day of battle.” — in Hebrew, “ʿammekā nedābōt beyôm ḥêlekā,” your people are freewill offerings in the day of your power. “Nedābōt” are gifts given freely. His people are not forced. They offer themselves gladly.",
+     "text": "The people of David's Lord shall be willing on His day of battle.",
      "indices": [
       0,
       1,
@@ -102,12 +129,17 @@
      ]
     },
     {
-     "text": "The psalm says, “Arrayed in holy splendor, from the womb of the dawn, to You belongs the dew of Your youth.” — in Hebrew, “behadrê-qōdesh mēreḥem mishḥār lekā ṭal yaldutekā,” in the splendors of holiness, from the womb of the dawn, to you is the dew of your youth. Readers differ on this hard line. Some read the “dew” as the young warriors who come out fresh like morning dew. Others read it as the King’s own strength renewed. Either way, his day dawns with new life.",
+     "text": "They are arrayed, dressed, in holy splendor.",
      "indices": [
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "From the womb of the dawn the dew of His youth belongs to Him.",
+     "indices": [
       14,
       15,
       16,
@@ -133,7 +165,7 @@
    "scripture": "The LORD has sworn and will not change His mind: “You are a priest forever in the order of Melchizedek.”",
    "lines": [
     {
-     "text": "The psalm says, “The LORD has sworn and will not change His mind: “You are a priest forever in the order of Melchizedek.”” — in Hebrew, “nishbaʿ yhwh welōʾ yinnāḥēm ʾattāh-kōhēn leʿôlām ʿal-dibrātî malkî-tsedeq,” the LORD swore and will not relent: you are a priest forever after the manner of Melchizedek. Melchizedek was king of Salem and priest of God Most High, long before Israel’s priests. His name means “king of righteousness.” In Israel, kings were not priests. This King is both, and God swore it with an oath that will never change.",
+     "text": "The LORD has sworn and will not change His mind.",
      "indices": [
       0,
       1,
@@ -144,12 +176,28 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "The LORD said, \"You are a priest forever.\"",
+     "indices": [
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "Melchizedek was a priest and king in the time of Abraham.",
+     "indices": [
+      19
+     ]
+    },
+    {
+     "text": "This priest is in the order, the pattern, of Melchizedek.",
+     "indices": [
       15,
       16,
       17,
@@ -166,7 +214,7 @@
    "scripture": "The Lord is at Your right hand; He will crush kings in the day of His wrath.",
    "lines": [
     {
-     "text": "The psalm says, “The Lord is at Your right hand; He will crush kings in the day of His wrath.” — in Hebrew, “ʾădōnāy ʿal-yemînekā māḥats beyôm-ʾappô melākîm,” the Lord at your right hand shattered kings in the day of His anger. In verse 1 the King sits at God’s right hand. Here the Lord is at the King’s right hand. God and His King act as one. Readers differ on who “He” is in verses 5–7: God, or the King.",
+     "text": "The Lord is at His right hand.",
      "indices": [
       0,
       1,
@@ -174,7 +222,18 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Wrath means great anger.",
+     "indices": [
+      16
+     ]
+    },
+    {
+     "text": "He will crush kings in the day of His wrath.",
+     "indices": [
       7,
       8,
       9,
@@ -196,17 +255,27 @@
    "scripture": "He will judge the nations, heaping up the dead; He will crush the leaders far and wide.",
    "lines": [
     {
-     "text": "The psalm says, “He will judge the nations, heaping up the dead; He will crush the leaders far and wide.” — in Hebrew, “yādîn baggôyim mālēʾ gewiyyôt māḥats rōʾsh ʿal-ʾerets rabbāh,” He will judge among the nations, filling with bodies; He shattered the head over the wide earth. “Rōʾsh” is “head,” and can mean one chief ruler. This is the final judgment of all who stand against God’s King.",
+     "text": "He will judge the nations.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "He will heap up the dead.",
+     "indices": [
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "He will crush the leaders far and wide.",
+     "indices": [
       9,
       10,
       11,
@@ -226,7 +295,13 @@
    "scripture": "He will drink from the brook by the road; therefore He will lift up His head.",
    "lines": [
     {
-     "text": "The psalm says, “He will drink from the brook by the road; therefore He will lift up His head.” — in Hebrew, “minnaḥal badderek yishteh ʿal-kēn yārîm rōʾsh,” from a stream on the way he will drink; therefore he will lift high the head. The warrior stops to drink and is refreshed. He does not tire. He “lifts his head” in victory, while the enemy’s “head” was crushed (verse 6).",
+     "text": "A brook is a small stream.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "He will drink from the brook by the road.",
      "indices": [
       0,
       1,
@@ -236,7 +311,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Therefore He will lift up His head.",
+     "indices": [
       9,
       10,
       11,

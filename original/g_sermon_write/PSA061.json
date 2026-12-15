@@ -8,14 +8,30 @@
    "scripture": "For the choirmaster. With stringed instruments. Of David.",
    "lines": [
     {
-     "text": "The psalm’s title says, “For the choirmaster. With stringed instruments. Of David.” — in Hebrew, “lamnatstsēaḥ ʿal-negînat ledāwid,” for the leader, on a stringed instrument, of David. A short prayer of a king far from home.",
+     "text": "A choirmaster is the leader of the singers.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "It is played with stringed instruments.",
+     "indices": [
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "It is a psalm of David.",
+     "indices": [
       6,
       7
      ]
@@ -29,13 +45,18 @@
    "scripture": "Hear my cry, O God; attend to my prayer.",
    "lines": [
     {
-     "text": "The psalm says, “Hear my cry, O God; attend to my prayer.” — in Hebrew, “shimʿāh ʾĕlōhîm rinnātî haqshîbāh tepillātî,” hear, God, my ringing cry; pay attention to my prayer. “Rinnāh” is a loud cry, often of joy, here of need. “Qāshab” is to bend the ear, to listen closely.",
+     "text": "David asked God to hear his cry.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "David asked God to attend to his prayer, to listen closely.",
+     "indices": [
       5,
       6,
       7,
@@ -51,7 +72,16 @@
    "scripture": "From the ends of the earth I call out to You whenever my heart is faint. Lead me to the rock that is higher than I.",
    "lines": [
     {
-     "text": "The psalm says, “From the ends of the earth I call out to You whenever my heart is faint.” — in Hebrew, “miqtsēh hāʾārets ʾēlêkā ʾeqrāʾ baʿăṭōp libbî,” from the edge of the land I call to You when my heart grows weak. “ʿĀṭap” is to faint, to be wrapped in weakness. He feels far from God’s house. But no place is too far to pray from.",
+     "text": "David's heart was faint, weak and tired.",
+     "indices": [
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "David called out to God from the ends of the earth.",
      "indices": [
       0,
       1,
@@ -63,7 +93,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "David called to God whenever his heart was faint.",
+     "indices": [
       11,
       12,
       13,
@@ -72,13 +107,18 @@
      ]
     },
     {
-     "text": "The psalm says, “Lead me to the rock that is higher than I.” — in Hebrew, “betsûr-yārûm mimmennî tanḥēnî,” on a rock too high for me, lead me. He cannot climb it alone. He needs God to lead him up to safety. Compare “The LORD is my rock, my fortress, and my deliverer.” (18:2).",
+     "text": "David asked God to lead him to the rock.",
      "indices": [
       16,
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "That rock is higher than David.",
+     "indices": [
       21,
       22,
       23,
@@ -95,14 +135,25 @@
    "scripture": "For You have been my refuge, a tower of strength against the enemy.",
    "lines": [
     {
-     "text": "The psalm says, “For You have been my refuge, a tower of strength against the enemy.” — in Hebrew, “kî-hāyîtā maḥseh lî migdal-ʿōz mippenê ʾôyēb,” for You have been a shelter for me, a strong tower from before the enemy. He prays from memory. God has been his shelter before. So he trusts Him now.",
+     "text": "A refuge is a safe place to hide.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "God has been David's refuge.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "God has been a strong tower against the enemy.",
+     "indices": [
       6,
       7,
       8,
@@ -122,7 +173,7 @@
    "scripture": "Let me dwell in Your tent forever and take refuge in the shelter of Your wings. Selah For You have heard my vows, O God; You have given me the inheritance reserved for those who fear Your name.",
    "lines": [
     {
-     "text": "The psalm says, “Let me dwell in Your tent forever” — in Hebrew, “ʾāgûrāh beʾohŏlkā ʿôlāmîm,” let me stay as a guest in Your tent for ages. “Gûr” is to live as a guest under someone’s protection. A guest in a tent was safe under the host’s care. He wants to stay with God for good.",
+     "text": "David wanted to dwell in God's tent forever.",
      "indices": [
       0,
       1,
@@ -134,7 +185,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and take refuge in the shelter of Your wings.” — in Hebrew, “ʾeḥĕseh beseter kenāpêkā,” let me take refuge in the hiding place of Your wings. A bird covers its young under its wings. Compare “hide me in the shadow of Your wings” (17:8).",
+     "text": "David wanted to take refuge in the shelter of God's wings.",
      "indices": [
       7,
       8,
@@ -148,13 +199,19 @@
      ]
     },
     {
-     "text": "\"Selah\" — in Hebrew, \"selāh,\" a pause. A pause under the wings.",
+     "text": "Selah is a word in the psalms that may mean pause.",
      "indices": [
       16
      ]
     },
     {
-     "text": "The psalm says, “For You, O God, have heard my vows” — in Hebrew, “kî-ʾattāh ʾĕlōhîm shāmaʿtā lindārāy,” for You, God, heard my vows. A vow was a promise made to God, often in trouble. God heard it.",
+     "text": "A vow is a solemn promise to God.",
+     "indices": [
+      22
+     ]
+    },
+    {
+     "text": "God has heard David's vows.",
      "indices": [
       17,
       18,
@@ -167,12 +224,18 @@
      ]
     },
     {
-     "text": "The psalm says, “You have given me the inheritance reserved for those who fear Your name.” — in Hebrew, “nātattā yerushshat yirʾê shemekā,” You gave the inheritance of those who fear Your name. The BSB adds “me” and “reserved.” What God gives to all who fear Him, He has given to David.",
+     "text": "Some people fear God's name, honoring Him with awe.",
      "indices": [
-      25,
-      26,
-      27,
-      28,
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    },
+    {
+     "text": "An inheritance is reserved for those who fear God's name.",
+     "indices": [
       29,
       30,
       31,
@@ -182,6 +245,17 @@
       35,
       36,
       37
+     ]
+    },
+    {
+     "text": "God has given David that inheritance.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
      ]
     }
    ]
@@ -193,7 +267,7 @@
    "scripture": "Increase the days of the king’s life; may his years span many generations.",
    "lines": [
     {
-     "text": "The psalm says, “Increase the days of the king’s life; may his years span many generations.” — in Hebrew, “yāmîm ʿal-yemê-melek tôsîp shenôtāyw kemô-dōr wādōr,” days upon the days of the king, You will add; his years like generation and generation. Now the prayer is for the king. A king who lives long under God brings peace to his people.",
+     "text": "David asked God to increase the days of the king's life.",
      "indices": [
       0,
       1,
@@ -201,7 +275,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "David asked that the king's years span many generations.",
+     "indices": [
       7,
       8,
       9,
@@ -219,7 +298,7 @@
    "scripture": "May he sit enthroned in God’s presence forever; appoint Your loving devotion and Your faithfulness to guard him.",
    "lines": [
     {
-     "text": "The psalm says, “May he sit enthroned in God’s presence forever” — in Hebrew, “yēshēb ʿôlām lipnê ʾĕlōhîm,” may he sit forever before God. A king is safe only when he rules before God’s face, answering to Him.",
+     "text": "David prayed that the king sit enthroned in God's presence forever.",
      "indices": [
       0,
       1,
@@ -232,12 +311,29 @@
      ]
     },
     {
-     "text": "The psalm says, “appoint Your loving devotion and Your faithfulness to guard him.” — in Hebrew, “ḥesed weʾĕmet man yintsoruhû,” steadfast love and truth, appoint them to keep him. Ḥesed and ʾĕmet are pictured as two guards at the king’s side. No army guards him better.",
+     "text": "God has loving devotion, a love that stays loyal.",
+     "indices": [
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "David asked God to appoint His loving devotion to guard the king.",
      "indices": [
       8,
       9,
       10,
       11,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "David asked God to appoint His faithfulness to guard the king.",
+     "indices": [
+      8,
       12,
       13,
       14,
@@ -255,7 +351,7 @@
    "scripture": "Then I will ever sing praise to Your name and fulfill my vows day by day.",
    "lines": [
     {
-     "text": "The psalm says, “Then I will ever sing praise to Your name” — in Hebrew, “kēn ʾăzammerāh shimkā lāʿad,” so I will sing to Your name forever. The cry from the ends of the earth (61:2) ends in a song that lasts forever.",
+     "text": "Then David will ever sing praise to God's name.",
      "indices": [
       0,
       1,
@@ -269,8 +365,9 @@
      ]
     },
     {
-     "text": "The psalm says, “and fulfill my vows day by day.” — in Hebrew, “leshallemî nedāray yôm yôm,” to pay my vows day after day. “Shālam” is to pay in full, to make whole. God heard the vows (61:5). Now David keeps them, every day.",
+     "text": "Then David will fulfill his vows day by day.",
      "indices": [
+      0,
       9,
       10,
       11,

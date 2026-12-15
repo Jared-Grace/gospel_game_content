@@ -8,7 +8,13 @@
    "scripture": "A Psalm of Asaph.",
    "lines": [
     {
-     "text": "The psalm’s title says, “A Psalm of Asaph.” — in Hebrew, “mizmôr leʾāsāp,” a song of Asaph. This short psalm is a courtroom scene. God stands up to judge the judges, those who were meant to protect the weak.",
+     "text": "Asaph was a leader of music in the temple.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "This is a psalm of Asaph.",
      "indices": [
       0,
       1,
@@ -27,14 +33,25 @@
    "scripture": "God presides in the divine assembly; He renders judgment among the gods: “How long will you judge unjustly and show partiality to the wicked? Selah Defend the cause of the weak and fatherless; uphold the rights of the afflicted and oppressed.",
    "lines": [
     {
-     "text": "The psalm says, “God presides in the divine assembly; He renders judgment among the gods:” — in Hebrew, “ʾĕlōhîm nitstsāb baʿădat-ʾēl beqereb ʾĕlōhîm yishpōṭ,” God takes His stand in the assembly of God; among the gods He judges. “ʾĔlōhîm” can mean God, gods, or mighty ones. Readers differ: these “gods” may be human rulers and judges, or heavenly powers. Either way, there is a Judge above every judge.",
+     "text": "To preside is to lead a meeting.",
+     "indices": [
+      1
+     ]
+    },
+    {
+     "text": "God presides in the divine assembly.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "God renders judgment among the gods.",
+     "indices": [
       6,
       7,
       8,
@@ -44,25 +61,47 @@
      ]
     },
     {
-     "text": "The psalm says, ““How long will you judge unjustly and show partiality to the wicked? Selah” — in Hebrew, “ʿad-mātay tishpeṭû-ʿāwel ûpenê reshāʿîm tiśʾû-selāh,” until when will you judge wrongly and lift up the faces of the wicked? “Lifting the face” means favoring someone, showing partiality. The judges favored the wicked. God calls it out.",
+     "text": "God asks, \"How long will you judge unjustly?\"",
      "indices": [
       12,
       13,
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "Partiality is unfair favor.",
+     "indices": [
+      20
+     ]
+    },
+    {
+     "text": "God asks, \"How long will you show partiality to the wicked?\"",
+     "indices": [
       18,
       19,
       20,
       21,
       22,
-      23,
+      23
+     ]
+    },
+    {
+     "text": "Selah is a word in the psalms that may mean pause.",
+     "indices": [
       24
      ]
     },
     {
-     "text": "The psalm says, “Defend the cause of the weak and fatherless; uphold the rights of the afflicted and oppressed.” — in Hebrew, “shipṭû-dal weyātôm ʿānî wārāsh hatsdîqû,” judge for the poor and the orphan; do justice for the afflicted and the needy. This was their job. Power is given to protect those who have none.",
+     "text": "The fatherless are children with no father.",
+     "indices": [
+      32
+     ]
+    },
+    {
+     "text": "God says to defend the cause of the weak and fatherless.",
      "indices": [
       25,
       26,
@@ -71,7 +110,24 @@
       29,
       30,
       31,
-      32,
+      32
+     ]
+    },
+    {
+     "text": "The afflicted are people who suffer.",
+     "indices": [
+      38
+     ]
+    },
+    {
+     "text": "The oppressed are people crushed by cruel power.",
+     "indices": [
+      40
+     ]
+    },
+    {
+     "text": "God says to uphold the rights of the afflicted and oppressed.",
+     "indices": [
       33,
       34,
       35,
@@ -91,13 +147,18 @@
    "scripture": "Rescue the weak and needy; save them from the hand of the wicked.",
    "lines": [
     {
-     "text": "The psalm says, “Rescue the weak and needy; save them from the hand of the wicked.” — in Hebrew, “pallṭû-dal weʾebyôn miyyad reshāʿîm hatstsîlû,” rescue the poor and the needy; from the hand of the wicked deliver them. Justice is not only not harming the weak. It is pulling them out of harm.",
+     "text": "God says to rescue the weak and needy.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "God says to save them from the hand of the wicked.",
+     "indices": [
       5,
       6,
       7,
@@ -117,19 +178,29 @@
    "scripture": "They do not know or understand; they wander in the darkness; all the foundations of the earth are shaken.",
    "lines": [
     {
-     "text": "The psalm says, “They do not know or understand; they wander in the darkness; all the foundations of the earth are shaken.” — in Hebrew, “lōʾ yādeʿû welōʾ yābînû baḥăshēkāh yithallākû yimmôṭû kol-môsedê ʾārets,” they did not know and did not understand; in darkness they walk about; all the foundations of the earth totter. When judges are unjust, the whole world shakes. Justice holds society up like a foundation.",
+     "text": "They do not know or understand.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "They wander in the darkness.",
+     "indices": [
       6,
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "All the foundations of the earth are shaken.",
+     "indices": [
       11,
       12,
       13,
@@ -149,14 +220,26 @@
    "scripture": "I have said, ‘You are gods; you are all sons of the Most High.’",
    "lines": [
     {
-     "text": "The psalm says, “I have said, ‘You are gods; you are all sons of the Most High.’” — in Hebrew, “ʾănî-ʾāmartî ʾĕlōhîm ʾattem ûbenê ʿelyôn kullekem,” I said, You are gods, and sons of the Most High, all of you. God gave them a high calling: to judge in His place. The title was a trust, not a right to do as they pleased.",
+     "text": "The Most High is a name for God.",
+     "indices": [
+      12,
+      13
+     ]
+    },
+    {
+     "text": "God says, \"I have said, You are gods.\"",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "God says, \"You are all sons of the Most High.\"",
+     "indices": [
       6,
       7,
       8,
@@ -176,14 +259,25 @@
    "scripture": "But like mortals you will die, and like rulers you will fall.”",
    "lines": [
     {
-     "text": "The psalm says, “But like mortals you will die, and like rulers you will fall.”” — in Hebrew, “ʾākēn keʾādām temûtûn ûkeʾaḥad hassārîm tippōlû,” surely like man you will die, and like any one of the princes you will fall. High titles do not stop death. Every judge will stand before the Judge.",
+     "text": "Mortals are people who die.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "God says, \"But like mortals you will die.\"",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "God says, \"Like rulers you will fall.\"",
+     "indices": [
       6,
       7,
       8,
@@ -201,14 +295,19 @@
    "scripture": "Arise, O God, judge the earth, for all the nations are Your inheritance.",
    "lines": [
     {
-     "text": "The psalm says, “Arise, O God, judge the earth, for all the nations are Your inheritance.” — in Hebrew, “qûmāh ʾĕlōhîm shopṭāh hāʾārets kî-ʾattāh tinḥal bekol-haggôyim,” rise, God, judge the earth, for You will inherit all the nations. The singer has seen judges fail. He turns to the one Judge who will not fail. All nations belong to Him.",
+     "text": "Asaph asked God to arise and judge the earth.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "All the nations are God's inheritance, His own.",
+     "indices": [
       6,
       7,
       8,

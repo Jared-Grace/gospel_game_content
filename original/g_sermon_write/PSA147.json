@@ -8,9 +8,14 @@
    "scripture": "Hallelujah! How good it is to sing praises to our God, how pleasant and lovely to praise Him!",
    "lines": [
     {
-     "text": "The psalm says, “Hallelujah! How good it is to sing praises to our God, how pleasant and lovely to praise Him!” — in Hebrew, “halelû-yāh kî-ṭôb zammerāh ʾĕlōhênû kî-nāʿîm nāʾwāh tehillāh,” praise Yah! For it is good to make music to our God; for it is pleasant, praise is fitting. Praise is not a chore. It is good for us, sweet to do, and right for God to receive.",
+     "text": "Hallelujah means \"Praise the LORD!\"",
      "indices": [
-      0,
+      0
+     ]
+    },
+    {
+     "text": "It is good to sing praises to our God.",
+     "indices": [
       1,
       2,
       3,
@@ -20,7 +25,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "It is pleasant and lovely to praise Him.",
+     "indices": [
       11,
       12,
       13,
@@ -39,13 +49,18 @@
    "scripture": "The LORD builds up Jerusalem; He gathers the exiles of Israel.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD builds up Jerusalem; He gathers the exiles of Israel.” — in Hebrew, “bôneh yerûshālaim yhwh nidḥê yiśrāʾēl yekannēs,” the LORD is building Jerusalem; the scattered of Israel He gathers. This psalm likely comes from after the exile, when the city was rebuilt. The builders laid stones, but the true Builder was God. He brought His scattered people home.",
+     "text": "The LORD builds up Jerusalem.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "He gathers Israel's exiles, those driven from their land.",
+     "indices": [
       5,
       6,
       7,
@@ -63,12 +78,17 @@
    "scripture": "He heals the brokenhearted and binds up their wounds.",
    "lines": [
     {
-     "text": "The psalm says, “He heals the brokenhearted and binds up their wounds.” — in Hebrew, “hārōpēʾ lishbûrê lēb ûmeḥabbēsh leʿatstsebôtām,” the One healing the broken of heart and wrapping their sorrows. God rebuilds cities, and He also rebuilds people. Like a doctor wrapping a wound, He bends close to bandage a broken heart.",
+     "text": "He heals the brokenhearted.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "He binds up their wounds.",
+     "indices": [
       4,
       5,
       6,
@@ -85,7 +105,7 @@
    "scripture": "He determines the number of the stars; He calls them each by name.",
    "lines": [
     {
-     "text": "The psalm says, “He determines the number of the stars; He calls them each by name.” — in Hebrew, “mônleh mispār lakkôkābîm lekullām shēmôt yiqrāʾ,” counting a number for the stars; to all of them He calls names. The same God who bandages one broken heart counts every star. Nothing is too big for Him, and no one is too small.",
+     "text": "He determines the number of the stars.",
      "indices": [
       0,
       1,
@@ -93,7 +113,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "He calls each of them by name.",
+     "indices": [
       7,
       8,
       9,
@@ -111,16 +136,26 @@
    "scripture": "Great is our Lord, and mighty in power; His understanding has no limit.",
    "lines": [
     {
-     "text": "The psalm says, “Great is our Lord, and mighty in power; His understanding has no limit.” — in Hebrew, “gādôl ʾădônênû werab-kōaḥ litbûnātô ʾên mispār,” great is our Lord and much in strength; to His understanding there is no number. He counts the stars, but His own wisdom cannot be counted. He knows your hurt better than you do.",
+     "text": "Our Lord is great.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "He is mighty in power.",
+     "indices": [
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "His understanding has no limit.",
+     "indices": [
       8,
       9,
       10,
@@ -137,13 +172,18 @@
    "scripture": "The LORD sustains the humble, but casts the wicked to the ground.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD sustains the humble, but casts the wicked to the ground.” — in Hebrew, “meʿôdēd ʿănāwîm yhwh mashpîl reshāʿîm ʿădê-ʾārets,” the LORD restores the lowly, bringing the wicked low to the earth. God turns things upside down. The low are lifted. The proud are brought down.",
+     "text": "The LORD sustains the humble.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "But He casts the wicked to the ground.",
+     "indices": [
       5,
       6,
       7,
@@ -163,14 +203,19 @@
    "scripture": "Sing to the LORD with thanksgiving; make music on the harp to our God, who covers the sky with clouds, who prepares rain for the earth, who makes grass to grow on the hills.",
    "lines": [
     {
-     "text": "The psalm says, “Sing to the LORD with thanksgiving; make music on the harp to our God,” — in Hebrew, “ʿĕnû lyhwh betôdāh zammerû lēʾlōhênû bekinnôr,” answer the LORD with thanks; make music to our God on the lyre. “ʿĀnāh” means to answer. God has spoken through His gifts. Our song is our reply.",
+     "text": "Sing to the LORD with thanksgiving.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Make music on the harp to our God.",
+     "indices": [
       6,
       7,
       8,
@@ -182,20 +227,30 @@
      ]
     },
     {
-     "text": "The psalm says, “who covers the sky with clouds, who prepares rain for the earth, who makes grass to grow on the hills.” — in Hebrew, “hamkasseh shāmayim beʿābîm hammēkîn lāʾārets māṭār hammatsmîaḥ hārîm ḥātsîr,” who covers the heavens with clouds, who prepares rain for the earth, who makes the mountains sprout grass. Clouds, rain, grass. Each step is God’s work. Even ordinary weather is His care for the world.",
+     "text": "He covers the sky with clouds.",
      "indices": [
       14,
       15,
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "He prepares rain for the earth.",
+     "indices": [
       20,
       21,
       22,
       23,
       24,
-      25,
+      25
+     ]
+    },
+    {
+     "text": "He makes grass grow on the hills.",
+     "indices": [
       26,
       27,
       28,
@@ -215,14 +270,19 @@
    "scripture": "He provides food for the animals, and for the young ravens when they call.",
    "lines": [
     {
-     "text": "The psalm says, “He provides food for the animals, and for the young ravens when they call.” — in Hebrew, “nôtēn libhēmāh laḥmāh libnê ʿōrēb ʾăsher yiqrāʾû,” giving to the beast its bread, to the young of the raven which cry. Ravens were unclean birds, not prized by anyone. God still hears their chicks squawk and feeds them.",
+     "text": "He provides food for the animals.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "He feeds the young ravens when they call.",
+     "indices": [
       6,
       7,
       8,
@@ -242,7 +302,7 @@
    "scripture": "He does not delight in the strength of the horse; He takes no pleasure in the legpower of the man.",
    "lines": [
     {
-     "text": "The psalm says, “He does not delight in the strength of the horse; He takes no pleasure in the legpower of the man.” — in Hebrew, “lōʾ bigbûrat hassûs yeḥpāts lōʾ-beshôqê hāʾîsh yirtseh,” not in the might of the horse does He delight; not in the legs of the man is He pleased. Warhorses and fast soldiers impressed kings. They do not impress God.",
+     "text": "He does not delight in the strength of the horse.",
      "indices": [
       0,
       1,
@@ -253,7 +313,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "He takes no pleasure in the strength of a man's legs.",
+     "indices": [
       10,
       11,
       12,
@@ -275,7 +340,7 @@
    "scripture": "The LORD is pleased with those who fear Him, who hope in His loving devotion.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD is pleased with those who fear Him, who hope in His loving devotion.” — in Hebrew, “rôtseh yhwh ʾet-yerēʾāyw ʾet-hamyaḥălîm leḥasdô,” the LORD is pleased with those who fear Him, those who wait for His steadfast love. What pleases God is not strength but trust. He delights in people who honor Him and lean on His love.",
+     "text": "The LORD is pleased with those who fear Him.",
      "indices": [
       0,
       1,
@@ -285,7 +350,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "They hope in His loving devotion, His faithful, loyal love.",
+     "indices": [
       9,
       10,
       11,
@@ -303,18 +373,28 @@
    "scripture": "Exalt the LORD, O Jerusalem; praise your God, O Zion!",
    "lines": [
     {
-     "text": "The psalm says, “Exalt the LORD, O Jerusalem; praise your God, O Zion!” — in Hebrew, “shabbeḥî yerûshālaim ʾet-yhwh halelî ʾĕlōhayik tsiyyôn,” laud the LORD, Jerusalem; praise your God, Zion! A third call to praise begins. The rebuilt city is told to sing to the One who rebuilt it.",
+     "text": "Zion is another name for Jerusalem.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "Jerusalem, exalt the LORD!",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Zion, praise your God!",
+     "indices": [
       5,
       6,
       7,
-      8,
-      9
+      8
      ]
     }
    ]
@@ -326,7 +406,7 @@
    "scripture": "For He strengthens the bars of your gates and blesses the children within you.",
    "lines": [
     {
-     "text": "The psalm says, “For He strengthens the bars of your gates and blesses the children within you.” — in Hebrew, “kî-ḥizzaq berîḥê sheʿārāyik bērak bānayik beqirbēk,” for He has made strong the bars of your gates; He has blessed your sons within you. Strong gates mean safety. Blessed children mean a future. God gives both.",
+     "text": "He strengthens the bars of Jerusalem's gates.",
      "indices": [
       0,
       1,
@@ -335,7 +415,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "He blesses the children within her.",
+     "indices": [
       8,
       9,
       10,
@@ -353,14 +438,19 @@
    "scripture": "He makes peace at your borders; He fills you with the finest wheat.",
    "lines": [
     {
-     "text": "The psalm says, “He makes peace at your borders; He fills you with the finest wheat.” — in Hebrew, “haśśām-gebûlēk shālôm ḥēleb ḥiṭṭîm yaśbîʿēk,” who sets your border as peace; with the fat of wheat He satisfies you. “The fat of wheat” is the very best grain. Peace outside and plenty inside: that is God’s gift.",
+     "text": "He makes peace at her borders.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "He fills her with the finest wheat.",
+     "indices": [
       6,
       7,
       8,
@@ -379,7 +469,7 @@
    "scripture": "He sends forth His command to the earth; His word runs swiftly.",
    "lines": [
     {
-     "text": "The psalm says, “He sends forth His command to the earth; His word runs swiftly.” — in Hebrew, “hashshōlēaḥ ʾimrātô ʾārets ʿad-mehērāh yārûts debārô,” the One sending His saying to the earth; very quickly His word runs. God’s word is pictured as a runner. When He speaks, it happens fast.",
+     "text": "He sends forth His command to the earth.",
      "indices": [
       0,
       1,
@@ -388,7 +478,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "His word runs swiftly.",
+     "indices": [
       8,
       9,
       10,
@@ -405,14 +500,19 @@
    "scripture": "He spreads the snow like wool; He scatters the frost like ashes; He casts forth His hail like pebbles. Who can withstand His icy blast?",
    "lines": [
     {
-     "text": "The psalm says, “He spreads the snow like wool; He scatters the frost like ashes;” — in Hebrew, “hannōtēn sheleg katstsāmer kepôr kāʾēper yepazzēr,” giving snow like wool; frost like ash He scatters. Snow lies soft and white like wool. Frost is sprinkled like fine ash. Winter is also God’s handiwork.",
+     "text": "He spreads the snow like wool.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "He scatters the frost like ashes.",
+     "indices": [
       6,
       7,
       8,
@@ -422,7 +522,7 @@
      ]
     },
     {
-     "text": "The psalm says, “He casts forth His hail like pebbles. Who can withstand His icy blast?” — in Hebrew, “mashlîk qarḥô kepittîm lipnê qārātô mî yaʿămōd,” throwing His ice like crumbs; before His cold who can stand? To God, hail is like breadcrumbs tossed out. To us, His cold is too much to bear. That shows how great He is.",
+     "text": "He casts forth His hail like pebbles.",
      "indices": [
       12,
       13,
@@ -430,7 +530,12 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "Who can withstand His icy blast?",
+     "indices": [
       19,
       20,
       21,
@@ -448,7 +553,7 @@
    "scripture": "He sends forth His word and melts them; He unleashes His winds, and the waters flow.",
    "lines": [
     {
-     "text": "The psalm says, “He sends forth His word and melts them; He unleashes His winds, and the waters flow.” — in Hebrew, “yishlaḥ debārô weyamsēm yashshēb rûḥô yizzelû-māyim,” He sends His word and melts them; He makes His wind blow, the waters flow. One word froze the world. One word thaws it again. Ice becomes running streams.",
+     "text": "He sends forth His word and melts them.",
      "indices": [
       0,
       1,
@@ -457,11 +562,21 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "He unleashes His winds.",
+     "indices": [
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "The waters flow.",
+     "indices": [
       12,
       13,
       14,
@@ -477,14 +592,19 @@
    "scripture": "He declares His word to Jacob, His statutes and judgments to Israel.",
    "lines": [
     {
-     "text": "The psalm says, “He declares His word to Jacob, His statutes and judgments to Israel.” — in Hebrew, “maggîd debārāyw leyaʿăqōb ḥuqqāyw ûmishpāṭāyw leyiśrāʾēl,” declaring His words to Jacob, His statutes and His judgments to Israel. The word that rules snow and wind also speaks to people. God did not only command nature. He told His people how to live.",
+     "text": "He declares His word to Jacob.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "He declares His statutes, His fixed laws, and His judgments to Israel.",
+     "indices": [
       6,
       7,
       8,
@@ -502,7 +622,7 @@
    "scripture": "He has done this for no other nation; they do not know His judgments. Hallelujah!",
    "lines": [
     {
-     "text": "The psalm says, “He has done this for no other nation; they do not know His judgments. Hallelujah!” — in Hebrew, “lōʾ ʿāśāh kēn lekol-gôy ûmishpāṭîm bal-yedāʿûm halelû-yāh,” He has not done so for any nation, and judgments they have not known. Praise Yah! Every nation gets rain and food. Israel was given God’s word. That was a gift to praise, not a reason for pride.",
+     "text": "He has done this for no other nation.",
      "indices": [
       0,
       1,
@@ -511,13 +631,23 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "They do not know His judgments.",
+     "indices": [
       8,
       9,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Praise the LORD!",
+     "indices": [
       14
      ]
     }

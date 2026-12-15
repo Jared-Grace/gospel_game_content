@@ -9,27 +9,17 @@
    "scripture": "As they approached Jerusalem and came to Bethphage on the Mount of Olives, Jesus sent out two disciples, saying to them, “Go into the village ahead of you, and at once you will find a donkey tied there, with her colt beside her. Untie them and bring them to Me.",
    "lines": [
     {
-     "text": "The Mount of Olives is a hill just east of Jerusalem, across a small valley, covered with olive trees.",
-     "indices": [
-      9,
-      10,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "Bethphage was a small village on the Mount of Olives, near Jerusalem.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "And when they came near Jerusalem and came to Bethphage, to the Mount of Olives, then Jesus sent two disciples.",
+     "text": "They came near Jerusalem.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "They came to Bethphage on the Mount of Olives.",
+     "indices": [
       4,
       5,
       6,
@@ -38,18 +28,32 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "Jesus sent out two disciples.",
+     "indices": [
       13,
       14,
       15,
       16,
-      17
+      17,
+      18,
+      19,
+      20
      ]
     },
     {
-     "text": "\"Came near\" is the word in \"Repent, for the kingdom of heaven has come near.\" Now the King Himself comes near to Jerusalem.",
+     "text": "He told them to go into the village ahead.",
      "indices": [
-      2
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
      ]
     },
     {
@@ -59,22 +63,8 @@
      ]
     },
     {
-     "text": "Jesus said to the two disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"Go into the village in front of you, and at once you will find a donkey tied up, and a colt with her. Untie them and bring them to Me.\"",
+     "text": "They would find a donkey tied there with her colt.",
      "indices": [
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
       28,
       29,
       30,
@@ -89,37 +79,15 @@
       39,
       40,
       41,
-      42,
+      42
+     ]
+    },
+    {
+     "text": "They were to untie them and bring them to Jesus.",
+     "indices": [
       43,
       44,
       45,
-      46,
-      47,
-      48,
-      49
-     ]
-    },
-    {
-     "text": "\"Tied up\" and \"untie\" are the words in \"Whatever you tie up on earth will have been tied up in heaven, and whatever you loosen on earth will have been loosened in heaven.\" Here they are used plainly, of an animal's rope.",
-     "indices": [
-      36,
-      43
-     ]
-    },
-    {
-     "text": "Jesus knows what they will find before they get there. He is not surprised by anything on this road.",
-     "indices": [
-      29,
-      30,
-      31,
-      32,
-      33
-     ]
-    },
-    {
-     "text": "Jesus had come all the way from Galilee. Now, at the edge of Jerusalem, He sends for a donkey on purpose.",
-     "indices": [
-      35,
       46,
       47,
       48,
@@ -135,23 +103,29 @@
    "scripture": "If anyone questions you, tell him that the Lord needs them, and he will send them right away.”",
    "lines": [
     {
-     "text": "Jesus said to the two disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"And if anyone says anything to you, you will say, 'The Lord needs them,' and at once he will send them.\"",
+     "text": "Someone might question them.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "They should say the Lord needs them.",
+     "indices": [
       4,
       5,
       6,
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Then he would send them right away.",
+     "indices": [
       11,
       12,
       13,
@@ -159,27 +133,6 @@
       15,
       16,
       17
-     ]
-    },
-    {
-     "text": "In Greek it is \"their Lord\": the Lord of the animals.",
-     "indices": [
-      7,
-      8
-     ]
-    },
-    {
-     "text": "Readers differ on \"the Lord\" here. Some say Jesus means Himself, the Lord of all things, even of a borrowed donkey. Others say He means God, whose work this is. What is plain: the owner will give them up at once for the Lord's need.",
-     "indices": [
-      7,
-      8,
-      9
-     ]
-    },
-    {
-     "text": "\"Needs\": the One who owns everything asks for what He needs, and He sends His disciples to fetch it.",
-     "indices": [
-      9
      ]
     }
    ]
@@ -192,7 +145,7 @@
    "scripture": "This took place to fulfill what was spoken through the prophet: “Say to the Daughter of Zion, ‘See, your King comes to you, gentle and riding on a donkey, on a colt, the foal of a donkey.’ ”",
    "lines": [
     {
-     "text": "This happened so that what was said through the prophet would be fulfilled.",
+     "text": "This happened to fulfill what the prophet spoke.",
      "indices": [
       0,
       1,
@@ -208,7 +161,7 @@
      ]
     },
     {
-     "text": "The daughter of Zion means the people of Jerusalem. Zion is the hill of Jerusalem where God's temple stood.",
+     "text": "The Daughter of Zion means the people of Jerusalem.",
      "indices": [
       14,
       15,
@@ -216,25 +169,28 @@
      ]
     },
     {
-     "text": "The prophet wrote:",
-     "indices": []
-    },
-    {
-     "text": "\"Say to the daughter of Zion: 'Look, your King is coming to you, meek, and riding on a donkey, and on a colt, the son of a donkey.'\"",
+     "text": "Say to the Daughter of Zion, \"See, your King comes to you.\"",
      "indices": [
       11,
       12,
       13,
-      14,
-      15,
-      16,
       17,
       18,
       19,
       20,
       21,
-      22,
-      23,
+      22
+     ]
+    },
+    {
+     "text": "He is gentle.",
+     "indices": [
+      23
+     ]
+    },
+    {
+     "text": "He rides on a donkey, on a donkey's colt.",
+     "indices": [
       24,
       25,
       26,
@@ -250,52 +206,6 @@
       36,
       37
      ]
-    },
-    {
-     "text": "These words come mostly from the prophet Zechariah, with a first line like one in Isaiah.",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "\"Meek\" is the word in \"Blessed are the meek,\" and in \"I am meek and humble in heart.\" The meek are gentle and do not force their way.",
-     "indices": [
-      23
-     ]
-    },
-    {
-     "text": "Kings rode warhorses to show their power. This King comes on a donkey, in peace.",
-     "indices": [
-      19,
-      25,
-      26,
-      27,
-      28
-     ]
-    },
-    {
-     "text": "\"Your King\": He comes to His own people, for them.",
-     "indices": [
-      18,
-      19,
-      20,
-      21,
-      22
-     ]
-    },
-    {
-     "text": "\"A donkey, and a colt\": Zechariah says it twice in the Hebrew way, the same animal named two ways. Jesus sent for both animals.",
-     "indices": [
-      28,
-      29,
-      30,
-      31,
-      32,
-      33,
-      34,
-      35,
-      36
-     ]
     }
    ]
   },
@@ -306,7 +216,7 @@
    "scripture": "So the disciples went and did as Jesus had directed them.",
    "lines": [
     {
-     "text": "The disciples went and did just as Jesus had told them.",
+     "text": "The disciples went and did as Jesus told them.",
      "indices": [
       0,
       1,
@@ -314,24 +224,6 @@
       3,
       4,
       5,
-      6,
-      7,
-      8,
-      9,
-      10
-     ]
-    },
-    {
-     "text": "They obey without arguing, though the errand was strange: taking someone else's animals.",
-     "indices": [
-      3,
-      4,
-      5
-     ]
-    },
-    {
-     "text": "Jesus said they would find the animals, and that the owner would send them. The disciples trust His word.",
-     "indices": [
       6,
       7,
       8,
@@ -348,7 +240,7 @@
    "scripture": "They brought the donkey and the colt and laid their cloaks on them, and Jesus sat on them.",
    "lines": [
     {
-     "text": "They brought the donkey and the colt, and put their garments on them, and Jesus sat on them.",
+     "text": "They brought the donkey and the colt.",
      "indices": [
       0,
       1,
@@ -356,40 +248,34 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "A cloak is a coat worn over clothes.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "They laid their cloaks on them.",
+     "indices": [
       7,
       8,
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "Jesus sat on them.",
+     "indices": [
       13,
       14,
       15,
       16,
       17
-     ]
-    },
-    {
-     "text": "\"Garments\" is the word used when the woman touched the fringe of His garment: the outer cloak people wore over their clothes.",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "Readers differ on \"sat on them.\" Most say \"them\" means the garments, laid on the colt as a saddle. Others say He sat on the colt, with the mother walking beside. What is plain: Jesus rides, as the prophet said.",
-     "indices": [
-      15,
-      16,
-      17
-     ]
-    },
-    {
-     "text": "The disciples give their own garments for the King to sit on. Even a cloak can honor Him.",
-     "indices": [
-      8,
-      9,
-      10
      ]
     }
    ]
@@ -401,7 +287,7 @@
    "scripture": "A massive crowd spread their cloaks on the road, while others cut branches from the trees and spread them on the road.",
    "lines": [
     {
-     "text": "Most of the crowd spread their own garments on the road, and others cut branches from the trees and spread them on the road.",
+     "text": "A huge crowd spread their cloaks on the road.",
      "indices": [
       0,
       1,
@@ -411,36 +297,14 @@
       5,
       6,
       7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21
-     ]
-    },
-    {
-     "text": "In Israel, spreading garments on the road before someone was a way to welcome a new king. When Jehu was made king, the people spread their garments under him.",
-     "indices": [
-      3,
-      4,
-      5,
-      6,
-      7,
       8
      ]
     },
     {
-     "text": "Branches were waved and laid down at Israel's joyful feasts, to celebrate God's goodness and victory.",
+     "text": "Others cut branches from the trees.",
      "indices": [
+      9,
+      10,
       11,
       12,
       13,
@@ -449,9 +313,14 @@
      ]
     },
     {
-     "text": "\"Garments\": the disciples put theirs on the colt. Now the crowd puts theirs on the road. Everyone gives something to honor the King.",
+     "text": "They spread them on the road.",
      "indices": [
-      5
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
      ]
     }
    ]
@@ -463,14 +332,7 @@
    "scripture": "The crowds that went ahead of Him and those that followed were shouting: “Hosanna to the Son of David!” “Blessed is He who comes in the name of the Lord!” “Hosanna in the highest!”",
    "lines": [
     {
-     "text": "\"Hosanna\" is a Hebrew word that means \"Save us, please!\" In time it also became a shout of praise.",
-     "indices": [
-      13,
-      30
-     ]
-    },
-    {
-     "text": "The crowds going ahead of Jesus and those following kept crying out.",
+     "text": "Crowds went ahead of Jesus and behind Him.",
      "indices": [
       0,
       1,
@@ -482,97 +344,51 @@
       7,
       8,
       9,
-      10,
-      11,
-      12
+      10
      ]
     },
     {
-     "text": "The crowds cried out:",
-     "indices": []
+     "text": "Hosanna is a shout of praise that means save us.",
+     "indices": [
+      13
+     ]
     },
     {
-     "text": "\"Hosanna to the Son of David! Blessed is He who comes in the name of the Lord! Hosanna in the highest!\"",
+     "text": "They shouted, \"Hosanna to the Son of David!\"",
      "indices": [
+      11,
+      12,
       13,
       14,
       15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33
-     ]
-    },
-    {
-     "text": "\"Blessed is He who comes in the name of the Lord\" is from a psalm pilgrims sang going up to the temple, Psalm 118.",
-     "indices": [
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29
-     ]
-    },
-    {
-     "text": "\"Blessed\" here is the word in \"looked up to heaven, and blessed\": spoken well of, praised before God. It is a different word from \"Blessed are the meek.\"",
-     "indices": [
-      19
-     ]
-    },
-    {
-     "text": "\"In the name of the Lord\": sent by God, coming with His authority.",
-     "indices": [
-      24,
-      25,
-      26,
-      27,
-      28,
-      29
-     ]
-    },
-    {
-     "text": "\"Hosanna in the highest\": let the cry reach the highest heaven, to God Himself.",
-     "indices": [
-      30,
-      31,
-      32,
-      33
-     ]
-    },
-    {
-     "text": "\"Son of David\" is what the blind men cried at Jericho. Now the whole crowd cries it.",
-     "indices": [
       16,
       17,
       18
      ]
     },
     {
-     "text": "\"He who comes\": John the Baptist sent to ask, \"Are You the One who is coming, or should we wait for another?\" The crowd answers: He has come.",
+     "text": "Blessed is He who comes in the name of the Lord!",
      "indices": [
+      19,
+      20,
       21,
       22,
-      23
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Hosanna in the highest!",
+     "indices": [
+      30,
+      31,
+      32,
+      33
      ]
     }
    ]
@@ -584,13 +400,18 @@
    "scripture": "When Jesus had entered Jerusalem, the whole city was stirred and asked, “Who is this?”",
    "lines": [
     {
-     "text": "And when Jesus went into Jerusalem, the whole city was shaken.",
+     "text": "Jesus entered Jerusalem.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "The whole city was stirred up.",
+     "indices": [
       5,
       6,
       7,
@@ -599,37 +420,10 @@
      ]
     },
     {
-     "text": "\"Shaken\" is from the same family as the word for the great storm on the sea, the word used for an earthquake. The city shook with the news.",
-     "indices": [
-      9
-     ]
-    },
-    {
-     "text": "The people of the city asked:",
-     "indices": []
-    },
-    {
-     "text": "\"Who is this?\"",
+     "text": "They asked, \"Who is this?\"",
      "indices": [
       10,
       11,
-      12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "When the Magi came asking for the newborn King, all Jerusalem was troubled with King Herod. Now the King Himself has come, and the city is shaken again.",
-     "indices": [
-      4,
-      5,
-      6,
-      7
-     ]
-    },
-    {
-     "text": "\"Who is this?\" is the question the whole Gospel answers. The men in the boat asked it too: \"What kind of one is this, that even the winds and the sea obey Him?\"",
-     "indices": [
       12,
       13,
       14
@@ -644,56 +438,25 @@
    "scripture": "The crowds replied, “This is Jesus, the prophet from Nazareth in Galilee.”",
    "lines": [
     {
-     "text": "The crowds said:",
-     "indices": []
-    },
-    {
-     "text": "\"This is the prophet Jesus, from Nazareth of Galilee.\"",
+     "text": "The crowds said this is Jesus.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "He is the prophet from Nazareth in Galilee.",
+     "indices": [
       6,
       7,
       8,
       9,
       10,
       11
-     ]
-    },
-    {
-     "text": "A prophet is someone God sends to speak His words.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "Nazareth was the small town in Galilee where Jesus grew up.",
-     "indices": [
-      9
-     ]
-    },
-    {
-     "text": "The crowds have just cried \"Son of David\" and \"He who comes in the name of the Lord.\" Asked who He is, they say: a prophet.",
-     "indices": [
-      6,
-      7
-     ]
-    },
-    {
-     "text": "People said this before: \"one of the prophets.\" Peter said more: \"You are the Christ, the Son of the living God.\"",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "Calling Jesus a prophet is true, but it is not the whole truth.",
-     "indices": [
-      6,
-      7
      ]
     }
    ]
@@ -705,37 +468,19 @@
    "scripture": "Then Jesus entered the temple courts and drove out all who were buying and selling there. He overturned the tables of the money changers and the seats of those selling doves.",
    "lines": [
     {
-     "text": "The temple was the holiest place in Israel, God's house. Its large outer courts were open to all, even to Gentiles who came to pray.",
-     "indices": [
-      3,
-      4,
-      5
-     ]
-    },
-    {
-     "text": "Money changers swapped people's coins for the special coin used to pay the temple tax. They often charged a fee.",
-     "indices": [
-      22,
-      23
-     ]
-    },
-    {
-     "text": "Doves were sold for offerings. They were the offering God allowed for the poor, who could not afford a lamb.",
-     "indices": [
-      28,
-      29,
-      30
-     ]
-    },
-    {
-     "text": "And Jesus went into the temple and drove out all those selling and buying in the temple. He turned over the tables of the money changers and the seats of those selling doves.",
+     "text": "Jesus went into the temple courts.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "He drove out all who were buying and selling there.",
+     "indices": [
       6,
       7,
       8,
@@ -745,7 +490,19 @@
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "Money changers traded one kind of coin for another.",
+     "indices": [
+      22,
+      23
+     ]
+    },
+    {
+     "text": "He turned over the tables of the money changers.",
+     "indices": [
       16,
       17,
       18,
@@ -753,7 +510,12 @@
       20,
       21,
       22,
-      23,
+      23
+     ]
+    },
+    {
+     "text": "He turned over the seats of those selling doves.",
+     "indices": [
       24,
       25,
       26,
@@ -761,37 +523,6 @@
       28,
       29,
       30
-     ]
-    },
-    {
-     "text": "\"Drove out\" is the word used when Jesus drove out the spirits with a word.",
-     "indices": [
-      7,
-      8
-     ]
-    },
-    {
-     "text": "Jesus said before: \"something greater than the temple is here.\" Now He comes into it with authority over it.",
-     "indices": [
-      2,
-      3,
-      4
-     ]
-    },
-    {
-     "text": "The King did not go to a palace. He went straight to God's house.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4
-     ]
-    },
-    {
-     "text": "Manuscripts differ here. Some copies say \"the temple of God.\"",
-     "indices": [
-      4
      ]
     }
    ]
@@ -803,11 +534,7 @@
    "scripture": "And He declared to them, “It is written: ‘My house will be called a house of prayer.’ But you are making it ‘a den of robbers.’”",
    "lines": [
     {
-     "text": "Jesus said to those selling and buying:",
-     "indices": []
-    },
-    {
-     "text": "\"It is written: 'My house will be called a house of prayer.' But you are making it a den of robbers.\"",
+     "text": "Jesus said, \"It is written.\"",
      "indices": [
       0,
       1,
@@ -816,37 +543,11 @@
       4,
       5,
       6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25
-     ]
-    },
-    {
-     "text": "\"It is written\" is how Jesus answered the devil in the wilderness: with God's own word.",
-     "indices": [
-      5,
-      6,
       7
      ]
     },
     {
-     "text": "\"My house will be called a house of prayer\" is from the prophet Isaiah. \"My\" is God speaking: the temple is His.",
+     "text": "God's house will be called a house of prayer.",
      "indices": [
       8,
       9,
@@ -860,37 +561,23 @@
      ]
     },
     {
-     "text": "A den is a cave where robbers hide between their crimes, thinking they are safe.",
+     "text": "A den is a hiding place.",
      "indices": [
       23
      ]
     },
     {
-     "text": "\"A den of robbers\" is from the prophet Jeremiah. He warned people who did evil all week and then ran to the temple thinking it kept them safe.",
-     "indices": [
-      22,
-      23,
-      24,
-      25
-     ]
-    },
-    {
-     "text": "God's house was made for meeting God in prayer. They turned it into a place for profit.",
-     "indices": [
-      14,
-      15,
-      16,
-      20
-     ]
-    },
-    {
-     "text": "This is a warning in love: worship can be busy and still be empty, when the heart is set on gain.",
+     "text": "They were making it a den of robbers.",
      "indices": [
       17,
       18,
       19,
       20,
-      21
+      21,
+      22,
+      23,
+      24,
+      25
      ]
     }
    ]
@@ -902,47 +589,11 @@
    "scripture": "The blind and the lame came to Him at the temple, and He healed them.",
    "lines": [
     {
-     "text": "The lame are people who cannot walk well, because of a hurt or weak leg or foot.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "And the blind and the lame came to Jesus in the temple, and He healed them.",
+     "text": "The blind came to Jesus at the temple.",
      "indices": [
       0,
       1,
       2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "Jesus told John's disciples: \"The blind see again and the lame walk.\" Now He does it in the temple itself.",
-     "indices": [
-      1,
-      4,
-      13
-     ]
-    },
-    {
-     "text": "When King David took Jerusalem, a saying arose that the blind and the lame would not come into the house. The Son of David welcomes them in, and heals them.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
       5,
       6,
       7,
@@ -952,14 +603,15 @@
      ]
     },
     {
-     "text": "Jesus cleared out the sellers. In the space He made, the sick come to Him. This is what God's house is for.",
+     "text": "People who could not walk came too.",
      "indices": [
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "He healed them.",
+     "indices": [
       11,
       12,
       13,
@@ -975,15 +627,7 @@
    "scripture": "But the chief priests and scribes were indignant when they saw the wonders He performed and the children shouting in the temple courts, “Hosanna to the Son of David!”",
    "lines": [
     {
-     "text": "The chief priests led the temple. The scribes were teachers who copied and explained the law of God.",
-     "indices": [
-      2,
-      3,
-      5
-     ]
-    },
-    {
-     "text": "But the chief priests and the scribes saw the wonderful things Jesus did, and the children crying out in the temple.",
+     "text": "The chief priests and scribes saw the wonders Jesus did.",
      "indices": [
       0,
       1,
@@ -997,7 +641,12 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "They saw the children shouting in the temple courts.",
+     "indices": [
       15,
       16,
       17,
@@ -1009,17 +658,7 @@
      ]
     },
     {
-     "text": "\"Wonderful things\" is from the same family as \"amazed\": things that make people marvel.",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "The children cried out:",
-     "indices": []
-    },
-    {
-     "text": "\"Hosanna to the Son of David!\"",
+     "text": "The children shouted, \"Hosanna to the Son of David!\"",
      "indices": [
       23,
       24,
@@ -1030,40 +669,10 @@
      ]
     },
     {
-     "text": "The chief priests and the scribes were indignant.",
+     "text": "The chief priests and scribes were angry.",
      "indices": [
       6,
       7
-     ]
-    },
-    {
-     "text": "\"Indignant\" is the word used when the ten were indignant about the two brothers.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "\"The chief priests and scribes\": these are the ones Jesus said He would be handed over to.",
-     "indices": [
-      2,
-      3,
-      5
-     ]
-    },
-    {
-     "text": "\"Children\" here is a word that can also mean a servant or a young boy. Here it means children.",
-     "indices": [
-      17
-     ]
-    },
-    {
-     "text": "The children took up the crowd's cry. The leaders saw the healings with their own eyes, and were angry instead of glad.",
-     "indices": [
-      7,
-      10,
-      12,
-      17,
-      18
      ]
     }
    ]
@@ -1075,11 +684,7 @@
    "scripture": "“Do you hear what these children are saying?” they asked. “Yes,” Jesus answered. “Have you never read: ‘From the mouths of children and infants You have ordained praise’?”",
    "lines": [
     {
-     "text": "The chief priests and the scribes said to Jesus:",
-     "indices": []
-    },
-    {
-     "text": "\"Do You hear what these are saying?\"",
+     "text": "They asked Jesus if He heard what the children were saying.",
      "indices": [
       0,
       1,
@@ -1094,49 +699,15 @@
      ]
     },
     {
-     "text": "They want Jesus to stop the children from calling Him the Son of David.",
-     "indices": [
-      2,
-      3,
-      4,
-      5
-     ]
-    },
-    {
-     "text": "Nursing babies are babies still fed at their mother's breast.",
-     "indices": [
-      23
-     ]
-    },
-    {
-     "text": "Jesus answered the chief priests and the scribes:",
-     "indices": []
-    },
-    {
-     "text": "\"Yes. Have you never read, 'Out of the mouth of little children and nursing babies You have made praise complete'?\"",
+     "text": "Jesus said, \"Yes.\"",
      "indices": [
       10,
       11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27
+      12
      ]
     },
     {
-     "text": "\"Have you never read\" is how Jesus answered about the Sabbath too: \"Have you not read what David did when he was hungry, and those with him?\"",
+     "text": "He asked if they had never read the Scriptures.",
      "indices": [
       13,
       14,
@@ -1145,7 +716,7 @@
      ]
     },
     {
-     "text": "These words are from Psalm 8, a song David wrote praising God.",
+     "text": "From the mouths of children and babies God has made praise.",
      "indices": [
       17,
       18,
@@ -1154,36 +725,6 @@
       21,
       22,
       23,
-      24,
-      25,
-      26,
-      27
-     ]
-    },
-    {
-     "text": "Jesus quotes the psalm as the old Greek translation has it. The Hebrew says \"You have set up strength.\" In both, God uses the weakest voices.",
-     "indices": [
-      24,
-      25,
-      26,
-      27
-     ]
-    },
-    {
-     "text": "\"Little children\" is the word in \"You hid these things from the wise and understanding, and uncovered them to little children.\"",
-     "indices": [
-      21
-     ]
-    },
-    {
-     "text": "\"Made complete\" is the word used when James and John were mending their nets: making something whole and ready.",
-     "indices": [
-      26
-     ]
-    },
-    {
-     "text": "In the psalm, the praise is to God. Jesus lets the children's praise stand for Himself.",
-     "indices": [
       24,
       25,
       26,
@@ -1199,18 +740,17 @@
    "scripture": "Then He left them and went out of the city to Bethany, where He spent the night.",
    "lines": [
     {
-     "text": "Bethany was a village on the far side of the Mount of Olives, about an hour's walk from Jerusalem.",
-     "indices": [
-      11
-     ]
-    },
-    {
-     "text": "And Jesus left them and went out of the city to Bethany, and spent the night there.",
+     "text": "Jesus left them.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "He went out of the city to Bethany.",
+     "indices": [
       4,
       5,
       6,
@@ -1218,29 +758,14 @@
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "He spent the night there.",
+     "indices": [
       12,
       13,
-      14,
-      15,
-      16
-     ]
-    },
-    {
-     "text": "\"Left them\": Jesus leaves the chief priests and the scribes with the psalm to think about. He does not argue further.",
-     "indices": [
-      2,
-      3
-     ]
-    },
-    {
-     "text": "The King entered the city in triumph, but He did not stay there. He slept outside it.",
-     "indices": [
-      5,
-      6,
-      7,
-      8,
-      9,
       14,
       15,
       16
@@ -1255,7 +780,7 @@
    "scripture": "In the morning, as Jesus was returning to the city, He was hungry.",
    "lines": [
     {
-     "text": "Early in the morning, as Jesus was going back up to the city, He was hungry.",
+     "text": "In the morning Jesus was going back to the city.",
      "indices": [
       0,
       1,
@@ -1266,24 +791,15 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "He was hungry.",
+     "indices": [
       10,
       11,
       12
-     ]
-    },
-    {
-     "text": "\"Hungry\" is the word used in the wilderness: \"Afterward Jesus was hungry.\" Jesus was truly a man, and His body grew hungry, as ours does.",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "\"Early in the morning\" is the word used when the head of the house went out early in the morning to hire workers.",
-     "indices": [
-      0,
-      1,
-      2
      ]
     }
    ]
@@ -1295,14 +811,7 @@
    "scripture": "Seeing a fig tree by the road, He went up to it but found nothing on it except leaves. “May you never bear fruit again!” He said. And immediately the tree withered.",
    "lines": [
     {
-     "text": "A fig tree is a tree that grows sweet fruit called figs. It was common in Israel.",
-     "indices": [
-      2,
-      3
-     ]
-    },
-    {
-     "text": "Jesus saw one fig tree by the road and went to it. He found nothing on it except leaves.",
+     "text": "He saw a fig tree by the road.",
      "indices": [
       0,
       1,
@@ -1310,12 +819,22 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "He went up to it.",
+     "indices": [
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "He found nothing on it but leaves.",
+     "indices": [
       12,
       13,
       14,
@@ -1326,19 +845,7 @@
      ]
     },
     {
-     "text": "A fig tree in full leaf looks like it should have fruit. This one looked alive, but it gave nothing.",
-     "indices": [
-      14,
-      17,
-      18
-     ]
-    },
-    {
-     "text": "Jesus said to the fig tree:",
-     "indices": []
-    },
-    {
-     "text": "\"May fruit never again come from you, forever.\"",
+     "text": "He said, \"May you never bear fruit again!\"",
      "indices": [
       19,
       20,
@@ -1351,51 +858,12 @@
      ]
     },
     {
-     "text": "And at once the fig tree withered.",
+     "text": "At once the tree withered, dried up.",
      "indices": [
       27,
       28,
       29,
       30,
-      31
-     ]
-    },
-    {
-     "text": "\"Withered\" is the word used of the seed on rocky ground: when the sun rose, they were scorched, and because they had no root, they withered.",
-     "indices": [
-      31
-     ]
-    },
-    {
-     "text": "In the Prophets, Israel was often pictured as a fig tree or a vine that God came to, looking for fruit.",
-     "indices": [
-      2,
-      3,
-      23
-     ]
-    },
-    {
-     "text": "\"Fruit\" is the word in \"By their fruit you will recognize them.\" A life shows what is truly inside.",
-     "indices": [
-      23
-     ]
-    },
-    {
-     "text": "Readers differ on what the fig tree shows. Some say it is a picture of the temple and its leaders: much show, no fruit for God. Others say it warns anyone whose faith has leaves but no fruit. What is plain: God looks for fruit, not leaves.",
-     "indices": [
-      2,
-      3,
-      17,
-      18,
-      23
-     ]
-    },
-    {
-     "text": "Jesus' mighty works have healed and saved. This one is a sign of judgment. It is a warning in love, given while there is still time.",
-     "indices": [
-      19,
-      20,
-      21,
       31
      ]
     }
@@ -1408,23 +876,24 @@
    "scripture": "When the disciples saw this, they marveled and asked, “How did the fig tree wither so quickly?”",
    "lines": [
     {
-     "text": "And when the disciples saw it, they were amazed.",
+     "text": "The disciples saw this.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "They were amazed.",
+     "indices": [
       5,
       6
      ]
     },
     {
-     "text": "The disciples said:",
-     "indices": []
-    },
-    {
-     "text": "\"How did the fig tree wither at once?\"",
+     "text": "They asked how the fig tree dried up so quickly.",
      "indices": [
       7,
       8,
@@ -1434,20 +903,6 @@
       12,
       13,
       14,
-      15,
-      16
-     ]
-    },
-    {
-     "text": "\"Amazed\" is the word used when the men in the boat were amazed that the winds and the sea obeyed Him.",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "They ask \"how\", not \"why\". They are struck by the power of Jesus' word.",
-     "indices": [
-      9,
       15,
       16
      ]
@@ -1461,18 +916,19 @@
    "scripture": "“Truly I tell you,” Jesus replied, “if you have faith and do not doubt, not only will you do what was done to the fig tree, but even if you say to this mountain, ‘Be lifted up and thrown into the sea,’ it will happen.",
    "lines": [
     {
-     "text": "Jesus answered the disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"Truly I tell you, if you have faith and do not doubt, you will not only do what was done to the fig tree.\"",
+     "text": "Jesus said, \"Truly I tell you.\"",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Jesus spoke to the disciples about having faith and not doubting.",
+     "indices": [
       6,
       7,
       8,
@@ -1480,7 +936,12 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "With such faith they would do what was done to the fig tree.",
+     "indices": [
       14,
       15,
       16,
@@ -1496,17 +957,7 @@
      ]
     },
     {
-     "text": "\"Doubt\" here is a different Greek word from Peter's doubt on the water, but close in meaning: to be divided inside, to waver between trusting and not.",
-     "indices": [
-      13
-     ]
-    },
-    {
-     "text": "Jesus said to the disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"But even if you say to this mountain, 'Be lifted up and thrown into the sea,' it will happen.\"",
+     "text": "They could even tell this mountain to be thrown into the sea, and it would happen.",
      "indices": [
       26,
       27,
@@ -1528,30 +979,6 @@
       43,
       44
      ]
-    },
-    {
-     "text": "Jesus said something like this before: \"you will say to this mountain, 'Move from here to there,' and it will move. Nothing will be impossible for you.\"",
-     "indices": [
-      32,
-      33
-     ]
-    },
-    {
-     "text": "Readers differ on \"this mountain.\" Some say Jesus pointed to the Mount of Olives, where they stood. Others say He meant the temple hill. What is plain: nothing too big stands in the way of faith in God.",
-     "indices": [
-      32,
-      33
-     ]
-    },
-    {
-     "text": "The power is not in the faith itself. It is in God, whom faith trusts.",
-     "indices": [
-      8,
-      9,
-      42,
-      43,
-      44
-     ]
     }
    ]
   },
@@ -1562,15 +989,16 @@
    "scripture": "If you believe, you will receive whatever you ask for in prayer.”",
    "lines": [
     {
-     "text": "Jesus said to the disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"And everything you ask in prayer, believing, you will receive.\"",
+     "text": "Let us believe.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "Then we will receive whatever we ask for in prayer.",
+     "indices": [
       3,
       4,
       5,
@@ -1580,31 +1008,6 @@
       9,
       10,
       11
-     ]
-    },
-    {
-     "text": "\"Prayer\" is the word Jesus just used of the temple: \"My house will be called a house of prayer.\" The temple was full of trade. Here Jesus teaches prayer.",
-     "indices": [
-      11
-     ]
-    },
-    {
-     "text": "\"Ask\" is the word in \"Ask, and it will be given to you.\"",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "\"Believing\" is from the same family as \"faith\": trusting God.",
-     "indices": [
-      2
-     ]
-    },
-    {
-     "text": "Readers differ on how far \"everything\" reaches. Some say it is a promise without limits for those who truly believe. Others say true faith asks what God wills, as in \"Your will be done.\" What is plain: God hears the prayer of those who trust Him.",
-     "indices": [
-      6,
-      8
      ]
     }
    ]
@@ -1616,7 +1019,7 @@
    "scripture": "When Jesus returned to the temple courts and began to teach, the chief priests and elders of the people came up to Him. “By what authority are You doing these things?” they asked. “And who gave You this authority?”",
    "lines": [
     {
-     "text": "Jesus came into the temple and was teaching.",
+     "text": "Jesus went back to the temple courts.",
      "indices": [
       0,
       1,
@@ -1624,7 +1027,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "He began to teach.",
+     "indices": [
       7,
       8,
       9,
@@ -1632,18 +1040,7 @@
      ]
     },
     {
-     "text": "The elders were older men who led the people. The chief priests led the temple.",
-     "indices": [
-      12,
-      13,
-      15,
-      16,
-      17,
-      18
-     ]
-    },
-    {
-     "text": "The chief priests and the elders of the people came to Him as He taught.",
+     "text": "The chief priests and elders of the people came to Him.",
      "indices": [
       11,
       12,
@@ -1660,18 +1057,13 @@
      ]
     },
     {
-     "text": "Authority is the right to act and command.",
+     "text": "Authority is the right to command.",
      "indices": [
-      25,
-      38
+      25
      ]
     },
     {
-     "text": "The chief priests and the elders said to Jesus:",
-     "indices": []
-    },
-    {
-     "text": "\"By what authority are You doing these things? And who gave You this authority?\"",
+     "text": "They asked by what authority He was doing these things.",
      "indices": [
       23,
       24,
@@ -1682,38 +1074,18 @@
       29,
       30,
       31,
-      32,
+      32
+     ]
+    },
+    {
+     "text": "They asked who gave Him this authority.",
+     "indices": [
       33,
       34,
       35,
       36,
       37,
       38
-     ]
-    },
-    {
-     "text": "\"Authority\" is the word used when the crowds said Jesus taught with authority, and when He said, \"the Son of Man has authority on earth to forgive sins.\"",
-     "indices": [
-      25,
-      38
-     ]
-    },
-    {
-     "text": "\"These things\": Matthew has told of Jesus entering the city, driving out the sellers, healing the blind and the lame, and teaching in the temple.",
-     "indices": [
-      29,
-      30
-     ]
-    },
-    {
-     "text": "The chief priests ran the temple. To them, Jesus had acted in their house without their leave.",
-     "indices": [
-      12,
-      13,
-      33,
-      34,
-      35,
-      36
      ]
     }
    ]
@@ -1725,11 +1097,7 @@
    "scripture": "“I will also ask you one question,” Jesus replied, “and if you answer Me, I will tell you by what authority I am doing these things.",
    "lines": [
     {
-     "text": "Jesus answered the chief priests and the elders:",
-     "indices": []
-    },
-    {
-     "text": "\"I also will ask you one question. If you tell Me, I also will tell you by what authority I do these things.\"",
+     "text": "Jesus said He would ask them one question.",
      "indices": [
       0,
       1,
@@ -1739,7 +1107,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "If they answered, He would tell them by what authority He did these things.",
+     "indices": [
       9,
       10,
       11,
@@ -1758,26 +1131,6 @@
       24,
       25
      ]
-    },
-    {
-     "text": "Answering a question with a question was a common way for teachers to answer.",
-     "indices": [
-      3,
-      5,
-      6
-     ]
-    },
-    {
-     "text": "Jesus does not refuse to answer. He makes His answer wait on theirs.",
-     "indices": [
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16
-     ]
     }
    ]
   },
@@ -1788,26 +1141,25 @@
    "scripture": "What was the source of John’s baptism? Was it from heaven or from men?” They deliberated among themselves and said, “If we say, ‘From heaven,’ He will ask, ‘Why then did you not believe him?’",
    "lines": [
     {
-     "text": "John the Baptist baptized the people in the Jordan River, calling them to repent.",
+     "text": "John baptized people.",
      "indices": [
       5,
       6
      ]
     },
     {
-     "text": "Jesus asked the chief priests and the elders:",
-     "indices": []
-    },
-    {
-     "text": "\"The baptism of John: where was it from? From heaven, or from people?\"",
+     "text": "Jesus asked where John's baptism came from.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
-      5,
-      6,
+      4
+     ]
+    },
+    {
+     "text": "Was it from heaven or from men?",
+     "indices": [
       7,
       8,
       9,
@@ -1818,43 +1170,19 @@
      ]
     },
     {
-     "text": "\"From heaven\" means from God.",
-     "indices": [
-      9,
-      10
-     ]
-    },
-    {
-     "text": "John saw many of the Pharisees and Sadducees coming to be baptized, and he warned them to produce fruit worthy of repentance.",
-     "indices": [
-      5,
-      6
-     ]
-    },
-    {
-     "text": "The chief priests and the elders reasoned among themselves.",
+     "text": "They talked it over among themselves.",
      "indices": [
       14,
       15,
       16,
-      17
-     ]
-    },
-    {
-     "text": "\"Reasoned among themselves\" is the word used when the disciples reasoned among themselves about bread.",
-     "indices": [
-      15
-     ]
-    },
-    {
-     "text": "The chief priests and the elders said to one another:",
-     "indices": []
-    },
-    {
-     "text": "\"If we say, 'From heaven,' He will say to us, 'Then why did you not believe him?'\"",
-     "indices": [
+      17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "If they said from heaven, He would ask why they did not believe John.",
+     "indices": [
       20,
       21,
       22,
@@ -1871,16 +1199,6 @@
       33,
       34
      ]
-    },
-    {
-     "text": "They do not ask what is true. They ask what is safe to say.",
-     "indices": [
-      14,
-      15,
-      20,
-      21,
-      22
-     ]
     }
    ]
   },
@@ -1891,11 +1209,7 @@
    "scripture": "But if we say, ‘From men,’ we are afraid of the people, for they all regard John as a prophet.”",
    "lines": [
     {
-     "text": "The chief priests and the elders said to one another:",
-     "indices": []
-    },
-    {
-     "text": "\"But if we say, 'From people,' we fear the crowd, for they all hold John to be a prophet.\"",
+     "text": "They were afraid to say it was from men.",
      "indices": [
       0,
       1,
@@ -1905,10 +1219,20 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "They were afraid of the people.",
+     "indices": [
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "All the people thought John was a prophet.",
+     "indices": [
       12,
       13,
       14,
@@ -1917,33 +1241,6 @@
       17,
       18,
       19
-     ]
-    },
-    {
-     "text": "A prophet is someone who speaks God's message.",
-     "indices": [
-      19
-     ]
-    },
-    {
-     "text": "Herod was the same: he wanted to kill John, but he feared the crowd, because the people held John to be a prophet.",
-     "indices": [
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      15,
-      16,
-      19
-     ]
-    },
-    {
-     "text": "These leaders fear the crowd, not God. Fear of what others think can keep a person quiet, but it cannot make the heart right.",
-     "indices": [
-      8,
-      11
      ]
     }
    ]
@@ -1955,16 +1252,11 @@
    "scripture": "So they answered, “We do not know.” And Jesus replied, “Neither will I tell you by what authority I am doing these things.",
    "lines": [
     {
-     "text": "The chief priests and the elders answered Jesus:",
+     "text": "They said, \"We do not know.\"",
      "indices": [
       0,
       1,
-      2
-     ]
-    },
-    {
-     "text": "\"We do not know.\"",
-     "indices": [
+      2,
       3,
       4,
       5,
@@ -1972,25 +1264,11 @@
      ]
     },
     {
-     "text": "They were the leaders of God's people. They said they could not tell whether a prophet came from God.",
-     "indices": [
-      3,
-      4,
-      5,
-      6
-     ]
-    },
-    {
-     "text": "Jesus said to the chief priests and the elders:",
+     "text": "So Jesus would not tell them by what authority He did these things.",
      "indices": [
       7,
       8,
-      9
-     ]
-    },
-    {
-     "text": "\"Neither will I tell you by what authority I do these things.\"",
-     "indices": [
+      9,
       10,
       11,
       12,
@@ -2005,23 +1283,6 @@
       21,
       22
      ]
-    },
-    {
-     "text": "Jesus had said, \"If you tell Me, I also will tell you.\" They would not say, so He did not say.",
-     "indices": [
-      10,
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "The answer was already in the question: if John came from God, then the One John pointed to came from God too.",
-     "indices": [
-      15,
-      16,
-      17
-     ]
     }
    ]
   },
@@ -2032,17 +1293,18 @@
    "scripture": "But what do you think? There was a man who had two sons. He went to the first one and said, ‘Son, go and work today in the vineyard.’",
    "lines": [
     {
-     "text": "Jesus said to the chief priests and the elders:",
-     "indices": []
-    },
-    {
-     "text": "\"What do you think? A man had two children.\"",
+     "text": "Jesus asked what they thought.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "A man had two sons.",
+     "indices": [
       5,
       6,
       7,
@@ -2054,33 +1316,7 @@
      ]
     },
     {
-     "text": "\"What do you think?\" is how Jesus began the story of the hundred sheep. He asks His hearers to judge for themselves.",
-     "indices": [
-      1,
-      2,
-      3,
-      4
-     ]
-    },
-    {
-     "text": "\"Children\" is the word for a man's own children. The story will speak of them as sons.",
-     "indices": [
-      12,
-      21
-     ]
-    },
-    {
-     "text": "A vineyard is a field where grapes are grown.",
-     "indices": [
-      28
-     ]
-    },
-    {
-     "text": "Jesus said to the chief priests and the elders:",
-     "indices": []
-    },
-    {
-     "text": "\"He came to the first and said, 'Child, go, work today in the vineyard.'\"",
+     "text": "He told the first son to go work in the vineyard today.",
      "indices": [
       13,
       14,
@@ -2099,18 +1335,6 @@
       27,
       28
      ]
-    },
-    {
-     "text": "The vineyard is the place Jesus has already used in a story of the kingdom: the head of a house went out to hire workers for his vineyard.",
-     "indices": [
-      28
-     ]
-    },
-    {
-     "text": "\"Today\": the father's call is for now, not someday.",
-     "indices": [
-      25
-     ]
     }
    ]
   },
@@ -2121,11 +1345,7 @@
    "scripture": "‘I will not,’ he replied. But later he changed his mind and went.",
    "lines": [
     {
-     "text": "Jesus told what the first child answered:",
-     "indices": []
-    },
-    {
-     "text": "\"I do not want to.\"",
+     "text": "The first son said, \"I will not.\"",
      "indices": [
       0,
       1,
@@ -2135,7 +1355,7 @@
      ]
     },
     {
-     "text": "But later the first child changed his mind and went.",
+     "text": "Later he changed his mind and went.",
      "indices": [
       5,
       6,
@@ -2144,34 +1364,6 @@
       9,
       10,
       11,
-      12
-     ]
-    },
-    {
-     "text": "\"Changed his mind\" is a different word from \"repent\". It means to regret, to feel sorry and think again.",
-     "indices": [
-      8,
-      9,
-      10
-     ]
-    },
-    {
-     "text": "His first word was no. His last deed was yes. The deed is what counts.",
-     "indices": [
-      0,
-      1,
-      2,
-      12
-     ]
-    },
-    {
-     "text": "Manuscripts differ here. Some copies tell the two sons in the other order, with the one who said yes first. What is plain in all of them: one son said no and went, and one said yes and did not.",
-     "indices": [
-      0,
-      1,
-      2,
-      5,
-      6,
       12
      ]
     }
@@ -2184,7 +1376,7 @@
    "scripture": "Then the man went to the second son and told him the same thing. ‘I will, sir,’ he said. But he did not go.",
    "lines": [
     {
-     "text": "The man came to the second child and said the same: go, work today in the vineyard.",
+     "text": "The man told the second son the same thing.",
      "indices": [
       0,
       1,
@@ -2203,50 +1395,20 @@
      ]
     },
     {
-     "text": "Jesus told what the second child answered:",
-     "indices": []
-    },
-    {
-     "text": "\"I will, lord.\"",
+     "text": "The second son said, \"I will, sir.\"",
      "indices": [
       14,
       15,
-      16
+      16,
+      17,
+      18
      ]
     },
     {
-     "text": "But the second child did not go.",
+     "text": "But he did not go.",
      "indices": [
       19,
       20,
-      21,
-      22,
-      23
-     ]
-    },
-    {
-     "text": "\"Lord\" here is the polite word a son or servant used for the master of the house, like \"sir\".",
-     "indices": [
-      16
-     ]
-    },
-    {
-     "text": "Jesus said before: \"Not everyone who says to Me, 'Lord, Lord,' will enter the kingdom of heaven, but the one who does the will of My Father in heaven.\"",
-     "indices": [
-      14,
-      15,
-      16,
-      21,
-      22,
-      23
-     ]
-    },
-    {
-     "text": "His word was polite and quick. But words without the deed are leaves without fruit.",
-     "indices": [
-      14,
-      15,
-      16,
       21,
       22,
       23
@@ -2261,11 +1423,7 @@
    "scripture": "Which of the two did the will of his father?” “The first,” they answered. Jesus said to them, “Truly I tell you, the tax collectors and prostitutes are entering the kingdom of God before you.",
    "lines": [
     {
-     "text": "Jesus asked the chief priests and the elders:",
-     "indices": []
-    },
-    {
-     "text": "\"Which of the two did the will of the father?\"",
+     "text": "Jesus asked which of the two did what his father wanted.",
      "indices": [
       0,
       1,
@@ -2280,58 +1438,33 @@
      ]
     },
     {
-     "text": "The chief priests and the elders answered:",
+     "text": "They said, \"The first.\"",
      "indices": [
+      10,
+      11,
       12,
       13
      ]
     },
     {
-     "text": "\"The first.\"",
-     "indices": [
-      10,
-      11
-     ]
-    },
-    {
-     "text": "\"The will of the father\" is the phrase in \"the one who does the will of My Father in heaven.\"",
-     "indices": [
-      5,
-      6,
-      7,
-      8,
-      9
-     ]
-    },
-    {
-     "text": "Tax collectors gathered taxes for Rome and were hated as traitors and cheats. Prostitutes sold their bodies. Both were seen as far from God.",
-     "indices": [
-      23,
-      24,
-      26
-     ]
-    },
-    {
-     "text": "Jesus said to the chief priests and the elders:",
+     "text": "Jesus said, \"Truly I tell you.\"",
      "indices": [
       14,
       15,
       16,
-      17
-     ]
-    },
-    {
-     "text": "\"Truly I tell you, the tax collectors and the prostitutes are going ahead of you into the kingdom of God.\"",
-     "indices": [
+      17,
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "Tax collectors are entering the kingdom of God before them.",
+     "indices": [
       22,
       23,
       24,
-      25,
-      26,
       27,
       28,
       29,
@@ -2343,37 +1476,10 @@
      ]
     },
     {
-     "text": "\"Going ahead\" is the word used when the star went ahead of the Magi.",
+     "text": "Prostitutes are entering the kingdom of God before them.",
      "indices": [
-      27,
-      28,
-      33
-     ]
-    },
-    {
-     "text": "Matthew most often writes \"kingdom of heaven\". Here Jesus says \"kingdom of God\". Both mean God's rule.",
-     "indices": [
-      30,
-      31,
-      32
-     ]
-    },
-    {
-     "text": "The leaders judged the story rightly, and so judged themselves. They had said yes to God with their words, but had not gone.",
-     "indices": [
-      10,
-      11,
-      33,
-      34
-     ]
-    },
-    {
-     "text": "\"Ahead of you\" leaves the door open. The leaders are behind, not yet shut out. It is a warning in love.",
-     "indices": [
-      27,
-      28,
-      33,
-      34
+      25,
+      26
      ]
     }
    ]
@@ -2385,17 +1491,7 @@
    "scripture": "For John came to you in a righteous way and you did not believe him, but the tax collectors and prostitutes did. And even after you saw this, you did not repent and believe him.",
    "lines": [
     {
-     "text": "Righteousness is being right with God and doing what is right.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "Jesus said to the chief priests and the elders:",
-     "indices": []
-    },
-    {
-     "text": "\"For John came to you in the way of righteousness, and you did not believe him.\"",
+     "text": "John came to them in the way of righteousness, of doing right.",
      "indices": [
       0,
       1,
@@ -2405,7 +1501,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "They did not believe John.",
+     "indices": [
       9,
       10,
       11,
@@ -2415,35 +1516,30 @@
      ]
     },
     {
-     "text": "\"The way of righteousness\": John lived and taught what is right before God.",
-     "indices": [
-      5,
-      7,
-      8
-     ]
-    },
-    {
-     "text": "Jesus said to the chief priests and the elders:",
-     "indices": []
-    },
-    {
-     "text": "\"But the tax collectors and the prostitutes believed him.\"",
+     "text": "Tax collectors believed him.",
      "indices": [
       15,
       16,
       17,
       18,
-      19,
-      20,
       21
      ]
     },
     {
-     "text": "Jesus said to the chief priests and the elders:",
-     "indices": []
+     "text": "Prostitutes believed him.",
+     "indices": [
+      19,
+      20
+     ]
     },
     {
-     "text": "\"And you, when you saw it, did not even change your minds afterward and believe him.\"",
+     "text": "To repent is to turn from sin.",
+     "indices": [
+      31
+     ]
+    },
+    {
+     "text": "Even after they saw this, they did not repent and believe him.",
      "indices": [
       22,
       23,
@@ -2458,33 +1554,6 @@
       32,
       33,
       34
-     ]
-    },
-    {
-     "text": "\"Change your minds\" is the word used of the first son: \"later he changed his mind and went.\"",
-     "indices": [
-      31
-     ]
-    },
-    {
-     "text": "The leaders are the second son. They said yes to God, but did not go. Even when they saw sinners turning back to God, they would not turn.",
-     "indices": [
-      22,
-      23,
-      24,
-      25,
-      26,
-      28,
-      29,
-      30,
-      31
-     ]
-    },
-    {
-     "text": "It is not too late to change one's mind. The first son did.",
-     "indices": [
-      24,
-      31
      ]
     }
    ]
@@ -2496,22 +1565,17 @@
    "scripture": "Listen to another parable: There was a landowner who planted a vineyard. He put a wall around it, dug a winepress in it, and built a tower. Then he rented it out to some tenants and went away on a journey.",
    "lines": [
     {
-     "text": "A parable is a short story from everyday life that teaches a truth about God.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "Jesus said to the chief priests and the elders:",
-     "indices": []
-    },
-    {
-     "text": "\"Hear another parable. There was a man, the head of a house, who planted a vineyard.\"",
+     "text": "Jesus told another parable, a story with a lesson.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "A landowner planted a vineyard.",
+     "indices": [
       4,
       5,
       6,
@@ -2523,42 +1587,35 @@
      ]
     },
     {
-     "text": "\"Head of a house\" is the word in the story of the workers: a man, the head of a house, who went out to hire workers for his vineyard.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "\"Planted\" is the word in \"Every plant that My heavenly Father did not plant will be uprooted.\"",
-     "indices": [
-      9
-     ]
-    },
-    {
-     "text": "A winepress is a pit where grapes are crushed to make wine. A tower let a guard watch over the field.",
-     "indices": [
-      20,
-      26
-     ]
-    },
-    {
-     "text": "Jesus said to the chief priests and the elders:",
-     "indices": []
-    },
-    {
-     "text": "\"He put a fence around it, dug a winepress in it, and built a tower.\"",
+     "text": "He put a wall around it.",
      "indices": [
       12,
       13,
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "A winepress is a pit where grapes are crushed.",
+     "indices": [
+      20
+     ]
+    },
+    {
+     "text": "He dug a winepress in it.",
+     "indices": [
       18,
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "He built a tower.",
+     "indices": [
       23,
       24,
       25,
@@ -2566,17 +1623,13 @@
      ]
     },
     {
-     "text": "Tenant farmers work land that belongs to someone else, and pay the owner with part of the harvest.",
+     "text": "Tenants are people who rent land from its owner.",
      "indices": [
       34
      ]
     },
     {
-     "text": "Jesus said to the chief priests and the elders:",
-     "indices": []
-    },
-    {
-     "text": "\"Then he rented it out to tenant farmers and went away on a journey.\"",
+     "text": "He rented it out to some tenants.",
      "indices": [
       27,
       28,
@@ -2585,36 +1638,18 @@
       31,
       32,
       33,
-      34,
+      34
+     ]
+    },
+    {
+     "text": "He went away on a journey.",
+     "indices": [
       35,
       36,
       37,
       38,
       39,
       40
-     ]
-    },
-    {
-     "text": "These words echo Isaiah's song of the vineyard. There God planted a vineyard, dug it, built a tower and a winepress, and looked for good grapes. The vineyard was Israel.",
-     "indices": [
-      9,
-      11,
-      18,
-      20,
-      24,
-      26
-     ]
-    },
-    {
-     "text": "The owner gave the farmers everything they needed. Nothing was lacking.",
-     "indices": [
-      12,
-      13,
-      15,
-      18,
-      20,
-      24,
-      26
      ]
     }
    ]
@@ -2626,18 +1661,19 @@
    "scripture": "When the harvest time drew near, he sent his servants to the tenants to collect his share of the fruit.",
    "lines": [
     {
-     "text": "Jesus said to the chief priests and the elders:",
-     "indices": []
-    },
-    {
-     "text": "\"When the season of fruit came near, he sent his slaves to the tenant farmers to receive his fruit.\"",
+     "text": "Harvest time came near.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "He sent his servants to the tenants to collect his share of the fruit.",
+     "indices": [
       6,
       7,
       8,
@@ -2652,32 +1688,6 @@
       17,
       18,
       19
-     ]
-    },
-    {
-     "text": "\"Came near\" is the word used when Jesus came near to Jerusalem, and in \"the kingdom of heaven has come near.\"",
-     "indices": [
-      4,
-      5
-     ]
-    },
-    {
-     "text": "\"Fruit\" is the word used of the fig tree: \"May fruit never again come from you.\" God looks for fruit.",
-     "indices": [
-      19
-     ]
-    },
-    {
-     "text": "\"His fruit\": the fruit was the owner's. The farmers only cared for it.",
-     "indices": [
-      15,
-      19
-     ]
-    },
-    {
-     "text": "\"Slaves\" is the word in \"And whoever wants to be first among you will be your slave.\" They served their master.",
-     "indices": [
-      9
      ]
     }
    ]
@@ -2689,51 +1699,38 @@
    "scripture": "But the tenants seized his servants. They beat one, killed another, and stoned a third.",
    "lines": [
     {
-     "text": "Jesus said to the chief priests and the elders:",
-     "indices": []
-    },
-    {
-     "text": "\"And the tenant farmers took his slaves. One they beat, one they killed, one they stoned.\"",
+     "text": "The tenants seized his servants.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "They beat one.",
+     "indices": [
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "They killed another.",
+     "indices": [
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "They threw stones at a third.",
+     "indices": [
       11,
       12,
       13,
       14
-     ]
-    },
-    {
-     "text": "To stone someone is to throw stones at them until they die.",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "The farmers kept the owner's fruit, and hurt the ones he sent to receive it.",
-     "indices": [
-      3,
-      7,
-      9,
-      12
-     ]
-    },
-    {
-     "text": "Jesus said before: \"For in the same way they persecuted the prophets who were before you.\" God's people had often treated His messengers this way.",
-     "indices": [
-      5,
-      7,
-      9,
-      12
      ]
     }
    ]
@@ -2745,11 +1742,7 @@
    "scripture": "Again, he sent other servants, more than the first group. But the tenants did the same to them.",
    "lines": [
     {
-     "text": "Jesus said to the chief priests and the elders:",
-     "indices": []
-    },
-    {
-     "text": "\"Again he sent other slaves, more than the first, and the tenant farmers did the same to them.\"",
+     "text": "He sent more servants than the first time.",
      "indices": [
       0,
       1,
@@ -2760,7 +1753,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "The tenants did the same to them.",
+     "indices": [
       10,
       11,
       12,
@@ -2769,25 +1767,6 @@
       15,
       16,
       17
-     ]
-    },
-    {
-     "text": "The owner did not answer violence with violence. He sent more slaves, and more again.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5
-     ]
-    },
-    {
-     "text": "This is the patience of God: He sent prophet after prophet to His people, giving time to turn back.",
-     "indices": [
-      0,
-      2,
-      5
      ]
     }
    ]
@@ -2799,11 +1778,7 @@
    "scripture": "Finally, he sent his son to them. ‘They will respect my son,’ he said.",
    "lines": [
     {
-     "text": "Jesus said to the chief priests and the elders:",
-     "indices": []
-    },
-    {
-     "text": "\"Last of all he sent his son to them.\"",
+     "text": "Finally he sent his son to them.",
      "indices": [
       0,
       1,
@@ -2815,40 +1790,15 @@
      ]
     },
     {
-     "text": "To respect someone is to honor them and be ashamed to treat them badly.",
-     "indices": [
-      9
-     ]
-    },
-    {
-     "text": "Jesus told what the owner said:",
-     "indices": []
-    },
-    {
-     "text": "\"They will respect my son.\"",
+     "text": "He said they would respect his son.",
      "indices": [
       7,
       8,
       9,
       10,
-      11
-     ]
-    },
-    {
-     "text": "The slaves were sent first. The son was sent last. After him there is no one else to send.",
-     "indices": [
-      0,
-      2,
-      4
-     ]
-    },
-    {
-     "text": "At His baptism, a voice from heaven said: \"This is My Son, the One I love. I am well pleased with Him.\" The son in the story points to Jesus Himself.",
-     "indices": [
-      3,
-      4,
-      10,
-      11
+      11,
+      12,
+      13
      ]
     }
    ]
@@ -2860,14 +1810,13 @@
    "scripture": "But when the tenants saw the son, they said to one another, ‘This is the heir. Come, let us kill him and take his inheritance.’",
    "lines": [
     {
-     "text": "An heir is the one who will receive a father's property. The inheritance is what he receives.",
+     "text": "An heir is the one who will receive the owner's property.",
      "indices": [
-      15,
-      24
+      15
      ]
     },
     {
-     "text": "Jesus told what the tenant farmers did when they saw the son. They said among themselves:",
+     "text": "The tenants saw the son.",
      "indices": [
       0,
       1,
@@ -2875,21 +1824,26 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "They said to one another, \"This is the heir.\"",
+     "indices": [
       7,
       8,
       9,
       10,
-      11
-     ]
-    },
-    {
-     "text": "\"This is the heir. Come, let us kill him and have his inheritance.\"",
-     "indices": [
+      11,
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "They said, \"Let us kill him and take his inheritance.\"",
+     "indices": [
       16,
       17,
       18,
@@ -2898,32 +1852,6 @@
       21,
       22,
       23,
-      24
-     ]
-    },
-    {
-     "text": "\"Heir\" and \"inheritance\" are from the same family as \"Blessed are the meek, for they will inherit the earth.\"",
-     "indices": [
-      15,
-      24
-     ]
-    },
-    {
-     "text": "The farmers knew who the son was. They killed him not by mistake, but to take what was his.",
-     "indices": [
-      4,
-      12,
-      13,
-      14,
-      15,
-      19,
-      22
-     ]
-    },
-    {
-     "text": "The meek inherit by gift. The farmers tried to take the inheritance by force.",
-     "indices": [
-      22,
       24
      ]
     }
@@ -2936,47 +1864,32 @@
    "scripture": "So they seized him and threw him out of the vineyard and killed him.",
    "lines": [
     {
-     "text": "Jesus said to the chief priests and the elders:",
-     "indices": []
-    },
-    {
-     "text": "\"And they took him, drove him out of the vineyard, and killed him.\"",
+     "text": "They seized the son.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "They threw him out of the vineyard.",
+     "indices": [
       4,
       5,
       6,
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "They killed him.",
+     "indices": [
       11,
       12,
       13
-     ]
-    },
-    {
-     "text": "\"Drove out\" is the word used when Jesus drove out all who were selling and buying in the temple.",
-     "indices": [
-      5,
-      7
-     ]
-    },
-    {
-     "text": "Jesus had told His disciples what would happen to Him: \"And they will condemn Him to death, and hand Him over to the Gentiles to mock and flog and crucify, and on the third day He will be raised.\"",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "Now Jesus tells the same thing to the very leaders who would do it, in a story. They are being warned before they act.",
-     "indices": [
-      2,
-      5,
-      12
      ]
     }
    ]
@@ -2988,11 +1901,7 @@
    "scripture": "Therefore, when the owner of the vineyard returns, what will he do to those tenants?”",
    "lines": [
     {
-     "text": "Jesus asked the chief priests and the elders:",
-     "indices": []
-    },
-    {
-     "text": "\"So when the master of the vineyard comes, what will he do to those tenant farmers?\"",
+     "text": "Jesus asked what the owner of the vineyard will do to those tenants when he returns.",
      "indices": [
       0,
       1,
@@ -3009,26 +1918,6 @@
       12,
       13,
       14
-     ]
-    },
-    {
-     "text": "\"Master of the vineyard\" is the phrase in the story of the workers: \"When evening came, the master of the vineyard said to his manager, 'Call the workers and pay them their wages.'\"",
-     "indices": [
-      3,
-      4,
-      5,
-      6
-     ]
-    },
-    {
-     "text": "Once again Jesus asks His hearers to judge. The master went away, but he will come.",
-     "indices": [
-      1,
-      7,
-      8,
-      9,
-      10,
-      11
      ]
     }
    ]
@@ -3040,14 +1929,7 @@
    "scripture": "“He will bring those wretches to a wretched end,” they replied, “and will rent out the vineyard to other tenants who will give him his share of the fruit at harvest time.”",
    "lines": [
     {
-     "text": "The chief priests and the elders answered Jesus:",
-     "indices": [
-      9,
-      10
-     ]
-    },
-    {
-     "text": "\"Evil men, he will destroy them in an evil way, and rent out the vineyard to other tenant farmers who will pay him the fruit in their seasons.\"",
+     "text": "They said he will bring those evil men to an evil end.",
      "indices": [
       0,
       1,
@@ -3058,6 +1940,13 @@
       6,
       7,
       8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "He will rent the vineyard to other tenants.",
+     "indices": [
       11,
       12,
       13,
@@ -3066,7 +1955,12 @@
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "They will give him his share of the fruit at harvest time.",
+     "indices": [
       20,
       21,
       22,
@@ -3079,43 +1973,6 @@
       29,
       30,
       31
-     ]
-    },
-    {
-     "text": "\"Evil men … in an evil way\": the Greek repeats the same word twice. The punishment fits the crime.",
-     "indices": [
-      4,
-      7
-     ]
-    },
-    {
-     "text": "\"Destroy\" is the word used when the Pharisees plotted how they might destroy Jesus.",
-     "indices": [
-      2
-     ]
-    },
-    {
-     "text": "\"Pay\" is the word in \"Call the workers and pay them their wages.\"",
-     "indices": [
-      22
-     ]
-    },
-    {
-     "text": "\"Fruit in their seasons\": the master wants what he asked for at the season of fruit.",
-     "indices": [
-      28,
-      30,
-      31
-     ]
-    },
-    {
-     "text": "The leaders spoke the verdict with their own mouths. As with the two sons, they judged the story rightly, and so judged themselves.",
-     "indices": [
-      0,
-      1,
-      2,
-      9,
-      10
      ]
     }
    ]
@@ -3127,51 +1984,59 @@
    "scripture": "Jesus said to them, “Have you never read in the Scriptures: ‘The stone the builders rejected has become the cornerstone. This is from the Lord, and it is marvelous in our eyes’?",
    "lines": [
     {
-     "text": "The Scriptures are the holy writings of God.",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "The cornerstone is the head stone of the corner, the stone that holds two walls together and sets the line for the whole building.",
-     "indices": [
-      18,
-      19
-     ]
-    },
-    {
-     "text": "Jesus said to the chief priests and the elders:",
+     "text": "Jesus asked if they had never read the Scriptures.",
      "indices": [
       0,
       1,
       2,
-      3
-     ]
-    },
-    {
-     "text": "\"Have you never read in the Scriptures: 'The stone that the builders rejected, this one has become the head of the corner. This came from the Lord, and it is wonderful in our eyes'?\"",
-     "indices": [
+      3,
       4,
       5,
       6,
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "The builders rejected a stone.",
+     "indices": [
       11,
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "A cornerstone is the most important stone of a building.",
+     "indices": [
+      19
+     ]
+    },
+    {
+     "text": "That stone has become the cornerstone.",
+     "indices": [
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "This is from the Lord.",
+     "indices": [
       20,
       21,
       22,
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "It is marvelous in our eyes.",
+     "indices": [
       25,
       26,
       27,
@@ -3179,59 +2044,6 @@
       29,
       30,
       31
-     ]
-    },
-    {
-     "text": "\"Have you never read\" is how Jesus answered the chief priests and the scribes about the children's praise.",
-     "indices": [
-      4,
-      5,
-      6,
-      7
-     ]
-    },
-    {
-     "text": "These words are from Psalm 118, the same psalm the crowds sang: \"Blessed is He who comes in the name of the Lord.\"",
-     "indices": [
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19
-     ]
-    },
-    {
-     "text": "\"Builders\" is from the same family as \"I will build My church.\"",
-     "indices": [
-      14
-     ]
-    },
-    {
-     "text": "\"Wonderful\" is from the same family as \"the wonderful things Jesus did\" that the chief priests saw.",
-     "indices": [
-      28
-     ]
-    },
-    {
-     "text": "The builders are the leaders. The stone they threw away is the son they killed. God takes what they rejected and makes it the stone that holds everything together.",
-     "indices": [
-      12,
-      14,
-      15,
-      17,
-      19
-     ]
-    },
-    {
-     "text": "\"From the Lord\": this is God's own doing. No one can stop it.",
-     "indices": [
-      22,
-      23,
-      24
      ]
     }
    ]
@@ -3243,11 +2055,7 @@
    "scripture": "Therefore I tell you that the kingdom of God will be taken away from you and given to a people who will produce its fruit.",
    "lines": [
     {
-     "text": "Jesus said to the chief priests and the elders:",
-     "indices": []
-    },
-    {
-     "text": "\"Therefore I tell you, the kingdom of God will be taken away from you and given to a nation producing its fruit.\"",
+     "text": "The kingdom of God will be taken away from them.",
      "indices": [
       0,
       1,
@@ -3263,7 +2071,12 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "It will be given to a people who will produce its fruit.",
+     "indices": [
       15,
       16,
       17,
@@ -3273,50 +2086,6 @@
       21,
       22,
       23,
-      24
-     ]
-    },
-    {
-     "text": "\"Taken away\" is the word in \"But whoever does not have, even what he has will be taken away from him.\"",
-     "indices": [
-      11,
-      12
-     ]
-    },
-    {
-     "text": "\"Nation\" is the word whose plural is \"Gentiles\", the peoples of the world.",
-     "indices": [
-      19
-     ]
-    },
-    {
-     "text": "\"Its fruit\": the fruit belongs to the kingdom. God gives the kingdom to those who bring Him its fruit.",
-     "indices": [
-      22,
-      23,
-      24
-     ]
-    },
-    {
-     "text": "Readers differ on who the new nation is. Some say it is the church, made of Jews and Gentiles who follow Jesus. Others say it is the faithful within Israel together with the Gentiles who believe. What is plain: the kingdom goes to those who produce its fruit, not to those who only hold the vineyard.",
-     "indices": [
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24
-     ]
-    },
-    {
-     "text": "This is a warning in love to every listener: having God's gifts is not the same as giving God His fruit.",
-     "indices": [
-      11,
-      12,
-      22,
       24
      ]
     }
@@ -3329,11 +2098,7 @@
    "scripture": "He who falls on this stone will be broken to pieces, but he on whom it falls will be crushed.”",
    "lines": [
     {
-     "text": "Jesus said to the chief priests and the elders:",
-     "indices": []
-    },
-    {
-     "text": "\"And the one who falls on this stone will be broken to pieces. But the one it falls on, it will crush.\"",
+     "text": "He who falls on this stone will be broken to pieces.",
      "indices": [
       0,
       1,
@@ -3345,7 +2110,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "He on whom it falls will be crushed.",
+     "indices": [
       11,
       12,
       13,
@@ -3354,47 +2124,6 @@
       16,
       17,
       18,
-      19
-     ]
-    },
-    {
-     "text": "\"This stone\" is the stone the builders rejected, which has become the head of the corner.",
-     "indices": [
-      4,
-      5
-     ]
-    },
-    {
-     "text": "Manuscripts differ here. Some early copies of Matthew do not have this verse. Most copies do.",
-     "indices": [
-      0,
-      2,
-      5,
-      16,
-      19
-     ]
-    },
-    {
-     "text": "The prophets spoke of such a stone. Isaiah spoke of a stone that people stumble over. Daniel saw a stone, not cut by human hands, that crushed the kingdoms of the world.",
-     "indices": [
-      2,
-      5,
-      16,
-      19
-     ]
-    },
-    {
-     "text": "\"Crush\" is the word for winnowing: scattering like chaff in the wind.",
-     "indices": [
-      19
-     ]
-    },
-    {
-     "text": "No one can stand against the stone. Whoever stumbles over Jesus is broken. It is a warning in love: better to be built on Him than broken by Him.",
-     "indices": [
-      2,
-      5,
-      8,
       19
      ]
     }
@@ -3407,13 +2136,7 @@
    "scripture": "When the chief priests and Pharisees heard His parables, they knew that Jesus was speaking about them.",
    "lines": [
     {
-     "text": "The Pharisees were Jewish teachers who kept the Law and the old teachings very strictly.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "The chief priests and the Pharisees heard His parables, and knew that Jesus was speaking about them.",
+     "text": "The chief priests and Pharisees heard His parables.",
      "indices": [
       0,
       1,
@@ -3423,7 +2146,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "They knew Jesus was speaking about them.",
+     "indices": [
       9,
       10,
       11,
@@ -3432,20 +2160,6 @@
       14,
       15,
       16
-     ]
-    },
-    {
-     "text": "\"His parables\": the two sons and the tenant farmers.",
-     "indices": [
-      7,
-      8
-     ]
-    },
-    {
-     "text": "They understood the story. Knowing the truth is not the same as turning to it.",
-     "indices": [
-      9,
-      10
      ]
     }
    ]
@@ -3457,20 +2171,30 @@
    "scripture": "Although they wanted to arrest Him, they were afraid of the crowds, because the people regarded Him as a prophet.",
    "lines": [
     {
-     "text": "The chief priests and the Pharisees were seeking to take hold of Jesus, but they feared the crowds, because the crowds held Him to be a prophet.",
+     "text": "They wanted to arrest Jesus.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "They were afraid of the crowds.",
+     "indices": [
       6,
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "The people thought Jesus was a prophet.",
+     "indices": [
       12,
       13,
       14,
@@ -3479,34 +2203,6 @@
       17,
       18,
       19
-     ]
-    },
-    {
-     "text": "\"Take hold of\" is the word used when Herod had taken hold of John, tied him up, and put him away in prison.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "They were afraid of the crowd about John too. Now they fear the crowd about Jesus.",
-     "indices": [
-      8,
-      11
-     ]
-    },
-    {
-     "text": "The crowd had said, \"This is the prophet Jesus, from Nazareth of Galilee.\"",
-     "indices": [
-      18,
-      19
-     ]
-    },
-    {
-     "text": "Jesus had warned them in love, twice, in stories. They heard, understood, and still sought to seize Him.",
-     "indices": [
-      1,
-      2,
-      4
      ]
     }
    ]

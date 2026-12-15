@@ -8,13 +8,29 @@
    "scripture": "For the choirmaster. Of David. To bring remembrance.",
    "lines": [
     {
-     "text": "The psalm’s title says, “For the choirmaster. Of David. To bring remembrance.” — in Hebrew, “lamnatstsēaḥ ledāwid lehazkîr,” for the leader, of David, to cause to remember. The prayer asks God to remember the one who prays. This short psalm repeats the end of Psalm 40 almost word for word. An old prayer is prayed again in a new need.",
+     "text": "A choirmaster is the leader of the singers.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "It is a psalm of David.",
+     "indices": [
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "It is to bring remembrance, to ask God to remember.",
+     "indices": [
       5,
       6,
       7
@@ -29,7 +45,7 @@
    "scripture": "Make haste, O God, to deliver me! Hurry, O LORD, to help me!",
    "lines": [
     {
-     "text": "The psalm says, “Make haste, O God, to deliver me! Hurry, O LORD, to help me!” — in Hebrew, “ʾĕlōhîm lehatstsîlēnî yhwh leʿezrātî ḥûshāh,” God, to snatch me out; LORD, to my help, hurry! The Hebrew is short and breathless. The words “make haste” are not even written in the first half; the cry is too urgent for a full sentence. Compare “hurry, O LORD, to help me.” (40:13).",
+     "text": "David asked God to make haste to deliver him!",
      "indices": [
       0,
       1,
@@ -37,7 +53,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "David asked the LORD to hurry to help him!",
+     "indices": [
       7,
       8,
       9,
@@ -55,7 +76,17 @@
    "scripture": "May those who seek my life be ashamed and confounded; may those who wish me harm be repelled and humiliated.",
    "lines": [
     {
-     "text": "The psalm says, “May those who seek my life be ashamed and confounded” — in Hebrew, “yēbōshû weyaḥperû mebaqshê napshî,” let them be ashamed and blush, those seeking my soul. He does not fight back. He asks that their plan fail and leave them ashamed.",
+     "text": "Some people seek David's life.",
+     "indices": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "David prayed that they be ashamed and confounded, confused.",
      "indices": [
       0,
       1,
@@ -70,7 +101,17 @@
      ]
     },
     {
-     "text": "The psalm says, “may those who wish me harm be repelled and humiliated.” — in Hebrew, “yissōgû ʾāḥôr weyikkālemû ḥăpētsê rāʿātî,” let them be turned back and disgraced, those delighting in my harm. “Ḥāpēts” is to delight in. They do not just hurt him; they enjoy it. He asks God to turn them back.",
+     "text": "Some people wish David harm.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "David prayed that they be repelled, driven back, and humiliated.",
      "indices": [
       10,
       11,
@@ -93,14 +134,19 @@
    "scripture": "May those who say, “Aha, aha!” retreat because of their shame.",
    "lines": [
     {
-     "text": "The psalm says, “May those who say, “Aha, aha!” retreat because of their shame.” — in Hebrew, “yāshûbû ʿal-ʿēqeb boshtām hāʾōmerîm heʾāḥ heʾāḥ,” let them turn back as the reward of their shame, those saying “Aha, aha!” “ʿĒqeb” is the heel, the end result. “Heʾāḥ” is a gloating laugh. Their mocking will come back on their own heels.",
+     "text": "Some people say, \"Aha, aha!\" to mock David.",
      "indices": [
-      0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "David prayed that they retreat because of their shame.",
+     "indices": [
+      0,
       6,
       7,
       8,
@@ -117,7 +163,7 @@
    "scripture": "May all who seek You rejoice and be glad in You; may those who love Your salvation always say, “Let God be magnified!”",
    "lines": [
     {
-     "text": "The psalm says, “May all who seek You rejoice and be glad in You” — in Hebrew, “yāśîśû weyiśmeḥû bekā kol-mebaqshêkā,” let them rejoice and be glad in You, all who seek You. The enemies seek his life (70:2). Others seek God. The same word, “bāqash,” to seek. What you seek decides where you end.",
+     "text": "David prayed that all who seek God rejoice in Him.",
      "indices": [
       0,
       1,
@@ -125,6 +171,18 @@
       3,
       4,
       5,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "David prayed that all who seek God be glad in Him.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
       6,
       7,
       8,
@@ -133,14 +191,19 @@
      ]
     },
     {
-     "text": "The psalm says, “may those who love Your salvation always say, “Let God be magnified!”” — in Hebrew, “weyōʾmerû tāmîd yigdal ʾĕlōhîm ʾōhăbê yeshûʿātekā,” and let them say always, “God is great!”, those who love Your salvation. The mockers say “Aha!” The saved say “God is great!” Two kinds of people, two kinds of words.",
+     "text": "Some people love God's salvation.",
      "indices": [
-      11,
       12,
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "May they always say, \"Let God be magnified!\"",
+     "indices": [
+      11,
       17,
       18,
       19,
@@ -158,14 +221,19 @@
    "scripture": "But I am poor and needy; hurry to me, O God. You are my help and my deliverer; O LORD, do not delay.",
    "lines": [
     {
-     "text": "The psalm says, “But I am poor and needy; hurry to me, O God.” — in Hebrew, “waʾănî ʿānî weʾebyôn ʾĕlōhîm ḥûshāh-llî,” but I am afflicted and needy; God, hurry to me. Psalm 40 ends “may the Lord think of me.” Here it is sharper: “hurry to me.” Compare “But I am poor and needy; may the Lord think of me.” (40:17).",
+     "text": "But David is poor and needy.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "David asked God to hurry to him.",
+     "indices": [
       6,
       7,
       8,
@@ -174,15 +242,33 @@
      ]
     },
     {
-     "text": "The psalm says, “You are my help and my deliverer; O LORD, do not delay.” — in Hebrew, “ʿezrî ûmepalṭî ʾattāh yhwh ʾal-teʾaḥar,” my help and my rescuer are You; LORD, do not be late. The psalm starts with “hurry” and ends with “do not delay.” It is one urgent breath from start to finish. He is poor, but he has a Helper.",
+     "text": "God is David's help.",
      "indices": [
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "A deliverer is one who sets people free.",
+     "indices": [
+      17
+     ]
+    },
+    {
+     "text": "God is David's deliverer.",
+     "indices": [
+      11,
+      12,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "David asked the LORD not to delay.",
+     "indices": [
       18,
       19,
       20,

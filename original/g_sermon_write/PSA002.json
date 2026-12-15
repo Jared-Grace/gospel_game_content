@@ -8,7 +8,7 @@
    "scripture": "Why do the nations rage and the peoples plot in vain?",
    "lines": [
     {
-     "text": "The psalm says, “Why do the nations rage” — in Hebrew, rage is “rāgash,” to be in an uproar, to throng together noisily, and nations is “gôyim.” The psalm opens with a question: why are the nations in turmoil?",
+     "text": "Why do the nations rage?",
      "indices": [
       0,
       1,
@@ -18,7 +18,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and the peoples plot in vain?” — in Hebrew, plot is “hāgāh,” the same word as “on His law he meditates” (1:2), and vain is “rîq,” emptiness. The righteous turn over the LORD’s teaching; the peoples turn over plans that come to nothing.",
+     "text": "Why do the peoples plot in vain, for nothing?",
      "indices": [
       5,
       6,
@@ -38,7 +38,7 @@
    "scripture": "The kings of the earth take their stand and the rulers gather together, against the LORD and against His Anointed One: “Let us break Their chains and cast away Their cords.”",
    "lines": [
     {
-     "text": "The psalm says, “The kings of the earth take their stand” — in Hebrew, take their stand is “yityatstsebû,” to set oneself firmly in place. The kings of the earth plant themselves in position.",
+     "text": "The kings of the earth take their stand against the LORD.",
      "indices": [
       0,
       1,
@@ -47,25 +47,34 @@
       4,
       5,
       6,
-      7
+      7,
+      13,
+      14,
+      15
      ]
     },
     {
-     "text": "The psalm says, “and the rulers gather together” — in Hebrew, rulers are “rôzenîm,” those who govern, and gather is “nôsedû,” to sit down together in counsel. The rulers meet to plan as one.",
+     "text": "The rulers gather together against the LORD.",
      "indices": [
       8,
       9,
       10,
       11,
-      12
+      12,
+      13,
+      14,
+      15
      ]
     },
     {
-     "text": "The psalm says, “against the LORD and against His Anointed One” — in Hebrew, Anointed One is “māshîaḥ,” one on whom oil was poured to set him apart, the word from which “Messiah” comes. Their plans are against the LORD and against the one the LORD has anointed.",
+     "text": "Anointed means chosen and set apart with oil.",
      "indices": [
-      13,
-      14,
-      15,
+      19
+     ]
+    },
+    {
+     "text": "They also stand against His Anointed One.",
+     "indices": [
       16,
       17,
       18,
@@ -74,23 +83,24 @@
      ]
     },
     {
-     "text": "The psalm says, “Let us break Their chains and cast away Their cords” — in Hebrew, chains are “môsērôt,” bands that bind, and cords are “ʿăbōt,” ropes. The rulers speak of the rule of the LORD and His Anointed One as bonds to be thrown off.",
+     "text": "They say, \"Let us break Their chains.\"",
      "indices": [
       21,
       22,
       23,
       24,
-      25,
+      25
+     ]
+    },
+    {
+     "text": "They say, \"Let us cast away Their cords.\"",
+     "indices": [
       26,
       27,
       28,
       29,
       30
      ]
-    },
-    {
-     "text": "Readers differ on who the Anointed One is: Jewish readers have taken Him as the king of Israel the LORD anointed, or as the Messiah who is to come; Christians read Him as Jesus, whose title “Christ” also means “Anointed One.” What is plain: the nations set themselves against the LORD and His Anointed together.",
-     "indices": []
     }
    ]
   },
@@ -101,7 +111,7 @@
    "scripture": "The One enthroned in heaven laughs; the Lord taunts them.",
    "lines": [
     {
-     "text": "The psalm says, “The One enthroned in heaven laughs” — in Hebrew, “the One sitting,” “yôshēb,” the same word as “sit in the seat of mockers” (1:1), and laughs is “śāḥaq.” While kings stand and rulers plot, the One seated in heaven laughs.",
+     "text": "The One enthroned in heaven laughs.",
      "indices": [
       0,
       1,
@@ -112,7 +122,7 @@
      ]
     },
     {
-     "text": "The psalm says, “the Lord taunts them” — in Hebrew, Lord here is “ʾădōnāy,” Master, not the name written “the LORD,” and taunts is “lāʿag,” to mock, to deride. The Master holds their plotting up to scorn.",
+     "text": "The Lord taunts them, mocks them.",
      "indices": [
       6,
       7,
@@ -130,7 +140,7 @@
    "scripture": "Then He rebukes them in His anger, and terrifies them in His fury: “I have installed My King on Zion, upon My holy mountain.”",
    "lines": [
     {
-     "text": "The psalm says, “Then He rebukes them in His anger” — in Hebrew, rebukes is “yedabbēr,” He speaks, and anger is “ʾap,” a burning anger. After the laughter, the Lord speaks to them in His anger.",
+     "text": "Then He rebukes them in His anger.",
      "indices": [
       0,
       1,
@@ -142,7 +152,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and terrifies them in His fury” — in Hebrew, fury is “ḥārôn,” hot anger, and terrifies is “bāhal,” to dismay, to throw into alarm. His words leave the plotting rulers shaken.",
+     "text": "He terrifies them in His fury.",
      "indices": [
       7,
       8,
@@ -153,7 +163,7 @@
      ]
     },
     {
-     "text": "The psalm says, “I have installed My King on Zion” — in Hebrew, “But as for Me,” “waʾănî,” I have set, “nāsaktî,” a finished act; Zion is the hill of Jerusalem. The rulers plotted, but the LORD has already set His own King in place.",
+     "text": "He says, \"I have installed My King on Zion.\"",
      "indices": [
       13,
       14,
@@ -165,7 +175,7 @@
      ]
     },
     {
-     "text": "The psalm says, “upon My holy mountain” — in Hebrew, “the mountain of My holiness,” “qodshî,” set apart as His own. The King sits where the LORD has made holy.",
+     "text": "Zion is God's holy mountain.",
      "indices": [
       20,
       21,
@@ -182,7 +192,7 @@
    "scripture": "I will proclaim the decree spoken to Me by the LORD: “You are My Son; today I have become Your Father.",
    "lines": [
     {
-     "text": "The psalm says, “I will proclaim the decree spoken to Me by the LORD” — in Hebrew, proclaim is “ʾăsapperāh,” I will tell it out, and decree is “ḥōq,” a fixed decree. Now the King speaks, telling what the LORD has declared.",
+     "text": "The King will proclaim the decree, the order, the LORD spoke to Him.",
      "indices": [
       0,
       1,
@@ -198,7 +208,7 @@
      ]
     },
     {
-     "text": "The psalm says, “You are My Son” — in Hebrew, “My Son are You,” “benî ʾattāh,” with “My Son” put first. The LORD calls the King His own Son.",
+     "text": "The LORD said, \"You are My Son.\"",
      "indices": [
       11,
       12,
@@ -207,7 +217,7 @@
      ]
     },
     {
-     "text": "The psalm says, “today I have become Your Father” — in Hebrew, “I, today, have fathered You,” “yelidtîkā,” from “yālad,” to father, to bring to birth. The LORD declares that on this day He is the King’s Father.",
+     "text": "The LORD said, \"Today I have become Your Father.\"",
      "indices": [
       15,
       16,
@@ -216,10 +226,6 @@
       19,
       20
      ]
-    },
-    {
-     "text": "Readers differ: Jewish readers have taken this as the LORD naming Israel’s king His son on the day he was made king; Christians read it of Jesus, the Son of God. What is plain: the LORD Himself calls the King “My Son.”",
-     "indices": []
     }
    ]
   },
@@ -230,10 +236,15 @@
    "scripture": "Ask Me, and I will make the nations Your inheritance, the ends of the earth Your possession.",
    "lines": [
     {
-     "text": "The psalm says, “Ask Me, and I will make the nations Your inheritance” — in Hebrew, “ask of Me, and I will give,” “weʾettenāh,” the nations, “gôyim,” the same word as “Why do the nations rage” (2:1), as Your inheritance, “naḥălāh,” what passes to a son from his father. The nations that raged against Him are offered to the Son as His inheritance.",
+     "text": "The LORD says to His Son, \"Ask Me.\"",
      "indices": [
       0,
-      1,
+      1
+     ]
+    },
+    {
+     "text": "The LORD will make the nations His Son's inheritance, what He receives.",
+     "indices": [
       2,
       3,
       4,
@@ -245,7 +256,7 @@
      ]
     },
     {
-     "text": "The psalm says, “the ends of the earth Your possession” — in Hebrew, ends is “ʾapsê,” the farthest edges, and possession is “ʾăḥuzzāh,” land held as one’s own. The LORD offers the King the whole earth, to its farthest edges.",
+     "text": "The ends of the earth will be His Son's possession.",
      "indices": [
       10,
       11,
@@ -265,7 +276,7 @@
    "scripture": "You will break them with an iron scepter; You will shatter them like pottery.”",
    "lines": [
     {
-     "text": "The psalm says, “You will break them with an iron scepter” — in Hebrew, break is “tərōʿēm,” to smash, and scepter is “shēbeṭ,” a rod or staff, the sign of a ruler, made of iron, “barzel.” The King rules with a rod of iron, and it breaks those who rose against Him.",
+     "text": "The Son will break them with an iron scepter, a king's rod.",
      "indices": [
       0,
       1,
@@ -278,7 +289,7 @@
      ]
     },
     {
-     "text": "The psalm says, “You will shatter them like pottery” — in Hebrew, “like a potter’s vessel,” “kiklî yôtsēr,” and shatter is “nāpats,” to dash to pieces. Clay jars break past mending; so will the rulers who rose against Him.",
+     "text": "He will shatter them like pottery.",
      "indices": [
       8,
       9,
@@ -287,10 +298,6 @@
       12,
       13
      ]
-    },
-    {
-     "text": "Manuscripts differ: the Hebrew reads “You will break them”; the old Greek translation reads “You will shepherd them,” from a Hebrew word spelled with the same letters.",
-     "indices": []
     }
    ]
   },
@@ -301,7 +308,7 @@
    "scripture": "Therefore be wise, O kings; be admonished, O judges of the earth.",
    "lines": [
     {
-     "text": "The psalm says, “Therefore be wise, O kings” — in Hebrew, “and now,” “weʿattāh,” kings, act wisely, “haśkîlû,” to have insight and act on it. The kings who took their stand against the LORD are now called to be wise.",
+     "text": "Kings, be wise.",
      "indices": [
       0,
       1,
@@ -311,7 +318,7 @@
      ]
     },
     {
-     "text": "The psalm says, “be admonished, O judges of the earth” — in Hebrew, be admonished is “hiwwāserû,” let yourselves be corrected, take the warning, and judges are “shōpeṭê,” those who rule and give judgment. The rulers of the earth are told to take the warning now.",
+     "text": "Judges of the earth, be admonished, be warned.",
      "indices": [
       5,
       6,
@@ -331,7 +338,7 @@
    "scripture": "Serve the LORD with fear, and rejoice with trembling.",
    "lines": [
     {
-     "text": "The psalm says, “Serve the LORD with fear” — in Hebrew, serve is “ʿibdû,” to work for, to serve as a servant, and fear is “yirʾāh,” awe and reverence. Instead of throwing off His cords, the kings are called to serve the LORD in awe.",
+     "text": "Serve the LORD with fear.",
      "indices": [
       0,
       1,
@@ -341,7 +348,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and rejoice with trembling” — in Hebrew, rejoice is “gîlû,” to be glad, even to leap for joy, and trembling is “reʿādāh,” a shaking. Joy and trembling go together before the LORD.",
+     "text": "Rejoice with trembling.",
      "indices": [
       5,
       6,
@@ -358,7 +365,7 @@
    "scripture": "Kiss the Son, lest He be angry and you perish in your rebellion, when His wrath ignites in an instant. Blessed are all who take refuge in Him.",
    "lines": [
     {
-     "text": "The psalm says, “Kiss the Son” — in Hebrew, kiss is “nashshequ,” a kiss that gives honor, and Son is “bar,” a different word from “You are My Son” (2:7), “bēn.” The kings who plotted are called to honor the Son.",
+     "text": "Kiss the Son.",
      "indices": [
       0,
       1,
@@ -366,12 +373,17 @@
      ]
     },
     {
-     "text": "The psalm says, “lest He be angry and you perish in your rebellion” — in Hebrew, perish is “ʾābad” and “in your rebellion” is “derek,” in the way, the same words as “the way of the wicked will perish” (1:6). The kings are warned that their road can end where the road of the wicked ends.",
+     "text": "Otherwise He will be angry.",
      "indices": [
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Then you would perish in your rebellion.",
+     "indices": [
       7,
       8,
       9,
@@ -381,7 +393,7 @@
      ]
     },
     {
-     "text": "The psalm says, “when His wrath ignites in an instant” — in Hebrew, ignites is “bāʿar,” to catch fire, “in an instant” is “kimʿaṭ,” quickly, and wrath is “ʾap,” the same word as “He rebukes them in His anger” (2:5). His anger can blaze up quickly.",
+     "text": "His wrath can ignite, flare up, in an instant.",
      "indices": [
       13,
       14,
@@ -393,7 +405,7 @@
      ]
     },
     {
-     "text": "The psalm says, “Blessed are all who take refuge in Him” — in Hebrew, “ʾashrê,” the same word as “Blessed is the man” (1:1), and take refuge is “ḥôsê,” to run for shelter. The psalm that opened with raging nations closes with blessing for all who shelter in Him.",
+     "text": "Blessed are all who take refuge in Him.",
      "indices": [
       20,
       21,
@@ -404,10 +416,6 @@
       26,
       27
      ]
-    },
-    {
-     "text": "Readers differ: “bar” can mean “son,” giving “Kiss the Son,” or “pure,” giving “kiss sincerely” or “worship in purity”; and “in Him” can be the LORD or His Son. What is plain: the kings are called to give honor, and all who take refuge in Him are blessed.",
-     "indices": []
     }
    ]
   }

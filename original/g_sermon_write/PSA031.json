@@ -8,20 +8,20 @@
    "scripture": "For the choirmaster. A Psalm of David.",
    "lines": [
     {
-     "text": "The psalm’s title says, “For the choirmaster.” — in Hebrew, “lamnatstsēaḥ,” to the leader. Given to the leader of the singing, so one man’s prayer becomes the song of many.",
-     "indices": [
-      0,
-      1,
-      2
-     ]
-    },
-    {
-     "text": "The psalm’s title says, “A Psalm of David.” — in Hebrew, “mizmôr ledāwid,” a song set to music, of David. A long prayer of a man surrounded by enemies, scorned and forgotten, who puts his life into God’s hand.",
+     "text": "This is a psalm of David.",
      "indices": [
       3,
       4,
       5,
       6
+     ]
+    },
+    {
+     "text": "It was given to the choirmaster, the leader of the singers.",
+     "indices": [
+      0,
+      1,
+      2
      ]
     }
    ]
@@ -33,7 +33,7 @@
    "scripture": "In You, O LORD, I have taken refuge; let me never be put to shame; save me by Your righteousness.",
    "lines": [
     {
-     "text": "The psalm says, “In You, O LORD, I have taken refuge” — in Hebrew, “bekā YHWH ḥāsîtî,” in You, LORD, I have taken shelter. “In You” comes first: he has nowhere else to run. The same words as “O LORD my God, I take refuge in You” (7:1).",
+     "text": "David has taken refuge in the LORD.",
      "indices": [
       0,
       1,
@@ -46,7 +46,7 @@
      ]
     },
     {
-     "text": "The psalm says, “let me never be put to shame” — in Hebrew, “ʾal-ʾēbôshāh leʿôlām,” let me not be ashamed, ever. “Bôsh” is the shame of trusting someone who lets you down. The same words as “Do not let me be put to shame” (25:2). If God failed him, his trust would look foolish; he asks God never to let that happen.",
+     "text": "David asks the LORD never to let him be put to shame.",
      "indices": [
       8,
       9,
@@ -58,7 +58,7 @@
      ]
     },
     {
-     "text": "The psalm says, “save me by Your righteousness.” — in Hebrew, “beṣidqātekā palleṭēnî,” in Your righteousness bring me out safe. He does not ask by his own righteousness but by God’s: God is right, and keeps His word to those who trust Him. “Pālaṭ,” bring out safe, is the root of “my deliverer” in “The LORD is my rock, my fortress, and my deliverer.” (18:2).",
+     "text": "David asks the LORD to save him by His righteousness.",
      "indices": [
       15,
       16,
@@ -76,7 +76,7 @@
    "scripture": "Incline Your ear to me; come quickly to my rescue. Be my rock of refuge, the stronghold of my deliverance.",
    "lines": [
     {
-     "text": "The psalm says, “Incline Your ear to me” — in Hebrew, “haṭṭēh ʾēlay ʾoznekā,” bend Your ear to me. As if God would lean down to hear one weak voice. The same prayer as “Incline Your ear to me; hear my words.” (17:6).",
+     "text": "David asks the LORD to incline His ear to him, to listen.",
      "indices": [
       0,
       1,
@@ -86,7 +86,7 @@
      ]
     },
     {
-     "text": "The psalm says, “come quickly to my rescue.” — in Hebrew, “mehērāh haṣṣîlēnî,” quickly, snatch me away. “Nāṣal” is to snatch out of danger, as from a trap. The danger is near; he asks God to hurry.",
+     "text": "David asks the LORD to come quickly to rescue him.",
      "indices": [
       5,
       6,
@@ -96,13 +96,18 @@
      ]
     },
     {
-     "text": "The psalm says, “Be my rock of refuge, the stronghold of my deliverance.” — in Hebrew, “hĕyēh lî letsûr-māʿôz lebêt metsûdôt lehôshîʿēnî,” be for me a rock of strength, a house of fortresses, to save me. “Metsûdāh,” fortress, is the same word as “my fortress” in “The LORD is my rock, my fortress, and my deliverer.” (18:2). “Māʿôz” is the same word as “the stronghold of my life” (27:1).",
+     "text": "David asks the LORD to be his rock of refuge.",
      "indices": [
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "David asks the LORD to be the stronghold, the strong place, of his deliverance.",
+     "indices": [
       15,
       16,
       17,
@@ -119,20 +124,25 @@
    "scripture": "For You are my rock and my fortress; lead me and guide me for the sake of Your name.",
    "lines": [
     {
-     "text": "The psalm says, “For You are my rock and my fortress” — in Hebrew, “kî-salʿî ûmetsûdātî ʾāttāh,” for my crag and my fortress are You. In 31:2 he asked, “Be my rock”; now he says, “You are.” The prayer and the trust stand side by side. The same pair as “The LORD is my rock, my fortress, and my deliverer.” (18:2).",
+     "text": "The LORD is David's rock.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "The LORD is David's fortress.",
+     "indices": [
       5,
       6,
       7
      ]
     },
     {
-     "text": "The psalm says, “lead me and guide me for the sake of Your name.” — in Hebrew, “ûlemaʿan shimkā tanḥēnî ûtenahălēnî,” and for Your name’s sake lead me and guide me. Both verbs are in Psalm 23: “yanḥēnî” in “He guides me in the paths of righteousness” (23:3), and “yenahălēnî” in “He leads me beside quiet waters.” (23:2). He asks God to lead him, not because he deserves it, but because God’s own name and honor are at stake, as in “for the sake of His name.” (23:3).",
+     "text": "David asks the LORD to lead him and guide him for the sake of His name.",
      "indices": [
       8,
       9,
@@ -156,12 +166,8 @@
    "scripture": "You free me from the net laid out for me, for You are my refuge.",
    "lines": [
     {
-     "text": "The psalm says, “You free me from the net laid out for me” — in Hebrew, “tôṣîʾēnî mērēshet zû ṭāmenû lî,” You bring me out of the net that they hid for me. Enemies hide a net like a hunter for a bird. The same words as “their feet are caught in the net they have hidden.” (9:15): there the trap caught its makers; here God brings the victim out.",
+     "text": "A net, a trap, was laid out for David.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
       4,
       5,
       6,
@@ -171,7 +177,16 @@
      ]
     },
     {
-     "text": "The psalm says, “for You are my refuge.” — in Hebrew, “kî-ʾattāh māʿûzzî,” for You are my stronghold. The same word as “rock of refuge” in 31:2. The net is strong, but God is stronger.",
+     "text": "The LORD frees David from the net.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "The LORD is David's refuge.",
      "indices": [
       10,
       11,
@@ -189,7 +204,7 @@
    "scripture": "Into Your hands I commit my spirit; You have redeemed me, O LORD, God of truth.",
    "lines": [
     {
-     "text": "The psalm says, “Into Your hands I commit my spirit” — in Hebrew, “beyādkā ʾapqîd rûḥî,” into Your hand I entrust my breath. “Pāqad” here means to hand something over for safekeeping, like a deposit. “Rûaḥ” is breath, his very life. Surrounded by nets, he places his life in the safest place there is: God’s hand.",
+     "text": "David commits his spirit into the LORD's hands.",
      "indices": [
       0,
       1,
@@ -201,14 +216,19 @@
      ]
     },
     {
-     "text": "The psalm says, “You have redeemed me, O LORD, God of truth.” — in Hebrew, “pādîtāh ʾôtî YHWH ʾēl ʾĕmet,” You have ransomed me, LORD, God of faithfulness. “Pādāh” is to pay a price to set free, the same verb as “redeem me and be merciful to me.” (26:11). “ʾĔmet” is the same word as “Will it proclaim Your faithfulness?” (30:9). He speaks of rescue as done, because God is true and keeps His word.",
+     "text": "The LORD has redeemed David, bought him back.",
      "indices": [
       7,
       8,
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "The LORD is the God of truth.",
+     "indices": [
       13,
       14,
       15
@@ -223,7 +243,13 @@
    "scripture": "I hate those who cling to worthless idols, but in the LORD I trust.",
    "lines": [
     {
-     "text": "The psalm says, “I hate those who cling to worthless idols” — in Hebrew, “śānēʾtî hashshōmerîm hablê-shāwʾ,” I hate those who keep empty vanities. “Hebel” is breath, a puff of vapor; “shāwʾ” is emptiness, the same word as “who does not lift up his soul to an idol” (24:4). People guard and serve gods that are nothing. He will not stand with them.",
+     "text": "Idols are false gods made by people.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "David hates those who cling to worthless idols.",
      "indices": [
       0,
       1,
@@ -236,11 +262,7 @@
      ]
     },
     {
-     "text": "Readers differ: The standard Hebrew text says “I hate.” Some old copies and translations read “You hate,” that is, God hates those who serve idols. What is plain: idols are empty, and those who keep them have chosen nothing over God.",
-     "indices": []
-    },
-    {
-     "text": "The psalm says, “but in the LORD I trust.” — in Hebrew, “waʾănî ʾel-YHWH bāṭāḥtî,” but I, in the LORD I have trusted. “But I” sets him apart from the idol keepers. “Bāṭaḥ,” trust, is the same verb as “in You, my God, I trust.” (25:2). Others hold on to breath; he holds on to God.",
+     "text": "David trusts in the LORD.",
      "indices": [
       8,
       9,
@@ -259,7 +281,7 @@
    "scripture": "I will be glad and rejoice in Your loving devotion, for You have seen my affliction; You have known the anguish of my soul.",
    "lines": [
     {
-     "text": "The psalm says, “I will be glad and rejoice in Your loving devotion” — in Hebrew, “ʾāgîlāh weʾeśmeḥāh beḥasdekā,” let me rejoice and be glad in Your steadfast love. Even before the rescue is finished, he decides to rejoice. The same two verbs as “I will be glad and rejoice in You” (9:2). His joy rests on God’s “ḥesed,” loyal love that keeps its promise.",
+     "text": "David will be glad and rejoice in the LORD's loving devotion.",
      "indices": [
       0,
       1,
@@ -274,7 +296,7 @@
      ]
     },
     {
-     "text": "The psalm says, “for You have seen my affliction” — in Hebrew, “ʾăsher rāʾîtā ʾet-ʿonyî,” for You have seen my misery. He once prayed, “Consider my affliction and trouble” (25:18); “reʾēh,” consider, is “see.” Here he says God has seen. No one else may see, but God does.",
+     "text": "The LORD has seen David's affliction, his suffering.",
      "indices": [
       10,
       11,
@@ -285,7 +307,7 @@
      ]
     },
     {
-     "text": "The psalm says, “You have known the anguish of my soul.” — in Hebrew, “yādaʿtā betsārôt napshî,” You have known my soul in its troubles. “Tsārāh” is tightness, being squeezed in a narrow place. To be known by God in that place is already comfort.",
+     "text": "The LORD has known the anguish, the deep pain, of David's soul.",
      "indices": [
       16,
       17,
@@ -306,7 +328,7 @@
    "scripture": "You have not delivered me to the enemy; You have set my feet in the open.",
    "lines": [
     {
-     "text": "The psalm says, “You have not delivered me to the enemy” — in Hebrew, “welōʾ hisgartanî beyad-ʾôyēb,” You did not shut me up into the enemy’s hand. “Sāgar” is to shut in, as in a cage. The enemy wanted him locked in; God did not hand him over.",
+     "text": "The LORD has not handed David over to the enemy.",
      "indices": [
       0,
       1,
@@ -319,7 +341,7 @@
      ]
     },
     {
-     "text": "The psalm says, “You have set my feet in the open.” — in Hebrew, “heʿĕmadtā bammerḥāb raglāy,” You made my feet stand in a wide place. After “anguish,” a tight place (31:7), God gives room. “Merḥāb” is the same word as “He brought me out into the open” (18:19).",
+     "text": "The LORD has set David's feet in the open, a wide safe place.",
      "indices": [
       8,
       9,
@@ -340,14 +362,8 @@
    "scripture": "Be merciful to me, O LORD, for I am in distress; my eyes fail from sorrow, my soul and body as well.",
    "lines": [
     {
-     "text": "The psalm says, “Be merciful to me, O LORD, for I am in distress” — in Hebrew, “ḥonnēnî YHWH kî tsar-lî,” show me grace, LORD, for it is tight for me. “Tsar” is to be squeezed in. He was set in a wide place (31:8), and now he is back in a narrow one. The prayer turns from thanks back to need.",
+     "text": "David is in distress, in trouble.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
       6,
       7,
       8,
@@ -356,13 +372,29 @@
      ]
     },
     {
-     "text": "The psalm says, “my eyes fail from sorrow, my soul and body as well.” — in Hebrew, “ʿāsheshāh bekaʿas ʿênî napshî ûbiṭnî,” my eye wastes away with grief, my soul and my belly. The same words as “My eyes fail from grief” (6:7). Sorrow reaches every part of him: the eye, the inner life, the body.",
+     "text": "David asks the LORD to be merciful to him.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "David's eyes fail from sorrow.",
      "indices": [
       11,
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "David's soul and body fail as well.",
+     "indices": [
       16,
       17,
       18,
@@ -380,7 +412,7 @@
    "scripture": "For my life is consumed with grief and my years with groaning; my iniquity has drained my strength, and my bones are wasting away.",
    "lines": [
     {
-     "text": "The psalm says, “For my life is consumed with grief and my years with groaning” — in Hebrew, “kî kālû beyāgôn ḥayyay ûshenôtay baʾănāḥāh,” for my life has come to an end in sorrow, and my years in sighing. Not a bad day, but years. “ʾĂnāḥāh,” sighing, is the same word as in “I am weary from groaning” (6:6).",
+     "text": "David's life is consumed, used up, with grief.",
      "indices": [
       0,
       1,
@@ -388,7 +420,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "David's years are consumed with groaning.",
+     "indices": [
       7,
       8,
       9,
@@ -397,7 +434,13 @@
      ]
     },
     {
-     "text": "The psalm says, “my iniquity has drained my strength” — in Hebrew, “kāshal baʿăwōnî kōḥî,” my strength stumbles because of my iniquity. “Kāshal” is to stagger on weak legs. He does not only blame enemies; he names his own sin. Guilt that is carried makes a person stumble.",
+     "text": "David has iniquity, sin.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "David's iniquity has drained his strength.",
      "indices": [
       12,
       13,
@@ -408,11 +451,7 @@
      ]
     },
     {
-     "text": "Readers differ: The standard Hebrew text says “in my iniquity,” “baʿăwōnî.” Some old translations read “in my affliction,” from a word that looks almost the same, “beʿonyî,” as in 31:7. What is plain: his strength is spent, and he brings it all to God.",
-     "indices": []
-    },
-    {
-     "text": "The psalm says, “and my bones are wasting away.” — in Hebrew, “waʿătsāmay ʿāshēshû,” and my bones waste away. The same verb as “my eyes fail” in 31:9. Grief that begins in the eyes has reached the bones.",
+     "text": "David's bones are wasting away.",
      "indices": [
       18,
       19,
@@ -431,7 +470,7 @@
    "scripture": "Among all my enemies I am a disgrace, and among my neighbors even more. I am dreaded by my friends— they flee when they see me on the street.",
    "lines": [
     {
-     "text": "The psalm says, “Among all my enemies I am a disgrace” — in Hebrew, “mikkol-tsōreray hāyîtî ḥerpāh,” because of all my foes I have become a reproach. “Tsōrerîm,” foes, are those who squeeze him, from the same root as “distress” in 31:9. “Ḥerpāh” is the same word as “scorned by men and despised by the people.” (22:6).",
+     "text": "David is a disgrace among all his enemies.",
      "indices": [
       0,
       1,
@@ -444,7 +483,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and among my neighbors even more.” — in Hebrew, “welishkēnay meʾōd,” and to my neighbors very much. The people who live next door scorn him most of all.",
+     "text": "David is even more a disgrace among his neighbors.",
      "indices": [
       8,
       9,
@@ -455,7 +494,7 @@
      ]
     },
     {
-     "text": "The psalm says, “I am dreaded by my friends” — in Hebrew, “ûpaḥad limyuddāʿāy,” and a dread to those who know me. “Friends” here are his acquaintances, the people who know him. They are afraid to be seen with him.",
+     "text": "David's friends dread him; they fear him.",
      "indices": [
       14,
       15,
@@ -466,7 +505,7 @@
      ]
     },
     {
-     "text": "The psalm says, “they flee when they see me on the street.” — in Hebrew, “rōʾay baḥûts nādedû mimmennî,” those who see me outside flee from me. They run away, as if his trouble might be catching. He is alone.",
+     "text": "His friends flee when they see him on the street.",
      "indices": [
       20,
       21,
@@ -488,7 +527,7 @@
    "scripture": "I am forgotten like a dead man, out of mind. I am like a broken vessel.",
    "lines": [
     {
-     "text": "The psalm says, “I am forgotten like a dead man, out of mind.” — in Hebrew, “nishkaḥtî kemēt millēb,” I am forgotten like the dead, out of heart. People have stopped thinking of him, as they stop thinking of someone long buried. “Shākaḥ” is the same verb as “How long, O LORD? Will You forget me forever?” (13:1). Men forget him; he still turns to God.",
+     "text": "David is forgotten like a dead man, out of mind.",
      "indices": [
       0,
       1,
@@ -503,7 +542,7 @@
      ]
     },
     {
-     "text": "The psalm says, “I am like a broken vessel.” — in Hebrew, “hāyîtî kiklî ʾōbēd,” I have become like a lost vessel. A pot that is cracked or lost is thrown away and not missed. “Kelî,” vessel, is the same word as in “You will shatter them like pottery” (2:9). He feels useless and discarded.",
+     "text": "David is like a broken vessel, a broken jar.",
      "indices": [
       10,
       11,
@@ -522,7 +561,13 @@
    "scripture": "For I hear the slander of many; there is terror on every side. They conspire against me and plot to take my life.",
    "lines": [
     {
-     "text": "The psalm says, “For I hear the slander of many” — in Hebrew, “kî shāmaʿtî dibbat rabbîm,” for I have heard the whispering of many. “Dibbāh” is a bad report spread from mouth to mouth. He hears what they say about him.",
+     "text": "Slander is lies told to hurt someone's name.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "David hears the slander of many.",
      "indices": [
       0,
       1,
@@ -534,7 +579,7 @@
      ]
     },
     {
-     "text": "The psalm says, “there is terror on every side.” — in Hebrew, “māgôr missābîb,” fear all around. Wherever he turns, there is something to fear. The word “sābîb,” around, is from the same root as “For dogs surround me” (22:16).",
+     "text": "There is terror on every side.",
      "indices": [
       7,
       8,
@@ -545,12 +590,17 @@
      ]
     },
     {
-     "text": "The psalm says, “They conspire against me and plot to take my life.” — in Hebrew, “behiwwāsedām yaḥad ʿālay lāqaḥat napshî zāmāmû,” when they sit together against me, they scheme to take my life. Slander becomes a plan, and the plan is murder.",
+     "text": "They conspire, plan together, against David.",
      "indices": [
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "They plot to take David's life.",
+     "indices": [
       17,
       18,
       19,
@@ -568,7 +618,7 @@
    "scripture": "But I trust in You, O LORD; I say, “You are my God.”",
    "lines": [
     {
-     "text": "The psalm says, “But I trust in You, O LORD” — in Hebrew, “waʾănî ʿālêkā bāṭaḥtî YHWH,” but I, upon You I have trusted, LORD. Against all the voices of 31:13 stands “But I.” The same turn as in 31:6: “but in the LORD I trust.”",
+     "text": "David trusts in the LORD.",
      "indices": [
       0,
       1,
@@ -580,7 +630,7 @@
      ]
     },
     {
-     "text": "The psalm says, “I say, “You are my God.”” — in Hebrew, “ʾāmartî ʾĕlōhay ʾāttāh,” I have said, My God are You. They say slander; he says a confession. Like “from my mother’s womb You have been my God.” (22:10), it is the shortest prayer there is: You are mine, and I am Yours.",
+     "text": "David says to the LORD, \"You are my God.\"",
      "indices": [
       7,
       8,
@@ -599,7 +649,7 @@
    "scripture": "My times are in Your hands; deliver me from my enemies and from those who pursue me.",
    "lines": [
     {
-     "text": "The psalm says, “My times are in Your hands” — in Hebrew, “beyādkā ʿittōtāy,” in Your hand are my times. Every season of his life, its length, its troubles, its end, rests with God and not with the plotters. He gave his spirit into God’s hand (31:5); now he gives his times too.",
+     "text": "David's times are in the LORD's hands.",
      "indices": [
       0,
       1,
@@ -610,13 +660,18 @@
      ]
     },
     {
-     "text": "The psalm says, “deliver me from my enemies and from those who pursue me.” — in Hebrew, “haṣṣîlēnî miyyad-ʾôyebay ûmērōdepāy,” snatch me from the hand of my enemies and from my pursuers. Two hands: God’s hand holds his times; the enemy’s hand wants his life. He asks the stronger hand to pull him out. “Rādap,” pursue, is the same verb as “then may my enemy pursue me and overtake me” (7:5).",
+     "text": "David asks the LORD to deliver him from his enemies.",
      "indices": [
       6,
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "David asks the LORD to deliver him from those who pursue, chase, him.",
+     "indices": [
       11,
       12,
       13,
@@ -634,7 +689,14 @@
    "scripture": "Make Your face shine on Your servant; save me by Your loving devotion.",
    "lines": [
     {
-     "text": "The psalm says, “Make Your face shine on Your servant” — in Hebrew, “hāʾîrāh pānêkā ʿal-ʿabdekā,” let Your face give light upon Your servant. Friends turn away (31:11), but he asks God to turn toward him with a smile. He prayed, “Hide not Your face from me” (27:9); here he asks for the face to shine.",
+     "text": "David is the LORD's servant.",
+     "indices": [
+      5,
+      6
+     ]
+    },
+    {
+     "text": "David asks the LORD to make His face shine on His servant.",
      "indices": [
       0,
       1,
@@ -646,7 +708,7 @@
      ]
     },
     {
-     "text": "The psalm says, “save me by Your loving devotion.” — in Hebrew, “hôshîʿēnî beḥasdekā,” save me in Your steadfast love. Not by his own worth, but by God’s “ḥesed,” the same loyal love he rejoiced in at 31:7.",
+     "text": "David asks the LORD to save him by His loving devotion.",
      "indices": [
       7,
       8,
@@ -665,15 +727,8 @@
    "scripture": "O LORD, let me not be ashamed, for I have called on You. Let the wicked be put to shame; let them lie silent in Sheol.",
    "lines": [
     {
-     "text": "The psalm says, “O LORD, let me not be ashamed, for I have called on You.” — in Hebrew, “YHWH ʾal-ʾēbôshāh kî qerāʾtîkā,” LORD, let me not be put to shame, for I have called You. The prayer of 31:1 again. He has called on God by name; if God did not answer, the shame would be his.",
+     "text": "David has called on the LORD.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
       7,
       8,
       9,
@@ -683,7 +738,19 @@
      ]
     },
     {
-     "text": "The psalm says, “Let the wicked be put to shame” — in Hebrew, “yēbōshû reshāʿîm,” let the wicked be ashamed. The same verb “bôsh” turned around: let the shame fall where it belongs, on those who did wrong. He hands judgment to God and does not take it himself.",
+     "text": "David asks the LORD not to let him be ashamed.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "David asks that the wicked be put to shame.",
      "indices": [
       13,
       14,
@@ -695,7 +762,13 @@
      ]
     },
     {
-     "text": "The psalm says, “let them lie silent in Sheol.” — in Hebrew, “yiddemû lishʾôl,” let them be silent to Sheol. Their lying tongues (31:13) will be still in the place of the dead. “Dāmam,” be silent, is the same verb as “and not be silent.” (30:12): the righteous will never stop praising; the wicked will stop slandering.",
+     "text": "Sheol is the place of the dead.",
+     "indices": [
+      25
+     ]
+    },
+    {
+     "text": "David asks that the wicked lie silent in Sheol.",
      "indices": [
       20,
       21,
@@ -714,17 +787,7 @@
    "scripture": "May lying lips be silenced— lips that speak with arrogance against the righteous, full of pride and contempt.",
    "lines": [
     {
-     "text": "The psalm says, “May lying lips be silenced” — in Hebrew, “tēʾālamnāh śiptê shāqer,” let the lips of falsehood be tied. “ʾĀlam” is to be bound, struck dumb. The slander of 31:13 came from these lips. Like “May the LORD cut off all flattering lips” (12:3), he asks God, not his own hand, to stop them.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4
-     ]
-    },
-    {
-     "text": "The psalm says, “lips that speak with arrogance against the righteous, full of pride and contempt.” — in Hebrew, “haddōberôt ʿal-tsaddîq ʿātāq begaʾăwāh wābûz,” that speak against the righteous insolently, with pride and scorn. They look down on the one who trusts God, as in “and every boastful tongue.” (12:3). Pride is what makes their words so cruel.",
+     "text": "Some lips speak with arrogance against the righteous.",
      "indices": [
       5,
       6,
@@ -733,12 +796,27 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "Those lips are full of pride and contempt, scorn.",
+     "indices": [
       13,
       14,
       15,
       16,
       17
+     ]
+    },
+    {
+     "text": "David asks that lying lips be silenced.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
      ]
     }
    ]
@@ -750,13 +828,18 @@
    "scripture": "How great is Your goodness which You have laid up for those who fear You, which You have bestowed before the sons of men on those who take refuge in You!",
    "lines": [
     {
-     "text": "The psalm says, “How great is Your goodness which You have laid up for those who fear You” — in Hebrew, “māh rab-ṭûbkā ʾăsher-tsāpantā lîrēʾêkā,” how abundant is Your good that You have stored away for those who fear You! The cry of pain turns to wonder. “Tsāpan” is to hide away like treasure. God has goodness saved up, kept in store for His people. “Ṭûb,” goodness, is the same word as “to see the goodness of the LORD in the land of the living.” (27:13).",
+     "text": "The LORD's goodness is great.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "The LORD has laid up, stored up, His goodness for those who fear Him.",
+     "indices": [
       5,
       6,
       7,
@@ -770,17 +853,12 @@
      ]
     },
     {
-     "text": "The psalm says, “which You have bestowed before the sons of men on those who take refuge in You!” — in Hebrew, “pāʿaltā laḥōsîm bāk neged benê ʾādām,” You have worked for those who shelter in You, in front of all people. Some goodness is hidden and kept; some is done openly, where everyone can see. “Ḥāsāh,” take refuge, is the word of 31:1.",
+     "text": "The LORD has bestowed, given, His goodness on those who take refuge in Him.",
      "indices": [
       15,
       16,
       17,
       18,
-      19,
-      20,
-      21,
-      22,
-      23,
       24,
       25,
       26,
@@ -788,6 +866,16 @@
       28,
       29,
       30
+     ]
+    },
+    {
+     "text": "He gives it before the sons of men, in front of people.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23
      ]
     }
    ]
@@ -799,7 +887,7 @@
    "scripture": "You hide them in the secret place of Your presence from the schemes of men. You conceal them in Your shelter from accusing tongues.",
    "lines": [
     {
-     "text": "The psalm says, “You hide them in the secret place of Your presence from the schemes of men.” — in Hebrew, “tastîrēm besēter pānêkā mērukesê ʾîsh,” You hide them in the cover of Your face from the plots of man. God’s own face is the hiding place. The same pair of words as “He will conceal me under the cover of His tent” (27:5). Men tie their plots together; God hides His people near Himself.",
+     "text": "The LORD hides them in the secret place of His presence.",
      "indices": [
       0,
       1,
@@ -810,7 +898,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "He hides them from the schemes, the evil plans, of men.",
+     "indices": [
       10,
       11,
       12,
@@ -819,14 +912,19 @@
      ]
     },
     {
-     "text": "The psalm says, “You conceal them in Your shelter from accusing tongues.” — in Hebrew, “titspenēm besukkāh mērîb leshōnôt,” You store them in a booth from the quarrel of tongues. “Tsāpan,” conceal, is the verb of 31:19: God hides His people as He hides His goodness, like treasure. The same words as “For in the day of trouble He will hide me in His shelter” (27:5). The slanderers of 31:13 cannot reach them there.",
+     "text": "The LORD conceals them in His shelter.",
      "indices": [
       15,
       16,
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "He conceals them from accusing tongues.",
+     "indices": [
       21,
       22,
       23
@@ -841,7 +939,7 @@
    "scripture": "Blessed be the LORD, for He has shown me His loving devotion in a city under siege.",
    "lines": [
     {
-     "text": "The psalm says, “Blessed be the LORD” — in Hebrew, “bārûk YHWH,” blessed is the LORD. The same words as “Blessed be the LORD” (28:6). The prayer has become praise.",
+     "text": "Blessed be the LORD.",
      "indices": [
       0,
       1,
@@ -850,7 +948,16 @@
      ]
     },
     {
-     "text": "The psalm says, “for He has shown me His loving devotion in a city under siege.” — in Hebrew, “kî hiplîʾ ḥasdô lî beʿîr māṣôr,” for He has made His steadfast love wonderful to me in a besieged city. “Pālāʾ” is to do something wondrous, beyond what is expected. He was hemmed in, with terror on every side (31:13), and there God’s love shone out. Whether a real city or a picture of his trouble, the point is the same: love reached him inside the walls.",
+     "text": "A city under siege is surrounded by an enemy army.",
+     "indices": [
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "The LORD has shown David His loving devotion in a city under siege.",
      "indices": [
       4,
       5,
@@ -876,11 +983,16 @@
    "scripture": "In my alarm I said, “I am cut off from Your sight!” But You heard my plea for mercy when I called to You for help.",
    "lines": [
     {
-     "text": "The psalm says, “In my alarm I said, “I am cut off from Your sight!”” — in Hebrew, “waʾănî ʾāmartî beḥopzî nigraztî minneged ʿênêkā,” and I, I said in my panic, I am cut off from before Your eyes. “Ḥāpaz” is to jump in fright and rush. In panic he spoke too fast and concluded God had dropped him. The same opening words as “In prosperity I said, “I will never be shaken.”” (30:6): there he spoke too soon in ease; here, too soon in fear. Both times he was wrong.",
+     "text": "David was alarmed, afraid.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "In his alarm David said, \"I am cut off from Your sight!\"",
+     "indices": [
       3,
       4,
       5,
@@ -893,15 +1005,8 @@
      ]
     },
     {
-     "text": "The psalm says, “But You heard my plea for mercy when I called to You for help.” — in Hebrew, “ʾākēn shāmaʿtā qôl taḥănûnay beshawweʿî ʾēlêkā,” yet surely You heard the voice of my pleas when I cried out to You. His feelings said “cut off”; God’s ears said otherwise. The same words as “for He has heard my cry for mercy.” (28:6). A faith that panics is still heard.",
+     "text": "David called to the LORD for help.",
      "indices": [
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
       19,
       20,
       21,
@@ -909,6 +1014,18 @@
       23,
       24,
       25
+     ]
+    },
+    {
+     "text": "The LORD heard David's plea for mercy.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
      ]
     }
    ]
@@ -920,7 +1037,13 @@
    "scripture": "Love the LORD, all His saints. The LORD preserves the faithful, but fully repays the arrogant.",
    "lines": [
     {
-     "text": "The psalm says, “Love the LORD, all His saints.” — in Hebrew, “ʾehĕbû ʾet-YHWH kol-ḥăsîdāyw,” love the LORD, all His loyal ones. Now he speaks to everyone. “Ḥăsîdîm” are those who receive God’s “ḥesed” and answer it with loyalty, the same word as “Sing to the LORD, O you His saints” (30:4). The answer to love shown is love returned.",
+     "text": "Saints are God's holy people.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "Love the LORD, all His saints.",
      "indices": [
       0,
       1,
@@ -931,7 +1054,7 @@
      ]
     },
     {
-     "text": "The psalm says, “The LORD preserves the faithful” — in Hebrew, “ʾĕmûnîm nōtsēr YHWH,” the faithful the LORD guards. “ʾĔmûnîm” is the same word as “the faithful have vanished from among men.” (12:1). Men may lose sight of the faithful; the LORD keeps them.",
+     "text": "The LORD preserves, keeps safe, the faithful.",
      "indices": [
       6,
       7,
@@ -941,7 +1064,7 @@
      ]
     },
     {
-     "text": "The psalm says, “but fully repays the arrogant.” — in Hebrew, “ûmeshallēm ʿal-yeter ʿōśēh gaʾăwāh,” and repays in full the one who acts proudly. “Yeter” is what is left over: the payment is complete, nothing missed. The pride of 31:18 does not go unanswered. Justice is the LORD’s to repay, not ours.",
+     "text": "The LORD fully repays the arrogant, the proud.",
      "indices": [
       11,
       12,
@@ -959,24 +1082,29 @@
    "scripture": "Be strong and courageous, all you who hope in the LORD.",
    "lines": [
     {
-     "text": "The psalm says, “Be strong and courageous” — in Hebrew, “ḥizqû weyaʾămēts lebabkem,” be strong, and let your heart take courage. The BSB leaves out “your heart.” The same words as “be strong and courageous.” (27:14), but now spoken to many: what he learned alone, he passes on to all.",
+     "text": "Some people hope in the LORD.",
      "indices": [
-      0,
-      1,
-      2,
-      3
-     ]
-    },
-    {
-     "text": "The psalm says, “all you who hope in the LORD.” — in Hebrew, “kol-hamyaḥălîm laYHWH,” all who wait for the LORD. “Yāḥal” is to wait with hope, holding on while the answer has not yet come. Courage is not for those who already see the end, but for those still waiting. The man who said “My times are in Your hands” (31:15) tells them: wait, and be strong.",
-     "indices": [
-      4,
-      5,
       6,
       7,
       8,
       9,
       10
+     ]
+    },
+    {
+     "text": "Be strong, all you who hope in the LORD.",
+     "indices": [
+      0,
+      1,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Be courageous, brave, all you who hope in the LORD.",
+     "indices": [
+      2,
+      3
      ]
     }
    ]

@@ -8,14 +8,19 @@
    "scripture": "Then I saw a new heaven and a new earth, for the first heaven and earth had passed away, and the sea was no more.",
    "lines": [
     {
-     "text": "John saw a new heaven and a new earth.",
+     "text": "John saw a new heaven.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "John saw a new earth.",
+     "indices": [
       6,
       7,
       8,
@@ -23,14 +28,7 @@
      ]
     },
     {
-     "text": "New = kainos — new in kind, fresh, not merely another of the same.",
-     "indices": [
-      4,
-      8
-     ]
-    },
-    {
-     "text": "The first heaven and the first earth had passed away.",
+     "text": "The first heaven and earth had passed away.",
      "indices": [
       10,
       11,
@@ -44,27 +42,13 @@
      ]
     },
     {
-     "text": "The sea no longer exists.",
+     "text": "The sea was no more.",
      "indices": [
       19,
       20,
       21,
       22,
       23,
-      24
-     ]
-    },
-    {
-     "text": "Isaiah heard God say, “Behold, I create new heavens and a new earth.”",
-     "indices": [
-      5,
-      9
-     ]
-    },
-    {
-     "text": "The beast rose out of the sea (ch 13); many read “no more sea” as no more chaos, danger and separation.",
-     "indices": [
-      21,
       24
      ]
     }
@@ -77,7 +61,7 @@
    "scripture": "I saw the holy city, the new Jerusalem, coming down out of heaven from God, prepared as a bride adorned for her husband.",
    "lines": [
     {
-     "text": "John saw the holy city, new Jerusalem, coming down out of heaven from God.",
+     "text": "John saw the holy city, the new Jerusalem.",
      "indices": [
       0,
       1,
@@ -86,7 +70,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "The city was coming down out of heaven from God.",
+     "indices": [
       8,
       9,
       10,
@@ -94,6 +83,12 @@
       12,
       13,
       14
+     ]
+    },
+    {
+     "text": "Adorned means made beautiful.",
+     "indices": [
+      19
      ]
     },
     {
@@ -108,28 +103,6 @@
       21,
       22
      ]
-    },
-    {
-     "text": "The city comes down from God: people do not build heaven up; God brings it down as a gift.",
-     "indices": [
-      8,
-      9,
-      14
-     ]
-    },
-    {
-     "text": "Babylon was a prostitute dressed by money; the new Jerusalem is a bride adorned by God.",
-     "indices": [
-      18,
-      19
-     ]
-    },
-    {
-     "text": "Jesus promised the faithful in Philadelphia, “I will write on that one the name of the city of My God, the new Jerusalem” (ch 3).",
-     "indices": [
-      6,
-      7
-     ]
     }
    ]
   },
@@ -140,7 +113,7 @@
    "scripture": "And I heard a loud voice from the throne saying: “Behold, the dwelling place of God is with man, and He will dwell with them. They will be His people, and God Himself will be with them as their God.",
    "lines": [
     {
-     "text": "John heard a loud voice from the throne say, “Look! The tent of God is with people.”",
+     "text": "John heard a loud voice from the throne.",
      "indices": [
       0,
       1,
@@ -151,7 +124,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "The voice said, “Look, God's dwelling place, his home, is with people.”",
+     "indices": [
       10,
       11,
       12,
@@ -164,7 +142,7 @@
      ]
     },
     {
-     "text": "The voice said, “God will live in a tent with people.”",
+     "text": "The voice said, “God will dwell, live, with them.”",
      "indices": [
       19,
       20,
@@ -175,7 +153,7 @@
      ]
     },
     {
-     "text": "The voice said, “People will be God's peoples.”",
+     "text": "The voice said, “They will be God's people.”",
      "indices": [
       25,
       26,
@@ -185,7 +163,7 @@
      ]
     },
     {
-     "text": "The voice said, “God Himself will be with people, as their God.”",
+     "text": "The voice said, “God himself will be with them as their God.”",
      "indices": [
       30,
       31,
@@ -198,36 +176,6 @@
       38,
       39
      ]
-    },
-    {
-     "text": "This was the goal from the beginning: God walking with people as in Eden's garden.",
-     "indices": [
-      12,
-      22
-     ]
-    },
-    {
-     "text": "John wrote, “The Word became flesh and pitched a tent among us”: in Jesus, God already came to live with people.",
-     "indices": [
-      12,
-      22
-     ]
-    },
-    {
-     "text": "God promised Israel again and again, “I will be your God, and you will be My people.”",
-     "indices": [
-      27,
-      28,
-      29,
-      38,
-      39
-     ]
-    },
-    {
-     "text": "The Greek says “peoples”: many nations, one family of God.",
-     "indices": [
-      29
-     ]
     }
    ]
   },
@@ -238,7 +186,7 @@
    "scripture": "‘He will wipe away every tear from their eyes,’ and there will be no more death or mourning or crying or pain, for the former things have passed away.”",
    "lines": [
     {
-     "text": "The voice said, “God will wipe away every tear from people's eyes.”",
+     "text": "God will wipe away every tear from their eyes.",
      "indices": [
       0,
       1,
@@ -252,7 +200,7 @@
      ]
     },
     {
-     "text": "The voice said, “Death will be no more.”",
+     "text": "There will be no more death.",
      "indices": [
       9,
       10,
@@ -264,18 +212,34 @@
      ]
     },
     {
-     "text": "The voice said, “There will be no more mourning, no more crying, and no more pain.”",
+     "text": "Mourning is great sadness for the dead.",
+     "indices": [
+      17
+     ]
+    },
+    {
+     "text": "There will be no more mourning.",
      "indices": [
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "There will be no more crying.",
+     "indices": [
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "There will be no more pain.",
+     "indices": [
       20,
       21
      ]
     },
     {
-     "text": "The voice said, “The first things have passed away.”",
+     "text": "The former, earlier, things have passed away.",
      "indices": [
       22,
       23,
@@ -284,28 +248,6 @@
       26,
       27,
       28
-     ]
-    },
-    {
-     "text": "Isaiah promised, “The Lord God will wipe away tears from all faces.”",
-     "indices": [
-      2,
-      5
-     ]
-    },
-    {
-     "text": "God does not say tears never mattered; God wipes each one away personally.",
-     "indices": [
-      2,
-      4,
-      5
-     ]
-    },
-    {
-     "text": "Every grief in this life is real, and it is temporary for those who belong to God.",
-     "indices": [
-      17,
-      27
      ]
     }
    ]
@@ -317,7 +259,7 @@
    "scripture": "And the One seated on the throne said, “Behold, I make all things new.” Then He said, “Write this down, for these words are faithful and true.”",
    "lines": [
     {
-     "text": "The One sitting on the throne said, “Look! I am making all things new.”",
+     "text": "The One seated on the throne spoke.",
      "indices": [
       0,
       1,
@@ -326,7 +268,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "He said, “Look, I make all things new.”",
+     "indices": [
       8,
       9,
       10,
@@ -336,41 +283,25 @@
      ]
     },
     {
-     "text": "The One on the throne said, “Write, because these words are faithful and true.”",
+     "text": "He said, “Write this down.”",
      "indices": [
       14,
       15,
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "He said, “These words are faithful and true.”",
+     "indices": [
       20,
       21,
       22,
       23,
       24,
       25,
-      26
-     ]
-    },
-    {
-     "text": "God does not throw creation away; God makes all things new — the same world, healed.",
-     "indices": [
-      10,
-      11,
-      13
-     ]
-    },
-    {
-     "text": "Paul wrote, “If anyone is in Christ, that person is a new creation”: the renewal begins now in the heart.",
-     "indices": [
-      13
-     ]
-    },
-    {
-     "text": "Jesus is called “Faithful and True” (ch 19): God's words carry God's own character.",
-     "indices": [
-      24,
       26
      ]
     }
@@ -383,7 +314,7 @@
    "scripture": "And He told me, “It is done! I am the Alpha and the Omega, the Beginning and the End. To the thirsty I will give freely from the spring of the water of life.",
    "lines": [
     {
-     "text": "The One on the throne said to John, “It is done!”",
+     "text": "He told John, “It is done!”",
      "indices": [
       0,
       1,
@@ -395,7 +326,14 @@
      ]
     },
     {
-     "text": "The One on the throne said, “I am the Alpha and the Omega, the beginning and the end.”",
+     "text": "Alpha and Omega are the first and last letters of the Greek alphabet.",
+     "indices": [
+      10,
+      13
+     ]
+    },
+    {
+     "text": "He said, “I am the Alpha and the Omega.”",
      "indices": [
       7,
       8,
@@ -403,7 +341,12 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "He said, “I am the Beginning and the End.”",
+     "indices": [
       14,
       15,
       16,
@@ -412,7 +355,7 @@
      ]
     },
     {
-     "text": "The One on the throne said, “To the thirsty I will give from the spring of the water of life as a free gift.”",
+     "text": "He said, “I will give freely to the thirsty.”",
      "indices": [
       19,
       20,
@@ -420,7 +363,12 @@
       22,
       23,
       24,
-      25,
+      25
+     ]
+    },
+    {
+     "text": "He said, “I will give from the spring of the water of life.”",
+     "indices": [
       26,
       27,
       28,
@@ -429,35 +377,6 @@
       31,
       32,
       33
-     ]
-    },
-    {
-     "text": "On the cross Jesus said, “It is finished”; here God says, “It is done”: salvation won, now salvation complete.",
-     "indices": [
-      4,
-      6
-     ]
-    },
-    {
-     "text": "In ch 22 Jesus calls Himself “the Alpha and the Omega,” so Jesus is the One on the throne, God.",
-     "indices": [
-      10,
-      13
-     ]
-    },
-    {
-     "text": "Jesus said to the woman at the well, “The water I give will become a spring of water welling up to eternal life.”",
-     "indices": [
-      28,
-      31,
-      33
-     ]
-    },
-    {
-     "text": "Free means no one can buy it, and no one is too poor for it: only come thirsty.",
-     "indices": [
-      21,
-      25
      ]
     }
    ]
@@ -469,12 +388,23 @@
    "scripture": "The one who overcomes will inherit all things, and I will be his God, and he will be My son.",
    "lines": [
     {
-     "text": "The One on the throne said, “The one who conquers will inherit these things.”",
+     "text": "To overcome is to win the fight and not give up.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "Let us overcome.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Then we will inherit all things.",
+     "indices": [
       4,
       5,
       6,
@@ -482,39 +412,25 @@
      ]
     },
     {
-     "text": "The One on the throne said, “I will be God to the one who conquers, and that one will be a son to Me.”",
+     "text": "Then God will be our God.",
      "indices": [
       8,
       9,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Then we will be God's sons.",
+     "indices": [
       14,
       15,
       16,
       17,
       18,
       19
-     ]
-    },
-    {
-     "text": "Every promise to “the one who conquers” in ch 2–3 comes together here.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "“Son” here means heir, and it is for every believer, woman or man: John wrote, “To all who received Jesus, He gave the right to become children of God.”",
-     "indices": [
-      5,
-      19
-     ]
-    },
-    {
-     "text": "A child inherits by belonging to the family, not by earning wages.",
-     "indices": [
-      5
      ]
     }
    ]
@@ -526,44 +442,14 @@
    "scripture": "But to the cowardly and unbelieving and abominable and murderers and sexually immoral and sorcerers and idolaters and all liars, their place will be in the lake that burns with fire and sulfur. This is the second death.”",
    "lines": [
     {
-     "text": "The One on the throne said, “But the cowardly, the faithless and the detestable will have their part in the lake of fire.”",
+     "text": "Sulfur is a yellow rock that burns.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7
+      32
      ]
     },
     {
-     "text": "The One on the throne said, “So will murderers, the sexually immoral, sorcerers, idolaters and all liars.”",
+     "text": "There is a lake that burns with fire and sulfur.",
      "indices": [
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19
-     ]
-    },
-    {
-     "text": "Their part will be in the lake that burns with fire and sulfur.",
-     "indices": [
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
       26,
       27,
       28,
@@ -574,39 +460,77 @@
      ]
     },
     {
-     "text": "The lake of fire is the second death.",
+     "text": "The cowardly will have their place in the lake.",
      "indices": [
-      33,
-      34,
-      35,
-      36,
-      37
+      0,
+      1,
+      2,
+      3,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
      ]
     },
     {
-     "text": "“Cowardly” comes first: those who were too afraid to stand with Jesus, set against the one who conquers in verse 7.",
+     "text": "The unbelieving will have their place in the lake.",
      "indices": [
-      3
+      4,
+      5
      ]
     },
     {
-     "text": "This list describes those who never turned back to God, not those who once fell and repented.",
+     "text": "The abominable, those who do what God hates, will have their place in the lake.",
      "indices": [
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Murderers will have their place in the lake.",
+     "indices": [
+      8,
+      9
+     ]
+    },
+    {
+     "text": "The sexually immoral will have their place in the lake.",
+     "indices": [
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Sorcerers, those who use magic, will have their place in the lake.",
+     "indices": [
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Idolaters, those who worship idols, will have their place in the lake.",
+     "indices": [
+      15,
+      16
+     ]
+    },
+    {
+     "text": "All liars will have their place in the lake.",
+     "indices": [
+      17,
       18,
       19
      ]
     },
     {
-     "text": "Paul listed such sins and wrote, “Such were some of you. But you were washed.”",
+     "text": "This is the second death.",
      "indices": [
-      9,
-      16,
-      19
-     ]
-    },
-    {
-     "text": "God warns in love so that no one has to stay on this list.",
-     "indices": [
+      33,
+      34,
+      35,
       36,
       37
      ]
@@ -620,35 +544,50 @@
    "scripture": "Then one of the seven angels with the seven bowls full of the seven final plagues came and said to me, “Come, I will show you the bride, the wife of the Lamb.”",
    "lines": [
     {
-     "text": "One of the seven angels who had the seven bowls full of the seven last plagues came to John.",
+     "text": "Seven angels had seven bowls.",
      "indices": [
-      0,
-      1,
-      2,
       3,
       4,
       5,
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "The bowls were full of the seven final plagues.",
+     "indices": [
       10,
       11,
       12,
       13,
       14,
-      15,
-      16
+      15
      ]
     },
     {
-     "text": "The angel said to John, “Come, I will show you the bride, the wife of the Lamb.”",
+     "text": "One of the seven angels came to John.",
      "indices": [
+      0,
+      1,
+      2,
+      16,
       17,
-      18,
       19,
-      20,
-      21,
+      20
+     ]
+    },
+    {
+     "text": "The angel said, “Come.”",
+     "indices": [
+      18,
+      21
+     ]
+    },
+    {
+     "text": "The angel said, “I will show you the bride, the wife of the Lamb.”",
+     "indices": [
       22,
       23,
       24,
@@ -661,21 +600,6 @@
       31,
       32
      ]
-    },
-    {
-     "text": "In ch 17 one of these same angels said, “Come, I will show you the judgment of the great prostitute.”",
-     "indices": [
-      1,
-      21,
-      24
-     ]
-    },
-    {
-     "text": "The two cities are set side by side: Babylon the prostitute, and the bride of the Lamb, the people who belong to Jesus.",
-     "indices": [
-      27,
-      29
-     ]
     }
    ]
   },
@@ -687,7 +611,7 @@
    "scripture": "And he carried me away in the Spirit to a mountain great and high, and showed me the holy city of Jerusalem coming down out of heaven from God, shining with the glory of God. Its radiance was like a most precious jewel, like a jasper, as clear as crystal.",
    "lines": [
     {
-     "text": "The angel carried John away in the Spirit to a great, high mountain.",
+     "text": "The angel carried John away in the Spirit.",
      "indices": [
       0,
       1,
@@ -696,7 +620,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "He carried John to a great, high mountain.",
+     "indices": [
       8,
       9,
       10,
@@ -706,7 +635,7 @@
      ]
     },
     {
-     "text": "The angel showed John the holy city, Jerusalem, coming down out of heaven from God.",
+     "text": "He showed John the holy city of Jerusalem.",
      "indices": [
       14,
       15,
@@ -715,7 +644,12 @@
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "The city was coming down out of heaven from God.",
+     "indices": [
       22,
       23,
       24,
@@ -726,7 +660,7 @@
      ]
     },
     {
-     "text": "The city had the glory of God.",
+     "text": "The city shone with the glory of God.",
      "indices": [
       29,
       30,
@@ -737,7 +671,7 @@
      ]
     },
     {
-     "text": "The city's radiance was like a very precious stone, like jasper, clear as crystal.",
+     "text": "Its radiance, its brightness, was like a most precious jewel.",
      "indices": [
       35,
       36,
@@ -746,7 +680,18 @@
       39,
       40,
       41,
-      42,
+      42
+     ]
+    },
+    {
+     "text": "Jasper is a precious stone.",
+     "indices": [
+      45
+     ]
+    },
+    {
+     "text": "Its radiance was like a jasper, as clear as crystal.",
+     "indices": [
       43,
       44,
       45,
@@ -754,28 +699,6 @@
       47,
       48,
       49
-     ]
-    },
-    {
-     "text": "For Babylon an angel carried John into a wilderness (ch 17); for the bride, up a high mountain.",
-     "indices": [
-      2,
-      10,
-      13
-     ]
-    },
-    {
-     "text": "Ezekiel too was brought in visions of God to a very high mountain, and saw a city.",
-     "indices": [
-      10,
-      19
-     ]
-    },
-    {
-     "text": "In ch 4 the One on the throne looked like jasper: the city shines with God's own light.",
-     "indices": [
-      32,
-      45
      ]
     }
    ]
@@ -800,28 +723,16 @@
      ]
     },
     {
-     "text": "The city had twelve gates, with twelve angels at the gates.",
+     "text": "The wall had twelve gates.",
      "indices": [
       8,
       9,
-      10,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26
+      10
      ]
     },
     {
-     "text": "Names were written on the gates: the names of the twelve tribes of the sons of Israel.",
+     "text": "Israel had twelve tribes.",
      "indices": [
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
       17,
       18,
       19,
@@ -829,23 +740,25 @@
      ]
     },
     {
-     "text": "Ezekiel's city also had twelve gates named for the tribes of Israel.",
+     "text": "The names of the twelve tribes of Israel were written on the gates.",
      "indices": [
-      10,
-      18
-     ]
-    },
-    {
-     "text": "The wall means safety: nothing that harms can come in.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "Israel's names on the gates say God keeps God's promises to Israel; all who enter come in through Israel's story.",
-     "indices": [
+      11,
+      12,
+      13,
       14,
-      20
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Twelve angels were at the gates.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
      ]
     }
    ]
@@ -857,7 +770,7 @@
    "scripture": "There were three gates on the east, three on the north, three on the south, and three on the west.",
    "lines": [
     {
-     "text": "On the east were three gates, and on the north three gates.",
+     "text": "There were three gates on the east.",
      "indices": [
       0,
       1,
@@ -865,7 +778,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "There were three gates on the north.",
+     "indices": [
       7,
       8,
       9,
@@ -873,41 +791,22 @@
      ]
     },
     {
-     "text": "On the south were three gates, and on the west three gates.",
+     "text": "There were three gates on the south.",
      "indices": [
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "There were three gates on the west.",
+     "indices": [
       15,
       16,
       17,
       18,
       19
-     ]
-    },
-    {
-     "text": "Gates face every direction: people come in from every side of the world.",
-     "indices": [
-      3,
-      6,
-      10,
-      14,
-      19
-     ]
-    },
-    {
-     "text": "Jesus said, “Many will come from east and west and recline at table in the kingdom of heaven.”",
-     "indices": [
-      6,
-      19
-     ]
-    },
-    {
-     "text": "Israel camped around the tent of God, three tribes on each side.",
-     "indices": [
-      2,
-      3
      ]
     }
    ]
@@ -919,7 +818,13 @@
    "scripture": "The wall of the city had twelve foundations bearing the names of the twelve apostles of the Lamb.",
    "lines": [
     {
-     "text": "The wall of the city had twelve foundations.",
+     "text": "A foundation is the strong base a wall stands on.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "The city wall had twelve foundations.",
      "indices": [
       0,
       1,
@@ -932,12 +837,8 @@
      ]
     },
     {
-     "text": "On the foundations were the twelve names of the twelve apostles of the Lamb.",
+     "text": "The Lamb had twelve apostles.",
      "indices": [
-      8,
-      9,
-      10,
-      11,
       12,
       13,
       14,
@@ -947,17 +848,12 @@
      ]
     },
     {
-     "text": "Twelve tribes on the gates and twelve apostles on the foundations: one people of God from the old covenant and the new.",
+     "text": "The foundations had the names of the twelve apostles.",
      "indices": [
-      6,
-      13
-     ]
-    },
-    {
-     "text": "Paul wrote that God's household is built on the foundation of the apostles and prophets, with Christ Jesus the cornerstone.",
-     "indices": [
-      7,
-      14
+      8,
+      9,
+      10,
+      11
      ]
     }
    ]
@@ -969,14 +865,19 @@
    "scripture": "The angel who spoke with me had a golden measuring rod to measure the city and its gates and walls.",
    "lines": [
     {
-     "text": "The angel speaking with John had a golden measuring reed.",
+     "text": "An angel spoke with John.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "The angel had a golden measuring rod.",
+     "indices": [
       6,
       7,
       8,
@@ -985,31 +886,27 @@
      ]
     },
     {
-     "text": "The angel was to measure the city, the city's gates and the city's wall.",
+     "text": "The rod was to measure the city.",
      "indices": [
       11,
       12,
       13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19
-     ]
-    },
-    {
-     "text": "In ch 11 John measured the temple to show it was protected; here the whole city is measured, all of it safe and all of it God's.",
-     "indices": [
-      12,
       14
      ]
     },
     {
-     "text": "In Ezekiel 40 a man with a measuring reed measured the new temple.",
+     "text": "The rod was to measure its gates.",
      "indices": [
-      9,
-      10
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "The rod was to measure its walls.",
+     "indices": [
+      18,
+      19
      ]
     }
    ]
@@ -1021,12 +918,17 @@
    "scripture": "The city lies foursquare, with its width the same as its length. And he measured the city with the rod, and all its dimensions were equal—12,000 stadia in length and width and height.",
    "lines": [
     {
-     "text": "The city lies square, and its length is the same as its width.",
+     "text": "The city is square.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Its width is the same as its length.",
+     "indices": [
       4,
       5,
       6,
@@ -1038,7 +940,7 @@
      ]
     },
     {
-     "text": "The angel measured the city with the reed: twelve thousand stadia.",
+     "text": "He measured the city with the rod.",
      "indices": [
       12,
       13,
@@ -1047,39 +949,40 @@
       16,
       17,
       18,
-      19,
-      26,
-      27
+      19
      ]
     },
     {
-     "text": "The city's length, width and height are equal.",
+     "text": "All its sides were equal.",
      "indices": [
       20,
       21,
       22,
       23,
       24,
-      25,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33
+      25
      ]
     },
     {
-     "text": "Twelve thousand stadia is about 2,200 kilometers: a city huge enough to hold everyone God saves.",
+     "text": "It was 12,000 stadia, about two thousand kilometers, long.",
      "indices": [
       26,
-      27
+      27,
+      28,
+      29
      ]
     },
     {
-     "text": "The most holy place in Solomon's temple was a perfect cube; now the whole city is the most holy place, where God lives with people.",
+     "text": "It was 12,000 stadia wide.",
      "indices": [
-      25,
+      30,
+      31
+     ]
+    },
+    {
+     "text": "It was 12,000 stadia high.",
+     "indices": [
+      32,
       33
      ]
     }
@@ -1092,7 +995,13 @@
    "scripture": "And he measured its wall to be 144 cubits, by the human measure the angel was using.",
    "lines": [
     {
-     "text": "The angel measured the city's wall: 144 cubits.",
+     "text": "A cubit is the length from elbow to fingertip.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "He measured its wall at 144 cubits.",
      "indices": [
       0,
       1,
@@ -1117,25 +1026,6 @@
       15,
       16
      ]
-    },
-    {
-     "text": "Cubit — the length from elbow to fingertip, about half a meter; 144 cubits is about 65 meters.",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "144 is twelve times twelve, like the 144,000 sealed servants of God (ch 7): the wall holds the whole people of God.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "A human measure means God speaks in terms people can grasp.",
-     "indices": [
-      11,
-      12
-     ]
     }
    ]
   },
@@ -1146,7 +1036,7 @@
    "scripture": "The wall was made of jasper, and the city itself of pure gold, as pure as glass.",
    "lines": [
     {
-     "text": "The wall was built of jasper.",
+     "text": "The wall was made of jasper.",
      "indices": [
       0,
       1,
@@ -1157,7 +1047,7 @@
      ]
     },
     {
-     "text": "The city was pure gold, like clear glass.",
+     "text": "The city itself was pure gold.",
      "indices": [
       6,
       7,
@@ -1165,23 +1055,15 @@
       9,
       10,
       11,
-      12,
-      13,
-      14,
-      15,
-      16
-     ]
-    },
-    {
-     "text": "Babylon was covered in gold (ch 17); in God's city gold is the building material.",
-     "indices": [
       12
      ]
     },
     {
-     "text": "Gold clear as glass: nothing is hidden in God's city, and nothing in it is false.",
+     "text": "The gold was as pure as glass.",
      "indices": [
+      13,
       14,
+      15,
       16
      ]
     }
@@ -1195,7 +1077,7 @@
    "scripture": "The foundations of the city walls were adorned with every kind of precious stone: The first foundation was jasper, the second sapphire, the third chalcedony, the fourth emerald, the fifth sardonyx, the sixth carnelian, the seventh chrysolite, the eighth beryl, the ninth topaz, the tenth chrysoprase, the eleventh jacinth, and the twelfth amethyst.",
    "lines": [
     {
-     "text": "The foundations of the city's wall were adorned with every kind of precious stone.",
+     "text": "The foundations of the city walls were adorned with every kind of precious stone.",
      "indices": [
       0,
       1,
@@ -1214,71 +1096,102 @@
      ]
     },
     {
-     "text": "The first foundation was jasper, the second sapphire, the third chalcedony, and the fourth emerald.",
+     "text": "The first foundation was jasper.",
      "indices": [
       14,
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "The second was sapphire.",
+     "indices": [
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "The third was chalcedony.",
+     "indices": [
       22,
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "The fourth was emerald.",
+     "indices": [
       25,
       26,
       27
      ]
     },
     {
-     "text": "The fifth was sardonyx, the sixth carnelian, the seventh chrysolite, and the eighth beryl.",
+     "text": "The fifth was sardonyx.",
      "indices": [
       28,
       29,
-      30,
+      30
+     ]
+    },
+    {
+     "text": "The sixth was carnelian.",
+     "indices": [
       31,
       32,
-      33,
+      33
+     ]
+    },
+    {
+     "text": "The seventh was chrysolite.",
+     "indices": [
       34,
       35,
-      36,
+      36
+     ]
+    },
+    {
+     "text": "The eighth was beryl.",
+     "indices": [
       37,
       38,
       39
      ]
     },
     {
-     "text": "The ninth was topaz, the tenth chrysoprase, the eleventh jacinth, and the twelfth amethyst.",
+     "text": "The ninth was topaz.",
      "indices": [
       40,
       41,
-      42,
+      42
+     ]
+    },
+    {
+     "text": "The tenth was chrysoprase.",
+     "indices": [
       43,
       44,
-      45,
+      45
+     ]
+    },
+    {
+     "text": "The eleventh was jacinth.",
+     "indices": [
       46,
       47,
-      48,
+      48
+     ]
+    },
+    {
+     "text": "The twelfth was amethyst.",
+     "indices": [
       49,
       50,
       51,
       52
-     ]
-    },
-    {
-     "text": "The high priest wore twelve precious stones on his chest, one for each tribe of Israel; many of the same stones are here.",
-     "indices": [
-      12,
-      13
-     ]
-    },
-    {
-     "text": "So the whole people of God now stands where only the high priest once could: before God's face.",
-     "indices": [
-      1,
-      13
      ]
     }
    ]
@@ -1302,7 +1215,7 @@
      ]
     },
     {
-     "text": "Each gate was made from a single pearl.",
+     "text": "Each gate was made of a single pearl.",
      "indices": [
       7,
       8,
@@ -1315,7 +1228,7 @@
      ]
     },
     {
-     "text": "The street of the city was pure gold, like transparent glass.",
+     "text": "The main street of the city was pure gold.",
      "indices": [
       15,
       16,
@@ -1325,25 +1238,16 @@
       20,
       21,
       22,
-      23,
+      23
+     ]
+    },
+    {
+     "text": "The gold was as clear as glass.",
+     "indices": [
       24,
       25,
       26,
       27
-     ]
-    },
-    {
-     "text": "Jesus told of a merchant who sold everything for one pearl of great value: the kingdom is worth everything.",
-     "indices": [
-      6,
-      14
-     ]
-    },
-    {
-     "text": "What people treasure most on earth is ground to walk on in God's city; God is the treasure there.",
-     "indices": [
-      17,
-      23
      ]
     }
    ]
@@ -1368,40 +1272,24 @@
      ]
     },
     {
-     "text": "The Lord God Almighty and the Lamb are the city's temple.",
+     "text": "The Lord God Almighty is its temple.",
      "indices": [
       8,
       9,
       10,
       11,
       12,
-      13,
-      14,
-      15,
       16,
       17,
       18
      ]
     },
     {
-     "text": "A temple was a place to meet God; when God is everywhere present, no building is needed.",
+     "text": "The Lamb is its temple.",
      "indices": [
-      4,
-      18
-     ]
-    },
-    {
-     "text": "The Lamb is named beside the Lord God Almighty as the one temple: the Lamb is God.",
-     "indices": [
-      12,
+      13,
+      14,
       15
-     ]
-    },
-    {
-     "text": "Jesus said, “Destroy this temple, and in three days I will raise it up,” speaking of the temple of His body.",
-     "indices": [
-      15,
-      18
      ]
     }
    ]
@@ -1413,7 +1301,7 @@
    "scripture": "And the city has no need of sun or moon to shine on it, because the glory of God illuminates the city, and the Lamb is its lamp.",
    "lines": [
     {
-     "text": "The city has no need of the sun or the moon to shine on the city.",
+     "text": "The city has no need of the sun to shine on it.",
      "indices": [
       0,
       1,
@@ -1423,8 +1311,6 @@
       5,
       6,
       7,
-      8,
-      9,
       10,
       11,
       12,
@@ -1432,7 +1318,14 @@
      ]
     },
     {
-     "text": "The glory of God gives the city light.",
+     "text": "The city has no need of the moon to shine on it.",
+     "indices": [
+      8,
+      9
+     ]
+    },
+    {
+     "text": "The glory of God lights up the city.",
      "indices": [
       14,
       15,
@@ -1445,27 +1338,13 @@
      ]
     },
     {
-     "text": "The Lamb is the city's lamp.",
+     "text": "The Lamb is its lamp.",
      "indices": [
       22,
       23,
       24,
       25,
       26,
-      27
-     ]
-    },
-    {
-     "text": "Isaiah promised, “The sun shall be no more your light by day, but the Lord will be your everlasting light.”",
-     "indices": [
-      7,
-      16
-     ]
-    },
-    {
-     "text": "Jesus said, “I am the light of the world.”",
-     "indices": [
-      24,
       27
      ]
     }
@@ -1478,7 +1357,7 @@
    "scripture": "By its light the nations will walk, and into it the kings of the earth will bring their glory.",
    "lines": [
     {
-     "text": "The nations will walk by the city's light.",
+     "text": "The nations will walk by its light.",
      "indices": [
       0,
       1,
@@ -1490,7 +1369,7 @@
      ]
     },
     {
-     "text": "The kings of the earth bring their glory into the city.",
+     "text": "The kings of the earth will bring their glory into it.",
      "indices": [
       7,
       8,
@@ -1503,27 +1382,6 @@
       15,
       16,
       17,
-      18
-     ]
-    },
-    {
-     "text": "Isaiah foretold, “Nations shall come to your light, and kings to the brightness of your rising.”",
-     "indices": [
-      4,
-      11
-     ]
-    },
-    {
-     "text": "In ch 18 the kings of the earth mourned Babylon; here kings bring glory to God instead of taking it.",
-     "indices": [
-      11,
-      18
-     ]
-    },
-    {
-     "text": "Many read this as the good of every culture, made clean, carried into God's city.",
-     "indices": [
-      16,
       18
      ]
     }
@@ -1536,7 +1394,19 @@
    "scripture": "Its gates will never be shut at the end of the day, because there will be no night there.",
    "lines": [
     {
-     "text": "The city's gates will never be shut by day.",
+     "text": "There will be no night there.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Its gates will never be shut at the end of the day.",
      "indices": [
       0,
       1,
@@ -1551,33 +1421,6 @@
       10,
       11
      ]
-    },
-    {
-     "text": "There will be no night in the city.",
-     "indices": [
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18
-     ]
-    },
-    {
-     "text": "Ancient cities shut their gates at night for fear of enemies; in God's city there is no enemy left to fear.",
-     "indices": [
-      5,
-      17
-     ]
-    },
-    {
-     "text": "Open gates also mean a welcome that never closes.",
-     "indices": [
-      1,
-      3,
-      5
-     ]
     }
    ]
   },
@@ -1588,7 +1431,7 @@
    "scripture": "And into the city will be brought the glory and honor of the nations.",
    "lines": [
     {
-     "text": "People will bring the glory and the honor of the nations into the city.",
+     "text": "The glory of the nations will be brought into the city.",
      "indices": [
       0,
       1,
@@ -1599,19 +1442,16 @@
       6,
       7,
       8,
-      9,
-      10,
       11,
       12,
       13
      ]
     },
     {
-     "text": "God's city is not one nation: every nation's best is offered there to God.",
+     "text": "The honor of the nations will be brought into the city.",
      "indices": [
-      8,
-      10,
-      13
+      9,
+      10
      ]
     }
    ]
@@ -1635,21 +1475,41 @@
      ]
     },
     {
-     "text": "No one who does what is detestable or false will ever enter the city.",
+     "text": "An abomination is something God hates.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "No one who practices an abomination will enter it.",
      "indices": [
       7,
       8,
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "No one who practices a lie will enter it.",
+     "indices": [
       13,
       14,
       15
      ]
     },
     {
-     "text": "Only those written in the Lamb's book of life will enter.",
+     "text": "The Lamb has a Book of Life.",
+     "indices": [
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "Only those whose names are written in the Lamb's Book of Life will enter.",
      "indices": [
       16,
       17,
@@ -1659,25 +1519,7 @@
       21,
       22,
       23,
-      24,
-      25,
-      26,
-      27,
-      28
-     ]
-    },
-    {
-     "text": "The gates are always open (verse 25), yet nothing unclean comes in: the Lamb makes people clean before they enter.",
-     "indices": [
-      2,
-      5
-     ]
-    },
-    {
-     "text": "John wrote, “The blood of Jesus cleanses us from all sin.”",
-     "indices": [
-      2,
-      25
+      24
      ]
     }
    ]

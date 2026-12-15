@@ -8,11 +8,16 @@
    "scripture": "For the choirmaster. A Psalm of David.",
    "lines": [
     {
-     "text": "The psalm’s title says, “For the choirmaster. A Psalm of David.” — in Hebrew, “lamenatstsēaḥ mizmôr ledāwid,” for the leader, a psalm of David. This is a prayer for rescue from violent men and lying tongues. David brings his danger to God instead of fighting dirty himself.",
+     "text": "This psalm is for the choirmaster, the leader of the singers.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "It is a psalm by David.",
+     "indices": [
       3,
       4,
       5,
@@ -29,7 +34,7 @@
    "scripture": "Rescue me, O LORD, from evil men. Protect me from men of violence, who devise evil in their hearts and stir up war all day long.",
    "lines": [
     {
-     "text": "The psalm says, “Rescue me, O LORD, from evil men. Protect me from men of violence,” — in Hebrew, “ḥalletsēnî yhwh mēʾādām rāʿ mēʾîsh ḥămāsîm tintsērēnî,” pull me out, LORD, from the evil man; from the man of violences guard me. “Ḥālats” is to pull out, to set free. David cannot free himself. He asks God to snatch him away.",
+     "text": "David asks the LORD to rescue him from evil men.",
      "indices": [
       0,
       1,
@@ -37,7 +42,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "He asks the LORD to protect him from men of violence.",
+     "indices": [
       7,
       8,
       9,
@@ -47,14 +57,19 @@
      ]
     },
     {
-     "text": "The psalm says, “who devise evil in their hearts and stir up war all day long.” — in Hebrew, “ʾăsher ḥāshebû rāʿôt belēb kol-yôm yāgûrû milḥāmôt,” who plan evils in the heart; every day they stir up wars. Violence starts inside, as a plan in the heart, long before a hand is raised.",
+     "text": "They devise, they plan, evil in their hearts.",
      "indices": [
       13,
       14,
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "They stir up war all day long.",
+     "indices": [
       19,
       20,
       21,
@@ -74,14 +89,25 @@
    "scripture": "They sharpen their tongues like snakes; the venom of vipers is on their lips. Selah Guard me, O LORD, from the hands of the wicked. Keep me safe from men of violence who scheme to make me stumble.",
    "lines": [
     {
-     "text": "The psalm says, “They sharpen their tongues like snakes; the venom of vipers is on their lips. Selah” — in Hebrew, “shānenû leshônām kemô-nāḥāsh ḥămat ʿakshûb taḥat sepātêmô selāh,” they sharpen their tongue like a serpent; poison of an asp is under their lips. Selah. Words can kill. These men practiced their lies like sharpening a knife. Their speech carried poison.",
+     "text": "Vipers are poisonous snakes.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "They sharpen their tongues like snakes.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "The venom of vipers is on their lips.",
+     "indices": [
       6,
       7,
       8,
@@ -89,12 +115,17 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Selah is a word for a pause in the song.",
+     "indices": [
       14
      ]
     },
     {
-     "text": "The psalm says, “Guard me, O LORD, from the hands of the wicked. Keep me safe from men of violence who scheme to make me stumble.” — in Hebrew, “shomrēnî yhwh mîdê rāshāʿ mēʾîsh ḥămāsîm tintsērēnî ʾăsher ḥāshebû lidḥôt peʿāmāy,” keep me, LORD, from the hands of the wicked; from the man of violences guard me, who planned to push my steps. They want to trip him up and make him fall. Only God can keep his feet steady.",
+     "text": "David asks the LORD to guard him from the hands of the wicked.",
      "indices": [
       15,
       16,
@@ -105,14 +136,24 @@
       21,
       22,
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "He asks to be kept safe from men of violence.",
+     "indices": [
       25,
       26,
       27,
       28,
       29,
       30,
-      31,
+      31
+     ]
+    },
+    {
+     "text": "They scheme to make him stumble.",
+     "indices": [
       32,
       33,
       34,
@@ -131,7 +172,7 @@
    "scripture": "The proud hide a snare for me; the cords of their net are spread along the path, and lures are set out for me. Selah I say to the LORD, “You are my God.” Hear, O LORD, my cry for help.",
    "lines": [
     {
-     "text": "The psalm says, “The proud hide a snare for me; the cords of their net are spread along the path, and lures are set out for me. Selah” — in Hebrew, “ṭāmenû-geʾîm paḥ lî waḥăbālîm pāreśû reshet leyad-maʿgāl mōqeshîm shātû-lî selāh,” the proud hid a trap for me, and cords they spread as a net beside the track; snares they set for me. Selah. They hunt him like a bird. Traps are hidden right where he walks every day.",
+     "text": "The proud hide a snare, a trap, for David.",
      "indices": [
       0,
       1,
@@ -139,7 +180,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "They spread the cords of their net along the path.",
+     "indices": [
       7,
       8,
       9,
@@ -149,19 +195,29 @@
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "They set out lures for him.",
+     "indices": [
       17,
       18,
       19,
       20,
       21,
       22,
-      23,
+      23
+     ]
+    },
+    {
+     "text": "Selah is a word for a pause in the song.",
+     "indices": [
       24
      ]
     },
     {
-     "text": "The psalm says, “I say to the LORD, “You are my God.” Hear, O LORD, my cry for help.” — in Hebrew, “ʾāmartî layhwh ʾēlî ʾāttāh haʾăzînāh yhwh qôl taḥănûnāy,” I said to the LORD, You are my God; listen, LORD, to the voice of my pleading. With traps all around, David does one thing first. He says who his God is. Then he asks Him to listen.",
+     "text": "David says to the LORD, \"You are my God.\"",
      "indices": [
       25,
       26,
@@ -171,7 +227,12 @@
       30,
       31,
       32,
-      33,
+      33
+     ]
+    },
+    {
+     "text": "He asks the LORD to hear his cry for help.",
+     "indices": [
       34,
       35,
       36,
@@ -190,7 +251,7 @@
    "scripture": "O GOD the Lord, the strength of my salvation, You shield my head in the day of battle.",
    "lines": [
     {
-     "text": "The psalm says, “O GOD the Lord, the strength of my salvation, You shield my head in the day of battle.” — in Hebrew, “yhwh ʾădōnāy ʿōz yeshûʿātî sakkōtāh leroʾshî beyôm nāsheq,” GOD the Lord, strength of my rescue, You covered my head in the day of weapons. David remembers past battles. God was his helmet. The God who covered him then will cover him now.",
+     "text": "GOD the Lord is the strength of David's salvation.",
      "indices": [
       0,
       1,
@@ -200,7 +261,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "He shields David's head in the day of battle.",
+     "indices": [
       9,
       10,
       11,
@@ -222,7 +288,7 @@
    "scripture": "Grant not, O LORD, the desires of the wicked; do not promote their evil plans, lest they be exalted. Selah May the heads of those who surround me be covered in the trouble their lips have caused.",
    "lines": [
     {
-     "text": "The psalm says, “Grant not, O LORD, the desires of the wicked; do not promote their evil plans, lest they be exalted. Selah” — in Hebrew, “ʾal-tittēn yhwh maʾăwayyê rāshāʿ zemāmô ʾal-tāpēq yārûmû selāh,” do not give, LORD, the cravings of the wicked; do not let his plot succeed, or they will be lifted up. Selah. David asks God to stop evil plans before they win. If evil succeeds, the wicked only grow prouder.",
+     "text": "David asks the LORD not to grant the desires of the wicked.",
      "indices": [
       0,
       1,
@@ -232,31 +298,51 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "He asks the LORD not to promote their evil plans.",
+     "indices": [
       9,
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "Otherwise they would be exalted, lifted up.",
+     "indices": [
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "Selah is a word for a pause in the song.",
+     "indices": [
       19
      ]
     },
     {
-     "text": "The psalm says, “May the heads of those who surround me be covered in the trouble their lips have caused.” — in Hebrew, “rōʾsh mesibbāy ʿămal śepātêmô yekassûmô,” the head of those around me, may the trouble of their lips cover them. God covered David’s head in battle. Now David asks that their own words come back and cover their heads. Their evil returns on them. He leaves that to God.",
+     "text": "David's enemies surround him.",
+     "indices": [
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "May the trouble their own lips caused cover their heads.",
      "indices": [
       20,
       21,
       22,
       23,
-      24,
-      25,
-      26,
-      27,
       28,
       29,
       30,
@@ -277,14 +363,19 @@
    "scripture": "May burning coals fall on them; may they be thrown into the fire, into the miry pits, never to rise again.",
    "lines": [
     {
-     "text": "The psalm says, “May burning coals fall on them; may they be thrown into the fire, into the miry pits, never to rise again.” — in Hebrew, “yimmôṭû ʿălêhem geḥālîm bāʾēsh yappilēm bemahămōrôt bal-yāqûmû,” let burning coals fall on them; into fire may He make them fall, into deep pits, they will not rise. David hands his enemies to God’s judgment. He does not light the fire himself. Justice belongs to God.",
+     "text": "May burning coals fall on them.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "May they be thrown into the fire, into the miry pits, the muddy holes.",
+     "indices": [
       6,
       7,
       8,
@@ -295,7 +386,12 @@
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "May they never rise again.",
+     "indices": [
       17,
       18,
       19,
@@ -311,7 +407,13 @@
    "scripture": "May no slanderer be established in the land; may calamity hunt down the man of violence.",
    "lines": [
     {
-     "text": "The psalm says, “May no slanderer be established in the land; may calamity hunt down the man of violence.” — in Hebrew, “ʾîsh lāshôn bal-yikkôn bāʾārets ʾîsh-ḥāmās rāʿ yeṣûdennû lemadḥēpōt,” a man of tongue will not be made firm in the land; the man of violence, evil will hunt him with blow after blow. Liars and violent men do not last. The evil they chased after turns and chases them.",
+     "text": "A slanderer is someone who tells lies to harm others.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "May no slanderer be established in the land.",
      "indices": [
       0,
       1,
@@ -320,7 +422,18 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Calamity means disaster.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "May calamity hunt down the man of violence.",
+     "indices": [
       8,
       9,
       10,
@@ -340,7 +453,7 @@
    "scripture": "I know that the LORD upholds justice for the poor and defends the cause of the needy.",
    "lines": [
     {
-     "text": "The psalm says, “I know that the LORD upholds justice for the poor and defends the cause of the needy.” — in Hebrew, “yādaʿtî kî-yaʿăśeh yhwh dîn ʿānî mishpaṭ ʾebyōnîm,” I know that the LORD will do the case of the afflicted, the justice of the needy. The poor often have no one to speak for them in court. God takes their case Himself.",
+     "text": "David knows that the LORD upholds justice for the poor.",
      "indices": [
       0,
       1,
@@ -351,7 +464,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "The LORD defends the cause of the needy.",
+     "indices": [
       10,
       11,
       12,
@@ -370,7 +488,7 @@
    "scripture": "Surely the righteous will praise Your name; the upright will dwell in Your presence.",
    "lines": [
     {
-     "text": "The psalm says, “Surely the righteous will praise Your name; the upright will dwell in Your presence.” — in Hebrew, “ʾak tsaddîqîm yôdû lishmekā yēshebû yeshārîm ʾet-pānêkā,” surely the righteous will thank Your name; the upright will sit before Your face. The slanderer will not stay in the land. But the upright will stay with God. That is where the psalm ends: safe, at home, before His face.",
+     "text": "Surely the righteous will praise the LORD's name.",
      "indices": [
       0,
       1,
@@ -378,7 +496,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "The upright will dwell in His presence.",
+     "indices": [
       7,
       8,
       9,

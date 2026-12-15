@@ -8,12 +8,17 @@
    "scripture": "A song of ascents. Of David.",
    "lines": [
     {
-     "text": "The psalm’s title says, “A song of ascents. Of David.” — in Hebrew, “shîr hammaʿălôt ledāwid,” a song of the goings-up, of David. This twelfth song of the road is one of the shortest psalms. David was a king, yet this is a song of quiet humility.",
+     "text": "This is a song of ascents, a song sung going up to Jerusalem.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "This song is by David.",
+     "indices": [
       4,
       5
      ]
@@ -27,7 +32,7 @@
    "scripture": "My heart is not proud, O LORD, my eyes are not haughty. I do not aspire to great things or matters too lofty for me.",
    "lines": [
     {
-     "text": "The psalm says, “My heart is not proud, O LORD, my eyes are not haughty.” — in Hebrew, “yhwh lōʾ-gābah libbî welōʾ-rāmû ʿênay,” LORD, my heart was not lifted high, and my eyes were not raised high. Pride lifts the heart. It also lifts the eyes to look down on others. He tells God, honestly, that he has let go of both.",
+     "text": "David's heart is not proud.",
      "indices": [
       0,
       1,
@@ -35,7 +40,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "His eyes are not haughty, not looking down on others.",
+     "indices": [
       7,
       8,
       9,
@@ -44,7 +54,7 @@
      ]
     },
     {
-     "text": "The psalm says, “I do not aspire to great things or matters too lofty for me.” — in Hebrew, “welōʾ-hillaktî bigdōlôt ûbniplāʾôt mimmennî,” and I did not walk in great things, or in things too wonderful for me. He does not try to grasp what belongs only to God. Some things are beyond him, and he is at peace with that.",
+     "text": "He does not reach for things too great or too lofty for him.",
      "indices": [
       12,
       13,
@@ -70,7 +80,7 @@
    "scripture": "Surely I have stilled and quieted my soul; like a weaned child with his mother, like a weaned child is my soul within me.",
    "lines": [
     {
-     "text": "The psalm says, “Surely I have stilled and quieted my soul;” — in Hebrew, “ʾim-lōʾ shiwwîtî wedômamtî napshî,” surely I have leveled and hushed my soul. “Shiwwāh” means to smooth or level ground. He worked to calm the storm inside him. Peace like this does not just happen. It is chosen.",
+     "text": "David has stilled and quieted his soul.",
      "indices": [
       0,
       1,
@@ -83,7 +93,14 @@
      ]
     },
     {
-     "text": "The psalm says, “like a weaned child with his mother, like a weaned child is my soul within me.” — in Hebrew, “kegāmul ʿălê ʾimmô kaggāmul ʿālay napshî,” like a weaned child upon its mother, like the weaned child upon me is my soul. A nursing baby cries for milk. A weaned child sits on its mother’s lap just to be with her. He rests in God like that, not for what he can get, but for God Himself.",
+     "text": "A weaned child no longer drinks his mother's milk.",
+     "indices": [
+      10,
+      11
+     ]
+    },
+    {
+     "text": "His soul is like a weaned child with its mother.",
      "indices": [
       8,
       9,
@@ -112,7 +129,7 @@
    "scripture": "O Israel, put your hope in the LORD, both now and forevermore.",
    "lines": [
     {
-     "text": "The psalm says, “O Israel, put your hope in the LORD, both now and forevermore.” — in Hebrew, “yaḥēl yiśrāʾēl ʾel-yhwh mēʿattāh weʿad-ʿôlām,” hope, Israel, toward the LORD, from now until forever. Compare “O Israel, put your hope in the LORD, for with the LORD is loving devotion” (130:7). The king’s quiet trust becomes a call to the whole people. Hope in God, today and always.",
+     "text": "Israel, put your hope in the LORD, now and forevermore.",
      "indices": [
       0,
       1,

@@ -8,7 +8,7 @@
    "scripture": "As Jesus was leaving the temple, one of His disciples said to Him, “Teacher, look at the magnificent stones and buildings!”",
    "lines": [
     {
-     "text": "Jesus was going out of the temple.",
+     "text": "Jesus was leaving the temple.",
      "indices": [
       0,
       1,
@@ -19,68 +19,17 @@
      ]
     },
     {
-     "text": "One of the disciples of Jesus said to Jesus:",
+     "text": "Magnificent means very grand and beautiful.",
+     "indices": [
+      17
+     ]
+    },
+    {
+     "text": "One of His disciples said to Him, \"Teacher, look at the magnificent stones and buildings!\"",
      "indices": [
       6,
       7,
       8,
-      9,
-      10,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "\"Teacher, look! What great stones, and what great buildings!\"",
-     "indices": [
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20
-     ]
-    },
-    {
-     "text": "Some stones of the temple were huge, many times longer than a person is tall.",
-     "indices": []
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "2"
-   ],
-   "scripture": "“Do you see all these great buildings?” Jesus replied. “Not one stone here will be left on another; every one will be thrown down.”",
-   "lines": [
-    {
-     "text": "Jesus said to the disciple:",
-     "indices": [
-      7,
-      8
-     ]
-    },
-    {
-     "text": "\"Do you see these great buildings?\"",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6
-     ]
-    },
-    {
-     "text": "Jesus said to the disciple:",
-     "indices": []
-    },
-    {
-     "text": "\"Not one stone will be left here on another stone that will not be thrown down.\"",
-     "indices": [
       9,
       10,
       11,
@@ -92,15 +41,55 @@
       17,
       18,
       19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2"
+   ],
+   "scripture": "“Do you see all these great buildings?” Jesus replied. “Not one stone here will be left on another; every one will be thrown down.”",
+   "lines": [
+    {
+     "text": "Jesus replied, \"Do you see all these great buildings?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "He said, \"Not one stone here will be left on another.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "He said, \"Every one will be thrown down.\"",
+     "indices": [
+      18,
+      19,
       20,
       21,
       22,
       23
      ]
-    },
-    {
-     "text": "Jesus said the great temple would be completely destroyed.",
-     "indices": []
     }
    ]
   },
@@ -112,7 +101,7 @@
    "scripture": "While Jesus was sitting on the Mount of Olives opposite the temple, Peter, James, John, and Andrew asked Him privately, “Tell us, when will these things happen? And what will be the sign that they are about to be fulfilled?”",
    "lines": [
     {
-     "text": "Jesus sat on the Mount of Olives, across the valley from the temple.",
+     "text": "Jesus was sitting on the Mount of Olives, opposite the temple.",
      "indices": [
       0,
       1,
@@ -129,7 +118,7 @@
      ]
     },
     {
-     "text": "Peter, James, John, and Andrew asked Jesus privately:",
+     "text": "Peter, James, John, and Andrew asked Him privately.",
      "indices": [
       12,
       13,
@@ -142,7 +131,7 @@
      ]
     },
     {
-     "text": "\"Tell us, when will these things happen?\"",
+     "text": "They said, \"Tell us, when will these things happen?\"",
      "indices": [
       20,
       21,
@@ -154,11 +143,13 @@
      ]
     },
     {
-     "text": "Peter, James, John, and Andrew asked Jesus:",
-     "indices": []
+     "text": "A sign is something that shows what is coming.",
+     "indices": [
+      32
+     ]
     },
     {
-     "text": "\"And what will be the sign when all these things are about to be completed?\"",
+     "text": "They asked, \"What will be the sign that they are about to be fulfilled?\"",
      "indices": [
       27,
       28,
@@ -184,24 +175,19 @@
    "scripture": "Jesus began by telling them, “See to it that no one deceives you.",
    "lines": [
     {
-     "text": "To lead someone astray is to lead the person off the right road, into what is false.",
+     "text": "To deceive is to fool someone with lies.",
      "indices": [
       11
      ]
     },
     {
-     "text": "Jesus began to say to Peter, James, John, and Andrew:",
+     "text": "Jesus began by telling them, \"See to it that no one deceives you.\"",
      "indices": [
       0,
       1,
       2,
       3,
-      4
-     ]
-    },
-    {
-     "text": "\"Watch out that no one leads you astray.\"",
-     "indices": [
+      4,
       5,
       6,
       7,
@@ -221,11 +207,7 @@
    "scripture": "Many will come in My name, claiming, ‘I am He,’ and will deceive many.",
    "lines": [
     {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
-    },
-    {
-     "text": "\"Many will come in My name, saying, 'I am He,' and they will lead many astray.\"",
+     "text": "Many will come in His name, claiming, \"I am He.\"",
      "indices": [
       0,
       1,
@@ -236,16 +218,17 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "They will deceive many.",
+     "indices": [
       10,
       11,
       12,
       13
      ]
-    },
-    {
-     "text": "This is a warning: some will falsely claim to be the Christ.",
-     "indices": []
     }
    ]
   },
@@ -256,19 +239,13 @@
    "scripture": "When you hear of wars and rumors of wars, do not be alarmed. These things must happen, but the end is still to come.",
    "lines": [
     {
-     "text": "Rumors of wars are reports of wars far away or wars that may come.",
+     "text": "Rumors are stories people pass around.",
      "indices": [
-      6,
-      7,
-      8
+      6
      ]
     },
     {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
-    },
-    {
-     "text": "\"When you hear of wars and rumors of wars, do not be alarmed.\"",
+     "text": "We will hear of wars and rumors of wars.",
      "indices": [
       0,
       1,
@@ -278,7 +255,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Do not be alarmed.",
+     "indices": [
       9,
       10,
       11,
@@ -286,16 +268,17 @@
      ]
     },
     {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
-    },
-    {
-     "text": "\"These things must happen, but the end is not yet.\"",
+     "text": "These things must happen.",
      "indices": [
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "But the end is still to come.",
+     "indices": [
       17,
       18,
       19,
@@ -314,30 +297,18 @@
    "scripture": "Nation will rise against nation, and kingdom against kingdom. There will be earthquakes in various places, as well as famines. These are the beginning of birth pains.",
    "lines": [
     {
-     "text": "A famine is a time when there is not enough food.",
-     "indices": [
-      19
-     ]
-    },
-    {
-     "text": "Birth pains are the pains a mother has before a baby is born. The pains start, and then grow stronger.",
-     "indices": [
-      25,
-      26
-     ]
-    },
-    {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
-    },
-    {
-     "text": "\"Nation will rise against nation, and kingdom against kingdom.\"",
+     "text": "Nation will rise against nation.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Kingdom will rise against kingdom.",
+     "indices": [
       5,
       6,
       7,
@@ -345,11 +316,7 @@
      ]
     },
     {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
-    },
-    {
-     "text": "\"There will be earthquakes in many places. There will be famines. These are the beginning of birth pains.\"",
+     "text": "There will be earthquakes in various places.",
      "indices": [
       9,
       10,
@@ -357,11 +324,34 @@
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "Famines are times when there is not enough food.",
+     "indices": [
+      19
+     ]
+    },
+    {
+     "text": "There will be famines as well.",
+     "indices": [
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "Birth pains are the pains a mother has before her baby is born.",
+     "indices": [
+      25,
+      26
+     ]
+    },
+    {
+     "text": "These are the beginning of birth pains.",
+     "indices": [
       20,
       21,
       22,
@@ -380,30 +370,24 @@
    "scripture": "So be on your guard. You will be delivered over to the councils and beaten in the synagogues. On My account you will stand before governors and kings as witnesses to them.",
    "lines": [
     {
-     "text": "Councils were courts of Jewish leaders that judged cases. Governors were rulers sent by Rome.",
-     "indices": [
-      12,
-      25
-     ]
-    },
-    {
-     "text": "A testimony is telling what you know to be true.",
-     "indices": [
-      29
-     ]
-    },
-    {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
-    },
-    {
-     "text": "\"Watch out for yourselves. People will hand you over to councils, and you will be beaten in synagogues.\"",
+     "text": "So be on your guard.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Councils are groups of leaders who judge.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "You will be delivered over to the councils.",
+     "indices": [
       5,
       6,
       7,
@@ -411,7 +395,18 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "A synagogue is a building where Jews meet to worship.",
+     "indices": [
+      17
+     ]
+    },
+    {
+     "text": "You will be beaten in the synagogues.",
+     "indices": [
       13,
       14,
       15,
@@ -420,11 +415,13 @@
      ]
     },
     {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
+     "text": "Governors are rulers of lands.",
+     "indices": [
+      25
+     ]
     },
     {
-     "text": "\"You will stand before governors and kings because of Me, as a testimony to them.\"",
+     "text": "On His account you will stand before governors and kings.",
      "indices": [
       18,
       19,
@@ -435,7 +432,12 @@
       24,
       25,
       26,
-      27,
+      27
+     ]
+    },
+    {
+     "text": "You will be witnesses to them.",
+     "indices": [
       28,
       29,
       30,
@@ -451,11 +453,13 @@
    "scripture": "And the gospel must first be proclaimed to all the nations.",
    "lines": [
     {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
+     "text": "The gospel is the good news about Jesus.",
+     "indices": [
+      2
+     ]
     },
     {
-     "text": "\"And the good news must first be preached to all the nations.\"",
+     "text": "The gospel must first be proclaimed to all the nations.",
      "indices": [
       0,
       1,
@@ -479,11 +483,7 @@
    "scripture": "But when they arrest you and hand you over, do not worry beforehand what to say. Instead, speak whatever you are given at that time, for it will not be you speaking, but the Holy Spirit.",
    "lines": [
     {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
-    },
-    {
-     "text": "\"When people lead you away and hand you over, do not worry beforehand about what to say.\"",
+     "text": "They will arrest you and hand you over.",
      "indices": [
       0,
       1,
@@ -493,7 +493,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Then do not worry beforehand what to say.",
+     "indices": [
       9,
       10,
       11,
@@ -504,11 +509,7 @@
      ]
     },
     {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
-    },
-    {
-     "text": "\"Say whatever is given to you in that hour.\"",
+     "text": "Instead, speak whatever you are given at that time.",
      "indices": [
       16,
       17,
@@ -522,11 +523,7 @@
      ]
     },
     {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
-    },
-    {
-     "text": "\"For it is not you who speak, but the Holy Spirit.\"",
+     "text": "It will not be you speaking, but the Holy Spirit.",
      "indices": [
       25,
       26,
@@ -550,18 +547,25 @@
    "scripture": "Brother will betray brother to death, and a father his child. Children will rise against their parents and have them put to death.",
    "lines": [
     {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
+     "text": "To betray is to hand over someone who trusts you.",
+     "indices": [
+      2
+     ]
     },
     {
-     "text": "\"Brother will hand over brother to death, and a father will hand over his child.\"",
+     "text": "Brother will betray brother to death.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "A father will betray his child.",
+     "indices": [
       6,
       7,
       8,
@@ -570,11 +574,7 @@
      ]
     },
     {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
-    },
-    {
-     "text": "\"Children will rise up against their parents and have them put to death.\"",
+     "text": "Children will rise against their parents and have them put to death.",
      "indices": [
       11,
       12,
@@ -589,10 +589,6 @@
       21,
       22
      ]
-    },
-    {
-     "text": "This is a warning: following Jesus may cost even the love of your own family.",
-     "indices": []
     }
    ]
   },
@@ -603,17 +599,7 @@
    "scripture": "You will be hated by everyone because of My name, but the one who perseveres to the end will be saved.",
    "lines": [
     {
-     "text": "To endure is to keep holding on through suffering, without giving up.",
-     "indices": [
-      14
-     ]
-    },
-    {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
-    },
-    {
-     "text": "\"You will be hated by everyone because of My name.\"",
+     "text": "You will be hated by everyone because of His name.",
      "indices": [
       0,
       1,
@@ -628,11 +614,13 @@
      ]
     },
     {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
+     "text": "To persevere is to keep going and not give up.",
+     "indices": [
+      14
+     ]
     },
     {
-     "text": "\"But the one who endures to the end will be saved.\"",
+     "text": "Let us persevere to the end.",
      "indices": [
       10,
       11,
@@ -641,7 +629,12 @@
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "Then we will be saved.",
+     "indices": [
       18,
       19,
       20
@@ -656,28 +649,19 @@
    "scripture": "So when you see the abomination of desolation standing where it should not be (let the reader understand), then let those who are in Judea flee to the mountains.",
    "lines": [
     {
-     "text": "An abomination is something God hates. Desolation is making a place empty and ruined.",
+     "text": "An abomination is something hateful to God.",
      "indices": [
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Desolation is leaving a place empty and ruined.",
+     "indices": [
       7
      ]
     },
     {
-     "text": "The book of Daniel speaks of an abomination that makes desolate, set up in God's holy place.",
-     "indices": []
-    },
-    {
-     "text": "Judea was the land around Jerusalem.",
-     "indices": [
-      24
-     ]
-    },
-    {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
-    },
-    {
-     "text": "\"When you see the abomination of desolation standing where it must not stand —\"",
+     "text": "You will see the abomination of desolation standing where it should not be.",
      "indices": [
       0,
       1,
@@ -696,11 +680,7 @@
      ]
     },
     {
-     "text": "Mark, who wrote this book, added:",
-     "indices": []
-    },
-    {
-     "text": "\"Let the reader understand.\"",
+     "text": "Let the reader understand.",
      "indices": [
       14,
       15,
@@ -709,11 +689,13 @@
      ]
     },
     {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
+     "text": "To flee is to run away.",
+     "indices": [
+      25
+     ]
     },
     {
-     "text": "\"— then those who are in Judea must flee to the mountains.\"",
+     "text": "Then let those who are in Judea flee to the mountains.",
      "indices": [
       18,
       19,
@@ -727,10 +709,6 @@
       27,
       28
      ]
-    },
-    {
-     "text": "Christians differ on what this abomination is: some see the Roman destruction of the temple, some a time still to come, some both.",
-     "indices": []
     }
    ]
   },
@@ -741,17 +719,13 @@
    "scripture": "Let no one on the housetop go back inside to retrieve anything from his house.",
    "lines": [
     {
-     "text": "Houses in Israel had flat roofs, called housetops. People worked and rested up there.",
+     "text": "A housetop is the flat roof of a house.",
      "indices": [
       5
      ]
     },
     {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
-    },
-    {
-     "text": "\"The one on the housetop must not come down or go in to take anything out of his house.\"",
+     "text": "Let no one on the housetop go back inside to retrieve anything from his house.",
      "indices": [
       0,
       1,
@@ -769,10 +743,6 @@
       13,
       14
      ]
-    },
-    {
-     "text": "Jesus meant there would be no time even to grab one thing; flee at once.",
-     "indices": []
     }
    ]
   },
@@ -783,11 +753,13 @@
    "scripture": "And let no one in the field return for his cloak.",
    "lines": [
     {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
+     "text": "A cloak is a coat.",
+     "indices": [
+      10
+     ]
     },
     {
-     "text": "\"The one in the field must not turn back to take his cloak.\"",
+     "text": "Let no one in the field return for his cloak.",
      "indices": [
       0,
       1,
@@ -811,18 +783,19 @@
    "scripture": "How miserable those days will be for pregnant and nursing mothers!",
    "lines": [
     {
-     "text": "\"Woe\" is a cry of grief over coming pain.",
+     "text": "Pregnant mothers are carrying a baby inside them.",
      "indices": [
-      0,
-      1
+      7
      ]
     },
     {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
+     "text": "Nursing mothers are feeding a baby with their milk.",
+     "indices": [
+      9
+     ]
     },
     {
-     "text": "\"Woe to women who are pregnant and to women who are nursing babies in those days!\"",
+     "text": "How miserable those days will be for pregnant and nursing mothers!",
      "indices": [
       0,
       1,
@@ -836,10 +809,6 @@
       9,
       10
      ]
-    },
-    {
-     "text": "Running far is hardest for those carrying a child.",
-     "indices": []
     }
    ]
   },
@@ -850,17 +819,7 @@
    "scripture": "Pray that this will not occur in the winter.",
    "lines": [
     {
-     "text": "In Israel, winter brings cold rain and flooded streams, which make travel hard.",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
-    },
-    {
-     "text": "\"Pray that it will not happen in winter.\"",
+     "text": "Pray that this will not occur in the winter.",
      "indices": [
       0,
       1,
@@ -882,11 +841,13 @@
    "scripture": "For those will be days of tribulation unmatched from the beginning of God’s creation until now, and never to be seen again.",
    "lines": [
     {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
+     "text": "Tribulation is great trouble and suffering.",
+     "indices": [
+      6
+     ]
     },
     {
-     "text": "\"For those days will be a time of trouble such as has not happened from the beginning of the creation that God created until now, and never will happen again.\"",
+     "text": "Those will be days of tribulation.",
      "indices": [
       0,
       1,
@@ -894,7 +855,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Nothing like it has happened from the beginning of God's creation until now.",
+     "indices": [
       7,
       8,
       9,
@@ -903,7 +869,12 @@
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "It will never be seen again.",
+     "indices": [
       16,
       17,
       18,
@@ -921,17 +892,7 @@
    "scripture": "If the Lord had not cut short those days, nobody would be saved. But for the sake of the elect, whom He has chosen, He has cut them short.",
    "lines": [
     {
-     "text": "The elect are the people God has chosen as His own.",
-     "indices": [
-      19
-     ]
-    },
-    {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
-    },
-    {
-     "text": "\"If the Lord had not cut those days short, no one would be saved.\"",
+     "text": "If the Lord had not cut short those days, nobody would be saved.",
      "indices": [
       0,
       1,
@@ -949,11 +910,17 @@
      ]
     },
     {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
+     "text": "The elect are the people God has chosen.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
     },
     {
-     "text": "\"But for the sake of the elect, whom He chose, He has cut the days short.\"",
+     "text": "But for the sake of the elect, He has cut them short.",
      "indices": [
       13,
       14,
@@ -961,21 +928,12 @@
       16,
       17,
       18,
-      19,
-      20,
-      21,
-      22,
-      23,
       24,
       25,
       26,
       27,
       28
      ]
-    },
-    {
-     "text": "Even in the worst days, God keeps limits on suffering for the sake of His people.",
-     "indices": []
     }
    ]
   },
@@ -986,11 +944,13 @@
    "scripture": "At that time if anyone says to you, ‘Look, here is the Christ!’ or ‘There He is!’ do not believe it.",
    "lines": [
     {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
+     "text": "The Christ is the King God promised to send.",
+     "indices": [
+      12
+     ]
     },
     {
-     "text": "\"And then if anyone says to you, 'Look, here is the Christ!' or 'Look, there!' do not believe it.\"",
+     "text": "At that time someone may say to you, \"Look, here is the Christ!\"",
      "indices": [
       0,
       1,
@@ -1004,11 +964,21 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "Someone may say, \"There He is!\"",
+     "indices": [
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "Do not believe it.",
+     "indices": [
       17,
       18,
       19,
@@ -1024,26 +994,7 @@
    "scripture": "For false Christs and false prophets will appear and perform signs and wonders that would deceive even the elect, if that were possible.",
    "lines": [
     {
-     "text": "A false Christ falsely claims to be the Christ. A false prophet falsely claims to speak for God.",
-     "indices": [
-      1,
-      2,
-      4,
-      5
-     ]
-    },
-    {
-     "text": "Wonders are amazing things that look like miracles.",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
-    },
-    {
-     "text": "\"For false Christs and false prophets will rise up and give signs and wonders, to lead astray the elect, if that were possible.\"",
+     "text": "False Christs and false prophets will appear.",
      "indices": [
       0,
       1,
@@ -1052,12 +1003,22 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "They will perform signs and wonders.",
+     "indices": [
       8,
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "These would deceive even the elect, if that were possible.",
+     "indices": [
       13,
       14,
       15,
@@ -1069,10 +1030,6 @@
       21,
       22
      ]
-    },
-    {
-     "text": "This is a warning: a sign or wonder does not prove that someone speaks for God.",
-     "indices": []
     }
    ]
   },
@@ -1083,17 +1040,18 @@
    "scripture": "So be on your guard; I have told you everything in advance.",
    "lines": [
     {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
-    },
-    {
-     "text": "\"But you, watch out! I have told you everything beforehand.\"",
+     "text": "So be on your guard.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Jesus has told you everything in advance.",
+     "indices": [
       5,
       6,
       7,
@@ -1113,11 +1071,7 @@
    "scripture": "But in those days, after that tribulation: ‘The sun will be darkened, and the moon will not give its light; the stars will fall from the sky, and the powers of the heavens will be shaken.’",
    "lines": [
     {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
-    },
-    {
-     "text": "\"But in those days, after that trouble —\"",
+     "text": "Those days will come after that tribulation.",
      "indices": [
       0,
       1,
@@ -1129,17 +1083,18 @@
      ]
     },
     {
-     "text": "Jesus used the words of the prophet Isaiah. Jesus said that Isaiah said:",
-     "indices": []
-    },
-    {
-     "text": "\"The sun will be darkened, and the moon will not give its light.\"",
+     "text": "The sun will be darkened.",
      "indices": [
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "The moon will not give its light.",
+     "indices": [
       12,
       13,
       14,
@@ -1151,11 +1106,7 @@
      ]
     },
     {
-     "text": "Jesus said that Isaiah said:",
-     "indices": []
-    },
-    {
-     "text": "\"The stars will be falling from heaven, and the powers in the heavens will be shaken.\"",
+     "text": "The stars will fall from the sky.",
      "indices": [
       20,
       21,
@@ -1163,7 +1114,12 @@
       23,
       24,
       25,
-      26,
+      26
+     ]
+    },
+    {
+     "text": "The powers of the heavens will be shaken.",
+     "indices": [
       27,
       28,
       29,
@@ -1174,10 +1130,6 @@
       34,
       35
      ]
-    },
-    {
-     "text": "The prophets used these words for a day when God comes to judge.",
-     "indices": []
     }
    ]
   },
@@ -1188,19 +1140,7 @@
    "scripture": "At that time they will see the Son of Man coming in the clouds with great power and glory.",
    "lines": [
     {
-     "text": "Jesus called Himself the Son of Man. The book of Daniel tells of one like a son of man coming with the clouds of heaven to receive a kingdom from God.",
-     "indices": [
-      7,
-      8,
-      9
-     ]
-    },
-    {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
-    },
-    {
-     "text": "\"And then they will see the Son of Man coming in clouds with great power and glory.\"",
+     "text": "At that time they will see the Son of Man coming in the clouds.",
      "indices": [
       0,
       1,
@@ -1215,7 +1155,12 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "He will come with great power and glory.",
+     "indices": [
       14,
       15,
       16,
@@ -1232,18 +1177,7 @@
    "scripture": "And He will send out the angels to gather His elect from the four winds, from the ends of the earth to the ends of heaven.",
    "lines": [
     {
-     "text": "\"The four winds\" means north, south, east, and west: every direction.",
-     "indices": [
-      13,
-      14
-     ]
-    },
-    {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
-    },
-    {
-     "text": "\"And then the Son of Man will send out the angels and gather His elect from the four winds, from the end of the earth to the end of heaven.\"",
+     "text": "The Son of Man will send out the angels.",
      "indices": [
       0,
       1,
@@ -1251,7 +1185,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "The angels will gather His elect from the four winds.",
+     "indices": [
       7,
       8,
       9,
@@ -1259,7 +1198,12 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "They will gather them from the ends of the earth to the ends of heaven.",
+     "indices": [
       15,
       16,
       17,
@@ -1272,10 +1216,6 @@
       24,
       25
      ]
-    },
-    {
-     "text": "No one God has chosen will be left behind or forgotten.",
-     "indices": []
     }
    ]
   },
@@ -1286,11 +1226,7 @@
    "scripture": "Now learn this lesson from the fig tree: As soon as its branches become tender and sprout leaves, you know that summer is near.",
    "lines": [
     {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
-    },
-    {
-     "text": "\"From the fig tree learn the parable.\"",
+     "text": "Now learn this lesson from the fig tree.",
      "indices": [
       0,
       1,
@@ -1303,11 +1239,7 @@
      ]
     },
     {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
-    },
-    {
-     "text": "\"When its branch has already become tender and puts out its leaves, you know that summer is near.\"",
+     "text": "Its branches become tender and sprout leaves.",
      "indices": [
       8,
       9,
@@ -1318,7 +1250,12 @@
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "As soon as that happens, you know that summer is near.",
+     "indices": [
       18,
       19,
       20,
@@ -1326,10 +1263,6 @@
       22,
       23
      ]
-    },
-    {
-     "text": "Fig trees lose their leaves in winter. New leaves are a sure sign that summer is coming.",
-     "indices": []
     }
    ]
   },
@@ -1340,11 +1273,7 @@
    "scripture": "So also, when you see these things happening, know that He is near, right at the door.",
    "lines": [
     {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
-    },
-    {
-     "text": "\"So also you, when you see these things happening, know that it is near — at the doors.\"",
+     "text": "So also, you will see these things happening.",
      "indices": [
       0,
       1,
@@ -1353,7 +1282,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Then know that He is near, right at the door.",
+     "indices": [
       8,
       9,
       10,
@@ -1364,10 +1298,6 @@
       15,
       16
      ]
-    },
-    {
-     "text": "The Greek does not name what is near. It may mean the Son of Man, or the time Jesus spoke of.",
-     "indices": []
     }
    ]
   },
@@ -1378,22 +1308,23 @@
    "scripture": "Truly I tell you, this generation will not pass away until all these things have happened.",
    "lines": [
     {
-     "text": "A generation is the people living at one time.",
+     "text": "Jesus said, \"Truly I tell you.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "A generation is all the people living at one time.",
      "indices": [
       5
      ]
     },
     {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
-    },
-    {
-     "text": "\"Truly I tell you, this generation will not pass away until all these things happen.\"",
+     "text": "This generation will not pass away until all these things have happened.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
       4,
       5,
       6,
@@ -1407,10 +1338,6 @@
       14,
       15
      ]
-    },
-    {
-     "text": "Christians differ on this verse. Many say it points to the temple, which Rome destroyed about forty years later. Others read \"generation\" in other ways.",
-     "indices": []
     }
    ]
   },
@@ -1421,18 +1348,19 @@
    "scripture": "Heaven and earth will pass away, but My words will never pass away.",
    "lines": [
     {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
-    },
-    {
-     "text": "\"Heaven and earth will pass away, but My words will never pass away.\"",
+     "text": "Heaven and earth will pass away.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "But His words will never pass away.",
+     "indices": [
       6,
       7,
       8,
@@ -1451,11 +1379,7 @@
    "scripture": "No one knows about that day or hour, not even the angels in heaven, nor the Son, but only the Father.",
    "lines": [
     {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
-    },
-    {
-     "text": "\"But about that day or hour no one knows, not even the angels in heaven, nor the Son, but only the Father.\"",
+     "text": "No one knows about that day or hour.",
      "indices": [
       0,
       1,
@@ -1464,25 +1388,36 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Not even the angels in heaven know.",
+     "indices": [
       8,
       9,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "The Son does not know.",
+     "indices": [
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "Only the Father knows.",
+     "indices": [
       17,
       18,
       19,
       20
      ]
-    },
-    {
-     "text": "So anyone who claims to know the date is wrong.",
-     "indices": []
     }
    ]
   },
@@ -1493,11 +1428,7 @@
    "scripture": "Be on your guard and stay alert! For you do not know when the appointed time will come.",
    "lines": [
     {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
-    },
-    {
-     "text": "\"Watch out! Stay awake! For you do not know when the time is.\"",
+     "text": "Be on your guard and stay alert!",
      "indices": [
       0,
       1,
@@ -1505,7 +1436,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "You do not know when the appointed time will come.",
+     "indices": [
       7,
       8,
       9,
@@ -1528,17 +1464,7 @@
    "scripture": "It is like a man going on a journey who left his house, put each servant in charge of his own task, and instructed the doorkeeper to keep watch.",
    "lines": [
     {
-     "text": "A doorkeeper guarded the door of a house and opened it when the master came.",
-     "indices": [
-      25
-     ]
-    },
-    {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
-    },
-    {
-     "text": "\"It is like a man away on a journey. He left his house and gave his slaves authority, to each one his work.\"",
+     "text": "It is like a man going on a journey.",
      "indices": [
       0,
       1,
@@ -1548,11 +1474,21 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "He left his house.",
+     "indices": [
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "He put each servant in charge of his own task.",
+     "indices": [
       13,
       14,
       15,
@@ -1565,11 +1501,13 @@
      ]
     },
     {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
+     "text": "A doorkeeper is the one who guards the door.",
+     "indices": [
+      25
+     ]
     },
     {
-     "text": "\"And he commanded the doorkeeper to keep watch.\"",
+     "text": "He instructed the doorkeeper to keep watch.",
      "indices": [
       22,
       23,
@@ -1589,25 +1527,16 @@
    "scripture": "Therefore keep watch, because you do not know when the master of the house will return—whether in the evening, at midnight, when the rooster crows, or in the morning.",
    "lines": [
     {
-     "text": "The night was divided into four watches: evening, midnight, when the rooster crows, and morning.",
-     "indices": [
-      19,
-      21,
-      24,
-      25,
-      29
-     ]
-    },
-    {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
-    },
-    {
-     "text": "\"So keep watch, for you do not know when the lord of the house is coming — in the evening, or at midnight, or when the rooster crows, or in the morning.\"",
+     "text": "Therefore keep watch.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "You do not know when the master of the house will return.",
+     "indices": [
       3,
       4,
       5,
@@ -1620,17 +1549,37 @@
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "He may return in the evening.",
+     "indices": [
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "He may return at midnight.",
+     "indices": [
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "He may return when the rooster crows.",
+     "indices": [
       22,
       23,
       24,
-      25,
+      25
+     ]
+    },
+    {
+     "text": "He may return in the morning.",
+     "indices": [
       26,
       27,
       28,
@@ -1646,11 +1595,7 @@
    "scripture": "Otherwise, he may arrive without notice and find you sleeping.",
    "lines": [
     {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
-    },
-    {
-     "text": "\"Keep watch, so that the lord of the house does not come suddenly and find you sleeping.\"",
+     "text": "Otherwise, he may arrive without notice and find you sleeping.",
      "indices": [
       0,
       1,
@@ -1673,11 +1618,7 @@
    "scripture": "And what I say to you, I say to everyone: Keep watch!”",
    "lines": [
     {
-     "text": "Jesus said to Peter, James, John, and Andrew:",
-     "indices": []
-    },
-    {
-     "text": "\"What I say to you, I say to everyone: Keep watch!\"",
+     "text": "What Jesus says to you, He says to everyone.",
      "indices": [
       0,
       1,
@@ -1688,14 +1629,15 @@
       6,
       7,
       8,
-      9,
-      10,
-      11
+      9
      ]
     },
     {
-     "text": "Jesus spoke this warning to four disciples, but He meant it for every follower, us too.",
-     "indices": []
+     "text": "Keep watch!",
+     "indices": [
+      10,
+      11
+     ]
     }
    ]
   }

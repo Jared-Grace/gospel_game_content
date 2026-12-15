@@ -8,25 +8,21 @@
    "scripture": "As God’s fellow workers, then, we urge you not to receive God’s grace in vain.",
    "lines": [
     {
-     "text": "Paul writes, “As God’s fellow workers, then, we urge you” — in Greek, fellow workers is one verb, “synergountes,” working together, and God’s is added, and urge is “parakaloumen,” the appeal of 5:20. Working alongside, Paul appeals to them.",
+     "text": "We work together with God.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
-      5,
-      6,
-      7
+      4
      ]
     },
     {
-     "text": "Readers differ: some take “working together” as working with God, from 5:20; others as working with the Corinthians, from “we are fellow workers with you for your joy” (1:24). What is plain: Paul is working, not standing by, as he appeals.",
-     "indices": []
-    },
-    {
-     "text": "Paul writes, “not to receive God’s grace in vain” — in Greek, in vain is “eis kenon,” into emptiness, for nothing, and receive is a past-tense form, a single taking-in. God’s grace is not to be taken in and left empty.",
+     "text": "We urge you not to receive God's grace in vain, for nothing.",
      "indices": [
+      5,
+      6,
+      7,
       8,
       9,
       10,
@@ -45,7 +41,7 @@
    "scripture": "For He says: “In the time of favor I heard you, and in the day of salvation I helped you.” Behold, now is the time of favor; now is the day of salvation!",
    "lines": [
     {
-     "text": "Paul writes, “For He says: “In the time of favor I heard you, and in the day of salvation I helped you.”” — in Greek, Paul quotes Isaiah 49:8, and time is “kairos,” the fitting moment, and favor is “dekton,” acceptable, welcome. God speaks of a set moment of welcome when He heard and helped.",
+     "text": "God says, \"In the time of favor I heard you.\"",
      "indices": [
       0,
       1,
@@ -57,7 +53,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "God says, \"In the day of salvation I helped you.\"",
+     "indices": [
       11,
       12,
       13,
@@ -70,7 +71,7 @@
      ]
     },
     {
-     "text": "Paul writes, “Behold, now is the time of favor; now is the day of salvation!” — in Greek, there is no “is,” just “look, now, a well-welcome moment; look, now, a day of salvation,” and the second favor is a stronger form, “euprosdektos,” very welcome. Paul says that moment is now.",
+     "text": "Look, now is the time of favor!",
      "indices": [
       20,
       21,
@@ -78,7 +79,12 @@
       23,
       24,
       25,
-      26,
+      26
+     ]
+    },
+    {
+     "text": "Now is the day of salvation!",
+     "indices": [
       27,
       28,
       29,
@@ -96,7 +102,7 @@
    "scripture": "We put no obstacle in anyone’s way, so that no one can discredit our ministry.",
    "lines": [
     {
-     "text": "Paul writes, “We put no obstacle in anyone’s way” — in Greek, “giving no stumbling in nothing,” a doubled no, and obstacle is “proskopē,” a thing to strike your foot on. Paul sets nothing in anyone’s path to trip them.",
+     "text": "We put no obstacle in anyone's way.",
      "indices": [
       0,
       1,
@@ -108,11 +114,7 @@
      ]
     },
     {
-     "text": "Readers differ: some take “in nothing” as “in anything,” in no matter; others as “to anyone,” as the English has it. What is plain: Paul gives no cause for stumbling at all.",
-     "indices": []
-    },
-    {
-     "text": "Paul writes, “so that no one can discredit our ministry” — in Greek, “so that the ministry may not be faulted”: no one and our are added, discredit is “mōmēthē,” to find fault, to blame, and ministry is the “service” of reconciliation (5:18). Paul guards the service from blame.",
+     "text": "Then no one can discredit our ministry, or say it is false.",
      "indices": [
       7,
       8,
@@ -139,7 +141,7 @@
    "scripture": "Rather, as servants of God we commend ourselves in every way: in great endurance; in troubles, hardships, and calamities; in beatings, imprisonments, and riots; in labor, sleepless nights, and hunger; in purity, knowledge, patience, and kindness; in the Holy Spirit and in sincere love; in truthful speech and in the power of God; with the weapons of righteousness in the right hand and in the left; through glory and dishonor, slander and praise; viewed as imposters, yet genuine; as unknown, yet well-known; dying, and yet we live on; punished, yet not killed; sorrowful, yet always rejoicing; poor, yet making many rich; having nothing, and yet possessing everything.",
    "lines": [
     {
-     "text": "Paul writes, “Rather, as servants of God we commend ourselves in every way” — in Greek, servants is “diakonoi,” the people of the “ministry” (6:3), and commend is the word of “We are not commending ourselves to you again” (5:12). This commending is not by words about himself but by the list that follows.",
+     "text": "As servants of God, we show who we are in every way.",
      "indices": [
       0,
       1,
@@ -155,21 +157,36 @@
      ]
     },
     {
-     "text": "Paul writes, “in great endurance; in troubles, hardships, and calamities; in beatings, imprisonments, and riots; in labor, sleepless nights, and hunger” — in Greek, endurance is “hypomonē,” remaining under, troubles is the root of “We are hard pressed on all sides, but not crushed” (4:8), hardships is “necessities,” calamities is “narrow places,” the root of “crushed” there, riots is “disorders,” and hunger is “fastings.” First comes enduring, then what was endured.",
+     "text": "We show it by great endurance, by not giving up.",
      "indices": [
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "We show it in troubles, hardships, and calamities.",
+     "indices": [
       14,
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "We show it in beatings, prisons, and riots.",
+     "indices": [
       19,
       20,
       21,
       22,
-      23,
+      23
+     ]
+    },
+    {
+     "text": "We show it in hard work, sleepless nights, and hunger.",
+     "indices": [
       24,
       25,
       26,
@@ -179,14 +196,19 @@
      ]
     },
     {
-     "text": "Paul writes, “in purity, knowledge, patience, and kindness; in the Holy Spirit and in sincere love; in truthful speech and in the power of God” — in Greek, patience is “makrothymia,” long temper, slow to anger, sincere is “anypokritos,” without play-acting, and truthful speech is “a word of truth.” The list turns from what was suffered to how Paul served.",
+     "text": "We show it by purity, knowledge, patience, and kindness.",
      "indices": [
       30,
       31,
       32,
       33,
       34,
-      35,
+      35
+     ]
+    },
+    {
+     "text": "We show it by the Holy Spirit and by sincere love.",
+     "indices": [
       36,
       37,
       38,
@@ -194,7 +216,12 @@
       40,
       41,
       42,
-      43,
+      43
+     ]
+    },
+    {
+     "text": "We show it by truthful speech and by the power of God.",
+     "indices": [
       44,
       45,
       46,
@@ -207,7 +234,7 @@
      ]
     },
     {
-     "text": "Paul writes, “with the weapons of righteousness in the right hand and in the left” — in Greek, with is “through,” and in the hand is added: “the weapons of righteousness, of the right and of the left.” Paul’s weapons are righteousness, on the right and on the left.",
+     "text": "Righteousness is our weapon in the right hand and the left.",
      "indices": [
       53,
       54,
@@ -225,29 +252,35 @@
      ]
     },
     {
-     "text": "Readers differ: some take right and left as a weapon in one hand and a shield in the other; others as on every side, armed all around. What is plain: Paul is equipped with righteousness on both sides.",
-     "indices": []
-    },
-    {
-     "text": "Paul writes, “through glory and dishonor, slander and praise” — in Greek, through is “dia,” going through, and slander and praise are “ill-speaking and well-speaking.” Honored or shamed, spoken well of or badly, Paul serves through it all.",
+     "text": "We go through glory and dishonor.",
      "indices": [
       66,
       67,
       68,
-      69,
+      69
+     ]
+    },
+    {
+     "text": "We go through slander and praise.",
+     "indices": [
       70,
       71,
       72
      ]
     },
     {
-     "text": "Paul writes, “viewed as imposters, yet genuine; as unknown, yet well-known” — in Greek, viewed is added, imposters is “planoi,” deceivers, those who lead astray, and genuine is “true.” Each pair sets how Paul looks beside what he is.",
+     "text": "People call us imposters, fakes, yet we are genuine.",
      "indices": [
       73,
       74,
       75,
       76,
-      77,
+      77
+     ]
+    },
+    {
+     "text": "We seem unknown, yet we are well known.",
+     "indices": [
       78,
       79,
       80,
@@ -256,14 +289,19 @@
      ]
     },
     {
-     "text": "Paul writes, “dying, and yet we live on; punished, yet not killed” — in Greek, and yet is “and behold,” the “Behold” of “Behold, the new has come!” (5:17), and punished is “paideuomenoi,” disciplined as a child is trained. Dying, and look, they live.",
+     "text": "We are dying, and yet we live on.",
      "indices": [
       83,
       84,
       85,
       86,
       87,
-      88,
+      88
+     ]
+    },
+    {
+     "text": "We are punished, yet not killed.",
+     "indices": [
       89,
       90,
       91,
@@ -271,17 +309,27 @@
      ]
     },
     {
-     "text": "Paul writes, “sorrowful, yet always rejoicing; poor, yet making many rich; having nothing, and yet possessing everything” — in Greek, sorrowful is the grief word of “For if I grieve you” (2:2), and possessing is “katechontes,” holding fast. Having nothing, they hold everything.",
+     "text": "We are sorrowful, yet always rejoicing.",
      "indices": [
       93,
       94,
       95,
-      96,
+      96
+     ]
+    },
+    {
+     "text": "We are poor, yet we make many rich.",
+     "indices": [
       97,
       98,
       99,
       100,
-      101,
+      101
+     ]
+    },
+    {
+     "text": "We have nothing, and yet we have everything.",
+     "indices": [
       102,
       103,
       104,
@@ -299,7 +347,7 @@
    "scripture": "We have spoken freely to you, Corinthians. Our hearts are open wide.",
    "lines": [
     {
-     "text": "Paul writes, “We have spoken freely to you, Corinthians” — in Greek, “our mouth has opened toward you, Corinthians,” perfect tense, it was opened and stays open. Paul names them directly and holds nothing back in speech.",
+     "text": "Paul spoke freely to the Corinthians.",
      "indices": [
       0,
       1,
@@ -311,7 +359,7 @@
      ]
     },
     {
-     "text": "Paul writes, “Our hearts are open wide” — in Greek, heart is singular, “our heart,” and open wide is “peplatyntai,” has been made broad, widened, perfect tense again. There is wide room in Paul’s heart for them.",
+     "text": "His heart was open wide to them.",
      "indices": [
       7,
       8,
@@ -329,13 +377,18 @@
    "scripture": "It is not our affection, but yours, that is restrained.",
    "lines": [
     {
-     "text": "Paul writes, “It is not our affection, but yours, that is restrained” — in Greek, “you are not cramped in us, but you are cramped in your inward parts”: restrained is “stenochōreisthe,” squeezed into a narrow place, the word of “not crushed” (4:8), and affection is “splanchna,” the inner organs, the gut where deep feeling is felt. The narrowness is not on Paul’s side but on theirs.",
+     "text": "Paul did not hold back his affection, his love, from them.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "They held back their affection from him.",
+     "indices": [
       5,
       6,
       7,
@@ -352,12 +405,8 @@
    "scripture": "As a fair exchange, I ask you as my children: Open wide your hearts also.",
    "lines": [
     {
-     "text": "Paul writes, “As a fair exchange, I ask you as my children” — in Greek, “the same in return,” and fair exchange is “antimisthia,” a wage paid back, and ask is “I speak,” with my added. Paul speaks to them as a father to his children, asking for the same in return.",
+     "text": "Paul spoke to them as his children.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
       4,
       5,
       6,
@@ -367,8 +416,12 @@
      ]
     },
     {
-     "text": "Paul writes, “Open wide your hearts also” — in Greek, “be widened, you also,” the verb of “Our hearts are open wide” (6:11), and your hearts is added. As Paul’s heart has been widened, theirs is to be widened too.",
+     "text": "He asked them to open wide their hearts too.",
      "indices": [
+      0,
+      1,
+      2,
+      3,
       10,
       11,
       12,
@@ -385,7 +438,13 @@
    "scripture": "Do not be unequally yoked with unbelievers. For what partnership can righteousness have with wickedness? Or what fellowship does light have with darkness?",
    "lines": [
     {
-     "text": "Paul writes, “Do not be unequally yoked with unbelievers” — in Greek, unequally yoked is one word, “heterozygountes,” yoked with a different kind, two unlike animals under one yoke, and unbelievers is the word of “The god of this age has blinded the minds of unbelievers” (4:4). Do not be bound together with those who do not believe.",
+     "text": "A yoke is a wooden bar that joins two animals to pull together.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "Do not be unequally yoked with unbelievers.",
      "indices": [
       0,
       1,
@@ -397,7 +456,7 @@
      ]
     },
     {
-     "text": "Paul asks, “For what partnership can righteousness have with wickedness?” — in Greek, partnership is “metochē,” a having-a-share-with, and wickedness is “anomia,” lawlessness. The question expects the answer: none.",
+     "text": "Righteousness has no partnership with wickedness.",
      "indices": [
       7,
       8,
@@ -410,7 +469,7 @@
      ]
     },
     {
-     "text": "Paul asks, “Or what fellowship does light have with darkness?” — in Greek, fellowship is “koinōnia,” sharing in common, and light and darkness are the words of “Let light shine out of darkness” (4:6). Light and darkness hold nothing in common.",
+     "text": "Light has no fellowship with darkness.",
      "indices": [
       15,
       16,
@@ -431,7 +490,13 @@
    "scripture": "What harmony is there between Christ and Belial? Or what does a believer have in common with an unbeliever?",
    "lines": [
     {
-     "text": "Paul asks, “What harmony is there between Christ and Belial?” — in Greek, harmony is “symphōnēsis,” sounding together, agreeing, and Belial is a Hebrew word for worthlessness, here a name for the one opposed to Christ. Christ and Belial do not sound together at all.",
+     "text": "Belial is a name for Satan.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "Christ has no harmony with Belial.",
      "indices": [
       0,
       1,
@@ -444,7 +509,7 @@
      ]
     },
     {
-     "text": "Paul asks, “Or what does a believer have in common with an unbeliever?” — in Greek, “what part has a believer with an unbeliever,” and part is “meris,” a share, a portion, and unbeliever is the word of 6:14. A believer and an unbeliever do not share one portion.",
+     "text": "A believer has nothing in common with an unbeliever.",
      "indices": [
       8,
       9,
@@ -468,7 +533,13 @@
    "scripture": "What agreement can exist between the temple of God and idols? For we are the temple of the living God. As God has said: “I will dwell with them and walk among them, and I will be their God, and they will be My people.”",
    "lines": [
     {
-     "text": "Paul asks, “What agreement can exist between the temple of God and idols?” — in Greek, agreement is “synkatathesis,” putting down together, a joint vote, and temple is “naos,” the inner sanctuary, the dwelling itself. God’s dwelling and idols cannot vote as one.",
+     "text": "A temple is a house where God lives.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "The temple of God has no agreement with idols.",
      "indices": [
       0,
       1,
@@ -484,7 +555,7 @@
      ]
     },
     {
-     "text": "Paul writes, “For we are the temple of the living God” — in Greek, we is stressed, and the living God is the God of “written not with ink but with the Spirit of the living God” (3:3). They themselves are where the living God dwells.",
+     "text": "We are the temple of the living God.",
      "indices": [
       11,
       12,
@@ -498,7 +569,7 @@
      ]
     },
     {
-     "text": "Paul writes, “As God has said: “I will dwell with them and walk among them, and I will be their God, and they will be My people.”” — in Greek, Paul draws on Leviticus 26:12 and Ezekiel 37:27, and dwell with is “enoikēsō,” I will live in, and walk among is “emperipatēsō,” I will walk about in. God promises to live among them, belong to them, and have them as His own.",
+     "text": "God said, \"I will dwell with them and walk among them.\"",
      "indices": [
       20,
       21,
@@ -512,13 +583,23 @@
       29,
       30,
       31,
-      32,
+      32
+     ]
+    },
+    {
+     "text": "God said, \"I will be their God.\"",
+     "indices": [
       33,
       34,
       35,
       36,
       37,
-      38,
+      38
+     ]
+    },
+    {
+     "text": "God said, \"They will be My people.\"",
+     "indices": [
       39,
       40,
       41,
@@ -536,7 +617,7 @@
    "scripture": "“Therefore come out from among them and be separate, says the Lord. Touch no unclean thing, and I will receive you.”",
    "lines": [
     {
-     "text": "Paul writes, “Therefore come out from among them and be separate, says the Lord” — in Greek, Paul draws on Isaiah 52:11, and be separate is “aphoristhēte,” be marked off by a boundary, a passive command. The Lord calls them out and sets them apart.",
+     "text": "So the Lord says, \"Come out from among them.\"",
      "indices": [
       0,
       1,
@@ -544,21 +625,31 @@
       3,
       4,
       5,
-      6,
-      7,
-      8,
       9,
       10,
       11
      ]
     },
     {
-     "text": "Paul writes, “Touch no unclean thing, and I will receive you” — in Greek, touch is present tense, “do not keep touching,” and receive is “eisdexomai,” welcome in, take into one’s house. Those who keep away from the unclean, the Lord welcomes in.",
+     "text": "The Lord says, \"Be separate.\"",
+     "indices": [
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "The Lord says, \"Touch no unclean thing.\"",
      "indices": [
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "The Lord says, \"I will receive you.\"",
+     "indices": [
       16,
       17,
       18,
@@ -575,7 +666,7 @@
    "scripture": "And: “I will be a Father to you, and you will be My sons and daughters, says the Lord Almighty.”",
    "lines": [
     {
-     "text": "Paul writes, “And: “I will be a Father to you, and you will be My sons and daughters,” — in Greek, Paul draws on 2 Samuel 7:14, and the promise is plural, to you all, and names daughters as well as sons. The Lord will be their Father, and they His children.",
+     "text": "The Lord Almighty says, \"I will be a Father to you.\"",
      "indices": [
       0,
       1,
@@ -585,6 +676,15 @@
       5,
       6,
       7,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "The Lord Almighty says, \"You will be My sons and daughters.\"",
+     "indices": [
       8,
       9,
       10,
@@ -592,12 +692,7 @@
       12,
       13,
       14,
-      15
-     ]
-    },
-    {
-     "text": "Paul writes, “says the Lord Almighty.” — in Greek, Almighty is “Pantokratōr,” the one who holds power over all. The promise comes from the Lord who rules everything.",
-     "indices": [
+      15,
       16,
       17,
       18,

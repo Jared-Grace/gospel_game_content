@@ -8,7 +8,7 @@
    "scripture": "A prayer of David.",
    "lines": [
     {
-     "text": "The psalm’s title says, “A prayer of David.” — in Hebrew, “tepillāh ledāwid,” a prayer of David. It is the only psalm in this part of the book called David’s. It is a humble prayer of a needy servant to a merciful Lord.",
+     "text": "This is a prayer of David.",
      "indices": [
       0,
       1,
@@ -25,7 +25,14 @@
    "scripture": "Incline Your ear, O LORD, and answer me, for I am poor and needy.",
    "lines": [
     {
-     "text": "The psalm says, “Incline Your ear, O LORD, and answer me, for I am poor and needy.” — in Hebrew, “haṭṭēh-yhwh ʾoznekā ʿănēnî kî-ʿānî weʾebyôn ʾānî,” bend down Your ear, LORD, answer me, for poor and needy am I. David was a king, yet he calls himself poor. Before God, everyone comes needy. That is the reason he gives for being heard.",
+     "text": "To incline the ear is to bend down and listen.",
+     "indices": [
+      0,
+      2
+     ]
+    },
+    {
+     "text": "David asked the LORD to incline His ear and answer him.",
      "indices": [
       0,
       1,
@@ -34,7 +41,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "David was poor and needy.",
+     "indices": [
       8,
       9,
       10,
@@ -52,11 +64,22 @@
    "scripture": "Preserve my soul, for I am godly. You are my God; save Your servant who trusts in You.",
    "lines": [
     {
-     "text": "The psalm says, “Preserve my soul, for I am godly.” — in Hebrew, “shomrāh napshî kî-ḥāsîd ʾānî,” guard my life, for I am a faithful one. “Ḥāsîd” comes from “ḥesed,” loyal love. It is not a boast of being sinless. It means: I belong to You, I am loyal to You.",
+     "text": "Godly means devoted to God.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "David asked God to preserve, keep safe, his soul.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "David said he was godly.",
+     "indices": [
       3,
       4,
       5,
@@ -64,12 +87,17 @@
      ]
     },
     {
-     "text": "The psalm says, “You are my God; save Your servant who trusts in You.” — in Hebrew, “hôshaʿ ʿabdekā ʾattāh ʾĕlōhay habbôṭēaḥ ʾēlêkā,” save Your servant, You my God, the one trusting in You. A servant can call on his master. David calls on God as His servant.",
+     "text": "David said, \"You are my God.\"",
      "indices": [
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "David asked God to save His servant who trusts in Him.",
+     "indices": [
       11,
       12,
       13,
@@ -88,14 +116,25 @@
    "scripture": "Be merciful to me, O Lord, for I call to You all day long.",
    "lines": [
     {
-     "text": "The psalm says, “Be merciful to me, O Lord, for I call to You all day long.” — in Hebrew, “ḥonnēnî ʾădōnāy kî-ʾēlêkā ʾeqrāʾ kol-hayyôm,” be gracious to me, Lord, for to You I call all the day. Note the name: “ʾĂdōnāy,” Lord, master. This psalm uses it seven times. David keeps calling, all day, and does not give up.",
+     "text": "Mercy is kindness instead of the punishment we deserve.",
+     "indices": [
+      1
+     ]
+    },
+    {
+     "text": "David asked the Lord to be merciful to him.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "David calls to the Lord all day long.",
+     "indices": [
       6,
       7,
       8,
@@ -115,13 +154,18 @@
    "scripture": "Bring joy to Your servant, for to You, O Lord, I lift up my soul.",
    "lines": [
     {
-     "text": "The psalm says, “Bring joy to Your servant, for to You, O Lord, I lift up my soul.” — in Hebrew, “śammēaḥ nepesh ʿabdekā kî ʾēlêkā ʾădōnāy napshî ʾeśśāʾ,” make glad the soul of Your servant, for to You, Lord, I lift my soul. He lifts his soul up like an offering. He asks God to fill it with joy.",
+     "text": "David asked the Lord to bring joy to His servant.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "David lifts up his soul to the Lord.",
+     "indices": [
       5,
       6,
       7,
@@ -143,7 +187,7 @@
    "scripture": "For You, O Lord, are kind and forgiving, rich in loving devotion to all who call on You.",
    "lines": [
     {
-     "text": "The psalm says, “For You, O Lord, are kind and forgiving, rich in loving devotion to all who call on You.” — in Hebrew, “kî-ʾattāh ʾădōnāy ṭôb wesallāḥ werab-ḥesed lekol-qōrʾêkā,” for You, Lord, are good and ready to forgive, and great in steadfast love to all who call You. “Sallāḥ” is one who forgives, a forgiver by nature. That is why David dares to pray. God’s mercy is open to “all” who call.",
+     "text": "The Lord is kind and forgiving.",
      "indices": [
       0,
       1,
@@ -152,17 +196,34 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Loving devotion is God's faithful, loyal love.",
+     "indices": [
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Let us call on the Lord.",
+     "indices": [
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Then we find Him rich in loving devotion to all who call on Him.",
+     "indices": [
       8,
       9,
       10,
       11,
       12,
-      13,
-      14,
-      15,
-      16,
-      17
+      13
      ]
     }
    ]
@@ -174,13 +235,24 @@
    "scripture": "Hear my prayer, O LORD, and attend to my plea for mercy.",
    "lines": [
     {
-     "text": "The psalm says, “Hear my prayer, O LORD, and attend to my plea for mercy.” — in Hebrew, “haʾăzînāh yhwh tepillātî wehaqshîbāh beqôl taḥănûnôtāy,” give ear, LORD, to my prayer, and listen to the voice of my pleadings. David asks again. Asking more than once is not doubt. It is the way of a needy child with a good father.",
+     "text": "David asked the LORD to hear his prayer.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "A plea is an earnest request.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "David asked the LORD to attend to his plea for mercy.",
+     "indices": [
       5,
       6,
       7,
@@ -199,7 +271,7 @@
    "scripture": "In the day of my distress I call on You, because You answer me.",
    "lines": [
     {
-     "text": "The psalm says, “In the day of my distress I call on You, because You answer me.” — in Hebrew, “beyôm tsārātî ʾeqrāʾekkā kî taʿănēnî,” in the day of my trouble I call You, for You will answer me. He prays because he is sure God answers. Faith is not the result of the answer. It comes before it.",
+     "text": "In the day of his distress, David calls on God.",
      "indices": [
       0,
       1,
@@ -210,7 +282,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "David calls because God answers him.",
+     "indices": [
       10,
       11,
       12,
@@ -226,7 +303,7 @@
    "scripture": "O Lord, there is none like You among the gods, nor any works like Yours.",
    "lines": [
     {
-     "text": "The psalm says, “O Lord, there is none like You among the gods, nor any works like Yours.” — in Hebrew, “ʾên-kāmôkā bāʾĕlōhîm ʾădōnāy weʾên kemaʿăśêkā,” there is none like You among the gods, Lord, and nothing like Your works. The nations had many gods. None of them could do what the LORD does. He stands alone.",
+     "text": "There is none like the Lord among the gods.",
      "indices": [
       0,
       1,
@@ -237,7 +314,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "No works are like the Lord's works.",
+     "indices": [
       10,
       11,
       12,
@@ -254,14 +336,19 @@
    "scripture": "All the nations You have made will come and bow before You, O Lord, and they will glorify Your name.",
    "lines": [
     {
-     "text": "The psalm says, “All the nations You have made will come and bow before You, O Lord, and they will glorify Your name.” — in Hebrew, “kol-gôyim ʾăsher ʿāśîtā yābôʾû weyishtaḥăwû lepānêkā ʾădōnāy wîkabbedû lishmekā,” all nations that You made will come and bow before You, Lord, and give glory to Your name. God made every nation. So every nation belongs before Him. One needy man’s prayer opens to the whole world.",
+     "text": "The Lord made all the nations.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "All the nations will come and bow before the Lord.",
+     "indices": [
       6,
       7,
       8,
@@ -269,7 +356,18 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "To glorify is to give honor and praise.",
+     "indices": [
+      17
+     ]
+    },
+    {
+     "text": "They will glorify the Lord's name.",
+     "indices": [
       14,
       15,
       16,
@@ -287,7 +385,7 @@
    "scripture": "For You are great and perform wonders; You alone are God.",
    "lines": [
     {
-     "text": "The psalm says, “For You are great and perform wonders; You alone are God.” — in Hebrew, “kî-gādôl ʾattāh weʿōśēh niplāʾôt ʾattāh ʾĕlōhîm lebaddekā,” for great are You and doing wonders; You are God, You alone. “Among the gods” in the last verses does not mean they are real. Here David says it plainly: You alone are God.",
+     "text": "God is great and performs wonders.",
      "indices": [
       0,
       1,
@@ -295,7 +393,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "God alone is God.",
+     "indices": [
       7,
       8,
       9,
@@ -311,14 +414,19 @@
    "scripture": "Teach me Your way, O LORD, that I may walk in Your truth. Give me an undivided heart, that I may fear Your name.",
    "lines": [
     {
-     "text": "The psalm says, “Teach me Your way, O LORD, that I may walk in Your truth.” — in Hebrew, “hôrēnî yhwh darkekā ʾăhallēk baʾămittekā,” teach me, LORD, Your way; I will walk in Your truth. David wants more than rescue. He wants to learn God’s way, and then to live it.",
+     "text": "David asked the LORD to teach him His way.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Then David may walk in God's truth.",
+     "indices": [
       6,
       7,
       8,
@@ -329,13 +437,25 @@
      ]
     },
     {
-     "text": "The psalm says, “Give me an undivided heart, that I may fear Your name.” — in Hebrew, “yaḥēd lebābî leyirʾāh shemekā,” unite my heart to fear Your name. “Yaḥēd” is make one. A heart split many ways cannot follow God. David asks God to gather it into one.",
+     "text": "An undivided heart is a heart wholly given to God.",
+     "indices": [
+      16,
+      17
+     ]
+    },
+    {
+     "text": "David asked God to give him an undivided heart.",
      "indices": [
       13,
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "Then David may fear God's name.",
+     "indices": [
       18,
       19,
       20,
@@ -353,7 +473,7 @@
    "scripture": "I will praise You, O Lord my God, with all my heart; I will glorify Your name forever.",
    "lines": [
     {
-     "text": "The psalm says, “I will praise You, O Lord my God, with all my heart; I will glorify Your name forever.” — in Hebrew, “ʾôdekā ʾădōnāy ʾĕlōhay bekol-lebābî waʾăkabbedāh shimkā leʿôlām,” I will thank You, Lord my God, with all my heart, and honor Your name forever. He asked for one heart; now he praises with all his heart. A whole heart gives whole praise.",
+     "text": "David will praise the Lord his God with all his heart.",
      "indices": [
       0,
       1,
@@ -366,7 +486,12 @@
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "David will glorify God's name forever.",
+     "indices": [
       12,
       13,
       14,
@@ -384,7 +509,7 @@
    "scripture": "For great is Your loving devotion to me; You have delivered me from the depths of Sheol.",
    "lines": [
     {
-     "text": "The psalm says, “For great is Your loving devotion to me; You have delivered me from the depths of Sheol.” — in Hebrew, “kî-ḥasdekā gādôl ʿālāy wehitstsaltā napshî mishsheʾôl taḥtiyyāh,” for Your steadfast love is great toward me, and You rescued my soul from the lowest Sheol. Sheol is the place of the dead. David had been near death, and God pulled him back up. That is the love he praises.",
+     "text": "Great is God's loving devotion to David.",
      "indices": [
       0,
       1,
@@ -393,7 +518,18 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Sheol is the place of the dead.",
+     "indices": [
+      16
+     ]
+    },
+    {
+     "text": "God has delivered David from the depths of Sheol.",
+     "indices": [
       8,
       9,
       10,
@@ -414,7 +550,13 @@
    "scripture": "The arrogant rise against me, O God; a band of ruthless men seeks my life, with no regard for You.",
    "lines": [
     {
-     "text": "The psalm says, “The arrogant rise against me, O God; a band of ruthless men seeks my life, with no regard for You.” — in Hebrew, “ʾĕlōhîm zēdîm qāmû-ʿālay waʿădat ʿārîtsîm biqshû napshî welōʾ śāmûkā lenegdām,” God, proud men rose against me, and a gang of violent men sought my life, and they did not set You before them. Their root problem: they left God out. Compare “For strangers rise up against me, and ruthless men seek my life” (54:3).",
+     "text": "The arrogant are proud people.",
+     "indices": [
+      1
+     ]
+    },
+    {
+     "text": "The arrogant rise against David.",
      "indices": [
       0,
       1,
@@ -422,7 +564,19 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Ruthless men have no pity.",
+     "indices": [
+      10,
+      11
+     ]
+    },
+    {
+     "text": "A band of ruthless men seeks David's life.",
+     "indices": [
       7,
       8,
       9,
@@ -430,7 +584,12 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "They have no regard for God.",
+     "indices": [
       15,
       16,
       17,
@@ -447,7 +606,19 @@
    "scripture": "But You, O Lord, are a compassionate and gracious God, slow to anger, abounding in loving devotion and faithfulness.",
    "lines": [
     {
-     "text": "The psalm says, “But You, O Lord, are a compassionate and gracious God, slow to anger, abounding in loving devotion and faithfulness.” — in Hebrew, “weʾattāh ʾădōnāy ʾēl-raḥûm weḥannûn ʾerek ʾappayim werab-ḥesed weʾĕmet,” but You, Lord, are a God tender and gracious, long of anger, great in steadfast love and truth. These are the words God used to describe Himself to Moses. The proud men left God out. David leans on who God says He is.",
+     "text": "Compassionate means full of kind care.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "Gracious means giving kindness we do not earn.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "The Lord is a compassionate and gracious God.",
      "indices": [
       0,
       1,
@@ -458,10 +629,20 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "The Lord is slow to anger.",
+     "indices": [
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "The Lord abounds, overflows, in loving devotion and faithfulness.",
+     "indices": [
       13,
       14,
       15,
@@ -479,20 +660,36 @@
    "scripture": "Turn to me and have mercy; grant Your strength to Your servant; save the son of Your maidservant.",
    "lines": [
     {
-     "text": "The psalm says, “Turn to me and have mercy; grant Your strength to Your servant; save the son of Your maidservant.” — in Hebrew, “penēh ʾēlay weḥonnēnî tenāh-ʿuzzekā leʿabdekā wehôshîʿāh leben-ʾămātekā,” turn to me and be gracious to me; give Your strength to Your servant, and save the son of Your handmaid. A son of a household servant was born into the master’s house. David says: I have belonged to You from birth.",
+     "text": "David asked God to turn to him and have mercy.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "David asked God to grant His strength to His servant.",
+     "indices": [
       6,
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "A maidservant is a female servant.",
+     "indices": [
+      17
+     ]
+    },
+    {
+     "text": "David asked God to save the son of His maidservant.",
+     "indices": [
       12,
       13,
       14,
@@ -510,7 +707,7 @@
    "scripture": "Show me a sign of Your goodness, that my enemies may see and be ashamed; for You, O LORD, have helped me and comforted me.",
    "lines": [
     {
-     "text": "The psalm says, “Show me a sign of Your goodness, that my enemies may see and be ashamed; for You, O LORD, have helped me and comforted me.” — in Hebrew, “ʿăśēh-ʿimmî ʾôt leṭôbāh weyirʾû śōnʾay weyēbōshû kî-ʾattāh yhwh ʿăzartanî weniḥamtānî,” work with me a sign for good, so those hating me see and are ashamed, because You, LORD, helped me and comforted me. He asks for a visible sign. Then the prayer ends as if already answered: You have helped me.",
+     "text": "David asked God to show him a sign of His goodness.",
      "indices": [
       0,
       1,
@@ -518,7 +715,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Then David's enemies may see and be ashamed.",
+     "indices": [
       7,
       8,
       9,
@@ -526,7 +728,12 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "The LORD has helped David and comforted him.",
+     "indices": [
       15,
       16,
       17,

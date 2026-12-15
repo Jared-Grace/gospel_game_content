@@ -8,7 +8,7 @@
    "scripture": "Then I watched as the Lamb opened one of the seven seals, and I heard one of the four living creatures say in a thunderous voice, “Come!”",
    "lines": [
     {
-     "text": "John watched when the Lamb opened the first of the seven seals.",
+     "text": "John watched the Lamb open one of the seven seals.",
      "indices": [
       0,
       1,
@@ -25,7 +25,7 @@
      ]
     },
     {
-     "text": "John heard one of the four living creatures say with a voice like thunder, “Come.”",
+     "text": "John heard one of the four living creatures speak.",
      "indices": [
       12,
       13,
@@ -36,19 +36,22 @@
       18,
       19,
       20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26
+      21
      ]
     },
     {
-     "text": "Every judgment that follows starts only when the Lamb opens a seal, so nothing happens outside the Lamb's control.",
+     "text": "Its voice was like thunder.",
      "indices": [
-      5,
-      6
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "It said, “Come!”",
+     "indices": [
+      26
      ]
     }
    ]
@@ -60,7 +63,7 @@
    "scripture": "So I looked and saw a white horse, and its rider held a bow. And he was given a crown, and he rode out to overcome and conquer.",
    "lines": [
     {
-     "text": "John looked, and John saw a white horse.",
+     "text": "John looked and saw a white horse.",
      "indices": [
       0,
       1,
@@ -73,7 +76,7 @@
      ]
     },
     {
-     "text": "The rider on the white horse had a bow.",
+     "text": "Its rider held a bow.",
      "indices": [
       8,
       9,
@@ -84,14 +87,19 @@
      ]
     },
     {
-     "text": "A crown was given to the rider, and the rider went out conquering and to conquer.",
+     "text": "The rider was given a crown.",
      "indices": [
       14,
       15,
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "He rode out to overcome and conquer, to win.",
+     "indices": [
       20,
       21,
       22,
@@ -100,28 +108,6 @@
       25,
       26,
       27
-     ]
-    },
-    {
-     "text": "Many read the first rider as conquest and war that seizes lands, the first of four troubles that follow.",
-     "indices": [
-      10,
-      25,
-      27
-     ]
-    },
-    {
-     "text": "Some read the first rider as a false copy of Christ, and some read the rider as the gospel going out to win the nations.",
-     "indices": [
-      6,
-      10
-     ]
-    },
-    {
-     "text": "The crown was given, so even this rider can do only what God allows.",
-     "indices": [
-      16,
-      17
      ]
     }
    ]
@@ -146,7 +132,7 @@
      ]
     },
     {
-     "text": "John heard the second living creature say, “Come.”",
+     "text": "John heard the second living creature say, “Come!”",
      "indices": [
       8,
       9,
@@ -167,13 +153,18 @@
    "scripture": "Then another horse went forth. It was bright red, and its rider was granted permission to take away peace from the earth and to make men slay one another. And he was given a great sword.",
    "lines": [
     {
-     "text": "Another horse came out, fiery red.",
+     "text": "Then another horse went out.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "It was bright red.",
+     "indices": [
       5,
       6,
       7,
@@ -181,7 +172,7 @@
      ]
     },
     {
-     "text": "The rider on the red horse was allowed to take peace from the earth, so that people would slaughter one another.",
+     "text": "Its rider was allowed to take peace from the earth.",
      "indices": [
       9,
       10,
@@ -195,7 +186,12 @@
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "Its rider was allowed to make men slay, kill, one another.",
+     "indices": [
       22,
       23,
       24,
@@ -206,7 +202,7 @@
      ]
     },
     {
-     "text": "A great sword was given to the rider on the red horse.",
+     "text": "He was given a great sword.",
      "indices": [
       29,
       30,
@@ -215,20 +211,6 @@
       33,
       34,
       35
-     ]
-    },
-    {
-     "text": "The red horse is war and killing.",
-     "indices": [
-      8,
-      26,
-      35
-     ]
-    },
-    {
-     "text": "Peace is taken from the earth, and God gives peace that the world cannot take.",
-     "indices": [
-      18
      ]
     }
    ]
@@ -240,7 +222,7 @@
    "scripture": "And when the Lamb opened the third seal, I heard the third living creature say, “Come!” Then I looked and saw a black horse, and its rider held in his hand a pair of scales.",
    "lines": [
     {
-     "text": "The Lamb opened the third seal, and John heard the third living creature say, “Come.”",
+     "text": "The Lamb opened the third seal.",
      "indices": [
       0,
       1,
@@ -249,7 +231,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "John heard the third living creature say, “Come!”",
+     "indices": [
       8,
       9,
       10,
@@ -261,7 +248,7 @@
      ]
     },
     {
-     "text": "John looked, and John saw a black horse.",
+     "text": "John looked and saw a black horse.",
      "indices": [
       16,
       17,
@@ -274,7 +261,13 @@
      ]
     },
     {
-     "text": "The rider on the black horse held a pair of scales in his hand.",
+     "text": "Scales are a tool for weighing things.",
+     "indices": [
+      34
+     ]
+    },
+    {
+     "text": "Its rider held a pair of scales in his hand.",
      "indices": [
       24,
       25,
@@ -288,12 +281,6 @@
       33,
       34
      ]
-    },
-    {
-     "text": "Scales — a balance used to weigh out food for sale, a sign of scarce food and high prices.",
-     "indices": [
-      34
-     ]
     }
    ]
   },
@@ -304,7 +291,7 @@
    "scripture": "And I heard what sounded like a voice from among the four living creatures, saying, “A quart of wheat for a denarius, and three quarts of barley for a denarius, and do not harm the oil and wine.”",
    "lines": [
     {
-     "text": "John heard something like a voice in the middle of the four living creatures.",
+     "text": "John heard a voice from among the four living creatures.",
      "indices": [
       0,
       1,
@@ -319,20 +306,31 @@
       10,
       11,
       12,
-      13
+      13,
+      14
      ]
     },
     {
-     "text": "The voice said, “A quart of wheat for a denarius, and three quarts of barley for a denarius.”",
+     "text": "A denarius was a worker's pay for one day.",
      "indices": [
-      14,
+      21
+     ]
+    },
+    {
+     "text": "A quart of wheat cost a denarius.",
+     "indices": [
       15,
       16,
       17,
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "Three quarts of barley cost a denarius.",
+     "indices": [
       22,
       23,
       24,
@@ -344,21 +342,7 @@
      ]
     },
     {
-     "text": "Denarius — a silver coin, one day's pay for a worker.",
-     "indices": [
-      21
-     ]
-    },
-    {
-     "text": "A whole day's pay bought only enough wheat for one person for one day, so this is famine.",
-     "indices": [
-      16,
-      18,
-      21
-     ]
-    },
-    {
-     "text": "The voice said, “Do not harm the oil and the wine.”",
+     "text": "The voice said, “Do not harm the oil and wine.”",
      "indices": [
       30,
       31,
@@ -368,13 +352,6 @@
       35,
       36,
       37
-     ]
-    },
-    {
-     "text": "The famine has a limit set by God, so it does not destroy everything.",
-     "indices": [
-      32,
-      33
      ]
     }
    ]
@@ -399,7 +376,7 @@
      ]
     },
     {
-     "text": "John heard the voice of the fourth living creature say, “Come.”",
+     "text": "John heard the fourth living creature say, “Come!”",
      "indices": [
       8,
       9,
@@ -423,7 +400,7 @@
    "scripture": "Then I looked and saw a pale green horse. Its rider’s name was Death, and Hades followed close behind. And they were given authority over a fourth of the earth, to kill by sword, by famine, by plague, and by the beasts of the earth.",
    "lines": [
     {
-     "text": "John looked, and John saw a pale horse, the color of a sick green.",
+     "text": "John looked and saw a pale green horse.",
      "indices": [
       0,
       1,
@@ -437,13 +414,24 @@
      ]
     },
     {
-     "text": "The rider on the pale horse was named Death, and Hades was following with Death.",
+     "text": "Its rider's name was Death.",
      "indices": [
       9,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Hades is the place of the dead.",
+     "indices": [
+      15
+     ]
+    },
+    {
+     "text": "Hades followed close behind.",
+     "indices": [
       14,
       15,
       16,
@@ -452,7 +440,7 @@
      ]
     },
     {
-     "text": "Death and Hades were given authority over a fourth of the earth.",
+     "text": "They were given authority over a fourth of the earth.",
      "indices": [
       19,
       20,
@@ -468,16 +456,31 @@
      ]
     },
     {
-     "text": "Death and Hades were allowed to kill with the sword, with famine, with deadly disease, and by the wild animals of the earth.",
+     "text": "They could kill by sword.",
      "indices": [
       30,
       31,
       32,
-      33,
+      33
+     ]
+    },
+    {
+     "text": "They could kill by famine, by hunger.",
+     "indices": [
       34,
-      35,
+      35
+     ]
+    },
+    {
+     "text": "They could kill by plague, by sickness.",
+     "indices": [
       36,
-      37,
+      37
+     ]
+    },
+    {
+     "text": "They could kill by the beasts of the earth.",
+     "indices": [
       38,
       39,
       40,
@@ -485,20 +488,6 @@
       42,
       43,
       44
-     ]
-    },
-    {
-     "text": "Jesus holds the keys of Death and Hades, so Death rides only as far as Jesus allows.",
-     "indices": [
-      13,
-      15,
-      22
-     ]
-    },
-    {
-     "text": "The harm is limited to a fourth of the earth, not all of the earth.",
-     "indices": [
-      26
      ]
     }
    ]
@@ -523,16 +512,14 @@
      ]
     },
     {
-     "text": "John saw under the altar the souls of the people who had been slaughtered because of the word of God and because of the testimony they held.",
+     "text": "An altar is a raised place for offerings to God.",
      "indices": [
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
+      12
+     ]
+    },
+    {
+     "text": "Some had been slain, killed, for the word of God.",
+     "indices": [
       16,
       17,
       18,
@@ -542,7 +529,12 @@
       22,
       23,
       24,
-      25,
+      25
+     ]
+    },
+    {
+     "text": "They had upheld, held firmly, their testimony.",
+     "indices": [
       26,
       27,
       28,
@@ -553,21 +545,16 @@
      ]
     },
     {
-     "text": "Altar — the place in the temple where sacrifices were offered to God.",
+     "text": "John saw their souls under the altar.",
      "indices": [
-      12
-     ]
-    },
-    {
-     "text": "The same word “slaughtered” is used for the Lamb and for the people who died for the Lamb.",
-     "indices": [
-      20
-     ]
-    },
-    {
-     "text": "The people killed for God's word are not lost, because their souls are kept near God.",
-     "indices": [
-      14
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
      ]
     }
    ]
@@ -579,7 +566,7 @@
    "scripture": "And they cried out in a loud voice, “How long, O Lord, holy and true, until You avenge our blood and judge those who dwell upon the earth?”",
    "lines": [
     {
-     "text": "The souls cried out with a loud voice.",
+     "text": "They cried out in a loud voice.",
      "indices": [
       0,
       1,
@@ -592,20 +579,36 @@
      ]
     },
     {
-     "text": "The souls said, “Sovereign Lord, holy and true, how long until You judge the people living on the earth and bring justice for our blood?”",
+     "text": "They said the Lord is holy and true.",
      "indices": [
-      8,
-      9,
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "To avenge is to punish a wrong.",
+     "indices": [
+      17
+     ]
+    },
+    {
+     "text": "They asked, “How long until You avenge our blood?”",
+     "indices": [
+      8,
+      9,
       15,
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "They asked, “How long until You judge those who dwell on the earth?”",
+     "indices": [
       20,
       21,
       22,
@@ -614,26 +617,6 @@
       25,
       26,
       27
-     ]
-    },
-    {
-     "text": "Sovereign Lord — despotes, the Master who has full authority over all.",
-     "indices": [
-      11
-     ]
-    },
-    {
-     "text": "The souls do not take revenge themselves, and the souls leave justice in the hands of God.",
-     "indices": [
-      16,
-      17
-     ]
-    },
-    {
-     "text": "“How long?” is an honest prayer, and God welcomes the prayers of people who suffer.",
-     "indices": [
-      8,
-      9
      ]
     }
    ]
@@ -645,7 +628,7 @@
    "scripture": "Then each of them was given a white robe and told to rest a little while longer, until the full number of their fellow servants, their brothers, were killed, just as they had been killed.",
    "lines": [
     {
-     "text": "A white robe was given to each of the souls.",
+     "text": "Each of them was given a white robe.",
      "indices": [
       0,
       1,
@@ -659,7 +642,7 @@
      ]
     },
     {
-     "text": "The souls were told to rest a little while longer.",
+     "text": "They were told to rest a little while longer.",
      "indices": [
       9,
       10,
@@ -672,18 +655,18 @@
      ]
     },
     {
-     "text": "The souls would rest until the number of their fellow servants and their brothers and sisters was complete, who were going to be killed as the souls had been killed.",
+     "text": "They had fellow servants, their brothers.",
      "indices": [
-      17,
-      18,
-      19,
-      20,
-      21,
       22,
       23,
       24,
       25,
-      26,
+      26
+     ]
+    },
+    {
+     "text": "Their brothers would be killed, just as they had been killed.",
+     "indices": [
       27,
       28,
       29,
@@ -695,18 +678,13 @@
      ]
     },
     {
-     "text": "God answers the cry for justice with rest, a white robe, and a set time.",
+     "text": "They were to rest until the full number was killed.",
      "indices": [
-      8,
-      12,
-      15
-     ]
-    },
-    {
-     "text": "God knows the number of those who will suffer for Him, and not one is forgotten.",
-     "indices": [
+      17,
+      18,
       19,
-      20
+      20,
+      21
      ]
     }
    ]
@@ -719,7 +697,7 @@
    "scripture": "And when I saw the Lamb open the sixth seal, there was a great earthquake, and the sun became black like sackcloth of goat hair, and the whole moon turned blood red, and the stars of the sky fell to the earth like unripe figs dropping from a tree shaken by a great wind.",
    "lines": [
     {
-     "text": "John watched when the Lamb opened the sixth seal, and there was a great earthquake.",
+     "text": "John saw the Lamb open the sixth seal.",
      "indices": [
       0,
       1,
@@ -730,7 +708,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "There was a great earthquake.",
+     "indices": [
       10,
       11,
       12,
@@ -739,8 +722,237 @@
      ]
     },
     {
-     "text": "The sun became black like sackcloth made of hair.",
+     "text": "Sackcloth is rough dark cloth made of goat hair.",
      "indices": [
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "The sun became black like sackcloth.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "The whole moon turned blood red.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "text": "The stars of the sky fell to the earth.",
+     "indices": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    },
+    {
+     "text": "They fell like unripe figs dropping from a tree.",
+     "indices": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+     ]
+    },
+    {
+     "text": "The tree was shaken by a great wind.",
+     "indices": [
+      49,
+      50,
+      51,
+      52,
+      53
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "The sky receded like a scroll being rolled up, and every mountain and island was moved from its place.",
+   "lines": [
+    {
+     "text": "The sky receded, went away, like a scroll being rolled up.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Every mountain was moved from its place.",
+     "indices": [
+      9,
+      10,
+      11,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Every island was moved from its place.",
+     "indices": [
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "Then the kings of the earth, the nobles, the commanders, the rich, the mighty, and every slave and free man hid in the caves and among the rocks of the mountains.",
+   "lines": [
+    {
+     "text": "The kings of the earth hid.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      20
+     ]
+    },
+    {
+     "text": "The nobles, the great men, hid.",
+     "indices": [
+      6,
+      7
+     ]
+    },
+    {
+     "text": "The commanders hid.",
+     "indices": [
+      8,
+      9
+     ]
+    },
+    {
+     "text": "The rich hid.",
+     "indices": [
+      10,
+      11
+     ]
+    },
+    {
+     "text": "The mighty hid.",
+     "indices": [
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Every slave hid.",
+     "indices": [
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Every free man hid.",
+     "indices": [
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "They hid in the caves of the mountains.",
+     "indices": [
+      21,
+      22,
+      23,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "They hid among the rocks of the mountains.",
+     "indices": [
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "And they said to the mountains and the rocks, “Fall on us and hide us from the face of the One seated on the throne, and from the wrath of the Lamb.",
+   "lines": [
+    {
+     "text": "They spoke to the mountains and the rocks.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "They said, “Fall on us!”",
+     "indices": [
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "They said, “Hide us from the face of the One seated on the throne!”",
+     "indices": [
+      12,
+      13,
+      14,
       15,
       16,
       17,
@@ -754,13 +966,13 @@
      ]
     },
     {
-     "text": "Sackcloth — rough dark cloth of goat hair, worn in mourning.",
+     "text": "Wrath is great anger.",
      "indices": [
-      21
+      28
      ]
     },
     {
-     "text": "The whole moon became like blood.",
+     "text": "They said, “Hide us from the wrath of the Lamb!”",
      "indices": [
       25,
       26,
@@ -770,59 +982,17 @@
       30,
       31
      ]
-    },
-    {
-     "text": "The stars of the sky fell to the earth, as a fig tree drops its unripe figs when a great wind shakes the fig tree.",
-     "indices": [
-      32,
-      33,
-      34,
-      35,
-      36,
-      37,
-      38,
-      39,
-      40,
-      41,
-      42,
-      43,
-      44,
-      45,
-      46,
-      47,
-      48,
-      49,
-      50,
-      51,
-      52,
-      53
-     ]
-    },
-    {
-     "text": "The prophets Joel and Isaiah used these same pictures for the great day of the Lord.",
-     "indices": [
-      19,
-      30,
-      38
-     ]
-    },
-    {
-     "text": "Some read the falling sky as the literal end of the world, and some read the falling sky as the shaking of the world's powers.",
-     "indices": [
-      34,
-      38
-     ]
     }
    ]
   },
   {
    "verse_numbers": [
-    "14"
+    "17"
    ],
-   "scripture": "The sky receded like a scroll being rolled up, and every mountain and island was moved from its place.",
+   "scripture": "For the great day of Their wrath has come, and who is able to withstand it?”",
    "lines": [
     {
-     "text": "The sky split away like a scroll being rolled up.",
+     "text": "The great day of Their wrath has come.",
      "indices": [
       0,
       1,
@@ -836,176 +1006,8 @@
      ]
     },
     {
-     "text": "Every mountain and every island was moved out of its place.",
+     "text": "Who is able to withstand it, to stand against it?",
      "indices": [
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18
-     ]
-    },
-    {
-     "text": "Even the things people think can never move are shaken before God.",
-     "indices": [
-      11,
-      15
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "15"
-   ],
-   "scripture": "Then the kings of the earth, the nobles, the commanders, the rich, the mighty, and every slave and free man hid in the caves and among the rocks of the mountains.",
-   "lines": [
-    {
-     "text": "The kings of the earth, the great leaders, the army commanders, the rich, and the strong hid themselves in the caves and among the rocks of the mountains.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30
-     ]
-    },
-    {
-     "text": "Every slave and every free person hid too.",
-     "indices": [
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20
-     ]
-    },
-    {
-     "text": "Before God, rank and money give no shelter, and the greatest and the least stand alike.",
-     "indices": [
-      2,
-      11,
-      16,
-      18
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "16"
-   ],
-   "scripture": "And they said to the mountains and the rocks, “Fall on us and hide us from the face of the One seated on the throne, and from the wrath of the Lamb.",
-   "lines": [
-    {
-     "text": "The people hiding say to the mountains and to the rocks, “Fall on us.”",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11
-     ]
-    },
-    {
-     "text": "The people hiding say, “Hide us from the face of the One sitting on the throne and from the anger of the Lamb.”",
-     "indices": [
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30,
-      31
-     ]
-    },
-    {
-     "text": "Wrath — God's settled, just anger against evil.",
-     "indices": [
-      28
-     ]
-    },
-    {
-     "text": "The Lamb who died for sinners is also the Judge of those who refuse Him.",
-     "indices": [
-      28,
-      31
-     ]
-    },
-    {
-     "text": "Today the Lamb still welcomes anyone who comes to Him, so no one needs to hide from His face.",
-     "indices": [
-      13,
-      17
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "17"
-   ],
-   "scripture": "For the great day of Their wrath has come, and who is able to withstand it?”",
-   "lines": [
-    {
-     "text": "The people hiding say, “The great day of Their anger has come, and who is able to stand?”",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
       9,
       10,
       11,
@@ -1013,20 +1015,6 @@
       13,
       14,
       15
-     ]
-    },
-    {
-     "text": "The anger belongs to both the One on the throne and the Lamb, one anger and one day.",
-     "indices": [
-      5,
-      6
-     ]
-    },
-    {
-     "text": "The next chapter answers the question, because God's sealed people are seen standing before the throne.",
-     "indices": [
-      10,
-      14
      ]
     }
    ]

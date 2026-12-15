@@ -8,7 +8,7 @@
    "scripture": "After this, the Lord appointed seventy-two others and sent them two by two ahead of Him to every town and place He was about to visit.",
    "lines": [
     {
-     "text": "After these things, the Lord Jesus chose seventy-two other disciples.",
+     "text": "After this, the Lord chose seventy two others.",
      "indices": [
       0,
       1,
@@ -21,7 +21,7 @@
      ]
     },
     {
-     "text": "Jesus sent the seventy-two out two by two, ahead of Himself.",
+     "text": "He sent them two by two ahead of Him.",
      "indices": [
       8,
       9,
@@ -35,7 +35,7 @@
      ]
     },
     {
-     "text": "Jesus sent them into every town and place where Jesus Himself was about to go.",
+     "text": "They went to every town and place He was about to visit.",
      "indices": [
       17,
       18,
@@ -58,7 +58,13 @@
    "scripture": "And He told them, “The harvest is plentiful, but the workers are few. Ask the Lord of the harvest, therefore, to send out workers into His harvest.",
    "lines": [
     {
-     "text": "Jesus kept saying to the seventy-two, “The harvest is big, but the workers are few.”",
+     "text": "The harvest is the gathering in of the crops.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "Jesus told them, \"The harvest is plentiful, but the workers are few.\"",
      "indices": [
       0,
       1,
@@ -76,15 +82,7 @@
      ]
     },
     {
-     "text": "A harvest is the time when people gather in the crops from the fields.",
-     "indices": []
-    },
-    {
-     "text": "Jesus meant that many people were ready to come to God, but few people were working to bring them.",
-     "indices": []
-    },
-    {
-     "text": "Jesus said, “So beg the Lord of the harvest to send out workers into His harvest.”",
+     "text": "So ask the Lord of the harvest to send out workers into His harvest.",
      "indices": [
       13,
       14,
@@ -101,10 +99,6 @@
       25,
       26
      ]
-    },
-    {
-     "text": "The Lord of the harvest is God, who owns the harvest.",
-     "indices": []
     }
    ]
   },
@@ -115,13 +109,13 @@
    "scripture": "Go! I am sending you out like lambs among wolves.",
    "lines": [
     {
-     "text": "Jesus said to the seventy-two, “Go!”",
+     "text": "Jesus said, \"Go!\"",
      "indices": [
       0
      ]
     },
     {
-     "text": "Jesus said, “Look, I am sending you out like lambs in the middle of wolves.”",
+     "text": "Jesus was sending them out like lambs among wolves.",
      "indices": [
       1,
       2,
@@ -133,14 +127,6 @@
       8,
       9
      ]
-    },
-    {
-     "text": "Wolves attack and eat lambs.",
-     "indices": []
-    },
-    {
-     "text": "Jesus meant that some people would try to hurt the seventy-two.",
-     "indices": []
     }
    ]
   },
@@ -151,7 +137,13 @@
    "scripture": "Carry no purse or bag or sandals. Do not greet anyone along the road.",
    "lines": [
     {
-     "text": "Jesus said to the seventy-two, “Do not carry a money bag, or a bag for food, or sandals.”",
+     "text": "A purse is a small bag for money.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "They were to carry no purse or bag or sandals.",
      "indices": [
       0,
       1,
@@ -163,7 +155,7 @@
      ]
     },
     {
-     "text": "Jesus said, “Do not stop to greet anyone along the road.”",
+     "text": "They were not to greet anyone along the road.",
      "indices": [
       7,
       8,
@@ -173,10 +165,6 @@
       12,
       13
      ]
-    },
-    {
-     "text": "Greetings on the road could take a long time, and the seventy-two had to hurry.",
-     "indices": []
     }
    ]
   },
@@ -187,7 +175,7 @@
    "scripture": "Whatever house you enter, begin by saying, ‘Peace to this house.’",
    "lines": [
     {
-     "text": "Jesus said to the seventy-two, “When you go into any house, first say, ‘Peace be on this house.’”",
+     "text": "In whatever house they entered, they were first to say, \"Peace to this house.\"",
      "indices": [
       0,
       1,
@@ -211,7 +199,7 @@
    "scripture": "If a man of peace is there, your peace will rest on him; if not, it will return to you.",
    "lines": [
     {
-     "text": "Jesus said, “If a son of peace is in that house, your peace will rest on him.”",
+     "text": "A man of peace may be there.",
      "indices": [
       0,
       1,
@@ -219,7 +207,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Then their peace will rest on him.",
+     "indices": [
       7,
       8,
       9,
@@ -229,11 +222,7 @@
      ]
     },
     {
-     "text": "A son of peace means a person who welcomes peace.",
-     "indices": []
-    },
-    {
-     "text": "Jesus said, “If no son of peace is there, your peace will come back to you.”",
+     "text": "If not, their peace will come back to them.",
      "indices": [
       13,
       14,
@@ -253,7 +242,35 @@
    "scripture": "Stay at the same house, eating and drinking whatever you are offered. For the worker is worthy of his wages. Do not move around from house to house.",
    "lines": [
     {
-     "text": "Jesus said, “A worker deserves his pay.”",
+     "text": "They were to stay at the same house.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "They were to eat and drink whatever they were offered.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Wages are the pay a worker earns.",
+     "indices": [
+      19
+     ]
+    },
+    {
+     "text": "The worker is worthy of his wages.",
      "indices": [
       12,
       13,
@@ -266,24 +283,7 @@
      ]
     },
     {
-     "text": "Jesus said, “So stay in that same house, and eat and drink what the people there give you.”",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11
-     ]
-    },
-    {
-     "text": "Jesus said, “Do not keep moving from house to house.”",
+     "text": "They were not to move around from house to house.",
      "indices": [
       20,
       21,
@@ -304,7 +304,7 @@
    "scripture": "If you enter a town and they welcome you, eat whatever is set before you.",
    "lines": [
     {
-     "text": "Jesus said to the seventy-two, “When you go into a town and the people welcome you, eat the food that the people put in front of you.”",
+     "text": "They may enter a town where people welcome them.",
      "indices": [
       0,
       1,
@@ -314,7 +314,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Then they were to eat whatever is set before them.",
+     "indices": [
       9,
       10,
       11,
@@ -332,7 +337,7 @@
    "scripture": "Heal the sick who are there and tell them, ‘The kingdom of God is near you.’",
    "lines": [
     {
-     "text": "Jesus said, “Heal the sick people in that town.”",
+     "text": "They were to heal the sick there.",
      "indices": [
       0,
       1,
@@ -343,7 +348,7 @@
      ]
     },
     {
-     "text": "Jesus said, “Tell the people of that town, ‘The kingdom of God has come near to you.’”",
+     "text": "They were to tell them, \"The kingdom of God is near you.\"",
      "indices": [
       6,
       7,
@@ -367,7 +372,7 @@
    "scripture": "But if you enter a town and they do not welcome you, go into the streets and declare, ‘Even the dust of your town that clings to our feet, we wipe off as a testimony against you. Yet be sure of this: The kingdom of God is near.’",
    "lines": [
     {
-     "text": "Jesus said, “But you may go into a town where the people do not welcome you.”",
+     "text": "They may enter a town where people do not welcome them.",
      "indices": [
       0,
       1,
@@ -384,7 +389,7 @@
      ]
     },
     {
-     "text": "Jesus said, “Then go out into the streets of that town and say to the people,”",
+     "text": "Then they were to go into the streets and speak.",
      "indices": [
       12,
       13,
@@ -395,7 +400,7 @@
      ]
     },
     {
-     "text": "“‘We wipe off against you even the dust from your town that sticks to our feet.’”",
+     "text": "They would wipe off even the town's dust that sticks to their feet.",
      "indices": [
       18,
       19,
@@ -410,7 +415,12 @@
       28,
       29,
       30,
-      31,
+      31
+     ]
+    },
+    {
+     "text": "It would be a witness against the town.",
+     "indices": [
       32,
       33,
       34,
@@ -419,7 +429,7 @@
      ]
     },
     {
-     "text": "Jesus said, “Also say to the people, ‘But know this: the kingdom of God has come near.’”",
+     "text": "They were to say, \"Yet be sure of this: The kingdom of God is near.\"",
      "indices": [
       37,
       38,
@@ -443,11 +453,13 @@
    "scripture": "I tell you, it will be more bearable on that day for Sodom than for that town.",
    "lines": [
     {
-     "text": "Sodom was a city that God destroyed long ago because its people did very evil things.",
-     "indices": []
+     "text": "Sodom was a city God destroyed for its sin.",
+     "indices": [
+      12
+     ]
     },
     {
-     "text": "Jesus said to the seventy-two, “I tell you, on that day it will be easier to bear for Sodom than for that town.”",
+     "text": "On that day it will be easier for Sodom than for that town.",
      "indices": [
       0,
       1,
@@ -467,10 +479,6 @@
       15,
       16
      ]
-    },
-    {
-     "text": "That day is the day when God judges all people.",
-     "indices": []
     }
    ]
   },
@@ -481,7 +489,13 @@
    "scripture": "Woe to you, Chorazin! Woe to you, Bethsaida! For if the miracles that were performed in you had been performed in Tyre and Sidon, they would have repented long ago, sitting in sackcloth and ashes.",
    "lines": [
     {
-     "text": "Jesus said, “Woe to you, Chorazin! Woe to you, Bethsaida!”",
+     "text": "Woe means great sorrow is coming.",
+     "indices": [
+      0
+     ]
+    },
+    {
+     "text": "Jesus said, \"Woe to you, Chorazin! Woe to you, Bethsaida!\"",
      "indices": [
       0,
       1,
@@ -494,11 +508,7 @@
      ]
     },
     {
-     "text": "Chorazin was a town near the Lake of Galilee.",
-     "indices": []
-    },
-    {
-     "text": "Jesus said, “Miracles of power happened in you, Chorazin and Bethsaida.”",
+     "text": "Miracles had been done in those towns.",
      "indices": [
       10,
       11,
@@ -510,7 +520,7 @@
      ]
     },
     {
-     "text": "Jesus said, “If those same miracles had happened in Tyre and Sidon, the people there would have repented long ago.”",
+     "text": "The same miracles could have been done in Tyre and Sidon.",
      "indices": [
       8,
       9,
@@ -520,7 +530,18 @@
       20,
       21,
       22,
-      23,
+      23
+     ]
+    },
+    {
+     "text": "To repent is to turn away from sin.",
+     "indices": [
+      27
+     ]
+    },
+    {
+     "text": "Then Tyre and Sidon would have repented long ago.",
+     "indices": [
       24,
       25,
       26,
@@ -530,7 +551,13 @@
      ]
     },
     {
-     "text": "Jesus said, “The people of Tyre and Sidon would have sat in sackcloth and ashes.”",
+     "text": "Sackcloth is rough cloth worn in sorrow.",
+     "indices": [
+      32
+     ]
+    },
+    {
+     "text": "They would have sat in sackcloth and ashes.",
      "indices": [
       30,
       31,
@@ -538,10 +565,6 @@
       33,
       34
      ]
-    },
-    {
-     "text": "Sackcloth was rough cloth that people wore, and people sat in ashes, to show that they were very sorry for their sin.",
-     "indices": []
     }
    ]
   },
@@ -552,7 +575,7 @@
    "scripture": "But it will be more bearable for Tyre and Sidon at the judgment than for you.",
    "lines": [
     {
-     "text": "Jesus said, “But at the judgment it will be easier to bear for Tyre and Sidon than for you, Chorazin and Bethsaida.”",
+     "text": "At the judgment it will be easier for Tyre and Sidon than for them.",
      "indices": [
       0,
       1,
@@ -581,7 +604,7 @@
    "scripture": "And you, Capernaum, will you be lifted up to heaven? No, you will be brought down to Hades!",
    "lines": [
     {
-     "text": "Jesus said, “And you, Capernaum, will you be lifted up to heaven?”",
+     "text": "Jesus asked, \"And you, Capernaum, will you be lifted up to heaven?\"",
      "indices": [
       0,
       1,
@@ -596,7 +619,13 @@
      ]
     },
     {
-     "text": "Jesus said, “No, Capernaum, you will go down to Hades!”",
+     "text": "Hades is the place of the dead.",
+     "indices": [
+      17
+     ]
+    },
+    {
+     "text": "Jesus said, \"No, you will be brought down to Hades!\"",
      "indices": [
       10,
       11,
@@ -607,10 +636,6 @@
       16,
       17
      ]
-    },
-    {
-     "text": "Hades is the place of the dead.",
-     "indices": []
     }
    ]
   },
@@ -621,7 +646,7 @@
    "scripture": "Whoever listens to you listens to Me; whoever rejects you rejects Me; and whoever rejects Me rejects the One who sent Me.”",
    "lines": [
     {
-     "text": "Jesus said to the seventy-two, “Whoever listens to you listens to Me.”",
+     "text": "Whoever listens to them listens to Jesus.",
      "indices": [
       0,
       1,
@@ -633,7 +658,7 @@
      ]
     },
     {
-     "text": "Jesus said, “Whoever rejects you rejects Me.”",
+     "text": "Whoever rejects them rejects Jesus.",
      "indices": [
       7,
       8,
@@ -643,7 +668,7 @@
      ]
     },
     {
-     "text": "Jesus said, “Whoever rejects Me rejects the One who sent Me.”",
+     "text": "Whoever rejects Jesus rejects the One who sent Him.",
      "indices": [
       12,
       13,
@@ -656,10 +681,6 @@
       20,
       21
      ]
-    },
-    {
-     "text": "The One who sent Jesus is God the Father.",
-     "indices": []
     }
    ]
   },
@@ -670,7 +691,7 @@
    "scripture": "The seventy-two returned with joy and said, “Lord, even the demons submit to us in Your name.”",
    "lines": [
     {
-     "text": "The seventy-two came back to Jesus with joy.",
+     "text": "The seventy two came back with joy.",
      "indices": [
       0,
       1,
@@ -681,7 +702,7 @@
      ]
     },
     {
-     "text": "The seventy-two said to Jesus, “Lord, even the demons obey us in Your name.”",
+     "text": "They said, \"Lord, even the demons obey us in Your name.\"",
      "indices": [
       6,
       7,
@@ -706,7 +727,13 @@
    "scripture": "So He told them, “I saw Satan fall like lightning from heaven.",
    "lines": [
     {
-     "text": "Jesus said to the seventy-two, “I kept watching Satan fall from heaven like lightning.”",
+     "text": "Satan is the devil, the enemy of God.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "Jesus told them, \"I saw Satan fall like lightning from heaven.\"",
      "indices": [
       0,
       1,
@@ -721,10 +748,6 @@
       10,
       11
      ]
-    },
-    {
-     "text": "Satan is the devil, the enemy of God and of people.",
-     "indices": []
     }
    ]
   },
@@ -735,14 +758,19 @@
    "scripture": "Behold, I have given you authority to tread on snakes and scorpions, and over all the power of the enemy. Nothing will harm you.",
    "lines": [
     {
-     "text": "Jesus said to the seventy-two, “Look, I have given you authority to step on snakes and scorpions.”",
+     "text": "Jesus said, \"Behold, I have given you authority.\"",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "They could walk on snakes and scorpions.",
+     "indices": [
       6,
       7,
       8,
@@ -752,11 +780,7 @@
      ]
     },
     {
-     "text": "A scorpion is a small animal with a poison sting in its tail.",
-     "indices": []
-    },
-    {
-     "text": "Jesus said, “I have given you authority over all the power of the enemy.”",
+     "text": "They had authority over all the power of the enemy.",
      "indices": [
       12,
       13,
@@ -769,7 +793,7 @@
      ]
     },
     {
-     "text": "Jesus said, “Nothing at all will harm you.”",
+     "text": "Nothing would harm them.",
      "indices": [
       20,
       21,
@@ -786,7 +810,7 @@
    "scripture": "Nevertheless, do not rejoice that the spirits submit to you, but rejoice that your names are written in heaven.”",
    "lines": [
     {
-     "text": "Jesus said to the seventy-two, “But do not be glad because the evil spirits obey you.”",
+     "text": "Do not rejoice that the spirits obey you.",
      "indices": [
       0,
       1,
@@ -801,7 +825,7 @@
      ]
     },
     {
-     "text": "Jesus said, “Be glad because your names have been written in heaven.”",
+     "text": "Rejoice that your names are written in heaven.",
      "indices": [
       10,
       11,
@@ -813,10 +837,6 @@
       17,
       18
      ]
-    },
-    {
-     "text": "Names written in heaven means that the seventy-two belong to God and will live with God.",
-     "indices": []
     }
    ]
   },
@@ -827,7 +847,7 @@
    "scripture": "At that time Jesus rejoiced in the Holy Spirit and declared, “I praise You, Father, Lord of heaven and earth, because You have hidden these things from the wise and learned, and revealed them to little children. Yes, Father, for this was well-pleasing in Your sight.",
    "lines": [
     {
-     "text": "At that same time, Jesus was full of joy in the Holy Spirit.",
+     "text": "At that time Jesus rejoiced in the Holy Spirit.",
      "indices": [
       0,
       1,
@@ -841,16 +861,25 @@
      ]
     },
     {
-     "text": "Jesus said to God the Father, “Father, Lord of heaven and earth, You have hidden these things from wise and clever people.”",
+     "text": "Jesus said, \"I praise You, Father, Lord of heaven and earth.\"",
      "indices": [
       9,
       10,
+      11,
+      12,
+      13,
       14,
       15,
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "The Father hid these things from the wise and learned.",
+     "indices": [
+      20,
       21,
       22,
       23,
@@ -864,7 +893,7 @@
      ]
     },
     {
-     "text": "Jesus said to the Father, “You have shown these things to little children.”",
+     "text": "The Father showed them to little children.",
      "indices": [
       31,
       32,
@@ -875,16 +904,7 @@
      ]
     },
     {
-     "text": "Jesus said to the Father, “Because of this, I praise You.”",
-     "indices": [
-      11,
-      12,
-      13,
-      20
-     ]
-    },
-    {
-     "text": "Jesus said to the Father, “Yes, Father, You were pleased to do it this way.”",
+     "text": "Jesus said, \"Yes, Father, for this was well pleasing in Your sight.\"",
      "indices": [
       37,
       38,
@@ -907,7 +927,7 @@
    "scripture": "All things have been entrusted to Me by My Father. No one knows who the Son is except the Father, and no one knows who the Father is except the Son and those to whom the Son chooses to reveal Him.”",
    "lines": [
     {
-     "text": "Jesus said, “My Father has handed all things over to Me.”",
+     "text": "Jesus said, \"All things have been given to Me by My Father.\"",
      "indices": [
       0,
       1,
@@ -922,7 +942,7 @@
      ]
     },
     {
-     "text": "Jesus said, “No one knows who the Son is except the Father.”",
+     "text": "No one knows who the Son is except the Father.",
      "indices": [
       10,
       11,
@@ -937,7 +957,7 @@
      ]
     },
     {
-     "text": "Jesus said, “No one knows who the Father is except the Son, and anyone the Son wants to show the Father to.”",
+     "text": "No one knows who the Father is except the Son.",
      "indices": [
       20,
       21,
@@ -949,7 +969,12 @@
       27,
       28,
       29,
-      30,
+      30
+     ]
+    },
+    {
+     "text": "Others know the Father when the Son chooses to show Him to them.",
+     "indices": [
       31,
       32,
       33,
@@ -961,10 +986,6 @@
       39,
       40
      ]
-    },
-    {
-     "text": "The Son is Jesus, and the Father is God the Father.",
-     "indices": []
     }
    ]
   },
@@ -975,21 +996,26 @@
    "scripture": "Then Jesus turned to the disciples and said privately, “Blessed are the eyes that see what you see.",
    "lines": [
     {
-     "text": "Then Jesus turned to His disciples and spoke to them alone.",
+     "text": "Then Jesus turned to the disciples.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Jesus spoke to them alone.",
+     "indices": [
       6,
       7,
       8
      ]
     },
     {
-     "text": "Jesus said to His disciples, “Blessed are the eyes that see the things you are seeing.”",
+     "text": "Jesus said, \"Blessed are the eyes that see what you see.\"",
      "indices": [
       9,
       10,
@@ -1011,7 +1037,7 @@
    "scripture": "For I tell you that many prophets and kings desired to see what you see but did not see it, and to hear what you hear but did not hear it.”",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “I tell you this: many prophets and kings wanted to see the things you are seeing, but they did not see them.”",
+     "text": "Many prophets and kings wanted to see what they saw.",
      "indices": [
       0,
       1,
@@ -1027,7 +1053,12 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "But they did not see it.",
+     "indices": [
       15,
       16,
       17,
@@ -1036,24 +1067,25 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “Many prophets and kings wanted to hear the things you are hearing, but they did not hear them.”",
+     "text": "They wanted to hear what they heard.",
      "indices": [
       20,
       21,
       22,
       23,
       24,
-      25,
+      25
+     ]
+    },
+    {
+     "text": "But they did not hear it.",
+     "indices": [
       26,
       27,
       28,
       29,
       30
      ]
-    },
-    {
-     "text": "Prophets are people who speak God’s message to others.",
-     "indices": []
     }
    ]
   },
@@ -1064,7 +1096,7 @@
    "scripture": "One day an expert in the law stood up to test Him. “Teacher,” he asked, “what must I do to inherit eternal life?”",
    "lines": [
     {
-     "text": "Look, one day an expert in the law stood up to test Jesus.",
+     "text": "One day an expert in the law stood up to test Jesus.",
      "indices": [
       0,
       1,
@@ -1081,11 +1113,19 @@
      ]
     },
     {
-     "text": "An expert in the law was a man who studied and taught the law God gave through Moses.",
-     "indices": []
+     "text": "To inherit is to receive something as your own.",
+     "indices": [
+      20
+     ]
     },
     {
-     "text": "The expert in the law asked Jesus, “Teacher, what must I do to receive eternal life as my inheritance?”",
+     "text": "Eternal means lasting forever.",
+     "indices": [
+      21
+     ]
+    },
+    {
+     "text": "He asked, \"Teacher, what must I do to inherit eternal life?\"",
      "indices": [
       12,
       13,
@@ -1099,14 +1139,6 @@
       21,
       22
      ]
-    },
-    {
-     "text": "Eternal life is life with God that never ends.",
-     "indices": []
-    },
-    {
-     "text": "An inheritance is what a child receives from a parent as a gift.",
-     "indices": []
     }
    ]
   },
@@ -1117,7 +1149,7 @@
    "scripture": "“What is written in the Law?” Jesus replied. “How do you read it?”",
    "lines": [
     {
-     "text": "Jesus answered the expert in the law, “What is written in the Law?”",
+     "text": "Jesus answered, \"What is written in the Law?\"",
      "indices": [
       0,
       1,
@@ -1130,7 +1162,7 @@
      ]
     },
     {
-     "text": "Jesus asked the expert in the law, “How do you read it?”",
+     "text": "Jesus asked, \"How do you read it?\"",
      "indices": [
       8,
       9,
@@ -1148,16 +1180,16 @@
    "scripture": "He answered, “ ‘Love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind’ and ‘Love your neighbor as yourself.’”",
    "lines": [
     {
-     "text": "The expert in the law answered Jesus with the words of the Law.",
+     "text": "The expert answered from the Law.",
      "indices": [
       0,
-      1
+      1,
+      2
      ]
     },
     {
-     "text": "The expert in the law said to Jesus, “You shall love the Lord your God with all your heart and with all your soul.”",
+     "text": "Love the Lord your God with all your heart.",
      "indices": [
-      2,
       3,
       4,
       5,
@@ -1166,7 +1198,12 @@
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Love Him with all your soul.",
+     "indices": [
       12,
       13,
       14,
@@ -1175,13 +1212,18 @@
      ]
     },
     {
-     "text": "The expert in the law said to Jesus, “You shall love the Lord your God with all your strength and with all your mind.”",
+     "text": "Love Him with all your strength.",
      "indices": [
       17,
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "Love Him with all your mind.",
+     "indices": [
       22,
       23,
       24,
@@ -1190,7 +1232,7 @@
      ]
     },
     {
-     "text": "The expert in the law said to Jesus, “And you shall love your neighbor as yourself.”",
+     "text": "Love your neighbor as yourself.",
      "indices": [
       27,
       28,
@@ -1199,10 +1241,6 @@
       31,
       32
      ]
-    },
-    {
-     "text": "Your neighbor means another person near you.",
-     "indices": []
     }
    ]
   },
@@ -1213,7 +1251,7 @@
    "scripture": "“You have answered correctly,” Jesus said. “Do this and you will live.”",
    "lines": [
     {
-     "text": "Jesus said to the expert in the law, “You have answered correctly.”",
+     "text": "Jesus said, \"You have answered correctly.\"",
      "indices": [
       0,
       1,
@@ -1224,7 +1262,7 @@
      ]
     },
     {
-     "text": "Jesus said to the expert in the law, “Keep doing this, and you will live.”",
+     "text": "Jesus said, \"Do this and you will live.\"",
      "indices": [
       6,
       7,
@@ -1243,7 +1281,13 @@
    "scripture": "But wanting to justify himself, he asked Jesus, “And who is my neighbor?”",
    "lines": [
     {
-     "text": "But the expert in the law wanted to show that he himself was right.",
+     "text": "To justify yourself is to try to show you are right.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "The expert wanted to justify himself.",
      "indices": [
       0,
       1,
@@ -1253,7 +1297,7 @@
      ]
     },
     {
-     "text": "The expert in the law asked Jesus, “And who is my neighbor?”",
+     "text": "He asked Jesus, \"And who is my neighbor?\"",
      "indices": [
       5,
       6,
@@ -1274,7 +1318,7 @@
    "scripture": "Jesus took up this question and said, “A man was going down from Jerusalem to Jericho when he fell into the hands of robbers. They stripped him, beat him, and went away, leaving him half dead.",
    "lines": [
     {
-     "text": "Jesus answered the question of the expert in the law with a story.",
+     "text": "Jesus answered with a story.",
      "indices": [
       0,
       1,
@@ -1286,7 +1330,7 @@
      ]
     },
     {
-     "text": "Jesus said to the expert in the law, “A man was going down from Jerusalem to Jericho.”",
+     "text": "A man was going down from Jerusalem to Jericho.",
      "indices": [
       7,
       8,
@@ -1300,11 +1344,7 @@
      ]
     },
     {
-     "text": "Jericho was a city lower down than Jerusalem, near the Jordan River.",
-     "indices": []
-    },
-    {
-     "text": "Jesus said, “On the road, the man fell among robbers.”",
+     "text": "He fell into the hands of robbers.",
      "indices": [
       16,
       17,
@@ -1317,7 +1357,7 @@
      ]
     },
     {
-     "text": "Jesus said, “The robbers took off the man’s clothes and beat him.”",
+     "text": "They took his clothes and beat him.",
      "indices": [
       24,
       25,
@@ -1327,7 +1367,7 @@
      ]
     },
     {
-     "text": "Jesus said, “Then the robbers went away and left the man half dead.”",
+     "text": "They went away and left him half dead.",
      "indices": [
       29,
       30,
@@ -1347,7 +1387,7 @@
    "scripture": "Now by chance a priest was going down the same road, but when he saw him, he passed by on the other side.",
    "lines": [
     {
-     "text": "Jesus said, “It happened that a priest was going down that same road.”",
+     "text": "A priest happened to be going down the same road.",
      "indices": [
       0,
       1,
@@ -1363,13 +1403,18 @@
      ]
     },
     {
-     "text": "Jesus said, “But when the priest saw the hurt man, he went past him on the other side of the road.”",
+     "text": "The priest saw him.",
      "indices": [
       11,
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "The priest passed by on the other side.",
+     "indices": [
       16,
       17,
       18,
@@ -1388,7 +1433,13 @@
    "scripture": "So too, when a Levite came to that spot and saw him, he passed by on the other side.",
    "lines": [
     {
-     "text": "Jesus said, “In the same way, a Levite also came to that place and saw the hurt man.”",
+     "text": "A Levite was a helper in the temple.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "A Levite came to that spot and saw him.",
      "indices": [
       0,
       1,
@@ -1405,11 +1456,7 @@
      ]
     },
     {
-     "text": "A Levite was a man from the family of Levi who helped the priests in God’s temple.",
-     "indices": []
-    },
-    {
-     "text": "Jesus said, “The Levite also went past the hurt man on the other side of the road.”",
+     "text": "The Levite also passed by on the other side.",
      "indices": [
       12,
       13,
@@ -1429,7 +1476,13 @@
    "scripture": "But when a Samaritan on a journey came upon him, he looked at him and had compassion.",
    "lines": [
     {
-     "text": "Jesus said, “But a Samaritan who was traveling came to where the hurt man was.”",
+     "text": "Samaritans were people from Samaria, a land near the Jews.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "A Samaritan on a journey came to the man.",
      "indices": [
       0,
       1,
@@ -1444,16 +1497,17 @@
      ]
     },
     {
-     "text": "Jews and Samaritans did not get along with each other in those days.",
-     "indices": []
-    },
-    {
-     "text": "Jesus said, “When the Samaritan saw the hurt man, he felt deep pity for him.”",
+     "text": "He looked at the man.",
      "indices": [
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "He had compassion, deep pity, on him.",
+     "indices": [
       14,
       15,
       16
@@ -1468,12 +1522,17 @@
    "scripture": "He went to him and bandaged his wounds, pouring on oil and wine. Then he put him on his own animal, brought him to an inn, and took care of him.",
    "lines": [
     {
-     "text": "Jesus said, “The Samaritan went to the hurt man and tied cloth around his wounds.”",
+     "text": "He went to the man.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "He bandaged his wounds.",
+     "indices": [
       4,
       5,
       6,
@@ -1481,7 +1540,7 @@
      ]
     },
     {
-     "text": "Jesus said, “The Samaritan poured oil and wine on the man’s wounds.”",
+     "text": "He poured on oil and wine.",
      "indices": [
       8,
       9,
@@ -1491,11 +1550,7 @@
      ]
     },
     {
-     "text": "In those days, people put oil and wine on wounds to clean them and help them heal.",
-     "indices": []
-    },
-    {
-     "text": "Jesus said, “Then the Samaritan put the man on his own animal.”",
+     "text": "He put the man on his own animal.",
      "indices": [
       13,
       14,
@@ -1508,23 +1563,30 @@
      ]
     },
     {
-     "text": "Jesus said, “The Samaritan brought the man to an inn and took care of him.”",
+     "text": "An inn is a place where travelers stay.",
+     "indices": [
+      25
+     ]
+    },
+    {
+     "text": "He brought him to an inn.",
      "indices": [
       21,
       22,
       23,
       24,
-      25,
+      25
+     ]
+    },
+    {
+     "text": "He took care of him.",
+     "indices": [
       26,
       27,
       28,
       29,
       30
      ]
-    },
-    {
-     "text": "An inn is a house where travelers pay to sleep and eat.",
-     "indices": []
     }
    ]
   },
@@ -1535,7 +1597,13 @@
    "scripture": "The next day he took out two denarii and gave them to the innkeeper. ‘Take care of him,’ he said, ‘and on my return I will repay you for any additional expense.’",
    "lines": [
     {
-     "text": "Jesus said, “The next day, the Samaritan took out two denarii and gave them to the man who ran the inn.”",
+     "text": "A denarius was a day's pay.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "The next day he took out two denarii.",
      "indices": [
       0,
       1,
@@ -1544,7 +1612,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "He gave them to the innkeeper.",
+     "indices": [
       8,
       9,
       10,
@@ -1554,11 +1627,7 @@
      ]
     },
     {
-     "text": "Two denarii were the pay for about two days of work.",
-     "indices": []
-    },
-    {
-     "text": "Jesus said, “The Samaritan said to the man who ran the inn, ‘Take care of the hurt man.’”",
+     "text": "He said, \"Take care of him.\"",
      "indices": [
       14,
       15,
@@ -1569,7 +1638,7 @@
      ]
     },
     {
-     "text": "Jesus said, “The Samaritan said to the man who ran the inn, ‘When I come back, I will pay you back for anything more you spend.’”",
+     "text": "He said he would pay back any extra cost when he returned.",
      "indices": [
       20,
       21,
@@ -1594,7 +1663,7 @@
    "scripture": "Which of these three do you think was a neighbor to the man who fell into the hands of robbers?”",
    "lines": [
     {
-     "text": "Jesus asked the expert in the law, “Which of these three men do you think was a neighbor to the man who fell among the robbers?”",
+     "text": "Jesus asked which of these three was a neighbor to the man who fell into the hands of robbers.",
      "indices": [
       0,
       1,
@@ -1617,10 +1686,6 @@
       18,
       19
      ]
-    },
-    {
-     "text": "The three men were the priest, the Levite, and the Samaritan.",
-     "indices": []
     }
    ]
   },
@@ -1631,7 +1696,7 @@
    "scripture": "“The one who showed him mercy,” replied the expert in the law. Then Jesus told him, “Go and do likewise.”",
    "lines": [
     {
-     "text": "The expert in the law answered Jesus, “The one who showed mercy to the hurt man.”",
+     "text": "The expert in the law answered, \"The one who showed him mercy.\"",
      "indices": [
       0,
       1,
@@ -1648,7 +1713,7 @@
      ]
     },
     {
-     "text": "Then Jesus said to the expert in the law, “Go, and you also keep doing the same.”",
+     "text": "Then Jesus told him, \"Go and do the same.\"",
      "indices": [
       12,
       13,
@@ -1669,7 +1734,7 @@
    "scripture": "As they traveled along, Jesus entered a village where a woman named Martha welcomed Him into her home.",
    "lines": [
     {
-     "text": "As Jesus and His disciples were traveling, Jesus went into a village.",
+     "text": "As they traveled along, Jesus came into a village.",
      "indices": [
       0,
       1,
@@ -1682,7 +1747,7 @@
      ]
     },
     {
-     "text": "In that village, a woman named Martha welcomed Jesus into her home.",
+     "text": "There a woman named Martha welcomed Jesus into her home.",
      "indices": [
       8,
       9,
@@ -1716,7 +1781,7 @@
      ]
     },
     {
-     "text": "Mary sat down at the feet of the Lord Jesus.",
+     "text": "Mary sat at the Lord's feet.",
      "indices": [
       6,
       7,
@@ -1727,7 +1792,7 @@
      ]
     },
     {
-     "text": "Mary kept listening to the word of Jesus.",
+     "text": "Mary listened to His message.",
      "indices": [
       12,
       13,
@@ -1744,7 +1809,7 @@
    "scripture": "But Martha was distracted by all the preparations to be made. She came to Jesus and said, “Lord, do You not care that my sister has left me to serve alone? Tell her to help me!”",
    "lines": [
     {
-     "text": "But Martha kept being pulled away by all the work of serving.",
+     "text": "But Martha was distracted by all the work to be done.",
      "indices": [
       0,
       1,
@@ -1760,12 +1825,17 @@
      ]
     },
     {
-     "text": "Martha came up to Jesus and said, “Lord, do You not care that my sister has left me to serve alone?”",
+     "text": "She came to Jesus.",
      "indices": [
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "She asked, \"Lord, do You not care that my sister has left me to serve alone?\"",
+     "indices": [
       15,
       16,
       17,
@@ -1785,7 +1855,7 @@
      ]
     },
     {
-     "text": "Martha said to Jesus, “So tell my sister Mary to help me.”",
+     "text": "She said, \"Tell her to help me!\"",
      "indices": [
       31,
       32,
@@ -1803,13 +1873,18 @@
    "scripture": "“Martha, Martha,” the Lord replied, “you are worried and upset about many things.",
    "lines": [
     {
-     "text": "The Lord Jesus answered Martha, “Martha, Martha, you are worried and troubled about many things.”",
+     "text": "The Lord answered, \"Martha, Martha.\"",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Martha was worried and upset about many things.",
+     "indices": [
       5,
       6,
       7,
@@ -1829,7 +1904,7 @@
    "scripture": "But only one thing is necessary. Mary has chosen the good portion, and it will not be taken away from her.”",
    "lines": [
     {
-     "text": "Jesus said to Martha, “But few things are needed, really only one thing.”",
+     "text": "But only one thing is needed.",
      "indices": [
       0,
       1,
@@ -1840,7 +1915,7 @@
      ]
     },
     {
-     "text": "Jesus said to Martha, “Mary has chosen the good share.”",
+     "text": "Mary has chosen the good portion, the better part.",
      "indices": [
       6,
       7,
@@ -1851,11 +1926,7 @@
      ]
     },
     {
-     "text": "The good share that Mary chose was sitting with Jesus and listening to His word.",
-     "indices": []
-    },
-    {
-     "text": "Jesus said to Martha, “This good share will not be taken away from Mary.”",
+     "text": "It will not be taken away from her.",
      "indices": [
       12,
       13,

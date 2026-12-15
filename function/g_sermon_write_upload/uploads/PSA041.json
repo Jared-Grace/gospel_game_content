@@ -8,15 +8,20 @@
    "scripture": "For the choirmaster. A Psalm of David.",
    "lines": [
     {
-     "text": "The psalm’s title says, “For the choirmaster. A Psalm of David.” — in Hebrew, “lamnatstsēaḥ mizmôr ledāwid,” for the leader, a song of David. This is the last psalm of the first book of Psalms (Psalms 1–41). The book opened with “Blessed is the man” (1:1), and this psalm opens the same way.",
+     "text": "This is a psalm of David.",
      "indices": [
-      0,
-      1,
-      2,
       3,
       4,
       5,
       6
+     ]
+    },
+    {
+     "text": "It was given to the choirmaster, the leader of the singers.",
+     "indices": [
+      0,
+      1,
+      2
      ]
     }
    ]
@@ -28,11 +33,8 @@
    "scripture": "Blessed is the one who cares for the poor; the LORD will deliver him in the day of trouble.",
    "lines": [
     {
-     "text": "The psalm says, “Blessed is the one who cares for the poor” — in Hebrew, “ʾashrê maśkîl ʾel-dāl,” happy is the one who pays wise attention to the weak. “Maśkîl” means to consider carefully, to act with insight. “Dal” is someone low, thin, without strength. He does not just feel sorry for the weak; he thinks about how to help them.",
+     "text": "Let us care for the poor.",
      "indices": [
-      0,
-      1,
-      2,
       3,
       4,
       5,
@@ -42,7 +44,15 @@
      ]
     },
     {
-     "text": "The psalm says, “the LORD will deliver him in the day of trouble.” — in Hebrew, “beyôm rāʿāh yemallṭēhû YHWH,” in the day of evil the LORD will rescue him. Compare “For in the day of trouble He will hide me in His shelter” (27:5). The man who helped the weak will one day be weak himself, and God will help him.",
+     "text": "Then we are blessed.",
+     "indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Then the LORD will deliver us in the day of trouble.",
      "indices": [
       9,
       10,
@@ -65,7 +75,7 @@
    "scripture": "The LORD will protect and preserve him; He will bless him in the land and refuse to surrender him to the will of his foes.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD will protect and preserve him” — in Hebrew, “YHWH yishmerēhû wîḥayyēhû,” the LORD will guard him and keep him alive. “Shāmar” is to keep watch, like a guard at a gate.",
+     "text": "The LORD will protect and preserve him.",
      "indices": [
       0,
       1,
@@ -77,7 +87,7 @@
      ]
     },
     {
-     "text": "The psalm says, “He will bless him in the land” — in Hebrew, “yeʾushshar bāʾārets,” he will be called happy in the land. “ʾUshshar” is the same root as “ʾashrê,” blessed, in 41:1. Others will look at him and say, “That man is blessed.”",
+     "text": "The LORD will bless him in the land.",
      "indices": [
       7,
       8,
@@ -89,7 +99,13 @@
      ]
     },
     {
-     "text": "The psalm says, “and refuse to surrender him to the will of his foes.” — in Hebrew, “weʾal-tittenēhû benefesh ʾōyebāyw,” and You will not give him into the desire of his enemies. “Nefesh” here is the appetite, the hungry wanting, of his enemies. The same words as “Do not hand me over to the will of my foes” (27:12). God will not feed him to them.",
+     "text": "Foes are enemies.",
+     "indices": [
+      24
+     ]
+    },
+    {
+     "text": "The LORD will refuse to surrender him to the will of his foes.",
      "indices": [
       14,
       15,
@@ -113,7 +129,7 @@
    "scripture": "The LORD will sustain him on his bed of illness and restore him from his bed of sickness.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD will sustain him on his bed of illness” — in Hebrew, “YHWH yisʿādennû ʿal-ʿeres dewāy,” the LORD will hold him up on the couch of sickness. “Sāʿad” is to prop up, to support. When he is too weak to sit up, God holds him.",
+     "text": "The LORD will sustain, hold up, him on his bed of illness.",
      "indices": [
       0,
       1,
@@ -128,7 +144,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and restore him from his bed of sickness.” — in Hebrew, “kol-mishkābô hāfaktā beḥolyô,” all his bed You turn over in his sickness. The picture is of someone changing a sick man’s bed, turning it from sickbed to a place of rest. God cares for him like a nurse.",
+     "text": "The LORD will restore him from his bed of sickness.",
      "indices": [
       10,
       11,
@@ -149,7 +165,18 @@
    "scripture": "I said, “O LORD, be gracious to me; heal me, for I have sinned against You.”",
    "lines": [
     {
-     "text": "The psalm says, “I said, “O LORD, be gracious to me” — in Hebrew, “ʾănî-ʾāmartî YHWH ḥonnēnî,” I said, LORD, show me favor. Now David is the weak one. He does not claim he deserves help; he asks for grace.",
+     "text": "David has sinned against the LORD.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "David asked the LORD to be gracious to him.",
      "indices": [
       0,
       1,
@@ -162,16 +189,10 @@
      ]
     },
     {
-     "text": "The psalm says, “heal me, for I have sinned against You.”” — in Hebrew, “refāʾāh nafshî kî-ḥāṭāʾtî lāk,” heal my soul, for I have sinned against You. Compare “heal me, O LORD, for my bones are in agony.” (6:2). He asks God to heal his soul, not only his body. He confesses his sin openly, as in “Then I acknowledged my sin to You and did not hide my iniquity.” (32:5).",
+     "text": "David asked the LORD to heal him.",
      "indices": [
       8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15
+      9
      ]
     }
    ]
@@ -183,13 +204,24 @@
    "scripture": "My enemies say with malice: “When will he die and be forgotten?”",
    "lines": [
     {
-     "text": "The psalm says, “My enemies say with malice: “When will he die and be forgotten?”” — in Hebrew, “ʾôyebay yōʾmerû raʿ lî mātay yāmût weʾābad shemô,” my enemies speak evil of me: when will he die and his name perish? They do not just want him dead. They want his name gone, as if he had never lived.",
+     "text": "Malice is the wish to hurt someone.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "David's enemies speak with malice.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "They say, \"When will he die and be forgotten?\"",
+     "indices": [
       5,
       6,
       7,
@@ -208,7 +240,7 @@
    "scripture": "My visitor speaks falsehood; he gathers slander in his heart; he goes out and spreads it abroad.",
    "lines": [
     {
-     "text": "The psalm says, “My visitor speaks falsehood” — in Hebrew, “weʾim-bāʾ lirʾôt shāwʾ yedabbēr,” and if one comes to see me, he speaks emptiness. “Shāwʾ” is hollow, worthless talk, as in “I do not sit with deceitful men” (26:4). He comes to the sickbed with kind words that mean nothing.",
+     "text": "David's visitor speaks falsehood, lies.",
      "indices": [
       0,
       1,
@@ -217,14 +249,25 @@
      ]
     },
     {
-     "text": "The psalm says, “he gathers slander in his heart; he goes out and spreads it abroad.” — in Hebrew, “libbô yiqbots-ʾāwen lô yētsēʾ laḥûts yedabbēr,” his heart gathers trouble for itself; he goes outside and tells it. He visits to collect bad news. Then he carries it into the street.",
+     "text": "Slander is lies told to hurt someone's name.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "The visitor gathers slander in his heart.",
      "indices": [
       4,
       5,
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "He goes out and spreads it abroad.",
+     "indices": [
       10,
       11,
       12,
@@ -244,7 +287,7 @@
    "scripture": "All who hate me whisper against me; they imagine the worst for me: “A vile disease has been poured into him; he will never get up from where he lies!”",
    "lines": [
     {
-     "text": "The psalm says, “All who hate me whisper against me” — in Hebrew, “yaḥad ʿālay yitlaḥăshû kol-śōneʾāy,” together against me they whisper, all who hate me. Compare “For I hear the slander of many” (31:13). They do not speak to him. They speak about him, quietly, together.",
+     "text": "All who hate David whisper against him.",
      "indices": [
       0,
       1,
@@ -256,7 +299,7 @@
      ]
     },
     {
-     "text": "The psalm says, “they imagine the worst for me” — in Hebrew, “ʿālay yaḥshebû rāʿāh lî,” against me they plan evil for me. The same verb “ḥāshab” as “may the Lord think of me” (40:17). God thinks of the poor man for good. His enemies think of him for harm.",
+     "text": "They imagine the worst for David.",
      "indices": [
       7,
       8,
@@ -267,7 +310,13 @@
      ]
     },
     {
-     "text": "The psalm says, “A vile disease has been poured into him” — in Hebrew, “debar-beliyyaʿal yātsûq bô,” a thing of worthlessness is poured into him. “Beliyyaʿal” means worthless, ruinous. They say his illness is a curse that has soaked into him, a sign that God is against him.",
+     "text": "Vile means disgusting.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "They say, \"A vile disease has been poured into him.\"",
      "indices": [
       13,
       14,
@@ -280,7 +329,7 @@
      ]
     },
     {
-     "text": "The psalm says, “he will never get up from where he lies!”” — in Hebrew, “waʾăsher shākab lōʾ-yôsîf lāqûm,” and now that he lies down, he will not rise again. They have already buried him. But 41:3 says the LORD will raise him from his sickbed.",
+     "text": "They say, \"He will never get up from where he lies!\"",
      "indices": [
       21,
       22,
@@ -302,7 +351,7 @@
    "scripture": "Even my close friend whom I trusted, the one who shared my bread, has lifted up his heel against me.",
    "lines": [
     {
-     "text": "The psalm says, “Even my close friend whom I trusted” — in Hebrew, “gam-ʾîsh shelômî ʾăsher-bāṭaḥtî bô,” even the man of my peace, in whom I trusted. “ʾÎsh shālôm” is the friend you are at peace with, the one you feel safe around. The worst wound comes from him.",
+     "text": "David trusted his close friend.",
      "indices": [
       0,
       1,
@@ -314,14 +363,19 @@
      ]
     },
     {
-     "text": "The psalm says, “the one who shared my bread, has lifted up his heel against me.” — in Hebrew, “ʾôkēl laḥmî higdîl ʿālay ʿāqēb,” the one eating my bread has made his heel great against me. To eat a man’s bread was to be bound to him in loyalty. To lift the heel is to kick, or to turn and walk away in contempt. The BSB adds “his.”",
+     "text": "That friend shared David's bread.",
      "indices": [
       7,
       8,
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "That friend has lifted up his heel against David.",
+     "indices": [
       13,
       14,
       15,
@@ -340,7 +394,7 @@
    "scripture": "But You, O LORD, be gracious to me and raise me up, that I may repay them.",
    "lines": [
     {
-     "text": "The psalm says, “But You, O LORD, be gracious to me and raise me up” — in Hebrew, “weʾattāh YHWH ḥonnēnî wahăqîmēnî,” and You, LORD, show me favor and make me stand. His enemies said, “he will never get up” (41:8). The same verb “qûm.” He asks God to prove them wrong.",
+     "text": "David asks the LORD to be gracious to him.",
      "indices": [
       0,
       1,
@@ -349,16 +403,16 @@
       4,
       5,
       6,
-      7,
-      8,
-      9,
-      10,
-      11
+      7
      ]
     },
     {
-     "text": "The psalm says, “that I may repay them.” — in Hebrew, “waʾăshallemāh lāhem,” and I will pay them back. “Shālam” is to make complete, to settle an account. David is the king, and a king must judge treachery. He asks God to raise him so that justice can be done, not to hate in private.",
+     "text": "David asks the LORD to raise him up, that he may repay them.",
      "indices": [
+      8,
+      9,
+      10,
+      11,
       12,
       13,
       14,
@@ -375,7 +429,20 @@
    "scripture": "By this I know that You delight in me, for my enemy does not triumph over me.",
    "lines": [
     {
-     "text": "The psalm says, “By this I know that You delight in me” — in Hebrew, “bezōʾt yādaʿtî kî-ḥāfatstā bî,” by this I know that You are pleased with me. The same verb as “I delight to do Your will, O my God” (40:8). His enemies wanted him gone. God wants him.",
+     "text": "David's enemy does not triumph over him.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "By this David knows that the LORD delights in him.",
      "indices": [
       0,
       1,
@@ -387,19 +454,6 @@
       7,
       8
      ]
-    },
-    {
-     "text": "The psalm says, “for my enemy does not triumph over me.” — in Hebrew, “kî lōʾ-yārîaʿ ʾōyebî ʿālāy,” for my enemy will not shout in victory over me. “Rûaʿ” is a war shout. Compare “and have not allowed my foes to rejoice over me.” (30:1). The enemy’s silence is his proof of God’s care.",
-     "indices": [
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16
-     ]
     }
    ]
   },
@@ -410,7 +464,13 @@
    "scripture": "In my integrity You uphold me and set me in Your presence forever.",
    "lines": [
     {
-     "text": "The psalm says, “In my integrity You uphold me” — in Hebrew, “waʾănî betummî tāmaktā bî,” and as for me, in my wholeness You have held me fast. The same word “tōm” as “For I have walked with integrity” (26:1). He has just confessed sin (41:4), so integrity is not sinlessness. It is a whole heart toward God, not a double one like the false friend’s.",
+     "text": "Integrity means being honest and whole.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "The LORD upholds David in his integrity.",
      "indices": [
       0,
       1,
@@ -421,7 +481,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and set me in Your presence forever.” — in Hebrew, “wattatstsîbēnî lefānêkā leʿôlām,” and You have stationed me before Your face forever. His enemies wanted his name to perish (41:5). God plants him before His own face, for good.",
+     "text": "The LORD sets David in His presence forever.",
      "indices": [
       6,
       7,
@@ -441,7 +501,7 @@
    "scripture": "Blessed be the LORD, the God of Israel, from everlasting to everlasting. Amen and Amen.",
    "lines": [
     {
-     "text": "The psalm says, “Blessed be the LORD, the God of Israel, from everlasting to everlasting.” — in Hebrew, “bārûk YHWH ʾĕlōhê yiśrāʾēl mēhāʿôlām weʿad hāʿôlām,” blessed be the LORD, God of Israel, from forever to forever. This closes the whole first book of Psalms, not just this psalm. Compare “Blessed be the LORD” (28:6). Every sorrow in these 41 psalms ends in praise of the God who has no beginning and no end.",
+     "text": "Blessed be the LORD, the God of Israel.",
      "indices": [
       0,
       1,
@@ -450,7 +510,18 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Everlasting means without beginning or end.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "Blessed be the LORD from everlasting to everlasting.",
+     "indices": [
       8,
       9,
       10,
@@ -458,7 +529,7 @@
      ]
     },
     {
-     "text": "The psalm says, “Amen and Amen.” — in Hebrew, “ʾāmēn weʾāmēn,” surely, and surely. “ʾĀmēn” comes from the root for firm, faithful. It means: this is true, let it be so. Said twice, it is a strong yes.",
+     "text": "Amen means so be it.",
      "indices": [
       12,
       13,

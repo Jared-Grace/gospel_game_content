@@ -8,11 +8,7 @@
    "scripture": "It is actually reported that there is sexual immorality among you, and of a kind that is intolerable even among pagans: A man has his father’s wife.",
    "lines": [
     {
-     "text": "Sexual immorality is any sexual act outside marriage between a husband and his wife.",
-     "indices": []
-    },
-    {
-     "text": "Paul writes to the church in Corinth, “It is actually reported that there is sexual immorality among you” — in Greek, actually is “altogether,” and reported is “heard”: it is being heard of everywhere.",
+     "text": "It is reported that there is sexual immorality among you.",
      "indices": [
       0,
       1,
@@ -28,7 +24,13 @@
      ]
     },
     {
-     "text": "Paul writes, “and of a kind that is intolerable even among pagans” — in Greek, “such as is not even among the Gentiles,” the same word as “foolishness to Gentiles” (1:23), so intolerable is added by the translation. Manuscripts differ here: some add “is named.”",
+     "text": "Pagans are people who do not know God.",
+     "indices": [
+      20
+     ]
+    },
+    {
+     "text": "This kind of sin is not tolerated even among pagans.",
      "indices": [
       11,
       12,
@@ -43,7 +45,7 @@
      ]
     },
     {
-     "text": "Paul writes, “A man has his father’s wife” — in Greek, has is “keeps having,” still going on, and “his” is added: the woman married to his father.",
+     "text": "A man has his father's wife.",
      "indices": [
       21,
       22,
@@ -62,7 +64,7 @@
    "scripture": "And you are proud! Shouldn’t you rather have been stricken with grief and have removed from your fellowship the man who did this?",
    "lines": [
     {
-     "text": "Paul writes to the church in Corinth, “And you are proud!” — in Greek, proud is “puffed up,” the same word as “Some of you have become arrogant” (4:18).",
+     "text": "And you are proud!",
      "indices": [
       0,
       1,
@@ -71,7 +73,7 @@
      ]
     },
     {
-     "text": "Paul asks, “Shouldn’t you rather have been stricken with grief” — in Greek, stricken with grief is one word, “mourned,” the weeping done for the dead.",
+     "text": "You should rather have been filled with grief.",
      "indices": [
       4,
       5,
@@ -84,7 +86,7 @@
      ]
     },
     {
-     "text": "Paul asks, “and have removed from your fellowship the man who did this?” — in Greek, “so that the one who did this deed would be taken out of your middle,” so fellowship is not the word of “fellowship with His Son” (1:9) but “middle.”",
+     "text": "You should have removed from your fellowship the man who did this.",
      "indices": [
       12,
       13,
@@ -108,7 +110,7 @@
    "scripture": "Although I am absent from you in body, I am present with you in spirit, and I have already pronounced judgment on the one who did this, just as if I were present.",
    "lines": [
     {
-     "text": "Paul writes, “Although I am absent from you in body, I am present with you in spirit” — in Greek, from you and with you are added by the translation.",
+     "text": "Paul is absent from you in body.",
      "indices": [
       0,
       1,
@@ -117,7 +119,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Paul is present with you in spirit.",
+     "indices": [
       8,
       9,
       10,
@@ -128,7 +135,7 @@
      ]
     },
     {
-     "text": "Paul writes, “and I have already pronounced judgment on the one who did this, just as if I were present” — in Greek, pronounced judgment is one word, “I have judged,” the same verb as “judge nothing before the appointed time” (4:5).",
+     "text": "Paul has already pronounced judgment on the man who did this, as if he were present.",
      "indices": [
       15,
       16,
@@ -149,14 +156,6 @@
       31,
       32
      ]
-    },
-    {
-     "text": "Paul told the church to judge nothing before the Lord comes (4:5), and now Paul judges this man: the Lord judges hidden motives (4:5), but this deed is out in the open (5:1).",
-     "indices": [
-      18,
-      19,
-      20
-     ]
     }
    ]
   },
@@ -168,11 +167,7 @@
    "scripture": "When you are assembled in the name of our Lord Jesus and I am with you in spirit, along with the power of the Lord Jesus, hand this man over to Satan for the destruction of the flesh, so that his spirit may be saved on the Day of the Lord.",
    "lines": [
     {
-     "text": "Satan is the enemy, the one who opposes God and God’s people.",
-     "indices": []
-    },
-    {
-     "text": "Paul writes, “When you are assembled in the name of our Lord Jesus and I am with you in spirit” — in Greek, “you and my spirit being gathered together,” so the church meets as one. Manuscripts differ here: some read “our Lord Jesus Christ.”",
+     "text": "You are to assemble, gather together, in the name of our Lord Jesus.",
      "indices": [
       0,
       1,
@@ -184,19 +179,19 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Paul will be with you in spirit, along with the power of the Lord Jesus.",
+     "indices": [
       11,
       12,
       13,
       14,
       15,
       16,
-      17
-     ]
-    },
-    {
-     "text": "Paul writes that it is done “along with the power of the Lord Jesus” — in Greek, power is the same word as “the kingdom of God is not a matter of talk but of power” (4:20).",
-     "indices": [
+      17,
       18,
       19,
       20,
@@ -208,7 +203,7 @@
      ]
     },
     {
-     "text": "Paul writes to the church, “hand this man over to Satan for the destruction of the flesh” — in Greek, hand over is “give over” into another’s hands, and flesh is the root of “worldly” (3:1).",
+     "text": "Hand this man over to Satan for the destruction of the flesh.",
      "indices": [
       26,
       27,
@@ -225,17 +220,7 @@
      ]
     },
     {
-     "text": "Readers differ on “the destruction of the flesh”: some say suffering or death in the man’s body; others say the end of his fleshly ways. What is plain: the man is put out of the church.",
-     "indices": [
-      33,
-      34,
-      35,
-      36,
-      37
-     ]
-    },
-    {
-     "text": "Paul writes, “so that his spirit may be saved on the Day of the Lord” — in Greek, “the spirit,” so his is added, and the Day is the Day the fire will show (3:13). The aim is that he be saved.",
+     "text": "This is so that his spirit may be saved on the Day of the Lord.",
      "indices": [
       38,
       39,
@@ -261,11 +246,7 @@
    "scripture": "Your boasting is not good. Do you not know that a little leaven works through the whole batch of dough?",
    "lines": [
     {
-     "text": "Leaven is a bit of old fermented dough, kept back and mixed into new dough to make it rise.",
-     "indices": []
-    },
-    {
-     "text": "Paul writes to the church in Corinth, “Your boasting is not good” — in Greek, boasting is from the same root as “why do you boast” (4:7), and good is “fine,” “right.”",
+     "text": "Your boasting is not good.",
      "indices": [
       0,
       1,
@@ -275,7 +256,13 @@
      ]
     },
     {
-     "text": "Paul asks, “Do you not know that a little leaven works through the whole batch of dough?” — in Greek, works through is one word, “leavens”: a little spreads until it is in all of it.",
+     "text": "Leaven is yeast, which makes dough rise.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "A little leaven works through the whole batch of dough.",
      "indices": [
       5,
       6,
@@ -303,11 +290,7 @@
    "scripture": "Get rid of the old leaven, that you may be a new unleavened batch, as you really are. For Christ, our Passover lamb, has been sacrificed.",
    "lines": [
     {
-     "text": "The Passover was the feast when Israel killed a lamb and ate bread made without leaven, remembering how God brought them out of Egypt.",
-     "indices": []
-    },
-    {
-     "text": "Paul writes, “Get rid of the old leaven” — in Greek, get rid of is “clean out,” sweep it all away, and leaven is the same word as “a little leaven” (5:6).",
+     "text": "Get rid of the old leaven.",
      "indices": [
       0,
       1,
@@ -318,7 +301,13 @@
      ]
     },
     {
-     "text": "Paul writes, “that you may be a new unleavened batch, as you really are” — in Greek, “that you may be a new batch, just as you are unleavened”: Paul tells them to become what they already are.",
+     "text": "Unleavened means without yeast.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "Then you may be a new unleavened batch, as you really are.",
      "indices": [
       6,
       7,
@@ -335,7 +324,14 @@
      ]
     },
     {
-     "text": "Paul writes, “For Christ, our Passover lamb, has been sacrificed” — in Greek, “our Passover was sacrificed, Christ,” so lamb is added by the translation.",
+     "text": "The Passover lamb was killed so God's people would be spared.",
+     "indices": [
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Christ, our Passover lamb, has been sacrificed.",
      "indices": [
       18,
       19,
@@ -356,7 +352,7 @@
    "scripture": "Therefore let us keep the feast, not with the old bread, leavened with malice and wickedness, but with the unleavened bread of sincerity and of truth.",
    "lines": [
     {
-     "text": "Paul writes, “Therefore let us keep the feast” — in Greek, keep the feast is one word, “let us feast,” and therefore is “so that,” as in 3:21.",
+     "text": "Let us keep the feast.",
      "indices": [
       0,
       1,
@@ -367,7 +363,13 @@
      ]
     },
     {
-     "text": "Paul writes, “not with the old bread, leavened with malice and wickedness” — in Greek, “not with old leaven, nor with leaven of malice and wickedness,” so bread is the translation’s word; malice is ill will, and wickedness is evil that does harm.",
+     "text": "Malice is the wish to hurt others.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "Let us not keep it with the old bread of malice and wickedness.",
      "indices": [
       6,
       7,
@@ -382,7 +384,7 @@
      ]
     },
     {
-     "text": "Paul writes, “but with the unleavened bread of sincerity and of truth” — in Greek, sincerity is “pureness,” with nothing false mixed in.",
+     "text": "Let us keep it with the unleavened bread of sincerity and truth.",
      "indices": [
       16,
       17,
@@ -405,7 +407,7 @@
    "scripture": "I wrote you in my letter not to associate with sexually immoral people.",
    "lines": [
     {
-     "text": "Paul writes to the church in Corinth, “I wrote you in my letter not to associate with sexually immoral people” — in Greek, “in the letter,” an earlier one, so my is added; associate is “mix in together with,” and the sexually immoral are those who practice “sexual immorality” (5:1).",
+     "text": "Paul wrote you in his letter not to associate, keep company, with sexually immoral people.",
      "indices": [
       0,
       1,
@@ -431,11 +433,7 @@
    "scripture": "I was not including the sexually immoral of this world, or the greedy and swindlers, or idolaters. In that case you would have to leave this world.",
    "lines": [
     {
-     "text": "An idolater is one who worships idols, images made to be bowed down to in place of the living God.",
-     "indices": []
-    },
-    {
-     "text": "Paul writes, “I was not including the sexually immoral of this world” — in Greek, “not at all meaning the sexually immoral of this world,” those outside the church.",
+     "text": "Paul did not mean the sexually immoral of this world.",
      "indices": [
       0,
       1,
@@ -450,19 +448,36 @@
      ]
     },
     {
-     "text": "Paul writes, “or the greedy and swindlers, or idolaters” — in Greek, greedy is “one who wants more” than his share, and swindlers is “grabbers,” those who seize what is not theirs.",
+     "text": "Swindlers are people who cheat others.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "Paul did not mean the greedy and swindlers of this world.",
      "indices": [
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "Idolaters are people who worship idols, false gods.",
+     "indices": [
+      16
+     ]
+    },
+    {
+     "text": "Paul did not mean the idolaters of this world.",
+     "indices": [
       15,
       16
      ]
     },
     {
-     "text": "Paul writes, “In that case you would have to leave this world” — in Greek, “since then you would be bound to go out of the world,” so this is added.",
+     "text": "Then you would have to leave this world.",
      "indices": [
       17,
       18,
@@ -485,7 +500,7 @@
    "scripture": "But now I am writing you not to associate with anyone who claims to be a brother but is sexually immoral or greedy, an idolater or a verbal abuser, a drunkard or a swindler. With such a man do not even eat.",
    "lines": [
     {
-     "text": "Paul writes, “But now I am writing you not to associate with anyone who claims to be a brother” — in Greek, writing is “I wrote,” as in 5:9 (readers differ: some say Paul means this letter; others say the earlier one, now made plain), and claims to be is “is named”: one who carries the name of brother.",
+     "text": "Do not associate with anyone who claims to be a brother but is sexually immoral.",
      "indices": [
       0,
       1,
@@ -503,33 +518,60 @@
       13,
       14,
       15,
-      16
-     ]
-    },
-    {
-     "text": "Paul writes, “but is sexually immoral or greedy, an idolater or a verbal abuser, a drunkard or a swindler” — in Greek, verbal abuser is from the same root as “When we are vilified” (4:12), one who insults others.",
-     "indices": [
+      16,
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "Do not associate with a so-called brother who is greedy.",
+     "indices": [
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "Do not associate with a so-called brother who is an idolater.",
+     "indices": [
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "A verbal abuser is someone who hurts others with words.",
+     "indices": [
+      27,
+      28
+     ]
+    },
+    {
+     "text": "Do not associate with a so-called brother who is a verbal abuser.",
+     "indices": [
       25,
       26,
       27,
-      28,
+      28
+     ]
+    },
+    {
+     "text": "Do not associate with a so-called brother who is a drunkard.",
+     "indices": [
       29,
-      30,
+      30
+     ]
+    },
+    {
+     "text": "Do not associate with a so-called brother who is a swindler.",
+     "indices": [
       31,
       32,
       33
      ]
     },
     {
-     "text": "Paul writes, “With such a man do not even eat” — in Greek, eat is “eat together with,” to sit at the same table.",
+     "text": "With such a man do not even eat.",
      "indices": [
       34,
       35,
@@ -539,18 +581,6 @@
       39,
       40,
       41
-     ]
-    },
-    {
-     "text": "Paul writes that the line is drawn around one who is named a brother, not around those of this world (5:10).",
-     "indices": [
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16
      ]
     }
    ]
@@ -562,7 +592,7 @@
    "scripture": "What business of mine is it to judge those outside the church? Are you not to judge those inside?",
    "lines": [
     {
-     "text": "Paul asks, “What business of mine is it to judge those outside the church?” — in Greek, “what is it to me to judge those outside?” so the church is added, and judge is the same verb as “I have already pronounced judgment” (5:3).",
+     "text": "It is not Paul's business to judge those outside the church.",
      "indices": [
       0,
       1,
@@ -579,7 +609,7 @@
      ]
     },
     {
-     "text": "Paul asks the church in Corinth, “Are you not to judge those inside?” — in Greek, “do you not judge those inside?”",
+     "text": "Are you not to judge those inside?",
      "indices": [
       12,
       13,
@@ -599,7 +629,7 @@
    "scripture": "God will judge those outside. “Expel the wicked man from among you.”",
    "lines": [
     {
-     "text": "Paul writes, “God will judge those outside” — in Greek, the oldest copies have no accent marks, so the word can be read “judges” or “will judge”; either way, those outside are left to God.",
+     "text": "God will judge those outside.",
      "indices": [
       0,
       1,
@@ -609,7 +639,7 @@
      ]
     },
     {
-     "text": "Paul writes, “Expel the wicked man from among you” — words the Law gives again and again in Deuteronomy (as in 17:7); in Greek, expel is “lift out,” and wicked is from the same root as “wickedness” (5:8).",
+     "text": "Expel, put out, the wicked man from among you.",
      "indices": [
       5,
       6,

@@ -8,7 +8,13 @@
    "scripture": "By the rivers of Babylon we sat and wept when we remembered Zion.",
    "lines": [
     {
-     "text": "The psalm says, “By the rivers of Babylon we sat and wept when we remembered Zion.” — in Hebrew, “ʿal nahărôt bābel shām yāshabnû gam-bākînû bezokrēnû ʾet-tsiyyôn,” by the rivers of Babylon, there we sat, and we also wept, when we remembered Zion. Jerusalem had fallen. The temple was burned. God’s people were carried far away as captives. Sitting by foreign rivers, they could only cry for home.",
+     "text": "Babylon was the land where Israel was held captive.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "By the rivers of Babylon the captives sat and wept.",
      "indices": [
       0,
       1,
@@ -18,7 +24,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "They wept when they remembered Zion.",
+     "indices": [
       9,
       10,
       11,
@@ -35,7 +46,13 @@
    "scripture": "There on the willows we hung our harps, for there our captors requested a song; our tormentors demanded songs of joy: “Sing us a song of Zion.”",
    "lines": [
     {
-     "text": "The psalm says, “There on the willows we hung our harps,” — in Hebrew, “ʿal-ʿărābîm betôkāh tālînû kinnōrôtênû,” on the poplars in its midst we hung our lyres. The harps were made for joyful songs in the temple. Now they hung silent on the trees. There was no heart left to play.",
+     "text": "Willows are trees that grow by water.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "There the captives hung their harps on the willows.",
      "indices": [
       0,
       1,
@@ -48,7 +65,7 @@
      ]
     },
     {
-     "text": "The psalm says, “for there our captors requested a song; our tormentors demanded songs of joy: “Sing us a song of Zion.”” — in Hebrew, “kî shām sheʾēlûnû shôbênû dibrê-shîr wetôlālênû śimḥāh shîrû lānû mishshîr tsiyyôn,” for there our captors asked us for words of song, and our mockers for joy: sing to us from the song of Zion. The captors mocked them. Sing about your holy city now, they said, the city we destroyed. Their grief was turned into a joke.",
+     "text": "Their captors asked them for a song.",
      "indices": [
       8,
       9,
@@ -56,13 +73,23 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "Their tormentors demanded songs of joy.",
+     "indices": [
       15,
       16,
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "They said, \"Sing us a song of Zion.\"",
+     "indices": [
       21,
       22,
       23,
@@ -80,7 +107,7 @@
    "scripture": "How can we sing a song of the LORD in a foreign land?",
    "lines": [
     {
-     "text": "The psalm says, “How can we sing a song of the LORD in a foreign land?” — in Hebrew, “ʾêk nāshîr ʾet-shîr-yhwh ʿal ʾadmat nēkār,” how shall we sing the song of the LORD on foreign ground? The songs of Zion were not party songs. They were holy songs to God. They would not sing them as entertainment for those who mocked Him.",
+     "text": "The captives ask how they can sing a song of the LORD in a foreign land.",
      "indices": [
       0,
       1,
@@ -106,7 +133,7 @@
    "scripture": "If I forget you, O Jerusalem, may my right hand cease to function.",
    "lines": [
     {
-     "text": "The psalm says, “If I forget you, O Jerusalem, may my right hand cease to function.” — in Hebrew, “ʾim-ʾeshkāḥēk yerûshālāim tishkaḥ yemînî,” if I forget you, Jerusalem, let my right hand forget. The Hebrew plays on one word: if I forget, let my hand forget. The right hand plays the harp. The singer makes a vow. I would rather lose my skill than lose my love for God’s city.",
+     "text": "If the psalmist forgets Jerusalem, may his right hand stop working.",
      "indices": [
       0,
       1,
@@ -132,7 +159,7 @@
    "scripture": "May my tongue cling to the roof of my mouth if I do not remember you, if I do not exalt Jerusalem as my greatest joy!",
    "lines": [
     {
-     "text": "The psalm says, “May my tongue cling to the roof of my mouth if I do not remember you,” — in Hebrew, “tidbaq-leshônî leḥikkî ʾim-lōʾ ʾezkerēkî,” let my tongue stick to my palate if I do not remember you. The tongue sings. If it ever sings while forgetting Jerusalem, let it fall silent.",
+     "text": "May his tongue cling to the roof of his mouth if he does not remember Jerusalem.",
      "indices": [
       0,
       1,
@@ -153,7 +180,7 @@
      ]
     },
     {
-     "text": "The psalm says, “if I do not exalt Jerusalem as my greatest joy!” — in Hebrew, “ʾim-lōʾ ʾaʿăleh ʾet-yerûshālaim ʿal rōʾsh śimḥātî,” if I do not lift up Jerusalem above the head of my joy. Jerusalem was where God chose to meet His people. To set it above every joy was to set God first.",
+     "text": "May it be so if he does not exalt Jerusalem as his greatest joy.",
      "indices": [
       16,
       17,
@@ -176,11 +203,14 @@
    "scripture": "Remember, O LORD, the sons of Edom on the day Jerusalem fell: “Destroy it,” they said, “tear it down to its foundations!”",
    "lines": [
     {
-     "text": "The psalm says, “Remember, O LORD, the sons of Edom on the day Jerusalem fell:” — in Hebrew, “zekōr yhwh libnê ʾĕdôm ʾēt yôm yerûshālāim,” remember, LORD, against the sons of Edom the day of Jerusalem. Edom was a brother nation, descended from Esau. On Jerusalem’s worst day, they cheered for its ruin. The singer does not take revenge. He asks God to remember.",
+     "text": "Edom was a nation near Israel.",
      "indices": [
-      0,
-      1,
-      2,
+      6
+     ]
+    },
+    {
+     "text": "On the day Jerusalem fell, the sons of Edom said, \"Destroy it.\"",
+     "indices": [
       3,
       4,
       5,
@@ -189,22 +219,30 @@
       8,
       9,
       10,
-      11
-     ]
-    },
-    {
-     "text": "The psalm says, ““Destroy it,” they said, “tear it down to its foundations!”” — in Hebrew, “hāʾōmerîm ʿārû ʿārû ʿad hayyesôd bāh,” those saying, Strip it, strip it, down to the foundation in it! “ʿĀrû” means to lay bare. They wanted nothing left standing. Cruelty this deep is handed to God, the only fair judge.",
-     "indices": [
+      11,
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "They said, \"Tear it down to its foundations!\"",
+     "indices": [
       16,
       17,
       18,
       19,
       20,
       21
+     ]
+    },
+    {
+     "text": "The psalmist asks the LORD to remember what they did.",
+     "indices": [
+      0,
+      1,
+      2
      ]
     }
    ]
@@ -216,7 +254,7 @@
    "scripture": "O Daughter of Babylon, doomed to destruction, blessed is he who repays you as you have done to us.",
    "lines": [
     {
-     "text": "The psalm says, “O Daughter of Babylon, doomed to destruction,” — in Hebrew, “bat-bābel hashshedûdāh,” daughter of Babylon, the one to be devastated. “Daughter of Babylon” means the city and its people. Babylon looked unbeatable. But God had already said it would fall.",
+     "text": "Babylon is doomed to destruction.",
      "indices": [
       0,
       1,
@@ -228,7 +266,7 @@
      ]
     },
     {
-     "text": "The psalm says, “blessed is he who repays you as you have done to us.” — in Hebrew, “ʾashrê sheyshallem-lāk ʾet-gemûlēk sheggāmalt lānû,” happy is the one who repays you your deed that you dealt to us. This is a cry for justice, not a plan for revenge. The singer asks that Babylon receive what it gave. He leaves the repaying in God’s hands.",
+     "text": "Blessed is he who repays Babylon as it has done to Israel.",
      "indices": [
       7,
       8,
@@ -253,25 +291,7 @@
    "scripture": "Blessed is he who seizes your infants and dashes them against the rocks.",
    "lines": [
     {
-     "text": "The psalm says, “Blessed is he who seizes your infants and dashes them against the rocks.” — in Hebrew, “ʾashrê sheyyōʾḥēz wenippēts ʾet-ʿōlālayik ʾel-hassālaʿ,” happy is the one who seizes and shatters your little ones against the rock. These are terrible words. They come from people who had watched this very thing done to their own children. The psalm does not hide their pain. It shows a broken heart pouring out its rage to God instead of acting on it.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "The psalm gives these words to God and not to the hand of man. Nowhere does it tell anyone to do this. It is a prayer of grief, honestly spoken. God lets His hurting people tell Him everything, even their darkest feelings. Then He alone decides what justice will be.",
+     "text": "Blessed is he who seizes Babylon's infants and dashes them against the rocks.",
      "indices": [
       0,
       1,

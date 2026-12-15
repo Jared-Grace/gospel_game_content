@@ -8,11 +8,13 @@
    "scripture": "Now about food sacrificed to idols: We know that we all have knowledge. Knowledge puffs up, but love builds up.",
    "lines": [
     {
-     "text": "Food sacrificed to idols is meat offered to a false god at its temple, then eaten or sold.",
-     "indices": []
+     "text": "Idols are statues worshiped as false gods.",
+     "indices": [
+      5
+     ]
     },
     {
-     "text": "Paul writes, “Now about food sacrificed to idols” — in Greek, one word, “things sacrificed to idols”; idols is the same root as “idolaters” (5:10).",
+     "text": "Paul now speaks about food sacrificed to idols.",
      "indices": [
       0,
       1,
@@ -23,7 +25,7 @@
      ]
     },
     {
-     "text": "Paul writes, “We know that we all have knowledge” — in Greek, knowledge is the same word as “For in Him you have been enriched in every way, in all speech and all knowledge” (1:5).",
+     "text": "We know that we all have knowledge.",
      "indices": [
       6,
       7,
@@ -35,23 +37,16 @@
      ]
     },
     {
-     "text": "Readers differ: some say “we all have knowledge” quotes the church’s letter, as in 7:1; others say Paul says it himself. What is plain: Paul answers it with a “but” about love.",
-     "indices": [
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "Paul writes, “Knowledge puffs up, but love builds up” — in Greek, puffs up is the same word as “Then you will not take pride in one man over another” (4:6), and builds up is “builds a house,” the same root as “I laid a foundation as an expert builder” (3:10).",
+     "text": "Knowledge puffs up, makes people proud.",
      "indices": [
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "Love builds up.",
+     "indices": [
       16,
       17,
       18,
@@ -67,7 +62,7 @@
    "scripture": "The one who thinks he knows something does not yet know as he ought to know.",
    "lines": [
     {
-     "text": "Paul writes, “The one who thinks he knows something does not yet know as he ought to know” — in Greek, “if anyone thinks,” the same words as “If any of you thinks he is wise in this age” (3:18); knows, know and to know are all from the same root as “knowledge” (8:1).",
+     "text": "The one who thinks he knows something does not yet know as he ought to know.",
      "indices": [
       0,
       1,
@@ -96,7 +91,7 @@
    "scripture": "But the one who loves God is known by God.",
    "lines": [
     {
-     "text": "Paul writes, “But the one who loves God is known by God” — in Greek, loves is the verb form of “love builds up” (8:1), and known is the same root as “knowledge” (8:1), but turned around: not he knows, but he is known.",
+     "text": "The one who loves God is known by God.",
      "indices": [
       0,
       1,
@@ -105,14 +100,6 @@
       4,
       5,
       6,
-      7,
-      8,
-      9
-     ]
-    },
-    {
-     "text": "In Greek, “known by Him,” so the second God is the translation’s. Manuscripts differ here: a few leave out “God” and “by Him.”",
-     "indices": [
       7,
       8,
       9
@@ -127,11 +114,7 @@
    "scripture": "So about eating food sacrificed to idols: We know that an idol is nothing at all in the world, and that there is no God but one.",
    "lines": [
     {
-     "text": "An idol is a carved image worshiped as a god.",
-     "indices": []
-    },
-    {
-     "text": "Paul writes, “So about eating food sacrificed to idols” — in Greek, food sacrificed to idols is the same word as in 8:1, and eating is “the eating.”",
+     "text": "Paul speaks about eating food sacrificed to idols.",
      "indices": [
       0,
       1,
@@ -143,7 +126,7 @@
      ]
     },
     {
-     "text": "Paul writes, “We know that an idol is nothing at all in the world” — in Greek, “no idol is anything in the world,” and nothing is the same word as “Circumcision is nothing” (7:19).",
+     "text": "We know that an idol is nothing at all in the world.",
      "indices": [
       7,
       8,
@@ -160,7 +143,7 @@
      ]
     },
     {
-     "text": "Paul writes, “and that there is no God but one” — in Greek, “no one is God except one,” the confession of Israel that the LORD is one (Deuteronomy 6:4).",
+     "text": "We know that there is no God but one.",
      "indices": [
       19,
       20,
@@ -182,7 +165,7 @@
    "scripture": "For even if there are so-called gods, whether in heaven or on earth (as there are many so-called gods and lords), yet for us there is but one God, the Father, from whom all things came and for whom we exist. And there is but one Lord, Jesus Christ, through whom all things came and through whom we exist.",
    "lines": [
     {
-     "text": "Paul writes, “For even if there are so-called gods, whether in heaven or on earth” — in Greek, so-called is “being called,” spoken of as gods, which is not the same as being God (8:4).",
+     "text": "There are so-called gods in heaven or on earth.",
      "indices": [
       0,
       1,
@@ -201,7 +184,7 @@
      ]
     },
     {
-     "text": "Paul writes, “(as there are many so-called gods and lords)” — in Greek, “just as there are many gods and many lords,” so the second so-called is added.",
+     "text": "There are many so-called gods and lords.",
      "indices": [
       14,
       15,
@@ -215,7 +198,7 @@
      ]
     },
     {
-     "text": "Paul writes, “yet for us there is but one God, the Father, from whom all things came and for whom we exist” — in Greek, “one God the Father, out of whom are all things, and we into Him”: all things come from Him, and we are for Him.",
+     "text": "Yet for us there is but one God, the Father.",
      "indices": [
       23,
       24,
@@ -226,12 +209,22 @@
       29,
       30,
       31,
-      32,
+      32
+     ]
+    },
+    {
+     "text": "All things came from the Father.",
+     "indices": [
       33,
       34,
       35,
       36,
-      37,
+      37
+     ]
+    },
+    {
+     "text": "We exist for the Father.",
+     "indices": [
       38,
       39,
       40,
@@ -240,7 +233,7 @@
      ]
     },
     {
-     "text": "Paul writes, “And there is but one Lord, Jesus Christ, through whom all things came and through whom we exist” — in Greek, “through whom are all things, and we through Him”: all things were made through Jesus Christ.",
+     "text": "There is but one Lord, Jesus Christ.",
      "indices": [
       43,
       44,
@@ -249,28 +242,27 @@
       47,
       48,
       49,
-      50,
+      50
+     ]
+    },
+    {
+     "text": "All things came through Jesus Christ.",
+     "indices": [
       51,
       52,
       53,
       54,
-      55,
+      55
+     ]
+    },
+    {
+     "text": "We exist through Jesus Christ.",
+     "indices": [
       56,
       57,
       58,
       59,
       60
-     ]
-    },
-    {
-     "text": "Paul writes “one God” and “one Lord” side by side, right after “there is no God but one” (8:4): against the many gods and lords, the church has one God, the Father, and one Lord, Jesus Christ.",
-     "indices": [
-      28,
-      29,
-      30,
-      46,
-      47,
-      48
      ]
     }
    ]
@@ -282,11 +274,7 @@
    "scripture": "But not everyone has this knowledge. Some people are still so accustomed to idols that they eat such food as if it were sacrificed to an idol. And since their conscience is weak, it is defiled.",
    "lines": [
     {
-     "text": "The conscience is the inner sense that tells a person what is right and wrong, and judges what he does.",
-     "indices": []
-    },
-    {
-     "text": "Paul writes, “But not everyone has this knowledge” — in Greek, “the knowledge is not in all,” the same word as “we all have knowledge” (8:1): not all truly have it.",
+     "text": "Not everyone has this knowledge.",
      "indices": [
       0,
       1,
@@ -297,7 +285,13 @@
      ]
     },
     {
-     "text": "Paul writes, “Some people are still so accustomed to idols that they eat such food as if it were sacrificed to an idol” — in Greek, “by their habit of the idol until now,” and food sacrificed to an idol is the same word as in 8:1. Manuscripts differ here: some read “with a conscience of the idol.”",
+     "text": "Accustomed means used to something.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "Some people are still so accustomed to idols.",
      "indices": [
       6,
       7,
@@ -306,7 +300,12 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "They eat such food as if it were sacrificed to an idol.",
+     "indices": [
       14,
       15,
       16,
@@ -323,14 +322,19 @@
      ]
     },
     {
-     "text": "Paul writes, “And since their conscience is weak, it is defiled” — in Greek, weak is the same root as “the weakness of God” (1:25), and defiled is “stained,” made dirty.",
+     "text": "Their conscience is weak.",
      "indices": [
       27,
       28,
       29,
       30,
       31,
-      32,
+      32
+     ]
+    },
+    {
+     "text": "Their conscience is defiled, made dirty.",
+     "indices": [
       33,
       34,
       35
@@ -345,7 +349,7 @@
    "scripture": "But food does not bring us closer to God: We are no worse if we do not eat, and no better if we do.",
    "lines": [
     {
-     "text": "Paul writes, “But food does not bring us closer to God” — in Greek, food is the same word as “Food for the stomach” (6:13), and bring us closer is “will present us,” stand us before God.",
+     "text": "Food does not bring us closer to God.",
      "indices": [
       0,
       1,
@@ -359,7 +363,7 @@
      ]
     },
     {
-     "text": "Paul writes, “We are no worse if we do not eat, and no better if we do” — in Greek, worse is “we lack,” the same word as “you do not lack any spiritual gift” (1:7), and better is “we have more than enough.”",
+     "text": "We are no worse if we do not eat.",
      "indices": [
       9,
       10,
@@ -369,7 +373,12 @@
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "We are no better if we do eat.",
+     "indices": [
       18,
       19,
       20,
@@ -387,11 +396,14 @@
    "scripture": "Be careful, however, that your freedom does not become a stumbling block to the weak.",
    "lines": [
     {
-     "text": "A stumbling block is something in the road that makes a person trip and fall.",
-     "indices": []
+     "text": "A stumbling block is something that makes a person trip and fall.",
+     "indices": [
+      10,
+      11
+     ]
     },
     {
-     "text": "Paul writes, “Be careful, however, that your freedom does not become a stumbling block to the weak” — in Greek, be careful is “watch,” and freedom is “this authority of yours,” the same word as “with control over his will” (7:37), a different word from “free” (7:39); the weak are those whose “conscience is weak” (8:7).",
+     "text": "Be careful that your freedom does not become a stumbling block to the weak.",
      "indices": [
       0,
       1,
@@ -419,7 +431,7 @@
    "scripture": "For if someone with a weak conscience sees you who are well informed eating in an idol’s temple, will he not be encouraged to eat food sacrificed to idols?",
    "lines": [
     {
-     "text": "Paul asks, “For if someone with a weak conscience sees you who are well informed eating in an idol’s temple” — in Greek, well informed is “having knowledge,” the same word as in 8:1, and eating is “reclining at table,” sitting down to a meal in the idol’s house.",
+     "text": "Someone with a weak conscience may see you eating in an idol's temple.",
      "indices": [
       0,
       1,
@@ -430,10 +442,6 @@
       6,
       7,
       8,
-      9,
-      10,
-      11,
-      12,
       13,
       14,
       15,
@@ -442,7 +450,16 @@
      ]
     },
     {
-     "text": "Paul asks, “will he not be encouraged to eat food sacrificed to idols?” — in Greek, encouraged is “built up,” the same word as “love builds up” (8:1): here knowledge without love “builds up” the weak man toward the wrong thing.",
+     "text": "You are well informed.",
+     "indices": [
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Will he not be encouraged to eat food sacrificed to idols?",
      "indices": [
       18,
       19,
@@ -466,33 +483,26 @@
    "scripture": "So this weak brother, for whom Christ died, is destroyed by your knowledge.",
    "lines": [
     {
-     "text": "Paul writes, “So this weak brother, for whom Christ died, is destroyed by your knowledge” — in Greek, destroyed is “is perishing,” the same word as “foolishness to those who are perishing” (1:18), and by is “in,” the same knowledge as in 8:1.",
+     "text": "Christ died for this weak brother.",
+     "indices": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "This weak brother is destroyed by your knowledge.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
-      5,
-      6,
-      7,
       8,
       9,
       10,
       11,
       12
-     ]
-    },
-    {
-     "text": "A warning in love: Christ died for this weak brother. A freedom that is right in itself can still bring to ruin the one Christ died to save.",
-     "indices": [
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9
      ]
     }
    ]
@@ -504,7 +514,7 @@
    "scripture": "By sinning against your brothers in this way and wounding their weak conscience, you sin against Christ.",
    "lines": [
     {
-     "text": "Paul writes, “By sinning against your brothers in this way and wounding their weak conscience” — in Greek, sinning against is “sinning into,” the same words as “sins against his own body” (6:18), and wounding is “striking, beating.”",
+     "text": "You may sin against your brothers in this way.",
      "indices": [
       0,
       1,
@@ -513,7 +523,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "You may wound, hurt, their weak conscience.",
+     "indices": [
       8,
       9,
       10,
@@ -522,7 +537,7 @@
      ]
     },
     {
-     "text": "Paul writes, “you sin against Christ” — in Greek, “into Christ you sin”: a blow to the weak brother lands on Christ.",
+     "text": "Then you sin against Christ.",
      "indices": [
       13,
       14,
@@ -539,7 +554,7 @@
    "scripture": "Therefore, if what I eat causes my brother to stumble, I will never eat meat again, so that I will not cause him to stumble.",
    "lines": [
     {
-     "text": "Paul writes, “Therefore, if what I eat causes my brother to stumble” — in Greek, what I eat is “food,” the same word as in 8:8, and causes to stumble is the verb of “a stumbling block to Jews” (1:23), a trap that trips him up; a different word from “stumbling block” (8:9).",
+     "text": "What Paul eats may cause his brother to stumble, to fall into sin.",
      "indices": [
       0,
       1,
@@ -554,14 +569,19 @@
      ]
     },
     {
-     "text": "Paul writes, “I will never eat meat again, so that I will not cause him to stumble” — in Greek, “I will surely not eat meats, into the age,” the strongest no: Paul would give up meat for good rather than trip his brother.",
+     "text": "Then Paul will never eat meat again.",
      "indices": [
       10,
       11,
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "So Paul will not cause him to stumble.",
+     "indices": [
       16,
       17,
       18,

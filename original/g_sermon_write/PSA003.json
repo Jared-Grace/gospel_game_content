@@ -8,7 +8,7 @@
    "scripture": "A Psalms of David, when he fled from his son Absalom.",
    "lines": [
     {
-     "text": "The psalm’s title says, “A Psalm of David” — in Hebrew, psalm is “mizmôr,” a song sung with music, and “of David” is “ledāwid,” a word that can mean by David, for David, or belonging to David. This is a song that carries David’s name.",
+     "text": "This is a psalm of David.",
      "indices": [
       0,
       1,
@@ -17,7 +17,7 @@
      ]
     },
     {
-     "text": "The psalm’s title says, “when he fled from his son Absalom” — in Hebrew, fled is “bārah,” to run away, and “from” is “mippenê,” from the face of, from before. The song comes from a time when David ran from his own son.",
+     "text": "David wrote it when he fled from his son Absalom.",
      "indices": [
       4,
       5,
@@ -37,7 +37,7 @@
    "scripture": "O LORD, how my foes have increased! How many rise up against me!",
    "lines": [
     {
-     "text": "The psalm says, “O LORD, how my foes have increased!” — in Hebrew, increased is “rabbû,” to become many, and foes are “tsāray,” those who press hard on me. The singer turns straight to the LORD and tells Him how many enemies there are.",
+     "text": "David cried to the LORD that his foes, his enemies, had increased.",
      "indices": [
       0,
       1,
@@ -49,7 +49,7 @@
      ]
     },
     {
-     "text": "The psalm says, “How many rise up against me!” — in Hebrew, “many,” “rabbîm,” the same root again, and rise up is “qāmîm,” the same word as “the wicked will not stand in the judgment” (1:5). Enemies keep rising against him, more and more of them.",
+     "text": "Many rise up against David.",
      "indices": [
       7,
       8,
@@ -69,17 +69,12 @@
    "scripture": "Many say of me, “God will not deliver him.” Selah But You, O LORD, are a shield around me, my glory, and the One who lifts my head.",
    "lines": [
     {
-     "text": "The psalm says, “Many say of me” — in Hebrew, “many are saying of my soul,” “lenapshî,” with “many,” “rabbîm,” once more. The crowd of enemies does not only rise up; they talk about him.",
+     "text": "Many say of David, \"God will not deliver him.\"",
      "indices": [
       0,
       1,
       2,
-      3
-     ]
-    },
-    {
-     "text": "The psalm says, “God will not deliver him.” — in Hebrew, “there is no salvation for him in God,” and deliver is “yeshûʿāh,” salvation, rescue. This is what the enemies say: that even God will not save him.",
-     "indices": [
+      3,
       4,
       5,
       6,
@@ -88,13 +83,13 @@
      ]
     },
     {
-     "text": "The psalm says, “Selah” — in Hebrew, “selāh,” a word whose meaning is not known for sure; many take it as a pause in the song. Here it stands after the enemies’ words, before the singer answers.",
+     "text": "Selah is a word for a pause in the song.",
      "indices": [
       9
      ]
     },
     {
-     "text": "The psalm says, “But You, O LORD, are a shield around me” — in Hebrew, “But You,” “weʾattāh,” LORD, are a shield, “māgēn,” around me, “baʿădî.” Against the crowd’s words, the singer turns to the LORD, who covers him like a shield.",
+     "text": "The LORD is a shield around David.",
      "indices": [
       10,
       11,
@@ -108,10 +103,15 @@
      ]
     },
     {
-     "text": "The psalm says, “my glory, and the One who lifts my head” — in Hebrew, glory is “kābôd,” weight, honor, and lifts is “mērîm,” the One raising up my head, “rōʾshî.” The LORD is his honor, and the One who lifts his head up.",
+     "text": "The LORD is David's glory.",
      "indices": [
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "The LORD lifts David's head.",
+     "indices": [
       21,
       22,
       23,
@@ -131,7 +131,7 @@
    "scripture": "To the LORD I cry aloud, and He answers me from His holy mountain. Selah I lie down and sleep; I wake again, for the LORD sustains me.",
    "lines": [
     {
-     "text": "The psalm says, “To the LORD I cry aloud” — in Hebrew, “with my voice,” “qôlî,” to the LORD I call, “ʾeqrāʾ.” With enemies all around, the singer calls out loud to the LORD.",
+     "text": "David cries aloud to the LORD.",
      "indices": [
       0,
       1,
@@ -142,7 +142,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and He answers me from His holy mountain” — in Hebrew, “and He answered me,” “wayyaʿănēnî,” from the mountain of His holiness, the same words as “upon My holy mountain” (2:6). The LORD answers from the place where He set His King.",
+     "text": "The LORD answers him from His holy mountain.",
      "indices": [
       6,
       7,
@@ -151,30 +151,30 @@
       10,
       11,
       12,
-      13
-     ]
-    },
-    {
-     "text": "The psalm says, “Selah” — again “selāh,” a word whose meaning is not known for sure, often taken as a pause. It stands after the LORD’s answer.",
-     "indices": [
+      13,
       14
      ]
     },
     {
-     "text": "The psalm says, “I lie down and sleep; I wake again” — in Hebrew, “I lay down,” “shākabtî,” “and I slept,” “and I awoke,” “hĕqîtsôtî,” told as things that already happened. Even with enemies all around, he slept and woke up again.",
+     "text": "David lies down and sleeps.",
      "indices": [
       15,
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "David wakes again.",
+     "indices": [
       20,
       21,
       22
      ]
     },
     {
-     "text": "The psalm says, “for the LORD sustains me” — in Hebrew, sustains is “yismekēnî,” He holds me up, He keeps supporting me. Through the night it was the LORD who held him.",
+     "text": "The LORD sustains him, holds him up.",
      "indices": [
       23,
       24,
@@ -192,17 +192,12 @@
    "scripture": "I will not fear the myriads set against me on every side.",
    "lines": [
     {
-     "text": "The psalm says, “I will not fear” — in Hebrew, “lōʾ ʾîrāʾ,” I will not be afraid. After a night of sleep in the LORD’s keeping, the singer says he will not be afraid.",
+     "text": "David will not fear the myriads, the great crowds, set against him on every side.",
      "indices": [
       0,
       1,
       2,
-      3
-     ]
-    },
-    {
-     "text": "The psalm says, “the myriads set against me on every side” — in Hebrew, myriads are “ribebôt ʿām,” tens of thousands of people, who have set themselves, “shātû,” against me all around, “sābîb.” However many surround him, he will not fear them.",
-     "indices": [
+      3,
       4,
       5,
       6,
@@ -222,16 +217,11 @@
    "scripture": "Arise, O LORD! Save me, O my God! Strike all my enemies on the jaw; break the teeth of the wicked.",
    "lines": [
     {
-     "text": "The psalm says, “Arise, O LORD!” — in Hebrew, arise is “qûmāh,” the same word as “How many rise up against me!” (3:1). Many rise against him, so he asks the LORD to rise.",
+     "text": "David asks the LORD to arise and save him.",
      "indices": [
       0,
       1,
-      2
-     ]
-    },
-    {
-     "text": "The psalm says, “Save me, O my God!” — in Hebrew, save me is “hôshîʿēnî,” from the same root as “God will not deliver him” (3:2), “yeshûʿāh.” The enemies said God would not save him; he asks his God to save him.",
-     "indices": [
+      2,
       3,
       4,
       5,
@@ -240,7 +230,7 @@
      ]
     },
     {
-     "text": "The psalm says, “Strike all my enemies on the jaw; break the teeth of the wicked.” — in Hebrew, “for You have struck,” “hikkîtā,” all my enemies on the jaw, “leḥî,” and “You have broken,” “shibbartā,” the teeth of the wicked. The mouths that spoke against him are struck and their teeth broken.",
+     "text": "David asks God to strike all his enemies on the jaw.",
      "indices": [
       8,
       9,
@@ -248,7 +238,12 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "David asks God to break the teeth of the wicked.",
+     "indices": [
       15,
       16,
       17,
@@ -256,10 +251,6 @@
       19,
       20
      ]
-    },
-    {
-     "text": "Readers differ: the Hebrew verbs “struck” and “broken” are written as done; some read them as what the LORD has already done before, others as a prayer spoken as if it were already done. What is plain: he trusts the LORD to deal with the wicked.",
-     "indices": []
     }
    ]
   },
@@ -270,7 +261,7 @@
    "scripture": "Salvation belongs to the LORD; may Your blessing be on Your people. Selah",
    "lines": [
     {
-     "text": "The psalm says, “Salvation belongs to the LORD” — in Hebrew, “to the LORD is the salvation,” “hayshûʿāh,” the same word as “God will not deliver him” (3:2). The enemies said there was no salvation for him; he answers that salvation is the LORD’s.",
+     "text": "Salvation belongs to the LORD.",
      "indices": [
       0,
       1,
@@ -280,7 +271,7 @@
      ]
     },
     {
-     "text": "The psalm says, “may Your blessing be on Your people” — in Hebrew, blessing is “berākāh,” good given by the LORD, and people is “ʿam,” the same word as “the myriads” of people (3:6). The prayer that began with him alone ends with a blessing asked for all the LORD’s people.",
+     "text": "David prays for the LORD's blessing on His people.",
      "indices": [
       5,
       6,
@@ -288,12 +279,7 @@
       8,
       9,
       10,
-      11
-     ]
-    },
-    {
-     "text": "The psalm says, “Selah” — “selāh” closes the psalm, its meaning not known for sure. The song ends on the LORD’s salvation and His blessing.",
-     "indices": [
+      11,
       12
      ]
     }

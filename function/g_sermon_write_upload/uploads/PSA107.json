@@ -8,7 +8,7 @@
    "scripture": "Give thanks to the LORD, for He is good; His loving devotion endures forever.",
    "lines": [
     {
-     "text": "The psalm says, “Give thanks to the LORD, for He is good; His loving devotion endures forever.” — in Hebrew, “hôdû layhwh kî-ṭôb kî leʿôlām ḥasdô,” thank the LORD, for He is good, for His covenant love is forever. This opens the fifth book of the Psalms. It begins with the same words that opened Psalm 106. Compare “Hallelujah! Give thanks to the LORD, for He is good; His loving devotion endures forever.” (106:1).",
+     "text": "Give thanks to the LORD, for He is good.",
      "indices": [
       0,
       1,
@@ -18,7 +18,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "His loving devotion endures forever.",
+     "indices": [
       9,
       10,
       11,
@@ -36,7 +41,14 @@
    "scripture": "Let the redeemed of the LORD say so, whom He has redeemed from the hand of the enemy and gathered from the lands, from east and west, from north and south.",
    "lines": [
     {
-     "text": "The psalm says, “Let the redeemed of the LORD say so, whom He has redeemed from the hand of the enemy and gathered from the lands, from east and west, from north and south.” — in Hebrew, “yōʾmerû geʾûlê yhwh ʾăsher geʾālām miyyad-tsār ûmēʾărātsôt qibbetsām mimmizrāḥ ûmimmaʿărāb mitstsāpôn ûmiyyām,” let the redeemed of the LORD say it, whom He redeemed from the hand of the foe and gathered from the lands, from sunrise and sunset, from north and from the sea. Psalm 106 ended with “gather us.” Here the gathered ones speak. The Hebrew says “from the sea” for south; the BSB gives the sense.",
+     "text": "To redeem means to rescue or buy back.",
+     "indices": [
+      2,
+      11
+     ]
+    },
+    {
+     "text": "Let the redeemed of the LORD say so.",
      "indices": [
       0,
       1,
@@ -45,7 +57,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "He has redeemed them from the hand of the enemy.",
+     "indices": [
       8,
       9,
       10,
@@ -55,12 +72,22 @@
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "He has gathered them from the lands.",
+     "indices": [
       18,
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "He gathered them from east and west, from north and south.",
+     "indices": [
       23,
       24,
       25,
@@ -80,13 +107,18 @@
    "scripture": "Some wandered in desert wastelands, finding no path to a city in which to dwell.",
    "lines": [
     {
-     "text": "The psalm says, “Some wandered in desert wastelands, finding no path to a city in which to dwell.” — in Hebrew, “tāʿû bammidbār bîshîmôn dārek ʿîr môshāb lōʾ mātsāʾû,” they wandered in the wilderness, in a wasteland of a way; a city to live in they did not find. The first of four pictures of trouble. These are the lost, with no home and no road.",
+     "text": "Some wandered in desert wastelands.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "They found no path to a city in which to dwell.",
+     "indices": [
       5,
       6,
       7,
@@ -108,13 +140,18 @@
    "scripture": "They were hungry and thirsty; their soul fainted within them.",
    "lines": [
     {
-     "text": "The psalm says, “They were hungry and thirsty; their soul fainted within them.” — in Hebrew, “reʿēbîm gam-tsemēʾîm napshām bāhem tiṭʿaṭṭāp,” hungry, and thirsty too; their soul grew faint within them. The body’s need reached the soul. They had nothing left.",
+     "text": "They were hungry and thirsty.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Their soul fainted within them.",
+     "indices": [
       5,
       6,
       7,
@@ -131,7 +168,7 @@
    "scripture": "Then they cried out to the LORD in their trouble, and He delivered them from their distress.",
    "lines": [
     {
-     "text": "The psalm says, “Then they cried out to the LORD in their trouble, and He delivered them from their distress.” — in Hebrew, “wayyitsʿăqû ʾel-yhwh batstsar lāhem mimmetsûqôtêhem yatstsîlēm,” and they cried to the LORD in the trouble they had; from their straits He delivered them. This line comes back four times in the psalm. Each kind of trouble ends the same way: a cry, and God answers.",
+     "text": "Then they cried out to the LORD in their trouble.",
      "indices": [
       0,
       1,
@@ -142,7 +179,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "He delivered them from their distress.",
+     "indices": [
       10,
       11,
       12,
@@ -161,7 +203,7 @@
    "scripture": "He led them on a straight path to reach a city where they could live.",
    "lines": [
     {
-     "text": "The psalm says, “He led them on a straight path to reach a city where they could live.” — in Hebrew, “wayyadrîkēm bederek yeshārāh lāleket ʾel-ʿîr môshāb,” and He made them walk in a straight way, to go to a city to live in. They had found “no path” (verse 4). God gave them a straight one. The lost were brought home.",
+     "text": "He led them on a straight path.",
      "indices": [
       0,
       1,
@@ -169,7 +211,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "They reached a city where they could live.",
+     "indices": [
       7,
       8,
       9,
@@ -189,7 +236,7 @@
    "scripture": "Let them give thanks to the LORD for His loving devotion and His wonders to the sons of men.",
    "lines": [
     {
-     "text": "The psalm says, “Let them give thanks to the LORD for His loving devotion and His wonders to the sons of men.” — in Hebrew, “yôdû layhwh ḥasdô weniplʾôtāyw libnê ʾādām,” let them thank the LORD for His covenant love, and His wonders for the children of man. This is the second refrain, also repeated four times. Rescue should end in thanks.",
+     "text": "Let them give thanks to the LORD for His loving devotion.",
      "indices": [
       0,
       1,
@@ -201,7 +248,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Let them give thanks for His wonders to the sons of men.",
+     "indices": [
       11,
       12,
       13,
@@ -221,13 +273,18 @@
    "scripture": "For He satisfies the thirsty and fills the hungry with good things.",
    "lines": [
     {
-     "text": "The psalm says, “For He satisfies the thirsty and fills the hungry with good things.” — in Hebrew, “kî-hiśbîaʿ nepesh shōqēqāh wenepesh reʿēbāh milleʾ-ṭôb,” for He satisfied the longing soul, and the hungry soul He filled with good. The Hebrew speaks of the “soul” that longs and hungers. God fills more than the stomach.",
+     "text": "He satisfies the thirsty.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "He fills the hungry with good things.",
+     "indices": [
       5,
       6,
       7,
@@ -247,7 +304,7 @@
    "scripture": "Some sat in darkness and in the shadow of death, prisoners in affliction and chains, because they rebelled against the words of God and despised the counsel of the Most High.",
    "lines": [
     {
-     "text": "The psalm says, “Some sat in darkness and in the shadow of death, prisoners in affliction and chains” — in Hebrew, “yōshebê ḥōshek wetsalmāwet ʾăsîrê ʿŏnî ûbarzel,” sitters in darkness and deep shadow, prisoners of affliction and iron. The second picture: the prisoners. They could not move and could not see.",
+     "text": "Some sat in darkness and in the shadow of death.",
      "indices": [
       0,
       1,
@@ -258,7 +315,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "They were prisoners in affliction and chains.",
+     "indices": [
       10,
       11,
       12,
@@ -267,7 +329,7 @@
      ]
     },
     {
-     "text": "The psalm says, “because they rebelled against the words of God and despised the counsel of the Most High.” — in Hebrew, “kî-himrû ʾimrê-ʾēl waʿătsat ʿelyôn nāʾātsû,” for they rebelled against the sayings of God and spurned the counsel of the Most High. Their prison was their own doing. Yet even these were not beyond God’s help.",
+     "text": "They had rebelled against the words of God.",
      "indices": [
       15,
       16,
@@ -276,7 +338,18 @@
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "Counsel means advice.",
+     "indices": [
+      26
+     ]
+    },
+    {
+     "text": "They had despised the counsel of the Most High.",
+     "indices": [
       23,
       24,
       25,
@@ -296,7 +369,7 @@
    "scripture": "He humbled their hearts with hard labor; they stumbled, and there was no one to help.",
    "lines": [
     {
-     "text": "The psalm says, “He humbled their hearts with hard labor; they stumbled, and there was no one to help.” — in Hebrew, “wayyakhnaʿ beʿāmāl libbām kāshelû weʾên ʿōzēr,” and He brought their heart low with toil; they stumbled, and there was no helper. God used the hardship to humble them. When no one else could help, they turned to Him.",
+     "text": "He humbled their hearts with hard labor.",
      "indices": [
       0,
       1,
@@ -304,7 +377,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "They stumbled, and there was no one to help.",
+     "indices": [
       7,
       8,
       9,
@@ -325,7 +403,7 @@
    "scripture": "Then they cried out to the LORD in their trouble, and He saved them from their distress.",
    "lines": [
     {
-     "text": "The psalm says, “Then they cried out to the LORD in their trouble, and He saved them from their distress.” — in Hebrew, “wayyizʿăqû ʾel-yhwh batstsar lāhem mimmetsuqôtêhem yôshîʿēm,” and they cried to the LORD in their trouble; from their straits He saved them. The rebels cried the same cry as the lost. God gave them the same answer. He does not refuse those whose trouble was their own fault.",
+     "text": "Then they cried out to the LORD in their trouble.",
      "indices": [
       0,
       1,
@@ -336,7 +414,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "He saved them from their distress.",
+     "indices": [
       10,
       11,
       12,
@@ -355,7 +438,7 @@
    "scripture": "He brought them out of darkness and the shadow of death and broke away their chains.",
    "lines": [
     {
-     "text": "The psalm says, “He brought them out of darkness and the shadow of death and broke away their chains.” — in Hebrew, “yôtsîʾēm mēḥōshek wetsalmāwet ûmôserôtêhem yenattēq,” He brought them out of darkness and deep shadow, and tore apart their bonds. Darkness gave way to light. Chains gave way to freedom.",
+     "text": "He brought them out of darkness and the shadow of death.",
      "indices": [
       0,
       1,
@@ -367,7 +450,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "He broke away their chains.",
+     "indices": [
       11,
       12,
       13,
@@ -384,7 +472,7 @@
    "scripture": "Let them give thanks to the LORD for His loving devotion and His wonders to the sons of men.",
    "lines": [
     {
-     "text": "The psalm says, “Let them give thanks to the LORD for His loving devotion and His wonders to the sons of men.” — in Hebrew, “yôdû layhwh ḥasdô weniplʾôtāyw libnê ʾādām,” let them thank the LORD for His covenant love and His wonders for the children of man. Freed prisoners have the same reason to give thanks as the lost who were found.",
+     "text": "Let them give thanks to the LORD for His loving devotion.",
      "indices": [
       0,
       1,
@@ -396,7 +484,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Let them give thanks for His wonders to the sons of men.",
+     "indices": [
       11,
       12,
       13,
@@ -416,7 +509,7 @@
    "scripture": "For He has broken down the gates of bronze and cut through the bars of iron.",
    "lines": [
     {
-     "text": "The psalm says, “For He has broken down the gates of bronze and cut through the bars of iron.” — in Hebrew, “kî-shibbar daltôt neḥōshet ûberîḥê barzel giddēaʿ,” for He shattered doors of bronze and hacked through bars of iron. No prison is too strong for Him. The strongest locks men make cannot hold against God.",
+     "text": "He has broken down the gates of bronze.",
      "indices": [
       0,
       1,
@@ -426,7 +519,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "He has cut through the bars of iron.",
+     "indices": [
       9,
       10,
       11,
@@ -445,13 +543,18 @@
    "scripture": "Fools, in their rebellious ways, and through their iniquities, suffered affliction.",
    "lines": [
     {
-     "text": "The psalm says, “Fools, in their rebellious ways, and through their iniquities, suffered affliction.” — in Hebrew, “ʾĕwilîm midderek pishʿām ûmēʿăwōnōtêhem yitʿannû,” fools, because of the way of their transgression and because of their iniquities, were afflicted. The third picture: the sick. Their sickness came by the road of their own sin.",
+     "text": "Fools were rebellious in their ways.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Through their iniquities, their sins, fools suffered affliction.",
+     "indices": [
       5,
       6,
       7,
@@ -469,19 +572,25 @@
    "scripture": "They loathed all food and drew near to the gates of death.",
    "lines": [
     {
-     "text": "The psalm says, “They loathed all food and drew near to the gates of death.” — in Hebrew, “kol-ʾōkel tetaʿēb napshām wayyaggîʿû ʿad-shaʿărê māwet,” their soul loathed all food, and they reached the gates of death. They were so sick they could not eat. Death stood at the door.",
+     "text": "They loathed, hated, all food.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "They drew near to the gates of death.",
+     "indices": [
       4,
       5,
       6,
       7,
       8,
       9,
-      10
+      10,
+      11
      ]
     }
    ]
@@ -493,7 +602,7 @@
    "scripture": "Then they cried out to the LORD in their trouble, and He saved them from their distress.",
    "lines": [
     {
-     "text": "The psalm says, “Then they cried out to the LORD in their trouble, and He saved them from their distress.” — in Hebrew, “wayyizʿăqû ʾel-yhwh batstsar lāhem mimmetsuqôtêhem yôshîʿēm,” and they cried to the LORD in their trouble; from their straits He saved them. Even at death’s gate, a cry was not too late.",
+     "text": "Then they cried out to the LORD in their trouble.",
      "indices": [
       0,
       1,
@@ -504,7 +613,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "He saved them from their distress.",
+     "indices": [
       10,
       11,
       12,
@@ -523,7 +637,7 @@
    "scripture": "He sent forth His word and healed them; He rescued them from the Pit.",
    "lines": [
     {
-     "text": "The psalm says, “He sent forth His word and healed them; He rescued them from the Pit.” — in Hebrew, “yishlaḥ debārô weyirpāʾēm wîmallēṭ mishshehîtôtām,” He sends His word and heals them, and rescues them from their pits. God healed by speaking. His word did what no medicine could.",
+     "text": "He sent forth His word and healed them.",
      "indices": [
       0,
       1,
@@ -532,7 +646,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "He rescued them from the Pit, the grave.",
+     "indices": [
       8,
       9,
       10,
@@ -550,7 +669,7 @@
    "scripture": "Let them give thanks to the LORD for His loving devotion and His wonders to the sons of men.",
    "lines": [
     {
-     "text": "The psalm says, “Let them give thanks to the LORD for His loving devotion and His wonders to the sons of men.” — in Hebrew, “yôdû layhwh ḥasdô weniplʾôtāyw libnê ʾādām,” let them thank the LORD for His covenant love and His wonders for the children of man. The healed are called to thank. Health given back is a wonder too.",
+     "text": "Let them give thanks to the LORD for His loving devotion.",
      "indices": [
       0,
       1,
@@ -562,7 +681,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Let them give thanks for His wonders to the sons of men.",
+     "indices": [
       11,
       12,
       13,
@@ -582,14 +706,19 @@
    "scripture": "Let them offer sacrifices of thanksgiving and declare His works with rejoicing.",
    "lines": [
     {
-     "text": "The psalm says, “Let them offer sacrifices of thanksgiving and declare His works with rejoicing.” — in Hebrew, “weyizbeḥû zibḥê tôdāh wîsapperû maʿăśāyw berinnāh,” and let them sacrifice sacrifices of thanks and recount His works with a ringing cry. A thank offering was brought after a rescue. Thanks was not only felt. It was shown and told.",
+     "text": "Let them offer sacrifices of thanksgiving.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Let them declare His works with rejoicing.",
+     "indices": [
       6,
       7,
       8,
@@ -607,7 +736,7 @@
    "scripture": "Others went out to sea in ships, conducting trade on the mighty waters.",
    "lines": [
     {
-     "text": "The psalm says, “Others went out to sea in ships, conducting trade on the mighty waters.” — in Hebrew, “yôrdê hayyām bāʾŏniyyôt ʿōśê melāʾkāh bemayim rabbîm,” those going down to the sea in ships, doing work on many waters. The fourth picture: the sailors. These were not lost or rebels. They were busy at their work when trouble came.",
+     "text": "Others went out to sea in ships.",
      "indices": [
       0,
       1,
@@ -615,7 +744,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "They conducted trade on the mighty waters.",
+     "indices": [
       7,
       8,
       9,
@@ -633,7 +767,7 @@
    "scripture": "They saw the works of the LORD, and His wonders in the deep.",
    "lines": [
     {
-     "text": "The psalm says, “They saw the works of the LORD, and His wonders in the deep.” — in Hebrew, “hēmmāh rāʾû maʿăśê yhwh weniplʾôtāyw bimtsûlāh,” they saw the works of the LORD and His wonders in the deep. Out at sea they saw God’s power up close.",
+     "text": "They saw the works of the LORD.",
      "indices": [
       0,
       1,
@@ -641,7 +775,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "They saw His wonders in the deep.",
+     "indices": [
       7,
       8,
       9,
@@ -659,7 +798,13 @@
    "scripture": "For He spoke and raised a tempest that lifted the waves of the sea.",
    "lines": [
     {
-     "text": "The psalm says, “For He spoke and raised a tempest that lifted the waves of the sea.” — in Hebrew, “wayyōʾmer wayyaʿămēd rûaḥ seʿārāh watterômēm gallāyw,” and He spoke and made a storm wind stand, and it lifted its waves high. The storm came at God’s word. It was not out of His control.",
+     "text": "A tempest is a violent storm.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "He spoke and raised a tempest.",
      "indices": [
       0,
       1,
@@ -667,7 +812,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "The tempest lifted the waves of the sea.",
+     "indices": [
       7,
       8,
       9,
@@ -686,19 +836,29 @@
    "scripture": "They mounted up to the heavens, then sunk to the depths; their courage melted in their anguish.",
    "lines": [
     {
-     "text": "The psalm says, “They mounted up to the heavens, then sunk to the depths; their courage melted in their anguish.” — in Hebrew, “yaʿălû shāmayim yērdû tehômôt napshām berāʿāh titmôgāg,” they went up to the heavens, they went down to the deeps; their soul melted in evil. Up on a wave, then down in its trough. Their nerve melted like wax.",
+     "text": "They mounted up to the heavens.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Then they sank to the depths.",
+     "indices": [
       6,
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Their courage melted in their anguish, their great pain.",
+     "indices": [
       11,
       12,
       13,
@@ -716,14 +876,19 @@
    "scripture": "They reeled and staggered like drunkards, and all their skill was useless.",
    "lines": [
     {
-     "text": "The psalm says, “They reeled and staggered like drunkards, and all their skill was useless.” — in Hebrew, “yāḥôggû weyānûʿû kashshikkôr wekol-ḥokmātām titballāʿ,” they reeled and staggered like a drunk man, and all their wisdom was swallowed up. Even skilled sailors had nothing left. Their know-how was “swallowed” by the sea.",
+     "text": "They reeled and staggered like drunkards.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "All their skill was useless.",
+     "indices": [
       6,
       7,
       8,
@@ -741,7 +906,7 @@
    "scripture": "Then they cried out to the LORD in their trouble, and He brought them out of their distress.",
    "lines": [
     {
-     "text": "The psalm says, “Then they cried out to the LORD in their trouble, and He brought them out of their distress.” — in Hebrew, “wayyitsʿăqû ʾel-yhwh batstsar lāhem ûmimmetsûqōtêhem yôtsîʾēm,” and they cried to the LORD in their trouble, and from their straits He brought them out. When skill ran out, prayer was left. And prayer was enough.",
+     "text": "Then they cried out to the LORD in their trouble.",
      "indices": [
       0,
       1,
@@ -752,7 +917,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "He brought them out of their distress.",
+     "indices": [
       10,
       11,
       12,
@@ -772,7 +942,7 @@
    "scripture": "He calmed the storm to a whisper, and the waves of the sea were hushed.",
    "lines": [
     {
-     "text": "The psalm says, “He calmed the storm to a whisper, and the waves of the sea were hushed.” — in Hebrew, “yāqēm seʿārāh lidmāmāh wayyeḥĕshû gallêhem,” He makes the storm stand still into a whisper, and their waves fall silent. The One who raised the storm can also still it. A word started it; a word ended it.",
+     "text": "He calmed the storm to a whisper.",
      "indices": [
       0,
       1,
@@ -780,7 +950,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "The waves of the sea were hushed.",
+     "indices": [
       7,
       8,
       9,
@@ -800,13 +975,24 @@
    "scripture": "They rejoiced in the silence, and He guided them to the harbor they desired.",
    "lines": [
     {
-     "text": "The psalm says, “They rejoiced in the silence, and He guided them to the harbor they desired.” — in Hebrew, “wayyiśmeḥû kî-yishtōqû wayyanḥēm ʾel-meḥôz ḥeptsām,” and they were glad because it grew quiet, and He led them to the haven of their desire. After the noise, calm. After the danger, a safe port.",
+     "text": "They rejoiced in the silence.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "A harbor is a safe place for ships.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "He guided them to the harbor they desired.",
+     "indices": [
       5,
       6,
       7,
@@ -827,7 +1013,7 @@
    "scripture": "Let them give thanks to the LORD for His loving devotion and His wonders to the sons of men.",
    "lines": [
     {
-     "text": "The psalm says, “Let them give thanks to the LORD for His loving devotion and His wonders to the sons of men.” — in Hebrew, “yôdû layhwh ḥasdô weniplʾôtāyw libnê ʾādām,” let them thank the LORD for His covenant love and His wonders for the children of man. The fourth time. Lost, captive, sick, or storm-tossed, every rescued person owes the same thanks.",
+     "text": "Let them give thanks to the LORD for His loving devotion.",
      "indices": [
       0,
       1,
@@ -839,7 +1025,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Let them give thanks for His wonders to the sons of men.",
+     "indices": [
       11,
       12,
       13,
@@ -859,7 +1050,7 @@
    "scripture": "Let them exalt Him in the assembly of the people and praise Him in the council of the elders.",
    "lines": [
     {
-     "text": "The psalm says, “Let them exalt Him in the assembly of the people and praise Him in the council of the elders.” — in Hebrew, “wîrômemûhû biqhal-ʿām ûbemôshab zeqēnîm yehallelûhû,” let them lift Him high in the gathering of the people, and in the seat of the elders praise Him. Thanks belongs in public too. Others should hear what God has done.",
+     "text": "Let them exalt Him in the assembly of the people.",
      "indices": [
       0,
       1,
@@ -870,7 +1061,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "Let them praise Him in the council of the elders.",
+     "indices": [
       10,
       11,
       12,
@@ -892,26 +1088,41 @@
    "scripture": "He turns rivers into deserts, springs of water into thirsty ground, and fruitful land into fields of salt, because of the wickedness of its dwellers.",
    "lines": [
     {
-     "text": "The psalm says, “He turns rivers into deserts, springs of water into thirsty ground, and fruitful land into fields of salt, because of the wickedness of its dwellers.” — in Hebrew, “yāśēm nehārôt lemidbār ûmōtsāʾê mayim letsimmāʾôn ʾerets perî limlēḥāh mērāʿat yôshebê bāh,” He makes rivers a wilderness, and springs of water thirsty ground, a fruitful land a salt waste, for the evil of those living in it. The psalm now turns to teach. God rules the land itself. Wickedness can turn plenty into waste.",
+     "text": "He turns rivers into deserts.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "He turns springs of water into thirsty ground.",
+     "indices": [
       5,
       6,
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "He turns fruitful land into fields of salt.",
+     "indices": [
       11,
       12,
       13,
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "This is because of the wickedness of its dwellers.",
+     "indices": [
       18,
       19,
       20,
@@ -930,7 +1141,7 @@
    "scripture": "He turns a desert into pools of water and a dry land into flowing springs.",
    "lines": [
     {
-     "text": "The psalm says, “He turns a desert into pools of water and a dry land into flowing springs.” — in Hebrew, “yāśēm midbār laʾăgam-mayim weʾerets tsiyyāh lemōtsāʾê māyim,” He makes a wilderness a pool of water, and a dry land springs of water. The same hand works both ways. He can make waste bloom as easily as He made plenty fail.",
+     "text": "He turns a desert into pools of water.",
      "indices": [
       0,
       1,
@@ -939,7 +1150,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "He turns a dry land into flowing springs.",
+     "indices": [
       8,
       9,
       10,
@@ -958,7 +1174,7 @@
    "scripture": "He causes the hungry to settle there, that they may establish a city in which to dwell.",
    "lines": [
     {
-     "text": "The psalm says, “He causes the hungry to settle there, that they may establish a city in which to dwell.” — in Hebrew, “wayyôsheb shām reʿēbîm wayekônenû ʿîr môshāb,” and He settles the hungry there, and they set up a city to live in. This echoes verse 4. The ones who found “no city” now build one.",
+     "text": "He causes the hungry to settle there.",
      "indices": [
       0,
       1,
@@ -966,7 +1182,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "They may establish a city in which to dwell.",
+     "indices": [
       7,
       8,
       9,
@@ -975,7 +1196,8 @@
       12,
       13,
       14,
-      15
+      15,
+      16
      ]
     }
    ]
@@ -987,11 +1209,16 @@
    "scripture": "They sow fields and plant vineyards that yield a fruitful harvest.",
    "lines": [
     {
-     "text": "The psalm says, “They sow fields and plant vineyards that yield a fruitful harvest.” — in Hebrew, “wayyizreʿû śādôt wayyiṭṭeʿû kerāmîm wayyaʿăśû perî tebûʾāh,” and they sow fields and plant vineyards, and they make fruit of produce. God gives the land; they do the work. Blessing and labor go together.",
+     "text": "They sow fields.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "They plant vineyards that yield a fruitful harvest.",
+     "indices": [
       3,
       4,
       5,
@@ -1011,7 +1238,7 @@
    "scripture": "He blesses them, and they multiply greatly; He does not let their herds diminish.",
    "lines": [
     {
-     "text": "The psalm says, “He blesses them, and they multiply greatly; He does not let their herds diminish.” — in Hebrew, “wayebārekēm wayyirbû meʾōd ûbehemtām lōʾ yamʿîṭ,” and He blesses them and they grow very many, and their cattle He does not let decrease. Growth is God’s gift. Families and flocks increase under His hand.",
+     "text": "He blesses them, and they multiply greatly.",
      "indices": [
       0,
       1,
@@ -1019,7 +1246,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "He does not let their herds diminish, grow fewer.",
+     "indices": [
       7,
       8,
       9,
@@ -1039,7 +1271,7 @@
    "scripture": "When they are decreased and humbled by oppression, evil, and sorrow, He pours out contempt on the nobles and makes them wander in a trackless wasteland.",
    "lines": [
     {
-     "text": "The psalm says, “When they are decreased and humbled by oppression, evil, and sorrow” — in Hebrew, “wayyimʿăṭû wayyāshōḥû mēʿōtser rāʿāh weyāgôn,” and they become few and are bowed down by oppression, trouble and sorrow. Blessing can be lost. Pride and cruelty bring people low again.",
+     "text": "They are decreased and humbled by oppression, evil, and sorrow.",
      "indices": [
       0,
       1,
@@ -1055,7 +1287,13 @@
      ]
     },
     {
-     "text": "The psalm says, “He pours out contempt on the nobles and makes them wander in a trackless wasteland.” — in Hebrew, “shōpēk bûz ʿal-nedîbîm wayyatʿēm betōhû lōʾ-dārek,” He pours contempt on princes and makes them wander in a waste with no road. The proud rulers end up like the lost of verse 4. God brings down the high.",
+     "text": "Contempt means scorn.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "He pours out contempt on the nobles.",
      "indices": [
       11,
       12,
@@ -1063,7 +1301,12 @@
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "He makes the nobles wander in a trackless wasteland.",
+     "indices": [
       18,
       19,
       20,
@@ -1083,7 +1326,7 @@
    "scripture": "But He lifts the needy from affliction and increases their families like flocks.",
    "lines": [
     {
-     "text": "The psalm says, “But He lifts the needy from affliction and increases their families like flocks.” — in Hebrew, “wayeśaggēb ʾebyôn mēʿônî wayyāśem katstsōʾn mishpāḥôt,” and He sets the poor on high out of affliction and makes families like a flock. The princes go down; the poor go up. God turns the world’s order around.",
+     "text": "But He lifts the needy from affliction.",
      "indices": [
       0,
       1,
@@ -1091,7 +1334,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "He increases their families like flocks.",
+     "indices": [
       7,
       8,
       9,
@@ -1109,13 +1357,18 @@
    "scripture": "The upright see and rejoice, and all iniquity shuts its mouth.",
    "lines": [
     {
-     "text": "The psalm says, “The upright see and rejoice, and all iniquity shuts its mouth.” — in Hebrew, “yirʾû yeshārîm weyiśmāḥû wekol-ʿawlāh qāpetsāh pîhā,” the upright see and are glad, and all injustice closes its mouth. When God acts, the good are glad. The wicked have nothing left to say.",
+     "text": "The upright see and rejoice.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "All iniquity shuts its mouth.",
+     "indices": [
       5,
       6,
       7,
@@ -1133,7 +1386,7 @@
    "scripture": "Let him who is wise pay heed to these things and consider the loving devotion of the LORD.",
    "lines": [
     {
-     "text": "The psalm says, “Let him who is wise pay heed to these things and consider the loving devotion of the LORD.” — in Hebrew, “mî-ḥākām weyishmor-ʾēlleh weyitbônenû ḥasdê yhwh,” who is wise? Let him keep these things, and let them understand the kindnesses of the LORD. The psalm ends as a lesson. Wisdom is noticing God’s love in every rescue, and remembering it.",
+     "text": "Let him who is wise pay heed to these things.",
      "indices": [
       0,
       1,
@@ -1144,7 +1397,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "Let him consider the loving devotion of the LORD.",
+     "indices": [
       10,
       11,
       12,

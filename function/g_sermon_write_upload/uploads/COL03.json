@@ -8,27 +8,20 @@
    "scripture": "Therefore, since you have been raised with Christ, strive for the things above, where Christ is seated at the right hand of God.",
    "lines": [
     {
-     "text": "So, since the Colossians were raised with Christ (2:12), they must keep seeking the things above.",
+     "text": "You have been raised with Christ.",
      "indices": [
-      0,
       1,
       2,
       3,
       4,
       5,
       6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12
+      7
      ]
     },
     {
-     "text": "Above is where Christ is, seated at the right hand of God.",
+     "text": "Christ is seated at the right hand of God.",
      "indices": [
-      13,
       14,
       15,
       16,
@@ -41,10 +34,15 @@
      ]
     },
     {
-     "text": "The right hand is the seat of honor and rule: David wrote, “The LORD said to my Lord, ‘Sit at My right hand’” (Psalm 110:1).",
+     "text": "So strive for the things above, where Christ is.",
      "indices": [
-      19,
-      20
+      0,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
      ]
     }
    ]
@@ -56,25 +54,23 @@
    "scripture": "Set your minds on things above, not on earthly things.",
    "lines": [
     {
-     "text": "Paul wrote, “Set your minds on the things above, not on the things on earth.”",
+     "text": "Set your minds on things above.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Do not set your minds on earthly things.",
+     "indices": [
       6,
       7,
       8,
       9
-     ]
-    },
-    {
-     "text": "Set your minds = phroneō — to think, care, take sides; not running from earthly duties, but doing them for Christ (3:23).",
-     "indices": [
-      0,
-      2
      ]
     }
    ]
@@ -86,7 +82,7 @@
    "scripture": "For you died, and your life is now hidden with Christ in God.",
    "lines": [
     {
-     "text": "For the Colossians died with Christ (2:20).",
+     "text": "You died.",
      "indices": [
       0,
       1,
@@ -94,7 +90,7 @@
      ]
     },
     {
-     "text": "Their life has been hidden with Christ in God.",
+     "text": "Now your life is hidden with Christ in God.",
      "indices": [
       3,
       4,
@@ -107,12 +103,6 @@
       11,
       12
      ]
-    },
-    {
-     "text": "Hidden means kept safe and not yet seen: the world cannot see a believer's true life, and no one can steal it.",
-     "indices": [
-      8
-     ]
     }
    ]
   },
@@ -123,7 +113,7 @@
    "scripture": "When Christ, who is your life, appears, then you also will appear with Him in glory.",
    "lines": [
     {
-     "text": "Christ is the believers' life.",
+     "text": "Christ is your life.",
      "indices": [
       1,
       2,
@@ -133,11 +123,15 @@
      ]
     },
     {
-     "text": "When Christ appears, then the believers too will appear with Him in glory.",
+     "text": "Christ will appear.",
      "indices": [
       0,
-      1,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Then you also will appear with Him in glory.",
+     "indices": [
       7,
       8,
       9,
@@ -147,13 +141,6 @@
       13,
       14,
       15
-     ]
-    },
-    {
-     "text": "Appears = phaneroō — made plain to see: the hidden life of verse 3 will be shown openly when Jesus returns.",
-     "indices": [
-      6,
-      11
      ]
     }
    ]
@@ -165,7 +152,7 @@
    "scripture": "Put to death, therefore, the components of your earthly nature: sexual immorality, impurity, lust, evil desires, and greed, which is idolatry.",
    "lines": [
     {
-     "text": "So, Paul wrote, put to death what belongs to your earthly life.",
+     "text": "Put to death the parts of your earthly nature.",
      "indices": [
       0,
       1,
@@ -180,45 +167,56 @@
      ]
     },
     {
-     "text": "Believers died with Christ (verse 3), so now they must kill what still pulls at them: a daily fight, by God's power.",
-     "indices": [
-      0,
-      1,
-      2
-     ]
-    },
-    {
-     "text": "Kill sexual sin, impurity, lustful passion, and evil desire.",
-     "indices": [
-      10,
-      11,
-      12,
-      13,
-      14,
-      15
-     ]
-    },
-    {
-     "text": "Sexual immorality = porneia — any sex outside marriage between a husband and wife.",
+     "text": "Put to death sexual immorality, sex outside marriage.",
      "indices": [
       10,
       11
      ]
     },
     {
-     "text": "And kill greed, which is idolatry.",
+     "text": "Put to death impurity.",
      "indices": [
-      16,
-      17,
-      18,
-      19,
+      12
+     ]
+    },
+    {
+     "text": "Lust is strong wrong desire.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "Put to death lust and evil desires.",
+     "indices": [
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Greed is always wanting more.",
+     "indices": [
+      17
+     ]
+    },
+    {
+     "text": "Put to death greed.",
+     "indices": [
+      17
+     ]
+    },
+    {
+     "text": "Idolatry is worshiping something in place of God.",
+     "indices": [
       20
      ]
     },
     {
-     "text": "Greed = pleonexia — the itch for more; it is idolatry because what a person must have becomes their god.",
+     "text": "Greed is idolatry.",
      "indices": [
-      17,
+      18,
+      19,
       20
      ]
     }
@@ -231,52 +229,13 @@
    "scripture": "Because of these, the wrath of God is coming on the sons of disobedience.",
    "lines": [
     {
-     "text": "Because of these sins, the wrath of God is coming.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8
-     ]
-    },
-    {
-     "text": "God's wrath comes on the sons of disobedience, those who refuse to obey God.",
-     "indices": [
-      9,
-      10,
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "Some early copies lack “on the sons of disobedience”; the warning of God's wrath stands either way.",
-     "indices": [
-      11,
-      13
-     ]
-    },
-    {
-     "text": "Paul warns in love, brothers and sisters: God's anger at sin is real, and Jesus rescues from it (1 Thessalonians 1:10).",
+     "text": "Wrath is God's anger against sin.",
      "indices": [
       4
      ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "7"
-   ],
-   "scripture": "When you lived among them, you also used to walk in these ways.",
-   "lines": [
+    },
     {
-     "text": "The Colossians too once walked in these sins, when they were living in them.",
+     "text": "Because of these, the wrath of God is coming on the sons of disobedience.",
      "indices": [
       0,
       1,
@@ -290,13 +249,39 @@
       9,
       10,
       11,
-      12
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "When you lived among them, you also used to walk in these ways.",
+   "lines": [
+    {
+     "text": "You once lived among them.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
      ]
     },
     {
-     "text": "“Once” is past: that was their old life, and in Christ it is over.",
+     "text": "Then you also used to walk in these ways.",
      "indices": [
-      7
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
      ]
     }
    ]
@@ -308,7 +293,7 @@
    "scripture": "But now you must put aside all such things as these: anger, rage, malice, slander, and filthy language from your lips.",
    "lines": [
     {
-     "text": "But now the Colossians must put all these away, like old clothes taken off.",
+     "text": "But now you must put aside all such things.",
      "indices": [
       0,
       1,
@@ -324,37 +309,50 @@
      ]
     },
     {
-     "text": "Put away anger, rage and malice.",
+     "text": "Put aside anger.",
      "indices": [
-      11,
-      12,
+      11
+     ]
+    },
+    {
+     "text": "Put aside rage.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "Malice is wanting to hurt someone.",
+     "indices": [
       13
      ]
     },
     {
-     "text": "Anger = orgē, a settled anger; rage = thymos, an anger that flares up; malice = kakia, the wish to harm.",
+     "text": "Put aside malice.",
      "indices": [
-      11,
-      12,
       13
      ]
     },
     {
-     "text": "Put away slander and filthy talk from your mouths.",
+     "text": "Slander is lies that hurt someone's name.",
      "indices": [
-      14,
+      14
+     ]
+    },
+    {
+     "text": "Put aside slander.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "Put aside filthy language from your lips.",
+     "indices": [
       15,
       16,
       17,
       18,
       19,
       20
-     ]
-    },
-    {
-     "text": "Slander = blasphēmia — speech that tears down, whether against God or against people.",
-     "indices": [
-      14
      ]
     }
    ]
@@ -367,7 +365,7 @@
    "scripture": "Do not lie to one another, since you have taken off the old self with its practices, and have put on the new self, which is being renewed in knowledge in the image of its Creator.",
    "lines": [
     {
-     "text": "Paul wrote, “Do not lie to one another.”",
+     "text": "Do not lie to one another.",
      "indices": [
       0,
       1,
@@ -378,7 +376,7 @@
      ]
     },
     {
-     "text": "For the Colossians have taken off the old self with its practices.",
+     "text": "You have taken off the old self with its practices.",
      "indices": [
       6,
       7,
@@ -394,14 +392,7 @@
      ]
     },
     {
-     "text": "Old self = the person they were before Christ, ruled by sin.",
-     "indices": [
-      12,
-      13
-     ]
-    },
-    {
-     "text": "They have put on the new self.",
+     "text": "You have put on the new self.",
      "indices": [
       17,
       18,
@@ -413,7 +404,7 @@
      ]
     },
     {
-     "text": "The new self is being renewed, step by step, into full knowledge (epignōsis, 1:9).",
+     "text": "The new self is being renewed in knowledge.",
      "indices": [
       24,
       25,
@@ -424,20 +415,13 @@
      ]
     },
     {
-     "text": "It is renewed to match the image of the One who created it.",
+     "text": "It is renewed in the image of its Creator.",
      "indices": [
       30,
       31,
       32,
       33,
       34,
-      35
-     ]
-    },
-    {
-     "text": "God made humans in His image (Genesis 1:27), and Christ is that image (1:15): God remakes believers to be like Jesus.",
-     "indices": [
-      32,
       35
      ]
     }
@@ -450,7 +434,7 @@
    "scripture": "Here there is no Greek or Jew, circumcised or uncircumcised, barbarian, Scythian, slave, or free, but Christ is all and is in all.",
    "lines": [
     {
-     "text": "In the new self there is no Greek and Jew, no circumcised and uncircumcised.",
+     "text": "Here there is no Greek or Jew.",
      "indices": [
       0,
       1,
@@ -458,37 +442,40 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Here there is no circumcised or uncircumcised.",
+     "indices": [
       7,
       8,
       9
      ]
     },
     {
-     "text": "There is no barbarian, no Scythian, no slave, no free.",
+     "text": "A barbarian is an outsider from a far land.",
      "indices": [
-      10,
-      11,
-      12,
-      13,
-      14
+      10
      ]
     },
     {
-     "text": "Barbarian = a non-Greek speaker; Scythians were a people Greeks thought the roughest of all.",
+     "text": "Here there is no barbarian or Scythian.",
      "indices": [
       10,
       11
      ]
     },
     {
-     "text": "These differences still exist, but none of them ranks a person before God or in the church.",
+     "text": "Here there is no slave or free.",
      "indices": [
-      3
+      12,
+      13,
+      14
      ]
     },
     {
-     "text": "Instead, Christ is all, and Christ is in all.",
+     "text": "Christ is all and is in all.",
      "indices": [
       15,
       16,
@@ -509,9 +496,14 @@
    "scripture": "Therefore, as the elect of God, holy and beloved, clothe yourselves with hearts of compassion, kindness, humility, gentleness, and patience.",
    "lines": [
     {
-     "text": "So the Colossians are God's chosen ones, holy and dearly loved.",
+     "text": "The elect are those God has chosen.",
      "indices": [
-      0,
+      3
+     ]
+    },
+    {
+     "text": "You are the elect of God, holy and beloved.",
+     "indices": [
       1,
       2,
       3,
@@ -523,41 +515,39 @@
      ]
     },
     {
-     "text": "Elect = eklektos — chosen; God's love comes first, and the new clothes come after it.",
+     "text": "So clothe yourselves with hearts of compassion.",
      "indices": [
-      3
-     ]
-    },
-    {
-     "text": "As God's chosen ones, they must put on a heart of compassion, and kindness.",
-     "indices": [
+      0,
       9,
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "Clothe yourselves with kindness.",
+     "indices": [
       15
      ]
     },
     {
-     "text": "Put on humility, gentleness, and patience.",
-     "indices": [
-      16,
-      17,
-      18,
-      19
-     ]
-    },
-    {
-     "text": "Humility here is the true kind (tapeinophrosynē), the same word as the false humility of 2:18: real humility serves others instead of boasting.",
+     "text": "Clothe yourselves with humility.",
      "indices": [
       16
      ]
     },
     {
-     "text": "Patience = makrothymia — long-tempered, slow to anger; the opposite of the rage in verse 8.",
+     "text": "Clothe yourselves with gentleness.",
      "indices": [
+      17
+     ]
+    },
+    {
+     "text": "Clothe yourselves with patience.",
+     "indices": [
+      18,
       19
      ]
     }
@@ -570,7 +560,7 @@
    "scripture": "Bear with one another and forgive any complaint you may have against someone else. Forgive as the Lord forgave you.",
    "lines": [
     {
-     "text": "Believers must bear with one another.",
+     "text": "Bear with one another.",
      "indices": [
       0,
       1,
@@ -579,11 +569,8 @@
      ]
     },
     {
-     "text": "If anyone has a complaint against another, they must forgive each other.",
+     "text": "You may have a complaint against someone else.",
      "indices": [
-      4,
-      5,
-      6,
       7,
       8,
       9,
@@ -594,16 +581,16 @@
      ]
     },
     {
-     "text": "Forgive = charizomai — to give freely as a gift, from charis, grace.",
+     "text": "Forgive it.",
      "indices": [
-      5
+      4,
+      5,
+      6
      ]
     },
     {
-     "text": "Just as the Lord forgave them, so they also must forgive.",
+     "text": "The Lord forgave you.",
      "indices": [
-      14,
-      15,
       16,
       17,
       18,
@@ -611,9 +598,10 @@
      ]
     },
     {
-     "text": "Some early copies read “Christ” for “Lord” here: the Lord who forgives sins is Jesus, because Jesus is God (Mark 2:7–10).",
+     "text": "Forgive as He did.",
      "indices": [
-      17
+      14,
+      15
      ]
     }
    ]
@@ -625,7 +613,13 @@
    "scripture": "And over all these virtues put on love, which is the bond of perfect unity.",
    "lines": [
     {
-     "text": "Over all these, put on love.",
+     "text": "Virtues are good ways of living.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "Over all these virtues put on love.",
      "indices": [
       0,
       1,
@@ -638,7 +632,7 @@
      ]
     },
     {
-     "text": "Love is the bond of perfection, the belt that holds every other virtue together.",
+     "text": "Love is the bond, the tie, of perfect unity.",
      "indices": [
       8,
       9,
@@ -647,12 +641,6 @@
       12,
       13,
       14
-     ]
-    },
-    {
-     "text": "Bond = syndesmos, the same word as “ligaments” in 2:19: love ties the body of Christ into one.",
-     "indices": [
-      11
      ]
     }
    ]
@@ -664,7 +652,7 @@
    "scripture": "Let the peace of Christ rule in your hearts, for to this you were called as members of one body. And be thankful.",
    "lines": [
     {
-     "text": "Paul wrote, “Let the peace of Christ rule in your hearts.”",
+     "text": "Let the peace of Christ rule in your hearts.",
      "indices": [
       0,
       1,
@@ -678,13 +666,7 @@
      ]
     },
     {
-     "text": "Rule = brabeuō — to act as umpire; Christ's peace makes the call when hearts are torn (compare 2:18).",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "To this peace they were called, as one body.",
+     "text": "You were called to this as members of one body.",
      "indices": [
       9,
       10,
@@ -700,7 +682,7 @@
      ]
     },
     {
-     "text": "And be thankful.",
+     "text": "Be thankful.",
      "indices": [
       20,
       21,
@@ -716,7 +698,7 @@
    "scripture": "Let the word of Christ richly dwell within you as you teach and admonish one another with all wisdom, and as you sing psalms, hymns, and spiritual songs with gratitude in your hearts to God.",
    "lines": [
     {
-     "text": "Paul wrote, “Let the word of Christ live in you richly.”",
+     "text": "Let the word of Christ richly live within you.",
      "indices": [
       0,
       1,
@@ -730,14 +712,13 @@
      ]
     },
     {
-     "text": "Readers differ: many read “word of Christ” as the message about Christ, some as Christ's own words; both point to Him.",
+     "text": "To admonish is to warn.",
      "indices": [
-      2,
-      4
+      13
      ]
     },
     {
-     "text": "Teach and warn one another with all wisdom.",
+     "text": "Teach and admonish one another with all wisdom.",
      "indices": [
       9,
       10,
@@ -752,7 +733,14 @@
      ]
     },
     {
-     "text": "Sing psalms, hymns and spiritual songs.",
+     "text": "Psalms and hymns are songs of praise.",
+     "indices": [
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Sing psalms, hymns, and spiritual songs.",
      "indices": [
       19,
       20,
@@ -766,7 +754,7 @@
      ]
     },
     {
-     "text": "Sing to God with gratitude in your hearts.",
+     "text": "Sing to God with thanks in your hearts.",
      "indices": [
       28,
       29,
@@ -775,13 +763,6 @@
       32,
       33,
       34
-     ]
-    },
-    {
-     "text": "Songs in church are for teaching each other as well as for praising God.",
-     "indices": [
-      11,
-      22
      ]
     }
    ]
@@ -793,7 +774,7 @@
    "scripture": "And whatever you do, in word or deed, do it all in the name of the Lord Jesus, giving thanks to God the Father through Him.",
    "lines": [
     {
-     "text": "Whatever believers do, in word or in deed, they must do all of it in the name of the Lord Jesus.",
+     "text": "Whatever you do in word or deed, do it all in the name of the Lord Jesus.",
      "indices": [
       0,
       1,
@@ -816,13 +797,7 @@
      ]
     },
     {
-     "text": "In His name means as Jesus' servants, doing what He would approve.",
-     "indices": [
-      13
-     ]
-    },
-    {
-     "text": "They give thanks to God the Father through Jesus.",
+     "text": "Give thanks to God the Father through Him.",
      "indices": [
       18,
       19,
@@ -843,40 +818,24 @@
    "scripture": "Wives, submit to your husbands, as is fitting in the Lord.",
    "lines": [
     {
-     "text": "Paul wrote, “Wives, submit to your husbands, as is fitting in the Lord.”",
+     "text": "Wives, submit to your husbands.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "This is fitting in the Lord.",
+     "indices": [
       5,
       6,
       7,
       8,
       9,
       10
-     ]
-    },
-    {
-     "text": "Submit = hypotassō — to arrange oneself under; a wife chooses it freely, it is never taken by force.",
-     "indices": [
-      1
-     ]
-    },
-    {
-     "text": "“In the Lord” sets the limit: no one may be led into sin, because God must be obeyed first (Acts 5:29).",
-     "indices": [
-      8,
-      9,
-      10
-     ]
-    },
-    {
-     "text": "Readers differ on how this looks in each home; the command right after it is for husbands to love (verse 19).",
-     "indices": [
-      1,
-      4
      ]
     }
    ]
@@ -888,7 +847,7 @@
    "scripture": "Husbands, love your wives and do not be harsh with them.",
    "lines": [
     {
-     "text": "Paul wrote, “Husbands, love your wives.”",
+     "text": "Husbands, love your wives.",
      "indices": [
       0,
       1,
@@ -897,13 +856,7 @@
      ]
     },
     {
-     "text": "Love = agapaō — the self-giving love Christ showed when He gave Himself for His people (Ephesians 5:25).",
-     "indices": [
-      1
-     ]
-    },
-    {
-     "text": "Husbands must not be harsh or bitter with their wives.",
+     "text": "Do not be harsh with them.",
      "indices": [
       4,
       5,
@@ -923,7 +876,7 @@
    "scripture": "Children, obey your parents in everything, for this is pleasing to the Lord.",
    "lines": [
     {
-     "text": "Paul wrote, “Children, obey your parents in everything.”",
+     "text": "Children, obey your parents in everything.",
      "indices": [
       0,
       1,
@@ -934,7 +887,7 @@
      ]
     },
     {
-     "text": "For this is pleasing in the Lord.",
+     "text": "This pleases the Lord.",
      "indices": [
       6,
       7,
@@ -942,19 +895,6 @@
       9,
       10,
       11,
-      12
-     ]
-    },
-    {
-     "text": "Paul wrote straight to the children: they were in the church meeting, hearing the letter read aloud.",
-     "indices": [
-      0
-     ]
-    },
-    {
-     "text": "“In everything” still stands under the Lord: a child is never bound to sin (Acts 5:29).",
-     "indices": [
-      5,
       12
      ]
     }
@@ -967,7 +907,7 @@
    "scripture": "Fathers, do not provoke your children, so they will not become discouraged.",
    "lines": [
     {
-     "text": "Paul wrote, “Fathers, do not provoke your children.”",
+     "text": "Fathers, do not provoke, stir up, your children.",
      "indices": [
       0,
       1,
@@ -978,25 +918,13 @@
      ]
     },
     {
-     "text": "Provoke = erethizō — to stir up, irritate, nag.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "Otherwise the children lose heart.",
+     "text": "Then they will not lose heart.",
      "indices": [
       6,
       7,
       8,
       9,
       10,
-      11
-     ]
-    },
-    {
-     "text": "Discouraged = athymeō — to lose spirit, to give up trying.",
-     "indices": [
       11
      ]
     }
@@ -1009,7 +937,7 @@
    "scripture": "Slaves, obey your earthly masters in everything, not only to please them while they are watching, but with sincerity of heart and fear of the Lord.",
    "lines": [
     {
-     "text": "Paul wrote, “Slaves, obey your earthly masters in everything.”",
+     "text": "Slaves, obey your earthly masters in everything.",
      "indices": [
       0,
       1,
@@ -1021,14 +949,7 @@
      ]
     },
     {
-     "text": "Paul is speaking to people already enslaved under Roman law. Elsewhere, as many read it, he tells them, “If you can gain your freedom, take it” (1 Corinthians 7:21).",
-     "indices": [
-      0,
-      4
-     ]
-    },
-    {
-     "text": "Do not work only to be seen, as people-pleasers.",
+     "text": "Do not obey only to please them while they are watching.",
      "indices": [
       7,
       8,
@@ -1042,24 +963,22 @@
      ]
     },
     {
-     "text": "Work with a sincere heart, fearing the Lord.",
+     "text": "Obey with a sincere, honest, heart.",
      "indices": [
       16,
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "Obey with fear of the Lord.",
+     "indices": [
       21,
       22,
       23,
       24,
-      25
-     ]
-    },
-    {
-     "text": "The Greek plays on one word: earthly kyrioi, “masters,” and the true Kyrios, “Lord”: a slave's real Master is Jesus.",
-     "indices": [
-      4,
       25
      ]
     }
@@ -1073,7 +992,7 @@
    "scripture": "Whatever you do, work at it with your whole being, for the Lord and not for men, because you know that you will receive an inheritance from the Lord as your reward. It is the Lord Christ you are serving.",
    "lines": [
     {
-     "text": "Whatever believers do, they must work at it from the soul.",
+     "text": "Whatever you do, work at it with your whole being.",
      "indices": [
       0,
       1,
@@ -1088,7 +1007,7 @@
      ]
     },
     {
-     "text": "They work as for the Lord, and not for people.",
+     "text": "Work for the Lord and not for men.",
      "indices": [
       10,
       11,
@@ -1100,7 +1019,13 @@
      ]
     },
     {
-     "text": "They know that from the Lord they will receive the inheritance as their reward.",
+     "text": "An inheritance is what is passed down to a family's children.",
+     "indices": [
+      25
+     ]
+    },
+    {
+     "text": "You know you will receive an inheritance from the Lord as your reward.",
      "indices": [
       17,
       18,
@@ -1120,13 +1045,7 @@
      ]
     },
     {
-     "text": "Under Roman law a slave could inherit nothing; in Christ a slave is an heir.",
-     "indices": [
-      25
-     ]
-    },
-    {
-     "text": "It is the Lord Christ whom they serve.",
+     "text": "It is the Lord Christ you are serving.",
      "indices": [
       32,
       33,
@@ -1147,7 +1066,7 @@
    "scripture": "Whoever does wrong will be repaid for his wrong, and there is no favoritism.",
    "lines": [
     {
-     "text": "The one who does wrong will be paid back for the wrong done.",
+     "text": "Whoever does wrong will be paid back for his wrong.",
      "indices": [
       0,
       1,
@@ -1161,18 +1080,12 @@
      ]
     },
     {
-     "text": "And God shows no favoritism.",
+     "text": "There is no favoritism; God treats all the same.",
      "indices": [
       9,
       10,
       11,
       12,
-      13
-     ]
-    },
-    {
-     "text": "Favoritism = prosōpolēmpsia — judging by the face, by rank; God judges slave and master the same (4:1).",
-     "indices": [
       13
      ]
     }

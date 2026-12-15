@@ -8,11 +8,7 @@
    "scripture": "About that time, King Herod reached out to harm some who belonged to the church.",
    "lines": [
     {
-     "text": "King Herod here is Herod Agrippa the First, a grandson of Herod the Great, who ruled as king over Judea from AD 41 to 44.",
-     "indices": []
-    },
-    {
-     "text": "About that time, King Herod reached out to harm some who belonged to the church — in Greek, Herod “laid his hands on” them to do them harm.",
+     "text": "About that time King Herod reached out to harm some who belonged to the church.",
      "indices": [
       0,
       1,
@@ -40,19 +36,21 @@
    "scripture": "He had James, the brother of John, put to death with the sword.",
    "lines": [
     {
-     "text": "James and John were sons of Zebedee, fishermen whom Jesus called to be among His twelve apostles (Luke 5:10; 6:14).",
-     "indices": []
-    },
-    {
-     "text": "Herod had James, the brother of John, put to death with the sword — in Greek, simply “he killed James.”",
+     "text": "James was the brother of John.",
      "indices": [
-      0,
-      1,
       2,
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Herod had James killed with the sword.",
+     "indices": [
+      0,
+      1,
+      2,
       7,
       8,
       9,
@@ -70,7 +68,7 @@
    "scripture": "And seeing that this pleased the Jews, Herod proceeded to seize Peter during the Feast of Unleavened Bread.",
    "lines": [
     {
-     "text": "Seeing that the killing of James pleased the Jews, Herod proceeded to seize Peter too — in Greek, Herod “added” to seize Peter also.",
+     "text": "Herod saw that this pleased the Jews.",
      "indices": [
       0,
       1,
@@ -78,21 +76,24 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Unleavened bread is bread made without yeast.",
+     "indices": [
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Herod went on to seize Peter during the Feast of Unleavened Bread.",
+     "indices": [
       7,
       8,
       9,
       10,
-      11
-     ]
-    },
-    {
-     "text": "The Feast of Unleavened Bread is the seven days joined to Passover, when Israel ate bread made without yeast, remembering how God brought them out of Egypt (Exodus 12:17).",
-     "indices": []
-    },
-    {
-     "text": "Herod seized Peter during the Feast of Unleavened Bread — in Greek, “these were the days of the unleavened bread”; “Feast” is added by the translation.",
-     "indices": [
+      11,
       12,
       13,
       14,
@@ -110,7 +111,7 @@
    "scripture": "He arrested him and put him in prison, handing him over to be guarded by four squads of four soldiers each. Herod intended to bring him out to the people after the Passover.",
    "lines": [
     {
-     "text": "Herod arrested Peter and put him in prison, handing him over to be guarded by four squads of four soldiers each — sixteen soldiers in all.",
+     "text": "Herod arrested Peter and put him in prison.",
      "indices": [
       0,
       1,
@@ -119,7 +120,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Four squads of four soldiers each guarded Peter.",
+     "indices": [
       8,
       9,
       10,
@@ -136,11 +142,7 @@
      ]
     },
     {
-     "text": "Passover is the feast remembering the night the Lord passed over the houses of Israel in Egypt (Exodus 12:13).",
-     "indices": []
-    },
-    {
-     "text": "Herod intended to bring Peter out to the people after the Passover — in Greek, “to bring him up to the people.”",
+     "text": "Herod planned to bring Peter out to the people after the Passover.",
      "indices": [
       21,
       22,
@@ -165,14 +167,19 @@
    "scripture": "So Peter was kept in prison, but the church was fervently praying to God for him.",
    "lines": [
     {
-     "text": "So Peter was kept in prison, but the church was fervently praying to God for Peter — in Greek, fervently is “stretched out,” earnestly.",
+     "text": "Peter was kept in prison.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "The church was praying hard to God for Peter.",
+     "indices": [
       6,
       7,
       8,
@@ -194,7 +201,7 @@
    "scripture": "On the night before Herod was to bring him to trial, Peter was sleeping between two soldiers, bound with two chains, with sentries standing guard at the entrance to the prison.",
    "lines": [
     {
-     "text": "Herod was about to bring Peter to trial, and this was the night before —“to trial” is added by the translation; in Greek, “to bring him forward.”",
+     "text": "It was the night before Herod would bring Peter to trial.",
      "indices": [
       0,
       1,
@@ -210,18 +217,28 @@
      ]
     },
     {
-     "text": "That night Peter was sleeping between two soldiers, bound with two chains, with sentries standing guard at the entrance to the prison.",
+     "text": "Peter was sleeping between two soldiers.",
      "indices": [
       11,
       12,
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "Peter was bound with two chains.",
+     "indices": [
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "Guards stood at the entrance to the prison.",
+     "indices": [
       21,
       22,
       23,
@@ -243,7 +260,7 @@
    "scripture": "Suddenly an angel of the Lord appeared and a light shone in the cell. He tapped Peter on the side and woke him up, saying, “Get up quickly.” And the chains fell off his wrists.",
    "lines": [
     {
-     "text": "Suddenly an angel of the Lord appeared and a light shone in the cell — in Greek, “look, an angel of the Lord stood by.”",
+     "text": "Suddenly an angel of the Lord appeared.",
      "indices": [
       0,
       1,
@@ -251,7 +268,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "A light shone in the cell.",
+     "indices": [
       7,
       8,
       9,
@@ -262,7 +284,7 @@
      ]
     },
     {
-     "text": "The angel tapped Peter on the side and woke him up — in Greek, tapped is “struck.”",
+     "text": "The angel tapped Peter on the side and woke him up.",
      "indices": [
       14,
       15,
@@ -277,7 +299,7 @@
      ]
     },
     {
-     "text": "The angel said to Peter, “Get up quickly.”",
+     "text": "The angel told Peter to get up quickly.",
      "indices": [
       24,
       25,
@@ -286,7 +308,7 @@
      ]
     },
     {
-     "text": "And the chains fell off Peter’s wrists — in Greek, “off his hands.”",
+     "text": "The chains fell off Peter's wrists.",
      "indices": [
       28,
       29,
@@ -306,7 +328,7 @@
    "scripture": "“Get dressed and put on your sandals,” said the angel. Peter did so, and the angel told him, “Wrap your cloak around you and follow me.”",
    "lines": [
     {
-     "text": "The angel said to Peter, “Get dressed and put on your sandals” — in Greek, get dressed is “gird yourself,” tie on your belt.",
+     "text": "The angel told Peter to get dressed and put on his sandals.",
      "indices": [
       0,
       1,
@@ -321,11 +343,16 @@
      ]
     },
     {
-     "text": "Peter did so, and the angel told him, “Wrap your cloak around you and follow me.”",
+     "text": "Peter did so.",
      "indices": [
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "The angel told Peter to wrap his cloak around him and follow.",
+     "indices": [
       13,
       14,
       15,
@@ -350,13 +377,18 @@
    "scripture": "So Peter followed him out, but he was unaware that what the angel was doing was real. He thought he was only seeing a vision.",
    "lines": [
     {
-     "text": "So Peter followed the angel out, but Peter did not know that what the angel was doing was real.",
+     "text": "Peter followed the angel out.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Peter did not know that what the angel was doing was real.",
+     "indices": [
       5,
       6,
       7,
@@ -372,7 +404,7 @@
      ]
     },
     {
-     "text": "Peter thought he was only seeing a vision — “only” is added by the translation, and vision is the same word as Peter’s vision of the sheet (10:17).",
+     "text": "Peter thought he was only seeing a vision.",
      "indices": [
       17,
       18,
@@ -393,7 +425,7 @@
    "scripture": "They passed the first and second guards and came to the iron gate leading to the city, which opened for them by itself. When they had gone outside and walked the length of one block, the angel suddenly left him.",
    "lines": [
     {
-     "text": "Peter and the angel passed the first and second guards and came to the iron gate leading to the city — in Greek, guards can mean the guard posts or the guards on them.",
+     "text": "They passed the first and second guards.",
      "indices": [
       0,
       1,
@@ -401,7 +433,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "They came to the iron gate leading to the city.",
+     "indices": [
       7,
       8,
       9,
@@ -415,7 +452,7 @@
      ]
     },
     {
-     "text": "The iron gate opened for Peter and the angel by itself — in Greek, “automatically,” the word our “automatic” comes from.",
+     "text": "The gate opened for them by itself.",
      "indices": [
       17,
       18,
@@ -426,7 +463,7 @@
      ]
     },
     {
-     "text": "Peter and the angel went outside and walked the length of one block, and then the angel suddenly left Peter — in Greek, one block is “one street.”",
+     "text": "They went outside and walked the length of one street.",
      "indices": [
       23,
       24,
@@ -439,7 +476,12 @@
       31,
       32,
       33,
-      34,
+      34
+     ]
+    },
+    {
+     "text": "Then the angel suddenly left Peter.",
+     "indices": [
       35,
       36,
       37,
@@ -456,20 +498,20 @@
    "scripture": "Then Peter came to himself and said, “Now I know for sure that the Lord has sent His angel and rescued me from Herod’s grasp and from everything the Jewish people were anticipating.”",
    "lines": [
     {
-     "text": "Then Peter came to himself — in Greek, “Peter came to be in himself.”",
+     "text": "Then Peter came to himself and understood.",
      "indices": [
       0,
       1,
       2,
       3,
-      4
+      4,
+      5,
+      6
      ]
     },
     {
-     "text": "Peter said, “Now I know for sure that the Lord has sent His angel and rescued me from Herod’s grasp” — in Greek, “from the hand of Herod,” and rescued is the same word Stephen used when God rescued Joseph from all his troubles (7:10).",
+     "text": "Peter knew for sure the Lord had sent His angel.",
      "indices": [
-      5,
-      6,
       7,
       8,
       9,
@@ -481,7 +523,12 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "The Lord rescued Peter from Herod's grasp.",
+     "indices": [
       19,
       20,
       21,
@@ -491,7 +538,7 @@
      ]
     },
     {
-     "text": "Peter said the Lord rescued him “from everything the Jewish people were anticipating” — in Greek, “from all the expectation of the people of the Jews.”",
+     "text": "The Lord rescued Peter from all the Jewish people were expecting.",
      "indices": [
       25,
       26,
@@ -512,25 +559,31 @@
    "scripture": "And when he had realized this, he went to the house of Mary the mother of John, also called Mark, where many people had gathered together and were praying.",
    "lines": [
     {
-     "text": "John, also called Mark, later traveled with Barnabas and Saul (12:25), and he was Barnabas’s cousin (Colossians 4:10).",
-     "indices": []
-    },
-    {
-     "text": "When Peter had realized this, he went to the house of Mary the mother of John, also called Mark — in Greek, realized is “seen it together,” taken it all in.",
+     "text": "Peter realized this.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Peter went to the house of Mary.",
+     "indices": [
       6,
       7,
       8,
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "Mary was the mother of John, also called Mark.",
+     "indices": [
       13,
       14,
       15,
@@ -541,7 +594,7 @@
      ]
     },
     {
-     "text": "At Mary’s house many people had gathered together and were praying.",
+     "text": "Many people had gathered there and were praying.",
      "indices": [
       20,
       21,
@@ -563,7 +616,7 @@
    "scripture": "He knocked at the outer gate, and a servant girl named Rhoda came to answer it.",
    "lines": [
     {
-     "text": "Peter knocked at the outer gate — in Greek, “the door of the gateway.”",
+     "text": "Peter knocked at the outer gate.",
      "indices": [
       0,
       1,
@@ -574,7 +627,7 @@
      ]
     },
     {
-     "text": "A servant girl named Rhoda came to answer the knock — Rhoda means “rose.”",
+     "text": "A servant girl named Rhoda came to answer.",
      "indices": [
       6,
       7,
@@ -597,13 +650,18 @@
    "scripture": "When she recognized Peter’s voice, she was so overjoyed that she forgot to open the gate, but ran inside and announced, “Peter is standing at the gate!”",
    "lines": [
     {
-     "text": "Rhoda recognized Peter’s voice, and she was so overjoyed that she forgot to open the gate — “forgot” is added by the translation; in Greek, “from joy she did not open the gate.”",
+     "text": "Rhoda recognized Peter's voice.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Rhoda was so full of joy that she forgot to open the gate.",
+     "indices": [
       5,
       6,
       7,
@@ -618,7 +676,7 @@
      ]
     },
     {
-     "text": "Rhoda ran inside and announced, “Peter is standing at the gate!”",
+     "text": "Rhoda ran inside and told them Peter was standing at the gate.",
      "indices": [
       16,
       17,
@@ -642,7 +700,7 @@
    "scripture": "“You are out of your mind,” they told her. But when she kept insisting it was so, they said, “It must be his angel.”",
    "lines": [
     {
-     "text": "The people praying told Rhoda, “You are out of your mind” — in Greek, one word, “you are raving,” the same word Festus later says to Paul (26:24).",
+     "text": "They told Rhoda she was out of her mind.",
      "indices": [
       0,
       1,
@@ -656,7 +714,7 @@
      ]
     },
     {
-     "text": "But Rhoda kept insisting it was so, and the people praying said, “It must be his angel” — “must be” is added by the translation; in Greek, “it is his angel.”",
+     "text": "Rhoda kept saying it was so.",
      "indices": [
       9,
       10,
@@ -665,7 +723,12 @@
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "They said it must be Peter's angel.",
+     "indices": [
       17,
       18,
       19,
@@ -684,7 +747,7 @@
    "scripture": "But Peter kept on knocking, and when they opened the door and saw him, they were astounded.",
    "lines": [
     {
-     "text": "But Peter kept on knocking.",
+     "text": "Peter kept on knocking.",
      "indices": [
       0,
       1,
@@ -694,7 +757,7 @@
      ]
     },
     {
-     "text": "The people praying opened the door and saw Peter, and they were astounded — astounded is from the same Greek root as trance (10:10), “standing outside” oneself.",
+     "text": "They opened the door and saw Peter.",
      "indices": [
       5,
       6,
@@ -704,7 +767,12 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "They were amazed.",
+     "indices": [
       14,
       15,
       16
@@ -719,7 +787,7 @@
    "scripture": "Peter motioned with his hand for silence, and he described how the Lord had brought him out of the prison. “Send word to James and to the brothers,” he said, and he left for another place.",
    "lines": [
     {
-     "text": "Peter motioned with his hand for silence, and Peter described to the people praying how the Lord had brought him out of the prison.",
+     "text": "Peter waved his hand for them to be quiet.",
      "indices": [
       0,
       1,
@@ -727,7 +795,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Peter told how the Lord had brought him out of the prison.",
+     "indices": [
       7,
       8,
       9,
@@ -744,11 +817,7 @@
      ]
     },
     {
-     "text": "This James is a different James, since James the brother of John had been killed (12:2).",
-     "indices": []
-    },
-    {
-     "text": "Peter said, “Send word to James and to the brothers,” and Peter left for another place — the brothers are the believers.",
+     "text": "Peter asked them to tell James and the brothers.",
      "indices": [
       20,
       21,
@@ -759,7 +828,12 @@
       26,
       27,
       28,
-      29,
+      29
+     ]
+    },
+    {
+     "text": "Peter left for another place.",
+     "indices": [
       30,
       31,
       32,
@@ -777,7 +851,7 @@
    "scripture": "At daybreak there was no small commotion among the soldiers as to what had become of Peter.",
    "lines": [
     {
-     "text": "At daybreak there was no small commotion among the soldiers as to what had become of Peter — “no small” is a way of saying a great commotion.",
+     "text": "At daybreak there was a big stir among the soldiers.",
      "indices": [
       0,
       1,
@@ -788,7 +862,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "They did not know what had happened to Peter.",
+     "indices": [
       10,
       11,
       12,
@@ -807,7 +886,7 @@
    "scripture": "After Herod had searched for him unsuccessfully, he examined the guards and ordered that they be executed. Then he went down from Judea to Caesarea and spent some time there.",
    "lines": [
     {
-     "text": "Herod searched for Peter and did not find him.",
+     "text": "Herod searched for Peter but did not find him.",
      "indices": [
       0,
       1,
@@ -819,12 +898,17 @@
      ]
     },
     {
-     "text": "Herod examined the guards and ordered that they be executed — in Greek, “led away,” a word also used for being led off to death.",
+     "text": "Herod questioned the guards.",
      "indices": [
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Herod ordered that the guards be put to death.",
+     "indices": [
       11,
       12,
       13,
@@ -834,7 +918,7 @@
      ]
     },
     {
-     "text": "Then Herod went down from Judea to Caesarea and spent some time there.",
+     "text": "Herod went down from Judea to Caesarea and stayed there a while.",
      "indices": [
       17,
       18,
@@ -860,7 +944,7 @@
    "scripture": "Now Herod was in a furious dispute with the people of Tyre and Sidon, and they convened before him. Having secured the support of Blastus, the king’s chamberlain, they asked for peace, because their region depended on the king’s country for food.",
    "lines": [
     {
-     "text": "Now Herod was in a furious dispute with the people of Tyre and Sidon, the cities of Phoenicia (11:19) — in Greek, one word, “fighting in fury.”",
+     "text": "Herod was very angry with the people of Tyre and Sidon.",
      "indices": [
       0,
       1,
@@ -879,7 +963,7 @@
      ]
     },
     {
-     "text": "The people of Tyre and Sidon convened before Herod — in Greek, they came “with one mind.”",
+     "text": "They came together before Herod.",
      "indices": [
       14,
       15,
@@ -889,7 +973,13 @@
      ]
     },
     {
-     "text": "The people of Tyre and Sidon secured the support of Blastus, the king’s chamberlain — in Greek, “they persuaded” Blastus, the man “over the king’s bedroom.”",
+     "text": "A chamberlain is a king's personal servant.",
+     "indices": [
+      27
+     ]
+    },
+    {
+     "text": "They won the support of Blastus, the king's chamberlain.",
      "indices": [
       19,
       20,
@@ -903,12 +993,17 @@
      ]
     },
     {
-     "text": "The people of Tyre and Sidon asked for peace, because their region depended on the king’s country for food.",
+     "text": "They asked for peace.",
      "indices": [
       28,
       29,
       30,
-      31,
+      31
+     ]
+    },
+    {
+     "text": "Their region depended on the king's country for food.",
+     "indices": [
       32,
       33,
       34,
@@ -930,7 +1025,7 @@
    "scripture": "On the appointed day, Herod donned his royal robes, sat on his throne, and addressed the people.",
    "lines": [
     {
-     "text": "On the appointed day, Herod put on his royal robes and sat on his throne — in Greek, throne is “the platform,” the raised seat where rulers spoke and judged.",
+     "text": "On the chosen day Herod put on his royal robes.",
      "indices": [
       0,
       1,
@@ -940,7 +1035,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Herod sat on his throne.",
+     "indices": [
       9,
       10,
       11,
@@ -948,7 +1048,7 @@
      ]
     },
     {
-     "text": "Herod addressed the people — in Greek, he “made a public speech” to them.",
+     "text": "Herod gave a speech to the people.",
      "indices": [
       13,
       14,
@@ -965,13 +1065,18 @@
    "scripture": "And they began to shout, “This is the voice of a god, not a man!”",
    "lines": [
     {
-     "text": "The crowd began to shout, “This is the voice of a god, not a man!” — in Greek, the crowd is “the people,” and they cried, “A god’s voice and not a man’s!”",
+     "text": "The people began to shout.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "They shouted that this was the voice of a god, not a man.",
+     "indices": [
       5,
       6,
       7,
@@ -993,9 +1098,8 @@
    "scripture": "Immediately, because Herod did not give glory to God, an angel of the Lord struck him down, and he was eaten by worms and died.",
    "lines": [
     {
-     "text": "Immediately, because Herod did not give glory to God, an angel of the Lord struck Herod down — struck is the same Greek word as when the angel struck Peter’s side to wake him (12:7).",
+     "text": "Herod did not give glory to God.",
      "indices": [
-      0,
       1,
       2,
       3,
@@ -1003,7 +1107,13 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "At once an angel of the Lord struck Herod down.",
+     "indices": [
+      0,
       9,
       10,
       11,
@@ -1015,7 +1125,7 @@
      ]
     },
     {
-     "text": "Herod was eaten by worms and died — in Greek, died is “breathed out his life,” the same word used for Ananias and Sapphira (5:5, 5:10).",
+     "text": "Herod was eaten by worms and died.",
      "indices": [
       17,
       18,
@@ -1036,7 +1146,7 @@
    "scripture": "But the word of God continued to spread and multiply.",
    "lines": [
     {
-     "text": "But the word of God continued to spread and multiply — in Greek, “kept growing and multiplying,” the same two words as when the word of God spread and the disciples multiplied in 6:7.",
+     "text": "The word of God kept spreading and growing.",
      "indices": [
       0,
       1,
@@ -1059,7 +1169,7 @@
    "scripture": "When Barnabas and Saul had fulfilled their mission to Jerusalem, they returned, bringing with them John, also called Mark.",
    "lines": [
     {
-     "text": "Barnabas and Saul fulfilled their mission to Jerusalem — in Greek, mission is “the serving,” the same word as the relief sent to Judea (11:29).",
+     "text": "Barnabas and Saul finished their mission to Jerusalem.",
      "indices": [
       0,
       1,
@@ -1074,10 +1184,15 @@
      ]
     },
     {
-     "text": "Barnabas and Saul returned, bringing with them John, also called Mark (12:12).",
+     "text": "They returned.",
      "indices": [
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "They brought John, also called Mark, with them.",
+     "indices": [
       12,
       13,
       14,

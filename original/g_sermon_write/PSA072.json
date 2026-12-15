@@ -8,7 +8,7 @@
    "scripture": "Of Solomon.",
    "lines": [
     {
-     "text": "The psalm’s title says, “Of Solomon.” — in Hebrew, “lishlōmōh,” for Solomon. Readers differ: the small word “le” can mean by Solomon or for Solomon. Either way, it is a prayer for the king, David’s son. It closes the second book of the psalms (72:20).",
+     "text": "This is a psalm of Solomon.",
      "indices": [
       0,
       1
@@ -23,7 +23,13 @@
    "scripture": "Endow the king with Your justice, O God, and the son of the king with Your righteousness.",
    "lines": [
     {
-     "text": "The psalm says, “Endow the king with Your justice, O God, and the son of the king with Your righteousness.” — in Hebrew, “ʾĕlōhîm mishpāṭeykā lemelek tēn wetsidqātekā leben-melek,” God, Your judgments give to the king, and Your righteousness to the king’s son. The first prayer for a king is not for wealth or victory. It is for God’s justice. A king is only good if he judges as God judges.",
+     "text": "To endow is to give a gift that stays.",
+     "indices": [
+      0
+     ]
+    },
+    {
+     "text": "Solomon asked God to endow the king with His justice.",
      "indices": [
       0,
       1,
@@ -32,7 +38,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Solomon asked God to endow the son of the king with His righteousness.",
+     "indices": [
       8,
       9,
       10,
@@ -53,7 +64,7 @@
    "scripture": "May he judge Your people with righteousness and Your afflicted with justice.",
    "lines": [
     {
-     "text": "The psalm says, “May he judge Your people with righteousness and Your afflicted with justice.” — in Hebrew, “yādîn ʿammekā betsedeq waʿăniyyeykā bemishpāṭ,” may he judge Your people in righteousness, and Your poor in justice. Note “Your people” and “Your afflicted.” The people belong to God, not the king. The poor are God’s poor. The king only cares for them on God’s behalf.",
+     "text": "May the king judge God's people with righteousness.",
      "indices": [
       0,
       1,
@@ -61,7 +72,18 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "The afflicted are people who suffer.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "May the king judge God's afflicted with justice.",
+     "indices": [
       7,
       8,
       9,
@@ -78,7 +100,7 @@
    "scripture": "May the mountains bring peace to the people, and the hills bring righteousness.",
    "lines": [
     {
-     "text": "The psalm says, “May the mountains bring peace to the people, and the hills bring righteousness.” — in Hebrew, “yiśʾû hārîm shālôm lāʿām ûgebāʿôt bitsdāqāh,” let the mountains carry peace to the people, and the hills, in righteousness. “Shālôm” is more than no war. It is wholeness, everything as it should be. Under a just king, even the land seems to yield peace.",
+     "text": "May the mountains bring peace to the people.",
      "indices": [
       0,
       1,
@@ -87,7 +109,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "May the hills bring righteousness.",
+     "indices": [
       8,
       9,
       10,
@@ -104,7 +131,13 @@
    "scripture": "May he vindicate the afflicted among the people; may he save the children of the needy and crush the oppressor.",
    "lines": [
     {
-     "text": "The psalm says, “May he vindicate the afflicted among the people; may he save the children of the needy and crush the oppressor.” — in Hebrew, “yishpōṭ ʿăniyyê-ʿām yôshîaʿ libnê ʾebyôn wîdakkēʾ ʿôshēq,” may he judge for the poor of the people, save the sons of the needy, and crush the one who oppresses. A good king is a shield for the weak and a hammer for the cruel. Mercy and justice go together.",
+     "text": "To vindicate is to defend someone and show they are right.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "May the king vindicate the afflicted among the people.",
      "indices": [
       0,
       1,
@@ -113,7 +146,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "May the king save the children of the needy.",
+     "indices": [
       8,
       9,
       10,
@@ -121,7 +159,18 @@
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "An oppressor is one who crushes others with cruel power.",
+     "indices": [
+      19
+     ]
+    },
+    {
+     "text": "May the king crush the oppressor.",
+     "indices": [
       16,
       17,
       18,
@@ -137,7 +186,7 @@
    "scripture": "May they fear him as long as the sun shines, as long as the moon remains, through all generations.",
    "lines": [
     {
-     "text": "The psalm says, “May they fear him as long as the sun shines, as long as the moon remains, through all generations.” — in Hebrew, “yîrāʾûkā ʿim-shāmesh welipnê yārēaḥ dôr dôrîm,” they will fear You with the sun, and before the moon, generation of generations. Readers differ: the Hebrew says “fear You,” meaning God; the BSB and old Greek read “fear him,” the king. No human king lasts as long as the sun. The prayer reaches beyond any one man.",
+     "text": "May they fear the king as long as the sun shines.",
      "indices": [
       0,
       1,
@@ -148,13 +197,23 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "May they fear him as long as the moon remains.",
+     "indices": [
       10,
       11,
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "May they fear him through all generations.",
+     "indices": [
       16,
       17,
       18
@@ -169,7 +228,7 @@
    "scripture": "May he be like rain that falls on freshly cut grass, like spring showers that water the earth.",
    "lines": [
     {
-     "text": "The psalm says, “May he be like rain that falls on freshly cut grass, like spring showers that water the earth.” — in Hebrew, “yērēd kemāṭār ʿal-gēz kirbîbîm zarzîp ʾārets,” may he come down like rain on mown grass, like showers that drip on the land. “Gēz” is a mown field. After cutting, grass needs rain to grow again. A good ruler does not drain his people. He refreshes them.",
+     "text": "May the king be like rain that falls on freshly cut grass.",
      "indices": [
       0,
       1,
@@ -181,13 +240,19 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "May he be like spring showers that water the earth.",
+     "indices": [
       11,
       12,
       13,
       14,
       15,
-      16
+      16,
+      17
      ]
     }
    ]
@@ -199,7 +264,13 @@
    "scripture": "May the righteous flourish in his days and prosperity abound, until the moon is no more.",
    "lines": [
     {
-     "text": "The psalm says, “May the righteous flourish in his days and prosperity abound, until the moon is no more.” — in Hebrew, “yipraḥ-beyāmāyw tsaddîq werōb shālôm ʿad-belî yārēaḥ,” may the righteous blossom in his days, and much peace, until there is no moon. “Pāraḥ” is to bud, to bloom. Under a bad king the righteous hide. Under a good king they bloom.",
+     "text": "To flourish is to grow well and do well.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "May the righteous flourish in the king's days.",
      "indices": [
       0,
       1,
@@ -207,7 +278,18 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Prosperity is a good and full life.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "May prosperity abound until the moon is no more.",
+     "indices": [
       7,
       8,
       9,
@@ -228,7 +310,7 @@
    "scripture": "May he rule from sea to sea, and from the Euphrates to the ends of the earth.",
    "lines": [
     {
-     "text": "The psalm says, “May he rule from sea to sea, and from the Euphrates to the ends of the earth.” — in Hebrew, “weyērd miyyām ʿad-yām ûminnāhār ʿad-ʾapsê-ʾārets,” may he hold sway from sea to sea, and from the River to the ends of the earth. The Hebrew says only “the River”; the BSB names it the Euphrates. The reign stretches to the whole world. Compare “the ends of the earth Your possession” (2:8).",
+     "text": "May the king rule from sea to sea.",
      "indices": [
       0,
       1,
@@ -236,7 +318,18 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "The Euphrates is a great river.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "May he rule from the Euphrates to the ends of the earth.",
+     "indices": [
       7,
       8,
       9,
@@ -258,14 +351,25 @@
    "scripture": "May the nomads bow before him, and his enemies lick the dust.",
    "lines": [
     {
-     "text": "The psalm says, “May the nomads bow before him, and his enemies lick the dust.” — in Hebrew, “lepānāyw yikreʿû tsiyyîm weʾōyebāyw ʿāpār yelaḥēkû,” before him the desert dwellers will kneel, and his enemies will lick dust. “Tsiyyîm” are people of the dry lands. To lick the dust is to lie face down in full surrender. Even the hardest to rule will bow.",
+     "text": "Nomads are people who move from place to place.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "May the nomads bow before the king.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "May his enemies lick the dust.",
+     "indices": [
       6,
       7,
       8,
@@ -283,18 +387,47 @@
    "scripture": "May the kings of Tarshish and distant shores bring tribute; may the kings of Sheba and Seba offer gifts.",
    "lines": [
     {
-     "text": "The psalm says, “May the kings of Tarshish and distant shores bring tribute; may the kings of Sheba and Seba offer gifts.” — in Hebrew, “malkê tarshîsh weʾiyyîm minḥāh yāshîbû malkê shebāʾ ûsebāʾ ʾeshkār yaqrîbû,” kings of Tarshish and the islands will bring back an offering; kings of Sheba and Seba will bring near a gift. Tarshish lay far to the west, by sea. Sheba and Seba lay far to the south. From every direction, the nations come with gifts.",
+     "text": "Tribute is payment given to a greater king.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "Tarshish, Sheba, and Seba are faraway lands.",
+     "indices": [
+      4,
+      14,
+      16
+     ]
+    },
+    {
+     "text": "May the kings of Tarshish bring tribute.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "May the kings of distant shores bring tribute.",
+     "indices": [
+      0,
+      1,
+      2,
       5,
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "May the kings of Sheba and Seba offer gifts.",
+     "indices": [
       10,
       11,
       12,
@@ -315,7 +448,7 @@
    "scripture": "May all kings bow down to him and all nations serve him.",
    "lines": [
     {
-     "text": "The psalm says, “May all kings bow down to him and all nations serve him.” — in Hebrew, “weyishtaḥăwû-lô kol-melākîm kol-gôyim yaʿabdûhû,” and all kings will bow down to him; all nations will serve him. “All” twice. No king of Israel ever ruled all nations. The prayer looks past every earthly king toward the king God will one day give.",
+     "text": "May all kings bow down to the king.",
      "indices": [
       0,
       1,
@@ -323,7 +456,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "May all nations serve him.",
+     "indices": [
       7,
       8,
       9,
@@ -340,7 +478,7 @@
    "scripture": "For he will deliver the needy who cry out and the afflicted who have no helper.",
    "lines": [
     {
-     "text": "The psalm says, “For he will deliver the needy who cry out and the afflicted who have no helper.” — in Hebrew, “kî-yatstsîl ʾebyôn meshawwēaʿ weʿānî weʾên-ʿōzēr lô,” for he snatches the needy who cries for help, and the poor with no one to help him. Why do the nations bow? Not because of his armies. “For” he rescues the helpless. His greatness is in his mercy.",
+     "text": "The king will deliver the needy who cry out.",
      "indices": [
       0,
       1,
@@ -350,7 +488,15 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "The king will deliver the afflicted who have no helper.",
+     "indices": [
+      1,
+      2,
+      3,
       9,
       10,
       11,
@@ -369,7 +515,7 @@
    "scripture": "He will take pity on the poor and needy and save the lives of the oppressed.",
    "lines": [
     {
-     "text": "The psalm says, “He will take pity on the poor and needy and save the lives of the oppressed.” — in Hebrew, “yāḥōs ʿal-dal weʾebyôn wenapshôt ʾebyônîm yôshîaʿ,” he will have pity on the weak and needy, and the souls of the needy he will save. “Ḥûs” is to feel sorry for, to spare. The king feels for the poor. He does not just rule them; he cares.",
+     "text": "The king will take pity on the poor and needy.",
      "indices": [
       0,
       1,
@@ -379,7 +525,18 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "The oppressed are people crushed by cruel power.",
+     "indices": [
+      15
+     ]
+    },
+    {
+     "text": "The king will save the lives of the oppressed.",
+     "indices": [
       9,
       10,
       11,
@@ -398,7 +555,13 @@
    "scripture": "He will redeem them from oppression and violence, for their blood is precious in his sight.",
    "lines": [
     {
-     "text": "The psalm says, “He will redeem them from oppression and violence, for their blood is precious in his sight.” — in Hebrew, “mittôk ûmēḥāmās yigʾal napshām weyêqar dāmām beʿênāyw,” from oppression and from violence he will redeem their soul, and their blood will be precious in his eyes. “Gāʾal” is to redeem as a kinsman. To the cruel, the poor are cheap. To this king, their blood is costly. He treats them as family.",
+     "text": "Oppression is cruel and unjust treatment.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "The king will redeem them, set them free, from oppression and violence.",
      "indices": [
       0,
       1,
@@ -407,14 +570,20 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Their blood is precious in the king's sight.",
+     "indices": [
       8,
       9,
       10,
       11,
       12,
       13,
-      14
+      14,
+      15
      ]
     }
    ]
@@ -426,12 +595,17 @@
    "scripture": "Long may he live! May gold from Sheba be given him. May people ever pray for him; may they bless him all day long.",
    "lines": [
     {
-     "text": "The psalm says, “Long may he live! May gold from Sheba be given him.” — in Hebrew, “wîḥî weyitten-lô mizzehab shebāʾ,” and may he live, and may one give him of the gold of Sheba. He gave life to the poor. Now the prayer is that he live. He cared for the weak, and the world brings him its gold.",
+     "text": "Long may the king live!",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "May gold from Sheba be given to him.",
+     "indices": [
       4,
       5,
       6,
@@ -442,14 +616,19 @@
      ]
     },
     {
-     "text": "The psalm says, “May people ever pray for him; may they bless him all day long.” — in Hebrew, “weyitpallēl baʿădô tāmîd kol-hayyôm yebārakenhû,” and may one pray for him always; all the day may one bless him. A good king is prayed for, not just obeyed. The people he rescued now carry him in prayer.",
+     "text": "May people ever pray for him.",
      "indices": [
       11,
       12,
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "May they bless him all day long.",
+     "indices": [
       17,
       18,
       19,
@@ -468,7 +647,7 @@
    "scripture": "May there be an abundance of grain in the land; may it sway atop the hills. May its fruit trees flourish like the forests of Lebanon, and its people like the grass of the field.",
    "lines": [
     {
-     "text": "The psalm says, “May there be an abundance of grain in the land; may it sway atop the hills.” — in Hebrew, “yehî pissat-bar bāʾārets berōʾsh hārîm,” let there be plenty of grain in the land, on the top of the mountains. Grain usually grows in the valleys. Here it grows even on the hilltops. Plenty reaches where it never reached before.",
+     "text": "May there be an abundance, plenty, of grain in the land.",
      "indices": [
       0,
       1,
@@ -479,7 +658,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "May the grain sway atop the hills.",
+     "indices": [
       10,
       11,
       12,
@@ -489,7 +673,13 @@
      ]
     },
     {
-     "text": "The psalm says, “May its fruit trees flourish like the forests of Lebanon, and its people like the grass of the field.” — in Hebrew, “yirʿash kallebānôn piryô weyātsîtsû mēʿîr keʿēśeb hāʾārets,” its fruit will rustle like Lebanon, and they will sprout from the city like the grass of the earth. The Hebrew says “its fruit”; the BSB adds “trees.” Lebanon’s great cedars stood for strength. The people will be as many as blades of grass.",
+     "text": "Lebanon is a land known for its great forests.",
+     "indices": [
+      25
+     ]
+    },
+    {
+     "text": "May its fruit trees flourish like the forests of Lebanon.",
      "indices": [
       16,
       17,
@@ -500,7 +690,12 @@
       22,
       23,
       24,
-      25,
+      25
+     ]
+    },
+    {
+     "text": "May its people flourish like the grass of the field.",
+     "indices": [
       26,
       27,
       28,
@@ -521,13 +716,18 @@
    "scripture": "May his name endure forever; may his name continue as long as the sun shines. In him may all nations be blessed; may they call him blessed.",
    "lines": [
     {
-     "text": "The psalm says, “May his name endure forever; may his name continue as long as the sun shines.” — in Hebrew, “yehî shemô leʿôlām lipnê-shemesh yānîn shemô,” let his name be forever; before the sun let his name sprout. “Yānîn” means to sprout, to have offspring. His name keeps growing, like a family that never dies out.",
+     "text": "May the king's name endure forever.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "May his name continue as long as the sun shines.",
+     "indices": [
       5,
       6,
       7,
@@ -541,7 +741,7 @@
      ]
     },
     {
-     "text": "The psalm says, “In him may all nations be blessed; may they call him blessed.” — in Hebrew, “weyitbārekû bô kol-gôyim yeʾashsherûhû,” and let them bless themselves in him; all nations will call him happy. The blessing does not stop with Israel. Through this king, all nations are blessed. Compare “God blesses us, that all the ends of the earth shall fear Him.” (67:7).",
+     "text": "May all nations be blessed in him.",
      "indices": [
       15,
       16,
@@ -549,7 +749,12 @@
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "May they call him blessed.",
+     "indices": [
       22,
       23,
       24,
@@ -566,7 +771,7 @@
    "scripture": "Blessed be the LORD God, the God of Israel, who alone does marvelous deeds.",
    "lines": [
     {
-     "text": "The psalm says, “Blessed be the LORD God, the God of Israel, who alone does marvelous deeds.” — in Hebrew, “bārûk yhwh ʾĕlōhîm ʾĕlōhê yiśrāʾēl ʿōśēh niplāʾôt lebaddô,” blessed is the LORD God, God of Israel, doing wonders by Himself alone. The praise turns from the king to God. Every good thing the king does is really God’s doing. “He alone.”",
+     "text": "Blessed be the LORD God, the God of Israel.",
      "indices": [
       0,
       1,
@@ -576,7 +781,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "God alone does marvelous deeds.",
+     "indices": [
       9,
       10,
       11,
@@ -593,7 +803,7 @@
    "scripture": "And blessed be His glorious name forever; may all the earth be filled with His glory. Amen and amen.",
    "lines": [
     {
-     "text": "The psalm says, “And blessed be His glorious name forever; may all the earth be filled with His glory.” — in Hebrew, “ûbārûk shēm kebôdô leʿôlām weyimmālēʾ kebôdô ʾet-kōl hāʾārets,” and blessed is the name of His glory forever, and let His glory fill the whole earth. The king’s name lasts as long as the sun (72:17). But it is God’s glory that fills the earth. This is where the whole psalm is heading.",
+     "text": "Blessed be God's glorious name forever.",
      "indices": [
       0,
       1,
@@ -601,7 +811,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "May all the earth be filled with God's glory.",
+     "indices": [
       7,
       8,
       9,
@@ -614,7 +829,7 @@
      ]
     },
     {
-     "text": "The psalm says, “Amen and amen.” — in Hebrew, “ʾāmēn weʾāmēn,” surely and surely. “ʾĀmēn” means it is firm, so be it. A double amen closes the second book of the psalms, as one closed the first. Compare “Amen and Amen.” (41:13).",
+     "text": "Amen means so be it.",
      "indices": [
       16,
       17,
@@ -630,17 +845,23 @@
    "scripture": "Thus conclude the prayers of David son of Jesse.",
    "lines": [
     {
-     "text": "The psalm says, “Thus conclude the prayers of David son of Jesse.” — in Hebrew, “kallû tepillôt dāwid ben-yishāy,” the prayers of David son of Jesse are finished. This note closes a collection. Some later psalms also bear David’s name, so it marks the end of this gathering, not of all his prayers. David’s prayers end with a prayer for his son, and for God’s glory to fill the earth.",
+     "text": "David was the son of Jesse.",
+     "indices": [
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Thus conclude, here end, the prayers of David.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
-      6,
-      7,
-      8
+      5
      ]
     }
    ]

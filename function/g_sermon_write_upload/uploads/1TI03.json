@@ -568,7 +568,7 @@
    "scripture": "Additionally, they must first be tested. Then, if they are above reproach, let them serve as deacons.",
    "lines": [
     {
-     "text": "Deacons must also first be tested — their lives must be examined to see if they are fit to serve.",
+     "text": "Deacons must first be tested.",
      "indices": [
       0,
       1,
@@ -579,17 +579,14 @@
      ]
     },
     {
-     "text": "Deacons must be above reproach — no one can rightly accuse them of doing wrong.",
+     "text": "Above reproach means no one can rightly blame them.",
      "indices": [
-      7,
-      8,
-      9,
       10,
       11
      ]
     },
     {
-     "text": "Then, if those being tested are above reproach, they may serve as deacons.",
+     "text": "If they are above reproach, let them serve as deacons.",
      "indices": [
       6,
       7,
@@ -613,7 +610,7 @@
    "scripture": "In the same way, the women must be dignified, not slanderers, but temperate and faithful in all things.",
    "lines": [
     {
-     "text": "In the same way, the women must be dignified — reverent, serious, and worthy of respect.",
+     "text": "In the same way, the women must be dignified, worthy of respect.",
      "indices": [
       0,
       1,
@@ -627,7 +624,13 @@
      ]
     },
     {
-     "text": "The women must not be slanderers — people who spread false and harmful talk about others.",
+     "text": "A slanderer spreads harmful lies about others.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "The women must not be slanderers.",
      "indices": [
       4,
       5,
@@ -638,23 +641,15 @@
      ]
     },
     {
-     "text": "Instead, the women must be temperate — sober and clear-minded.",
+     "text": "The women must be temperate, self-controlled.",
      "indices": [
-      4,
-      5,
-      6,
-      7,
       11,
       12
      ]
     },
     {
-     "text": "The women must be faithful in all things — people others can trust in everything.",
+     "text": "The women must be faithful in all things.",
      "indices": [
-      4,
-      5,
-      6,
-      7,
       13,
       14,
       15,
@@ -686,18 +681,19 @@
      ]
     },
     {
-     "text": "A deacon must be a good manager of his children and of his own household — he must lead and care for his family and everyone in his home.",
+     "text": "A deacon must manage his children well.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
       10,
       11,
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "A deacon must manage his own household well.",
+     "indices": [
       16,
       17,
       18,
@@ -714,7 +710,7 @@
    "scripture": "For those who have served well as deacons acquire for themselves a high standing and great confidence in the faith that is in Christ Jesus.",
    "lines": [
     {
-     "text": "Those who have served well as deacons acquire for themselves a high standing — a place of honor.",
+     "text": "Some have served well as deacons.",
      "indices": [
       0,
       1,
@@ -723,7 +719,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "They gain a high standing, a place of honor.",
+     "indices": [
       8,
       9,
       10,
@@ -733,22 +734,19 @@
      ]
     },
     {
-     "text": "Those who have served well as deacons also acquire great confidence in the faith that is in Christ Jesus — boldness to trust Christ and speak of Him.",
+     "text": "They gain great confidence in the faith.",
      "indices": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
       14,
       15,
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "This faith is in Christ Jesus.",
+     "indices": [
       20,
       21,
       22,
@@ -766,7 +764,7 @@
    "scripture": "Although I hope to come to you soon, I am writing you these things in case I am delayed, so that you will know how each one must conduct himself in God’s household, which is the church of the living God, the pillar and foundation of the truth.",
    "lines": [
     {
-     "text": "Paul wrote to Timothy: “I hope to come to you soon.”",
+     "text": "Paul hopes to come to Timothy soon.",
      "indices": [
       0,
       1,
@@ -779,14 +777,8 @@
      ]
     },
     {
-     "text": "Paul wrote to Timothy: “I am writing you these things in case I am delayed.”",
+     "text": "Paul might be delayed.",
      "indices": [
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
       14,
       15,
       16,
@@ -795,26 +787,25 @@
      ]
     },
     {
-     "text": "Paul wrote these things so that Timothy would know how each one must conduct himself in God’s household.",
+     "text": "So Paul writes Timothy these things.",
      "indices": [
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "God has a household.",
+     "indices": [
       31,
       32
      ]
     },
     {
-     "text": "God’s household is the church of the living God — God’s family, all His people.",
+     "text": "God's household is the church of the living God.",
      "indices": [
       31,
       32,
@@ -829,17 +820,47 @@
      ]
     },
     {
-     "text": "A pillar holds a building up, and a foundation is the firm ground it stands on.",
+     "text": "Paul writes so Timothy will know how each one must act in God's household.",
      "indices": [
-      42,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "A pillar holds a building up.",
+     "indices": [
+      42
+     ]
+    },
+    {
+     "text": "A foundation is the firm base a building stands on.",
+     "indices": [
       44
      ]
     },
     {
-     "text": "The church is the pillar and foundation of the truth — the church holds up God’s truth and keeps it firm in the world.",
+     "text": "The church is the pillar of the truth.",
      "indices": [
       41,
       42,
+      45,
+      46,
+      47
+     ]
+    },
+    {
+     "text": "The church is the foundation of the truth.",
+     "indices": [
       43,
       44,
       45,
@@ -856,11 +877,28 @@
    "scripture": "By common confession, the mystery of godliness is great: He appeared in the flesh, was vindicated by the Spirit, was seen by angels, was proclaimed among the nations, was believed in throughout the world, was taken up in glory.",
    "lines": [
     {
-     "text": "By common confession, the mystery of godliness is great — all believers agree on it.",
+     "text": "Godliness is living in a way that honors God.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "A mystery is something once hidden and now made known.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "All believers confess this.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "The mystery of godliness is great.",
+     "indices": [
       3,
       4,
       5,
@@ -870,13 +908,7 @@
      ]
     },
     {
-     "text": "This mystery is about Jesus Christ.",
-     "indices": [
-      9
-     ]
-    },
-    {
-     "text": "Jesus Christ appeared in the flesh — He came to live as a real human being.",
+     "text": "Christ appeared in the flesh, as a real human.",
      "indices": [
       9,
       10,
@@ -892,9 +924,8 @@
      ]
     },
     {
-     "text": "Jesus Christ was vindicated by the Spirit.",
+     "text": "He was vindicated by the Spirit.",
      "indices": [
-      9,
       14,
       15,
       16,
@@ -903,15 +934,8 @@
      ]
     },
     {
-     "text": "Angels are God’s messengers from heaven.",
+     "text": "He was seen by angels.",
      "indices": [
-      22
-     ]
-    },
-    {
-     "text": "Jesus Christ was seen by angels.",
-     "indices": [
-      9,
       19,
       20,
       21,
@@ -919,9 +943,8 @@
      ]
     },
     {
-     "text": "Jesus Christ was proclaimed among the nations — the good news about Him was preached to many peoples.",
+     "text": "He was proclaimed among the nations.",
      "indices": [
-      9,
       23,
       24,
       25,
@@ -930,9 +953,8 @@
      ]
     },
     {
-     "text": "Jesus Christ was believed in throughout the world.",
+     "text": "He was believed in throughout the world.",
      "indices": [
-      9,
       28,
       29,
       30,
@@ -942,9 +964,8 @@
      ]
     },
     {
-     "text": "Jesus Christ was taken up in glory — God took Him up into heaven.",
+     "text": "He was taken up in glory.",
      "indices": [
-      9,
       34,
       35,
       36,

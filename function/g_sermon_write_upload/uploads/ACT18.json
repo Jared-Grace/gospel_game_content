@@ -8,17 +8,18 @@
    "scripture": "After this, Paul left Athens and went to Corinth.",
    "lines": [
     {
-     "text": "Corinth was a large trading city of southern Greece, on the narrow strip of land between two seas, about fifty miles west of Athens.",
-     "indices": []
-    },
-    {
-     "text": "After this, Paul left Athens and went to Corinth — in Greek, left is “was separated from,” and “Paul” is added by the translation.",
+     "text": "After this, Paul left Athens.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Paul went to Corinth.",
+     "indices": [
       5,
       6,
       7,
@@ -35,7 +36,7 @@
    "scripture": "There he found a Jew named Aquila, a native of Pontus, who had recently come from Italy with his wife Priscilla because Claudius had ordered all the Jews to leave Rome. Paul went to visit them, and he stayed and worked with them because they were tentmakers by trade, just as he was.",
    "lines": [
     {
-     "text": "In Corinth, Paul found a Jew named Aquila, a native of Pontus, a region on the Black Sea in what is now Turkey — in Greek, “a Pontian by race.”",
+     "text": "In Corinth Paul found a Jew named Aquila.",
      "indices": [
       0,
       1,
@@ -43,7 +44,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Aquila was a native of Pontus; he was born there.",
+     "indices": [
       7,
       8,
       9,
@@ -51,18 +57,28 @@
      ]
     },
     {
-     "text": "Aquila had recently come from Italy with his wife Priscilla, because the Roman emperor Claudius had ordered all the Jews to leave Rome — in Greek, to leave is “to be separated from,” the same word as Paul who “was separated from” Athens (18:1).",
+     "text": "Aquila's wife was Priscilla.",
+     "indices": [
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "Aquila and Priscilla had recently come from Italy.",
      "indices": [
       11,
       12,
       13,
       14,
       15,
-      16,
-      17,
-      18,
-      19,
-      20,
+      16
+     ]
+    },
+    {
+     "text": "Claudius had ordered all the Jews to leave Rome.",
+     "indices": [
       21,
       22,
       23,
@@ -76,7 +92,7 @@
      ]
     },
     {
-     "text": "Paul went to visit Aquila and Priscilla — “Paul” is added by the translation.",
+     "text": "Paul went to visit Aquila and Priscilla.",
      "indices": [
       31,
       32,
@@ -86,15 +102,8 @@
      ]
     },
     {
-     "text": "Paul stayed and worked with Aquila and Priscilla because they were tentmakers by trade, just as he was — in Greek, “because he was of the same trade,” and trade is technē, the same word as “man’s skill” (17:29).",
+     "text": "Aquila and Priscilla were tentmakers by trade, just as Paul was.",
      "indices": [
-      36,
-      37,
-      38,
-      39,
-      40,
-      41,
-      42,
       43,
       44,
       45,
@@ -106,6 +115,18 @@
       51,
       52
      ]
+    },
+    {
+     "text": "So Paul stayed and worked with them.",
+     "indices": [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
     }
    ]
   },
@@ -116,7 +137,7 @@
    "scripture": "Every Sabbath he reasoned in the synagogue, trying to persuade Jews and Greeks alike.",
    "lines": [
     {
-     "text": "Every Sabbath in Corinth, Paul reasoned in the synagogue, trying to persuade Jews and Greeks alike — reasoned is the same Greek word as Paul who “reasoned with the Jews of Thessalonica from the Scriptures” (17:2), and in Greek, “he was persuading.”",
+     "text": "Every Sabbath Paul reasoned in the synagogue.",
      "indices": [
       0,
       1,
@@ -124,7 +145,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Paul tried to persuade Jews and Greeks alike.",
+     "indices": [
       7,
       8,
       9,
@@ -143,7 +169,7 @@
    "scripture": "And when Silas and Timothy came down from Macedonia, Paul devoted himself fully to the word, testifying to the Jews that Jesus is the Christ.",
    "lines": [
     {
-     "text": "Silas and Timothy came down from Macedonia to Corinth.",
+     "text": "Silas and Timothy came down from Macedonia.",
      "indices": [
       0,
       1,
@@ -157,7 +183,7 @@
      ]
     },
     {
-     "text": "Paul devoted himself fully to the word — in Greek, “Paul was held by the word.”",
+     "text": "Then Paul devoted himself fully to the word.",
      "indices": [
       9,
       10,
@@ -169,7 +195,7 @@
      ]
     },
     {
-     "text": "Paul testified to the Jews in Corinth that Jesus is the Christ — testified is the same Greek word as Peter and John, who “had testified and spoken the word of the Lord” (8:25), to bear solemn witness.",
+     "text": "Paul testified to the Jews that Jesus is the Christ, God's promised King.",
      "indices": [
       16,
       17,
@@ -191,19 +217,25 @@
    "scripture": "But when they opposed and insulted him, he shook out his garments and told them, “Your blood be on your own heads! I am innocent of it. From now on I will go to the Gentiles.”",
    "lines": [
     {
-     "text": "The Jews of Corinth opposed Paul and insulted him — in Greek, insulted is “blaspheming,” as with the Jews of Pisidian Antioch who “contradicted what Paul was saying, blaspheming” (13:45), and “him” is added by the translation.",
+     "text": "The Jews opposed Paul.",
      "indices": [
       0,
       1,
       2,
       3,
+      6
+     ]
+    },
+    {
+     "text": "The Jews insulted Paul.",
+     "indices": [
       4,
       5,
       6
      ]
     },
     {
-     "text": "Paul shook out his garments — shook out is the same Greek word as Paul and Barnabas, who “shook the dust off their feet” (13:51).",
+     "text": "Paul shook out his garments, his clothes.",
      "indices": [
       7,
       8,
@@ -213,7 +245,7 @@
      ]
     },
     {
-     "text": "Paul told the Jews of Corinth, “Your blood be on your own heads! I am innocent of it” — in Greek, “I am clean”; “of it” is added by the translation.",
+     "text": "Paul told them, \"Your blood be on your own heads!\"",
      "indices": [
       12,
       13,
@@ -224,7 +256,12 @@
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "Paul said he was innocent of their blood.",
+     "indices": [
       22,
       23,
       24,
@@ -233,7 +270,7 @@
      ]
     },
     {
-     "text": "Paul told the Jews of Corinth, “From now on I will go to the Gentiles” — in Greek, Gentiles is “the nations.”",
+     "text": "Paul said that from now on he would go to the Gentiles, people who are not Jews.",
      "indices": [
       27,
       28,
@@ -255,13 +292,18 @@
    "scripture": "So Paul left the synagogue and went next door to the house of Titus Justus, a worshiper of God.",
    "lines": [
     {
-     "text": "So Paul left the synagogue in Corinth and went next door to the house of Titus Justus, a worshiper of God — in Greek, “whose house was next to the synagogue,” and a worshiper of God is the same phrase as Lydia, “a worshiper of God” (16:14).",
+     "text": "So Paul left the synagogue.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Paul went next door to the house of Titus Justus.",
+     "indices": [
       5,
       6,
       7,
@@ -271,7 +313,12 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "Titus Justus was a worshiper of God.",
+     "indices": [
       15,
       16,
       17,
@@ -287,12 +334,17 @@
    "scripture": "Crispus, the synagogue leader, and his whole household believed in the Lord. And many of the Corinthians who heard the message believed and were baptized.",
    "lines": [
     {
-     "text": "Crispus, the synagogue leader in Corinth, and his whole household believed in the Lord — synagogue leader is the same Greek word as the synagogue leaders of Pisidian Antioch who “sent word to Paul and Barnabas” (13:15), and in Greek, “with his whole house.”",
+     "text": "Crispus was the synagogue leader.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Crispus and his whole household believed in the Lord.",
+     "indices": [
       4,
       5,
       6,
@@ -304,7 +356,7 @@
      ]
     },
     {
-     "text": "Many of the Corinthians who heard believed and were baptized — “the message” is added by the translation, and in Greek, “were believing and being baptized.”",
+     "text": "Many of the Corinthians heard the message.",
      "indices": [
       12,
       13,
@@ -314,7 +366,12 @@
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "Many Corinthians believed and were baptized.",
+     "indices": [
       21,
       22,
       23,
@@ -330,7 +387,7 @@
    "scripture": "One night the Lord spoke to Paul in a vision: “Do not be afraid; keep on speaking; do not be silent.",
    "lines": [
     {
-     "text": "One night in Corinth the Lord spoke to Paul in a vision — vision is the same Greek word as when “during the night a vision appeared to Paul” of a man of Macedonia (16:9).",
+     "text": "One night the Lord spoke to Paul in a vision.",
      "indices": [
       0,
       1,
@@ -345,12 +402,17 @@
      ]
     },
     {
-     "text": "The Lord said to Paul, “Do not be afraid; keep on speaking; do not be silent” — in Greek, “do not fear, but speak, and do not be silent.”",
+     "text": "The Lord said, \"Do not be afraid.\"",
      "indices": [
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "The Lord said, \"Keep on speaking; do not be silent.\"",
+     "indices": [
       14,
       15,
       16,
@@ -369,13 +431,18 @@
    "scripture": "For I am with you and no one will lay a hand on you, because I have many people in this city.”",
    "lines": [
     {
-     "text": "The Lord said to Paul, “I am with you, and no one will lay a hand on you” — in Greek, “no one will set upon you to harm you”; “a hand” is added by the translation.",
+     "text": "The Lord told Paul, \"I am with you.\"",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "The Lord said no one would lay a hand on Paul to harm him.",
+     "indices": [
       5,
       6,
       7,
@@ -388,7 +455,7 @@
      ]
     },
     {
-     "text": "The Lord said to Paul, “I have many people in this city” — the city was Corinth, and in Greek, “there is to Me a great people,” and people is the same word as James’s “a people to be His own” taken from the Gentiles (15:14).",
+     "text": "The Lord said, \"I have many people in this city.\"",
      "indices": [
       14,
       15,
@@ -409,7 +476,7 @@
    "scripture": "So Paul stayed for a year and a half, teaching the word of God among the Corinthians.",
    "lines": [
     {
-     "text": "So Paul stayed in Corinth for a year and a half, teaching the word of God among the Corinthians — in Greek, stayed is “sat,” “a year and six months,” and “among them”; “Paul” and “the Corinthians” are added by the translation.",
+     "text": "So Paul stayed in Corinth for a year and a half.",
      "indices": [
       0,
       1,
@@ -419,7 +486,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Paul taught the word of God among the Corinthians.",
+     "indices": [
       9,
       10,
       11,
@@ -439,7 +511,7 @@
    "scripture": "While Gallio was proconsul of Achaia, the Jews coordinated an attack on Paul and brought him before the judgment seat.",
    "lines": [
     {
-     "text": "Achaia was the Roman province of southern Greece, with Corinth as its capital, and Gallio was its proconsul, the Roman governor of the province.",
+     "text": "Gallio was proconsul, the Roman ruler, of Achaia.",
      "indices": [
       0,
       1,
@@ -450,7 +522,7 @@
      ]
     },
     {
-     "text": "The Jews of Corinth coordinated an attack on Paul — in Greek, “rose up together against Paul with one accord,” the same word used for the believers praying with one accord.",
+     "text": "The Jews coordinated an attack on Paul.",
      "indices": [
       6,
       7,
@@ -462,7 +534,7 @@
      ]
     },
     {
-     "text": "The Jews of Corinth brought Paul before the judgment seat — in Greek, judgment seat is bēma, the same word as Herod’s throne, “the platform,” the raised seat where rulers spoke and judged (12:21).",
+     "text": "The Jews brought Paul before the judgment seat, the place where Gallio judged.",
      "indices": [
       13,
       14,
@@ -482,7 +554,7 @@
    "scripture": "“This man is persuading the people to worship God in ways contrary to the law,” they said.",
    "lines": [
     {
-     "text": "The Jews of Corinth said before Gallio, “This man is persuading the people to worship God in ways contrary to the law” — in Greek, “against the law,” and worship is the same word as Titus Justus, “a worshiper of God” (18:7); “in ways” is added by the translation.",
+     "text": "The Jews said Paul was persuading the people to worship God in ways against the law.",
      "indices": [
       0,
       1,
@@ -512,7 +584,7 @@
    "scripture": "But just as Paul was about to speak, Gallio told the Jews, “If this matter involved a wrongdoing or vicious crime, O Jews, it would be reasonable for me to hear your complaint.",
    "lines": [
     {
-     "text": "Paul was about to speak before Gallio — in Greek, “to open his mouth,” as when “Peter opened his mouth and said” (10:34).",
+     "text": "Paul was about to speak.",
      "indices": [
       0,
       1,
@@ -525,12 +597,17 @@
      ]
     },
     {
-     "text": "Gallio told the Jews of Corinth, “If this matter involved a wrongdoing or vicious crime, O Jews, it would be reasonable for me to hear your complaint” — in Greek, vicious crime is “evil villainy,” and hear your complaint is “bear with you”; “this matter” is added by the translation.",
+     "text": "But Gallio spoke to the Jews first.",
      "indices": [
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Gallio said he would hear their complaint if it were about a wrongdoing or a vicious crime.",
+     "indices": [
       12,
       13,
       14,
@@ -563,7 +640,7 @@
    "scripture": "But since it is a dispute about words and names and your own law, settle it yourselves. I refuse to be a judge of such things.”",
    "lines": [
     {
-     "text": "Gallio told the Jews of Corinth, “But since it is a dispute about words and names and your own law, settle it yourselves” — in Greek, “if it is questions about a word,” and settle it yourselves is “you will see to it yourselves.”",
+     "text": "Gallio said the dispute was about words and names and the Jews' own law.",
      "indices": [
       0,
       1,
@@ -578,14 +655,19 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Gallio told them to settle it themselves.",
+     "indices": [
       14,
       15,
       16
      ]
     },
     {
-     "text": "Gallio told the Jews of Corinth, “I refuse to be a judge of such things” — in Greek, “I do not wish to be a judge of these things.”",
+     "text": "Gallio refused to be a judge of such things.",
      "indices": [
       17,
       18,
@@ -607,7 +689,7 @@
    "scripture": "And he drove them away from the judgment seat.",
    "lines": [
     {
-     "text": "And Gallio drove the Jews of Corinth away from the judgment seat.",
+     "text": "Gallio drove the Jews away from the judgment seat.",
      "indices": [
       0,
       1,
@@ -629,17 +711,28 @@
    "scripture": "At this, the crowd seized Sosthenes the synagogue leader and beat him in front of the judgment seat. But none of this was of concern to Gallio.",
    "lines": [
     {
-     "text": "Sosthenes the synagogue leader in Corinth was seized and beaten in front of the judgment seat — in Greek, “all of them seized Sosthenes”; “the crowd” is added by the translation, and seized is the same word as the slave girl’s owners who “seized Paul and Silas” (16:19).",
+     "text": "Sosthenes was the synagogue leader.",
+     "indices": [
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "The crowd seized Sosthenes.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
-      6,
-      7,
-      8,
+      5
+     ]
+    },
+    {
+     "text": "The crowd beat Sosthenes in front of the judgment seat.",
+     "indices": [
       9,
       10,
       11,
@@ -652,7 +745,7 @@
      ]
     },
     {
-     "text": "But none of this was of concern to Gallio — in Greek, “none of these things mattered to Gallio.”",
+     "text": "Gallio did not concern himself with any of this.",
      "indices": [
       18,
       19,
@@ -674,7 +767,7 @@
    "scripture": "Paul remained in Corinth for quite some time before saying goodbye to the brothers. He had his head shaved in Cenchrea to keep a vow he had made, and then he sailed for Syria, accompanied by Priscilla and Aquila.",
    "lines": [
     {
-     "text": "Paul remained in Corinth for quite some time before saying goodbye to the brothers — in Greek, “many days,” and “Corinth” is added by the translation; the brothers are the believers.",
+     "text": "Paul remained in Corinth for quite some time.",
      "indices": [
       0,
       1,
@@ -683,7 +776,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Then Paul said goodbye to the brothers.",
+     "indices": [
       8,
       9,
       10,
@@ -693,11 +791,17 @@
      ]
     },
     {
-     "text": "Cenchrea was the eastern port of Corinth, and a vow is a solemn promise made to God.",
-     "indices": []
+     "text": "Paul had made a vow, a solemn promise to God.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
     },
     {
-     "text": "The Greek next says, “having had his head shaved in Cenchrea, for he had a vow” — “to keep” and “he had made” are added by the translation.",
+     "text": "Paul had his head shaved in Cenchrea to keep his vow.",
      "indices": [
       14,
       15,
@@ -709,21 +813,23 @@
       21,
       22,
       23,
-      24,
-      25,
-      26,
-      27
+      24
      ]
     },
     {
-     "text": "Paul sailed for Syria, accompanied by Priscilla and Aquila — in Greek, “with him were Priscilla and Aquila.”",
+     "text": "Then Paul sailed for Syria.",
      "indices": [
       28,
       29,
       30,
       31,
       32,
-      33,
+      33
+     ]
+    },
+    {
+     "text": "Priscilla and Aquila went with Paul.",
+     "indices": [
       34,
       35,
       36,
@@ -740,16 +846,17 @@
    "scripture": "When they reached Ephesus, Paul parted ways with Priscilla and Aquila. He himself went into the synagogue there and reasoned with the Jews.",
    "lines": [
     {
-     "text": "Ephesus was the chief city of the Roman province of Asia, a port on the western coast of what is now Turkey.",
-     "indices": []
-    },
-    {
-     "text": "When Paul, Priscilla and Aquila reached Ephesus, Paul parted ways with Priscilla and Aquila — in Greek, “he left them there.”",
+     "text": "Paul, Priscilla, and Aquila reached Ephesus.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "At Ephesus Paul parted ways with Priscilla and Aquila.",
+     "indices": [
       4,
       5,
       6,
@@ -760,7 +867,7 @@
      ]
     },
     {
-     "text": "Paul himself went into the synagogue in Ephesus and reasoned with the Jews — reasoned is the same Greek word as Paul who “reasoned with the Jews of Thessalonica from the Scriptures” (17:2).",
+     "text": "Paul went into the synagogue there.",
      "indices": [
       11,
       12,
@@ -768,7 +875,12 @@
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "Paul reasoned with the Jews.",
+     "indices": [
       18,
       19,
       20,
@@ -785,7 +897,7 @@
    "scripture": "When they asked him to stay for a while longer, he declined.",
    "lines": [
     {
-     "text": "When the Jews of Ephesus asked Paul to stay for a while longer, Paul declined — in Greek, “he did not nod assent.”",
+     "text": "The Jews in Ephesus asked Paul to stay a while longer.",
      "indices": [
       0,
       1,
@@ -796,7 +908,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "Paul declined; he said no.",
+     "indices": [
       10,
       11
      ]
@@ -810,7 +927,7 @@
    "scripture": "But as he left, he said, “I will come back to you if God is willing.” And he set sail from Ephesus.",
    "lines": [
     {
-     "text": "As Paul left the Jews of Ephesus, Paul said, “I will come back to you if God is willing” — in Greek, left is “said goodbye,” the same word as Paul “saying goodbye to the brothers” in Corinth (18:18).",
+     "text": "As Paul left, he said, \"I will come back to you if God is willing.\"",
      "indices": [
       0,
       1,
@@ -831,7 +948,7 @@
      ]
     },
     {
-     "text": "And Paul set sail from Ephesus.",
+     "text": "Paul set sail from Ephesus.",
      "indices": [
       16,
       17,
@@ -850,14 +967,19 @@
    "scripture": "When Paul had landed at Caesarea, he went up and greeted the church at Jerusalem. Then he went down to Antioch.",
    "lines": [
     {
-     "text": "Paul landed at Caesarea, went up and greeted the church — in Greek, “having come down to Caesarea, having gone up and greeted the church”; “at Jerusalem” is added by the translation.",
+     "text": "Paul landed at Caesarea.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Paul went up and greeted the church at Jerusalem.",
+     "indices": [
       6,
       7,
       8,
@@ -870,7 +992,7 @@
      ]
     },
     {
-     "text": "Then Paul went down to Antioch in Syria.",
+     "text": "Then Paul went down to Antioch.",
      "indices": [
       15,
       16,
@@ -889,7 +1011,7 @@
    "scripture": "After Paul had spent some time in Antioch, he traveled from place to place throughout the region of Galatia and Phrygia, strengthening all the disciples.",
    "lines": [
     {
-     "text": "After Paul had spent some time in Antioch in Syria, Paul set out again — in Greek, “having spent some time, he went out”; “in Antioch” is added by the translation.",
+     "text": "Paul spent some time in Antioch.",
      "indices": [
       0,
       1,
@@ -902,7 +1024,7 @@
      ]
     },
     {
-     "text": "Paul traveled from place to place throughout the region of Galatia and Phrygia, strengthening all the disciples — in Greek, “the Galatian country and Phrygia,” as when Paul and his companions “traveled through the region of Phrygia and Galatia” (16:6), and strengthening is from the same root as Paul and Barnabas “strengthening the souls of the disciples” (14:22).",
+     "text": "Then Paul traveled from place to place through Galatia and Phrygia.",
      "indices": [
       8,
       9,
@@ -916,7 +1038,12 @@
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "Paul strengthened all the disciples.",
+     "indices": [
       21,
       22,
       23,
@@ -932,30 +1059,40 @@
    "scripture": "Meanwhile a Jew named Apollos, a native of Alexandria, came to Ephesus. He was an eloquent man, well versed in the Scriptures.",
    "lines": [
     {
-     "text": "Meanwhile a Jew named Apollos, a native of Alexandria, came to Ephesus — Alexandria was a city in Egypt, and in Greek, “an Alexandrian by birth.”",
+     "text": "A Jew named Apollos came to Ephesus.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
-      6,
-      7,
-      8,
       9,
       10,
       11
      ]
     },
     {
-     "text": "Apollos was an eloquent man, well versed in the Scriptures — in Greek, eloquent is logios, from the word for “word,” and well versed is “powerful in the Scriptures.”",
+     "text": "Apollos was a native of Alexandria; he was born there.",
+     "indices": [
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Apollos was an eloquent man; he spoke well.",
      "indices": [
       12,
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "Apollos knew the Scriptures well.",
+     "indices": [
       17,
       18,
       19,
@@ -972,7 +1109,7 @@
    "scripture": "He had been instructed in the way of the Lord and was fervent in spirit. He spoke and taught accurately about Jesus, though he knew only the baptism of John.",
    "lines": [
     {
-     "text": "Apollos had been instructed in the way of the Lord and was fervent in spirit — in Greek, fervent is “boiling,” and instructed is the word for teaching by word of mouth.",
+     "text": "Apollos had been taught the way of the Lord.",
      "indices": [
       0,
       1,
@@ -983,7 +1120,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "Apollos was fervent, full of zeal, in spirit.",
+     "indices": [
       10,
       11,
       12,
@@ -992,7 +1134,7 @@
      ]
     },
     {
-     "text": "Apollos spoke and taught accurately about Jesus — in Greek, “the things concerning Jesus.”",
+     "text": "Apollos spoke and taught accurately about Jesus.",
      "indices": [
       15,
       16,
@@ -1004,7 +1146,7 @@
      ]
     },
     {
-     "text": "Yet Apollos knew only the baptism of John — John is John the Baptist, who “preached a baptism of repentance to all the people of Israel” (13:24).",
+     "text": "But Apollos knew only the baptism of John.",
      "indices": [
       22,
       23,
@@ -1025,7 +1167,7 @@
    "scripture": "And he began to speak boldly in the synagogue. When Priscilla and Aquila heard him, they took him in and explained to him the way of God more accurately.",
    "lines": [
     {
-     "text": "And Apollos began to speak boldly in the synagogue in Ephesus — in Greek, boldly is one word, “to speak freely and openly.”",
+     "text": "Apollos began to speak boldly in the synagogue.",
      "indices": [
       0,
       1,
@@ -1039,14 +1181,19 @@
      ]
     },
     {
-     "text": "When Priscilla and Aquila heard Apollos, Priscilla and Aquila took Apollos in — in Greek, “took him to themselves.”",
+     "text": "Priscilla and Aquila heard him.",
      "indices": [
       9,
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "Priscilla and Aquila took Apollos in.",
+     "indices": [
       15,
       16,
       17,
@@ -1054,7 +1201,7 @@
      ]
     },
     {
-     "text": "Priscilla and Aquila explained to Apollos the way of God more accurately — in Greek, explained is “set out,” the same word as Peter who “explained to the circumcised believers the whole sequence of events” (11:4).",
+     "text": "They explained to Apollos the way of God more accurately.",
      "indices": [
       19,
       20,
@@ -1077,7 +1224,7 @@
    "scripture": "When Apollos resolved to cross over to Achaia, the brothers encouraged him and wrote to the disciples there to welcome him. On his arrival, he was a great help to those who by grace had believed.",
    "lines": [
     {
-     "text": "When Apollos resolved to cross over to Achaia, the brothers in Ephesus encouraged Apollos and wrote to the disciples in Achaia to welcome Apollos — in Greek, “the brothers, having urged him on, wrote.”",
+     "text": "Apollos decided to cross over to Achaia.",
      "indices": [
       0,
       1,
@@ -1086,11 +1233,21 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "The brothers encouraged Apollos.",
+     "indices": [
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "The brothers wrote to the disciples in Achaia to welcome Apollos.",
+     "indices": [
       12,
       13,
       14,
@@ -1103,7 +1260,7 @@
      ]
     },
     {
-     "text": "On arriving in Achaia, Apollos was a great help to those who by grace had believed — in Greek, the words run “helped much those who had believed, through grace.”",
+     "text": "In Achaia Apollos was a great help to those who had believed by grace.",
      "indices": [
       21,
       22,
@@ -1131,7 +1288,7 @@
    "scripture": "For he powerfully refuted the Jews in public debate, proving from the Scriptures that Jesus is the Christ.",
    "lines": [
     {
-     "text": "Apollos powerfully refuted the Jews of Achaia in public debate — in Greek, refuted is one strong word, “thoroughly proved wrong,” and “debate” is added by the translation.",
+     "text": "Apollos powerfully refuted the Jews in public debate; he proved them wrong.",
      "indices": [
       0,
       1,
@@ -1145,7 +1302,7 @@
      ]
     },
     {
-     "text": "Apollos was proving from the Scriptures that Jesus is the Christ — in Greek, proving is “showing,” and the words run “the Christ to be Jesus.”",
+     "text": "Apollos proved from the Scriptures that Jesus is the Christ.",
      "indices": [
       9,
       10,

@@ -8,7 +8,7 @@
    "scripture": "A Psalm of David.",
    "lines": [
     {
-     "text": "The psalm’s title says, “A Psalm of David.” — in Hebrew, “mizmôr ledāwid,” a song for David. The title is short: no tune, no story, no instructions. Right after the cry of Psalm 22, this psalm simply rests.",
+     "text": "This is a psalm of David.",
      "indices": [
       0,
       1,
@@ -25,7 +25,7 @@
    "scripture": "The LORD is my shepherd; I shall not want.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD is my shepherd” — in Hebrew, “YHWH rōʿî,” the LORD is shepherding me. Two Hebrew words. A shepherd leads, feeds, guards, and stays with his sheep day and night. David says this not of a hired man but of the LORD, and says “my”: the LORD is shepherd to him.",
+     "text": "The LORD is David's shepherd.",
      "indices": [
       0,
       1,
@@ -35,7 +35,7 @@
      ]
     },
     {
-     "text": "The psalm says, “I shall not want.” — in Hebrew, “lōʾ ʾeḥsār,” I will not lack. Not “I will have everything I wish,” but “I will lack nothing I need.” With this Shepherd, nothing needful will be missing. “Ḥāsar” is the same verb as “You made him a little lower than the angels” (8:5), where it means made to lack a little.",
+     "text": "David shall not want, not lack anything.",
      "indices": [
       5,
       6,
@@ -52,7 +52,7 @@
    "scripture": "He makes me lie down in green pastures; He leads me beside quiet waters.",
    "lines": [
     {
-     "text": "The psalm says, “He makes me lie down in green pastures” — in Hebrew, “binʾôt deshe yarbîtsēnî,” in meadows of fresh grass He lets me lie down. A sheep lies down only when it is full, safe and not afraid. The Shepherd gives all three. “Deshe” is young green grass, the first growth after rain.",
+     "text": "He makes David lie down in green pastures.",
      "indices": [
       0,
       1,
@@ -65,7 +65,7 @@
      ]
     },
     {
-     "text": "The psalm says, “He leads me beside quiet waters.” — in Hebrew, “ʿal-mê menuḥôt yenahălēnî,” by waters of rest He guides me. Not rushing water that could sweep a sheep away, but still water where it can drink in peace. “Mayim,” water, is the same word as “He is like a tree planted by streams of water” (1:3). In 22:14 he was “poured out like water”; here the Shepherd leads him to water.",
+     "text": "He leads David beside quiet waters.",
      "indices": [
       8,
       9,
@@ -84,7 +84,7 @@
    "scripture": "He restores my soul; He guides me in the paths of righteousness for the sake of His name.",
    "lines": [
     {
-     "text": "The psalm says, “He restores my soul” — in Hebrew, “napshî yeshôbēb,” my soul He brings back. A sheep that has wandered or grown weak is brought back and revived. The verb “shûb,” bring back, in another form, is in “reviving the soul” (19:7): there the LORD’s law brings the soul back; here the Shepherd does.",
+     "text": "He restores David's soul.",
      "indices": [
       0,
       1,
@@ -93,7 +93,7 @@
      ]
     },
     {
-     "text": "The psalm says, “He guides me in the paths of righteousness” — in Hebrew, “yanḥēnî bemaʿgelê-tsedeq,” He leads me in right tracks. “Maʿgāl” is a worn track, and “right tracks” are both safe roads and the right way to live. “Nāḥāh” is the same verb as “Lead me, O LORD, in Your righteousness” (5:8); “maʿgāl” is the same word as “My steps have held to Your paths” (17:5).",
+     "text": "He guides David in the paths of righteousness.",
      "indices": [
       4,
       5,
@@ -106,7 +106,7 @@
      ]
     },
     {
-     "text": "The psalm says, “for the sake of His name.” — in Hebrew, “lemaʿan shemô,” because of His name. The Shepherd does this not because the sheep has earned it but because of who He is. His name, His good reputation, is at stake in how He cares for His own. This is the “name” proclaimed to his brothers in 22:22.",
+     "text": "He does this for the sake of His name.",
      "indices": [
       12,
       13,
@@ -125,7 +125,7 @@
    "scripture": "Even though I walk through the valley of the shadow of death, I will fear no evil, for You are with me; Your rod and Your staff, they comfort me.",
    "lines": [
     {
-     "text": "The psalm says, “Even though I walk through the valley of the shadow of death” — in Hebrew, “gam kî-ʾēlēk begêʾ tsalmāwet,” even when I walk in a valley of deep shadow. A narrow gorge, steep on both sides, dark even in the day, where wild animals and robbers can hide. The Shepherd does not promise that the sheep will never go there. He leads them through it.",
+     "text": "David may walk through the valley of the shadow of death.",
      "indices": [
       0,
       1,
@@ -142,17 +142,18 @@
      ]
     },
     {
-     "text": "Readers differ: “tsalmāwet” is one Hebrew word. Many hear in it “shadow” and “death” joined; others read it as simply “deep darkness.” What is plain: it is the darkest and most dangerous place, where death feels near.",
-     "indices": []
-    },
-    {
-     "text": "The psalm says, “I will fear no evil, for You are with me” — in Hebrew, “lōʾ-ʾîrāʾ rāʿ kî-ʾattāh ʿimmādî,” I will not fear harm, for You are with me. Here, in the darkest place, David stops saying “He” and starts saying “You.” The Shepherd is no longer talked about; He is talked to. The reason for no fear is not that the valley is safe, but that He is there. “I will not fear” (3:6) is the same verb.",
+     "text": "Even there David will fear no evil.",
      "indices": [
       12,
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "The LORD is with David.",
+     "indices": [
       17,
       18,
       19,
@@ -161,7 +162,7 @@
      ]
     },
     {
-     "text": "The psalm says, “Your rod and Your staff, they comfort me.” — in Hebrew, “shibṭekā ûmishʿantekā hēmmāh yenaḥămunî,” Your club and Your walking stick, they comfort me. The rod fights off attackers; the staff guides and steadies the sheep. “Shēbeṭ” is the same word as “You will break them with an iron scepter” (2:9). “Mishʿān,” support, is from the same root as “but the LORD was my support.” (18:18).",
+     "text": "The LORD's rod and staff comfort David.",
      "indices": [
       22,
       23,
@@ -182,7 +183,7 @@
    "scripture": "You prepare a table before me in the presence of my enemies. You anoint my head with oil; my cup overflows.",
    "lines": [
     {
-     "text": "The psalm says, “You prepare a table before me in the presence of my enemies.” — in Hebrew, “taʿărōk lepānay shulḥān neged tsōrerāy,” You set out a table before me, right in front of my foes. Now the LORD is pictured as a host, not only a shepherd. The enemies are still there, but they can only watch while God feeds His guest. “ʿĀrak,” set in order, is the same verb as “at daybreak I lay my plea before You” (5:3). “Tsōrer,” foe, is the same word as “they grow dim because of all my foes.” (6:7).",
+     "text": "The LORD prepares a table before David in the presence of his enemies.",
      "indices": [
       0,
       1,
@@ -199,7 +200,7 @@
      ]
     },
     {
-     "text": "The psalm says, “You anoint my head with oil” — in Hebrew, “dishshantā vashshemen rōʾshî,” You have made my head rich with oil. A good host poured fragrant oil on an honored guest. “Dishshēn,” make rich, is the same verb as “and look favorably on your burnt offerings.” (20:3), and from the same root as “the rich” in 22:29.",
+     "text": "The LORD anoints David's head with oil.",
      "indices": [
       12,
       13,
@@ -210,7 +211,7 @@
      ]
     },
     {
-     "text": "The psalm says, “my cup overflows.” — in Hebrew, “kôsî rewāyāh,” my cup is soaked full. More than enough. “Kôs,” cup, is the same word as “The LORD is my chosen portion and my cup” (16:5). For the wicked, “a scorching wind will be their portion.” (11:6) — in Hebrew, the share of their cup. Each person has a cup; this one is full of good.",
+     "text": "David's cup overflows.",
      "indices": [
       18,
       19,
@@ -226,7 +227,7 @@
    "scripture": "Surely goodness and mercy will follow me all the days of my life, and I will dwell in the house of the LORD forever.",
    "lines": [
     {
-     "text": "The psalm says, “Surely goodness and mercy will follow me all the days of my life” — in Hebrew, “ʾak ṭôb wāḥesed yirdepûnî kol-yemê ḥayyāy,” only good and loyal love will chase me all the days of my life. “Rādap” is not a gentle “follow”; it means to pursue, to run after. It is the same verb as “save me and deliver me from all my pursuers” (7:1): enemies once chased him; now God’s goodness and love chase him and will not let him go. “Ḥesed” is the same word as “But I have trusted in Your loving devotion” (13:5).",
+     "text": "Surely goodness and mercy will follow David all the days of his life.",
      "indices": [
       0,
       1,
@@ -244,7 +245,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and I will dwell in the house of the LORD forever.” — in Hebrew, “weshabtî bebêt-YHWH leʾōrek yāmîm,” and I will return to the house of the LORD for length of days. The guest at God’s table does not leave; God’s house is his home. “Length of days” is the same phrase as “length of days, forever and ever.” (21:4). “Bayit,” house, is the same word as “But I will enter Your house by the abundance of Your loving devotion” (5:7).",
+     "text": "David will dwell in the house of the LORD forever.",
      "indices": [
       13,
       14,
@@ -258,10 +259,6 @@
       22,
       23
      ]
-    },
-    {
-     "text": "Readers differ: the Hebrew letters read “weshabtî,” I will return, the same verb as “He restores my soul” (23:3); the old Greek and many readers take it as “weyashabtî,” I will dwell. The BSB’s “forever” is the Hebrew “for length of days.” What is plain: the psalm ends with him at home with the LORD, for as long as days go on.",
-     "indices": []
     }
    ]
   }

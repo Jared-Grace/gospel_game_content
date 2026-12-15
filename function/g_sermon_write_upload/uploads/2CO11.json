@@ -8,7 +8,17 @@
    "scripture": "I hope you will bear with a little of my foolishness, but you are already doing that.",
    "lines": [
     {
-     "text": "Paul writes, “I hope you will bear with a little of my foolishness” — in Greek, I hope is “ophelon,” would that, a wish, bear with is “aneichesthe,” put up with, hold up under, and foolishness is “aphrosynē,” lack of sense. Paul wishes they would put up with a little folly from him.",
+     "text": "Paul had a little foolishness.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Paul hoped they would bear with a little of his foolishness.",
      "indices": [
       0,
       1,
@@ -24,7 +34,7 @@
      ]
     },
     {
-     "text": "Paul writes, “but you are already doing that” — in Greek, “but indeed you bear with me,” and already doing that is added. They are putting up with him.",
+     "text": "They were already doing that.",
      "indices": [
       11,
       12,
@@ -33,10 +43,6 @@
       15,
       16
      ]
-    },
-    {
-     "text": "Readers differ: the Greek “anechesthe” can be a statement, “you do bear with me,” or a plea, “do bear with me.” What is plain: Paul wants their patience with a little folly.",
-     "indices": []
     }
    ]
   },
@@ -47,7 +53,40 @@
    "scripture": "I am jealous for you with a godly jealousy. For I promised you to one husband, to present you as a pure virgin to Christ.",
    "lines": [
     {
-     "text": "Paul writes, “I am jealous for you with a godly jealousy” — in Greek, “I am zealous over you with God’s zeal,” where jealousy is “zēlos,” the word of “And your zeal has stirred most of them to do likewise” (9:2), and godly is “of God.” Paul burns for them with the zeal God has.",
+     "text": "A virgin bride is kept pure for her one husband.",
+     "indices": [
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Paul promised them to one husband, Christ.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Paul wanted to present them to Christ as a pure virgin bride.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "So Paul was jealous for them with a godly jealousy.",
      "indices": [
       0,
       1,
@@ -59,27 +98,6 @@
       7,
       8
      ]
-    },
-    {
-     "text": "Paul writes, “For I promised you to one husband, to present you as a pure virgin to Christ” — in Greek, promised is “hērmosamēn,” I joined, I betrothed, to present is “parastēsai,” to stand beside, to bring before, and pure is “hagnēn,” chaste, the root of “innocent” (7:11). Paul pledged them to one husband, to bring them to Christ undefiled.",
-     "indices": [
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24
-     ]
     }
    ]
   },
@@ -90,12 +108,8 @@
    "scripture": "I am afraid, however, that just as Eve was deceived by the serpent’s cunning, your minds may be led astray from your simple and pure devotion to Christ.",
    "lines": [
     {
-     "text": "Paul writes, “I am afraid, however, that just as Eve was deceived by the serpent’s cunning” — in Greek, “as the serpent thoroughly deceived Eve in his craftiness,” where deceived is “exēpatēsen,” deceived completely, and cunning is “panourgia,” readiness for anything, the word of “We do not practice deceit” (4:2). Paul recalls the serpent’s craft that misled Eve, from Genesis 3.",
+     "text": "The serpent's cunning, its clever tricks, deceived Eve.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
       4,
       5,
       6,
@@ -109,14 +123,23 @@
      ]
     },
     {
-     "text": "Paul writes, “your minds may be led astray from your simple and pure devotion to Christ” — in Greek, minds is “noēmata,” the word of “every thought” (10:5), led astray is “phtharē,” be corrupted, ruined, simple is “haplotēs,” single-heartedness (9:11), and pure is “hagnotēs,” chastity, the root of “pure virgin” (11:2). Paul fears their thoughts may be spoiled away from a single, chaste love for Christ.",
+     "text": "Paul was afraid their minds might be led astray in the same way.",
      "indices": [
+      0,
+      1,
+      2,
+      3,
       14,
       15,
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "Their devotion to Christ was simple and pure.",
+     "indices": [
       20,
       21,
       22,
@@ -126,10 +149,6 @@
       26,
       27
      ]
-    },
-    {
-     "text": "Manuscripts differ here: some manuscripts, including many later ones, lack “and pure,” reading only “the simplicity toward Christ.” What is plain: Paul fears they may be led away from wholehearted devotion to Christ.",
-     "indices": []
     }
    ]
   },
@@ -140,7 +159,7 @@
    "scripture": "For if someone comes and proclaims a Jesus other than the One we proclaimed, or if you receive a different spirit than the One you received, or a different gospel than the one you accepted, you put up with it way too easily.",
    "lines": [
     {
-     "text": "Paul writes, “For if someone comes and proclaims a Jesus other than the One we proclaimed” — in Greek, someone comes is “the one coming,” other is “allon,” another, and proclaims is “kēryssei,” heralds, the word of “For the Son of God, Jesus Christ, who was proclaimed among you by me and Silvanus and Timothy” (1:19). If a newcomer heralds some other Jesus than the one Paul heralded.",
+     "text": "Someone might come and proclaim a different Jesus than Paul proclaimed.",
      "indices": [
       0,
       1,
@@ -159,7 +178,7 @@
      ]
     },
     {
-     "text": "Paul writes, “or if you receive a different spirit than the One you received, or a different gospel than the one you accepted” — in Greek, different is “heteron,” of another kind, both times, and accepted is “edexasthe,” welcomed, the word of “For not only did he welcome our appeal” (8:17). A spirit of another kind than the Spirit they received, a gospel of another kind than the one they welcomed.",
+     "text": "They might receive a different spirit than the Spirit they received.",
      "indices": [
       14,
       15,
@@ -172,7 +191,12 @@
       22,
       23,
       24,
-      25,
+      25
+     ]
+    },
+    {
+     "text": "They might accept a different gospel than the one they accepted.",
+     "indices": [
       26,
       27,
       28,
@@ -185,7 +209,7 @@
      ]
     },
     {
-     "text": "Paul writes, “you put up with it way too easily” — in Greek, “you bear with it beautifully,” where put up with is the word of “bear with” (11:1), and way too easily is “kalōs,” well, said with a sting. They put up with the false readily, as they put up with Paul.",
+     "text": "They put up with it far too easily.",
      "indices": [
       35,
       36,
@@ -206,7 +230,15 @@
    "scripture": "I consider myself in no way inferior to those “super-apostles.”",
    "lines": [
     {
-     "text": "Paul writes, “I consider myself in no way inferior to those “super-apostles.”” — in Greek, consider is “logizomai,” I reckon, the word of 10:2, inferior is “hysterēkenai,” to have fallen short, the root of “need” (8:14), and super-apostles is “hyperlian apostolōn,” beyond-exceedingly apostles. Paul reckons he falls short in nothing beside these “over-the-top” apostles.",
+     "text": "Some men called themselves \"super apostles.\"",
+     "indices": [
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Paul was in no way inferior, lower, than them.",
      "indices": [
       0,
       1,
@@ -215,15 +247,8 @@
       4,
       5,
       6,
-      7,
-      8,
-      9,
-      10
+      7
      ]
-    },
-    {
-     "text": "Readers differ: most take the “super-apostles” as the newcomers of 11:4, named with irony; some take them as the leading apostles in Jerusalem, whom the newcomers claimed for themselves. What is plain: Paul does not stand below them.",
-     "indices": []
     }
    ]
   },
@@ -234,7 +259,7 @@
    "scripture": "Although I am not a polished speaker, I am certainly not lacking in knowledge. We have made this clear to you in every way possible.",
    "lines": [
     {
-     "text": "Paul writes, “Although I am not a polished speaker, I am certainly not lacking in knowledge” — in Greek, “even if unskilled in speech, yet not in knowledge,” where not a polished speaker is “idiōtēs,” an amateur, an untrained person, and lacking and certainly are added. Paul may be untrained in speaking, but not in knowing.",
+     "text": "Paul was not a polished, skilled, speaker.",
      "indices": [
       0,
       1,
@@ -242,7 +267,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Paul was not lacking in knowledge.",
+     "indices": [
       7,
       8,
       9,
@@ -253,7 +283,7 @@
      ]
     },
     {
-     "text": "Paul writes, “We have made this clear to you in every way possible” — in Greek, “but in every way having made it plain in all things to you,” and made clear is “phanerōsantes,” having shown openly, the root of “by open proclamation of the truth” (4:2). Paul’s knowledge has been shown to them in everything.",
+     "text": "Paul made this clear to them in every way.",
      "indices": [
       14,
       15,
@@ -267,10 +297,6 @@
       23,
       24
      ]
-    },
-    {
-     "text": "Manuscripts differ here: many later manuscripts read “we have been made plain to you,” of Paul himself; the earliest read “having made it plain,” of his knowledge. What is plain: nothing about Paul has been hidden from them.",
-     "indices": []
     }
    ]
   },
@@ -281,26 +307,7 @@
    "scripture": "Was it a sin for me to humble myself in order to exalt you, because I preached the gospel of God to you free of charge?",
    "lines": [
     {
-     "text": "Paul asks, “Was it a sin for me to humble myself in order to exalt you” — in Greek, “or did I commit a sin, lowering myself so that you might be lifted up,” where humble is the root of “humble” (10:1), and exalt is “hypsōthēte,” be raised high, the root of “every presumption” (10:5). Paul brought himself low so they could be raised.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "Paul asks, “because I preached the gospel of God to you free of charge?” — in Greek, free of charge is “dōrean,” as a gift, from the same root as “His indescribable gift” (9:15), and preached the gospel is one verb, “I brought the good news.” Paul gave them God’s good news as a gift, without pay.",
+     "text": "Paul preached the gospel of God to them free of charge.",
      "indices": [
       14,
       15,
@@ -315,6 +322,30 @@
       24,
       25
      ]
+    },
+    {
+     "text": "Paul humbled himself to lift them up.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Paul asked, \"Was that a sin?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
     }
    ]
   },
@@ -325,16 +356,21 @@
    "scripture": "I robbed other churches by accepting their support in order to serve you.",
    "lines": [
     {
-     "text": "Paul writes, “I robbed other churches by accepting their support in order to serve you” — in Greek, robbed is “esylēsa,” I plundered, a soldier’s word for stripping the fallen, support is “opsōnion,” a soldier’s ration-pay, their is added, and to serve you is “for your service,” “diakonia.” Paul speaks strongly: he took wages from other churches so he could serve the Corinthians.",
+     "text": "Other churches supported Paul.",
      "indices": [
-      0,
-      1,
       2,
       3,
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Paul said he robbed them, so he could serve the Corinthians.",
+     "indices": [
+      0,
+      1,
       8,
       9,
       10,
@@ -351,7 +387,7 @@
    "scripture": "And when I was with you and in need, I was not a burden to anyone; for the brothers who came from Macedonia supplied my needs. I have refrained from being a burden to you in any way, and I will continue to do so.",
    "lines": [
     {
-     "text": "Paul writes, “And when I was with you and in need, I was not a burden to anyone” — in Greek, in need is “hysterētheis,” having run short, the root of “need” (8:14), and a burden is “katenarkēsa,” I weighed down, a word for going numb and dragging on someone. Even when Paul lacked, he weighed on none of them.",
+     "text": "When Paul was with them in need, he was a burden to no one.",
      "indices": [
       0,
       1,
@@ -372,7 +408,7 @@
      ]
     },
     {
-     "text": "Paul writes, “for the brothers who came from Macedonia supplied my needs” — in Greek, supplied is “prosaneplērōsan,” filled up, the word of “supplying the needs of the saints” (9:12), and needs is singular, “my lack.” Brothers from Macedonia filled up what Paul lacked.",
+     "text": "The brothers from Macedonia supplied his needs.",
      "indices": [
       16,
       17,
@@ -387,7 +423,7 @@
      ]
     },
     {
-     "text": "Paul writes, “I have refrained from being a burden to you in any way, and I will continue to do so” — in Greek, “in everything I kept myself unburdensome to you and will keep,” where burden is “abarē,” without weight, and refrained and continue are both “tēreō,” keep, guard. Paul has kept himself weightless to them and will go on keeping so.",
+     "text": "Paul has kept from being a burden to them in any way.",
      "indices": [
       26,
       27,
@@ -400,7 +436,12 @@
       34,
       35,
       36,
-      37,
+      37
+     ]
+    },
+    {
+     "text": "Paul will keep doing so.",
+     "indices": [
       38,
       39,
       40,
@@ -419,7 +460,7 @@
    "scripture": "As surely as the truth of Christ is in me, this boasting of mine will not be silenced in the regions of Achaia.",
    "lines": [
     {
-     "text": "Paul writes, “As surely as the truth of Christ is in me, this boasting of mine will not be silenced in the regions of Achaia” — in Greek, “the truth of Christ is in me,” a solemn pledge, with as surely as added, silenced is “phragēsetai,” will be fenced in, blocked up, and regions is “klimasin,” districts, with Achaia as in 9:2. By Christ’s truth in him, no one in all of Achaia will shut off this boast.",
+     "text": "The truth of Christ is in Paul.",
      "indices": [
       0,
       1,
@@ -430,7 +471,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "So Paul's boasting will not be silenced in Achaia.",
+     "indices": [
       10,
       11,
       12,
@@ -455,7 +501,7 @@
    "scripture": "Why? Because I do not love you? God knows I do!",
    "lines": [
     {
-     "text": "Paul asks, “Why? Because I do not love you?” — in Greek, “through what? because I do not love you?”, and love is “agapō.” Paul names the wrong reason someone might give for his refusing their pay.",
+     "text": "Why? Because Paul does not love them?",
      "indices": [
       0,
       1,
@@ -467,7 +513,7 @@
      ]
     },
     {
-     "text": "Paul writes, “God knows I do!” — in Greek, just “God knows,” and I do is added. Paul calls on God as the witness of his love.",
+     "text": "God knows Paul does love them!",
      "indices": [
       7,
       8,
@@ -484,27 +530,8 @@
    "scripture": "But I will keep on doing what I am doing, in order to undercut those who want an opportunity to be regarded as our equals in the things of which they boast.",
    "lines": [
     {
-     "text": "Paul writes, “But I will keep on doing what I am doing” — in Greek, “what I do, I will also do.” Paul will not change his way of serving them without pay.",
+     "text": "Some wanted to be seen as Paul's equals in what they boasted about.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9
-     ]
-    },
-    {
-     "text": "Paul writes, “in order to undercut those who want an opportunity to be regarded as our equals in the things of which they boast” — in Greek, undercut is “ekkopsō,” cut off, opportunity is “aphormē,” a starting point, a base, the word of “Instead, we are giving you an occasion to be proud of us” (5:12), here used twice, and regarded is “heurethōsin,” be found. Paul cuts away the foothold of those who want to be found equal to him in what they boast of.",
-     "indices": [
-      10,
-      11,
-      12,
-      13,
       14,
       15,
       16,
@@ -524,6 +551,25 @@
       30,
       31
      ]
+    },
+    {
+     "text": "Paul will keep doing what he is doing, to undercut, cut away, their claim.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
     }
    ]
   },
@@ -534,16 +580,26 @@
    "scripture": "For such men are false apostles, deceitful workers, masquerading as apostles of Christ.",
    "lines": [
     {
-     "text": "Paul writes, “For such men are false apostles, deceitful workers, masquerading as apostles of Christ” — in Greek, false apostles is one word, “pseudapostoloi,” deceitful is “dolioi,” baiting, tricking, the root of “nor do we distort the word of God” (4:2), and masquerading is “metaschēmatizomenoi,” changing their outward shape. They are sham apostles, workers who trick, who put on the look of Christ’s apostles.",
+     "text": "Such men are false apostles.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "They are deceitful workers.",
+     "indices": [
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "They masquerade, pretend to be, apostles of Christ.",
+     "indices": [
       8,
       9,
       10,
@@ -560,11 +616,8 @@
    "scripture": "And no wonder, for Satan himself masquerades as an angel of light.",
    "lines": [
     {
-     "text": "Paul writes, “And no wonder, for Satan himself masquerades as an angel of light” — in Greek, wonder is “thauma,” a marvel, masquerades is the same “changes his outward shape” as 11:13, and angel is “angelos,” messenger. It is no marvel: Satan himself puts on the look of a messenger of light.",
+     "text": "Satan himself masquerades as an angel of light.",
      "indices": [
-      0,
-      1,
-      2,
       3,
       4,
       5,
@@ -574,6 +627,14 @@
       9,
       10,
       11
+     ]
+    },
+    {
+     "text": "So this is no wonder.",
+     "indices": [
+      0,
+      1,
+      2
      ]
     }
    ]
@@ -585,7 +646,7 @@
    "scripture": "It is not surprising, then, if his servants masquerade as servants of righteousness. Their end will correspond to their actions.",
    "lines": [
     {
-     "text": "Paul writes, “It is not surprising, then, if his servants masquerade as servants of righteousness” — in Greek, not surprising is “not great,” no big thing, servants is “diakonoi,” the word of “Rather, as servants of God we commend ourselves in every way” (6:4), and masquerade is the outward reshaping of 11:13–14. Satan’s servants dress up as servants of righteousness.",
+     "text": "So it is not surprising that his servants pretend to be servants of righteousness.",
      "indices": [
       0,
       1,
@@ -603,7 +664,7 @@
      ]
     },
     {
-     "text": "Paul writes, “Their end will correspond to their actions” — in Greek, “whose end will be according to their works,” where end is “telos,” the outcome, and actions is “erga,” works. What they did decides how they end.",
+     "text": "Their end will match their actions.",
      "indices": [
       13,
       14,
@@ -623,7 +684,7 @@
    "scripture": "I repeat: Let no one take me for a fool. But if you do, then receive me as a fool, so that I too may boast a little.",
    "lines": [
     {
-     "text": "Paul writes, “I repeat: Let no one take me for a fool” — in Greek, “again I say,” take me is “doxē,” think, suppose, and fool is “aphrona,” senseless, the root of “foolishness” (11:1). No one should think Paul truly senseless.",
+     "text": "Paul repeated it: no one should take him for a fool.",
      "indices": [
       0,
       1,
@@ -638,7 +699,7 @@
      ]
     },
     {
-     "text": "Paul writes, “But if you do, then receive me as a fool, so that I too may boast a little” — in Greek, “but if otherwise, even as a senseless one welcome me,” where receive is the “welcome” of 8:17, and I too is “kagō,” I also. If they will think it, let them welcome him as a fool, so he too may boast a little.",
+     "text": "If they did, they should receive him as a fool.",
      "indices": [
       10,
       11,
@@ -649,7 +710,12 @@
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "Then Paul too could boast a little.",
+     "indices": [
       20,
       21,
       22,
@@ -669,7 +735,7 @@
    "scripture": "In this confident boasting of mine, I am not speaking as the Lord would, but as a fool.",
    "lines": [
     {
-     "text": "Paul writes, “In this confident boasting of mine, I am not speaking as the Lord would, but as a fool” — in Greek, “what I speak, I speak not according to the Lord, but as in foolishness, in this assurance of boasting,” where confident is “hypostasis,” the ground one stands on, the word of 9:4, and as the Lord would is “according to the Lord.” Paul marks this boasting plainly: it is not the Lord’s way of speaking but folly’s.",
+     "text": "In this confident boasting, Paul was not speaking as the Lord would.",
      "indices": [
       0,
       1,
@@ -684,7 +750,12 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "He was speaking as a fool.",
+     "indices": [
       14,
       15,
       16,
@@ -700,7 +771,7 @@
    "scripture": "Since many are boasting according to the flesh, I too will boast.",
    "lines": [
     {
-     "text": "Paul writes, “Since many are boasting according to the flesh, I too will boast” — in Greek, according to the flesh is the phrase of “we do not wage war according to the flesh” (10:3), and I too is “kagō” again, as in 11:16. Many boast by human measures, so Paul will boast as well.",
+     "text": "Many were boasting by human standards.",
      "indices": [
       0,
       1,
@@ -709,7 +780,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "So Paul would boast too.",
+     "indices": [
       8,
       9,
       10,
@@ -725,18 +801,23 @@
    "scripture": "For you gladly tolerate fools, since you are so wise.",
    "lines": [
     {
-     "text": "Paul writes, “For you gladly tolerate fools, since you are so wise” — in Greek, tolerate is the “bear with” of 11:1, fools is “aphronōn,” the senseless, and wise is “phronimoi,” sensible, the same root with the “not” taken off, and so is added. Being so sensible, they gladly put up with the senseless; Paul says it with irony.",
+     "text": "They thought they were so wise.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
       5,
       6,
       7,
       8,
       9
+     ]
+    },
+    {
+     "text": "Yet they gladly tolerated, put up with, fools.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
      ]
     }
    ]
@@ -748,7 +829,7 @@
    "scripture": "In fact, you even put up with anyone who enslaves you or exploits you or takes advantage of you or exalts himself or strikes you in the face.",
    "lines": [
     {
-     "text": "Paul writes, “In fact, you even put up with anyone who enslaves you or exploits you or takes advantage of you” — in Greek, put up with is the “bear with” of 11:19, enslaves is “katadouloi,” brings down into slavery, exploits is “katesthiei,” devours, eats up, and takes advantage is just “lambanei,” takes, catches. They bear with whoever enslaves them, eats them up, or takes from them.",
+     "text": "They put up with anyone who enslaved them.",
      "indices": [
       0,
       1,
@@ -760,10 +841,20 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "They put up with anyone who exploited them.",
+     "indices": [
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "They put up with anyone who took advantage of them.",
+     "indices": [
       14,
       15,
       16,
@@ -772,11 +863,16 @@
      ]
     },
     {
-     "text": "Paul writes, “or exalts himself or strikes you in the face” — in Greek, exalts himself is “epairetai,” lifts himself up, the word of “set up against the knowledge of God” (10:5), and strikes is “derei,” flays, beats. They bear even with one who lords it over them and slaps them in the face.",
+     "text": "They put up with anyone who lifted himself up.",
      "indices": [
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "They put up with anyone who struck them in the face.",
+     "indices": [
       22,
       23,
       24,
@@ -794,7 +890,7 @@
    "scripture": "To my shame I concede that we were too weak for that! Speaking as a fool, however, I can match what anyone else dares to boast about.",
    "lines": [
     {
-     "text": "Paul writes, “To my shame I concede that we were too weak for that!” — in Greek, “according to dishonor I say, as though we have been weak,” where shame is “atimia,” the “dishonor” of “through glory and dishonor, slander and praise” (6:8), and too for that is added. With irony Paul owns that he was too weak to treat them so.",
+     "text": "To his shame, Paul admitted he was too weak for that!",
      "indices": [
       0,
       1,
@@ -811,7 +907,7 @@
      ]
     },
     {
-     "text": "Paul writes, “Speaking as a fool, however, I can match what anyone else dares to boast about” — in Greek, “but in whatever anyone dares, in foolishness I speak, I also dare,” where dares is “tolma,” the word of “We do not dare to classify or compare ourselves” (10:12), and to boast about is added. Whatever another dares, Paul, speaking in folly, dares too.",
+     "text": "Speaking as a fool, Paul could match whatever anyone else dared to boast about.",
      "indices": [
       12,
       13,
@@ -839,20 +935,30 @@
    "scripture": "Are they Hebrews? So am I. Are they Israelites? So am I. Are they descendants of Abraham? So am I.",
    "lines": [
     {
-     "text": "Paul asks, “Are they Hebrews? So am I. Are they Israelites? So am I. Are they descendants of Abraham? So am I.” — in Greek, each “so am I” is one word, “kagō,” I also, the word of 11:21, and descendants is “sperma,” seed, offspring. Whatever they claim by birth, Paul claims it as well: Hebrew, Israelite, Abraham’s seed.",
+     "text": "Are they Hebrews? So is Paul.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Are they Israelites? So is Paul.",
+     "indices": [
       6,
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Are they descendants of Abraham? So is Paul.",
+     "indices": [
       12,
       13,
       14,
@@ -872,7 +978,7 @@
    "scripture": "Are they servants of Christ? I am speaking like I am out of my mind, but I am so much more: in harder labor, in more imprisonments, in worse beatings, in frequent danger of death.",
    "lines": [
     {
-     "text": "Paul asks, “Are they servants of Christ?” — in Greek, servants is “diakonoi,” the word of 11:15. They claim to be Christ’s servants.",
+     "text": "Are they servants of Christ?",
      "indices": [
       0,
       1,
@@ -882,7 +988,7 @@
      ]
     },
     {
-     "text": "Paul writes, “I am speaking like I am out of my mind, but I am so much more” — in Greek, out of my mind is “paraphronōn,” beside one’s senses, stronger than “fool” (11:16), and so much more is “hyper egō,” I beyond them. Speaking as one beside himself, Paul says: I more.",
+     "text": "Paul spoke as if he were out of his mind.",
      "indices": [
       5,
       6,
@@ -893,7 +999,12 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "Paul was a servant of Christ so much more.",
+     "indices": [
       15,
       16,
       17,
@@ -903,17 +1014,32 @@
      ]
     },
     {
-     "text": "Paul writes, “in harder labor, in more imprisonments, in worse beatings, in frequent danger of death” — in Greek, labor, imprisonments and beatings are the words of “in beatings, imprisonments, and riots; in labor, sleepless nights, and hunger” (6:5), worse is “hyperballontōs,” beyond measure, the root of “surpassing” (9:14), and frequent danger of death is “in deaths often.” Paul’s proof that he serves Christ: more toil, more prisons, beatings past counting, near death many times.",
+     "text": "He worked harder.",
      "indices": [
       21,
       22,
-      23,
+      23
+     ]
+    },
+    {
+     "text": "He was in prison more often.",
+     "indices": [
       24,
       25,
-      26,
+      26
+     ]
+    },
+    {
+     "text": "He had worse beatings.",
+     "indices": [
       27,
       28,
-      29,
+      29
+     ]
+    },
+    {
+     "text": "He was often in danger of death.",
+     "indices": [
       30,
       31,
       32,
@@ -930,7 +1056,13 @@
    "scripture": "Five times I received from the Jews the forty lashes minus one.",
    "lines": [
     {
-     "text": "Paul writes, “Five times I received from the Jews the forty lashes minus one” — in Greek, “by Jews five times forty less one I received,” and lashes is added; the limit of forty follows Deuteronomy 25:3. Five times his own people beat him with thirty-nine strokes.",
+     "text": "Lashes are hits with a whip.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "Five times, the Jews gave Paul forty lashes minus one.",
      "indices": [
       0,
       1,
@@ -955,7 +1087,7 @@
    "scripture": "Three times I was beaten with rods, once I was stoned, three times I was shipwrecked. I spent a night and a day in the open sea.",
    "lines": [
     {
-     "text": "Paul writes, “Three times I was beaten with rods, once I was stoned, three times I was shipwrecked” — in Greek, beaten with rods is one word, “errabdisthēn,” I was rod-beaten, stoned is “elithasthēn,” I was pelted with stones, and shipwrecked is “enauagēsa,” I suffered shipwreck. Rods three times, stones once, shipwreck three times.",
+     "text": "Three times Paul was beaten with rods.",
      "indices": [
       0,
       1,
@@ -963,11 +1095,21 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Once Paul was stoned, hit with thrown stones.",
+     "indices": [
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Three times Paul was shipwrecked.",
+     "indices": [
       11,
       12,
       13,
@@ -976,7 +1118,7 @@
      ]
     },
     {
-     "text": "Paul writes, “I spent a night and a day in the open sea” — in Greek, a night and a day is one word, “nychthēmeron,” a full night-day, and the open sea is “bythos,” the deep, with spent being “I have done,” a perfect tense. For a whole night and day Paul was out in the deep.",
+     "text": "Paul spent a night and a day in the open sea.",
      "indices": [
       16,
       17,
@@ -1001,41 +1143,66 @@
    "scripture": "In my frequent journeys, I have been in danger from rivers and from bandits, in danger from my countrymen and from the Gentiles, in danger in the city and in the country, in danger on the sea and among false brothers, in labor and toil and often without sleep, in hunger and thirst and often without food, in cold and exposure.",
    "lines": [
     {
-     "text": "Paul writes, “In my frequent journeys, I have been in danger from rivers and from bandits” — in Greek, journeys is “hodoiporiais,” road-walkings, often, then “dangers” again and again, “kindynois,” eight times in this verse: dangers of rivers, dangers of robbers. Paul walked many roads, and on them met floods and thieves.",
+     "text": "Paul made many journeys.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "He was in danger from rivers.",
+     "indices": [
       4,
       5,
       6,
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "He was in danger from bandits, robbers.",
+     "indices": [
       11,
       12,
       13
      ]
     },
     {
-     "text": "Paul writes, “in danger from my countrymen and from the Gentiles, in danger in the city and in the country” — in Greek, countrymen is “genos,” his own race, Gentiles is “ethnē,” the nations, and country is “erēmia,” the empty, lonely places. Danger came from his own people and from outsiders, in towns and in wild land.",
+     "text": "He was in danger from his own people.",
      "indices": [
       14,
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "He was in danger from the Gentiles, people who are not Jews.",
+     "indices": [
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "He was in danger in the city.",
+     "indices": [
       23,
       24,
       25,
       26,
-      27,
+      27
+     ]
+    },
+    {
+     "text": "He was in danger in the country.",
+     "indices": [
       28,
       29,
       30,
@@ -1043,13 +1210,18 @@
      ]
     },
     {
-     "text": "Paul writes, “in danger on the sea and among false brothers” — in Greek, false brothers is one word, “pseudadelphois,” like “false apostles” (11:13). Danger was even at sea, and even among those who called themselves brothers.",
+     "text": "He was in danger on the sea.",
      "indices": [
       32,
       33,
       34,
       35,
-      36,
+      36
+     ]
+    },
+    {
+     "text": "He was in danger among false brothers.",
+     "indices": [
       37,
       38,
       39,
@@ -1057,7 +1229,7 @@
      ]
     },
     {
-     "text": "Paul writes, “in labor and toil and often without sleep, in hunger and thirst and often without food, in cold and exposure” — in Greek, labor is “kopos,” the word of 11:23, toil is “mochthos,” hard struggle, without sleep is “agrypniais,” the word of “sleepless nights” (6:5), without food is “nēsteiais,” fastings, and exposure is “gymnotēti,” nakedness. Toil, sleepless nights, hunger, thirst, going without food, cold and too little clothing.",
+     "text": "He worked and toiled, often without sleep.",
      "indices": [
       41,
       42,
@@ -1066,7 +1238,12 @@
       45,
       46,
       47,
-      48,
+      48
+     ]
+    },
+    {
+     "text": "He was hungry and thirsty, often without food.",
+     "indices": [
       49,
       50,
       51,
@@ -1074,7 +1251,12 @@
       53,
       54,
       55,
-      56,
+      56
+     ]
+    },
+    {
+     "text": "He was cold, without shelter.",
+     "indices": [
       57,
       58,
       59,
@@ -1090,13 +1272,18 @@
    "scripture": "Apart from these external trials, I face daily the pressure of my concern for all the churches.",
    "lines": [
     {
-     "text": "Paul writes, “Apart from these external trials, I face daily the pressure of my concern for all the churches” — in Greek, these external trials is “the things outside,” “parektos,” with trials added, pressure is “epistasis,” a pressing upon, a crowding in, and concern is “merimna,” anxious care. Day by day, care for every church presses on Paul.",
+     "text": "Those were outside trials.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Every day, Paul also felt the pressure of caring for all the churches.",
+     "indices": [
       5,
       6,
       7,
@@ -1110,10 +1297,6 @@
       15,
       16
      ]
-    },
-    {
-     "text": "Readers differ: some take “parektos” as “the things from outside,” the trials just listed; others as “the things I leave out,” what Paul does not stop to name. What is plain: on top of all that comes the daily weight of all the churches.",
-     "indices": []
     }
    ]
   },
@@ -1124,7 +1307,7 @@
    "scripture": "Who is weak, and I am not weak? Who is led into sin, and I do not burn with grief?",
    "lines": [
     {
-     "text": "Paul asks, “Who is weak, and I am not weak?” — in Greek, weak is “asthenei,” to be without strength, the root of “we were too weak for that” (11:21). When anyone is weak, Paul is weak with them.",
+     "text": "When someone is weak, Paul feels weak too.",
      "indices": [
       0,
       1,
@@ -1137,7 +1320,7 @@
      ]
     },
     {
-     "text": "Paul asks, “Who is led into sin, and I do not burn with grief?” — in Greek, led into sin is “skandalizetai,” is tripped up, made to stumble, burn is “pyroumai,” I am set on fire, and with grief is added. When anyone is made to stumble, Paul burns inside.",
+     "text": "When someone is led into sin, Paul burns with grief.",
      "indices": [
       8,
       9,
@@ -1162,7 +1345,7 @@
    "scripture": "If I must boast, I will boast of the things that show my weakness.",
    "lines": [
     {
-     "text": "Paul writes, “If I must boast, I will boast of the things that show my weakness” — in Greek, must is “dei,” it is necessary, that show is added, “the things of my weakness,” and weakness is “astheneia,” the noun of “Who is weak, and I am not weak?” (11:29). If boasting has to be done, Paul boasts of what belongs to his weakness.",
+     "text": "If Paul must boast, he will boast of the things that show his weakness.",
      "indices": [
       0,
       1,
@@ -1189,7 +1372,7 @@
    "scripture": "The God and Father of the Lord Jesus, who is forever worthy of praise, knows that I am not lying.",
    "lines": [
     {
-     "text": "Paul writes, “The God and Father of the Lord Jesus, who is forever worthy of praise, knows that I am not lying” — in Greek, worthy of praise is “eulogētos,” blessed, the word of “Blessed be the God and Father of our Lord Jesus Christ” (1:3), and forever is “to the ages.” Paul calls on the blessed God and Father of Jesus as witness that he speaks the truth.",
+     "text": "God is the Father of the Lord Jesus.",
      "indices": [
       0,
       1,
@@ -1198,13 +1381,23 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "God is forever worthy of praise.",
+     "indices": [
       8,
       9,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "God knows Paul is not lying.",
+     "indices": [
       14,
       15,
       16,
@@ -1222,7 +1415,7 @@
    "scripture": "In Damascus, the governor under King Aretas secured the city of the Damascenes in order to arrest me.",
    "lines": [
     {
-     "text": "Paul writes, “In Damascus, the governor under King Aretas secured the city of the Damascenes in order to arrest me” — in Greek, governor is “ethnarchēs,” ruler of a people, under is “of Aretas the king,” secured is “ephrourei,” was guarding, kept watch over, and arrest is “piasai,” to seize. In Damascus the king’s governor had the city watched to catch Paul.",
+     "text": "In Damascus, the governor under King Aretas guarded the city.",
      "indices": [
       0,
       1,
@@ -1236,7 +1429,12 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "He wanted to arrest Paul.",
+     "indices": [
       13,
       14,
       15,
@@ -1253,7 +1451,7 @@
    "scripture": "But I was lowered in a basket through a window in the wall and escaped his grasp.",
    "lines": [
     {
-     "text": "Paul writes, “But I was lowered in a basket through a window in the wall and escaped his grasp” — in Greek, “and through a window in a basket I was let down through the wall,” where basket is “sarganē,” a woven rope basket, and his grasp is “his hands.” Paul ends this boast in weakness not with a victory but with an escape, let down the wall in a basket.",
+     "text": "Paul was lowered in a basket through a window in the wall.",
      "indices": [
       0,
       1,
@@ -1267,7 +1465,12 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "So Paul escaped his grasp.",
+     "indices": [
       13,
       14,
       15,

@@ -8,7 +8,7 @@
    "scripture": "Now by the mildness and gentleness of Christ, I appeal to you—I, Paul, who am humble when face to face with you, but bold when away.",
    "lines": [
     {
-     "text": "Paul writes, “Now by the mildness and gentleness of Christ, I appeal to you—I, Paul” — in Greek, the verse opens “I myself, Paul,” mildness is “praütēs,” meekness, gentleness is “epieikeia,” yielding fairness, and appeal is “parakalō,” I urge. Paul urges them in his own name, through Christ’s meekness and gentleness.",
+     "text": "Christ is mild and gentle.",
      "indices": [
       0,
       1,
@@ -17,7 +17,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "By that mildness and gentleness, Paul appealed to them.",
+     "indices": [
       8,
       9,
       10,
@@ -27,7 +32,7 @@
      ]
     },
     {
-     "text": "Paul writes, “who am humble when face to face with you, but bold when away” — in Greek, humble is “tapeinos,” low, and bold is “tharrō,” I am of good courage, the word of “Therefore we are always confident” (5:6). Low in person, brave from a distance.",
+     "text": "Some said Paul was humble when face to face with them.",
      "indices": [
       14,
       15,
@@ -37,16 +42,17 @@
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "Some said Paul was bold when away.",
+     "indices": [
       23,
       24,
       25,
       26
      ]
-    },
-    {
-     "text": "Readers differ: many hear Paul repeating, with some irony, what others say of him; others hear him plainly owning his lowliness when present. What is plain: he appeals to them by Christ’s meekness.",
-     "indices": []
     }
    ]
   },
@@ -57,30 +63,14 @@
    "scripture": "I beg you that when I come I may not need to be as bold as I expect toward those who presume that we live according to the flesh.",
    "lines": [
     {
-     "text": "Paul writes, “I beg you that when I come I may not need to be as bold as I expect” — in Greek, beg is “deomai,” I ask earnestly, when I come is “being present,” bold is the word of 10:1, and as I expect is “with the confidence with which I reckon to dare.” Paul asks not to have to use, in person, the daring he is ready for.",
+     "text": "Here, the flesh means human ways, without God.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17
+      27,
+      28
      ]
     },
     {
-     "text": "Paul writes, “toward those who presume that we live according to the flesh” — in Greek, presume is “logizomenous,” reckon, the same verb as Paul’s own reckoning just before, and live is “walk,” and according to the flesh is the phrase of “So from now on we regard no one according to the flesh” (5:16). Some reckon Paul walks by mere human ways; Paul reckons to dare against them.",
+     "text": "Some people presumed that Paul lived by the flesh.",
      "indices": [
       18,
       19,
@@ -94,6 +84,34 @@
       27,
       28
      ]
+    },
+    {
+     "text": "Paul expected to be bold toward those people.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Paul begged the Corinthians, so he would not need to be bold when he came.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
     }
    ]
   },
@@ -104,7 +122,7 @@
    "scripture": "For though we live in the flesh, we do not wage war according to the flesh.",
    "lines": [
     {
-     "text": "Paul writes, “For though we live in the flesh, we do not wage war according to the flesh” — in Greek, live is “walking,” the walk of 10:2, and wage war is one word, “strateuometha,” we serve as soldiers. Paul walks in a human body, but he does not fight by human ways.",
+     "text": "Paul lived in the flesh, in a human body.",
      "indices": [
       0,
       1,
@@ -112,7 +130,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Paul did not wage war, fight, by human ways.",
+     "indices": [
       7,
       8,
       9,
@@ -133,7 +156,7 @@
    "scripture": "The weapons of our warfare are not the weapons of the world. Instead, they have divine power to demolish strongholds.",
    "lines": [
     {
-     "text": "Paul writes, “The weapons of our warfare are not the weapons of the world” — in Greek, weapons is “hopla,” the word of “with the weapons of righteousness in the right hand and in the left” (6:7), and the second the weapons of the world is “sarkika,” fleshly, with no second “weapons.” Paul’s weapons are not fleshly.",
+     "text": "Paul's weapons were not the weapons of the world.",
      "indices": [
       0,
       1,
@@ -150,13 +173,24 @@
      ]
     },
     {
-     "text": "Paul writes, “Instead, they have divine power to demolish strongholds” — in Greek, “but powerful to God,” where divine power is “dynata tō Theō,” mighty for God or mighty by God, demolish is “kathairesin,” a pulling down, and strongholds is “ochyrōmatōn,” fortresses. These weapons have God’s might to pull down fortresses.",
+     "text": "His weapons have divine power, God's power.",
      "indices": [
       12,
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "Strongholds are fortresses.",
+     "indices": [
+      19
+     ]
+    },
+    {
+     "text": "These weapons demolish, destroy, strongholds.",
+     "indices": [
       17,
       18,
       19
@@ -171,15 +205,9 @@
    "scripture": "We tear down arguments and every presumption set up against the knowledge of God; and we take captive every thought to make it obedient to Christ.",
    "lines": [
     {
-     "text": "Paul writes, “We tear down arguments and every presumption set up against the knowledge of God” — in Greek, tear down is the root of “demolish” (10:4), arguments is “logismous,” reasonings, the noun of the “reckoning” in 10:2, presumption is “hypsōma,” a high thing, a tower, and set up is “raising itself.” Paul pulls down every reasoning and every tower raised against knowing God, the knowledge of “to give us the light of the knowledge of the glory of God in the face of Jesus Christ” (4:6).",
+     "text": "Some arguments are set up against the knowledge of God.",
      "indices": [
-      0,
-      1,
-      2,
       3,
-      4,
-      5,
-      6,
       7,
       8,
       9,
@@ -190,14 +218,36 @@
      ]
     },
     {
-     "text": "Paul writes, “and we take captive every thought to make it obedient to Christ” — in Greek, take captive is “aichmalōtizontes,” taking prisoners of war, thought is “noēma,” the word of “The god of this age has blinded the minds of unbelievers” (4:4), and to make it obedient is “into the obedience of Christ.” Every thought is led captive into obeying Christ.",
+     "text": "Paul tears down those arguments.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Paul tears down every proud claim against God.",
+     "indices": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Paul takes every thought captive, like a prisoner.",
      "indices": [
       14,
       15,
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "Paul makes every thought obey Christ.",
+     "indices": [
       20,
       21,
       22,
@@ -215,7 +265,19 @@
    "scripture": "And we will be ready to punish every act of disobedience, as soon as your obedience is complete.",
    "lines": [
     {
-     "text": "Paul writes, “And we will be ready to punish every act of disobedience” — in Greek, “having in readiness to avenge,” punish is “ekdikēsai,” to bring justice, the root of “vindication” (7:11), and act of disobedience is “parakoē,” hearing amiss, failing to listen. Paul holds himself ready to bring justice on every refusal to hear.",
+     "text": "First, the Corinthians' obedience must be complete.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Then Paul will be ready to punish every act of disobedience.",
      "indices": [
       0,
       1,
@@ -229,18 +291,6 @@
       9,
       10
      ]
-    },
-    {
-     "text": "Paul writes, “as soon as your obedience is complete” — in Greek, “whenever your obedience is fulfilled,” where obedience is “hypakoē,” listening under, the word of “to make it obedient to Christ” (10:5), and complete is “plērōthē,” made full. Paul waits first for their own obedience to be full.",
-     "indices": [
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17
-     ]
     }
    ]
   },
@@ -251,7 +301,7 @@
    "scripture": "You are looking at outward appearances. If anyone is confident that he belongs to Christ, he should remind himself that we belong to Christ just as much as he does.",
    "lines": [
     {
-     "text": "Paul writes, “You are looking at outward appearances” — in Greek, “the things according to face you look at,” where face is the “appearances” of “so that you can answer those who take pride in appearances rather than in the heart” (5:12). They look at what is on the surface.",
+     "text": "They were looking at outward appearances, only the outside.",
      "indices": [
       0,
       1,
@@ -262,11 +312,7 @@
      ]
     },
     {
-     "text": "Readers differ: the Greek “blepete” can be a statement, “you look at what is outward,” or a command, “look at what is before your face”; others read a question, “do you look at what is outward?” What is plain: Paul points them to what is right in front of them.",
-     "indices": []
-    },
-    {
-     "text": "Paul writes, “If anyone is confident that he belongs to Christ, he should remind himself that we belong to Christ just as much as he does” — in Greek, confident is the root of “confidence” (10:2), belongs to is “to be of Christ,” remind is “logizesthō,” let him reckon, the reckoning word of 10:2, and just as much as is “just as … so also.” Whoever is sure they are Christ’s must reckon that Paul is Christ’s too.",
+     "text": "Someone may be confident he belongs to Christ.",
      "indices": [
       6,
       7,
@@ -276,7 +322,12 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "He should remind himself that Paul belongs to Christ just as much.",
+     "indices": [
       15,
       16,
       17,
@@ -303,16 +354,8 @@
    "scripture": "For even if I boast somewhat excessively about the authority the Lord gave us for building you up rather than tearing you down, I will not be ashamed.",
    "lines": [
     {
-     "text": "Paul writes, “For even if I boast somewhat excessively about the authority the Lord gave us” — in Greek, somewhat excessively is “something more abundantly,” and authority is “exousia,” the right and power given to act. Even if Paul boasts rather much of the authority the Lord gave him.",
+     "text": "The Lord gave Paul authority.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
       8,
       9,
       10,
@@ -322,17 +365,40 @@
      ]
     },
     {
-     "text": "Paul writes, “for building you up rather than tearing you down, I will not be ashamed” — in Greek, building up is “oikodomē,” house-building, the root of “we have a building from God” (5:1), and tearing down is “kathairesis,” the very “demolish” of 10:4. The Lord’s authority is for building them, not pulling them down, and Paul will not be shamed by it.",
+     "text": "This authority is for building them up.",
      "indices": [
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "This authority is not for tearing them down.",
+     "indices": [
       18,
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "Paul might boast about it a bit too much.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Even so, Paul will not be ashamed.",
+     "indices": [
       23,
       24,
       25,
@@ -349,7 +415,7 @@
    "scripture": "I do not want to seem to be trying to frighten you by my letters.",
    "lines": [
     {
-     "text": "Paul writes, “I do not want to seem to be trying to frighten you by my letters” — in Greek, “so that I may not seem as if to terrify you through the letters”: I do not want is “so that not,” trying is “as if,” frighten is “ekphobein,” to scare out of one’s wits, and my is added. Paul does not want his letters to look like a way of terrifying them.",
+     "text": "Paul did not want to seem to frighten them with his letters.",
      "indices": [
       0,
       1,
@@ -377,7 +443,7 @@
    "scripture": "For some say, “His letters are weighty and forceful, but his physical presence is unimpressive, and his speaking is of no account.”",
    "lines": [
     {
-     "text": "Paul writes, “For some say, “His letters are weighty and forceful,” — in Greek, some say is “phēsin,” “one says” or “he says,” singular, and weighty is “bareiai,” heavy, and forceful is “ischyrai,” strong. Someone grants that Paul’s letters are heavy and strong.",
+     "text": "Some said, \"His letters are weighty and forceful, strong.\"",
      "indices": [
       0,
       1,
@@ -391,14 +457,19 @@
      ]
     },
     {
-     "text": "Paul writes, “but his physical presence is unimpressive, and his speaking is of no account.”” — in Greek, physical presence is “the presence of the body,” unimpressive is “asthenēs,” weak, and of no account is “exouthenēmenos,” treated as nothing. In person, they say, Paul is weak, and his words are counted as nothing.",
+     "text": "They said, \"In person, he is unimpressive.\"",
      "indices": [
       9,
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "They said, \"His speaking is worth nothing.\"",
+     "indices": [
       15,
       16,
       17,
@@ -407,10 +478,6 @@
       20,
       21
      ]
-    },
-    {
-     "text": "Manuscripts differ here: most read “he says,” one speaker; a few early ones read “they say.” What is plain: this is said about Paul, and Paul repeats it.",
-     "indices": []
     }
    ]
   },
@@ -421,13 +488,18 @@
    "scripture": "Such people should consider that what we are in our letters when absent, we will be in our actions when present.",
    "lines": [
     {
-     "text": "Paul writes, “Such people should consider that what we are in our letters when absent, we will be in our actions when present” — in Greek, such people is singular, “such a one,” should consider is “logizesthō,” let him reckon, the word of 10:7, “what we are in word through letters, being absent, such also being present in deed,” and will be is added. Let that person reckon: Paul’s word from afar and Paul’s deed up close are the same.",
+     "text": "Such people should think about this.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "What Paul is in his letters when absent, he will be in his actions when present.",
+     "indices": [
       5,
       6,
       7,
@@ -455,7 +527,16 @@
    "scripture": "We do not dare to classify or compare ourselves with some who commend themselves. When they measure themselves by themselves and compare themselves with themselves, they show their ignorance.",
    "lines": [
     {
-     "text": "Paul writes, “We do not dare to classify or compare ourselves with some who commend themselves” — in Greek, classify is “enkrinai,” to judge in among, and compare is “synkrinai,” to judge alongside, a play on sound, and commend is the word of “Are we beginning to commend ourselves again?” (3:1). Paul will not rank himself among those who recommend themselves.",
+     "text": "Some people commend, praise, themselves.",
+     "indices": [
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Paul did not dare to classify or compare himself with them.",
      "indices": [
       0,
       1,
@@ -466,36 +547,38 @@
       6,
       7,
       8,
-      9,
-      10,
-      11,
-      12,
-      13
+      9
      ]
     },
     {
-     "text": "Paul writes, “When they measure themselves by themselves and compare themselves with themselves, they show their ignorance” — in Greek, measure is “metrountes,” using a measuring rule, and show their ignorance is “ou syniasin,” they do not understand. Measured against no one but themselves, they cannot see rightly.",
+     "text": "They measure themselves by themselves.",
      "indices": [
       14,
       15,
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "They compare themselves with themselves.",
+     "indices": [
       20,
       21,
       22,
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "This shows their ignorance; they do not understand.",
+     "indices": [
       25,
       26,
       27,
       28
      ]
-    },
-    {
-     "text": "Manuscripts differ here: a few manuscripts leave out “they do not understand” and the start of the next verse, so that it is Paul who measures himself by himself; most include them. What is plain: Paul will not match himself with those who commend themselves.",
-     "indices": []
     }
    ]
   },
@@ -506,7 +589,7 @@
    "scripture": "We, however, will not boast beyond our limits, but only within the field of influence that God has assigned to us—a field that reaches even to you.",
    "lines": [
     {
-     "text": "Paul writes, “We, however, will not boast beyond our limits” — in Greek, beyond our limits is “into the unmeasured things,” “ametra,” the opposite of the measuring of 10:12. Paul’s boast stays inside a measure.",
+     "text": "Paul will not boast beyond his limits.",
      "indices": [
       0,
       1,
@@ -519,7 +602,7 @@
      ]
     },
     {
-     "text": "Paul writes, “but only within the field of influence that God has assigned to us—a field that reaches even to you” — in Greek, “according to the measure of the rule which God apportioned to us as a measure,” where field of influence is “kanōn,” a measuring rod, a marked-out line, assigned is “emerisen,” divided out, and reaches is “ephikesthai,” to arrive at. God measured out Paul’s line, and it reaches as far as Corinth.",
+     "text": "God assigned Paul a field of influence, a place to work.",
      "indices": [
       8,
       9,
@@ -533,7 +616,19 @@
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "Paul boasts only within that field.",
+     "indices": [
+      9,
+      10
+     ]
+    },
+    {
+     "text": "That field reaches even to Corinth.",
+     "indices": [
       21,
       22,
       23,
@@ -552,14 +647,19 @@
    "scripture": "We are not overstepping our bounds, as if we had not come to you. Indeed, we were the first to reach you with the gospel of Christ.",
    "lines": [
     {
-     "text": "Paul writes, “We are not overstepping our bounds, as if we had not come to you” — in Greek, overstepping is “hyperekteinomen,” stretching ourselves out too far, our bounds is added, and come is the “reaches” of 10:13. Paul is not straining past his line, as if Corinth lay beyond it.",
+     "text": "Paul was not overstepping his bounds.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Paul had come to them.",
+     "indices": [
       6,
       7,
       8,
@@ -571,7 +671,7 @@
      ]
     },
     {
-     "text": "Paul writes, “Indeed, we were the first to reach you with the gospel of Christ” — in Greek, first to reach is “ephthasamen,” we came ahead, arrived first, and with is “in.” Paul came all the way to them in the gospel of Christ, and came first.",
+     "text": "Paul was the first to reach them with the gospel of Christ.",
      "indices": [
       14,
       15,
@@ -598,7 +698,7 @@
    "scripture": "Neither do we boast beyond our limits in the labors of others. But we hope that as your faith increases, our area of influence among you will greatly increase as well, so that we can preach the gospel in the regions beyond you. Then we will not be boasting in the work already done in another man’s territory.",
    "lines": [
     {
-     "text": "Paul writes, “Neither do we boast beyond our limits in the labors of others” — in Greek, beyond our limits is the “unmeasured things” of 10:13, and labors is “kopois,” toil to weariness, the word of “in labor” (6:5), with of others being “belonging to another.” Paul does not boast of other people’s toil.",
+     "text": "Paul did not boast in the labors of others.",
      "indices": [
       0,
       1,
@@ -615,7 +715,7 @@
      ]
     },
     {
-     "text": "Paul writes, “But we hope that as your faith increases, our area of influence among you will greatly increase as well” — in Greek, “having hope, your faith growing, to be made great among you according to our rule into abundance”: area of influence is the “kanōn,” the measured line of 10:13, and greatly increase is “megalynthēnai,” be enlarged. As their faith grows, Paul hopes his work among them will be made large.",
+     "text": "Paul hoped their faith would increase.",
      "indices": [
       12,
       13,
@@ -624,7 +724,12 @@
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "Then Paul's work among them would greatly increase.",
+     "indices": [
       20,
       21,
       22,
@@ -639,7 +744,7 @@
      ]
     },
     {
-     "text": "Paul writes, “so that we can preach the gospel in the regions beyond you” — in Greek, preach the gospel is one word, “euangelisasthai,” to bring good news, and the regions beyond you is “the places farther than you.” The growing work aims past Corinth, to bring the good news farther.",
+     "text": "Then Paul could preach the gospel in the regions beyond them.",
      "indices": [
       31,
       32,
@@ -656,7 +761,7 @@
      ]
     },
     {
-     "text": "Paul writes, “Then we will not be boasting in the work already done in another man’s territory” — in Greek, “not in another’s rule to boast into the things ready”: territory is “kanōn” again, another’s line, and work already done is “ta hetoima,” the things made ready. Paul will not boast over ground someone else already prepared.",
+     "text": "Then Paul would not boast in work already done in another man's territory.",
      "indices": [
       43,
       44,
@@ -684,7 +789,7 @@
    "scripture": "Rather, “Let him who boasts boast in the Lord.”",
    "lines": [
     {
-     "text": "Paul writes, “Rather, “Let him who boasts boast in the Lord.”” — in Greek, “the one boasting, in the Lord let him boast,” with the words following Jeremiah 9:24, and the Lord placed before the command. Whoever boasts must make the Lord their boast.",
+     "text": "Let him who boasts boast in the Lord.",
      "indices": [
       0,
       1,
@@ -706,7 +811,7 @@
    "scripture": "For it is not the one who commends himself who is approved, but the one whom the Lord commends.",
    "lines": [
     {
-     "text": "Paul writes, “For it is not the one who commends himself who is approved, but the one whom the Lord commends” — in Greek, commends is “synistanōn,” the word of “some who commend themselves” (10:12), and approved is “dokimos,” tested and found genuine, the root of “proof” (9:13). The one who passes the test is the one the Lord recommends, not the one who recommends themselves.",
+     "text": "The one who commends himself is not approved.",
      "indices": [
       0,
       1,
@@ -719,7 +824,12 @@
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "The one whom the Lord commends is approved.",
+     "indices": [
       12,
       13,
       14,

@@ -8,7 +8,7 @@
    "scripture": "Masters, supply your slaves with what is right and fair, since you know that you also have a Master in heaven.",
    "lines": [
     {
-     "text": "Paul wrote, “Masters, give your slaves what is just and fair.”",
+     "text": "Masters, give your slaves what is right and fair.",
      "indices": [
       0,
       1,
@@ -23,13 +23,7 @@
      ]
     },
     {
-     "text": "Fair = isotēs — equality; a striking word to use about slaves in Rome.",
-     "indices": [
-      9
-     ]
-    },
-    {
-     "text": "For the masters know that they too have a Master in heaven.",
+     "text": "You know you also have a Master in heaven.",
      "indices": [
       10,
       11,
@@ -43,12 +37,6 @@
       19,
       20
      ]
-    },
-    {
-     "text": "Every boss answers to Jesus: the Lord judges with no favoritism (3:25).",
-     "indices": [
-      18
-     ]
     }
    ]
   },
@@ -60,12 +48,17 @@
    "scripture": "Devote yourselves to prayer, being watchful and thankful, as you pray also for us, that God may open to us a door for the word, so that we may proclaim the mystery of Christ, for which I am in chains.",
    "lines": [
     {
-     "text": "Paul wrote, “Keep on in prayer, staying awake in it, with thanksgiving.”",
+     "text": "Devote yourselves to prayer.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Be watchful and thankful.",
+     "indices": [
       4,
       5,
       6,
@@ -73,13 +66,7 @@
      ]
     },
     {
-     "text": "Devote = proskartereō — to hold on firmly, keep at it without giving up.",
-     "indices": [
-      0
-     ]
-    },
-    {
-     "text": "Pray also for Paul and his team.",
+     "text": "Pray also for Paul and his friends.",
      "indices": [
       8,
       9,
@@ -90,7 +77,7 @@
      ]
     },
     {
-     "text": "Pray that God opens a door for the word.",
+     "text": "Pray that God may open to them a door for the word.",
      "indices": [
       14,
       15,
@@ -106,7 +93,13 @@
      ]
     },
     {
-     "text": "Then Paul's team can speak the mystery of Christ (1:27).",
+     "text": "A mystery is a secret.",
+     "indices": [
+      31
+     ]
+    },
+    {
+     "text": "Then they may proclaim the mystery of Christ.",
      "indices": [
       25,
       26,
@@ -120,20 +113,13 @@
      ]
     },
     {
-     "text": "Paul wrote, “For this mystery I am in chains.”",
+     "text": "Paul is in chains for it.",
      "indices": [
       34,
       35,
       36,
       37,
       38,
-      39
-     ]
-    },
-    {
-     "text": "Paul in prison asked for an open door, not an open cell: the gospel mattered more to him than freedom.",
-     "indices": [
-      21,
       39
      ]
     }
@@ -146,7 +132,7 @@
    "scripture": "Pray that I may declare it clearly, as I should.",
    "lines": [
     {
-     "text": "Paul asked them to pray that he would make the mystery of Christ plain, as he ought to speak it.",
+     "text": "Pray that Paul may declare it clearly, as he should.",
      "indices": [
       0,
       1,
@@ -159,13 +145,6 @@
       8,
       9
      ]
-    },
-    {
-     "text": "Even the great apostle needed prayer to speak clearly.",
-     "indices": [
-      4,
-      6
-     ]
     }
    ]
   },
@@ -176,7 +155,7 @@
    "scripture": "Act wisely toward outsiders, redeeming the time.",
    "lines": [
     {
-     "text": "Paul wrote, “Walk in wisdom toward outsiders.”",
+     "text": "Act wisely toward outsiders.",
      "indices": [
       0,
       1,
@@ -185,23 +164,11 @@
      ]
     },
     {
-     "text": "Outsiders = those outside the church, who do not yet believe.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "Make the most of every opportunity.",
+     "text": "Redeem the time; make the most of it.",
      "indices": [
       4,
       5,
       6
-     ]
-    },
-    {
-     "text": "Redeeming = exagorazō — buying up, like a shopper snapping up a bargain before it is gone.",
-     "indices": [
-      4
      ]
     }
    ]
@@ -213,27 +180,26 @@
    "scripture": "Let your speech always be gracious, seasoned with salt, so that you may know how to answer everyone.",
    "lines": [
     {
-     "text": "Paul wrote, “Let your speech always be gracious, seasoned with salt.”",
+     "text": "Let your speech always be gracious, kind.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Let it be seasoned with salt.",
+     "indices": [
       6,
       7,
       8
      ]
     },
     {
-     "text": "Salt gives flavor and keeps food from spoiling: kind words with substance, never dull or rotten (3:8).",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "Then believers will know how to answer each person.",
+     "text": "Then you may know how to answer everyone.",
      "indices": [
       9,
       10,
@@ -243,12 +209,6 @@
       14,
       15,
       16,
-      17
-     ]
-    },
-    {
-     "text": "Each person is different, so each answer fits the one asking.",
-     "indices": [
       17
      ]
     }
@@ -261,7 +221,37 @@
    "scripture": "Tychicus will tell you all the news about me. He is a beloved brother, a faithful minister, and a fellow servant in the Lord.",
    "lines": [
     {
-     "text": "Tychicus will tell the Colossians all the news about Paul.",
+     "text": "Tychicus is a beloved brother.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Tychicus is a faithful minister.",
+     "indices": [
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Tychicus is a fellow servant in the Lord.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "Tychicus will tell them all the news about Paul.",
      "indices": [
       0,
       1,
@@ -273,39 +263,6 @@
       7,
       8
      ]
-    },
-    {
-     "text": "Tychicus was from the province of Asia (Acts 20:4), and many read that he carried this letter.",
-     "indices": [
-      0
-     ]
-    },
-    {
-     "text": "Tychicus is a dearly loved brother, a faithful servant, and a fellow slave in the Lord.",
-     "indices": [
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23
-     ]
-    },
-    {
-     "text": "Fellow servant = syndoulos — fellow slave; Paul and Tychicus share one Master, Jesus (4:1).",
-     "indices": [
-      19,
-      20
-     ]
     }
    ]
   },
@@ -316,7 +273,7 @@
    "scripture": "I have sent him to you for this very purpose, that you may know about us, and that he may encourage your hearts.",
    "lines": [
     {
-     "text": "Paul sent Tychicus to the Colossians for this very purpose.",
+     "text": "Paul sent Tychicus to them for this very purpose.",
      "indices": [
       0,
       1,
@@ -331,7 +288,7 @@
      ]
     },
     {
-     "text": "Paul wanted them to know how Paul's team was doing.",
+     "text": "Paul sent him so they may know about Paul and those with him.",
      "indices": [
       10,
       11,
@@ -342,7 +299,7 @@
      ]
     },
     {
-     "text": "And Paul wanted Tychicus to encourage their hearts.",
+     "text": "Paul sent him so he may encourage their hearts.",
      "indices": [
       16,
       17,
@@ -351,13 +308,6 @@
       20,
       21,
       22
-     ]
-    },
-    {
-     "text": "Some early copies read “that he may know how you are”; either way, Tychicus was sent to carry news and comfort.",
-     "indices": [
-      13,
-      15
      ]
     }
    ]
@@ -369,19 +319,19 @@
    "scripture": "With him I am sending Onesimus, our faithful and beloved brother, who is one of you. They will tell you about everything here.",
    "lines": [
     {
-     "text": "Paul sent Onesimus with Tychicus, the faithful and dearly loved brother, who is one of the Colossians.",
+     "text": "Onesimus is a faithful and beloved brother.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
       5,
       6,
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Onesimus is one of them.",
+     "indices": [
       11,
       12,
       13,
@@ -390,14 +340,17 @@
      ]
     },
     {
-     "text": "Onesimus was the slave, many read a runaway, whom Paul sent back to Philemon, “no longer as a slave, but as a beloved brother” (Philemon 16).",
+     "text": "Paul is sending Onesimus with Tychicus.",
      "indices": [
-      5,
-      10
+      0,
+      1,
+      2,
+      3,
+      4
      ]
     },
     {
-     "text": "Tychicus and Onesimus will tell the Colossians everything that is happening where Paul is.",
+     "text": "Tychicus and Onesimus will tell them about everything here.",
      "indices": [
       16,
       17,
@@ -417,28 +370,25 @@
    "scripture": "My fellow prisoner Aristarchus sends you greetings, as does Mark the cousin of Barnabas. You have already received instructions about him: If he comes to you, welcome him.",
    "lines": [
     {
-     "text": "Aristarchus, Paul's fellow prisoner, greets the Colossians.",
+     "text": "Aristarchus is in prison with Paul.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Aristarchus sends greetings.",
+     "indices": [
       4,
       5,
       6
      ]
     },
     {
-     "text": "Aristarchus was from Thessalonica and traveled with Paul to Rome (Acts 27:2).",
+     "text": "Mark is the cousin of Barnabas.",
      "indices": [
-      3
-     ]
-    },
-    {
-     "text": "Mark, the cousin of Barnabas, greets them too.",
-     "indices": [
-      7,
-      8,
       9,
       10,
       11,
@@ -447,13 +397,14 @@
      ]
     },
     {
-     "text": "Mark once left Paul's mission, and Paul refused to take him along again (Acts 15:37–39). Now Mark stands with Paul: a failure is not the end.",
+     "text": "Mark also sends greetings.",
      "indices": [
-      9
+      7,
+      8
      ]
     },
     {
-     "text": "The Colossians had already received instructions about Mark: if he comes, welcome him.",
+     "text": "They have already received instructions about Mark.",
      "indices": [
       14,
       15,
@@ -461,7 +412,12 @@
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "If Mark comes to them, welcome him.",
+     "indices": [
       21,
       22,
       23,
@@ -480,7 +436,7 @@
    "scripture": "Jesus, who is called Justus, also sends greetings. These are the only Jews among my fellow workers for the kingdom of God, and they have been a comfort to me.",
    "lines": [
     {
-     "text": "Another man named Jesus, called Justus, also greets them.",
+     "text": "Jesus, called Justus, also sends greetings.",
      "indices": [
       0,
       1,
@@ -493,14 +449,7 @@
      ]
     },
     {
-     "text": "Jesus was a common Jewish name then (Joshua in Hebrew); this Justus is a believer, not the Lord Jesus.",
-     "indices": [
-      0,
-      4
-     ]
-    },
-    {
-     "text": "Aristarchus, Mark and Justus are the only Jewish believers among Paul's fellow workers for the kingdom of God.",
+     "text": "These are the only Jews among Paul's fellow workers for the kingdom of God.",
      "indices": [
       8,
       9,
@@ -519,7 +468,7 @@
      ]
     },
     {
-     "text": "Paul wrote, “They have been a comfort to me.”",
+     "text": "They have been a comfort to Paul.",
      "indices": [
       22,
       23,
@@ -540,33 +489,37 @@
    "scripture": "Epaphras, who is one of you and a servant of Christ Jesus, sends you greetings. He is always wrestling in prayer for you, so that you may stand mature and fully assured in the full will of God.",
    "lines": [
     {
-     "text": "Epaphras, one of the Colossians and a slave of Christ Jesus, greets them.",
+     "text": "Epaphras is one of them.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Epaphras is a servant of Christ Jesus.",
+     "indices": [
       6,
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Epaphras sends greetings.",
+     "indices": [
       12,
       13,
       14
      ]
     },
     {
-     "text": "Epaphras first taught them the gospel (1:7).",
-     "indices": [
-      0
-     ]
-    },
-    {
-     "text": "Epaphras is always struggling for them in his prayers.",
+     "text": "Epaphras always wrestles in prayer for them.",
      "indices": [
       15,
       16,
@@ -579,20 +532,25 @@
      ]
     },
     {
-     "text": "Wrestling = agōnizomai, the same word as Paul's striving in 1:29: prayer is real work.",
+     "text": "Mature means grown up.",
      "indices": [
-      18
+      28
      ]
     },
     {
-     "text": "Epaphras prays that they stand mature and fully assured in all the will of God.",
+     "text": "He prays they may stand mature.",
      "indices": [
       23,
       24,
       25,
       26,
       27,
-      28,
+      28
+     ]
+    },
+    {
+     "text": "He prays they may be fully sure in the full will of God.",
+     "indices": [
       29,
       30,
       31,
@@ -613,13 +571,8 @@
    "scripture": "For I testify about him that he goes to great pains for you and for those at Laodicea and Hierapolis.",
    "lines": [
     {
-     "text": "Paul wrote, “I bear witness that Epaphras works very hard for you.”",
+     "text": "Epaphras goes to great pains, works very hard, for them.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
       5,
       6,
       7,
@@ -631,7 +584,7 @@
      ]
     },
     {
-     "text": "Epaphras also works hard for the believers in Laodicea and Hierapolis.",
+     "text": "He works hard for those at Laodicea and Hierapolis.",
      "indices": [
       13,
       14,
@@ -643,10 +596,13 @@
      ]
     },
     {
-     "text": "Laodicea and Hierapolis were nearby towns in the same valley as Colossae.",
+     "text": "Paul testifies to this.",
      "indices": [
-      17,
-      19
+      0,
+      1,
+      2,
+      3,
+      4
      ]
     }
    ]
@@ -658,29 +614,28 @@
    "scripture": "Luke, the beloved physician, and Demas send you greetings.",
    "lines": [
     {
-     "text": "Luke, the dearly loved doctor, greets the Colossians, and so does Demas.",
+     "text": "A physician is a doctor.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "Luke is the beloved physician.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Luke and Demas send greetings.",
+     "indices": [
       4,
       5,
       6,
       7,
       8
-     ]
-    },
-    {
-     "text": "Many read verse 11 as showing that Luke was not Jewish, and many read him as the writer of the Gospel of Luke and Acts.",
-     "indices": [
-      0
-     ]
-    },
-    {
-     "text": "Later Paul wrote, “Demas, because he loved this world, has deserted me” (2 Timothy 4:10). A warning in love: keep holding on.",
-     "indices": [
-      5
      ]
     }
    ]
@@ -692,7 +647,7 @@
    "scripture": "Greet the brothers in Laodicea, as well as Nympha and the church that meets at her house.",
    "lines": [
     {
-     "text": "Paul wrote, “Greet the brothers and sisters in Laodicea.”",
+     "text": "Greet the brothers in Laodicea.",
      "indices": [
       0,
       1,
@@ -702,13 +657,8 @@
      ]
     },
     {
-     "text": "Greet Nympha and the church that meets in her house.",
+     "text": "A church meets at Nympha's house.",
      "indices": [
-      5,
-      6,
-      7,
-      8,
-      9,
       10,
       11,
       12,
@@ -719,17 +669,13 @@
      ]
     },
     {
-     "text": "Churches then met in homes; a church is the people, not a building.",
+     "text": "Greet Nympha and that church.",
      "indices": [
-      11,
-      16
-     ]
-    },
-    {
-     "text": "Some early copies read “his house” and a man's name, Nymphas; many read Nympha, a woman.",
-     "indices": [
+      5,
+      6,
+      7,
       8,
-      15
+      9
      ]
     }
    ]
@@ -741,7 +687,7 @@
    "scripture": "After this letter has been read among you, make sure that it is also read in the church of the Laodiceans, and that you in turn read the letter from Laodicea.",
    "lines": [
     {
-     "text": "When this letter has been read among the Colossians, they must have it read in the church of the Laodiceans too.",
+     "text": "This letter will be read among them.",
      "indices": [
       0,
       1,
@@ -750,7 +696,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Make sure it is also read in the church of the Laodiceans.",
+     "indices": [
       8,
       9,
       10,
@@ -767,7 +718,7 @@
      ]
     },
     {
-     "text": "And the Colossians must read the letter from Laodicea.",
+     "text": "In turn, read the letter from Laodicea.",
      "indices": [
       21,
       22,
@@ -780,20 +731,6 @@
       29,
       30
      ]
-    },
-    {
-     "text": "Readers differ on what the letter from Laodicea was: some read it as a lost letter of Paul's, some as Ephesians passed from church to church.",
-     "indices": [
-      28,
-      30
-     ]
-    },
-    {
-     "text": "Paul's letters were read aloud and shared: they were meant for every church.",
-     "indices": [
-      5,
-      14
-     ]
     }
    ]
   },
@@ -804,18 +741,14 @@
    "scripture": "Tell Archippus: “See to it that you complete the ministry you have received in the Lord.”",
    "lines": [
     {
-     "text": "Paul wrote, “Tell Archippus: ‘See that you fulfill the ministry you received in the Lord.’”",
+     "text": "A ministry is a work of serving God.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "Archippus received a ministry in the Lord.",
+     "indices": [
       10,
       11,
       12,
@@ -825,16 +758,17 @@
      ]
     },
     {
-     "text": "Archippus is named with Philemon as “our fellow soldier” (Philemon 2).",
+     "text": "Tell Archippus to see that he completes it.",
      "indices": [
-      1
-     ]
-    },
-    {
-     "text": "A task from the Lord is to be finished, not only started.",
-     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
       7,
-      9
+      8
      ]
     }
    ]
@@ -846,7 +780,7 @@
    "scripture": "This greeting is in my own hand—Paul. Remember my chains. Grace be with you.",
    "lines": [
     {
-     "text": "Paul wrote, “This greeting is in my own hand: Paul.”",
+     "text": "Paul writes this greeting in his own hand.",
      "indices": [
       0,
       1,
@@ -859,13 +793,7 @@
      ]
     },
     {
-     "text": "A helper wrote down most of the letter; Paul signed the end himself so they would know it was truly his (2 Thessalonians 3:17).",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "Paul wrote, “Remember my chains.”",
+     "text": "Remember Paul's chains.",
      "indices": [
       8,
       9,
@@ -873,18 +801,12 @@
      ]
     },
     {
-     "text": "Paul wrote, “Grace be with you.”",
+     "text": "Grace be with you.",
      "indices": [
       11,
       12,
       13,
       14
-     ]
-    },
-    {
-     "text": "The letter ends where it began, with God's grace (1:2): from start to finish, it is all a gift.",
-     "indices": [
-      11
      ]
     }
    ]

@@ -8,7 +8,7 @@
    "scripture": "A Psalm of David.",
    "lines": [
     {
-     "text": "The psalm’s title says, “A Psalm of David.” — in Hebrew, “ledāwid mizmôr,” of David, a song. The same two words as “A Psalm of David” (23:0), in the other order: here David’s name comes first.",
+     "text": "This is a psalm of David.",
      "indices": [
       0,
       1,
@@ -25,7 +25,7 @@
    "scripture": "The earth is the LORD’s, and the fullness thereof, the world and all who dwell therein.",
    "lines": [
     {
-     "text": "The psalm says, “The earth is the LORD’s, and the fullness thereof” — in Hebrew, “laYHWH hāʾārets ûmelôʾāh,” to the LORD belongs the earth and all that fills it. Not only the land, but everything in it: every field, animal, river and coin. We do not own the world; we live in His. “LaYHWH,” to the LORD, opens the line just as in “For dominion belongs to the LORD” (22:28).",
+     "text": "The earth is the LORD's, and all that fills it.",
      "indices": [
       0,
       1,
@@ -39,7 +39,7 @@
      ]
     },
     {
-     "text": "The psalm says, “the world and all who dwell therein.” — in Hebrew, “tēbēl weyōshbê bāh,” the inhabited world and those who live in it. People belong to Him too, every one of them, whether they know Him or not. The BSB supplies “all.” “Tēbēl” is the same word as “He judges the world with justice” (9:8): the One who owns the world also judges it.",
+     "text": "The world and all who dwell in it are the LORD's.",
      "indices": [
       9,
       10,
@@ -59,7 +59,7 @@
    "scripture": "For He has founded it upon the seas and established it upon the waters.",
    "lines": [
     {
-     "text": "The psalm says, “For He has founded it upon the seas” — in Hebrew, “kî-hûʾ ʿal-yammîm yesādāh,” for He Himself laid its foundation on the seas. This is why the earth is His (24:1): He made it. The sea is wild and restless, yet the earth stands firm because God set it there. “Yāsad,” found, is the same verb as “From the mouths of children and infants You have ordained praise” (8:2); its noun is in “and the foundations of the world were exposed” (18:15).",
+     "text": "He has founded it upon the seas.",
      "indices": [
       0,
       1,
@@ -72,7 +72,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and established it upon the waters.” — in Hebrew, “weʿal-nehārôt yekônenehā,” and on the rivers He makes it stand firm. “Nehārôt” means rivers or streams; the BSB says “waters.” “Kônēn,” make firm, is the same verb as “the moon and the stars, which You have set in place” (8:3). The same hand that set the stars set the ground under our feet.",
+     "text": "He has established it upon the waters.",
      "indices": [
       8,
       9,
@@ -91,7 +91,7 @@
    "scripture": "Who may ascend the hill of the LORD? Who may stand in His holy place?",
    "lines": [
     {
-     "text": "The psalm says, “Who may ascend the hill of the LORD?” — in Hebrew, “mî-yaʿăleh behar-YHWH,” who will go up on the mountain of the LORD? The whole earth is His (24:1), yet one place is set apart where He meets His people. Going up there is not a walk anyone may take lightly. The same question was asked in “Who may dwell on Your holy mountain?” (15:1).",
+     "text": "David asks who may ascend the hill of the LORD.",
      "indices": [
       0,
       1,
@@ -104,7 +104,7 @@
      ]
     },
     {
-     "text": "The psalm says, “Who may stand in His holy place?” — in Hebrew, “ûmî-yāqûm bimqôm qodshô,” and who will stand in the place of His holiness? To climb up is one thing; to stand there, before Him, and not be driven out, is another. “Qûm,” stand, is the same verb as “Therefore the wicked will not stand in the judgment” (1:5). The next verse gives the answer.",
+     "text": "David asks who may stand in His holy place.",
      "indices": [
       8,
       9,
@@ -124,13 +124,18 @@
    "scripture": "He who has clean hands and a pure heart, who does not lift up his soul to an idol or swear deceitfully.",
    "lines": [
     {
-     "text": "The psalm says, “He who has clean hands and a pure heart” — in Hebrew, “neqî kappayim ûbar-lēbāb,” innocent of palms and clean of heart. Hands are what a man does; the heart is what he wants and plans. God asks for both: right deeds outside and a clean heart inside. “Bar,” clean, is from the same root as “He has repaid me according to the cleanness of my hands.” (18:20).",
+     "text": "The one who may go up to the LORD's hill has clean hands.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "He has a pure heart.",
+     "indices": [
       5,
       6,
       7,
@@ -138,7 +143,7 @@
      ]
     },
     {
-     "text": "The psalm says, “who does not lift up his soul to an idol” — in Hebrew, “ʾăsher lōʾ-nāśāʾ lashshāwʾ napshî,” who has not lifted up his soul to what is empty. “Shāwʾ” means emptiness, falsehood, nothing; the BSB says “idol,” anything empty a person sets his heart on in place of God. “Shāwʾ” is the same word as “They lie to one another” (12:2), where it is empty talk.",
+     "text": "He does not lift up his soul to an idol.",
      "indices": [
       9,
       10,
@@ -153,11 +158,7 @@
      ]
     },
     {
-     "text": "Readers differ: the Hebrew letters read “napshî,” My soul, as if God speaks: who does not lift My name to emptiness; the Hebrew reading tradition and the BSB read “napshô,” his soul. What is plain: the one who may stand before God does not give himself to what is false.",
-     "indices": []
-    },
-    {
-     "text": "The psalm says, “or swear deceitfully.” — in Hebrew, “welōʾ nishbaʿ lemirmāh,” and has not sworn for fraud. His word can be trusted. “Nishbaʿ,” swear, is the same verb behind “who does not revise a costly oath” (15:4). “Mirmāh,” deceit, is the same word as “His mouth is full of cursing, deceit, and violence” (10:7).",
+     "text": "He does not swear deceitfully, make false promises.",
      "indices": [
       19,
       20,
@@ -173,7 +174,7 @@
    "scripture": "He will receive blessing from the LORD and vindication from the God of his salvation.",
    "lines": [
     {
-     "text": "The psalm says, “He will receive blessing from the LORD” — in Hebrew, “yiśśāʾ berākāh mēʾēt YHWH,” he will carry away a blessing from the LORD. “Nāśāʾ” is the same verb as “who does not lift up his soul to an idol” (24:4): he did not lift his soul to empty things, so he lifts up and carries home God’s blessing. The blessing is received, a gift, not a wage. “Berākāh” is the same word as “may Your blessing be on Your people” (3:8).",
+     "text": "He will receive blessing from the LORD.",
      "indices": [
       0,
       1,
@@ -185,7 +186,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and vindication from the God of his salvation.” — in Hebrew, “ûtsedāqāh mēʾĕlōhê yishʿô,” and righteousness from the God who saves him. The BSB says “vindication”: God declares him in the right and treats him so. Even the one with clean hands receives righteousness from God; he does not make it himself. “Yeshaʿ,” salvation, is the same word as “my shield, and the horn of my salvation, my stronghold.” (18:2).",
+     "text": "He will receive vindication from the God of his salvation.",
      "indices": [
       7,
       8,
@@ -207,7 +208,7 @@
    "scripture": "Such is the generation of those who seek Him, who seek Your face, O God of Jacob. Selah Lift up your heads, O gates! Be lifted up, O ancient doors, that the King of Glory may enter!",
    "lines": [
     {
-     "text": "The psalm says, “Such is the generation of those who seek Him” — in Hebrew, “zeh dôr dōreshāyw,” this is the generation of His seekers. The answer to “Who may ascend?” (24:3) is not a perfect few who earned it, but a people who seek God. “Dōrēsh” is the same verb as “those who seek the LORD will praise Him.” (22:26).",
+     "text": "Such is the generation of those who seek Him.",
      "indices": [
       0,
       1,
@@ -221,7 +222,7 @@
      ]
     },
     {
-     "text": "The psalm says, “who seek Your face, O God of Jacob.” — in Hebrew, “mebaqshê pānêkā yaʿăqōb,” seekers of Your face, Jacob. To seek His face is to want God Himself, not only His gifts. “Biqqēsh,” seek, is the same verb as “How long will you love vanity and seek after lies?” (4:2): some seek lies; these seek God’s face.",
+     "text": "They seek the face of the God of Jacob.",
      "indices": [
       9,
       10,
@@ -234,17 +235,13 @@
      ]
     },
     {
-     "text": "Readers differ: the Hebrew has only “Your face, Jacob,” which some read as “those who seek Your face are Jacob,” the true people of God; the BSB, with the old Greek, supplies “O God of” and reads “O God of Jacob.” What is plain: the people who may come near God are those who seek His face.",
-     "indices": []
-    },
-    {
-     "text": "The psalm says, “Selah” — a pause, perhaps a rest in the music. Here it marks a turn: the question “Who may go up?” is answered, and now a King comes to the gates.",
+     "text": "Selah marks a pause in the song.",
      "indices": [
       17
      ]
     },
     {
-     "text": "The psalm says, “Lift up your heads, O gates!” — in Hebrew, “śeʾû sheʿārîm rāʾshêkem,” lift up, gates, your heads. The gates are spoken to as if they were people, told to raise their heads high. The gate is too low for the King who is coming. “Nāśāʾ,” lift, is again the verb of 24:4 and 24:5.",
+     "text": "Lift up your heads, O gates!",
      "indices": [
       18,
       19,
@@ -255,14 +252,19 @@
      ]
     },
     {
-     "text": "The psalm says, “Be lifted up, O ancient doors, that the King of Glory may enter!” — in Hebrew, “wehinnāśeʾû pitḥê ʿôlām weyābōʾ melek hakkābôd,” and be lifted, doors of long ages, so the King of glory may come in. Doors that have stood since long ago have never let in anyone this great. “Kābôd,” glory, is the same word as “The heavens declare the glory of God” (19:1).",
+     "text": "Be lifted up, O ancient doors!",
      "indices": [
       24,
       25,
       26,
       27,
       28,
-      29,
+      29
+     ]
+    },
+    {
+     "text": "Then the King of Glory may enter!",
+     "indices": [
       30,
       31,
       32,
@@ -281,7 +283,7 @@
    "scripture": "Who is this King of Glory? The LORD strong and mighty, the LORD mighty in battle.",
    "lines": [
     {
-     "text": "The psalm says, “Who is this King of Glory?” — in Hebrew, “mî zeh melek hakkābôd,” who is he, this King of glory? It is as if the gates call back a question before they open. The psalm asked “Who may ascend?” (24:3); now it asks who the King is.",
+     "text": "David asks, \"Who is this King of Glory?\"",
      "indices": [
       0,
       1,
@@ -292,7 +294,7 @@
      ]
     },
     {
-     "text": "The psalm says, “The LORD strong and mighty” — in Hebrew, “YHWH ʿizzûz wegibbôr,” the LORD, powerful and a warrior. The answer is His own name. “ʿIzzûz” is from the same root as “O LORD, the king rejoices in Your strength.” (21:1). “Gibbôr,” mighty one, is the same word as “like a champion rejoicing to run his course” (19:5).",
+     "text": "The King of Glory is the LORD strong and mighty.",
      "indices": [
       6,
       7,
@@ -302,7 +304,7 @@
      ]
     },
     {
-     "text": "The psalm says, “the LORD mighty in battle.” — in Hebrew, “YHWH gibbôr milḥāmāh,” the LORD, a warrior of war. The King who comes in has fought and won. He is the One who “trains my hands for battle” (18:34) — the same word, “milḥāmāh.” His people’s victories were His.",
+     "text": "He is the LORD mighty in battle.",
      "indices": [
       11,
       12,
@@ -320,7 +322,7 @@
    "scripture": "Lift up your heads, O gates! Be lifted up, O ancient doors, that the King of Glory may enter!",
    "lines": [
     {
-     "text": "The psalm says, “Lift up your heads, O gates!” — in Hebrew, “śeʾû sheʿārîm rāʾshêkem,” lift up, gates, your heads. The call of 24:7 comes again, word for word. Saying it twice makes it louder: the King is at the gate now, open up!",
+     "text": "Lift up your heads, O gates!",
      "indices": [
       0,
       1,
@@ -331,14 +333,19 @@
      ]
     },
     {
-     "text": "The psalm says, “Be lifted up, O ancient doors, that the King of Glory may enter!” — in Hebrew, “ûśeʾû pitḥê ʿôlām weyābōʾ melek hakkābôd,” and lift up, doors of long ages, so the King of glory may come in. One small change from 24:7: there the doors are told “be lifted”; here they are told “lift up” themselves. The BSB says “Be lifted up” both times. The doors are to act, not only be acted on: open yourselves to the King.",
+     "text": "Be lifted up, O ancient doors!",
      "indices": [
       6,
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Then the King of Glory may enter!",
+     "indices": [
       12,
       13,
       14,
@@ -357,7 +364,7 @@
    "scripture": "Who is He, this King of Glory? The LORD of Hosts— He is the King of Glory. Selah",
    "lines": [
     {
-     "text": "The psalm says, “Who is He, this King of Glory?” — in Hebrew, “mî hûʾ zeh melek hakkābôd,” who is He, this one, the King of glory? The question of 24:8 again, made stronger with the added “He.” The gates must know exactly who is coming in.",
+     "text": "David asks, \"Who is He, this King of Glory?\"",
      "indices": [
       0,
       1,
@@ -369,28 +376,24 @@
      ]
     },
     {
-     "text": "The psalm says, “The LORD of Hosts” — in Hebrew, “YHWH tsebāʾôt,” the LORD of armies. “Tsābāʾ” is an army, a host of many ranks. The LORD commands every army in heaven and on earth. This is the first time in the Psalms so far that this name appears, and it is the final answer: not only “mighty in battle” (24:8), but Lord over all hosts.",
+     "text": "Hosts means armies, the armies of heaven.",
      "indices": [
-      7,
-      8,
-      9,
       10
      ]
     },
     {
-     "text": "The psalm says, “He is the King of Glory.” — in Hebrew, “hûʾ melek hakkābôd,” He, He is the King of glory. The psalm began, “The earth is the LORD’s” (24:1); it ends with that same LORD entering His gates as King. The One who owns all things is the One who comes in.",
+     "text": "The LORD of Hosts is the King of Glory.",
      "indices": [
+      7,
+      8,
+      9,
+      10,
       11,
       12,
       13,
       14,
       15,
-      16
-     ]
-    },
-    {
-     "text": "The psalm says, “Selah” — a pause, perhaps a rest in the music. The psalm ends here, letting the name “King of Glory” hang in the air.",
-     "indices": [
+      16,
       17
      ]
     }

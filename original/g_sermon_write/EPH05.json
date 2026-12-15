@@ -9,31 +9,35 @@
    "scripture": "Be imitators of God, therefore, as beloved children, and walk in love, just as Christ loved us and gave Himself up for us as a fragrant sacrificial offering to God.",
    "lines": [
     {
-     "text": "So be imitators of God, as dearly loved children.",
+     "text": "You are God's beloved, dearly loved, children.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
       5,
       6,
       7
      ]
     },
     {
-     "text": "Imitators = mimētai — those who copy, as children copy a father they love.",
+     "text": "So be imitators of God; copy Him.",
      "indices": [
-      1
+      0,
+      1,
+      2,
+      3,
+      4
      ]
     },
     {
-     "text": "Walk in love, just as Christ loved us.",
+     "text": "Walk in love.",
      "indices": [
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Christ loved us.",
+     "indices": [
       12,
       13,
       14,
@@ -53,7 +57,13 @@
      ]
     },
     {
-     "text": "Christ's gift of Himself was an offering and sacrifice to God, a fragrant aroma.",
+     "text": "A sacrifice is a gift offered to God.",
+     "indices": [
+      26
+     ]
+    },
+    {
+     "text": "Christ was a sweet-smelling sacrificial offering to God.",
      "indices": [
       23,
       24,
@@ -62,20 +72,6 @@
       27,
       28,
       29
-     ]
-    },
-    {
-     "text": "“A fragrant aroma” is the Old Testament phrase for a sacrifice God accepts (Genesis 8:21).",
-     "indices": [
-      25
-     ]
-    },
-    {
-     "text": "The pattern for our love is the cross: love that gives itself away.",
-     "indices": [
-      15,
-      18,
-      19
      ]
     }
    ]
@@ -87,7 +83,14 @@
    "scripture": "But among you, as is proper among the saints, there must not be even a hint of sexual immorality, or of any kind of impurity, or of greed.",
    "lines": [
     {
-     "text": "Sexual immorality must not even be named among you.",
+     "text": "The saints are God's holy people.",
+     "indices": [
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Among you there must not be even a hint of sexual immorality.",
      "indices": [
       0,
       1,
@@ -105,41 +108,31 @@
      ]
     },
     {
-     "text": "Sexual immorality = porneia — any sex outside marriage between a husband and wife.",
-     "indices": [
-      17,
-      18
-     ]
-    },
-    {
-     "text": "Any kind of impurity or greed must not be named among you either.",
+     "text": "There must not be a hint of any kind of impurity.",
      "indices": [
       19,
       20,
       21,
       22,
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "There must not be a hint of greed.",
+     "indices": [
       25,
       26,
       27
      ]
     },
     {
-     "text": "This is fitting for saints, people set apart for God.",
+     "text": "This is proper among the saints.",
      "indices": [
       3,
       4,
       5,
-      6,
-      7,
-      8
-     ]
-    },
-    {
-     "text": "Paul puts greed beside sexual sin; many note that both reach for what God has not given.",
-     "indices": [
-      27
+      6
      ]
     }
    ]
@@ -151,23 +144,26 @@
    "scripture": "Nor should there be obscenity, foolish talk, or crude joking, which are out of character, but rather thanksgiving.",
    "lines": [
     {
-     "text": "There must be no shameful talk, foolish talk or crude joking among you.",
+     "text": "There should be no obscenity, dirty talk.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9
+      4
      ]
     },
     {
-     "text": "Crude joking = eutrapelia — quick wit turned to dirty jokes.",
+     "text": "There should be no foolish talk.",
      "indices": [
+      5,
+      6
+     ]
+    },
+    {
+     "text": "There should be no crude joking.",
+     "indices": [
+      7,
       8,
       9
      ]
@@ -183,23 +179,10 @@
      ]
     },
     {
-     "text": "Instead, let there be thanksgiving.",
+     "text": "Let there be thanksgiving instead.",
      "indices": [
       15,
       16,
-      17
-     ]
-    },
-    {
-     "text": "Thanksgiving = eucharistia — many hear a play on eutrapelia: trade the dirty joke for giving thanks.",
-     "indices": [
-      17
-     ]
-    },
-    {
-     "text": "Joy is not banned; Paul points the tongue toward thanking God.",
-     "indices": [
-      9,
       17
      ]
     }
@@ -212,7 +195,7 @@
    "scripture": "For of this you can be sure: No immoral, impure, or greedy person (that is, an idolater), has any inheritance in the kingdom of Christ and of God.",
    "lines": [
     {
-     "text": "Know this for certain.",
+     "text": "You can be sure of this.",
      "indices": [
       0,
       1,
@@ -224,14 +207,26 @@
      ]
     },
     {
-     "text": "No sexually immoral, impure or greedy person has an inheritance in the kingdom of Christ and of God.",
+     "text": "An idolater is someone who worships an idol, a false god.",
+     "indices": [
+      16
+     ]
+    },
+    {
+     "text": "A greedy person is an idolater.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "No immoral person has any inheritance in the kingdom of Christ and of God.",
      "indices": [
       7,
       8,
-      9,
-      10,
-      11,
-      12,
       17,
       18,
       19,
@@ -246,34 +241,15 @@
      ]
     },
     {
-     "text": "The greedy person is an idolater.",
+     "text": "No impure person has any inheritance in that kingdom.",
      "indices": [
-      13,
-      14,
-      15,
-      16
+      9
      ]
     },
     {
-     "text": "Greed serves money in God's place, as Jesus said: “You cannot serve God and money” (Matthew 6:24).",
+     "text": "No greedy person has any inheritance in that kingdom.",
      "indices": [
-      11,
-      16
-     ]
-    },
-    {
-     "text": "Paul names one kingdom of Christ and God: the Son reigns as God with the Father.",
-     "indices": [
-      22,
-      24,
-      27
-     ]
-    },
-    {
-     "text": "Brothers and sisters, this warning is love: turn from these sins to Christ, who washes the sinner clean (1 Corinthians 6:11).",
-     "indices": [
-      8,
-      19
+      10
      ]
     }
    ]
@@ -298,14 +274,13 @@
      ]
     },
     {
-     "text": "Many read the empty words as claims that these sins do not matter.",
+     "text": "Wrath is God's anger against sin.",
      "indices": [
-      6,
-      7
+      14
      ]
     },
     {
-     "text": "Because of these sins God's wrath is coming on the sons of disobedience.",
+     "text": "Because of such things the wrath of God is coming on the sons of disobedience.",
      "indices": [
       8,
       9,
@@ -313,7 +288,6 @@
       11,
       12,
       13,
-      14,
       15,
       16,
       17,
@@ -323,20 +297,6 @@
       21,
       22,
       23
-     ]
-    },
-    {
-     "text": "“Sons of disobedience” is the phrase of 2:2; in 2:3 Paul says there that we all once lived among them.",
-     "indices": [
-      21,
-      22,
-      23
-     ]
-    },
-    {
-     "text": "God's wrath is His settled, just opposition to sin; in Christ the one who repents is rescued from it.",
-     "indices": [
-      14
      ]
     }
    ]
@@ -348,7 +308,7 @@
    "scripture": "Therefore do not be partakers with them.",
    "lines": [
     {
-     "text": "So do not be partners with the sons of disobedience.",
+     "text": "So do not be partakers, sharers, with them.",
      "indices": [
       0,
       1,
@@ -357,12 +317,6 @@
       4,
       5,
       6
-     ]
-    },
-    {
-     "text": "Partakers = symmetochoi — sharers; in 3:6 the Gentiles became sharers in the promise, so do not share in sin.",
-     "indices": [
-      4
      ]
     }
    ]
@@ -375,7 +329,7 @@
    "scripture": "For you were once darkness, but now you are light in the Lord. Walk as children of light, for the fruit of the light consists in all goodness, righteousness, and truth.",
    "lines": [
     {
-     "text": "Once you were darkness.",
+     "text": "You were once darkness.",
      "indices": [
       0,
       1,
@@ -385,13 +339,7 @@
      ]
     },
     {
-     "text": "Paul does not say they were in darkness; he says they were darkness itself.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "But now you are light in the Lord.",
+     "text": "Now you are light in the Lord.",
      "indices": [
       5,
       6,
@@ -414,27 +362,36 @@
      ]
     },
     {
-     "text": "The fruit of the light is found in all goodness, righteousness and truth.",
+     "text": "The light bears fruit.",
      "indices": [
       18,
       19,
       20,
       21,
       22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30
+      23
      ]
     },
     {
-     "text": "Some manuscripts read “the fruit of the Spirit” here, as in Galatians 5:22.",
+     "text": "The fruit of the light is all goodness.",
      "indices": [
-      23
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "The fruit of the light is righteousness.",
+     "indices": [
+      28
+     ]
+    },
+    {
+     "text": "The fruit of the light is truth.",
+     "indices": [
+      29,
+      30
      ]
     }
    ]
@@ -446,7 +403,7 @@
    "scripture": "Test and prove what pleases the Lord.",
    "lines": [
     {
-     "text": "Find out what pleases the Lord.",
+     "text": "Test and prove what pleases the Lord.",
      "indices": [
       0,
       1,
@@ -454,21 +411,6 @@
       3,
       4,
       5,
-      6
-     ]
-    },
-    {
-     "text": "Test = dokimazō — to test and approve, as metal is tested to prove it true.",
-     "indices": [
-      0,
-      1,
-      2
-     ]
-    },
-    {
-     "text": "Children of light keep asking, in each choice, what pleases Christ.",
-     "indices": [
-      4,
       6
      ]
     }
@@ -481,38 +423,36 @@
    "scripture": "Have no fellowship with the fruitless deeds of darkness, but rather expose them.",
    "lines": [
     {
-     "text": "Take no part in the fruitless works of darkness.",
+     "text": "Darkness has deeds.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
       6,
       7,
       8
      ]
     },
     {
-     "text": "Light bears fruit (verse 9); darkness bears none.",
+     "text": "Those deeds are fruitless; they bear no good fruit.",
      "indices": [
+      4,
       5
      ]
     },
     {
-     "text": "Instead, expose the works of darkness.",
+     "text": "Have no fellowship, no sharing, with the deeds of darkness.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Instead, expose them; bring them into the open.",
      "indices": [
       9,
       10,
       11,
       12
-     ]
-    },
-    {
-     "text": "Expose = elenchō — to bring to light and show to be wrong, so that a person may turn back.",
-     "indices": [
-      11
      ]
     }
    ]
@@ -524,15 +464,8 @@
    "scripture": "For it is shameful even to mention what the disobedient do in secret.",
    "lines": [
     {
-     "text": "It is shameful even to speak of what the disobedient do in secret.",
+     "text": "The disobedient do things in secret.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
       7,
       8,
       9,
@@ -542,9 +475,14 @@
      ]
     },
     {
-     "text": "Many read this to mean that exposing sin is not retelling it in detail; the light shows it for what it is.",
+     "text": "It is shameful even to mention those things.",
      "indices": [
+      0,
+      1,
+      2,
       3,
+      4,
+      5,
       6
      ]
     }
@@ -557,7 +495,7 @@
    "scripture": "But everything exposed by the light becomes visible, for everything that is illuminated becomes a light itself.",
    "lines": [
     {
-     "text": "Everything exposed by the light is made visible.",
+     "text": "Everything exposed by the light becomes visible.",
      "indices": [
       0,
       1,
@@ -570,7 +508,7 @@
      ]
     },
     {
-     "text": "Everything made visible is light.",
+     "text": "Everything illuminated, lit up, becomes a light itself.",
      "indices": [
       8,
       9,
@@ -582,13 +520,6 @@
       15,
       16
      ]
-    },
-    {
-     "text": "Readers differ on this line; many read it as hope: what the light exposes can itself become light, as these believers did (verse 8).",
-     "indices": [
-      13,
-      15
-     ]
     }
    ]
   },
@@ -599,7 +530,7 @@
    "scripture": "So it is said: “Wake up, O sleeper, rise up from the dead, and Christ will shine on you.”",
    "lines": [
     {
-     "text": "So it says, “Wake up, sleeper, and rise from the dead.”",
+     "text": "So it is said, \"Wake up, O sleeper.\"",
      "indices": [
       0,
       1,
@@ -608,7 +539,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "It says, \"Rise up from the dead.\"",
+     "indices": [
       8,
       9,
       10,
@@ -617,7 +553,7 @@
      ]
     },
     {
-     "text": "It says, “Christ will shine on you.”",
+     "text": "It says, \"Christ will shine on you.\"",
      "indices": [
       13,
       14,
@@ -625,21 +561,6 @@
       16,
       17,
       18
-     ]
-    },
-    {
-     "text": "The source is not certain; many read it as an early Christian hymn, echoing Isaiah 60:1, “Arise, shine, for your light has come.”",
-     "indices": [
-      1,
-      2,
-      3
-     ]
-    },
-    {
-     "text": "In Isaiah the glory of the LORD rises on His people; here Christ shines on them, for Jesus is God.",
-     "indices": [
-      14,
-      16
      ]
     }
    ]
@@ -652,7 +573,7 @@
    "scripture": "Pay careful attention, then, to how you walk, not as unwise but as wise, redeeming the time, because the days are evil.",
    "lines": [
     {
-     "text": "So watch carefully how you walk.",
+     "text": "Pay careful attention to how you walk.",
      "indices": [
       0,
       1,
@@ -665,39 +586,37 @@
      ]
     },
     {
-     "text": "Walk not as unwise people, but as wise.",
+     "text": "Do not walk as unwise people.",
      "indices": [
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Walk as wise people.",
+     "indices": [
       11,
       12,
       13
      ]
     },
     {
-     "text": "Make the most of the time.",
+     "text": "The days are evil.",
      "indices": [
-      14,
-      15,
-      16
-     ]
-    },
-    {
-     "text": "Redeeming = exagorazō — buying up, as a buyer snaps up a bargain; time = kairos — the opportunity, the right moment.",
-     "indices": [
-      14,
-      16
-     ]
-    },
-    {
-     "text": "Make the most of it, because the days are evil.",
-     "indices": [
-      17,
       18,
       19,
       20,
       21
+     ]
+    },
+    {
+     "text": "So redeem the time; make the most of it.",
+     "indices": [
+      14,
+      15,
+      16,
+      17
      ]
     }
    ]
@@ -719,11 +638,8 @@
      ]
     },
     {
-     "text": "Understand what the will of the Lord is.",
+     "text": "The Lord has a will.",
      "indices": [
-      5,
-      6,
-      7,
       8,
       9,
       10,
@@ -731,15 +647,11 @@
      ]
     },
     {
-     "text": "Foolish = aphrōn — without sense, not thinking ahead.",
+     "text": "Understand what the Lord's will is.",
      "indices": [
-      4
-     ]
-    },
-    {
-     "text": "Paul expects believers to understand God's will; much of it is written plainly, as in these chapters.",
-     "indices": [
-      10
+      5,
+      6,
+      7
      ]
     }
    ]
@@ -751,7 +663,7 @@
    "scripture": "Do not get drunk on wine, which leads to reckless indiscretion. Instead, be filled with the Spirit.",
    "lines": [
     {
-     "text": "Do not get drunk with wine.",
+     "text": "Do not get drunk on wine.",
      "indices": [
       0,
       1,
@@ -762,18 +674,11 @@
      ]
     },
     {
-     "text": "Drunkenness leads to reckless living.",
+     "text": "Getting drunk leads to reckless, careless, living.",
      "indices": [
       6,
       7,
       8,
-      9,
-      10
-     ]
-    },
-    {
-     "text": "Reckless indiscretion = asōtia — a wasted, uncontrolled life, the word for the prodigal son's living (Luke 15:13).",
-     "indices": [
       9,
       10
      ]
@@ -788,19 +693,6 @@
       15,
       16
      ]
-    },
-    {
-     "text": "The verb is a command in the present tense: keep on being filled, as an ongoing way of life.",
-     "indices": [
-      13
-     ]
-    },
-    {
-     "text": "Wine takes control and wastes a life; the Spirit leads, and fills it.",
-     "indices": [
-      5,
-      16
-     ]
     }
    ]
   },
@@ -812,35 +704,44 @@
    "scripture": "Speak to one another with psalms, hymns, and spiritual songs. Sing and make music in your hearts to the Lord, always giving thanks to God the Father for everything in the name of our Lord Jesus Christ.",
    "lines": [
     {
-     "text": "Being filled with the Spirit means speaking to one another in psalms, hymns and spiritual songs.",
+     "text": "Psalms are songs from the Bible.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "Hymns are songs of praise.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "Speak to one another with psalms.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
-      5,
-      6,
-      7,
+      4
+     ]
+    },
+    {
+     "text": "Speak to one another with hymns.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "Speak to one another with spiritual songs.",
+     "indices": [
       8,
       9
      ]
     },
     {
-     "text": "In the Greek these are participles that flow from “be filled” in verse 18: they show what Spirit-filling looks like.",
-     "indices": [
-      0,
-      10,
-      21
-     ]
-    },
-    {
-     "text": "Sing and make music to the Lord with your heart.",
+     "text": "Sing in your hearts to the Lord.",
      "indices": [
       10,
-      11,
-      12,
-      13,
       14,
       15,
       16,
@@ -850,14 +751,15 @@
      ]
     },
     {
-     "text": "Make music = psallō — to pluck strings, to sing praise.",
+     "text": "Make music in your hearts to the Lord.",
      "indices": [
+      11,
       12,
       13
      ]
     },
     {
-     "text": "Always give thanks for everything to God the Father.",
+     "text": "Always give thanks to God the Father for everything.",
      "indices": [
       20,
       21,
@@ -882,12 +784,6 @@
       35,
       36
      ]
-    },
-    {
-     "text": "Many read “to the Lord” as to Jesus, whom verse 20 names Lord; worship belongs to God alone, and Jesus is God.",
-     "indices": [
-      19
-     ]
     }
    ]
   },
@@ -898,6 +794,18 @@
    "scripture": "Submit to one another out of reverence for Christ.",
    "lines": [
     {
+     "text": "To submit is to yield to another, to place yourself under.",
+     "indices": [
+      0
+     ]
+    },
+    {
+     "text": "Reverence is deep respect.",
+     "indices": [
+      6
+     ]
+    },
+    {
      "text": "Submit to one another out of reverence for Christ.",
      "indices": [
       0,
@@ -906,35 +814,8 @@
       3,
       4,
       5,
-      6,
       7,
       8
-     ]
-    },
-    {
-     "text": "Submit = hypotassō — to arrange oneself under, to yield to another.",
-     "indices": [
-      0
-     ]
-    },
-    {
-     "text": "This is the last of the participles flowing from “be filled with the Spirit” (verse 18).",
-     "indices": [
-      0
-     ]
-    },
-    {
-     "text": "Reverence = phobos — fear; here, holy awe of Christ, the fear the Old Testament gives to the LORD.",
-     "indices": [
-      6,
-      8
-     ]
-    },
-    {
-     "text": "This verse opens the teaching on homes that follows.",
-     "indices": [
-      2,
-      3
      ]
     }
    ]
@@ -946,35 +827,18 @@
    "scripture": "Wives, submit to your husbands as to the Lord.",
    "lines": [
     {
-     "text": "Wives, submit to your own husbands, as to the Lord.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8
-     ]
-    },
-    {
-     "text": "The Greek has no verb here; “submit” is carried over from verse 21.",
+     "text": "To submit is to yield to another, to place yourself under.",
      "indices": [
       1
      ]
     },
     {
-     "text": "So a wife's submission is tied to the yielding Paul asks of all believers in verse 21; readers differ on how mutual verse 21 is meant to be.",
+     "text": "Wives, submit to your husbands as to the Lord.",
      "indices": [
-      1,
-      4
-     ]
-    },
-    {
-     "text": "“As to the Lord” makes it an act of serving Christ, not an act of being lesser; husband and wife are equal heirs of grace (1 Peter 3:7).",
-     "indices": [
+      0,
+      2,
+      3,
+      4,
       5,
       6,
       7,
@@ -990,7 +854,37 @@
    "scripture": "For the husband is the head of the wife as Christ is the head of the church, His body, of which He is the Savior.",
    "lines": [
     {
-     "text": "The husband is head of the wife, as Christ is head of the church.",
+     "text": "The church is Christ's body.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Christ is the Savior of the church.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Christ is the head of the church.",
+     "indices": [
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "The husband is the head of the wife as Christ is the head of the church.",
      "indices": [
       0,
       1,
@@ -1001,41 +895,7 @@
       6,
       7,
       8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16
-     ]
-    },
-    {
-     "text": "Head = kephalē; readers differ on whether it stresses authority or source and care, and many hold both.",
-     "indices": [
-      5,
-      13
-     ]
-    },
-    {
-     "text": "Christ Himself is Savior of the body.",
-     "indices": [
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24
-     ]
-    },
-    {
-     "text": "Christ's headship is shown by saving, not by using; that is the pattern set before husbands.",
-     "indices": [
-      10,
-      24
+      9
      ]
     }
    ]
@@ -1047,7 +907,7 @@
    "scripture": "Now as the church submits to Christ, so also wives should submit to their husbands in everything.",
    "lines": [
     {
-     "text": "As the church submits to Christ, so wives should submit to their husbands in everything.",
+     "text": "The church submits to Christ.",
      "indices": [
       0,
       1,
@@ -1055,7 +915,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "So also wives should submit to their husbands in everything.",
+     "indices": [
       7,
       8,
       9,
@@ -1064,13 +929,6 @@
       12,
       13,
       14,
-      15,
-      16
-     ]
-    },
-    {
-     "text": "“In everything” never includes sin: when people command what God forbids, “we must obey God rather than men” (Acts 5:29).",
-     "indices": [
       15,
       16
      ]
@@ -1086,25 +944,12 @@
    "scripture": "Husbands, love your wives, just as Christ loved the church and gave Himself up for her to sanctify her, cleansing her by the washing with water through the word, and to present her to Himself as a glorious church, without stain or wrinkle or any such blemish, but holy and blameless.",
    "lines": [
     {
-     "text": "Husbands, love your wives, just as Christ loved the church.",
+     "text": "Christ loved the church.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
       6,
       7,
       8,
       9
-     ]
-    },
-    {
-     "text": "Love = agapaō — self-giving love that seeks the other's good.",
-     "indices": [
-      1,
-      7
      ]
     },
     {
@@ -1119,14 +964,24 @@
      ]
     },
     {
-     "text": "Many note how much Paul asks of husbands: to give themselves up for their wives, as Christ did.",
+     "text": "Husbands, love your wives just as Christ loved the church.",
      "indices": [
-      11,
-      12
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
      ]
     },
     {
-     "text": "Christ gave Himself to make the church holy.",
+     "text": "To sanctify is to make holy.",
+     "indices": [
+      17
+     ]
+    },
+    {
+     "text": "Christ did this to sanctify the church.",
      "indices": [
       16,
       17,
@@ -1134,7 +989,7 @@
      ]
     },
     {
-     "text": "Christ cleansed the church by the washing of water with the word.",
+     "text": "Christ cleanses her by the washing with water through the word.",
      "indices": [
       19,
       20,
@@ -1149,15 +1004,7 @@
      ]
     },
     {
-     "text": "Readers differ on the washing: many read it as baptism joined to the gospel word; others as the cleansing word itself (John 15:3).",
-     "indices": [
-      23,
-      25,
-      28
-     ]
-    },
-    {
-     "text": "Christ will present the church to Himself in splendor.",
+     "text": "Christ will present the church to Himself as a glorious church.",
      "indices": [
       29,
       30,
@@ -1172,12 +1019,28 @@
      ]
     },
     {
-     "text": "The church will have no spot or wrinkle or any such thing.",
+     "text": "She will be without stain.",
      "indices": [
       39,
-      40,
+      40
+     ]
+    },
+    {
+     "text": "She will be without wrinkle.",
+     "indices": [
       41,
-      42,
+      42
+     ]
+    },
+    {
+     "text": "A blemish is a mark that spoils something.",
+     "indices": [
+      46
+     ]
+    },
+    {
+     "text": "She will be without any such blemish.",
+     "indices": [
       43,
       44,
       45,
@@ -1185,10 +1048,15 @@
      ]
     },
     {
-     "text": "The church will be holy and blameless, as God chose her to be (1:4).",
+     "text": "She will be holy.",
      "indices": [
       47,
-      48,
+      48
+     ]
+    },
+    {
+     "text": "She will be blameless, without fault.",
+     "indices": [
       49,
       50
      ]
@@ -1221,13 +1089,7 @@
      ]
     },
     {
-     "text": "Ought = opheilō — to owe, a debt that must be paid.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "The man who loves his wife loves himself.",
+     "text": "He who loves his wife loves himself.",
      "indices": [
       14,
       15,
@@ -1235,13 +1097,6 @@
       17,
       18,
       19,
-      20
-     ]
-    },
-    {
-     "text": "Husband and wife are one; to harm her is to harm himself.",
-     "indices": [
-      18,
       20
      ]
     }
@@ -1254,7 +1109,7 @@
    "scripture": "Indeed, no one ever hated his own body, but he nourishes and cherishes it, just as Christ does the church.",
    "lines": [
     {
-     "text": "No one ever hated his own flesh.",
+     "text": "No one ever hated his own body.",
      "indices": [
       0,
       1,
@@ -1267,24 +1122,23 @@
      ]
     },
     {
-     "text": "Instead, a man feeds his body and cares for it.",
+     "text": "He nourishes, feeds, his body.",
      "indices": [
       8,
       9,
       10,
-      11,
-      12,
       13
      ]
     },
     {
-     "text": "Cherishes = thalpō — to keep warm, the word for a nursing mother caring for her children (1 Thessalonians 2:7).",
+     "text": "He cherishes, cares for, his body.",
      "indices": [
+      11,
       12
      ]
     },
     {
-     "text": "Christ feeds and cares for the church in the same way.",
+     "text": "Christ does the same for the church.",
      "indices": [
       14,
       15,
@@ -1303,7 +1157,7 @@
    "scripture": "For we are members of His body.",
    "lines": [
     {
-     "text": "Christ cares for us, because we are members of His body.",
+     "text": "We are members of Christ's body.",
      "indices": [
       0,
       1,
@@ -1311,12 +1165,6 @@
       3,
       4,
       5,
-      6
-     ]
-    },
-    {
-     "text": "Some manuscripts add “of His flesh and of His bones,” echoing Genesis 2:23.",
-     "indices": [
       6
      ]
     }
@@ -1329,7 +1177,7 @@
    "scripture": "“For this reason a man will leave his father and mother and be united to his wife, and the two will become one flesh.”",
    "lines": [
     {
-     "text": "Paul quotes Genesis 2:24, “For this reason a man will leave his father and mother.”",
+     "text": "A man will leave his father and mother.",
      "indices": [
       0,
       1,
@@ -1345,7 +1193,7 @@
      ]
     },
     {
-     "text": "Genesis says, “He will be joined to his wife.”",
+     "text": "He will be united to his wife.",
      "indices": [
       11,
       12,
@@ -1356,26 +1204,13 @@
      ]
     },
     {
-     "text": "United = proskollaō — to be glued to, joined fast.",
-     "indices": [
-      13
-     ]
-    },
-    {
-     "text": "Genesis says, “The two will become one flesh.”",
+     "text": "The two will become one flesh.",
      "indices": [
       17,
       18,
       19,
       20,
       21,
-      22,
-      23
-     ]
-    },
-    {
-     "text": "Jesus quoted the same words and added, “What God has joined together, let no one separate” (Matthew 19:6).",
-     "indices": [
       22,
       23
      ]
@@ -1389,7 +1224,7 @@
    "scripture": "This mystery is profound, but I am speaking about Christ and the church.",
    "lines": [
     {
-     "text": "This mystery is great.",
+     "text": "This mystery is profound, deep.",
      "indices": [
       0,
       1,
@@ -1398,13 +1233,7 @@
      ]
     },
     {
-     "text": "Mystery = mystērion — as in 3:3, a truth once hidden that God has now made known.",
-     "indices": [
-      1
-     ]
-    },
-    {
-     "text": "Paul says he is speaking about Christ and the church.",
+     "text": "Paul is speaking about Christ and the church.",
      "indices": [
       4,
       5,
@@ -1414,14 +1243,6 @@
       9,
       10,
       11,
-      12
-     ]
-    },
-    {
-     "text": "Marriage is a picture; Christ and His church are what it points to.",
-     "indices": [
-      1,
-      9,
       12
      ]
     }
@@ -1434,7 +1255,7 @@
    "scripture": "Nevertheless, each one of you also must love his wife as he loves himself, and the wife must respect her husband.",
    "lines": [
     {
-     "text": "Still, each husband must love his wife as himself.",
+     "text": "Each husband must also love his wife as he loves himself.",
      "indices": [
       0,
       1,
@@ -1453,14 +1274,6 @@
      ]
     },
     {
-     "text": "Paul turns from the mystery back to daily life: “each one of you.”",
-     "indices": [
-      0,
-      1,
-      2
-     ]
-    },
-    {
      "text": "The wife must respect her husband.",
      "indices": [
       14,
@@ -1470,12 +1283,6 @@
       18,
       19,
       20
-     ]
-    },
-    {
-     "text": "Respect = phobeomai — the same root as the reverence for Christ in verse 21.",
-     "indices": [
-      18
      ]
     }
    ]

@@ -8,7 +8,16 @@
    "scripture": "For the choirmaster. According to Mahalath. A Maskil of David.",
    "lines": [
     {
-     "text": "The psalm’s title says, “For the choirmaster.” — in Hebrew, “lamnatstsēaḥ,” for the leader. This song was given to the one who led the singing.",
+     "text": "This psalm is a Maskil of David, a song that teaches.",
+     "indices": [
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "It was given to the choirmaster, the leader of the singers.",
      "indices": [
       0,
       1,
@@ -16,15 +25,11 @@
      ]
     },
     {
-     "text": "The psalm’s title says, “According to Mahalath. A Maskil of David.” — in Hebrew, “ʿal-māḥălat maśkîl ledāwid,” on Mahalath, a teaching song of David. “Mahalath” may be a tune or an instrument; its meaning is not certain. “Maśkîl” comes from the verb “to understand.” This psalm is nearly the same as Psalm 14. Where Psalm 14 says “the LORD,” this one says “God.”",
+     "text": "It is sung according to Mahalath, a musical setting.",
      "indices": [
       3,
       4,
-      5,
-      6,
-      7,
-      8,
-      9
+      5
      ]
     }
    ]
@@ -36,7 +41,7 @@
    "scripture": "The fool says in his heart, “There is no God.” They are corrupt; their ways are vile. There is no one who does good.",
    "lines": [
     {
-     "text": "The psalm says, “The fool says in his heart, ‘There is no God.’” — in Hebrew, “ʾāmar nābāl belibbô ʾên ʾĕlōhîm,” the fool said in his heart, there is no God. “Nābāl” is not a man without brains. He is a man without moral sense — he lives as if no one will judge him. He says it “in his heart,” not only with his mouth.",
+     "text": "The fool says in his heart, \"There is no God.\"",
      "indices": [
       0,
       1,
@@ -51,11 +56,22 @@
      ]
     },
     {
-     "text": "The psalm says, “They are corrupt; their ways are vile.” — in Hebrew, “hishḥîtû wehitʿîbû ʿāwel,” they acted corruptly and made injustice detestable. Psalm 14 has “ʿălîlāh,” deeds; here it is “ʿāwel,” injustice. The BSB adds “their ways.” What a man believes about God shows up in how he lives.",
+     "text": "Fools are corrupt, rotten.",
      "indices": [
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "Vile means disgusting.",
+     "indices": [
+      16
+     ]
+    },
+    {
+     "text": "Their ways are vile.",
+     "indices": [
       13,
       14,
       15,
@@ -63,7 +79,7 @@
      ]
     },
     {
-     "text": "The psalm says, “There is no one who does good.” — in Hebrew, “ʾên ʿōśēh-ṭôb,” there is no doer of good. This is the same line as “There is no one who does good.” (14:1).",
+     "text": "There is no one who does good.",
      "indices": [
       17,
       18,
@@ -83,7 +99,7 @@
    "scripture": "God looks down from heaven upon the sons of men to see if any understand, if any seek God.",
    "lines": [
     {
-     "text": "The psalm says, “God looks down from heaven upon the sons of men” — in Hebrew, “ʾĕlōhîm mishshāmayim hishqîp ʿal-benê ʾādām,” God looked down from the heavens on the children of Adam. “Hishqîp” is to lean out and look down, as from a window. The fool says there is no God. But God is there, looking. Compare “The LORD looks down from heaven upon the sons of men” (14:2).",
+     "text": "God looks down from heaven upon the sons of men.",
      "indices": [
       0,
       1,
@@ -98,13 +114,18 @@
      ]
     },
     {
-     "text": "The psalm says, “to see if any understand, if any seek God.” — in Hebrew, “lirʾôt hayēsh maśkîl dōrēsh ʾet-ʾĕlōhîm,” to see whether there is one who acts wisely, who seeks God. “Maśkîl” is the same word as the title, a “Maskil.” Being wise and seeking God are one thing here. The fool is the man who does not seek.",
+     "text": "God looks to see if any understand.",
      "indices": [
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "God looks to see if any seek God.",
+     "indices": [
       15,
       16,
       17,
@@ -120,12 +141,17 @@
    "scripture": "All have turned away, they have together become corrupt; there is no one who does good, not even one.",
    "lines": [
     {
-     "text": "The psalm says, “All have turned away, they have together become corrupt” — in Hebrew, “kullô sāg yaḥdāw neʾĕlāḥû,” every one of them turned back, together they became rotten. Psalm 14 has “sār,” turned aside; here it is “sāg,” turned back. “ʾĀlaḥ” is used of milk gone sour. Sin spoiled them, all of them.",
+     "text": "All have turned away.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Together they have become corrupt.",
+     "indices": [
       4,
       5,
       6,
@@ -134,7 +160,7 @@
      ]
     },
     {
-     "text": "The psalm says, “there is no one who does good, not even one.” — in Hebrew, “ʾên ʿōśēh-ṭôb ʾên gam-ʾeḥād,” no doer of good, not even one. God looked for one, and found none. No one can stand before Him on his own goodness. This is why salvation must come from God (53:6).",
+     "text": "There is no one who does good, not even one.",
      "indices": [
       9,
       10,
@@ -157,7 +183,15 @@
    "scripture": "Will the workers of iniquity never learn? They devour my people like bread; they refuse to call upon God.",
    "lines": [
     {
-     "text": "The psalm says, “Will the workers of iniquity never learn?” — in Hebrew, “hălōʾ yādeʿû pōʿălê ʾāwen,” have they not known, the doers of wickedness? God asks it with grief. They should have known. They chose not to.",
+     "text": "Workers of iniquity are those who do evil.",
+     "indices": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "David asks, \"Will the workers of iniquity never learn?\"",
      "indices": [
       0,
       1,
@@ -169,7 +203,7 @@
      ]
     },
     {
-     "text": "The psalm says, “They devour my people like bread” — in Hebrew, “ʾōkelê ʿammî ʾākelû leḥem,” eating my people, they ate bread. The BSB adds “like.” They used up God’s people as easily as eating a meal. God calls them “my people.” He takes it personally.",
+     "text": "They devour, eat up, God's people like bread.",
      "indices": [
       7,
       8,
@@ -180,7 +214,7 @@
      ]
     },
     {
-     "text": "The psalm says, “they refuse to call upon God.” — in Hebrew, “ʾĕlōhîm lōʾ qārāʾû,” God they did not call. The BSB says “refuse”; the Hebrew says simply they did not call. They took everything, but they never prayed. Compare “they refuse to call upon the LORD.” (14:4).",
+     "text": "They refuse to call upon God.",
      "indices": [
       13,
       14,
@@ -199,14 +233,19 @@
    "scripture": "There they are, overwhelmed with dread, where there was nothing to fear. For God has scattered the bones of those who besieged you. You put them to shame, for God has despised them.",
    "lines": [
     {
-     "text": "The psalm says, “There they are, overwhelmed with dread, where there was nothing to fear.” — in Hebrew, “shām pāḥădû-faḥad lōʾ-hāyāh pāḥad,” there they feared a fear where there was no fear. The fearless were suddenly terrified. Nothing was chasing them — God was. This half-line is not in Psalm 14; it is the main place the two psalms part.",
+     "text": "There they are, overwhelmed with dread, great fear.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "There was nothing to fear.",
+     "indices": [
       6,
       7,
       8,
@@ -216,7 +255,13 @@
      ]
     },
     {
-     "text": "The psalm says, “For God has scattered the bones of those who besieged you.” — in Hebrew, “kî-ʾĕlōhîm pizzar ʿatsmôt ḥōnāk,” for God scattered the bones of the one encamped against you. “Ḥōneh” is one who camps around a city to attack it. The enemy army camped to destroy God’s people. God left them scattered bones. Psalm 14 has instead “yet the LORD is their shelter.”",
+     "text": "To besiege a city is to surround it with an army.",
+     "indices": [
+      21
+     ]
+    },
+    {
+     "text": "God has scattered the bones of those who besieged you.",
      "indices": [
       12,
       13,
@@ -232,13 +277,18 @@
      ]
     },
     {
-     "text": "The psalm says, “You put them to shame, for God has despised them.” — in Hebrew, “hĕbishōtāh kî-ʾĕlōhîm meʾāsām,” you shamed them, for God rejected them. “Māʾas” is to reject, to refuse. They refused God; God refused them. The victory is God’s; His people only watch.",
+     "text": "You put them to shame.",
      "indices": [
       23,
       24,
       25,
       26,
-      27,
+      27
+     ]
+    },
+    {
+     "text": "God has despised, rejected, them.",
+     "indices": [
       28,
       29,
       30,
@@ -255,7 +305,13 @@
    "scripture": "Oh, that the salvation of Israel would come from Zion! When God restores His captive people, let Jacob rejoice, let Israel be glad!",
    "lines": [
     {
-     "text": "The psalm says, “Oh, that the salvation of Israel would come from Zion!” — in Hebrew, “mî yittēn mitsiyyôn yeshuʿôt yiśrāʾēl,” who will give from Zion the salvations of Israel? “Yeshuʿôt” is plural: many rescues. No man does good (53:3), so rescue must come from God, from the place where He dwells. Compare “Oh, that the salvation of Israel would come from Zion!” (14:7).",
+     "text": "Zion is the hill where Jerusalem stands.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "David longs for the salvation of Israel to come from Zion!",
      "indices": [
       0,
       1,
@@ -270,7 +326,15 @@
      ]
     },
     {
-     "text": "The psalm says, “When God restores His captive people” — in Hebrew, “beshûb ʾĕlōhîm shebût ʿammô,” when God turns back the captivity of His people. “Shûb” and “shebût” sound alike: God turns the turning. Those who were eaten like bread (53:4) are brought home.",
+     "text": "God's people are captive, held prisoner.",
+     "indices": [
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "God restores His captive people.",
      "indices": [
       10,
       11,
@@ -281,11 +345,22 @@
      ]
     },
     {
-     "text": "The psalm says, “let Jacob rejoice, let Israel be glad!” — in Hebrew, “yāgēl yaʿăqōb yiśmaḥ yiśrāʾēl,” Jacob will rejoice, Israel will be glad. Jacob and Israel are the same man, and the same people. The psalm began with a fool who denied God. It ends with a people glad in Him.",
+     "text": "Jacob is another name for Israel.",
+     "indices": [
+      17
+     ]
+    },
+    {
+     "text": "Then let Jacob rejoice.",
      "indices": [
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "Then let Israel be glad!",
+     "indices": [
       19,
       20,
       21,

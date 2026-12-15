@@ -8,16 +8,21 @@
    "scripture": "You therefore, my child, be strong in the grace that is in Christ Jesus.",
    "lines": [
     {
-     "text": "Paul wrote, “So you, my child, be strengthened by the grace that is in Christ Jesus.”",
+     "text": "Timothy is Paul's child.",
      "indices": [
-      0,
-      1,
       2,
-      3,
-      4,
-      5,
-      6,
-      7,
+      3
+     ]
+    },
+    {
+     "text": "Grace is God's kindness we do not earn.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "Grace is in Christ Jesus.",
+     "indices": [
       8,
       9,
       10,
@@ -27,10 +32,15 @@
      ]
     },
     {
-     "text": "Be strong = endynamoō, passive: let yourself be made strong; the strength comes from grace, not from trying harder.",
+     "text": "Be strong in that grace.",
      "indices": [
+      0,
+      1,
       4,
-      5
+      5,
+      6,
+      7,
+      8
      ]
     }
    ]
@@ -42,7 +52,7 @@
    "scripture": "And the things that you have heard me say among many witnesses, entrust these to faithful men who will be qualified to teach others as well.",
    "lines": [
     {
-     "text": "Timothy had heard Paul's teaching in front of many witnesses.",
+     "text": "Timothy heard Paul say things among many witnesses.",
      "indices": [
       0,
       1,
@@ -59,13 +69,18 @@
      ]
     },
     {
-     "text": "Paul wrote, “Entrust these things to faithful people who will be able to teach others too.”",
+     "text": "Entrust these things to faithful men.",
      "indices": [
       12,
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "They will be able to teach others too.",
+     "indices": [
       17,
       18,
       19,
@@ -75,21 +90,6 @@
       23,
       24,
       25
-     ]
-    },
-    {
-     "text": "Four generations in one verse: Paul, Timothy, faithful people, and others; the gospel is passed from hand to hand.",
-     "indices": [
-      7,
-      4,
-      16,
-      23
-     ]
-    },
-    {
-     "text": "Men = anthrōpoi — people in general, not only males.",
-     "indices": [
-      16
      ]
     }
    ]
@@ -101,12 +101,17 @@
    "scripture": "Join me in suffering, like a good soldier of Christ Jesus.",
    "lines": [
     {
-     "text": "Paul wrote, “Share in suffering with me as a good soldier of Christ Jesus.”",
+     "text": "Join Paul in suffering.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Suffer like a good soldier of Christ Jesus.",
+     "indices": [
       4,
       5,
       6,
@@ -114,13 +119,6 @@
       8,
       9,
       10
-     ]
-    },
-    {
-     "text": "Paul does not promise an easy life: following Jesus may cost us, and a soldier expects hardship.",
-     "indices": [
-      3,
-      7
      ]
     }
    ]
@@ -132,22 +130,19 @@
    "scripture": "A soldier refrains from entangling himself in civilian affairs, in order to please the one who enlisted him.",
    "lines": [
     {
-     "text": "No soldier on duty gets tangled up in everyday business.",
+     "text": "Someone enlists a soldier.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8
+      14,
+      15,
+      16,
+      17
      ]
     },
     {
-     "text": "A soldier wants to please the commander who enlisted them.",
+     "text": "A soldier wants to please the one who enlisted him.",
      "indices": [
+      0,
+      1,
       9,
       10,
       11,
@@ -160,9 +155,15 @@
      ]
     },
     {
-     "text": "Entangling = emplekō — woven in, like a net; ordinary life is not wrong, but it must not trap us away from pleasing Jesus.",
+     "text": "So he does not tangle himself in everyday affairs.",
      "indices": [
-      4
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
      ]
     }
    ]
@@ -174,7 +175,13 @@
    "scripture": "Likewise, a competitor does not receive the crown unless he competes according to the rules.",
    "lines": [
     {
-     "text": "An athlete is not crowned without competing by the rules.",
+     "text": "A competitor is an athlete in a contest.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "Likewise, a competitor wins the crown only if he keeps the rules.",
      "indices": [
       0,
       1,
@@ -191,12 +198,6 @@
       12,
       13,
       14
-     ]
-    },
-    {
-     "text": "Crown = stephanos — the wreath given to a winner in the games.",
-     "indices": [
-      7
      ]
     }
    ]
@@ -208,7 +209,14 @@
    "scripture": "The hardworking farmer should be the first to partake of the crops.",
    "lines": [
     {
-     "text": "The hard-working farmer ought to be first to receive a share of the crops.",
+     "text": "A farmer grows crops.",
+     "indices": [
+      2,
+      11
+     ]
+    },
+    {
+     "text": "The hardworking farmer should be the first to eat of the crops.",
      "indices": [
       0,
       1,
@@ -223,13 +231,6 @@
       10,
       11
      ]
-    },
-    {
-     "text": "Soldier, athlete, farmer: each pictures faithful, patient labor that God rewards in the end.",
-     "indices": [
-      1,
-      2
-     ]
     }
    ]
   },
@@ -240,7 +241,7 @@
    "scripture": "Consider what I am saying, for the Lord will give you insight into all things.",
    "lines": [
     {
-     "text": "Paul wrote, “Think about what I am saying.”",
+     "text": "Think about what Paul is saying.",
      "indices": [
       0,
       1,
@@ -250,7 +251,13 @@
      ]
     },
     {
-     "text": "Paul wrote, “The Lord will give you understanding in everything.”",
+     "text": "Insight is clear understanding.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "The Lord will give you insight into all things.",
      "indices": [
       5,
       6,
@@ -262,14 +269,6 @@
       12,
       13,
       14
-     ]
-    },
-    {
-     "text": "We think hard, and the Lord gives the understanding: our effort and God's gift work together.",
-     "indices": [
-      0,
-      9,
-      11
      ]
     }
    ]
@@ -282,9 +281,8 @@
    "scripture": "Remember Jesus Christ, raised from the dead, descended from David, as proclaimed by my gospel, for which I suffer to the extent of being chained like a criminal. But the word of God cannot be chained!",
    "lines": [
     {
-     "text": "Paul wrote, “Remember Jesus Christ, raised from the dead.”",
+     "text": "Jesus Christ was raised from the dead.",
      "indices": [
-      0,
       1,
       2,
       3,
@@ -294,11 +292,16 @@
      ]
     },
     {
-     "text": "Jesus came from the family line of King David, as Paul's gospel says.",
+     "text": "Jesus Christ came from the family of David.",
      "indices": [
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "Paul's gospel proclaims this.",
+     "indices": [
       10,
       11,
       12,
@@ -307,20 +310,25 @@
      ]
     },
     {
-     "text": "Both are true at once: Jesus is truly human, born of David's line, and Jesus is God, raised in power.",
+     "text": "Remember Jesus Christ.",
      "indices": [
-      3,
-      7,
-      9
+      0,
+      1,
+      2
      ]
     },
     {
-     "text": "For that gospel Paul suffered, chained like a criminal.",
+     "text": "Paul suffers for the gospel.",
      "indices": [
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "Paul is chained like a criminal.",
+     "indices": [
       19,
       20,
       21,
@@ -333,7 +341,7 @@
      ]
     },
     {
-     "text": "Paul wrote, “But the word of God is not chained.”",
+     "text": "But the word of God cannot be chained!",
      "indices": [
       28,
       29,
@@ -343,12 +351,6 @@
       33,
       34,
       35
-     ]
-    },
-    {
-     "text": "Criminal = kakourgos — the same word used of the men crucified beside Jesus (Luke 23:32).",
-     "indices": [
-      27
      ]
     }
    ]
@@ -360,7 +362,14 @@
    "scripture": "For this reason I endure all things for the sake of the elect, so that they too may obtain the salvation that is in Christ Jesus, with eternal glory.",
    "lines": [
     {
-     "text": "Paul wrote, “So I endure everything for the sake of the chosen ones.”",
+     "text": "The elect are the people God has chosen.",
+     "indices": [
+      11,
+      12
+     ]
+    },
+    {
+     "text": "So Paul endures all things for the sake of the elect.",
      "indices": [
       0,
       1,
@@ -378,7 +387,19 @@
      ]
     },
     {
-     "text": "Paul endured so that they too would receive the salvation that is in Christ Jesus, with eternal glory.",
+     "text": "Salvation is in Christ Jesus.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "Paul endures so they too may obtain salvation.",
      "indices": [
       13,
       14,
@@ -387,27 +408,15 @@
       17,
       18,
       19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
+      20
+     ]
+    },
+    {
+     "text": "Salvation comes with eternal glory.",
+     "indices": [
       26,
       27,
       28
-     ]
-    },
-    {
-     "text": "Endure = hypomenō — to remain under a heavy load without giving up.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "Elect = eklektoi — those God has chosen; Paul still labors and suffers so they will hear and believe.",
-     "indices": [
-      12
      ]
     }
    ]
@@ -421,7 +430,7 @@
    "scripture": "This is a trustworthy saying: If we died with Him, we will also live with Him; if we endure, we will also reign with Him; if we deny Him, He will also deny us; if we are faithless, He remains faithful, for He cannot deny Himself.",
    "lines": [
     {
-     "text": "Paul wrote, “This saying is trustworthy.”",
+     "text": "This saying is trustworthy.",
      "indices": [
       0,
       1,
@@ -431,7 +440,7 @@
      ]
     },
     {
-     "text": "“If we died with Jesus, we will also live with Jesus.”",
+     "text": "If we died with Him, we will also live with Him.",
      "indices": [
       5,
       6,
@@ -447,7 +456,7 @@
      ]
     },
     {
-     "text": "“If we endure, we will also reign with Jesus.”",
+     "text": "If we endure, we will also reign with Him.",
      "indices": [
       16,
       17,
@@ -461,7 +470,7 @@
      ]
     },
     {
-     "text": "“If we deny Jesus, Jesus will also deny us.”",
+     "text": "If we deny Him, He will also deny us.",
      "indices": [
       25,
       26,
@@ -475,14 +484,7 @@
      ]
     },
     {
-     "text": "That line is a loving warning, not a closed door: Peter denied Jesus three times and was restored (John 21).",
-     "indices": [
-      27,
-      32
-     ]
-    },
-    {
-     "text": "“If we are faithless, Jesus remains faithful, for Jesus cannot deny Himself.”",
+     "text": "If we are faithless, He remains faithful.",
      "indices": [
       34,
       35,
@@ -490,27 +492,17 @@
       37,
       38,
       39,
-      40,
+      40
+     ]
+    },
+    {
+     "text": "He cannot deny Himself.",
+     "indices": [
       41,
       42,
       43,
       44,
       45
-     ]
-    },
-    {
-     "text": "Many read “faithless” as weak or failing faith: Jesus' faithfulness does not rest on ours, because it is His own nature.",
-     "indices": [
-      37,
-      40,
-      45
-     ]
-    },
-    {
-     "text": "Many read the four lines as an early Christian hymn or creed that Paul quotes.",
-     "indices": [
-      3,
-      4
      ]
     }
    ]
@@ -522,7 +514,7 @@
    "scripture": "Remind the believers of these things, charging them before God to avoid quarreling over words, which succeeds only in leading the listeners to ruin.",
    "lines": [
     {
-     "text": "Paul wrote, “Keep reminding them of these things.”",
+     "text": "Remind the believers of these things.",
      "indices": [
       0,
       1,
@@ -533,7 +525,7 @@
      ]
     },
     {
-     "text": "Timothy was to warn them solemnly before God not to fight about words.",
+     "text": "Charge them before God not to quarrel over words.",
      "indices": [
       6,
       7,
@@ -547,7 +539,7 @@
      ]
     },
     {
-     "text": "Such fights help no one and ruin those who listen.",
+     "text": "Quarreling over words only ruins those who listen.",
      "indices": [
       15,
       16,
@@ -557,19 +549,6 @@
       20,
       21,
       22,
-      23
-     ]
-    },
-    {
-     "text": "Quarreling over words = logomacheō — word-battles; truth matters, but arguing to win tears people down.",
-     "indices": [
-      12,
-      14
-     ]
-    },
-    {
-     "text": "Ruin = katastrophē — an overturning, the root of the English word catastrophe.",
-     "indices": [
       23
      ]
     }
@@ -582,7 +561,7 @@
    "scripture": "Make every effort to present yourself approved to God, an unashamed workman who accurately handles the word of truth.",
    "lines": [
     {
-     "text": "Paul wrote, “Do your best to present yourself to God as approved.”",
+     "text": "Do your best to show yourself approved by God.",
      "indices": [
       0,
       1,
@@ -596,7 +575,7 @@
      ]
     },
     {
-     "text": "Timothy was to be a worker with no need to be ashamed.",
+     "text": "Be a workman who has no need to be ashamed.",
      "indices": [
       9,
       10,
@@ -604,7 +583,7 @@
      ]
     },
     {
-     "text": "That worker cuts straight the word of truth.",
+     "text": "Handle the word of truth accurately, rightly.",
      "indices": [
       12,
       13,
@@ -613,19 +592,6 @@
       16,
       17,
       18
-     ]
-    },
-    {
-     "text": "Accurately handles = orthotomeō — to cut a straight path; teach God's word plainly, without twisting it.",
-     "indices": [
-      13,
-      14
-     ]
-    },
-    {
-     "text": "Approved = dokimos — tested and found genuine, like metal that passes the test.",
-     "indices": [
-      6
      ]
     }
    ]
@@ -639,17 +605,23 @@
    "scripture": "But avoid irreverent, empty chatter, which will only lead to more ungodliness, and the talk of such men will spread like gangrene. Among them are Hymenaeus and Philetus, who have deviated from the truth. They say that the resurrection has already occurred, and they undermine the faith of some.",
    "lines": [
     {
-     "text": "Paul wrote, “Avoid godless, empty talk.”",
+     "text": "Avoid irreverent chatter.",
      "indices": [
       0,
       1,
       2,
+      4
+     ]
+    },
+    {
+     "text": "Avoid empty chatter.",
+     "indices": [
       3,
       4
      ]
     },
     {
-     "text": "Such talk only leads people further into ungodliness.",
+     "text": "It only leads to more ungodliness.",
      "indices": [
       5,
       6,
@@ -661,7 +633,13 @@
      ]
     },
     {
-     "text": "That teaching spreads like gangrene, a rot that eats healthy flesh.",
+     "text": "Gangrene is rot that spreads through the body.",
+     "indices": [
+      21
+     ]
+    },
+    {
+     "text": "The talk of such men will spread like gangrene.",
      "indices": [
       12,
       13,
@@ -676,20 +654,24 @@
      ]
     },
     {
-     "text": "Gangrene is the opposite of the “healthy” words of 1:13: false teaching sickens, true teaching heals.",
-     "indices": [
-      21
-     ]
-    },
-    {
-     "text": "Hymenaeus and Philetus were among those who had missed the truth.",
+     "text": "Hymenaeus is one of them.",
      "indices": [
       22,
       23,
       24,
-      25,
+      25
+     ]
+    },
+    {
+     "text": "Philetus is one of them.",
+     "indices": [
       26,
-      27,
+      27
+     ]
+    },
+    {
+     "text": "They have strayed from the truth.",
+     "indices": [
       28,
       29,
       30,
@@ -699,7 +681,13 @@
      ]
     },
     {
-     "text": "Hymenaeus and Philetus said the resurrection had already happened, and they were overturning the faith of some.",
+     "text": "The resurrection is the raising of the dead.",
+     "indices": [
+      38
+     ]
+    },
+    {
+     "text": "They say the resurrection has already happened.",
      "indices": [
       34,
       35,
@@ -708,7 +696,12 @@
       38,
       39,
       40,
-      41,
+      41
+     ]
+    },
+    {
+     "text": "They upset the faith of some.",
+     "indices": [
       42,
       43,
       44,
@@ -716,21 +709,6 @@
       46,
       47,
       48
-     ]
-    },
-    {
-     "text": "The resurrection of the body is still to come, when Jesus returns (1 Corinthians 15:23).",
-     "indices": [
-      38,
-      40
-     ]
-    },
-    {
-     "text": "Paul names the error to protect the flock, not to condemn: Paul names the teaching and leaves the hearts of Hymenaeus and Philetus to God.",
-     "indices": [
-      25,
-      27,
-      30
      ]
     }
    ]
@@ -742,7 +720,7 @@
    "scripture": "Nevertheless, God’s firm foundation stands, bearing this seal: “The Lord knows those who are His,” and, “Everyone who calls on the name of the Lord must turn away from iniquity.”",
    "lines": [
     {
-     "text": "Even so, God's firm foundation stands.",
+     "text": "God's firm foundation still stands.",
      "indices": [
       0,
       1,
@@ -752,7 +730,13 @@
      ]
     },
     {
-     "text": "The foundation bears this seal: “The Lord knows those who are His.”",
+     "text": "A seal is a stamped mark.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "It bears this seal: \"The Lord knows those who are His.\"",
      "indices": [
       5,
       6,
@@ -767,7 +751,13 @@
      ]
     },
     {
-     "text": "A second line of the seal says, “Everyone who names the name of the Lord must turn away from wrongdoing.”",
+     "text": "Iniquity is sin.",
+     "indices": [
+      29
+     ]
+    },
+    {
+     "text": "It bears this seal too: \"Everyone who calls on the name of the Lord must turn away from sin.\"",
      "indices": [
       15,
       16,
@@ -785,22 +775,6 @@
       28,
       29
      ]
-    },
-    {
-     "text": "Many read the first line as echoing Numbers 16:5, when Moses said the Lord would show who was His.",
-     "indices": [
-      8,
-      9,
-      10,
-      14
-     ]
-    },
-    {
-     "text": "Two sides of one seal: God knows His people, and God's people turn from sin.",
-     "indices": [
-      7,
-      26
-     ]
     }
    ]
   },
@@ -811,7 +785,13 @@
    "scripture": "A large house contains not only vessels of gold and silver, but also of wood and clay. Some indeed are for honorable use, but others are for common use.",
    "lines": [
     {
-     "text": "A large house has not only gold and silver dishes, but also wooden and clay ones.",
+     "text": "A vessel is a bowl or jar.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "A large house has vessels of gold and silver.",
      "indices": [
       0,
       1,
@@ -823,7 +803,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "It also has vessels of wood and clay.",
+     "indices": [
       11,
       12,
       13,
@@ -833,33 +818,25 @@
      ]
     },
     {
-     "text": "Some dishes are for honored use, and some are for dishonored use.",
+     "text": "Some are for honorable use.",
      "indices": [
       17,
       18,
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "Others are for common use.",
+     "indices": [
       23,
       24,
       25,
       26,
       27,
       28
-     ]
-    },
-    {
-     "text": "Vessels = skeuē — containers or tools in a house; Paul uses them as a picture of people.",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "Many read the large house as the visible church, where true and false teachers are mixed together for now.",
-     "indices": [
-      1,
-      2
      ]
     }
    ]
@@ -871,7 +848,7 @@
    "scripture": "So if anyone cleanses himself of what is unfit, he will be a vessel for honor: sanctified, useful to the Master, and prepared for every good work.",
    "lines": [
     {
-     "text": "Anyone who cleans themselves of these things will be a vessel for honor.",
+     "text": "Someone may cleanse himself of what is unfit.",
      "indices": [
       0,
       1,
@@ -881,7 +858,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Then he will be a vessel for honor.",
+     "indices": [
       9,
       10,
       11,
@@ -892,33 +874,29 @@
      ]
     },
     {
-     "text": "That person is set apart, useful to the Master, and ready for every good work.",
+     "text": "He will be sanctified, made holy.",
      "indices": [
-      16,
+      16
+     ]
+    },
+    {
+     "text": "He will be useful to the Master.",
+     "indices": [
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "He will be prepared for every good work.",
+     "indices": [
       21,
       22,
       23,
       24,
       25,
       26
-     ]
-    },
-    {
-     "text": "Master = despotēs — the owner of the house; Jesus is Lord of the house and its vessels.",
-     "indices": [
-      20
-     ]
-    },
-    {
-     "text": "A clay vessel can be honored too: what matters is clean, not costly.",
-     "indices": [
-      3,
-      13,
-      15
      ]
     }
    ]
@@ -930,7 +908,7 @@
    "scripture": "Flee from youthful passions and pursue righteousness, faith, love, and peace, together with those who call on the Lord out of a pure heart.",
    "lines": [
     {
-     "text": "Paul wrote, “Run from youthful desires.”",
+     "text": "Flee from youthful passions, the strong desires of youth.",
      "indices": [
       0,
       1,
@@ -939,22 +917,35 @@
      ]
     },
     {
-     "text": "Paul wrote, “Chase after righteousness, faith, love, and peace.”",
+     "text": "Pursue righteousness, doing right.",
      "indices": [
       4,
       5,
-      6,
-      7,
-      8,
+      6
+     ]
+    },
+    {
+     "text": "Pursue faith.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "Pursue love.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "Pursue peace.",
+     "indices": [
       9,
       10
      ]
     },
     {
-     "text": "Timothy was to chase these together with those who call on the Lord from a pure heart.",
+     "text": "Some call on the Lord from a pure heart.",
      "indices": [
-      11,
-      12,
       13,
       14,
       15,
@@ -969,18 +960,10 @@
      ]
     },
     {
-     "text": "Flee and pursue: it is not enough to run from sin; we run toward something better, and we run with others.",
+     "text": "Pursue these together with them.",
      "indices": [
-      0,
-      5,
-      11
-     ]
-    },
-    {
-     "text": "Many read youthful desires as more than lust: also love of arguing, pride, and impatience, which fit the quarrels around this verse.",
-     "indices": [
-      2,
-      3
+      11,
+      12
      ]
     }
    ]
@@ -992,18 +975,30 @@
    "scripture": "But reject foolish and ignorant speculation, for you know that it breeds quarreling.",
    "lines": [
     {
-     "text": "Paul wrote, “Refuse foolish, untrained debates.”",
+     "text": "Speculation is guessing about things.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "Reject foolish speculation.",
      "indices": [
       0,
       1,
       2,
+      5
+     ]
+    },
+    {
+     "text": "Reject ignorant speculation.",
+     "indices": [
       3,
       4,
       5
      ]
     },
     {
-     "text": "Timothy knew that such debates give birth to fights.",
+     "text": "It breeds, it produces, quarreling.",
      "indices": [
       6,
       7,
@@ -1012,12 +1007,6 @@
       10,
       11,
       12
-     ]
-    },
-    {
-     "text": "Ignorant = apaideutos — untaught, undisciplined; not honest questions, but arguments that refuse to learn.",
-     "indices": [
-      4
      ]
     }
    ]
@@ -1029,7 +1018,7 @@
    "scripture": "And a servant of the Lord must not be quarrelsome, but must be kind to everyone, able to teach, and forbearing.",
    "lines": [
     {
-     "text": "Paul wrote, “The Lord's servant must not fight.”",
+     "text": "A servant of the Lord must not be quarrelsome.",
      "indices": [
       0,
       1,
@@ -1044,24 +1033,28 @@
      ]
     },
     {
-     "text": "The Lord's servant must be gentle to everyone, able to teach, and patient when wronged.",
+     "text": "He must be kind to everyone.",
      "indices": [
       10,
       11,
       12,
       13,
       14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20
+      15
      ]
     },
     {
-     "text": "Forbearing = anexikakos — bearing evil without bitterness.",
+     "text": "He must be able to teach.",
      "indices": [
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "He must be forbearing, patient with wrong.",
+     "indices": [
+      19,
       20
      ]
     }
@@ -1074,12 +1067,8 @@
    "scripture": "He must gently reprove those who oppose him, in the hope that God may grant them repentance leading to a knowledge of the truth.",
    "lines": [
     {
-     "text": "The Lord's servant must correct opponents with gentleness.",
+     "text": "Some oppose the Lord's servant.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
       4,
       5,
       6,
@@ -1087,7 +1076,28 @@
      ]
     },
     {
-     "text": "Perhaps God will grant the opponents repentance, leading them to know the truth.",
+     "text": "To reprove is to correct.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "He must gently correct them.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Repentance is turning away from sin.",
+     "indices": [
+      16
+     ]
+    },
+    {
+     "text": "God may grant them repentance.",
      "indices": [
       8,
       9,
@@ -1097,7 +1107,12 @@
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "Repentance leads to knowing the truth.",
+     "indices": [
       17,
       18,
       19,
@@ -1105,19 +1120,6 @@
       21,
       22,
       23
-     ]
-    },
-    {
-     "text": "Repentance = metanoia — a change of mind and direction; it is God's gift, so we correct with hope, not with contempt.",
-     "indices": [
-      14,
-      16
-     ]
-    },
-    {
-     "text": "Gently = en prautēti — with meekness, strength under control.",
-     "indices": [
-      2
      ]
     }
    ]
@@ -1129,26 +1131,13 @@
    "scripture": "Then they will come to their senses and escape the snare of the devil, who has taken them captive to his will.",
    "lines": [
     {
-     "text": "Then the opponents may come to their senses and escape the devil's trap.",
+     "text": "A snare is a trap.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13
+      10
      ]
     },
     {
-     "text": "The devil had captured them to do the devil's will.",
+     "text": "The devil has taken them captive to do his will.",
      "indices": [
       14,
       15,
@@ -1161,19 +1150,27 @@
      ]
     },
     {
-     "text": "Many read it that way; some read the Greek as “captured alive by God's servant for God's will” — rescued, not ruined.",
+     "text": "Then they will come to their senses.",
      "indices": [
-      16,
-      18,
-      20,
-      21
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
      ]
     },
     {
-     "text": "Come to their senses = ananēphō — to sober up; the opponents are captives to be freed, not enemies to be beaten.",
+     "text": "They will escape the snare of the devil.",
      "indices": [
-      3,
-      6
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
      ]
     }
    ]

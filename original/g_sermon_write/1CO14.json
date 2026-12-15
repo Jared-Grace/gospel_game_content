@@ -8,7 +8,7 @@
    "scripture": "Earnestly pursue love and eagerly desire spiritual gifts, especially the gift of prophecy.",
    "lines": [
     {
-     "text": "Paul writes, “Earnestly pursue love” — in Greek, pursue is “chase, run after,” and earnestly is added by the translation. Love is to be chased.",
+     "text": "Earnestly pursue love.",
      "indices": [
       0,
       1,
@@ -16,7 +16,7 @@
      ]
     },
     {
-     "text": "Paul writes, “and eagerly desire spiritual gifts” — in Greek, eagerly desire is the same word as in 12:31, and spiritual gifts is “the spiritual things,” the word of 12:1.",
+     "text": "Eagerly desire spiritual gifts.",
      "indices": [
       3,
       4,
@@ -26,7 +26,7 @@
      ]
     },
     {
-     "text": "Paul writes, “especially the gift of prophecy” — in Greek, “but rather that you may prophesy”: the gift of is added. Among the spiritual things, prophesying is the one Paul puts first.",
+     "text": "Especially desire the gift of prophecy.",
      "indices": [
       8,
       9,
@@ -44,7 +44,7 @@
    "scripture": "For he who speaks in a tongue does not speak to men, but to God. Indeed, no one understands him; he utters mysteries in the Spirit.",
    "lines": [
     {
-     "text": "Paul writes, “For he who speaks in a tongue does not speak to men, but to God” — in Greek, tongue is the word of 13:1. Speech in a tongue goes up to God, not out to people.",
+     "text": "He who speaks in a tongue does not speak to men, but to God.",
      "indices": [
       0,
       1,
@@ -64,13 +64,18 @@
      ]
     },
     {
-     "text": "Paul writes, “Indeed, no one understands him; he utters mysteries in the Spirit” — in Greek, understands is “hears,” and mysteries is the word of 13:2. The hearers catch nothing they can take in.",
+     "text": "No one understands him.",
      "indices": [
       15,
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "He utters, speaks out, mysteries in the Spirit.",
+     "indices": [
       20,
       21,
       22,
@@ -78,10 +83,6 @@
       24,
       25
      ]
-    },
-    {
-     "text": "Readers differ: some read “in the Spirit” as the Holy Spirit; others as “in spirit,” his own spirit; the Greek has no “the.” What is plain: what he says is hidden from those listening.",
-     "indices": []
     }
    ]
   },
@@ -92,7 +93,13 @@
    "scripture": "But he who prophesies speaks to men for their edification, encouragement, and comfort.",
    "lines": [
     {
-     "text": "Paul writes, “But he who prophesies speaks to men” — in Greek, “to people,” the very ones the tongue-speaker does not reach (14:2).",
+     "text": "Edification means building people up.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "He who prophesies speaks to men for their edification, encouragement, and comfort.",
      "indices": [
       0,
       1,
@@ -100,12 +107,7 @@
       3,
       4,
       5,
-      6
-     ]
-    },
-    {
-     "text": "Paul writes, “for their edification, encouragement, and comfort” — in Greek, “building-up and urging and consoling”: for their is added, and edification is the same word as “God’s building” (3:9). Prophecy builds, urges on, and consoles.",
-     "indices": [
+      6,
       7,
       8,
       9,
@@ -123,7 +125,7 @@
    "scripture": "The one who speaks in a tongue edifies himself, but the one who prophesies edifies the church.",
    "lines": [
     {
-     "text": "Paul writes, “The one who speaks in a tongue edifies himself” — in Greek, edifies is “builds up,” the verb of “but love builds up” (8:1). The tongue builds one person.",
+     "text": "The one who speaks in a tongue edifies, builds up, himself.",
      "indices": [
       0,
       1,
@@ -137,7 +139,7 @@
      ]
     },
     {
-     "text": "Paul writes, “but the one who prophesies edifies the church” — in Greek, “builds up church,” with no “the.” Prophecy builds the gathered people.",
+     "text": "The one who prophesies edifies the church.",
      "indices": [
       9,
       10,
@@ -158,7 +160,7 @@
    "scripture": "I wish that all of you could speak in tongues, but I would rather have you prophesy. He who prophesies is greater than one who speaks in tongues, unless he interprets so that the church may be edified.",
    "lines": [
     {
-     "text": "Paul writes, “I wish that all of you could speak in tongues, but I would rather have you prophesy” — in Greek, wish is the same word as “I wish that all men were as I am” (7:7), and rather is the word of 14:1. Paul does not forbid tongues; he wants prophecy more.",
+     "text": "Paul wishes that all of you could speak in tongues.",
      "indices": [
       0,
       1,
@@ -169,7 +171,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "Paul would rather have you prophesy.",
+     "indices": [
       10,
       11,
       12,
@@ -180,7 +187,7 @@
      ]
     },
     {
-     "text": "Paul writes, “He who prophesies is greater than one who speaks in tongues” — in Greek, greater is the word of “the greater gifts” (12:31).",
+     "text": "He who prophesies is greater than one who speaks in tongues.",
      "indices": [
       17,
       18,
@@ -196,7 +203,7 @@
      ]
     },
     {
-     "text": "Paul writes, “unless he interprets so that the church may be edified” — in Greek, interprets is the verb of 12:30, and may be edified is “may receive building-up,” the noun of 14:3. Interpreted, a tongue builds the church too.",
+     "text": "This is true unless he interprets so the church may be edified.",
      "indices": [
       28,
       29,
@@ -219,7 +226,7 @@
    "scripture": "Now, brothers, if I come to you speaking in tongues, how will I benefit you, unless I bring you some revelation or knowledge or prophecy or teaching?",
    "lines": [
     {
-     "text": "Paul asks, “Now, brothers, if I come to you speaking in tongues, how will I benefit you” — in Greek, “what will I profit you,” the verb of “I gain nothing” (13:3). Paul tests the matter on himself.",
+     "text": "Brothers, Paul may come to you speaking in tongues.",
      "indices": [
       0,
       1,
@@ -230,17 +237,17 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "How will Paul benefit you unless he brings you some revelation or knowledge?",
+     "indices": [
       10,
       11,
       12,
       13,
-      14
-     ]
-    },
-    {
-     "text": "Paul asks, “unless I bring you some revelation or knowledge or prophecy or teaching?” — in Greek, bring is “speak to you,” and revelation is the word of “the revelation of our Lord Jesus Christ” (1:7). Only speech they can take in profits them.",
-     "indices": [
+      14,
       15,
       16,
       17,
@@ -248,7 +255,12 @@
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "How will he benefit you without prophecy or teaching?",
+     "indices": [
       23,
       24,
       25,
@@ -264,7 +276,7 @@
    "scripture": "Even in the case of lifeless instruments, such as the flute or harp, how will anyone recognize the tune they are playing unless the notes are distinct?",
    "lines": [
     {
-     "text": "Paul writes, “Even in the case of lifeless instruments, such as the flute or harp” — in Greek, “lifeless things giving a sound”: lifeless is “soulless,” without breath. Paul takes a picture from music.",
+     "text": "Lifeless instruments like the flute or harp make sounds.",
      "indices": [
       0,
       1,
@@ -282,7 +294,13 @@
      ]
     },
     {
-     "text": "Paul asks, “how will anyone recognize the tune they are playing unless the notes are distinct?” — in Greek, “unless they give a distinction to the sounds, how will what is piped or harped be known?” Sound without distinct notes tells the hearer nothing.",
+     "text": "Distinct means clear and separate.",
+     "indices": [
+      26
+     ]
+    },
+    {
+     "text": "How will anyone recognize the tune unless the notes are distinct?",
      "indices": [
       13,
       14,
@@ -309,7 +327,13 @@
    "scripture": "Again, if the trumpet sounds a muffled call, who will prepare for battle?",
    "lines": [
     {
-     "text": "Paul asks, “Again, if the trumpet sounds a muffled call, who will prepare for battle?” — in Greek, “if a trumpet gives an unclear sound”: muffled is “not plain, unseen,” and call is “sound,” the word of 14:7. A signal no one can make out readies no one.",
+     "text": "Muffled means unclear and hard to hear.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "If the trumpet sounds a muffled call, who will prepare for battle?",
      "indices": [
       0,
       1,
@@ -335,13 +359,24 @@
    "scripture": "So it is with you. Unless you speak intelligible words with your tongue, how will anyone know what you are saying? You will just be speaking into the air.",
    "lines": [
     {
-     "text": "Paul writes, “So it is with you. Unless you speak intelligible words with your tongue” — in Greek, “unless through the tongue you give a well-marked word”: intelligible is “clear-signed,” the opposite of the trumpet’s “not plain” sound (14:8).",
+     "text": "So it is with you.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Intelligible means able to be understood.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "Unless you speak intelligible words with your tongue, how will anyone know what you are saying?",
+     "indices": [
       5,
       6,
       7,
@@ -349,12 +384,7 @@
       9,
       10,
       11,
-      12
-     ]
-    },
-    {
-     "text": "Paul asks, “how will anyone know what you are saying?” — in Greek, “how will the thing spoken be known?” with the verb of 14:7.",
-     "indices": [
+      12,
       13,
       14,
       15,
@@ -366,7 +396,7 @@
      ]
     },
     {
-     "text": "Paul writes, “You will just be speaking into the air” — in Greek, just is added, and air is the same word as “I do not fight like I am beating the air” (9:26). Such words reach no one.",
+     "text": "You will just be speaking into the air.",
      "indices": [
       21,
       22,
@@ -387,7 +417,7 @@
    "scripture": "Assuredly, there are many different languages in the world, yet none of them is without meaning.",
    "lines": [
     {
-     "text": "Paul writes, “Assuredly, there are many different languages in the world” — in Greek, “so many, it may be, kinds of sounds are in the world”: languages is “sounds, voices,” the word of 14:7, and kinds is the word of “various tongues” (12:28).",
+     "text": "There are many different languages in the world.",
      "indices": [
       0,
       1,
@@ -401,7 +431,7 @@
      ]
     },
     {
-     "text": "Paul writes, “yet none of them is without meaning” — in Greek, without meaning is “soundless, voiceless,” the same word as “mute idols” (12:2). Every kind of voice has its sense.",
+     "text": "None of them is without meaning.",
      "indices": [
       9,
       10,
@@ -421,7 +451,7 @@
    "scripture": "If, then, I do not know the meaning of someone’s language, I am a foreigner to the speaker, and he is a foreigner to me.",
    "lines": [
     {
-     "text": "Paul writes, “If, then, I do not know the meaning of someone’s language” — in Greek, “the power of the sound”: meaning is “power,” the word of “the power of God” (1:18), and language is “sound, voice,” as in 14:10.",
+     "text": "Paul may not know the meaning of someone's language.",
      "indices": [
       0,
       1,
@@ -437,7 +467,7 @@
      ]
     },
     {
-     "text": "Paul writes, “I am a foreigner to the speaker, and he is a foreigner to me” — in Greek, foreigner is “barbaros,” one whose speech sounds like babble to the hearer. Each stands outside the other’s words.",
+     "text": "Then Paul is a foreigner, a stranger, to the speaker.",
      "indices": [
       11,
       12,
@@ -445,7 +475,12 @@
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "The speaker is a foreigner to Paul.",
+     "indices": [
       18,
       19,
       20,
@@ -464,14 +499,19 @@
    "scripture": "It is the same with you. Since you are eager to have spiritual gifts, strive to excel in gifts that build up the church.",
    "lines": [
     {
-     "text": "Paul writes, “It is the same with you. Since you are eager to have spiritual gifts” — in Greek, “since you are zealots of spirits”: eager is the noun of “eagerly desire” (14:1), and spiritual gifts is “spirits.”",
+     "text": "It is the same with you.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "You are eager to have spiritual gifts.",
+     "indices": [
       6,
       7,
       8,
@@ -483,11 +523,7 @@
      ]
     },
     {
-     "text": "Readers differ: most read “spirits” as the Spirit’s workings, the gifts; others as the spirits of those who speak. What is plain: the Corinthians were zealous for what is spiritual.",
-     "indices": []
-    },
-    {
-     "text": "Paul writes, “strive to excel in gifts that build up the church” — in Greek, “toward the building-up of the church, seek that you may abound”: strive is “seek,” and excel is “abound,” the word of “no better if we do” (8:8). Gifts is added. Their zeal is to aim at building the church.",
+     "text": "Strive to excel in gifts that build up the church.",
      "indices": [
       14,
       15,
@@ -510,7 +546,7 @@
    "scripture": "Therefore, the one who speaks in a tongue should pray that he may interpret.",
    "lines": [
     {
-     "text": "Paul writes, “Therefore, the one who speaks in a tongue should pray that he may interpret” — in Greek, should pray is a command, “let him pray,” and interpret is the verb of 14:5. Paul’s answer for a tongue is prayer for its meaning.",
+     "text": "The one who speaks in a tongue should pray that he may interpret.",
      "indices": [
       0,
       1,
@@ -537,7 +573,7 @@
    "scripture": "For if I pray in a tongue, my spirit prays, but my mind is unfruitful.",
    "lines": [
     {
-     "text": "Paul writes, “For if I pray in a tongue, my spirit prays” — in Greek, spirit is “my spirit,” Paul’s own.",
+     "text": "If Paul prays in a tongue, his spirit prays.",
      "indices": [
       0,
       1,
@@ -552,7 +588,13 @@
      ]
     },
     {
-     "text": "Paul writes, “but my mind is unfruitful” — in Greek, mind is the same word as “united in mind and conviction” (1:10), and unfruitful is “without fruit.” In tongue-prayer, Paul’s understanding bears nothing.",
+     "text": "Unfruitful means bearing no fruit, gaining nothing.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "Then Paul's mind is unfruitful.",
      "indices": [
       10,
       11,
@@ -560,10 +602,6 @@
       13,
       14
      ]
-    },
-    {
-     "text": "Readers differ: some read “unfruitful” as Paul’s own mind not understanding; others as his mind giving no fruit to others. What is plain: the mind is not at work in it.",
-     "indices": []
     }
    ]
   },
@@ -574,7 +612,7 @@
    "scripture": "What then shall I do? I will pray with my spirit, but I will also pray with my mind. I will sing with my spirit, but I will also sing with my mind.",
    "lines": [
     {
-     "text": "Paul asks, “What then shall I do?” — in Greek, “what then is it?” His answer follows.",
+     "text": "What then shall Paul do?",
      "indices": [
       0,
       1,
@@ -584,14 +622,19 @@
      ]
     },
     {
-     "text": "Paul writes, “I will pray with my spirit, but I will also pray with my mind” — in Greek, “with the spirit … with the mind”: my is added, and spirit and mind are the words of 14:14. Paul will pray both ways.",
+     "text": "Paul will pray with his spirit.",
      "indices": [
       5,
       6,
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Paul will also pray with his mind.",
+     "indices": [
       11,
       12,
       13,
@@ -603,14 +646,19 @@
      ]
     },
     {
-     "text": "Paul writes, “I will sing with my spirit, but I will also sing with my mind” — in Greek, sing is “sing praise, make music.” Singing too is to engage the understanding.",
+     "text": "Paul will sing with his spirit.",
      "indices": [
       19,
       20,
       21,
       22,
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "Paul will also sing with his mind.",
+     "indices": [
       25,
       26,
       27,
@@ -630,7 +678,7 @@
    "scripture": "Otherwise, if you speak a blessing in spirit, how can someone who is uninstructed say “Amen” to your thanksgiving, since he does not know what you are saying?",
    "lines": [
     {
-     "text": "Paul writes, “Otherwise, if you speak a blessing in spirit” — in Greek, speak a blessing is one word, “you bless,” the verb of “the cup of blessing that we bless” (10:16), and in spirit is the phrase of 14:2. Paul turns to address “you.”",
+     "text": "You may speak a blessing in spirit.",
      "indices": [
       0,
       1,
@@ -643,7 +691,19 @@
      ]
     },
     {
-     "text": "Paul asks, “how can someone who is uninstructed say ‘Amen’ to your thanksgiving” — in Greek, “the one filling the place of the uninstructed”: uninstructed is “a private person, one not in the know,” and thanksgiving is from the root of “when He had given thanks” (11:24). Amen is “so be it,” said to join in.",
+     "text": "Uninstructed means not taught.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "\"Amen\" means \"so be it.\"",
+     "indices": [
+      15
+     ]
+    },
+    {
+     "text": "How can someone uninstructed say \"Amen\" to your thanksgiving?",
      "indices": [
       8,
       9,
@@ -659,11 +719,7 @@
      ]
     },
     {
-     "text": "Readers differ: some take the uninstructed as an outsider visiting; others as a believer who has no gift of interpreting. What is plain: he cannot agree with words he cannot follow.",
-     "indices": []
-    },
-    {
-     "text": "Paul writes, “since he does not know what you are saying?” — in Greek, know is the word of “I do not know the meaning” (14:11). The hearer is left out.",
+     "text": "He does not know what you are saying.",
      "indices": [
       19,
       20,
@@ -685,7 +741,7 @@
    "scripture": "You may be giving thanks well enough, but the other one is not edified.",
    "lines": [
     {
-     "text": "Paul writes, “You may be giving thanks well enough” — in Greek, “for you indeed give thanks well”: may be and enough are added. Paul grants that the thanks is good.",
+     "text": "You may be giving thanks well enough.",
      "indices": [
       0,
       1,
@@ -697,7 +753,7 @@
      ]
     },
     {
-     "text": "Paul writes, “but the other one is not edified” — in Greek, edified is “built up,” the verb of 14:4. Good thanks that builds no one else still falls short.",
+     "text": "But the other one is not edified, not built up.",
      "indices": [
       7,
       8,
@@ -717,7 +773,7 @@
    "scripture": "I thank God that I speak in tongues more than all of you.",
    "lines": [
     {
-     "text": "Paul writes, “I thank God that I speak in tongues more than all of you” — in Greek, thank is the verb of “giving thanks” (14:17), and that is added. Paul does not write as one who lacks the gift; he thanks God for it.",
+     "text": "Paul thanks God that he speaks in tongues more than all of you.",
      "indices": [
       0,
       1,
@@ -743,7 +799,13 @@
    "scripture": "But in the church, I would rather speak five coherent words to instruct others than ten thousand words in a tongue.",
    "lines": [
     {
-     "text": "Paul writes, “But in the church, I would rather speak five coherent words to instruct others” — in Greek, “I want to speak five words with my mind”: coherent is “with my mind,” the word of 14:15, and instruct is “sound down into, teach by word of mouth.”",
+     "text": "Coherent means clear and making sense.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "In the church, Paul would rather speak five coherent words to instruct others.",
      "indices": [
       0,
       1,
@@ -762,7 +824,7 @@
      ]
     },
     {
-     "text": "Paul writes, “than ten thousand words in a tongue” — in Greek, ten thousand is the word of “ten thousand guardians in Christ” (4:15). In the gathering, five words that teach outweigh ten thousand that do not.",
+     "text": "Paul would rather do that than speak ten thousand words in a tongue.",
      "indices": [
       14,
       15,
@@ -782,7 +844,7 @@
    "scripture": "Brothers, stop thinking like children. In regard to evil be infants, but in your thinking be mature.",
    "lines": [
     {
-     "text": "Paul writes, “Brothers, stop thinking like children” — in Greek, “do not become little children in your minds”: thinking is “minds, understandings.”",
+     "text": "Brothers, stop thinking like children.",
      "indices": [
       0,
       1,
@@ -792,14 +854,19 @@
      ]
     },
     {
-     "text": "Paul writes, “In regard to evil be infants, but in your thinking be mature” — in Greek, evil is “malice,” the word of “leavened with malice and wickedness” (5:8); be infants is the verb from “child” in 13:11, and mature is the word of “Among the mature” (2:6). Be beginners at malice, grown-ups in understanding.",
+     "text": "In regard to evil be infants.",
      "indices": [
       5,
       6,
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "In your thinking be mature, grown up.",
+     "indices": [
       11,
       12,
       13,
@@ -817,19 +884,14 @@
    "scripture": "It is written in the Law: “By strange tongues and foreign lips I will speak to this people, but even then they will not listen to Me, says the Lord.”",
    "lines": [
     {
-     "text": "Paul writes, “It is written in the Law” — in Greek, “in the law it has been written.” The words come from Isaiah 28:11–12; Paul calls the Scriptures “the Law.”",
+     "text": "It is written in the Law: \"By strange tongues and foreign lips I will speak to this people.\"",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5
-     ]
-    },
-    {
-     "text": "Paul writes, “By strange tongues and foreign lips I will speak to this people” — in Greek, strange tongues is one word, “other-tongued ones,” and foreign lips is “lips of others.” The Lord says He will speak through speech the people do not know.",
-     "indices": [
+      5,
       6,
       7,
       8,
@@ -845,7 +907,7 @@
      ]
     },
     {
-     "text": "Paul writes, “but even then they will not listen to Me, says the Lord” — in Greek, listen is “hear into, give heed.” Even speech in other tongues does not bring them to heed.",
+     "text": "\"Even then they will not listen to Me,\" says the Lord.",
      "indices": [
       18,
       19,
@@ -870,7 +932,7 @@
    "scripture": "Tongues, then, are a sign, not for believers, but for unbelievers. Prophecy, however, is for believers, not for unbelievers.",
    "lines": [
     {
-     "text": "Paul writes, “Tongues, then, are a sign, not for believers, but for unbelievers” — in Greek, “so then the tongues are for a sign,” drawn from the words just quoted (14:21); sign is the word of “Jews demand signs” (1:22), and unbelievers is the word of “in front of unbelievers” (6:6).",
+     "text": "Tongues are a sign, not for believers, but for unbelievers.",
      "indices": [
       0,
       1,
@@ -886,7 +948,7 @@
      ]
     },
     {
-     "text": "Paul writes, “Prophecy, however, is for believers, not for unbelievers” — in Greek, “is” is added, and believers is “those who believe.”",
+     "text": "Prophecy is for believers, not for unbelievers.",
      "indices": [
       11,
       12,
@@ -897,10 +959,6 @@
       17,
       18
      ]
-    },
-    {
-     "text": "Readers differ: many read the sign of tongues as one of judgment on those who will not listen, as in 14:21; others as a sign meant to catch unbelievers’ attention. What is plain: Paul draws the point “so then” from the Lord’s words that they “will not listen.”",
-     "indices": []
     }
    ]
   },
@@ -911,7 +969,7 @@
    "scripture": "So if the whole church comes together and everyone speaks in tongues, and some who are uninstructed or some unbelievers come in, will they not say that you are out of your minds?",
    "lines": [
     {
-     "text": "Paul writes, “So if the whole church comes together and everyone speaks in tongues” — in Greek, “comes together to the same place,” the phrase of “when you come together” (11:20). Paul pictures the whole gathering, all in tongues.",
+     "text": "The whole church may come together and everyone may speak in tongues.",
      "indices": [
       0,
       1,
@@ -928,7 +986,7 @@
      ]
     },
     {
-     "text": "Paul asks, “and some who are uninstructed or some unbelievers come in, will they not say that you are out of your minds?” — in Greek, uninstructed is the word of 14:16, and out of your minds is one word, “you are raving, mad.” The outsider hears only madness.",
+     "text": "Some who are uninstructed or some unbelievers may come in.",
      "indices": [
       12,
       13,
@@ -939,7 +997,12 @@
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "Will they not say that you are out of your minds?",
+     "indices": [
       22,
       23,
       24,
@@ -963,7 +1026,7 @@
    "scripture": "But if an unbeliever or uninstructed person comes in while everyone is prophesying, he will be convicted and called to account by all, and the secrets of his heart will be made known. So he will fall facedown and worship God, proclaiming, “God is truly among you!”",
    "lines": [
     {
-     "text": "Paul writes, “But if an unbeliever or uninstructed person comes in while everyone is prophesying” — in Greek, the same two kinds of visitor as in 14:23, now in a gathering where all prophesy.",
+     "text": "An unbeliever or uninstructed person may come in while everyone is prophesying.",
      "indices": [
       0,
       1,
@@ -981,7 +1044,13 @@
      ]
     },
     {
-     "text": "Paul writes, “he will be convicted and called to account by all” — in Greek, convicted is “exposed, shown to be wrong,” and called to account is “examined,” the same word as “I care very little, however, if I am judged by you” (4:3). It is done “by all” who prophesy.",
+     "text": "Convicted means shown to be guilty of sin.",
+     "indices": [
+      16
+     ]
+    },
+    {
+     "text": "He will be convicted and called to account by all.",
      "indices": [
       13,
       14,
@@ -996,7 +1065,7 @@
      ]
     },
     {
-     "text": "Paul writes, “and the secrets of his heart will be made known” — in Greek, secrets is “the hidden things,” the word of “what is hidden in darkness” (4:5), and made known is “become plain,” from the root of 12:7.",
+     "text": "The secrets of his heart will be made known.",
      "indices": [
       23,
       24,
@@ -1011,7 +1080,7 @@
      ]
     },
     {
-     "text": "Paul writes, “So he will fall facedown and worship God” — in Greek, “falling on his face, he will worship”: worship is “bow down to.” The one who heard plain words is brought low before God.",
+     "text": "So he will fall facedown and worship God.",
      "indices": [
       33,
       34,
@@ -1024,7 +1093,7 @@
      ]
     },
     {
-     "text": "Paul writes, “proclaiming, ‘God is truly among you!’” — in Greek, proclaiming is “reporting, declaring,” and among you can also be “in you.” Where the tongues of 14:23 made him say “you are out of your minds,” prophecy brings him to say that God is among them.",
+     "text": "He will proclaim, \"God is truly among you!\"",
      "indices": [
       41,
       42,
@@ -1043,7 +1112,7 @@
    "scripture": "What then shall we say, brothers? When you come together, everyone has a psalm or a teaching, a revelation, a tongue, or an interpretation. All of these must be done to build up the church.",
    "lines": [
     {
-     "text": "Paul asks, “What then shall we say, brothers?” — in Greek, “what then is it,” the same question as 14:15.",
+     "text": "What then shall we say, brothers?",
      "indices": [
       0,
       1,
@@ -1054,7 +1123,13 @@
      ]
     },
     {
-     "text": "Paul writes, “When you come together, everyone has a psalm or a teaching, a revelation, a tongue, or an interpretation” — in Greek, “each one has” is said five times over, once for each. Psalm is from the verb “sing” (14:15).",
+     "text": "A psalm is a song of praise to God.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "When you come together, everyone has a psalm or a teaching.",
      "indices": [
       6,
       7,
@@ -1066,7 +1141,12 @@
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "Others have a revelation, a tongue, or an interpretation.",
+     "indices": [
       17,
       18,
       19,
@@ -1077,7 +1157,7 @@
      ]
     },
     {
-     "text": "Paul writes, “All of these must be done to build up the church” — in Greek, “let all things happen toward building-up,” the noun of 14:3, and the church is added by the translation. Every part brought must build.",
+     "text": "All of these must be done to build up the church.",
      "indices": [
       24,
       25,
@@ -1101,44 +1181,7 @@
    "scripture": "If anyone speaks in a tongue, two, or at most three, should speak in turn, and someone must interpret.",
    "lines": [
     {
-     "text": "Paul writes, “If anyone speaks in a tongue, two, or at most three, should speak in turn” — in Greek, “by two, or at the most three, and by part”: should speak is added, and in turn is “one part at a time.” Tongues are to be few, and one after another.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "Paul writes, “and someone must interpret” — in Greek, “and let one interpret,” the verb of 14:13. Someone is “one.”",
-     "indices": [
-      15,
-      16,
-      17,
-      18
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "28"
-   ],
-   "scripture": "But if there is no interpreter, he should remain silent in the church and speak only to himself and God.",
-   "lines": [
-    {
-     "text": "Paul writes, “But if there is no interpreter, he should remain silent in the church” — in Greek, “let him be silent in church,” a command. Without an interpreter, the tongue is not to be spoken aloud in the gathering.",
+     "text": "If anyone speaks in a tongue, two, or at most three, should speak.",
      "indices": [
       0,
       1,
@@ -1156,7 +1199,55 @@
      ]
     },
     {
-     "text": "Paul writes, “and speak only to himself and God” — in Greek, “and let him speak to himself and to God”: only is added. He may still speak, as in 14:2, “to God.”",
+     "text": "They should speak in turn, one after another.",
+     "indices": [
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Someone must interpret.",
+     "indices": [
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "28"
+   ],
+   "scripture": "But if there is no interpreter, he should remain silent in the church and speak only to himself and God.",
+   "lines": [
+    {
+     "text": "An interpreter is someone who explains what is said.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "If there is no interpreter, he should remain silent in the church.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "He should speak only to himself and God.",
      "indices": [
       13,
       14,
@@ -1176,7 +1267,7 @@
    "scripture": "Two or three prophets should speak, and the others should weigh carefully what is said.",
    "lines": [
     {
-     "text": "Paul writes, “Two or three prophets should speak” — in Greek, “let two or three prophets speak,” the same limit as for tongues (14:27).",
+     "text": "Two or three prophets should speak.",
      "indices": [
       0,
       1,
@@ -1187,7 +1278,7 @@
      ]
     },
     {
-     "text": "Paul writes, “and the others should weigh carefully what is said” — in Greek, “let the others discern”: what is said is added, and weigh carefully is the verb of “to another distinguishing between spirits” (12:10). Prophecy is to be tested, not just received.",
+     "text": "The others should weigh carefully what is said.",
      "indices": [
       6,
       7,
@@ -1199,10 +1290,6 @@
       13,
       14
      ]
-    },
-    {
-     "text": "Readers differ: some take “the others” as the other prophets; others as the whole church. What is plain: what a prophet says is to be weighed.",
-     "indices": []
     }
    ]
   },
@@ -1213,7 +1300,7 @@
    "scripture": "And if a revelation comes to someone who is seated, the first speaker should stop.",
    "lines": [
     {
-     "text": "Paul writes, “And if a revelation comes to someone who is seated” — in Greek, “if it is revealed to another sitting,” the verb of “revelation” (14:26). Someone is “another.”",
+     "text": "A revelation may come to someone who is seated.",
      "indices": [
       0,
       1,
@@ -1228,7 +1315,7 @@
      ]
     },
     {
-     "text": "Paul writes, “the first speaker should stop” — in Greek, “let the first be silent,” the same word as in 14:28. One gives way to the next.",
+     "text": "Then the first speaker should stop.",
      "indices": [
       10,
       11,
@@ -1246,7 +1333,7 @@
    "scripture": "For you can all prophesy in turn so that everyone may be instructed and encouraged.",
    "lines": [
     {
-     "text": "Paul writes, “For you can all prophesy in turn” — in Greek, in turn is “one by one.” There is room for all, one at a time.",
+     "text": "You can all prophesy in turn.",
      "indices": [
       0,
       1,
@@ -1258,7 +1345,7 @@
      ]
     },
     {
-     "text": "Paul writes, “so that everyone may be instructed and encouraged” — in Greek, instructed is “learn,” and encouraged is the verb of “encouragement” (14:3). “All” is said three times: all prophesy, all learn, all are urged on.",
+     "text": "Then everyone may be instructed and encouraged.",
      "indices": [
       7,
       8,
@@ -1279,7 +1366,7 @@
    "scripture": "The spirits of prophets are subject to prophets.",
    "lines": [
     {
-     "text": "Paul writes, “The spirits of prophets are subject to prophets” — in Greek, subject is “are placed under, put in order beneath.” Prophecy stays under order.",
+     "text": "The spirits of prophets are subject to prophets, under their control.",
      "indices": [
       0,
       1,
@@ -1290,10 +1377,6 @@
       6,
       7
      ]
-    },
-    {
-     "text": "Readers differ: some read it as each prophet ruling his own spirit; others as the prophets’ spirits being subject to the other prophets who weigh them (14:29). What is plain: a prophet can be silent when told.",
-     "indices": []
     }
    ]
   },
@@ -1304,48 +1387,7 @@
    "scripture": "For God is not a God of disorder, but of peace—as in all the churches of the saints.",
    "lines": [
     {
-     "text": "Paul writes, “For God is not a God of disorder, but of peace” — in Greek, “God is not of disorder but of peace”: disorder is “unsettledness, turmoil,” and peace is the word of “God has called you to live in peace” (7:15). A gathering in turmoil does not show what God is like.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10
-     ]
-    },
-    {
-     "text": "Paul writes, “as in all the churches of the saints” — in Greek, saints is “holy ones.” Paul points to what holds in every church.",
-     "indices": [
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18
-     ]
-    },
-    {
-     "text": "Readers differ: some join “as in all the churches” to what comes before; others begin the next sentence with it. The Greek has no punctuation to decide. What is plain: Paul appeals to the practice of all the churches.",
-     "indices": []
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "34"
-   ],
-   "scripture": "Women are to be silent in the churches. They are not permitted to speak, but must be in submission, as the law says.",
-   "lines": [
-    {
-     "text": "Paul writes, “Women are to be silent in the churches” — in Greek, “let the women be silent,” the same word as for the tongue-speaker with no interpreter (14:28) and the prophet who gives way (14:30). Women can also be “wives”; the Greek uses one word for both.",
+     "text": "God is not a God of disorder.",
      "indices": [
       0,
       1,
@@ -1358,14 +1400,61 @@
      ]
     },
     {
-     "text": "Paul writes, “They are not permitted to speak, but must be in submission, as the law says” — in Greek, must be in submission is “let them be placed under,” the verb of “subject to prophets” (14:32). Paul does not say which words of the law he means.",
+     "text": "God is a God of peace.",
+     "indices": [
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "This is so in all the churches of the saints.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "34"
+   ],
+   "scripture": "Women are to be silent in the churches. They are not permitted to speak, but must be in submission, as the law says.",
+   "lines": [
+    {
+     "text": "Women are to be silent in the churches.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "They are not permitted to speak.",
      "indices": [
       8,
       9,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "They must be in submission, as the law says.",
+     "indices": [
       14,
       15,
       16,
@@ -1376,14 +1465,6 @@
       21,
       22
      ]
-    },
-    {
-     "text": "Readers differ: Paul has already spoken of “every woman who prays or prophesies” (11:5). Some take this silence as about one kind of speaking, such as weighing the prophets (14:29) or asking questions aloud; others take it as a wider rule for the gathering. What is plain: Paul commands order and submission in the churches.",
-     "indices": []
-    },
-    {
-     "text": "Manuscripts differ here: most have these words here; some place 14:34–35 after 14:40. Both carry the same words.",
-     "indices": []
     }
    ]
   },
@@ -1394,7 +1475,7 @@
    "scripture": "If they wish to inquire about something, they are to ask their own husbands at home; for it is dishonorable for a woman to speak in the church.",
    "lines": [
     {
-     "text": "Paul writes, “If they wish to inquire about something, they are to ask their own husbands at home” — in Greek, inquire is “learn,” the verb of “so that everyone may be instructed” (14:31). Paul gives them a place to learn: at home, from their own husbands.",
+     "text": "If they wish to inquire, to ask, about something, they are to ask their own husbands at home.",
      "indices": [
       0,
       1,
@@ -1415,7 +1496,7 @@
      ]
     },
     {
-     "text": "Paul writes, “for it is dishonorable for a woman to speak in the church” — in Greek, dishonorable is “shameful,” the same word as “if it is shameful for a woman” (11:6). Paul gives this as his reason.",
+     "text": "It is dishonorable for a woman to speak in the church.",
      "indices": [
       16,
       17,
@@ -1440,7 +1521,13 @@
    "scripture": "Did the word of God originate with you? Or are you the only ones it has reached?",
    "lines": [
     {
-     "text": "Paul asks, “Did the word of God originate with you?” — in Greek, “or from you did the word of God go out?” The word did not start in Corinth.",
+     "text": "Originate means to begin.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "Did the word of God originate with you?",
      "indices": [
       0,
       1,
@@ -1453,7 +1540,7 @@
      ]
     },
     {
-     "text": "Paul asks, “Or are you the only ones it has reached?” — in Greek, reached is “arrived at,” the word of “to whom the ends of the ages have arrived” (10:11). They are not its only hearers; Paul has set them beside “all the churches of the saints” (14:33).",
+     "text": "Are you the only ones it has reached?",
      "indices": [
       8,
       9,
@@ -1475,7 +1562,7 @@
    "scripture": "If anyone considers himself a prophet or spiritual person, let him acknowledge that what I am writing you is the Lord’s command.",
    "lines": [
     {
-     "text": "Paul writes, “If anyone considers himself a prophet or spiritual person” — in Greek, considers himself is “seems, thinks,” the same word as “The one who thinks he knows something” (8:2), and spiritual is the word of 2:15 and 12:1.",
+     "text": "Someone may consider himself a prophet or spiritual person.",
      "indices": [
       0,
       1,
@@ -1489,7 +1576,13 @@
      ]
     },
     {
-     "text": "Paul writes, “let him acknowledge that what I am writing you is the Lord’s command” — in Greek, acknowledge is “recognize fully,” and command is the word of “Keeping God’s commandments is what counts” (7:19). A true prophet will know Paul’s words as the Lord’s.",
+     "text": "Acknowledge means to admit that it is true.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "Let him acknowledge that what Paul is writing you is the Lord's command.",
      "indices": [
       9,
       10,
@@ -1515,7 +1608,7 @@
    "scripture": "But if anyone ignores this, he himself will be ignored.",
    "lines": [
     {
-     "text": "Paul writes, “But if anyone ignores this, he himself will be ignored” — in Greek, “if anyone does not know, he is not known”: ignores is the verb of “I do not want you to be uninformed” (12:1), and this and himself are added. Not to recognize the Lord’s command is to go unrecognized.",
+     "text": "If anyone ignores this, he himself will be ignored.",
      "indices": [
       0,
       1,
@@ -1528,14 +1621,6 @@
       8,
       9
      ]
-    },
-    {
-     "text": "Manuscripts differ here: many have “he is not known”; others have “let him not know,” leaving him to his ignorance. What is plain: the command stands either way.",
-     "indices": []
-    },
-    {
-     "text": "Readers differ: some take “not known” as not recognized by God; others as not recognized by the church as a prophet. What is plain: the one who refuses is left unrecognized.",
-     "indices": []
     }
    ]
   },
@@ -1546,7 +1631,7 @@
    "scripture": "So, my brothers, be eager to prophesy, and do not forbid speaking in tongues.",
    "lines": [
     {
-     "text": "Paul writes, “So, my brothers, be eager to prophesy” — in Greek, be eager is the same word as “eagerly desire” (14:1). Paul ends where he began.",
+     "text": "My brothers, be eager to prophesy.",
      "indices": [
       0,
       1,
@@ -1558,7 +1643,7 @@
      ]
     },
     {
-     "text": "Paul writes, “and do not forbid speaking in tongues” — in Greek, forbid is “hinder, prevent.” Paul has set tongues in order (14:27–28); he does not shut them out.",
+     "text": "Do not forbid speaking in tongues.",
      "indices": [
       7,
       8,
@@ -1578,7 +1663,7 @@
    "scripture": "But everything must be done in a proper and orderly manner.",
    "lines": [
     {
-     "text": "Paul writes, “But everything must be done in a proper and orderly manner” — in Greek, “let all things happen in good shape and according to order”: proper is from the root of “presentable” (12:24), and orderly is “by rank, in set order.” Let all things be done, as in 14:26, but in order.",
+     "text": "Everything must be done in a proper and orderly way.",
      "indices": [
       0,
       1,

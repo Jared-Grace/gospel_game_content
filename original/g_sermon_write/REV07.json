@@ -8,14 +8,19 @@
    "scripture": "After this I saw four angels standing at the four corners of the earth, holding back its four winds so that no wind would blow on land or sea or on any tree.",
    "lines": [
     {
-     "text": "After this John saw four angels standing at the four corners of the earth.",
+     "text": "After this John saw four angels.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "They stood at the four corners of the earth.",
+     "indices": [
       6,
       7,
       8,
@@ -27,13 +32,18 @@
      ]
     },
     {
-     "text": "The four angels were holding back the four winds of the earth, so that no wind would blow on the land, on the sea, or on any tree.",
+     "text": "They held back the four winds of the earth.",
      "indices": [
       14,
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "So no wind would blow on land.",
+     "indices": [
       19,
       20,
       21,
@@ -41,27 +51,23 @@
       23,
       24,
       25,
-      26,
+      26
+     ]
+    },
+    {
+     "text": "No wind would blow on the sea.",
+     "indices": [
       27,
-      28,
+      28
+     ]
+    },
+    {
+     "text": "No wind would blow on any tree.",
+     "indices": [
       29,
       30,
       31,
       32
-     ]
-    },
-    {
-     "text": "Four corners of the earth — a way of saying the whole earth, north, south, east, and west.",
-     "indices": [
-      9,
-      10
-     ]
-    },
-    {
-     "text": "The harm is held back until God's people are protected.",
-     "indices": [
-      14,
-      15
      ]
     }
    ]
@@ -74,7 +80,7 @@
    "scripture": "And I saw another angel ascending from the east, with the seal of the living God. And he called out in a loud voice to the four angels who had been given power to harm the land and the sea: “Do not harm the land or sea or trees until we have sealed the foreheads of the servants of our God.”",
    "lines": [
     {
-     "text": "John saw another angel coming up from where the sun rises, holding the seal of the living God.",
+     "text": "John saw another angel rising from the east.",
      "indices": [
       0,
       1,
@@ -84,7 +90,18 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "A seal is a mark that shows who owns something.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "The angel had the seal of the living God.",
+     "indices": [
       9,
       10,
       11,
@@ -95,17 +112,8 @@
      ]
     },
     {
-     "text": "The angel with the seal cried out with a loud voice to the four angels who had been allowed to harm the land and the sea.",
+     "text": "Four angels had been given power to harm the land and the sea.",
      "indices": [
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
       25,
       26,
       27,
@@ -124,7 +132,21 @@
      ]
     },
     {
-     "text": "The angel with the seal said, “Do not harm the land, the sea, or the trees until we have sealed the servants of our God on their foreheads.”",
+     "text": "The angel called out to them in a loud voice.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "He said, “Do not harm the land or sea or trees.”",
      "indices": [
       40,
       41,
@@ -134,7 +156,12 @@
       45,
       46,
       47,
-      48,
+      48
+     ]
+    },
+    {
+     "text": "He said, “Wait until we have sealed the foreheads of the servants of our God.”",
+     "indices": [
       49,
       50,
       51,
@@ -147,20 +174,6 @@
       58,
       59,
       60
-     ]
-    },
-    {
-     "text": "A seal on the forehead marks a person as belonging to God and kept safe by God.",
-     "indices": [
-      52,
-      54
-     ]
-    },
-    {
-     "text": "Paul wrote that believers are sealed with the Holy Spirit.",
-     "indices": [
-      11,
-      52
      ]
     }
    ]
@@ -176,7 +189,7 @@
    "scripture": "And I heard the number of those who were sealed, 144,000 from all the tribes of Israel: From the tribe of Judah 12,000 were sealed, from the tribe of Reuben 12,000, from the tribe of Gad 12,000, from the tribe of Asher 12,000, from the tribe of Naphtali 12,000, from the tribe of Manasseh 12,000, from the tribe of Simeon 12,000, from the tribe of Levi 12,000, from the tribe of Issachar 12,000, from the tribe of Zebulun 12,000, from the tribe of Joseph 12,000, and from the tribe of Benjamin 12,000.",
    "lines": [
     {
-     "text": "John heard the number of those who were sealed: 144,000, sealed from every tribe of the sons of Israel.",
+     "text": "John heard the number of those who were sealed.",
      "indices": [
       0,
       1,
@@ -187,7 +200,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "144,000 were sealed from all the tribes of Israel.",
+     "indices": [
       10,
       11,
       12,
@@ -198,7 +216,7 @@
      ]
     },
     {
-     "text": "From the tribe of Judah 12,000 were sealed.",
+     "text": "12,000 were sealed from the tribe of Judah.",
      "indices": [
       17,
       18,
@@ -211,32 +229,52 @@
      ]
     },
     {
-     "text": "From the tribes of Reuben, Gad, Asher, Naphtali, and Manasseh, 12,000 each were sealed.",
+     "text": "12,000 were sealed from the tribe of Reuben.",
      "indices": [
       25,
       26,
       27,
       28,
       29,
-      30,
+      30
+     ]
+    },
+    {
+     "text": "12,000 were sealed from the tribe of Gad.",
+     "indices": [
       31,
       32,
       33,
       34,
       35,
-      36,
+      36
+     ]
+    },
+    {
+     "text": "12,000 were sealed from the tribe of Asher.",
+     "indices": [
       37,
       38,
       39,
       40,
       41,
-      42,
+      42
+     ]
+    },
+    {
+     "text": "12,000 were sealed from the tribe of Naphtali.",
+     "indices": [
       43,
       44,
       45,
       46,
       47,
-      48,
+      48
+     ]
+    },
+    {
+     "text": "12,000 were sealed from the tribe of Manasseh.",
+     "indices": [
       49,
       50,
       51,
@@ -246,38 +284,63 @@
      ]
     },
     {
-     "text": "From the tribes of Simeon, Levi, Issachar, Zebulun, Joseph, and Benjamin, 12,000 each were sealed.",
+     "text": "12,000 were sealed from the tribe of Simeon.",
      "indices": [
       55,
       56,
       57,
       58,
       59,
-      60,
+      60
+     ]
+    },
+    {
+     "text": "12,000 were sealed from the tribe of Levi.",
+     "indices": [
       61,
       62,
       63,
       64,
       65,
-      66,
+      66
+     ]
+    },
+    {
+     "text": "12,000 were sealed from the tribe of Issachar.",
+     "indices": [
       67,
       68,
       69,
       70,
       71,
-      72,
+      72
+     ]
+    },
+    {
+     "text": "12,000 were sealed from the tribe of Zebulun.",
+     "indices": [
       73,
       74,
       75,
       76,
       77,
-      78,
+      78
+     ]
+    },
+    {
+     "text": "12,000 were sealed from the tribe of Joseph.",
+     "indices": [
       79,
       80,
       81,
       82,
       83,
-      84,
+      84
+     ]
+    },
+    {
+     "text": "12,000 were sealed from the tribe of Benjamin.",
+     "indices": [
       85,
       86,
       87,
@@ -285,39 +348,6 @@
       89,
       90,
       91
-     ]
-    },
-    {
-     "text": "Judah comes first, the tribe of King David and of Jesus, the Lion of Judah.",
-     "indices": [
-      21
-     ]
-    },
-    {
-     "text": "Twelve times twelve times a thousand gives 144,000, a number of fullness and order.",
-     "indices": [
-      10,
-      22
-     ]
-    },
-    {
-     "text": "Some read the 144,000 as people from the nation of Israel, and many read the 144,000 as the whole people of God counted like an army.",
-     "indices": [
-      10,
-      16
-     ]
-    },
-    {
-     "text": "John heard of a Lion and saw a Lamb, and here John hears a number and next sees a crowd no one can count.",
-     "indices": [
-      2,
-      4
-     ]
-    },
-    {
-     "text": "The tribe of Dan is not in the list, and no one knows for sure why.",
-     "indices": [
-      14
      ]
     }
    ]
@@ -329,12 +359,23 @@
    "scripture": "After this I looked and saw a multitude too large to count, from every nation and tribe and people and tongue, standing before the throne and before the Lamb. They were wearing white robes and holding palm branches in their hands.",
    "lines": [
     {
-     "text": "After this John looked, and John saw a great crowd that no one could count.",
+     "text": "After this John looked.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "A multitude is a huge crowd.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "John saw a multitude too large to count.",
+     "indices": [
       4,
       5,
       6,
@@ -346,26 +387,46 @@
      ]
     },
     {
-     "text": "The great crowd came from every nation, tribe, people, and language.",
+     "text": "They were from every nation.",
      "indices": [
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "They were from every tribe.",
+     "indices": [
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "They were from every people.",
+     "indices": [
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "They were from every tongue, every language.",
+     "indices": [
       19,
       20
      ]
     },
     {
-     "text": "The great crowd was standing before the throne and before the Lamb.",
+     "text": "They stood before the throne.",
      "indices": [
       21,
       22,
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "They stood before the Lamb.",
+     "indices": [
       25,
       26,
       27,
@@ -373,13 +434,18 @@
      ]
     },
     {
-     "text": "The great crowd wore white robes and held palm branches in their hands.",
+     "text": "They wore white robes.",
      "indices": [
       29,
       30,
       31,
       32,
-      33,
+      33
+     ]
+    },
+    {
+     "text": "They held palm branches in their hands.",
+     "indices": [
       34,
       35,
       36,
@@ -387,28 +453,6 @@
       38,
       39,
       40
-     ]
-    },
-    {
-     "text": "Palm branches — waved to welcome a king and to celebrate a victory, as when Jesus rode into Jerusalem.",
-     "indices": [
-      36,
-      37
-     ]
-    },
-    {
-     "text": "Here is the answer to “who is able to stand?”, because this crowd is standing before the Lamb.",
-     "indices": [
-      21
-     ]
-    },
-    {
-     "text": "God promised Abraham descendants too many to count, and God keeps that promise in this crowd.",
-     "indices": [
-      8,
-      9,
-      10,
-      11
      ]
     }
    ]
@@ -420,7 +464,7 @@
    "scripture": "And they cried out in a loud voice: “Salvation to our God, who sits on the throne, and to the Lamb!”",
    "lines": [
     {
-     "text": "The great crowd cries out with a loud voice, “Salvation belongs to our God, who sits on the throne, and to the Lamb.”",
+     "text": "They cried out in a loud voice.",
      "indices": [
       0,
       1,
@@ -429,7 +473,18 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Salvation means being saved.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "They said, “Salvation to our God, who sits on the throne!”",
+     "indices": [
       8,
       9,
       10,
@@ -438,24 +493,15 @@
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "They said, “Salvation to the Lamb!”",
+     "indices": [
       17,
       18,
       19,
-      20
-     ]
-    },
-    {
-     "text": "Salvation — being rescued from sin and death and brought safe to God.",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "The crowd does not thank itself, because salvation comes from God and the Lamb alone.",
-     "indices": [
-      8,
-      11,
       20
      ]
     }
@@ -469,7 +515,7 @@
    "scripture": "And all the angels stood around the throne and around the elders and the four living creatures. And they fell facedown before the throne and worshiped God, saying, “Amen! Blessing and glory and wisdom and thanks and honor and power and strength be to our God forever and ever! Amen.”",
    "lines": [
     {
-     "text": "All the angels were standing around the throne, around the elders, and around the four living creatures.",
+     "text": "All the angels stood around the throne.",
      "indices": [
       0,
       1,
@@ -478,11 +524,21 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "They stood around the elders.",
+     "indices": [
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "They stood around the four living creatures.",
+     "indices": [
       12,
       13,
       14,
@@ -491,7 +547,7 @@
      ]
     },
     {
-     "text": "The angels fell on their faces before the throne and worshiped God.",
+     "text": "They fell facedown before the throne.",
      "indices": [
       17,
       18,
@@ -499,44 +555,83 @@
       20,
       21,
       22,
-      23,
-      24,
-      25,
-      26
+      23
      ]
     },
     {
-     "text": "The angels said, “Amen. Blessing, glory, wisdom, thanks, honor, power, and strength be to our God forever and ever. Amen.”",
+     "text": "They worshiped God.",
      "indices": [
-      27,
-      28,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "They said, “Amen!”",
+     "indices": [
+      28
+     ]
+    },
+    {
+     "text": "Blessing be to our God forever and ever!",
+     "indices": [
       29,
-      30,
-      31,
-      32,
-      33,
-      34,
-      35,
-      36,
-      37,
-      38,
-      39,
-      40,
-      41,
       42,
       43,
       44,
       45,
       46,
       47,
-      48,
-      49
+      48
      ]
     },
     {
-     "text": "The angels say “Amen” to the praise of the saved crowd, so heaven agrees with the song of the saved.",
+     "text": "Glory be to our God!",
      "indices": [
-      28
+      30,
+      31
+     ]
+    },
+    {
+     "text": "Wisdom be to our God!",
+     "indices": [
+      32,
+      33
+     ]
+    },
+    {
+     "text": "Thanks be to our God!",
+     "indices": [
+      34,
+      35
+     ]
+    },
+    {
+     "text": "Honor be to our God!",
+     "indices": [
+      36,
+      37
+     ]
+    },
+    {
+     "text": "Power be to our God!",
+     "indices": [
+      38,
+      39
+     ]
+    },
+    {
+     "text": "Strength be to our God!",
+     "indices": [
+      40,
+      41
+     ]
+    },
+    {
+     "text": "Amen, so be it.",
+     "indices": [
+      49
      ]
     }
    ]
@@ -560,7 +655,7 @@
      ]
     },
     {
-     "text": "The elder asked John, “These people dressed in white robes, who are they, and where did they come from?”",
+     "text": "The elder asked, “Who are these in white robes?”",
      "indices": [
       7,
       8,
@@ -570,19 +665,18 @@
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "The elder asked, “Where have they come from?”",
+     "indices": [
       16,
       17,
       18,
       19,
       20,
       21
-     ]
-    },
-    {
-     "text": "The elder asks the question so that John and every reader will hear the answer.",
-     "indices": [
-      12
      ]
     }
    ]
@@ -594,7 +688,7 @@
    "scripture": "“Sir,” I answered, “you know.” So he replied, “These are the ones who have come out of the great tribulation; they have washed their robes and made them white in the blood of the Lamb.",
    "lines": [
     {
-     "text": "John said to the elder, “My lord, you know.”",
+     "text": "John answered, “Sir, you know.”",
      "indices": [
       0,
       1,
@@ -604,7 +698,13 @@
      ]
     },
     {
-     "text": "The elder said to John, “These are the people coming out of the great tribulation.”",
+     "text": "Tribulation means great trouble.",
+     "indices": [
+      19
+     ]
+    },
+    {
+     "text": "The elder said, “These have come out of the great tribulation.”",
      "indices": [
       5,
       6,
@@ -624,30 +724,13 @@
      ]
     },
     {
-     "text": "Tribulation — great pressure and suffering.",
-     "indices": [
-      19
-     ]
-    },
-    {
-     "text": "Some read the great tribulation as one final time of trouble, and many read the great tribulation as all the suffering of God's people in this age.",
-     "indices": [
-      18,
-      19
-     ]
-    },
-    {
-     "text": "The elder said, “These people washed their robes and made their robes white in the blood of the Lamb.”",
+     "text": "They have washed their robes in the blood of the Lamb.",
      "indices": [
       20,
       21,
       22,
       23,
       24,
-      25,
-      26,
-      27,
-      28,
       29,
       30,
       31,
@@ -657,17 +740,12 @@
      ]
     },
     {
-     "text": "Blood usually stains, but the blood of Jesus makes clean, because His death takes away sin.",
+     "text": "They made their robes white.",
      "indices": [
-      28,
-      31
-     ]
-    },
-    {
-     "text": "The people are made white by the Lamb's blood, not by their own suffering.",
-     "indices": [
-      31,
-      34
+      25,
+      26,
+      27,
+      28
      ]
     }
    ]
@@ -679,7 +757,7 @@
    "scripture": "For this reason, they are before the throne of God and serve Him day and night in His temple; and the One seated on the throne will spread His tabernacle over them.",
    "lines": [
     {
-     "text": "Because the Lamb's blood washed these people, they are before the throne of God.",
+     "text": "For this reason they are before the throne of God.",
      "indices": [
       0,
       1,
@@ -694,7 +772,7 @@
      ]
     },
     {
-     "text": "These people serve God day and night in His temple.",
+     "text": "They serve God day and night in His temple.",
      "indices": [
       10,
       11,
@@ -708,7 +786,13 @@
      ]
     },
     {
-     "text": "The One sitting on the throne will spread His tent over these people.",
+     "text": "A tabernacle is a tent where God lives among His people.",
+     "indices": [
+      29
+     ]
+    },
+    {
+     "text": "The One seated on the throne will spread His tabernacle over them.",
      "indices": [
       19,
       20,
@@ -724,19 +808,6 @@
       30,
       31
      ]
-    },
-    {
-     "text": "Tent — skene, like the tabernacle where God lived among Israel in the desert.",
-     "indices": [
-      29
-     ]
-    },
-    {
-     "text": "John wrote that the Word became flesh and pitched His tent among us, and here God shelters His people forever.",
-     "indices": [
-      27,
-      29
-     ]
     }
    ]
   },
@@ -747,13 +818,18 @@
    "scripture": "‘Never again will they hunger, and never will they thirst; nor will the sun beat down upon them, nor any scorching heat.’",
    "lines": [
     {
-     "text": "The elder said, “These people will never be hungry again, and they will never be thirsty again.”",
+     "text": "Never again will they hunger.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Never again will they thirst.",
+     "indices": [
       5,
       6,
       7,
@@ -762,7 +838,7 @@
      ]
     },
     {
-     "text": "The elder said, “The sun will not beat down on these people, nor any burning heat.”",
+     "text": "The sun will not beat down on them.",
      "indices": [
       10,
       11,
@@ -771,27 +847,16 @@
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "No scorching, burning, heat will beat down on them.",
+     "indices": [
       18,
       19,
       20,
       21
-     ]
-    },
-    {
-     "text": "The elder is using the words of the prophet Isaiah about God bringing His people home.",
-     "indices": [
-      0,
-      4,
-      9
-     ]
-    },
-    {
-     "text": "Some of these people knew hunger, thirst, and hard heat on earth, and all of that ends with God.",
-     "indices": [
-      4,
-      9,
-      20
      ]
     }
    ]
@@ -803,7 +868,13 @@
    "scripture": "For the Lamb in the center of the throne will be their shepherd. ‘He will lead them to springs of living water,’ and ‘God will wipe away every tear from their eyes.’”",
    "lines": [
     {
-     "text": "The elder said, “The Lamb in the middle of the throne will shepherd these people.”",
+     "text": "A shepherd is someone who leads and cares for sheep.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "The Lamb in the center of the throne will be their shepherd.",
      "indices": [
       0,
       1,
@@ -821,14 +892,7 @@
      ]
     },
     {
-     "text": "The Lamb is also the Shepherd, as Jesus said, “I am the good Shepherd.”",
-     "indices": [
-      2,
-      12
-     ]
-    },
-    {
-     "text": "The elder said, “The Lamb will guide these people to springs of the water of life.”",
+     "text": "He will lead them to springs of living water.",
      "indices": [
       13,
       14,
@@ -842,7 +906,7 @@
      ]
     },
     {
-     "text": "The elder said, “God will wipe away every tear from their eyes.”",
+     "text": "God will wipe away every tear from their eyes.",
      "indices": [
       22,
       23,
@@ -854,13 +918,6 @@
       29,
       30,
       31
-     ]
-    },
-    {
-     "text": "God does not only end the sorrow, because God Himself wipes each tear away.",
-     "indices": [
-      25,
-      28
      ]
     }
    ]

@@ -8,11 +8,7 @@
    "scripture": "When they had passed through Amphipolis and Apollonia, they came to Thessalonica, where there was a Jewish synagogue.",
    "lines": [
     {
-     "text": "Amphipolis and Apollonia were towns on the Roman road west from Philippi; Thessalonica, now Thessaloniki, was the chief city of Macedonia.",
-     "indices": []
-    },
-    {
-     "text": "Paul and Silas passed through Amphipolis and Apollonia and came to Thessalonica — in Greek, “they traveled through,” and the Greek does not name the travelers.",
+     "text": "Paul and Silas passed through Amphipolis and Apollonia.",
      "indices": [
       0,
       1,
@@ -21,7 +17,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Paul and Silas came to Thessalonica.",
+     "indices": [
       8,
       9,
       10,
@@ -29,7 +30,7 @@
      ]
     },
     {
-     "text": "Thessalonica had a Jewish synagogue — in Greek, “a synagogue of the Jews.”",
+     "text": "Thessalonica had a Jewish synagogue, a meeting house for worship.",
      "indices": [
       12,
       13,
@@ -49,7 +50,7 @@
    "scripture": "As was his custom, Paul went into the synagogue, and on three Sabbaths he reasoned with them from the Scriptures, explaining and proving that the Christ had to suffer and rise from the dead. “This Jesus I am proclaiming to you is the Christ,” he declared.",
    "lines": [
     {
-     "text": "As was his custom, Paul went into the synagogue — in Greek, “went in to them”; “the synagogue” is added by the translation.",
+     "text": "It was Paul's custom to go into the synagogue.",
      "indices": [
       0,
       1,
@@ -63,7 +64,7 @@
      ]
     },
     {
-     "text": "On three Sabbaths Paul reasoned with the Jews of Thessalonica from the Scriptures.",
+     "text": "On three Sabbaths Paul reasoned with them from the Scriptures.",
      "indices": [
       9,
       10,
@@ -79,7 +80,7 @@
      ]
     },
     {
-     "text": "Paul was explaining and proving that the Christ had to suffer and rise from the dead — in Greek, explaining is “opening,” the same word as the Lord who “opened Lydia’s heart” (16:14), and proving is “setting before,” the same word as the jailer who “set a meal before them” (16:34).",
+     "text": "Paul explained that the Christ, God's promised King, had to suffer.",
      "indices": [
       20,
       21,
@@ -89,7 +90,19 @@
       25,
       26,
       27,
-      28,
+      28
+     ]
+    },
+    {
+     "text": "Paul proved that the Christ had to rise from the dead.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
       29,
       30,
       31,
@@ -98,7 +111,7 @@
      ]
     },
     {
-     "text": "Paul said, “This Jesus I am proclaiming to you is the Christ” — “he declared” is added by the translation.",
+     "text": "Paul declared that Jesus, whom he proclaimed, is the Christ.",
      "indices": [
       34,
       35,
@@ -123,14 +136,19 @@
    "scripture": "Some of the Jews were persuaded and joined Paul and Silas, along with a large number of God-fearing Greeks and quite a few leading women.",
    "lines": [
     {
-     "text": "Some of the Jews of Thessalonica were persuaded and joined Paul and Silas — “the Jews” is added by the translation; the Greek says “some of them,” and joined is “were allotted to,” from the Greek word for a lot, as when “the lot fell to Matthias” (1:26).",
+     "text": "Some of the Jews were persuaded.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "They joined Paul and Silas.",
+     "indices": [
       6,
       7,
       8,
@@ -139,7 +157,7 @@
      ]
     },
     {
-     "text": "A large number of God-fearing Greeks and quite a few leading women joined Paul and Silas as well — God-fearing is the same Greek word as Lydia, “a worshiper of God” (16:14); in Greek, leading is “first,” and quite a few is “not a few.”",
+     "text": "A large number of Greeks who feared God joined them too.",
      "indices": [
       11,
       12,
@@ -149,7 +167,12 @@
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "Quite a few leading women joined them too.",
+     "indices": [
       20,
       21,
       22,
@@ -167,7 +190,7 @@
    "scripture": "The Jews, however, became jealous. So they brought in some troublemakers from the marketplace, formed a mob, and sent the city into an uproar. They raided Jason’s house in search of Paul and Silas, hoping to bring them out to the people.",
    "lines": [
     {
-     "text": "The Jews of Thessalonica became jealous — the same Greek word as in Stephen’s words, “the patriarchs were jealous of Joseph” (7:9); “however” is added by the translation.",
+     "text": "The Jews became jealous.",
      "indices": [
       0,
       1,
@@ -177,7 +200,7 @@
      ]
     },
     {
-     "text": "These Jews brought in some troublemakers from the marketplace, formed a mob, and sent the city into an uproar — in Greek, troublemakers is “evil men of the marketplace.”",
+     "text": "They brought in some troublemakers from the marketplace.",
      "indices": [
       5,
       6,
@@ -187,10 +210,20 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "They formed a mob, an angry crowd.",
+     "indices": [
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "They sent the city into an uproar, a loud disorder.",
+     "indices": [
       17,
       18,
       19,
@@ -201,7 +234,7 @@
      ]
     },
     {
-     "text": "These Jews raided Jason’s house in search of Paul and Silas, hoping to bring them out to the people — in Greek, “standing against the house of Jason, they were seeking to bring them out to the people”; “Paul and Silas” is added by the translation.",
+     "text": "They raided Jason's house, searching for Paul and Silas.",
      "indices": [
       24,
       25,
@@ -212,7 +245,12 @@
       30,
       31,
       32,
-      33,
+      33
+     ]
+    },
+    {
+     "text": "They hoped to bring Paul and Silas out to the people.",
+     "indices": [
       34,
       35,
       36,
@@ -233,11 +271,7 @@
    "scripture": "But when they could not find them, they dragged Jason and some other brothers before the city officials, shouting, “These men who have turned the world upside down have now come here, and Jason has welcomed them into his home. They are all defying Caesar’s decrees, saying that there is another king, named Jesus!”",
    "lines": [
     {
-     "text": "The city officials of Thessalonica were called politarchs, a Greek word meaning “city rulers.”",
-     "indices": []
-    },
-    {
-     "text": "When Paul and Silas could not be found, Jason and some other brothers were dragged before the city officials — dragged is the same Greek word as Paul being “dragged outside Lystra” (14:19); “other” is added by the translation.",
+     "text": "They could not find Paul and Silas.",
      "indices": [
       0,
       1,
@@ -245,7 +279,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "They dragged Jason and some other brothers before the city officials.",
+     "indices": [
       7,
       8,
       9,
@@ -260,7 +299,7 @@
      ]
     },
     {
-     "text": "The accusers shouted, “These men who have turned the world upside down have now come here” — in Greek, world is “the inhabited earth,” and turned upside down is “stirred up” or “unsettled.”",
+     "text": "They shouted that these men had turned the world upside down.",
      "indices": [
       18,
       19,
@@ -271,7 +310,12 @@
       24,
       25,
       26,
-      27,
+      27
+     ]
+    },
+    {
+     "text": "They shouted that these men had now come here.",
+     "indices": [
       28,
       29,
       30,
@@ -279,7 +323,7 @@
      ]
     },
     {
-     "text": "The accusers shouted, “And Jason has welcomed them into his home” — “into his home” is added by the translation; the Greek says “whom Jason has received.”",
+     "text": "They said Jason had welcomed these men into his home.",
      "indices": [
       32,
       33,
@@ -292,14 +336,19 @@
      ]
     },
     {
-     "text": "The accusers shouted, “They are all defying Caesar’s decrees, saying that there is another king, named Jesus!” — in Greek, decrees is dogmata, the same word as the “decisions” of the apostles and elders (16:4), and “named” is added by the translation.",
+     "text": "They said these men all defied Caesar's decrees, his laws.",
      "indices": [
       40,
       41,
       42,
       43,
       44,
-      45,
+      45
+     ]
+    },
+    {
+     "text": "They said these men claimed there is another king, named Jesus.",
+     "indices": [
       46,
       47,
       48,
@@ -319,11 +368,18 @@
    "scripture": "On hearing this, the crowd and city officials were greatly disturbed.",
    "lines": [
     {
-     "text": "On hearing this, the crowd and city officials were greatly disturbed — in Greek, “they disturbed the crowd and the city rulers who heard these things,” the same word as the letter’s “disturbed you with words” (15:24); “greatly” is added by the translation.",
+     "text": "The crowd heard this.",
      "indices": [
       0,
       1,
       2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "The crowd and the city officials were greatly disturbed.",
+     "indices": [
       3,
       4,
       5,
@@ -343,7 +399,7 @@
    "scripture": "And they collected bond from Jason and the others, and then released them.",
    "lines": [
     {
-     "text": "The city officials collected bond from Jason and the others, and then released them — in Greek, bond is “the sufficient amount,” and released is the same word as the magistrates’ order, “Release those men” (16:35).",
+     "text": "The officials collected bond, money given as a promise, from Jason and the others.",
      "indices": [
       0,
       1,
@@ -353,7 +409,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Then the officials released them.",
+     "indices": [
       9,
       10,
       11,
@@ -369,11 +430,7 @@
    "scripture": "As soon as night had fallen, the brothers sent Paul and Silas away to Berea. On arriving there, they went into the Jewish synagogue.",
    "lines": [
     {
-     "text": "Berea, now Veria in Greece, was a town about fifty miles west of Thessalonica.",
-     "indices": []
-    },
-    {
-     "text": "As soon as night had fallen, the brothers sent Paul and Silas away to Berea — in Greek, “at once, through the night,” and sent away is the same word as Barnabas and Saul “sent forth by the Holy Spirit” (13:4).",
+     "text": "When night had fallen, the brothers sent Paul and Silas away.",
      "indices": [
       0,
       1,
@@ -387,13 +444,24 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "The brothers sent Paul and Silas to Berea.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
       13,
       14
      ]
     },
     {
-     "text": "On arriving in Berea, Paul and Silas went into the Jewish synagogue — in Greek, “the synagogue of the Jews.”",
+     "text": "In Berea, Paul and Silas went into the Jewish synagogue.",
      "indices": [
       15,
       16,
@@ -415,7 +483,7 @@
    "scripture": "Now the Bereans were more noble-minded than the Thessalonians, for they received the message with great eagerness and examined the Scriptures every day to see if these teachings were true.",
    "lines": [
     {
-     "text": "The Jews of Berea were more noble-minded than the Thessalonians — “the Bereans” is added by the translation; the Greek says “these,” and noble-minded is “well-born.”",
+     "text": "The Bereans were more noble-minded than the Thessalonians.",
      "indices": [
       0,
       1,
@@ -430,7 +498,7 @@
      ]
     },
     {
-     "text": "The Jews of Berea received the message with great eagerness — in Greek, “received the word with all eagerness,” as when “the Gentiles also had received the word of God” (11:1).",
+     "text": "The Bereans received the message with great eagerness.",
      "indices": [
       10,
       11,
@@ -443,14 +511,19 @@
      ]
     },
     {
-     "text": "The Jews of Berea examined the Scriptures every day to see if these teachings were true — examined is the same Greek word as Peter’s “if we are being examined today” (4:9), and the Greek says “whether these things were so.”",
+     "text": "The Bereans examined the Scriptures every day.",
      "indices": [
       18,
       19,
       20,
       21,
       22,
-      23,
+      23
+     ]
+    },
+    {
+     "text": "They checked to see if these teachings were true.",
+     "indices": [
       24,
       25,
       26,
@@ -469,7 +542,7 @@
    "scripture": "As a result, many of them believed, along with quite a few prominent Greek women and men.",
    "lines": [
     {
-     "text": "As a result, many of the Jews of Berea believed — in Greek, “many of them, then, believed.”",
+     "text": "As a result, many of the Bereans believed.",
      "indices": [
       0,
       1,
@@ -481,7 +554,7 @@
      ]
     },
     {
-     "text": "Quite a few prominent Greek women and men believed as well — prominent is the same Greek word as “the religious women of prominence” in Pisidian Antioch (13:50), and quite a few is “not a few.”",
+     "text": "Quite a few prominent Greek women believed.",
      "indices": [
       7,
       8,
@@ -490,7 +563,19 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "Quite a few prominent Greek men believed.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
       15,
       16
      ]
@@ -504,7 +589,7 @@
    "scripture": "But when the Jews from Thessalonica learned that Paul was also proclaiming the word of God in Berea, they went there themselves to incite and agitate the crowds.",
    "lines": [
     {
-     "text": "The Jews from Thessalonica learned that Paul was also proclaiming the word of God in Berea — in Greek, “the word of God was proclaimed by Paul.”",
+     "text": "The Jews from Thessalonica learned that Paul was proclaiming God's word in Berea.",
      "indices": [
       0,
       1,
@@ -527,12 +612,17 @@
      ]
     },
     {
-     "text": "The Jews from Thessalonica went to Berea to incite and agitate the crowds — in Greek, “they came there too, shaking and disturbing the crowds”; shaking is the same word as the prison foundations being “shaken” (16:26), and disturbing is the same word as the crowd and city officials of Thessalonica being “disturbed” (17:8); “themselves” is added by the translation.",
+     "text": "These Jews went to Berea themselves.",
      "indices": [
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "They went to incite and agitate the crowds, to stir them up.",
+     "indices": [
       22,
       23,
       24,
@@ -550,7 +640,7 @@
    "scripture": "The brothers immediately sent Paul to the coast, but Silas and Timothy remained in Berea.",
    "lines": [
     {
-     "text": "The brothers in Berea immediately sent Paul to the coast — in Greek, “sent Paul off to go as far as the sea,” the same word as the brothers who “sent him off to Tarsus” (9:30).",
+     "text": "The brothers immediately sent Paul to the coast.",
      "indices": [
       0,
       1,
@@ -563,7 +653,7 @@
      ]
     },
     {
-     "text": "Silas and Timothy remained in Berea — in Greek, “remained there.”",
+     "text": "Silas and Timothy remained in Berea.",
      "indices": [
       8,
       9,
@@ -583,16 +673,17 @@
    "scripture": "Those who escorted Paul brought him to Athens and then returned with instructions for Silas and Timothy to join him as soon as possible.",
    "lines": [
     {
-     "text": "Athens, the capital of modern Greece, was the most famous city of ancient Greece, known for its philosophers and its temples.",
-     "indices": []
-    },
-    {
-     "text": "The men who escorted Paul brought him as far as Athens — in Greek, escorted is “conducted.”",
+     "text": "Some men escorted Paul.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "They brought Paul to Athens.",
+     "indices": [
       4,
       5,
       6,
@@ -600,7 +691,7 @@
      ]
     },
     {
-     "text": "The men who escorted Paul returned with instructions for Silas and Timothy to join him as soon as possible — in Greek, instructions is “a command,” and returned is “went away.”",
+     "text": "Then they returned with instructions for Silas and Timothy.",
      "indices": [
       8,
       9,
@@ -610,7 +701,12 @@
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "Silas and Timothy were to join Paul as soon as possible.",
+     "indices": [
       17,
       18,
       19,
@@ -629,7 +725,7 @@
    "scripture": "While Paul was waiting for them in Athens, he was deeply disturbed in his spirit to see that the city was full of idols.",
    "lines": [
     {
-     "text": "Paul was waiting for Silas and Timothy in Athens.",
+     "text": "Paul waited for Silas and Timothy in Athens.",
      "indices": [
       0,
       1,
@@ -642,15 +738,8 @@
      ]
     },
     {
-     "text": "Paul was deeply disturbed in his spirit to see that the city was full of idols — in Greek, “his spirit was provoked within him,” from the same root as paroxysmos, the “disagreement” between Paul and Barnabas (15:39).",
+     "text": "Paul saw that the city was full of idols.",
      "indices": [
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
       15,
       16,
       17,
@@ -660,6 +749,18 @@
       21,
       22,
       23
+     ]
+    },
+    {
+     "text": "Paul was deeply disturbed in his spirit.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
      ]
     }
    ]
@@ -671,7 +772,7 @@
    "scripture": "So he reasoned in the synagogue with the Jews and God-fearing Gentiles, and in the marketplace with those he met each day.",
    "lines": [
     {
-     "text": "So in Athens Paul reasoned in the synagogue with the Jews and God-fearing Gentiles — reasoned is the same Greek word as Paul who “reasoned with the Jews of Thessalonica from the Scriptures” (17:2), and God-fearing is the same word as Lydia, “a worshiper of God” (16:14); “Gentiles” is added by the translation.",
+     "text": "So Paul reasoned in the synagogue with the Jews.",
      "indices": [
       0,
       1,
@@ -681,7 +782,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Paul reasoned with the Gentiles, people who were not Jews, who feared God.",
+     "indices": [
       9,
       10,
       11,
@@ -689,7 +795,7 @@
      ]
     },
     {
-     "text": "Paul also reasoned in the marketplace of Athens with those he met each day — in Greek, marketplace is “agora,” the city’s open square, and those he met is “those who happened to be there.”",
+     "text": "Paul reasoned in the marketplace each day with those he met.",
      "indices": [
       13,
       14,
@@ -712,15 +818,16 @@
    "scripture": "Some Epicurean and Stoic philosophers also began to debate with him. Some of them asked, “What is this babbler trying to say?” Others said, “He seems to be advocating foreign gods.” They said this because Paul was proclaiming the good news of Jesus and the resurrection.",
    "lines": [
     {
-     "text": "The Epicureans were followers of the Greek philosopher Epicurus, who taught that the gods are distant and that the aim of life is a quiet pleasure free from pain and fear.",
-     "indices": []
+     "text": "Epicureans and Stoics were two groups of Greek thinkers.",
+     "indices": [
+      1,
+      2,
+      3,
+      4
+     ]
     },
     {
-     "text": "The Stoics were followers of the Greek philosopher Zeno, who taught that one divine reason runs through all things and that a person should live in agreement with it.",
-     "indices": []
-    },
-    {
-     "text": "Some Epicurean and Stoic philosophers also began to debate with Paul in Athens — in Greek, debate is “to throw together,” to meet in argument.",
+     "text": "Some Epicurean and Stoic philosophers began to debate with Paul.",
      "indices": [
       0,
       1,
@@ -736,7 +843,7 @@
      ]
     },
     {
-     "text": "Some of the philosophers asked, “What is this babbler trying to say?” — in Greek, babbler is spermologos, “seed-picker,” a bird that pecks up seeds, used of a man who picks up scraps of learning.",
+     "text": "Some asked, \"What is this babbler, this man who talks nonsense, trying to say?\"",
      "indices": [
       11,
       12,
@@ -752,7 +859,7 @@
      ]
     },
     {
-     "text": "Other philosophers said, “He seems to be advocating foreign gods” — in Greek, advocating is “a proclaimer,” and gods is daimonia, “divinities.”",
+     "text": "Others said Paul seemed to be advocating foreign gods.",
      "indices": [
       22,
       23,
@@ -766,7 +873,7 @@
      ]
     },
     {
-     "text": "The philosophers said this because Paul was proclaiming the good news of Jesus and the resurrection — in Greek, “he was announcing as good news Jesus and the resurrection.”",
+     "text": "They said this because Paul proclaimed the good news of Jesus.",
      "indices": [
       31,
       32,
@@ -779,7 +886,15 @@
       39,
       40,
       41,
-      42,
+      42
+     ]
+    },
+    {
+     "text": "Paul proclaimed the resurrection, the rising from the dead.",
+     "indices": [
+      35,
+      36,
+      37,
       43,
       44,
       45
@@ -794,11 +909,13 @@
    "scripture": "So they took Paul and brought him to the Areopagus, where they asked him, “May we know what this new teaching is that you are presenting?",
    "lines": [
     {
-     "text": "The Areopagus, in Greek “the hill of Ares,” was a rocky hill in Athens and the name of the city’s ancient council that met there.",
-     "indices": []
+     "text": "The Areopagus was a council that met in Athens.",
+     "indices": [
+      9
+     ]
     },
     {
-     "text": "So Paul was taken and brought to the Areopagus — in Greek, took is “took hold of,” the same word as the slave girl’s owners who “seized Paul and Silas” (16:19).",
+     "text": "They took Paul and brought him to the Areopagus.",
      "indices": [
       0,
       1,
@@ -813,7 +930,7 @@
      ]
     },
     {
-     "text": "At the Areopagus, Paul was asked, “May we know what this new teaching is that you are presenting?” — in Greek, presenting is “being spoken by you.”",
+     "text": "They asked to know the new teaching that Paul was presenting.",
      "indices": [
       10,
       11,
@@ -842,7 +959,7 @@
    "scripture": "For you are bringing some strange notions to our ears, and we want to know what they mean.”",
    "lines": [
     {
-     "text": "At the Areopagus, Paul was told, “You are bringing some strange notions to our ears” — in Greek, “strange things,” from the same root as the “foreign” gods some philosophers said Paul was advocating (17:18); “notions” is added by the translation.",
+     "text": "They said Paul was bringing strange notions, strange ideas, to their ears.",
      "indices": [
       0,
       1,
@@ -857,7 +974,7 @@
      ]
     },
     {
-     "text": "At the Areopagus, Paul was also told, “We want to know what these things mean.”",
+     "text": "They wanted to know what these ideas mean.",
      "indices": [
       10,
       11,
@@ -878,7 +995,7 @@
    "scripture": "Now all the Athenians and foreigners who lived there spent their time doing nothing more than hearing and articulating new ideas.",
    "lines": [
     {
-     "text": "All the Athenians and the foreigners who lived in Athens spent their time doing nothing more than hearing and telling new ideas — in Greek, “telling or hearing something newer,” and foreigners is xenoi, the same root as the “foreign” gods (17:18).",
+     "text": "The Athenians and the foreigners who lived there spent their time on new ideas.",
      "indices": [
       0,
       1,
@@ -892,6 +1009,13 @@
       9,
       10,
       11,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "They did nothing more than hear and talk about new ideas.",
+     "indices": [
       12,
       13,
       14,
@@ -912,7 +1036,7 @@
    "scripture": "Then Paul stood up in the meeting of the Areopagus and said, “Men of Athens, I see that in every way you are very religious.",
    "lines": [
     {
-     "text": "Then Paul stood up in the meeting of the Areopagus and said — in Greek, “stood in the middle of the Areopagus”; “the meeting of” is added by the translation.",
+     "text": "Paul stood up in the meeting of the Areopagus.",
      "indices": [
       0,
       1,
@@ -923,14 +1047,14 @@
       6,
       7,
       8,
-      9,
-      10,
-      11
+      9
      ]
     },
     {
-     "text": "Paul said, “Men of Athens, I see that in every way you are very religious” — in Greek, very religious is deisidaimonesterous, “more fearful of divinities,” from the same root as daimonia, the “divinities” some philosophers said Paul was proclaiming (17:18).",
+     "text": "Paul said, \"Men of Athens, I see that in every way you are very religious.\"",
      "indices": [
+      10,
+      11,
       12,
       13,
       14,
@@ -955,7 +1079,7 @@
    "scripture": "For as I walked around and examined your objects of worship, I even found an altar with this inscription: TO AN UNKNOWN GOD. Therefore what you worship as something unknown, I now proclaim to you.",
    "lines": [
     {
-     "text": "Paul told the men of Athens, “As I walked around and examined your objects of worship, I even found an altar with this inscription: TO AN UNKNOWN GOD” — in Greek, objects of worship is sebasmata, from the same root as “God-fearing” (17:17).",
+     "text": "Paul walked around and examined the objects the Athenians worshiped.",
      "indices": [
       0,
       1,
@@ -967,7 +1091,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Paul found an altar with the words TO AN UNKNOWN GOD.",
+     "indices": [
       11,
       12,
       13,
@@ -983,7 +1112,7 @@
      ]
     },
     {
-     "text": "Paul told the men of Athens, “What you worship as something unknown, I now proclaim to you” — in Greek, “what you worship not knowing, this I proclaim to you,” and not knowing is from the same root as “unknown” on the altar; “now” is added by the translation.",
+     "text": "Paul now proclaimed to them what they worshiped as unknown.",
      "indices": [
       23,
       24,
@@ -1008,7 +1137,7 @@
    "scripture": "The God who made the world and everything in it is the Lord of heaven and earth and does not live in temples made by human hands.",
    "lines": [
     {
-     "text": "Paul told the men of Athens, “The God who made the world and everything in it is the Lord of heaven and earth” — like Barnabas and Paul at Lystra, who said the living God is the One “who made heaven and earth and sea and everything in them” (14:15).",
+     "text": "God made the world and everything in it.",
      "indices": [
       0,
       1,
@@ -1019,7 +1148,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "God is the Lord of heaven and earth.",
+     "indices": [
       10,
       11,
       12,
@@ -1030,7 +1164,7 @@
      ]
     },
     {
-     "text": "Paul told the men of Athens that God “does not live in temples made by human hands” — in Greek, made by human hands is one word, “hand-made,” the same word as Stephen’s “the Most High does not dwell in houses made by human hands” (7:48).",
+     "text": "God does not live in temples made by human hands.",
      "indices": [
       17,
       18,
@@ -1053,7 +1187,7 @@
    "scripture": "Nor is He served by human hands, as if He needed anything, because He Himself gives everyone life and breath and everything else.",
    "lines": [
     {
-     "text": "Paul told the men of Athens that God “is not served by human hands, as if He needed anything” — in Greek, served is therapeuetai, the word behind English “therapy,” elsewhere used for healing.",
+     "text": "God is not served by human hands as if He needed anything.",
      "indices": [
       0,
       1,
@@ -1070,7 +1204,7 @@
      ]
     },
     {
-     "text": "Paul told the men of Athens that God “Himself gives everyone life and breath and everything else” — in Greek, “all things”; “else” is added by the translation.",
+     "text": "God Himself gives everyone life and breath.",
      "indices": [
       12,
       13,
@@ -1079,7 +1213,14 @@
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "God gives everyone everything else.",
+     "indices": [
+      15,
+      16,
       20,
       21,
       22
@@ -1094,7 +1235,7 @@
    "scripture": "From one man He made every nation of men, that they should inhabit the whole earth; and He determined their appointed times and the boundaries of their lands.",
    "lines": [
     {
-     "text": "Paul told the men of Athens, “From one man God made every nation of men, that they should inhabit the whole earth” — in Greek, “from one”; “man” is added by the translation, and the whole earth is “all the face of the earth.”",
+     "text": "From one man God made every nation of men.",
      "indices": [
       0,
       1,
@@ -1104,7 +1245,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "God made them to live on the whole earth.",
+     "indices": [
       9,
       10,
       11,
@@ -1115,14 +1261,19 @@
      ]
     },
     {
-     "text": "Paul told the men of Athens that God “determined their appointed times and the boundaries of their lands” — determined is the same Greek word as Jesus, “the One appointed by God to judge the living and the dead” (10:42), and lands is “dwelling.”",
+     "text": "God determined their appointed times.",
      "indices": [
       16,
       17,
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "God determined the boundaries of their lands.",
+     "indices": [
       22,
       23,
       24,
@@ -1140,7 +1291,7 @@
    "scripture": "God intended that they would seek Him and perhaps reach out for Him and find Him, though He is not far from each one of us.",
    "lines": [
     {
-     "text": "Paul told the men of Athens that God made the nations “to seek God, and perhaps reach out for Him and find Him” — in Greek, the verse begins “to seek God”; “God intended” is added by the translation, and reach out for is “grope for,” to feel for in the dark.",
+     "text": "God intended that people would seek Him.",
      "indices": [
       0,
       1,
@@ -1148,7 +1299,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "God intended that they might reach out for Him and find Him.",
+     "indices": [
       7,
       8,
       9,
@@ -1161,7 +1317,7 @@
      ]
     },
     {
-     "text": "Paul told the men of Athens that God “is not far from each one of us.”",
+     "text": "God is not far from each one of us.",
      "indices": [
       16,
       17,
@@ -1184,7 +1340,7 @@
    "scripture": "‘For in Him we live and move and have our being.’ As some of your own poets have said, ‘We are His offspring.’",
    "lines": [
     {
-     "text": "Paul told the men of Athens, “In Him we live and move and have our being” — in Greek, have our being is simply “are.”",
+     "text": "In God we live and move and have our being.",
      "indices": [
       0,
       1,
@@ -1200,11 +1356,7 @@
      ]
     },
     {
-     "text": "Aratus was a Greek poet from Cilicia, the region of Paul’s home city of Tarsus, who wrote a poem about the stars about three hundred years before Paul.",
-     "indices": []
-    },
-    {
-     "text": "Paul told the men of Athens, “As some of your own poets have said, ‘We are His offspring’” — these words are in the opening lines of the poem by Aratus, and offspring is genos, “race” or “kind.”",
+     "text": "Some of the Athenians' own poets said, \"We are His offspring, His children.\"",
      "indices": [
       11,
       12,
@@ -1229,13 +1381,18 @@
    "scripture": "Therefore, being offspring of God, we should not think that the Divine Being is like gold or silver or stone, an image formed by man’s skill and imagination.",
    "lines": [
     {
-     "text": "Paul told the men of Athens, “Being offspring of God, we should not think that the Divine Being is like gold or silver or stone” — in Greek, the Divine Being is to theion, “the divine,” and offspring is genos, the word from the poem by Aratus (17:28).",
+     "text": "We are offspring of God.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "So we should not think God is like gold or silver or stone.",
+     "indices": [
       5,
       6,
       7,
@@ -1254,7 +1411,7 @@
      ]
     },
     {
-     "text": "Paul told the men of Athens that the Divine Being is not like “an image formed by man’s skill and imagination” — in Greek, image is charagma, “an engraved mark,” and skill is technē, the word behind English “technique.”",
+     "text": "God is not like an image formed by man's skill and imagination.",
      "indices": [
       20,
       21,
@@ -1275,7 +1432,7 @@
    "scripture": "Although God overlooked the ignorance of earlier times, He now commands all people everywhere to repent.",
    "lines": [
     {
-     "text": "Paul told the men of Athens that God overlooked the times of ignorance — in Greek, ignorance is agnoia, from the same root as the altar “TO AN UNKNOWN GOD” (17:23), and the same word as Peter’s “you acted in ignorance” (3:17); “earlier” is added by the translation.",
+     "text": "God overlooked the ignorance of earlier times.",
      "indices": [
       0,
       1,
@@ -1288,7 +1445,7 @@
      ]
     },
     {
-     "text": "Paul told the men of Athens that God “now commands all people everywhere to repent.”",
+     "text": "Now God commands all people everywhere to repent, to turn back to God.",
      "indices": [
       8,
       9,
@@ -1309,59 +1466,7 @@
    "scripture": "For He has set a day when He will judge the world with justice by the Man He has appointed. He has given proof of this to everyone by raising Him from the dead.”",
    "lines": [
     {
-     "text": "Paul told the men of Athens that God “has set a day when He will judge the world with justice by the Man He has appointed” — in Greek, world is “the inhabited earth,” and appointed is the same word as Jesus, “the One appointed by God to judge the living and the dead” (10:42).",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19
-     ]
-    },
-    {
-     "text": "Paul told the men of Athens that God “has given proof of this to everyone by raising Him from the dead” — in Greek, proof is pistis, the word usually translated “faith.”",
-     "indices": [
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "32"
-   ],
-   "scripture": "When they heard about the resurrection of the dead, some began to mock him, but others said, “We want to hear you again on this topic.”",
-   "lines": [
-    {
-     "text": "When the men at the Areopagus heard about the resurrection of the dead, some of them began to mock Paul — in Greek, “some sneered.”",
+     "text": "God has set a day when He will judge the world with justice.",
      "indices": [
       0,
       1,
@@ -1380,7 +1485,74 @@
      ]
     },
     {
-     "text": "Other men at the Areopagus said to Paul, “We want to hear you again on this topic” — in Greek, “we will hear you about this again”; “want to” is added by the translation.",
+     "text": "God will judge by the Man He has appointed.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "God has given proof of this to everyone.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "God raised this Man from the dead.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "32"
+   ],
+   "scripture": "When they heard about the resurrection of the dead, some began to mock him, but others said, “We want to hear you again on this topic.”",
+   "lines": [
+    {
+     "text": "The people heard Paul speak about the resurrection of the dead.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Some began to mock Paul.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Others wanted to hear Paul again on this topic.",
      "indices": [
       14,
       15,
@@ -1405,7 +1577,7 @@
    "scripture": "At that, Paul left the Areopagus.",
    "lines": [
     {
-     "text": "At that, Paul left the Areopagus — in Greek, “Paul went out from their midst,” the middle of the Areopagus where Paul had stood (17:22).",
+     "text": "Then Paul left the Areopagus.",
      "indices": [
       0,
       1,
@@ -1424,7 +1596,7 @@
    "scripture": "But some joined him and believed, including Dionysius the Areopagite, a woman named Damaris, and others who were with them.",
    "lines": [
     {
-     "text": "But some men in Athens joined Paul and believed — joined is the same Greek word as Saul who “tried to join the disciples” in Jerusalem (9:26).",
+     "text": "Some people joined Paul and believed.",
      "indices": [
       0,
       1,
@@ -1435,20 +1607,26 @@
      ]
     },
     {
-     "text": "An Areopagite was a member of the Areopagus council of Athens.",
-     "indices": []
-    },
-    {
-     "text": "Those who believed in Athens included Dionysius the Areopagite, a woman named Damaris, and others with them.",
+     "text": "Dionysius, a member of the Areopagus, believed.",
      "indices": [
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "A woman named Damaris believed.",
+     "indices": [
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Others who were with them believed too.",
+     "indices": [
       14,
       15,
       16,

@@ -8,7 +8,7 @@
    "scripture": "A song of ascents.",
    "lines": [
     {
-     "text": "The psalm’s title says, “A song of ascents.” — in Hebrew, “shîr hammaʿălôt,” a song of the goings-up. Psalm 127 said God gives the house and the children. This ninth song of the road paints that blessing: a home and a table full of life.",
+     "text": "This is a song of ascents, a song sung going up to Jerusalem.",
      "indices": [
       0,
       1,
@@ -25,7 +25,7 @@
    "scripture": "Blessed are all who fear the LORD, who walk in His ways!",
    "lines": [
     {
-     "text": "The psalm says, “Blessed are all who fear the LORD, who walk in His ways!” — in Hebrew, “ʾashrê kol-yerēʾ yhwh hahōlēk bidrākāyw,” how happy everyone who fears the LORD, who walks in His ways. To fear the LORD is to honor Him with awe. That fear shows in how a person walks. It is for “all,” not just a few.",
+     "text": "Blessed are all who fear the LORD.",
      "indices": [
       0,
       1,
@@ -33,7 +33,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "They walk in His ways.",
+     "indices": [
       7,
       8,
       9,
@@ -50,7 +55,7 @@
    "scripture": "For when you eat the fruit of your labor, blessings and prosperity will be yours.",
    "lines": [
     {
-     "text": "The psalm says, “For when you eat the fruit of your labor, blessings and prosperity will be yours.” — in Hebrew, “yegîaʿ kappêkā kî tōʾkēl ʾashrêkā weṭôb lāk,” the toil of your hands you will surely eat; happy are you, and it will be good for you. A curse was working and having others take your harvest. The blessing is simple: you get to enjoy what you worked for.",
+     "text": "You will eat the fruit of your labor, your work.",
      "indices": [
       0,
       1,
@@ -60,7 +65,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Blessings and prosperity will be yours.",
+     "indices": [
       9,
       10,
       11,
@@ -78,7 +88,7 @@
    "scripture": "Your wife will be like a fruitful vine flourishing within your house, your sons like olive shoots sitting around your table.",
    "lines": [
     {
-     "text": "The psalm says, “Your wife will be like a fruitful vine flourishing within your house,” — in Hebrew, “ʾeshtekā kegepen pōriyyāh beyarketê bêtekā,” your wife like a fruitful vine in the inner parts of your house. A vine gives grapes, shade and joy. She is the life at the heart of the home.",
+     "text": "Your wife will be like a fruitful vine within your house.",
      "indices": [
       0,
       1,
@@ -95,7 +105,7 @@
      ]
     },
     {
-     "text": "The psalm says, “your sons like olive shoots sitting around your table.” — in Hebrew, “bānêkā kishtilê zêtîm sābîb leshulḥānekā,” your sons like olive plants all around your table. New shoots grow up around an old olive tree. The children at the table are the family’s future, growing strong.",
+     "text": "Your sons will be like young olive shoots around your table.",
      "indices": [
       12,
       13,
@@ -117,7 +127,7 @@
    "scripture": "In this way indeed shall blessing come to the man who fears the LORD.",
    "lines": [
     {
-     "text": "The psalm says, “In this way indeed shall blessing come to the man who fears the LORD.” — in Hebrew, “hinnēh kî-kēn yeborak gāber yerēʾ yhwh,” look, for so will the man be blessed who fears the LORD. This is a picture of how God loves to bless. It does not mean every faithful person will have this exact home. The root of every blessing is the fear of the LORD.",
+     "text": "This is how blessing will come to the man who fears the LORD.",
      "indices": [
       0,
       1,
@@ -145,7 +155,13 @@
    "scripture": "May the LORD bless you from Zion, that you may see the prosperity of Jerusalem all the days of your life, that you may see your children’s children. Peace be upon Israel!",
    "lines": [
     {
-     "text": "The psalm says, “May the LORD bless you from Zion, that you may see the prosperity of Jerusalem all the days of your life,” — in Hebrew, “yebārekekā yhwh mitstsiyyôn ûrʾēh beṭûb yerûshālāim kōl yemê ḥayyêkā,” may the LORD bless you from Zion, and see the good of Jerusalem all the days of your life. Now the blessing widens from one home to the whole city. A family’s good is tied to the good of God’s people.",
+     "text": "Zion is Jerusalem.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "May the LORD bless you from Zion.",
      "indices": [
       0,
       1,
@@ -153,7 +169,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "May you see the prosperity of Jerusalem all the days of your life.",
+     "indices": [
       7,
       8,
       9,
@@ -171,7 +192,7 @@
      ]
     },
     {
-     "text": "The psalm says, “that you may see your children’s children. Peace be upon Israel!” — in Hebrew, “ûrʾēh-bānîm lebānêkā shālôm ʿal-yiśrāʾēl,” and see sons of your sons; peace upon Israel. A long life that sees grandchildren was a great gift. The song closes with the same blessing as Psalm 125: peace on all God’s people.",
+     "text": "May you see your children's children.",
      "indices": [
       21,
       22,
@@ -179,7 +200,12 @@
       24,
       25,
       26,
-      27,
+      27
+     ]
+    },
+    {
+     "text": "Peace be upon Israel!",
+     "indices": [
       28,
       29,
       30,

@@ -8,15 +8,25 @@
    "scripture": "The LORD reigns, let the earth rejoice; let the distant shores be glad.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD reigns, let the earth rejoice; let the distant shores be glad.” — in Hebrew, “yhwh mālāk tāgēl hāʾārets yiśmeḥû ʾiyyîm rabbîm,” the LORD is King; let the earth rejoice; let the many coastlands be glad. The far islands were the ends of the known world. Even they have reason for joy, because the LORD is King.",
+     "text": "The LORD reigns.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "Let the earth rejoice.",
+     "indices": [
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Let the distant shores be glad.",
+     "indices": [
       7,
       8,
       9,
@@ -34,13 +44,25 @@
    "scripture": "Clouds and darkness surround Him; righteousness and justice are His throne’s foundation.",
    "lines": [
     {
-     "text": "The psalm says, “Clouds and darkness surround Him; righteousness and justice are His throne’s foundation.” — in Hebrew, “ʿānān waʿărāpel sebîbāyw tsedeq ûmishpāṭ mekôn kisʾô,” cloud and thick darkness are around Him; righteousness and justice are the base of His throne. God is hidden and fearsome. Yet His rule stands on what is right. Compare “Righteousness and justice are the foundation of Your throne” (89:14).",
+     "text": "Clouds and darkness surround the LORD.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "The LORD has a throne.",
+     "indices": [
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Righteousness and justice are His throne's foundation.",
+     "indices": [
       5,
       6,
       7,
@@ -59,12 +81,17 @@
    "scripture": "Fire goes before Him and consumes His foes on every side.",
    "lines": [
     {
-     "text": "The psalm says, “Fire goes before Him and consumes His foes on every side.” — in Hebrew, “ʾēsh lepānāyw tēlēk ûtelahēṭ sābîb tsārāyw,” fire walks before Him and burns up His foes all around. Fire is a picture of God’s holiness. What stands against Him cannot last.",
+     "text": "Fire goes before Him.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Fire consumes His foes on every side.",
+     "indices": [
       4,
       5,
       6,
@@ -83,13 +110,18 @@
    "scripture": "His lightning illuminates the world; the earth sees and trembles.",
    "lines": [
     {
-     "text": "The psalm says, “His lightning illuminates the world; the earth sees and trembles.” — in Hebrew, “hēʾîrû berāqāyw tēbēl rāʾătāh wattāḥēl hāʾārets,” His lightnings lit up the world; the earth saw and writhed. Like a storm at night, His coming lights up everything at once.",
+     "text": "His lightning illuminates, lights up, the world.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "The earth sees and trembles.",
+     "indices": [
       5,
       6,
       7,
@@ -106,7 +138,7 @@
    "scripture": "The mountains melt like wax at the presence of the LORD, before the Lord of all the earth.",
    "lines": [
     {
-     "text": "The psalm says, “The mountains melt like wax at the presence of the LORD, before the Lord of all the earth.” — in Hebrew, “hārîm kaddônag nāmassû millipnê yhwh millipnê ʾădôn kol-hāʾārets,” mountains melted like wax before the LORD, before the Lord of all the earth. The hardest things on earth go soft before Him.",
+     "text": "The mountains melt like wax at the presence of the LORD.",
      "indices": [
       0,
       1,
@@ -118,7 +150,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "The LORD is the Lord of all the earth.",
+     "indices": [
       11,
       12,
       13,
@@ -137,13 +174,18 @@
    "scripture": "The heavens proclaim His righteousness; all the peoples see His glory.",
    "lines": [
     {
-     "text": "The psalm says, “The heavens proclaim His righteousness; all the peoples see His glory.” — in Hebrew, “higgîdû hashshāmayim tsidqô werāʾû kol-hāʿammîm kebôdô,” the heavens told His righteousness, and all the peoples saw His glory. The sky is like a herald. What it shows, every nation can see.",
+     "text": "The heavens proclaim His righteousness.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "All the peoples see His glory.",
+     "indices": [
       5,
       6,
       7,
@@ -161,7 +203,14 @@
    "scripture": "All worshipers of images are put to shame— those who boast in idols. Worship Him, all you gods!",
    "lines": [
     {
-     "text": "The psalm says, “All worshipers of images are put to shame those who boast in idols.” — in Hebrew, “yēbōshû kol-ʿōbdê pesel hammithallelîm bāʾĕlîlîm,” ashamed are all who serve a carved image, who boast in nothings. When the true King appears, trust in idols looks foolish. Compare “For all the gods of the nations are idols” (96:5).",
+     "text": "Idols and images are false gods made by people.",
+     "indices": [
+      3,
+      12
+     ]
+    },
+    {
+     "text": "All worshipers of images are put to shame.",
      "indices": [
       0,
       1,
@@ -170,7 +219,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Those who boast in idols are put to shame.",
+     "indices": [
       8,
       9,
       10,
@@ -179,7 +233,7 @@
      ]
     },
     {
-     "text": "The psalm says, “Worship Him, all you gods!” — in Hebrew, “hishtaḥăwû-lô kol-ʾĕlōhîm,” bow down to Him, all gods. Readers differ on “ʾĕlōhîm” here: heavenly beings, or the so-called gods of the nations. Either way, everything called divine must bow to the LORD.",
+     "text": "All you gods, worship Him!",
      "indices": [
       13,
       14,
@@ -197,24 +251,35 @@
    "scripture": "Zion hears and rejoices, and the towns of Judah exult because of Your judgments, O LORD.",
    "lines": [
     {
-     "text": "The psalm says, “Zion hears and rejoices, and the towns of Judah exult because of Your judgments, O LORD.” — in Hebrew, “shāmeʿāh wattiśmaḥ tsiyyôn wattāgēlnāh benôt yehûdāh lemaʿan mishpāṭêkā yhwh,” Zion heard and was glad, and the daughters of Judah rejoiced because of Your judgments, LORD. “Daughters of Judah” means its towns. God’s people are glad when He judges, because He judges rightly.",
+     "text": "Zion is the city of God.",
+     "indices": [
+      0
+     ]
+    },
+    {
+     "text": "Zion hears and rejoices because of the LORD's judgments.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
       10,
       11,
       12,
       13,
       14,
       15
+     ]
+    },
+    {
+     "text": "The towns of Judah exult, rejoice greatly.",
+     "indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
      ]
     }
    ]
@@ -226,7 +291,7 @@
    "scripture": "For You, O LORD, are Most High over all the earth; You are exalted far above all gods.",
    "lines": [
     {
-     "text": "The psalm says, “For You, O LORD, are Most High over all the earth; You are exalted far above all gods.” — in Hebrew, “kî-ʾattāh yhwh ʿelyôn ʿal-kol-hāʾārets meʾōd naʿălêtā ʿal-kol-ʾĕlōhîm,” for You, LORD, are Most High over all the earth; You are lifted very high over all gods. There is no rival close to Him. He is “far above.”",
+     "text": "The LORD is Most High over all the earth.",
      "indices": [
       0,
       1,
@@ -238,7 +303,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "The LORD is exalted far above all gods.",
+     "indices": [
       11,
       12,
       13,
@@ -257,7 +327,7 @@
    "scripture": "Hate evil, O you who love the LORD! He preserves the souls of His saints; He delivers them from the hand of the wicked.",
    "lines": [
     {
-     "text": "The psalm says, “Hate evil, O you who love the LORD!” — in Hebrew, “ʾōhăbê yhwh śinʾû rāʿ,” lovers of the LORD, hate evil. Loving God and hating evil go together. You cannot love Him and be at peace with what He hates.",
+     "text": "You who love the LORD, hate evil!",
      "indices": [
       0,
       1,
@@ -270,7 +340,13 @@
      ]
     },
     {
-     "text": "The psalm says, “He preserves the souls of His saints; He delivers them from the hand of the wicked.” — in Hebrew, “shōmēr napshôt ḥăsîdāyw miyyad reshāʿîm yatsîlēm,” He guards the lives of His faithful ones; from the hand of the wicked He rescues them. Those who hate evil may suffer for it. God keeps them.",
+     "text": "Saints are God's holy people.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "He preserves the souls of His saints.",
      "indices": [
       8,
       9,
@@ -278,7 +354,12 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "He delivers them from the hand of the wicked.",
+     "indices": [
       15,
       16,
       17,
@@ -299,13 +380,18 @@
    "scripture": "Light shines on the righteous, gladness on the upright in heart.",
    "lines": [
     {
-     "text": "The psalm says, “Light shines on the righteous, gladness on the upright in heart.” — in Hebrew, “ʾôr zāruaʿ latstsaddîq ûleyishrê-lēb śimḥāh,” light is sown for the righteous, and for the upright of heart, joy. The Hebrew says light is “sown,” like seed. The BSB reads “shines.” Joy may not show at once. It is planted, and it will come up.",
+     "text": "Light shines on the righteous.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Gladness shines on the upright in heart.",
+     "indices": [
       5,
       6,
       7,
@@ -323,7 +409,7 @@
    "scripture": "Rejoice in the LORD, you righteous ones, and praise His holy name.",
    "lines": [
     {
-     "text": "The psalm says, “Rejoice in the LORD, you righteous ones, and praise His holy name.” — in Hebrew, “śimḥû tsaddîqîm bayhwh wehôdû lezēker qodshô,” be glad, righteous ones, in the LORD, and give thanks to the remembrance of His holiness. “Zēker” is a name to remember. When we remember who He is, we give thanks.",
+     "text": "Rejoice in the LORD, you righteous ones.",
      "indices": [
       0,
       1,
@@ -331,7 +417,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Praise His holy name.",
+     "indices": [
       7,
       8,
       9,

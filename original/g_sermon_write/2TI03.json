@@ -8,11 +8,16 @@
    "scripture": "But understand this: In the last days terrible times will come.",
    "lines": [
     {
-     "text": "Paul wrote, “Know this: in the last days hard times will come.”",
+     "text": "Understand this.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "Terrible times will come in the last days.",
+     "indices": [
       3,
       4,
       5,
@@ -21,19 +26,6 @@
       8,
       9,
       10
-     ]
-    },
-    {
-     "text": "Many read “the last days” as the whole time between Jesus' first coming and His return, including Timothy's own day (v5).",
-     "indices": [
-      5,
-      6
-     ]
-    },
-    {
-     "text": "Terrible = chalepos — harsh, dangerous, hard to bear.",
-     "indices": [
-      7
      ]
     }
    ]
@@ -48,7 +40,183 @@
    "scripture": "For men will be lovers of themselves, lovers of money, boastful, arrogant, abusive, disobedient to their parents, ungrateful, unholy, unloving, unforgiving, slanderous, without self-control, brutal, without love of good, traitorous, reckless, conceited, lovers of pleasure rather than lovers of God, having a form of godliness but denying its power. Turn away from such as these!",
    "lines": [
     {
-     "text": "People will love themselves and love money.",
+     "text": "Men will love themselves.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Men will love money.",
+     "indices": [
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Men will be boastful.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "Men will be arrogant, proud.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "Men will be abusive, cruel in word.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "Men will disobey their parents.",
+     "indices": [
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Men will be ungrateful.",
+     "indices": [
+      17
+     ]
+    },
+    {
+     "text": "Men will be unholy.",
+     "indices": [
+      18
+     ]
+    },
+    {
+     "text": "Men will be unloving.",
+     "indices": [
+      19
+     ]
+    },
+    {
+     "text": "Men will be unforgiving.",
+     "indices": [
+      20
+     ]
+    },
+    {
+     "text": "Men will be slanderous, telling harmful lies.",
+     "indices": [
+      21
+     ]
+    },
+    {
+     "text": "Men will have no self-control.",
+     "indices": [
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Men will be brutal.",
+     "indices": [
+      25
+     ]
+    },
+    {
+     "text": "Men will not love what is good.",
+     "indices": [
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Men will be traitors.",
+     "indices": [
+      30
+     ]
+    },
+    {
+     "text": "Men will be reckless.",
+     "indices": [
+      31
+     ]
+    },
+    {
+     "text": "Men will be conceited, full of pride.",
+     "indices": [
+      32
+     ]
+    },
+    {
+     "text": "Men will love pleasure rather than God.",
+     "indices": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+     ]
+    },
+    {
+     "text": "Godliness is living in a way that honors God.",
+     "indices": [
+      45
+     ]
+    },
+    {
+     "text": "They will have a form, an outward look, of godliness.",
+     "indices": [
+      41,
+      42,
+      43,
+      44,
+      45
+     ]
+    },
+    {
+     "text": "But they will deny its power.",
+     "indices": [
+      46,
+      47,
+      48,
+      49
+     ]
+    },
+    {
+     "text": "Turn away from such people!",
+     "indices": [
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6",
+    "7"
+   ],
+   "scripture": "They are the kind who worm their way into households and captivate vulnerable women who are weighed down with sins and led astray by various passions, who are always learning but never able to come to a knowledge of the truth.",
+   "lines": [
+    {
+     "text": "Such men worm their way, sneak, into homes.",
      "indices": [
       0,
       1,
@@ -63,149 +231,33 @@
      ]
     },
     {
-     "text": "People will be boastful, proud, and abusive.",
+     "text": "Some women are weak and easily led.",
      "indices": [
-      10,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "People will disobey their parents and be ungrateful and unholy.",
-     "indices": [
-      13,
-      14,
-      15,
-      16,
-      17,
-      18
-     ]
-    },
-    {
-     "text": "People will be without natural love and unwilling to make peace.",
-     "indices": [
-      19,
-      20
-     ]
-    },
-    {
-     "text": "People will be slanderers, without self-control, savage, and haters of good.",
-     "indices": [
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29
-     ]
-    },
-    {
-     "text": "People will be traitors, reckless, and puffed up with pride.",
-     "indices": [
-      30,
-      31,
-      32
-     ]
-    },
-    {
-     "text": "People will love pleasure rather than love God.",
-     "indices": [
-      33,
-      34,
-      35,
-      36,
-      37,
-      38,
-      39,
-      40
-     ]
-    },
-    {
-     "text": "Such people keep an outward form of godliness but deny its power.",
-     "indices": [
-      41,
-      42,
-      43,
-      44,
-      45,
-      46,
-      47,
-      48,
-      49
-     ]
-    },
-    {
-     "text": "Paul wrote, “Turn away from people like these.”",
-     "indices": [
-      50,
-      51,
-      52,
-      53,
-      54,
-      55
-     ]
-    },
-    {
-     "text": "The list begins with love of self and ends with love of pleasure: when love turns away from God, it turns inward.",
-     "indices": [
-      4,
-      6,
-      38,
-      40
-     ]
-    },
-    {
-     "text": "Slanderous = diaboloi — the same word as “devil”: the slanderer does the devil's work.",
-     "indices": [
-      21
-     ]
-    },
-    {
-     "text": "Form = morphōsis — an outward shape without the inner life; the list is a mirror for each of us, not a weapon against others.",
-     "indices": [
-      43
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "6",
-    "7"
-   ],
-   "scripture": "They are the kind who worm their way into households and captivate vulnerable women who are weighed down with sins and led astray by various passions, who are always learning but never able to come to a knowledge of the truth.",
-   "lines": [
-    {
-     "text": "Some of these people creep into homes and take weak-willed women captive.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
       12,
       13
      ]
     },
     {
-     "text": "Those women were weighed down by sins and pulled along by many kinds of desires.",
+     "text": "These men captivate, take control of, such women.",
+     "indices": [
+      10,
+      11
+     ]
+    },
+    {
+     "text": "These women are weighed down with sins.",
      "indices": [
       14,
       15,
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "Various passions lead them astray.",
+     "indices": [
       20,
       21,
       22,
@@ -215,12 +267,17 @@
      ]
     },
     {
-     "text": "Those women were always learning but never able to reach knowledge of the truth.",
+     "text": "They are always learning.",
      "indices": [
       26,
       27,
       28,
-      29,
+      29
+     ]
+    },
+    {
+     "text": "They are never able to come to know the truth.",
+     "indices": [
       30,
       31,
       32,
@@ -232,22 +289,6 @@
       38,
       39,
       40
-     ]
-    },
-    {
-     "text": "Paul describes certain households in Ephesus, not women in general; the blame falls first on the false teachers who prey on the burdened.",
-     "indices": [
-      5,
-      11,
-      13
-     ]
-    },
-    {
-     "text": "Learning that never reaches the truth is a warning for anyone: knowledge must lead to Jesus.",
-     "indices": [
-      29,
-      31,
-      37
      ]
     }
    ]
@@ -271,7 +312,7 @@
      ]
     },
     {
-     "text": "In the same way, these false teachers oppose the truth.",
+     "text": "So also these men oppose the truth.",
      "indices": [
       7,
       8,
@@ -283,31 +324,29 @@
      ]
     },
     {
-     "text": "Their minds are corrupted, and their faith failed the test.",
+     "text": "Depraved means rotten.",
+     "indices": [
+      16
+     ]
+    },
+    {
+     "text": "Their minds are depraved.",
      "indices": [
       14,
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "They are disqualified from the faith, they fail its test.",
+     "indices": [
       19,
       20,
       21,
       22,
       23
-     ]
-    },
-    {
-     "text": "Jewish tradition gives these names to Pharaoh's magicians who opposed Moses (Exodus 7:11); the Old Testament does not name them.",
-     "indices": [
-      2,
-      4
-     ]
-    },
-    {
-     "text": "Disqualified = adokimos — the opposite of “approved” (dokimos) in 2:15: tested and found false.",
-     "indices": [
-      20
      ]
     }
    ]
@@ -319,7 +358,7 @@
    "scripture": "But they will not advance much further. For just like Jannes and Jambres, their folly will be plain to everyone.",
    "lines": [
     {
-     "text": "But the false teachers will not get very far.",
+     "text": "They will not get much further.",
      "indices": [
       0,
       1,
@@ -331,14 +370,15 @@
      ]
     },
     {
-     "text": "Their foolishness will be clear to everyone, as the foolishness of Jannes and Jambres was.",
+     "text": "Folly is foolishness.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "Their folly will be plain to everyone.",
      "indices": [
       7,
-      8,
-      9,
-      10,
-      11,
-      12,
       13,
       14,
       15,
@@ -349,10 +389,13 @@
      ]
     },
     {
-     "text": "Error may spread for a time (2:16), but God sets its limit: the truth outlasts it.",
+     "text": "The folly of Jannes and Jambres was plain too.",
      "indices": [
-      3,
-      4
+      8,
+      9,
+      10,
+      11,
+      12
      ]
     }
    ]
@@ -365,38 +408,74 @@
    "scripture": "You, however, have observed my teaching, my conduct, my purpose, my faith, my patience, my love, my perseverance, my persecutions, and the sufferings that came upon me in Antioch, Iconium, and Lystra. What persecutions I endured! Yet the Lord rescued me from all of them.",
    "lines": [
     {
-     "text": "Paul wrote, “But you have closely followed my teaching, my way of life, and my purpose.”",
+     "text": "Timothy has watched Paul's teaching.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Timothy has watched Paul's conduct, how he lives.",
+     "indices": [
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Timothy has watched Paul's purpose.",
+     "indices": [
       8,
       9
      ]
     },
     {
-     "text": "Timothy had also seen Paul's faith, patience, love, and endurance.",
+     "text": "Timothy has watched Paul's faith.",
      "indices": [
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Timothy has watched Paul's patience.",
+     "indices": [
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Timothy has watched Paul's love.",
+     "indices": [
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "Timothy has watched Paul's perseverance.",
+     "indices": [
       16,
       17
      ]
     },
     {
-     "text": "Timothy had seen the persecutions and sufferings Paul met in Antioch, Iconium, and Lystra.",
+     "text": "Persecution is being hurt for your faith.",
+     "indices": [
+      19
+     ]
+    },
+    {
+     "text": "Timothy has watched Paul's persecutions.",
      "indices": [
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "Paul suffered in Antioch.",
+     "indices": [
       20,
       21,
       22,
@@ -405,14 +484,24 @@
       25,
       26,
       27,
-      28,
-      29,
+      28
+     ]
+    },
+    {
+     "text": "Paul suffered in Iconium.",
+     "indices": [
+      29
+     ]
+    },
+    {
+     "text": "Paul suffered in Lystra.",
+     "indices": [
       30,
       31
      ]
     },
     {
-     "text": "Paul wrote, “What persecutions I endured!”",
+     "text": "Paul endured many persecutions!",
      "indices": [
       32,
       33,
@@ -421,7 +510,7 @@
      ]
     },
     {
-     "text": "Paul wrote, “And the Lord rescued me from them all.”",
+     "text": "Yet the Lord rescued Paul from all of them.",
      "indices": [
       36,
       37,
@@ -432,18 +521,6 @@
       42,
       43,
       44
-     ]
-    },
-    {
-     "text": "Lystra was Timothy's home area; at Lystra Paul was stoned and left for dead (Acts 14:19), and Timothy may have watched.",
-     "indices": [
-      31
-     ]
-    },
-    {
-     "text": "Rescued does not mean spared from pain: the Lord brought Paul through suffering, not around it.",
-     "indices": [
-      39
      ]
     }
    ]
@@ -456,7 +533,7 @@
    "scripture": "Indeed, all who desire to live godly lives in Christ Jesus will be persecuted, while evil men and imposters go from bad to worse, deceiving and being deceived.",
    "lines": [
     {
-     "text": "Everyone who wants to live a godly life in Christ Jesus will be persecuted.",
+     "text": "All who want to live godly lives in Christ Jesus will be persecuted.",
      "indices": [
       0,
       1,
@@ -475,7 +552,13 @@
      ]
     },
     {
-     "text": "Evil people and impostors will go from bad to worse.",
+     "text": "An impostor pretends to be someone he is not.",
+     "indices": [
+      18
+     ]
+    },
+    {
+     "text": "Evil men and impostors go from bad to worse.",
      "indices": [
       14,
       15,
@@ -490,24 +573,16 @@
      ]
     },
     {
-     "text": "Such people deceive others and are deceived themselves.",
+     "text": "They deceive others.",
      "indices": [
       24,
-      25,
+      25
+     ]
+    },
+    {
+     "text": "They are deceived themselves.",
+     "indices": [
       26,
-      27
-     ]
-    },
-    {
-     "text": "Persecution is not a sign God has left us: Paul calls it normal for those who follow Jesus.",
-     "indices": [
-      13
-     ]
-    },
-    {
-     "text": "Impostors = goētes — sorcerers or swindlers; the deceiver is also a victim of deception, which is why we pray for them.",
-     "indices": [
-      18,
       27
      ]
     }
@@ -520,26 +595,24 @@
    "scripture": "But as for you, continue in the things you have learned and firmly believed, since you know from whom you have learned them.",
    "lines": [
     {
-     "text": "Paul wrote, “But you, remain in what you learned and were convinced of.”",
+     "text": "Timothy learned some things.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Timothy firmly believed them.",
+     "indices": [
       11,
       12,
       13
      ]
     },
     {
-     "text": "Timothy knew the people he had learned it from.",
+     "text": "Timothy knows who taught him.",
      "indices": [
       14,
       15,
@@ -553,10 +626,15 @@
      ]
     },
     {
-     "text": "“From whom” is plural in Greek: Paul, and also Timothy's grandmother Lois and mother Eunice (1:5).",
+     "text": "So keep on in them.",
      "indices": [
-      17,
-      18
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
      ]
     }
    ]
@@ -568,7 +646,7 @@
    "scripture": "From infancy you have known the Holy Scriptures, which are able to make you wise for salvation through faith in Christ Jesus.",
    "lines": [
     {
-     "text": "From childhood Timothy had known the holy Scriptures.",
+     "text": "Timothy has known the Holy Scriptures since he was a baby.",
      "indices": [
       0,
       1,
@@ -581,7 +659,7 @@
      ]
     },
     {
-     "text": "The Scriptures can make a person wise for salvation through faith in Christ Jesus.",
+     "text": "The Scriptures are able to make you wise for salvation.",
      "indices": [
       8,
       9,
@@ -591,26 +669,18 @@
       13,
       14,
       15,
+      16
+     ]
+    },
+    {
+     "text": "Salvation comes through faith in Christ Jesus.",
+     "indices": [
       16,
       17,
       18,
       19,
       20,
       21
-     ]
-    },
-    {
-     "text": "Infancy = brephos — a baby; the Scriptures Timothy knew then were the Old Testament, and they point to Jesus.",
-     "indices": [
-      1,
-      7
-     ]
-    },
-    {
-     "text": "The Scriptures make us wise for salvation, but salvation itself comes through faith in Jesus.",
-     "indices": [
-      16,
-      18
      ]
     }
    ]
@@ -633,29 +703,38 @@
      ]
     },
     {
-     "text": "God-breathed = theopneustos — Scripture comes from God's own breath, as God breathed life into Adam (Genesis 2:7).",
-     "indices": [
-      3,
-      4
-     ]
-    },
-    {
-     "text": "Scripture is useful for teaching and for showing us where we are wrong.",
+     "text": "Scripture is useful for teaching.",
      "indices": [
       5,
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "Scripture is useful for conviction, showing what is wrong.",
+     "indices": [
       10,
       11
      ]
     },
     {
-     "text": "Scripture is useful for setting us right and for training in righteousness.",
+     "text": "Scripture is useful for correction, setting things right.",
      "indices": [
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Righteousness is doing what is right.",
+     "indices": [
+      18
+     ]
+    },
+    {
+     "text": "Scripture is useful for training in righteousness.",
+     "indices": [
       14,
       15,
       16,
@@ -664,13 +743,7 @@
      ]
     },
     {
-     "text": "Correction = epanorthōsis — to stand upright again; Scripture does not only expose, it restores.",
-     "indices": [
-      13
-     ]
-    },
-    {
-     "text": "So the person of God may be complete, fully equipped for every good work.",
+     "text": "So the man of God may be complete.",
      "indices": [
       19,
       20,
@@ -680,19 +753,18 @@
       24,
       25,
       26,
-      27,
+      27
+     ]
+    },
+    {
+     "text": "So he may be fully equipped for every good work.",
+     "indices": [
       28,
       29,
       30,
       31,
       32,
       33
-     ]
-    },
-    {
-     "text": "Man = anthrōpos — a person; the promise is for every servant of God.",
-     "indices": [
-      22
      ]
     }
    ]

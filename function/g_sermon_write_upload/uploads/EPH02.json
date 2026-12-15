@@ -9,6 +9,12 @@
    "scripture": "And you were dead in your trespasses and sins, in which you used to walk when you conformed to the ways of this world and of the ruler of the power of the air, the spirit who is now at work in the sons of disobedience.",
    "lines": [
     {
+     "text": "Trespasses are wrong steps, sins.",
+     "indices": [
+      6
+     ]
+    },
+    {
      "text": "You were dead in your trespasses and sins.",
      "indices": [
       0,
@@ -23,19 +29,7 @@
      ]
     },
     {
-     "text": "Dead = nekros — here, cut off from the life of God (4:18), though alive in body.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "Sins = hamartiai — missing the mark God set.",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "You once walked in those sins.",
+     "text": "You used to walk in them.",
      "indices": [
       9,
       10,
@@ -46,13 +40,7 @@
      ]
     },
     {
-     "text": "Walk = peripateō — the Bible's word for a way of life.",
-     "indices": [
-      14
-     ]
-    },
-    {
-     "text": "You followed the course of this world.",
+     "text": "You conformed to, followed, the ways of this world.",
      "indices": [
       15,
       16,
@@ -66,10 +54,8 @@
      ]
     },
     {
-     "text": "You followed the ruler of the authority of the air.",
+     "text": "The power of the air has a ruler.",
      "indices": [
-      24,
-      25,
       26,
       27,
       28,
@@ -81,14 +67,14 @@
      ]
     },
     {
-     "text": "Many read “the ruler of the air” as Satan (John 12:31).",
+     "text": "You followed that ruler.",
      "indices": [
-      27,
-      33
+      24,
+      25
      ]
     },
     {
-     "text": "That spirit is now at work in the sons of disobedience.",
+     "text": "That ruler is the spirit now at work in the sons of disobedience.",
      "indices": [
       34,
       35,
@@ -99,14 +85,6 @@
       40,
       41,
       42,
-      43,
-      44,
-      45
-     ]
-    },
-    {
-     "text": "“Sons of disobedience” is a Hebrew way to say people marked by disobedience.",
-     "indices": [
       43,
       44,
       45
@@ -121,7 +99,7 @@
    "scripture": "All of us also lived among them at one time, fulfilling the cravings of our flesh and indulging its desires and thoughts. Like the rest, we were by nature children of wrath.",
    "lines": [
     {
-     "text": "All of us once lived among the disobedient too.",
+     "text": "All of us also once lived among them.",
      "indices": [
       0,
       1,
@@ -136,18 +114,8 @@
      ]
     },
     {
-     "text": "Paul includes himself: “all of us.”",
+     "text": "Our flesh had cravings.",
      "indices": [
-      0,
-      1,
-      2
-     ]
-    },
-    {
-     "text": "We lived by the cravings of our flesh.",
-     "indices": [
-      10,
-      11,
       12,
       13,
       14,
@@ -155,13 +123,14 @@
      ]
     },
     {
-     "text": "Flesh = sarx — human nature turned away from God, not the body as evil.",
+     "text": "We fulfilled the cravings of our flesh.",
      "indices": [
-      15
+      10,
+      11
      ]
     },
     {
-     "text": "We did what the flesh and the mind wanted.",
+     "text": "We indulged, gave in to, its desires and thoughts.",
      "indices": [
       16,
       17,
@@ -172,7 +141,13 @@
      ]
     },
     {
-     "text": "By nature we were children of wrath, like everyone else.",
+     "text": "Wrath is God's anger against sin.",
+     "indices": [
+      31
+     ]
+    },
+    {
+     "text": "Like the rest, we were by nature children of wrath.",
      "indices": [
       22,
       23,
@@ -182,14 +157,7 @@
       27,
       28,
       29,
-      30,
-      31
-     ]
-    },
-    {
-     "text": "Wrath = orgē — God's settled, just anger against sin.",
-     "indices": [
-      31
+      30
      ]
     }
    ]
@@ -202,27 +170,9 @@
    "scripture": "But because of His great love for us, God, who is rich in mercy, made us alive with Christ even when we were dead in our trespasses. It is by grace you have been saved!",
    "lines": [
     {
-     "text": "But God is rich in mercy.",
+     "text": "God has great love for us.",
      "indices": [
       0,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "“But God” turns the whole story: our ruin in verses 1–3 is not the end.",
-     "indices": [
-      0,
-      8
-     ]
-    },
-    {
-     "text": "God acted because of the great love with which He loved us.",
-     "indices": [
       1,
       2,
       3,
@@ -233,13 +183,19 @@
      ]
     },
     {
-     "text": "Even when we were dead in our trespasses, God made us alive together with Christ.",
+     "text": "God is rich in mercy.",
      "indices": [
-      14,
-      15,
-      16,
-      17,
-      18,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "We were dead in our trespasses.",
+     "indices": [
       19,
       20,
       21,
@@ -251,14 +207,17 @@
      ]
     },
     {
-     "text": "The dead cannot raise themselves; only God gives life.",
+     "text": "Even then God made us alive with Christ.",
      "indices": [
+      14,
+      15,
       16,
-      23
+      17,
+      18
      ]
     },
     {
-     "text": "Paul wrote, “By grace you have been saved.”",
+     "text": "By grace you have been saved!",
      "indices": [
       27,
       28,
@@ -267,12 +226,6 @@
       31,
       32,
       33,
-      34
-     ]
-    },
-    {
-     "text": "Saved = sōzō — rescued and made whole; the Greek tense means a finished act that still stands.",
-     "indices": [
       34
      ]
     }
@@ -286,7 +239,7 @@
    "scripture": "And God raised us up with Christ and seated us with Him in the heavenly realms in Christ Jesus, in order that in the coming ages He might display the surpassing riches of His grace, demonstrated by His kindness to us in Christ Jesus.",
    "lines": [
     {
-     "text": "God raised us up together with Christ.",
+     "text": "God raised us up with Christ.",
      "indices": [
       0,
       1,
@@ -298,7 +251,7 @@
      ]
     },
     {
-     "text": "God seated us together with Christ in the heavenly places, in Christ Jesus.",
+     "text": "God seated us with Christ in the heavenly realms in Christ Jesus.",
      "indices": [
       7,
       8,
@@ -315,14 +268,18 @@
      ]
     },
     {
-     "text": "What God did for Christ in 1:20, He did for us with Him.",
+     "text": "God's grace has riches greater than all.",
      "indices": [
-      2,
-      8
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
      ]
     },
     {
-     "text": "God did this to show, in the ages to come, the surpassing riches of His grace.",
+     "text": "In the coming ages God will display those riches.",
      "indices": [
       19,
       20,
@@ -333,17 +290,11 @@
       25,
       26,
       27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33,
-      34
+      28
      ]
     },
     {
-     "text": "God shows that grace in His kindness toward us in Christ Jesus.",
+     "text": "God shows His grace by His kindness to us in Christ Jesus.",
      "indices": [
       35,
       36,
@@ -354,12 +305,6 @@
       41,
       42,
       43
-     ]
-    },
-    {
-     "text": "Kindness = chrēstotēs — goodness that acts generously.",
-     "indices": [
-      38
      ]
     }
    ]
@@ -372,7 +317,7 @@
    "scripture": "For it is by grace you have been saved through faith, and this not from yourselves; it is the gift of God, not by works, so that no one can boast.",
    "lines": [
     {
-     "text": "Paul wrote, “By grace you have been saved through faith.”",
+     "text": "By grace you have been saved.",
      "indices": [
       0,
       1,
@@ -382,20 +327,18 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "You have been saved through faith.",
+     "indices": [
       9,
       10
      ]
     },
     {
-     "text": "Grace is the source; faith is the hand that receives it.",
-     "indices": [
-      4,
-      10
-     ]
-    },
-    {
-     "text": "This salvation does not come from yourselves.",
+     "text": "This is not from yourselves.",
      "indices": [
       11,
       12,
@@ -405,7 +348,7 @@
      ]
     },
     {
-     "text": "Salvation is the gift of God.",
+     "text": "It is the gift of God.",
      "indices": [
       16,
       17,
@@ -416,14 +359,7 @@
      ]
     },
     {
-     "text": "Readers differ on whether “this” and “gift” point to faith, to grace, or to the whole of salvation.",
-     "indices": [
-      12,
-      19
-     ]
-    },
-    {
-     "text": "Salvation does not come from works.",
+     "text": "It is not by works.",
      "indices": [
       22,
       23,
@@ -431,19 +367,13 @@
      ]
     },
     {
-     "text": "So no one can boast before God.",
+     "text": "So no one can boast.",
      "indices": [
       25,
       26,
       27,
       28,
       29,
-      30
-     ]
-    },
-    {
-     "text": "Boast = kauchaomai — to take pride and confidence in something.",
-     "indices": [
       30
      ]
     }
@@ -456,7 +386,7 @@
    "scripture": "For we are God’s workmanship, created in Christ Jesus to do good works, which God prepared in advance as our way of life.",
    "lines": [
     {
-     "text": "We are God's workmanship.",
+     "text": "We are God's workmanship, what God has made.",
      "indices": [
       0,
       1,
@@ -466,18 +396,17 @@
      ]
     },
     {
-     "text": "Workmanship = poiēma — something made, a work of art; English “poem” comes from it.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "God created us in Christ Jesus for good works.",
+     "text": "We were created in Christ Jesus.",
      "indices": [
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "We were created to do good works.",
+     "indices": [
       9,
       10,
       11,
@@ -485,25 +414,23 @@
      ]
     },
     {
-     "text": "God prepared those good works beforehand, so that we would walk in them.",
+     "text": "God prepared these good works in advance.",
      "indices": [
       13,
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "They are to be our way of life.",
+     "indices": [
       18,
       19,
       20,
       21,
       22
-     ]
-    },
-    {
-     "text": "Works do not save us (verse 9), but the saved are made for good works.",
-     "indices": [
-      11,
-      12
      ]
     }
    ]
@@ -516,42 +443,19 @@
    "scripture": "Therefore remember that formerly you who are Gentiles in the flesh and called uncircumcised by the so-called circumcision (that done in the body by human hands)— remember that at that time you were separate from Christ, alienated from the commonwealth of Israel, and strangers to the covenants of the promise, without hope and without God in the world.",
    "lines": [
     {
-     "text": "So Paul tells the Gentile believers to remember what they once were.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10
-     ]
-    },
-    {
-     "text": "Gentiles = ethnē — the nations, people who are not Jewish.",
+     "text": "Gentiles are people who are not Jews.",
      "indices": [
       7
      ]
     },
     {
-     "text": "Those called “the circumcision” called them “the uncircumcision.”",
+     "text": "Circumcision is cutting off a boy's foreskin, a sign God gave to Abraham's family.",
      "indices": [
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
       18
      ]
     },
     {
-     "text": "Paul notes that this circumcision is made in the flesh by human hands.",
+     "text": "Human hands do circumcision in the body.",
      "indices": [
       19,
       20,
@@ -564,10 +468,44 @@
      ]
     },
     {
-     "text": "At that time they were without Christ.",
+     "text": "You are Gentiles in the flesh.",
      "indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Those called the circumcision called you uncircumcised.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Remember this.",
+     "indices": [
+      0,
+      1,
+      2,
       27,
-      28,
+      28
+     ]
+    },
+    {
+     "text": "At that time you were separate from Christ.",
+     "indices": [
+      3,
       29,
       30,
       31,
@@ -579,7 +517,13 @@
      ]
     },
     {
-     "text": "They were shut out from the citizenship of Israel.",
+     "text": "A commonwealth is a nation of people.",
+     "indices": [
+      40
+     ]
+    },
+    {
+     "text": "You were alienated, shut out, from the commonwealth of Israel.",
      "indices": [
       37,
       38,
@@ -590,40 +534,43 @@
      ]
     },
     {
-     "text": "They were strangers to the covenants of the promise.",
+     "text": "A covenant is a binding agreement.",
      "indices": [
-      43,
-      44,
-      45,
-      46,
-      47,
+      47
+     ]
+    },
+    {
+     "text": "The covenants held the promise.",
+     "indices": [
       48,
       49,
       50
      ]
     },
     {
-     "text": "Covenants = diathēkai — God's binding promises to His people, as to Abraham and David.",
+     "text": "You were strangers to the covenants.",
      "indices": [
+      43,
+      44,
+      45,
+      46,
       47
      ]
     },
     {
-     "text": "They had no hope, and they were without God in the world.",
+     "text": "You were without hope in the world.",
      "indices": [
       51,
       52,
-      53,
-      54,
-      55,
       56,
       57,
       58
      ]
     },
     {
-     "text": "Without God = atheoi — the word “atheist” comes from it.",
+     "text": "You were without God in the world.",
      "indices": [
+      53,
       54,
       55
      ]
@@ -637,7 +584,17 @@
    "scripture": "But now in Christ Jesus you who once were far away have been brought near through the blood of Christ.",
    "lines": [
     {
-     "text": "But now, in Christ Jesus, you who were once far away have been brought near.",
+     "text": "You were once far away.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Now in Christ Jesus you have been brought near.",
      "indices": [
       0,
       1,
@@ -645,11 +602,6 @@
       3,
       4,
       5,
-      6,
-      7,
-      8,
-      9,
-      10,
       11,
       12,
       13,
@@ -657,20 +609,13 @@
      ]
     },
     {
-     "text": "You were brought near by the blood of Christ.",
+     "text": "You were brought near through the blood of Christ.",
      "indices": [
       15,
       16,
       17,
       18,
       19
-     ]
-    },
-    {
-     "text": "“Far” and “near” echo Isaiah 57:19, which Paul quotes in verse 17.",
-     "indices": [
-      9,
-      14
      ]
     }
    ]
@@ -695,7 +640,7 @@
      ]
     },
     {
-     "text": "Christ made Jews and Gentiles one.",
+     "text": "Christ has made the two one.",
      "indices": [
       6,
       7,
@@ -706,7 +651,13 @@
      ]
     },
     {
-     "text": "Christ broke down the dividing wall, the hostility between them.",
+     "text": "Hostility is being enemies.",
+     "indices": [
+      20
+     ]
+    },
+    {
+     "text": "Christ tore down the dividing wall of hostility.",
      "indices": [
       12,
       13,
@@ -720,20 +671,8 @@
      ]
     },
     {
-     "text": "Many connect this wall with the temple barrier that kept Gentiles out of the inner courts.",
+     "text": "The law had commandments and decrees, rules.",
      "indices": [
-      17,
-      18
-     ]
-    },
-    {
-     "text": "In His flesh Christ set aside the law of commandments expressed in decrees.",
-     "indices": [
-      21,
-      22,
-      23,
-      24,
-      25,
       26,
       27,
       28,
@@ -743,21 +682,17 @@
      ]
     },
     {
-     "text": "Readers differ on what exactly is set aside: the law as a wall between peoples, its rules that divided them, or the law as a way to be right with God.",
+     "text": "Christ abolished, ended, that law in His flesh.",
      "indices": [
+      21,
       22,
-      27
+      23,
+      24,
+      25
      ]
     },
     {
-     "text": "Jesus said He came not to abolish the Law but to fulfill it (Matthew 5:17).",
-     "indices": [
-      22,
-      27
-     ]
-    },
-    {
-     "text": "Christ did this to create in Himself one new man out of the two, making peace.",
+     "text": "Christ did this to create in Himself one new man out of the two.",
      "indices": [
       32,
       33,
@@ -772,22 +707,25 @@
       42,
       43,
       44,
-      45,
+      45
+     ]
+    },
+    {
+     "text": "So Christ made peace.",
+     "indices": [
       46,
       47,
       48
      ]
     },
     {
-     "text": "“One new man” is not Gentiles becoming Jews or Jews becoming Gentiles, but a new people in Christ.",
+     "text": "To reconcile is to bring together as friends again.",
      "indices": [
-      39,
-      40,
-      41
+      50
      ]
     },
     {
-     "text": "Christ reconciled both to God in one body through the cross.",
+     "text": "Christ reconciled both to God in one body.",
      "indices": [
       49,
       50,
@@ -798,20 +736,19 @@
       55,
       56,
       57,
-      58,
+      58
+     ]
+    },
+    {
+     "text": "Christ did this through the cross.",
+     "indices": [
       59,
       60,
       61
      ]
     },
     {
-     "text": "Reconcile = apokatallassō — to bring back fully into friendship.",
-     "indices": [
-      50
-     ]
-    },
-    {
-     "text": "By the cross Christ put the hostility to death.",
+     "text": "By the cross Christ put out, ended, their hostility.",
      "indices": [
       62,
       63,
@@ -856,20 +793,6 @@
       16,
       17
      ]
-    },
-    {
-     "text": "The far are the Gentiles; the near are Israel (Isaiah 57:19).",
-     "indices": [
-      9,
-      17
-     ]
-    },
-    {
-     "text": "Peace is named twice: the same peace goes to both.",
-     "indices": [
-      4,
-      12
-     ]
     }
    ]
   },
@@ -880,7 +803,7 @@
    "scripture": "For through Him we both have access to the Father by one Spirit.",
    "lines": [
     {
-     "text": "Through Christ, Jews and Gentiles both have access to the Father in one Spirit.",
+     "text": "Through Christ we both have access, a way in, to the Father.",
      "indices": [
       0,
       1,
@@ -891,23 +814,14 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "We have this access by one Spirit.",
+     "indices": [
       10,
       11,
-      12
-     ]
-    },
-    {
-     "text": "Access = prosagōgē — being brought in before a king.",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "Through the Son, in the Spirit, to the Father: the one God opens the way to Himself.",
-     "indices": [
-      2,
-      9,
       12
      ]
     }
@@ -921,21 +835,20 @@
    "scripture": "Therefore you are no longer strangers and foreigners, but fellow citizens with the saints and members of God’s household, built on the foundation of the apostles and prophets, with Christ Jesus Himself as the cornerstone.",
    "lines": [
     {
-     "text": "So you Gentile believers are no longer strangers and outsiders.",
+     "text": "You are no longer strangers.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
-      6,
-      7
+      5
      ]
     },
     {
-     "text": "Foreigners = paroikoi — residents without citizen rights.",
+     "text": "You are no longer foreigners.",
      "indices": [
+      6,
       7
      ]
     },
@@ -951,13 +864,19 @@
      ]
     },
     {
-     "text": "You are members of God's household.",
+     "text": "You are members of God's household, God's family.",
      "indices": [
       14,
       15,
       16,
       17,
       18
+     ]
+    },
+    {
+     "text": "A foundation is the base a building stands on.",
+     "indices": [
+      22
      ]
     },
     {
@@ -975,9 +894,9 @@
      ]
     },
     {
-     "text": "Readers differ on whether these prophets are Old Testament prophets or prophets in the early church (3:5).",
+     "text": "A cornerstone is the main stone at the corner of a building.",
      "indices": [
-      27
+      34
      ]
     },
     {
@@ -991,12 +910,6 @@
       33,
       34
      ]
-    },
-    {
-     "text": "Cornerstone = akrogōniaios — the chief stone that sets the line of the whole building (Isaiah 28:16).",
-     "indices": [
-      34
-     ]
     }
    ]
   },
@@ -1007,7 +920,7 @@
    "scripture": "In Him the whole building is fitted together and grows into a holy temple in the Lord.",
    "lines": [
     {
-     "text": "In Christ the whole building is joined together.",
+     "text": "In Christ the whole building is fitted together.",
      "indices": [
       0,
       1,
@@ -1020,10 +933,9 @@
      ]
     },
     {
-     "text": "Fitted together = synarmologeō — joined closely, like stones cut to fit.",
+     "text": "A temple is a house for God.",
      "indices": [
-      6,
-      7
+      13
      ]
     },
     {
@@ -1038,18 +950,6 @@
       14,
       15,
       16
-     ]
-    },
-    {
-     "text": "Temple = naos — the inner sanctuary where God dwells.",
-     "indices": [
-      13
-     ]
-    },
-    {
-     "text": "A building that grows is a living one: God's people are its stones (1 Peter 2:5).",
-     "indices": [
-      9
      ]
     }
    ]
@@ -1075,33 +975,21 @@
      ]
     },
     {
-     "text": "You are being built into a dwelling place of God in the Spirit.",
+     "text": "You are being built into a dwelling place for God.",
      "indices": [
       9,
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "God dwells there in His Spirit.",
+     "indices": [
       15,
       16,
-      17
-     ]
-    },
-    {
-     "text": "God once dwelt in a temple of stone; now He dwells by His Spirit in His people.",
-     "indices": [
-      11,
-      12,
-      14,
-      17
-     ]
-    },
-    {
-     "text": "Christ, the Father and the Spirit all appear here: the one God building one home.",
-     "indices": [
-      2,
-      14,
       17
      ]
     }

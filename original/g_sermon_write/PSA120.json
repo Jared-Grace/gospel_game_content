@@ -8,7 +8,7 @@
    "scripture": "A song of ascents.",
    "lines": [
     {
-     "text": "The psalm’s title says, “A song of ascents.” — in Hebrew, “shîr hammaʿălôt,” a song of the goings-up. Psalms 120 to 134 all carry this title. Jerusalem sits high in the hills, so travelers “went up” to it. Many think pilgrims sang these songs on the way to the festivals. This first one starts far from home.",
+     "text": "This is a song of ascents, a song sung going up to Jerusalem.",
      "indices": [
       0,
       1,
@@ -25,16 +25,26 @@
    "scripture": "In my distress I cried to the LORD, and He answered me.",
    "lines": [
     {
-     "text": "The psalm says, “In my distress I cried to the LORD, and He answered me.” — in Hebrew, “ʾel-yhwh batstsārātāh lî qārāʾtî wayyaʿănēnî,” to the LORD in the trouble that was mine I called, and He answered me. The journey toward God begins with a memory. He was in trouble before, and God answered. That gives him courage to call again.",
+     "text": "The psalmist was in distress, in deep trouble.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "He cried to the LORD.",
+     "indices": [
       3,
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "The LORD answered him.",
+     "indices": [
       8,
       9,
       10,
@@ -50,7 +60,7 @@
    "scripture": "Deliver my soul, O LORD, from lying lips and a deceitful tongue.",
    "lines": [
     {
-     "text": "The psalm says, “Deliver my soul, O LORD, from lying lips and a deceitful tongue.” — in Hebrew, “yhwh hatstsîlāh napshî miśśepat-sheqer millāshôn remiyyāh,” LORD, rescue my soul from a lip of lies, from a tongue of deceit. His trouble is words. Lies can wound as deeply as swords. He asks God to rescue him from them.",
+     "text": "The psalmist asks the LORD to deliver his soul from lying lips.",
      "indices": [
       0,
       1,
@@ -59,7 +69,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "He asks to be delivered from a deceitful tongue.",
+     "indices": [
       8,
       9,
       10,
@@ -75,7 +90,7 @@
    "scripture": "What will He do to you, and what will be added to you, O deceitful tongue?",
    "lines": [
     {
-     "text": "The psalm says, “What will He do to you, and what will be added to you, O deceitful tongue?” — in Hebrew, “mah-yittēn lekā ûmah-yōsîp lāk lāshôn remiyyāh,” what will He give you, and what will He add to you, deceitful tongue? He turns and speaks to the lying tongue itself. The question is a warning. Lies do not go unanswered by God.",
+     "text": "The psalmist asks the deceitful tongue what God will do to it.",
      "indices": [
       0,
       1,
@@ -83,16 +98,21 @@
       3,
       4,
       5,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "He asks what more will be added to it.",
+     "indices": [
       6,
       7,
       8,
       9,
       10,
       11,
-      12,
-      13,
-      14,
-      15
+      12
      ]
     }
    ]
@@ -104,7 +124,7 @@
    "scripture": "Sharp arrows will come from the warrior, with burning coals of the broom tree!",
    "lines": [
     {
-     "text": "The psalm says, “Sharp arrows will come from the warrior, with burning coals of the broom tree!” — in Hebrew, “ḥitstsê gibbôr shenûnîm ʿim gaḥălê retāmîm,” arrows of a mighty one, sharpened, with coals of broom bushes. Lying words were like arrows and fire. God’s answer will be the same, but just. Broom wood burns hot and long. He leaves the punishment to God.",
+     "text": "Sharp arrows will come from the warrior.",
      "indices": [
       0,
       1,
@@ -112,7 +132,19 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "A broom tree is a desert bush whose wood burns hot.",
+     "indices": [
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Burning coals of the broom tree will come too.",
+     "indices": [
       7,
       8,
       9,
@@ -131,7 +163,14 @@
    "scripture": "Woe to me that I dwell in Meshech, that I live among the tents of Kedar!",
    "lines": [
     {
-     "text": "The psalm says, “Woe to me that I dwell in Meshech, that I live among the tents of Kedar!” — in Hebrew, “ʾôyāh-lî kî-gartî meshek shākantî ʿim-ʾohŏlê qēdār,” woe is me, that I have stayed as a stranger in Meshech, that I have lived with the tents of Kedar. Meshech was far north. Kedar was desert tribes to the east. They are far apart, so he likely means people as harsh as those wild places. He feels far from home.",
+     "text": "Meshech and Kedar are faraway places.",
+     "indices": [
+      7,
+      15
+     ]
+    },
+    {
+     "text": "Woe to the psalmist, for he dwells in Meshech.",
      "indices": [
       0,
       1,
@@ -140,7 +179,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "He lives among the tents of Kedar.",
+     "indices": [
       8,
       9,
       10,
@@ -160,7 +204,7 @@
    "scripture": "Too long have I dwelt among those who hate peace.",
    "lines": [
     {
-     "text": "The psalm says, “Too long have I dwelt among those who hate peace.” — in Hebrew, “rabbat shākenāh-llāh napshî ʿim śônēʾ shālôm,” long has my soul lived with one who hates peace. Living among quarrelsome people wears down the soul. He is tired of it. This longing is what starts him on the road to God’s house.",
+     "text": "The psalmist has dwelt too long among those who hate peace.",
      "indices": [
       0,
       1,
@@ -183,14 +227,19 @@
    "scripture": "I am in favor of peace; but when I speak, they want war.",
    "lines": [
     {
-     "text": "The psalm says, “I am in favor of peace; but when I speak, they want war.” — in Hebrew, “ʾănî-shālôm wekî ʾădabbēr hēmmāh lammilḥāmāh,” I am peace, but when I speak, they are for war. In Hebrew he says simply, “I am peace.” He offers peace. They turn every word into a fight. He cannot control them. He can only stay a person of peace.",
+     "text": "The psalmist is for peace.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "When he speaks, they want war.",
+     "indices": [
       6,
       7,
       8,

@@ -8,22 +8,43 @@
    "scripture": "For the choirmaster: To the tune of “Do Not Destroy.” A Psalm of Asaph. A song.",
    "lines": [
     {
-     "text": "The psalm’s title says, “For the choirmaster: To the tune of “Do Not Destroy.” A Psalm of Asaph. A song.” — in Hebrew, “lamnatstsēaḥ ʾal-tashḥēt mizmôr leʾāsāp shîr,” for the leader; do not destroy; a psalm of Asaph, a song. Psalm 74 asked when God would act. This psalm answers: God judges at the time He chooses.",
+     "text": "A choirmaster is the leader of the singers.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "It is sung to the tune of \"Do Not Destroy.\"",
+     "indices": [
       3,
       4,
       5,
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "It is a psalm of Asaph.",
+     "indices": [
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "It is a song.",
+     "indices": [
       14,
       15
      ]
@@ -37,7 +58,7 @@
    "scripture": "We give thanks to You, O God; we give thanks, for Your Name is near. The people declare Your wondrous works.",
    "lines": [
     {
-     "text": "The psalm says, “We give thanks to You, O God; we give thanks, for Your Name is near.” — in Hebrew, “hôdînû lekā ʾĕlōhîm hôdînû weqārôb shemekā,” we thank You, God, we thank, and Your name is near. They say thanks twice. In the last psalm God seemed far. Here His name is “near.”",
+     "text": "We give thanks to God.",
      "indices": [
       0,
       1,
@@ -45,7 +66,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "We give thanks, for God's Name is near.",
+     "indices": [
       7,
       8,
       9,
@@ -57,7 +83,7 @@
      ]
     },
     {
-     "text": "The psalm says, “The people declare Your wondrous works.” — in Hebrew, “sipperû nipleʾôteykā,” they tell of Your wonders. The BSB adds “the people”; the Hebrew says only “they tell.” “Niplāʾôt” are wonders, things only God can do. When God is near, people talk about what He has done.",
+     "text": "The people declare God's wondrous works.",
      "indices": [
       15,
       16,
@@ -76,7 +102,7 @@
    "scripture": "“When I choose a time, I will judge fairly.",
    "lines": [
     {
-     "text": "The psalm says, ““When I choose a time, I will judge fairly.” — in Hebrew, “kî ʾeqqaḥ môʿēd ʾănî mêshārîm ʾeshpōṭ,” when I take the appointed time, I Myself will judge with uprightness. Now God speaks. “Môʿēd” is an appointed time. The wicked seem to go free. But God has set a time, and He will not be late. Judgment belongs to Him.",
+     "text": "God says, \"When I choose a time, I will judge fairly.\"",
      "indices": [
       0,
       1,
@@ -99,7 +125,13 @@
    "scripture": "When the earth and all its dwellers quake, it is I who bear up its pillars. Selah I say to the proud, ‘Do not boast,’ and to the wicked, ‘Do not lift up your horn.",
    "lines": [
     {
-     "text": "The psalm says, “When the earth and all its dwellers quake, it is I who bear up its pillars. Selah” — in Hebrew, “nemōgîm ʾerets wekol-yōshbeyhā ʾānōkî tikkantî ʿammûdeyhā selāh,” melting are the earth and all who live on it; I Myself steadied its pillars. “Mûg” is to melt, to dissolve. When the world seems to fall apart, God is the one holding it up.",
+     "text": "To quake is to shake.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "The earth and all its dwellers quake.",
      "indices": [
       0,
       1,
@@ -108,7 +140,18 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Pillars are strong posts that hold something up.",
+     "indices": [
+      15
+     ]
+    },
+    {
+     "text": "God says, \"It is I who bear up its pillars.\"",
+     "indices": [
       8,
       9,
       10,
@@ -116,12 +159,17 @@
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "Selah is a word in the psalms that may mean pause.",
+     "indices": [
       16
      ]
     },
     {
-     "text": "The psalm says, “I say to the proud, ‘Do not boast,’ and to the wicked, ‘Do not lift up your horn.” — in Hebrew, “ʾāmartî lahôlelîm ʾal-tāhōllû welārshāʿîm ʾal-tārîmû qāren,” I said to the boasters, do not boast, and to the wicked, do not raise a horn. “Qeren” is the horn of an animal. A beast lifts its horn to show its strength. God warns the proud to put theirs down.",
+     "text": "God says to the proud, \"Do not boast.\"",
      "indices": [
       17,
       18,
@@ -130,7 +178,18 @@
       21,
       22,
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "A horn is a sign of strength and power.",
+     "indices": [
+      34
+     ]
+    },
+    {
+     "text": "God says to the wicked, \"Do not lift up your horn.\"",
+     "indices": [
       25,
       26,
       27,
@@ -152,7 +211,7 @@
    "scripture": "Do not lift up your horn against heaven or speak with an outstretched neck.’ ”",
    "lines": [
     {
-     "text": "The psalm says, “Do not lift up your horn against heaven or speak with an outstretched neck.’ ”” — in Hebrew, “ʾal-tārîmû lammārôm qarnekem tedabberû betsawwāʾr ʿātāq,” do not lift your horn on high, or speak with an arrogant neck. A stiff, raised neck is the posture of pride. God’s word to the proud is a warning, and a warning is a kindness. There is still time to bow.",
+     "text": "God says, \"Do not lift up your horn against heaven.\"",
      "indices": [
       0,
       1,
@@ -161,7 +220,22 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "To speak with an outstretched neck is to speak proudly.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "God says, \"Do not speak with an outstretched neck.\"",
+     "indices": [
       8,
       9,
       10,
@@ -181,7 +255,13 @@
    "scripture": "For exaltation comes neither from east nor west, nor out of the desert, but it is God who judges; He brings down one and exalts another.",
    "lines": [
     {
-     "text": "The psalm says, “For exaltation comes neither from east nor west, nor out of the desert” — in Hebrew, “kî lōʾ mimmôtsāʾ ûmimmaʿărāb welōʾ mimmidbar hārîm,” for not from the going out of the sun nor from the west, and not from the wilderness of mountains. Readers differ: “hārîm” may be “mountains” or “lifting up.” The BSB takes it as lifting up. Either way, no direction on earth can raise a person up.",
+     "text": "Exaltation is being lifted up to honor.",
+     "indices": [
+      1
+     ]
+    },
+    {
+     "text": "Exaltation comes neither from east nor west.",
      "indices": [
       0,
       1,
@@ -190,7 +270,14 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Exaltation does not come out of the desert.",
+     "indices": [
+      1,
+      2,
       8,
       9,
       10,
@@ -199,18 +286,28 @@
      ]
     },
     {
-     "text": "The psalm says, “but it is God who judges; He brings down one and exalts another.” — in Hebrew, “kî-ʾĕlōhîm shōpēṭ zeh yashpîl wezeh yārîm,” for God is judge; this one He lowers and this one He raises. “Zeh … zeh,” this one, that one. Rank and success are not ours to grab. They are His to give and to take.",
+     "text": "It is God who judges.",
      "indices": [
       13,
       14,
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "God brings down one.",
+     "indices": [
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "God exalts another.",
+     "indices": [
       23,
       24,
       25
@@ -225,7 +322,7 @@
    "scripture": "For a cup is in the hand of the LORD, full of foaming wine mixed with spices. He pours from His cup, and all the wicked of the earth drink it down to the dregs.",
    "lines": [
     {
-     "text": "The psalm says, “For a cup is in the hand of the LORD, full of foaming wine mixed with spices.” — in Hebrew, “kî kôs beyad-yhwh weyayin ḥāmar mālēʾ mesek,” for a cup is in the LORD’s hand, and the wine foams, full of mixture. The cup is a picture of God’s judgment. Each person receives what is poured for them. Compare “The LORD is my chosen portion and my cup” (16:5).",
+     "text": "A cup is in the hand of the LORD.",
      "indices": [
       0,
       1,
@@ -236,7 +333,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "The cup is full of foaming wine mixed with spices.",
+     "indices": [
       10,
       11,
       12,
@@ -247,13 +349,24 @@
      ]
     },
     {
-     "text": "The psalm says, “He pours from His cup, and all the wicked of the earth drink it down to the dregs.” — in Hebrew, “wayyaggēr mizzeh ʾak-shemāreyhā yimtsû yishtû kōl rishʿê-ʾārets,” and He pours out from it; surely its dregs they will drain and drink, all the wicked of the earth. “Shemārîm” are dregs, the bitter bottom of the cup. The wicked will drink the full result of their choices. Not one drop is left over. It is God who pours, not us.",
+     "text": "The LORD pours from His cup.",
      "indices": [
       17,
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "Dregs are the last bitter bits at the bottom of a cup.",
+     "indices": [
+      34
+     ]
+    },
+    {
+     "text": "All the wicked of the earth drink it down to the dregs.",
+     "indices": [
       22,
       23,
       24,
@@ -278,14 +391,19 @@
    "scripture": "But I will proclaim Him forever; I will sing praise to the God of Jacob.",
    "lines": [
     {
-     "text": "The psalm says, “But as for me, I will proclaim Him forever; I will sing praise to the God of Jacob.” — in Hebrew, “waʾănî ʾaggîd leʿōlām ʾăzammerāh lēʾlōhê yaʿăqōb,” but I will declare forever; I will sing to the God of Jacob. The BSB adds “Him.” The wicked drink the cup. The psalmist sings. Jacob was a weak man God made strong. That is the God he praises.",
+     "text": "But Asaph will proclaim God forever.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Asaph will sing praise to the God of Jacob.",
+     "indices": [
       6,
       7,
       8,
@@ -306,7 +424,7 @@
    "scripture": "“All the horns of the wicked I will cut off, but the horns of the righteous will be exalted.”",
    "lines": [
     {
-     "text": "The psalm says, ““All the horns of the wicked I will cut off, but the horns of the righteous will be exalted.”” — in Hebrew, “wekol-qarnê reshāʿîm ʾăgaddēaʿ terômamnāh qarnôt tsaddîq,” and all the horns of the wicked I will hew off; lifted up will be the horns of the righteous. Readers differ: the speaker may be God, as the BSB marks it, or the psalmist as God’s servant. The proud lifted their own horn (75:4). God lifts the horn of the righteous.",
+     "text": "God says, \"All the horns of the wicked I will cut off.\"",
      "indices": [
       0,
       1,
@@ -317,7 +435,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "God says, \"The horns of the righteous will be exalted.\"",
+     "indices": [
       10,
       11,
       12,

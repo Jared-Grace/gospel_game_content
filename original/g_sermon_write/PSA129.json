@@ -8,7 +8,7 @@
    "scripture": "A song of ascents.",
    "lines": [
     {
-     "text": "The psalm’s title says, “A song of ascents.” — in Hebrew, “shîr hammaʿălôt,” a song of the goings-up. In this tenth song of the road, Israel looks back over a long history of being hurt. It still stands.",
+     "text": "This is a song of ascents, a song sung going up to Jerusalem.",
      "indices": [
       0,
       1,
@@ -26,7 +26,16 @@
    "scripture": "Many a time they have persecuted me from my youth— let Israel now declare— many a time they have persecuted me from my youth, but they have not prevailed against me.",
    "lines": [
     {
-     "text": "The psalm says, “Many a time they have persecuted me from my youth let Israel now declare” — in Hebrew, “rabbat tserārûnî minneʿûray yōʾmar-nāʾ yiśrāʾēl,” many times they have attacked me from my youth, let Israel say now. Israel speaks as one person, looking back over its whole life. From the start, it had enemies. As in Psalm 124, a leader calls everyone to say it together.",
+     "text": "Let Israel now say this.",
+     "indices": [
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Many times enemies have persecuted Israel since its youth.",
      "indices": [
       0,
       1,
@@ -38,15 +47,6 @@
       7,
       8,
       9,
-      10,
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "The psalm says, “many a time they have persecuted me from my youth, but they have not prevailed against me.” — in Hebrew, “rabbat tserārûnî minneʿûrāy gam lōʾ-yākelû lî,” many times they attacked me from my youth, yet they did not overcome me. The words repeat, and then comes the turn: “but.” They hurt Israel again and again, but they never finished it.",
-     "indices": [
       14,
       15,
       16,
@@ -56,7 +56,12 @@
       20,
       21,
       22,
-      23,
+      23
+     ]
+    },
+    {
+     "text": "But they have not prevailed, not won, against Israel.",
+     "indices": [
       24,
       25,
       26,
@@ -75,14 +80,19 @@
    "scripture": "The plowmen plowed over my back; they made their furrows long.",
    "lines": [
     {
-     "text": "The psalm says, “The plowmen plowed over my back; they made their furrows long.” — in Hebrew, “ʿal-gabbî ḥāreshû ḥōreshîm heʾĕrîkû lemaʿănôtām,” on my back the plowers plowed; they made their furrows long. This is a picture of a back cut open by whipping. The wounds were as long as the lines in a plowed field. The suffering was deep and real.",
+     "text": "The plowmen plowed over Israel's back.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "They made their furrows, their cuts, long.",
+     "indices": [
       6,
       7,
       8,
@@ -99,12 +109,17 @@
    "scripture": "The LORD is righteous; He has cut me from the cords of the wicked.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD is righteous; He has cut me from the cords of the wicked.” — in Hebrew, “yhwh tsaddîq qitstsēts ʿăbôt reshāʿîm,” the LORD is righteous; He cut the ropes of the wicked. An ox was tied to the plow with ropes. God cut those ropes. The plowing stopped. Israel was free because God is just.",
+     "text": "The LORD is righteous.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "He has cut Israel free from the cords of the wicked.",
+     "indices": [
       4,
       5,
       6,
@@ -126,7 +141,7 @@
    "scripture": "May all who hate Zion be turned back in shame.",
    "lines": [
     {
-     "text": "The psalm says, “May all who hate Zion be turned back in shame.” — in Hebrew, “yēbōshû weyissōgû ʾāḥôr kōl śōnʾê tsiyyôn,” let them be ashamed and turned backward, all who hate Zion. He does not take revenge himself. He asks God to stop those who hate God’s city and His people, and he leaves it in God’s hands.",
+     "text": "May all who hate Zion be turned back in shame.",
      "indices": [
       0,
       1,
@@ -150,7 +165,7 @@
    "scripture": "May they be like grass on the rooftops, which withers before it can grow, unable to fill the hands of the reaper, or the arms of the binder of sheaves.",
    "lines": [
     {
-     "text": "The psalm says, “May they be like grass on the rooftops, which withers before it can grow,” — in Hebrew, “yihyû kaḥătsîr gaggôt sheqqadmat shālap yābēsh,” let them be like grass on the roofs, which dries up before it is pulled. Houses had flat roofs of packed earth. Grass sprouted there fast, but it had no deep soil and soon dried out. Hate like that looks strong for a moment, but it has no roots.",
+     "text": "May they be like grass on the rooftops.",
      "indices": [
       0,
       1,
@@ -159,7 +174,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "That grass withers before it can grow.",
+     "indices": [
       8,
       9,
       10,
@@ -169,7 +189,15 @@
      ]
     },
     {
-     "text": "The psalm says, “unable to fill the hands of the reaper, or the arms of the binder of sheaves.” — in Hebrew, “shellōʾ millēʾ kappô qôtsēr wehitsnô meʿammēr,” with which the reaper does not fill his hand, nor the sheaf-binder his lap. Psalm 126 ended with arms full of sheaves. The haters’ work ends with empty hands. Nothing lasting comes from it.",
+     "text": "A reaper cuts grain, and a binder ties it into sheaves, into bundles.",
+     "indices": [
+      21,
+      27,
+      29
+     ]
+    },
+    {
+     "text": "That grass cannot fill the hands of the reaper or the arms of the binder.",
      "indices": [
       14,
       15,
@@ -198,7 +226,7 @@
    "scripture": "May none who pass by say to them, “The blessing of the LORD be on you; we bless you in the name of the LORD.”",
    "lines": [
     {
-     "text": "The psalm says, “May none who pass by say to them, ‘The blessing of the LORD be on you; we bless you in the name of the LORD.’” — in Hebrew, “welōʾ ʾāmerû hāʿōberîm birkat-yhwh ʾălêkem bēraknû ʾetkem beshēm yhwh,” and those passing by did not say, “The blessing of the LORD be on you; we bless you in the name of the LORD.” At harvest, people passing the fields called out blessings to the workers. There is no harvest here, so there is no blessing. Fighting against God’s people brings no blessing from God.",
+     "text": "May no one passing by say to them, \"The blessing of the LORD be on you.\"",
      "indices": [
       0,
       1,
@@ -215,7 +243,12 @@
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "May no one say, \"We bless you in the name of the LORD.\"",
+     "indices": [
       16,
       17,
       18,

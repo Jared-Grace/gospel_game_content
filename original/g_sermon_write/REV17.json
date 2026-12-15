@@ -8,7 +8,7 @@
    "scripture": "Then one of the seven angels with the seven bowls came and said to me, “Come, I will show you the punishment of the great prostitute, who sits on many waters.",
    "lines": [
     {
-     "text": "One of the seven angels who had the seven bowls came.",
+     "text": "One of the seven angels with the seven bowls came to John.",
      "indices": [
       0,
       1,
@@ -20,29 +20,28 @@
       7,
       8,
       9,
-      10
-     ]
-    },
-    {
-     "text": "The angel spoke with John.",
-     "indices": [
+      10,
       11,
-      12,
       13,
       14
      ]
     },
     {
-     "text": "The angel said, “Come, I will show you the judgment of the great prostitute who sits on many waters.”",
+     "text": "The angel said, “Come.”",
      "indices": [
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
+      12,
+      15
+     ]
+    },
+    {
+     "text": "A prostitute is a woman who sells sex.",
+     "indices": [
+      25
+     ]
+    },
+    {
+     "text": "The great prostitute sits on many waters.",
+     "indices": [
       23,
       24,
       25,
@@ -54,16 +53,15 @@
      ]
     },
     {
-     "text": "The prostitute is a picture of a city, Babylon, that sells itself for wealth and power and is unfaithful to God.",
+     "text": "The angel said, “I will show you the punishment of the great prostitute.”",
      "indices": [
-      25
-     ]
-    },
-    {
-     "text": "Jeremiah spoke to Babylon, “You who dwell by many waters, rich in treasures, your end has come.”",
-     "indices": [
-      29,
-      30
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
      ]
     }
    ]
@@ -75,7 +73,13 @@
    "scripture": "The kings of the earth were immoral with her, and those who dwell on the earth were intoxicated with the wine of her immorality.”",
    "lines": [
     {
-     "text": "The angel said, “The kings of the earth committed sexual immorality with the prostitute.”",
+     "text": "Immoral means sinning in sex.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "The kings of the earth were immoral with her.",
      "indices": [
       0,
       1,
@@ -89,7 +93,13 @@
      ]
     },
     {
-     "text": "The angel said, “The people living on the earth were made drunk with the wine of the prostitute's sexual immorality.”",
+     "text": "Intoxicated means drunk.",
+     "indices": [
+      17
+     ]
+    },
+    {
+     "text": "Those who dwell on the earth were intoxicated with the wine of her immorality.",
      "indices": [
       9,
       10,
@@ -105,13 +115,6 @@
       20,
       21,
       22,
-      23
-     ]
-    },
-    {
-     "text": "Many read the immorality here as kings joining Babylon's idol worship and greed for the sake of trade and power.",
-     "indices": [
-      6,
       23
      ]
     }
@@ -124,160 +127,7 @@
    "scripture": "And the angel carried me away in the Spirit into a wilderness, where I saw a woman sitting on a scarlet beast that was covered with blasphemous names and had seven heads and ten horns.",
    "lines": [
     {
-     "text": "The angel carried John away in the Spirit into a wilderness.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11
-     ]
-    },
-    {
-     "text": "John saw a woman sitting on a scarlet beast.",
-     "indices": [
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21
-     ]
-    },
-    {
-     "text": "The scarlet beast was full of names of blasphemy.",
-     "indices": [
-      22,
-      23,
-      24,
-      25,
-      26,
-      27
-     ]
-    },
-    {
-     "text": "The scarlet beast had seven heads and ten horns, the same as the beast from the sea.",
-     "indices": [
-      28,
-      29,
-      30,
-      31,
-      32,
-      33,
-      34
-     ]
-    },
-    {
-     "text": "In chapter 12 a woman was kept safe by God in the wilderness; here a different woman rides the beast: two women, two cities, two loves.",
-     "indices": [
-      11,
-      16
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "4"
-   ],
-   "scripture": "The woman was dressed in purple and scarlet, and adorned with gold and precious stones and pearls. She held in her hand a golden cup full of abominations and the impurities of her sexual immorality.",
-   "lines": [
-    {
-     "text": "The woman was dressed in purple and scarlet.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7
-     ]
-    },
-    {
-     "text": "The woman was decorated with gold, precious stones and pearls.",
-     "indices": [
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16
-     ]
-    },
-    {
-     "text": "Purple and scarlet were the costly colors of kings and the very rich.",
-     "indices": [
-      5,
-      7
-     ]
-    },
-    {
-     "text": "The woman held a golden cup in the woman's hand.",
-     "indices": [
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24
-     ]
-    },
-    {
-     "text": "The golden cup was full of abominations and the impurities of the woman's sexual immorality.",
-     "indices": [
-      25,
-      26,
-      27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33,
-      34
-     ]
-    },
-    {
-     "text": "Abomination = bdelygma — something God finds disgusting, the word the prophets used for idols.",
-     "indices": [
-      27
-     ]
-    },
-    {
-     "text": "The cup is gold on the outside and filthy on the inside, as Jesus said of the Pharisees' cups.",
-     "indices": [
-      23,
-      27
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "5"
-   ],
-   "scripture": "And on her forehead a mysterious name was written: BABYLON THE GREAT, THE MOTHER OF PROSTITUTES AND OF THE ABOMINATIONS OF THE EARTH.",
-   "lines": [
-    {
-     "text": "On the woman's forehead a name was written, a mystery:",
+     "text": "The angel carried John away in the Spirit.",
      "indices": [
       0,
       1,
@@ -291,15 +141,209 @@
      ]
     },
     {
-     "text": "“BABYLON THE GREAT, THE MOTHER OF PROSTITUTES AND OF THE ABOMINATIONS OF THE EARTH.”",
+     "text": "He carried John into a wilderness, a wild, empty land.",
      "indices": [
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "There John saw a woman.",
+     "indices": [
       12,
       13,
       14,
       15,
+      16
+     ]
+    },
+    {
+     "text": "Scarlet is bright red.",
+     "indices": [
+      20
+     ]
+    },
+    {
+     "text": "The woman was sitting on a scarlet beast.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "To blaspheme is to speak evil against God.",
+     "indices": [
+      26
+     ]
+    },
+    {
+     "text": "The beast was covered with blasphemous names.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "The beast had seven heads.",
+     "indices": [
+      28,
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "text": "The beast had ten horns.",
+     "indices": [
+      32,
+      33,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "The woman was dressed in purple and scarlet, and adorned with gold and precious stones and pearls. She held in her hand a golden cup full of abominations and the impurities of her sexual immorality.",
+   "lines": [
+    {
+     "text": "The woman was dressed in purple.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The woman was dressed in scarlet.",
+     "indices": [
+      6,
+      7
+     ]
+    },
+    {
+     "text": "She was adorned, made beautiful, with gold.",
+     "indices": [
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "She was adorned with precious stones.",
+     "indices": [
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "She was adorned with pearls.",
+     "indices": [
+      15,
+      16
+     ]
+    },
+    {
+     "text": "She held a golden cup in her hand.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "An abomination is something God hates.",
+     "indices": [
+      27
+     ]
+    },
+    {
+     "text": "The cup was full of abominations.",
+     "indices": [
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "The cup was full of the uncleanness of her sexual immorality.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "And on her forehead a mysterious name was written: BABYLON THE GREAT, THE MOTHER OF PROSTITUTES AND OF THE ABOMINATIONS OF THE EARTH.",
+   "lines": [
+    {
+     "text": "A name was written on her forehead.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "The name was mysterious, with a hidden meaning.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "The name was BABYLON THE GREAT.",
+     "indices": [
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "The name was THE MOTHER OF PROSTITUTES.",
+     "indices": [
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "The name was THE MOTHER OF THE ABOMINATIONS OF THE EARTH.",
+     "indices": [
       16,
       17,
       18,
@@ -307,19 +351,6 @@
       20,
       21,
       22
-     ]
-    },
-    {
-     "text": "The saints carry God's name on their foreheads; Babylon carries Babylon's own name.",
-     "indices": [
-      3,
-      6
-     ]
-    },
-    {
-     "text": "“Mother” means source: Babylon gives birth to the unfaithfulness of the whole world.",
-     "indices": [
-      13
      ]
     }
    ]
@@ -331,7 +362,13 @@
    "scripture": "I could see that the woman was drunk with the blood of the saints and witnesses for Jesus. And I was utterly amazed at the sight of her.",
    "lines": [
     {
-     "text": "John saw the woman drunk with the blood of the saints and the blood of the witnesses of Jesus.",
+     "text": "Saints are God's holy people.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "John saw that the woman was drunk with the blood of the saints.",
      "indices": [
       0,
       1,
@@ -346,7 +383,12 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "She was drunk with the blood of witnesses for Jesus.",
+     "indices": [
       14,
       15,
       16,
@@ -354,7 +396,7 @@
      ]
     },
     {
-     "text": "When John saw the woman, John was greatly amazed.",
+     "text": "John was utterly amazed when he saw her.",
      "indices": [
       18,
       19,
@@ -367,19 +409,6 @@
       26,
       27
      ]
-    },
-    {
-     "text": "Babylon makes others drunk with wine and makes herself drunk with the blood of God's people.",
-     "indices": [
-      7,
-      10
-     ]
-    },
-    {
-     "text": "John is amazed, but the angel will explain: evil looks impressive until God shows what evil is.",
-     "indices": [
-      22
-     ]
     }
    ]
   },
@@ -390,7 +419,7 @@
    "scripture": "“Why are you so amazed?” said the angel. “I will tell you the mystery of the woman and of the beast that carries her, which has the seven heads and ten horns.",
    "lines": [
     {
-     "text": "The angel said to John, “Why are you amazed?”",
+     "text": "The angel said, “Why are you so amazed?”",
      "indices": [
       0,
       1,
@@ -403,7 +432,13 @@
      ]
     },
     {
-     "text": "The angel said, “I will tell you the mystery of the woman and of the beast that carries the woman.”",
+     "text": "A mystery is a hidden truth.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "The angel said, “I will tell you the mystery of the woman.”",
      "indices": [
       8,
       9,
@@ -413,7 +448,12 @@
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "The angel said, “I will tell you the mystery of the beast that carries her.”",
+     "indices": [
       17,
       18,
       19,
@@ -424,7 +464,7 @@
      ]
     },
     {
-     "text": "The beast that carries the woman has the seven heads and the ten horns.",
+     "text": "The beast has seven heads and ten horns.",
      "indices": [
       24,
       25,
@@ -434,13 +474,6 @@
       29,
       30,
       31
-     ]
-    },
-    {
-     "text": "The angel's question gently corrects John: there is nothing in Babylon to admire.",
-     "indices": [
-      0,
-      4
      ]
     }
    ]
@@ -452,7 +485,7 @@
    "scripture": "The beast that you saw—it was, and now is no more, but is about to come up out of the Abyss and go to its destruction. And those who dwell on the earth whose names were not written in the Book of Life from the foundation of the world will marvel when they see the beast that was, and is not, and yet will be.",
    "lines": [
     {
-     "text": "The angel said, “The beast you saw was, and is not, and is about to come up out of the abyss.”",
+     "text": "The angel said, “The beast that you saw was.”",
      "indices": [
       0,
       1,
@@ -460,12 +493,28 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "The angel said, “Now the beast is no more.”",
+     "indices": [
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "The Abyss is a deep pit with no bottom.",
+     "indices": [
+      21
+     ]
+    },
+    {
+     "text": "The angel said, “The beast is about to come up out of the Abyss.”",
+     "indices": [
       12,
       13,
       14,
@@ -479,7 +528,7 @@
      ]
     },
     {
-     "text": "The angel said, “The beast goes to destruction.”",
+     "text": "The angel said, “The beast will go to its destruction.”",
      "indices": [
       22,
       23,
@@ -489,21 +538,7 @@
      ]
     },
     {
-     "text": "The people living on the earth will be amazed.",
-     "indices": [
-      27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33,
-      50,
-      51
-     ]
-    },
-    {
-     "text": "The amazed people are the ones whose names have not been written in the book of life from the foundation of the world.",
+     "text": "Some names were not written in the Book of Life from the foundation, the beginning, of the world.",
      "indices": [
       34,
       35,
@@ -524,13 +559,32 @@
      ]
     },
     {
-     "text": "The people will be amazed when the people see the beast, because the beast was, and is not, and will be present.",
+     "text": "Those who dwell on the earth with those names will marvel.",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      50,
+      51
+     ]
+    },
+    {
+     "text": "They will marvel when they see the beast.",
      "indices": [
       52,
       53,
       54,
       55,
-      56,
+      56
+     ]
+    },
+    {
+     "text": "The beast was, and is not, and yet will be.",
+     "indices": [
       57,
       58,
       59,
@@ -540,13 +594,6 @@
       63,
       64,
       65
-     ]
-    },
-    {
-     "text": "God is the One who is, who was and who is coming; the beast is a broken copy: it was, it is not, and it goes to destruction.",
-     "indices": [
-      6,
-      26
      ]
     }
    ]
@@ -558,7 +605,7 @@
    "scripture": "This calls for a mind with wisdom. The seven heads are seven mountains on which the woman sits.",
    "lines": [
     {
-     "text": "The angel said, “Here is the mind that has wisdom.”",
+     "text": "This calls for a mind with wisdom.",
      "indices": [
       0,
       1,
@@ -570,25 +617,24 @@
      ]
     },
     {
-     "text": "The angel said, “The seven heads are seven mountains, on which the woman sits.”",
+     "text": "The seven heads are seven mountains.",
      "indices": [
       7,
       8,
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "The woman sits on the seven mountains.",
+     "indices": [
       13,
       14,
       15,
       16,
       17
-     ]
-    },
-    {
-     "text": "Rome was famous as the city on seven hills, so many read Babylon here as Rome in John's day.",
-     "indices": [
-      12
      ]
     }
    ]
@@ -600,7 +646,7 @@
    "scripture": "There are also seven kings. Five have fallen, one is, and the other has not yet come; but when he does come, he must remain for only a little while.",
    "lines": [
     {
-     "text": "The angel said, “The seven heads are also seven kings.”",
+     "text": "There are also seven kings.",
      "indices": [
       0,
       1,
@@ -610,13 +656,23 @@
      ]
     },
     {
-     "text": "The angel said, “Five kings have fallen, one king is, and the other king has not yet come.”",
+     "text": "Five kings have fallen.",
      "indices": [
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "One king is.",
+     "indices": [
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "The other king has not yet come.",
+     "indices": [
       10,
       11,
       12,
@@ -627,7 +683,7 @@
      ]
     },
     {
-     "text": "The angel said, “When the other king comes, that king must remain only a little while.”",
+     "text": "When he comes, he must stay only a little while.",
      "indices": [
       17,
       18,
@@ -640,20 +696,6 @@
       25,
       26,
       27,
-      28,
-      29
-     ]
-    },
-    {
-     "text": "Some read the seven kings as Roman emperors, and some read the seven kings as a full line of world empires.",
-     "indices": [
-      3,
-      4
-     ]
-    },
-    {
-     "text": "Every king and empire against God lasts only “a little while.”",
-     "indices": [
       28,
       29
      ]
@@ -667,7 +709,7 @@
    "scripture": "The beast that was, and now is not, is an eighth king, who belongs to the other seven and is going into destruction.",
    "lines": [
     {
-     "text": "The angel said, “The beast that was and is not is itself an eighth king.”",
+     "text": "The beast was, and now is not.",
      "indices": [
       0,
       1,
@@ -676,7 +718,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "The beast is an eighth king.",
+     "indices": [
       8,
       9,
       10,
@@ -684,7 +731,7 @@
      ]
     },
     {
-     "text": "The angel said, “The beast belongs to the seven kings.”",
+     "text": "The beast belongs to the other seven.",
      "indices": [
       12,
       13,
@@ -695,25 +742,12 @@
      ]
     },
     {
-     "text": "The angel said, “The beast goes to destruction.”",
+     "text": "The beast is going into destruction.",
      "indices": [
       18,
       19,
       20,
       21,
-      22
-     ]
-    },
-    {
-     "text": "Destruction = apoleia — ruin, being lost; the same end Jesus warned of for the wide road.",
-     "indices": [
-      22
-     ]
-    },
-    {
-     "text": "The angel says it twice in this chapter: the beast's road ends in destruction, however strong the beast looks now.",
-     "indices": [
-      20,
       22
      ]
     }
@@ -726,7 +760,7 @@
    "scripture": "The ten horns you saw are ten kings who have not yet received a kingdom, but will receive one hour of authority as kings, along with the beast.",
    "lines": [
     {
-     "text": "The angel said, “The ten horns you saw are ten kings.”",
+     "text": "The ten horns John saw are ten kings.",
      "indices": [
       0,
       1,
@@ -739,7 +773,7 @@
      ]
     },
     {
-     "text": "The angel said, “The ten kings have not yet received a kingdom.”",
+     "text": "These kings have not yet received a kingdom.",
      "indices": [
       8,
       9,
@@ -751,112 +785,8 @@
      ]
     },
     {
-     "text": "The angel said, “The ten kings receive authority as kings for one hour, together with the beast.”",
+     "text": "They will receive authority as kings for one hour.",
      "indices": [
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27
-     ]
-    },
-    {
-     "text": "Daniel also saw a beast with ten horns, and the angel told Daniel the ten horns were ten kings.",
-     "indices": [
-      2,
-      7
-     ]
-    },
-    {
-     "text": "One hour is a short time: the beast's allies get power on loan, and only briefly.",
-     "indices": [
-      18,
-      19
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "13"
-   ],
-   "scripture": "These kings have one purpose: to yield their power and authority to the beast.",
-   "lines": [
-    {
-     "text": "The angel said, “The ten kings have one mind.”",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4
-     ]
-    },
-    {
-     "text": "The angel said, “The ten kings give the kings' power and authority to the beast.”",
-     "indices": [
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "Power given away to evil is still power God will ask about: every ruler answers to God.",
-     "indices": [
-      6,
-      8
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "14"
-   ],
-   "scripture": "They will make war against the Lamb, and the Lamb will triumph over them, because He is Lord of lords and King of kings; and He will be accompanied by His called and chosen and faithful ones.”",
-   "lines": [
-    {
-     "text": "The angel said, “The ten kings will make war against the Lamb.”",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6
-     ]
-    },
-    {
-     "text": "The angel said, “The Lamb will conquer the ten kings.”",
-     "indices": [
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "The Lamb conquers because the Lamb is Lord of lords and King of kings.",
-     "indices": [
-      14,
       15,
       16,
       17,
@@ -869,15 +799,105 @@
      ]
     },
     {
-     "text": "“Lord of lords” is a title of God Himself in Deuteronomy, and here the title belongs to the Lamb, Jesus, who is God.",
+     "text": "They will have that authority along with the beast.",
      "indices": [
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "These kings have one purpose: to yield their power and authority to the beast.",
+   "lines": [
+    {
+     "text": "These kings have one purpose.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "They yield, hand over, their power to the beast.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "They yield their authority to the beast.",
+     "indices": [
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "They will make war against the Lamb, and the Lamb will triumph over them, because He is Lord of lords and King of kings; and He will be accompanied by His called and chosen and faithful ones.”",
+   "lines": [
+    {
+     "text": "They will make war against the Lamb.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "The Lamb will triumph, win, over them.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "The Lamb is Lord of lords.",
+     "indices": [
+      14,
+      15,
+      16,
       17,
       18,
       19
      ]
     },
     {
-     "text": "The people with the Lamb are called, chosen and faithful.",
+     "text": "The Lamb is King of kings.",
+     "indices": [
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "With the Lamb will be his called ones.",
      "indices": [
       24,
       25,
@@ -887,26 +907,21 @@
       29,
       30,
       31,
-      32,
-      33,
-      34,
-      35,
       36
      ]
     },
     {
-     "text": "Called and chosen is God's work; faithful is how God's people answer God's call.",
+     "text": "With the Lamb will be his chosen ones.",
      "indices": [
-      31,
-      33,
-      35
+      32,
+      33
      ]
     },
     {
-     "text": "The Lamb who was slain wins, not by the sword of an army, but as the King no one can overthrow.",
+     "text": "With the Lamb will be his faithful ones.",
      "indices": [
-      9,
-      11
+      34,
+      35
      ]
     }
    ]
@@ -918,14 +933,19 @@
    "scripture": "Then the angel said to me, “The waters you saw, where the prostitute was seated, are peoples and multitudes and nations and tongues.",
    "lines": [
     {
-     "text": "The angel said to John, “The waters you saw, where the prostitute sits, are peoples, crowds, nations and languages.”",
+     "text": "The angel spoke to John.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "The prostitute was seated on the waters John saw.",
+     "indices": [
       6,
       7,
       8,
@@ -934,22 +954,34 @@
       11,
       12,
       13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22
+      14
      ]
     },
     {
-     "text": "Babylon sits over every people group; the Lamb bought people from every people group with the Lamb's blood (ch 5).",
+     "text": "The waters are peoples.",
      "indices": [
-      16,
-      20,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "The waters are multitudes, crowds.",
+     "indices": [
+      17,
+      18
+     ]
+    },
+    {
+     "text": "The waters are nations.",
+     "indices": [
+      19,
+      20
+     ]
+    },
+    {
+     "text": "The waters are tongues, languages.",
+     "indices": [
+      21,
       22
      ]
     }
@@ -962,15 +994,12 @@
    "scripture": "And the ten horns and the beast that you saw will hate the prostitute. They will leave her desolate and naked, and will eat her flesh and burn her with fire.",
    "lines": [
     {
-     "text": "The angel said, “The ten horns you saw, and the beast, will hate the prostitute.”",
+     "text": "The ten horns will hate the prostitute.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
-      5,
-      6,
       7,
       8,
       9,
@@ -981,43 +1010,48 @@
      ]
     },
     {
-     "text": "The angel said, “The ten horns and the beast will make the prostitute desolate and naked.”",
+     "text": "The beast will hate the prostitute.",
+     "indices": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "They will leave her desolate, ruined and alone.",
      "indices": [
       14,
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "They will leave her naked.",
+     "indices": [
       19,
       20
      ]
     },
     {
-     "text": "The angel said, “The ten horns and the beast will eat the prostitute's flesh and burn the prostitute up with fire.”",
+     "text": "They will eat her flesh.",
      "indices": [
       21,
       22,
       23,
       24,
-      25,
+      25
+     ]
+    },
+    {
+     "text": "They will burn her with fire.",
+     "indices": [
       26,
       27,
       28,
       29,
       30
-     ]
-    },
-    {
-     "text": "Evil turns on its own: the beast that carried Babylon destroys Babylon.",
-     "indices": [
-      6,
-      11
-     ]
-    },
-    {
-     "text": "Sin's friends do not stay friends; only God's love is faithful to the end.",
-     "indices": [
-      11
      ]
     }
    ]
@@ -1029,7 +1063,7 @@
    "scripture": "For God has put it into their hearts to carry out His purpose by uniting to give their kingdom to the beast, until the words of God are fulfilled.",
    "lines": [
     {
-     "text": "The angel said, “God put it into the hearts of the ten kings to do God's purpose.”",
+     "text": "God has put it into their hearts to carry out his purpose.",
      "indices": [
       0,
       1,
@@ -1047,7 +1081,7 @@
      ]
     },
     {
-     "text": "The angel said, “God put it into the ten kings' hearts to be of one mind and to give the kings' kingdom to the beast.”",
+     "text": "They agree to give their kingdom to the beast.",
      "indices": [
       13,
       14,
@@ -1061,7 +1095,7 @@
      ]
     },
     {
-     "text": "The angel said, “The kingdom stays with the beast until the words of God are fulfilled.”",
+     "text": "This lasts until the words of God are fulfilled.",
      "indices": [
       22,
       23,
@@ -1069,27 +1103,6 @@
       25,
       26,
       27,
-      28
-     ]
-    },
-    {
-     "text": "Even the plans of God's enemies end up serving God's purpose, as Joseph said, “You meant evil against me, but God meant it for good.”",
-     "indices": [
-      9,
-      12
-     ]
-    },
-    {
-     "text": "The kings still choose and still answer for the kings' choices; God rules over the choices without making God the author of evil.",
-     "indices": [
-      7,
-      12
-     ]
-    },
-    {
-     "text": "Every word of God comes true: nothing in history runs outside God's word.",
-     "indices": [
-      24,
       28
      ]
     }
@@ -1102,7 +1115,7 @@
    "scripture": "And the woman you saw is the great city that rules over the kings of the earth.”",
    "lines": [
     {
-     "text": "The angel said, “The woman you saw is the great city that rules over the kings of the earth.”",
+     "text": "The woman John saw is the great city.",
      "indices": [
       0,
       1,
@@ -1112,7 +1125,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "The city rules over the kings of the earth.",
+     "indices": [
       9,
       10,
       11,
@@ -1121,20 +1139,6 @@
       14,
       15,
       16
-     ]
-    },
-    {
-     "text": "In John's day the great city ruling the kings of the earth was Rome; many read Babylon as every proud city that does the same.",
-     "indices": [
-      8,
-      10
-     ]
-    },
-    {
-     "text": "Babylon rules the kings of the earth for now, but the Lamb is King of kings forever.",
-     "indices": [
-      10,
-      13
      ]
     }
    ]

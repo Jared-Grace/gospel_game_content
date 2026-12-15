@@ -8,7 +8,7 @@
    "scripture": "At Iconium, Paul and Barnabas went as usual into the Jewish synagogue, where they spoke so well that a great number of Jews and Greeks believed.",
    "lines": [
     {
-     "text": "At Iconium, Paul and Barnabas went as usual into the Jewish synagogue — in Greek, “as usual” is “according to the same,” which can mean “in the same way” or “together.”",
+     "text": "At Iconium Paul and Barnabas went into the Jewish synagogue as usual.",
      "indices": [
       0,
       1,
@@ -25,11 +25,7 @@
      ]
     },
     {
-     "text": "Greeks here are people of Greek birth or culture who are not Jews.",
-     "indices": []
-    },
-    {
-     "text": "In the synagogue at Iconium, Paul and Barnabas spoke so well that a great number of Jews and Greeks believed — in Greek, “spoke in such a way.”",
+     "text": "They spoke so well that a great number of Jews and Greeks believed.",
      "indices": [
       12,
       13,
@@ -56,7 +52,7 @@
    "scripture": "But the unbelieving Jews stirred up the Gentiles and poisoned their minds against the brothers.",
    "lines": [
     {
-     "text": "The unbelieving Jews of Iconium stirred up the Gentiles — in Greek, unbelieving is “who refused to be persuaded,” a word that also means disobeying, and stirred up is the same word as in Pisidian Antioch (13:50).",
+     "text": "The Jews who did not believe stirred up the Gentiles.",
      "indices": [
       0,
       1,
@@ -69,7 +65,7 @@
      ]
     },
     {
-     "text": "The unbelieving Jews of Iconium poisoned the Gentiles’ minds against the brothers — in Greek, “did harm to the souls,” the same word as Herod harming some of the church (12:1); the brothers are the believers.",
+     "text": "They poisoned the Gentiles' minds against the brothers.",
      "indices": [
       8,
       9,
@@ -89,7 +85,7 @@
    "scripture": "So Paul and Barnabas spent considerable time there, speaking boldly for the Lord, who affirmed the message of His grace by enabling them to perform signs and wonders.",
    "lines": [
     {
-     "text": "Paul and Barnabas spent considerable time in Iconium, speaking boldly for the Lord — in Greek, “speaking boldly upon the Lord.”",
+     "text": "Paul and Barnabas stayed there a long time.",
      "indices": [
       0,
       1,
@@ -98,7 +94,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "They spoke boldly for the Lord.",
+     "indices": [
       8,
       9,
       10,
@@ -107,7 +108,7 @@
      ]
     },
     {
-     "text": "The Lord affirmed the message of His grace by enabling Paul and Barnabas to perform signs and wonders — in Greek, affirmed is “testified,” and “by granting signs and wonders to happen through their hands,” the same words as the signs and wonders done through the hands of the apostles (5:12).",
+     "text": "The Lord confirmed the message of His grace.",
      "indices": [
       13,
       14,
@@ -115,7 +116,12 @@
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "The Lord let them do signs and wonders.",
+     "indices": [
       20,
       21,
       22,
@@ -135,7 +141,7 @@
    "scripture": "The people of the city were divided. Some sided with the Jews, and others with the apostles.",
    "lines": [
     {
-     "text": "The people of Iconium were divided — in Greek, “the crowd of the city was split,” the word that gives us “schism.”",
+     "text": "The people of the city were divided.",
      "indices": [
       0,
       1,
@@ -147,13 +153,18 @@
      ]
     },
     {
-     "text": "Some people of Iconium sided with the Jews, and others with the apostles — the apostles here are Barnabas and Paul, who are called apostles in 14:14, and “sided” is added by the translation; in Greek, “were with.”",
+     "text": "Some sided with the Jews.",
      "indices": [
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Others sided with the apostles.",
+     "indices": [
       12,
       13,
       14,
@@ -172,7 +183,7 @@
    "scripture": "But when the Gentiles and Jews, together with their rulers, set out to mistreat and stone them, they found out about it and fled to the Lycaonian cities of Lystra and Derbe and to the surrounding region, where they continued to preach the gospel.",
    "lines": [
     {
-     "text": "The Gentiles and Jews of Iconium, together with their rulers, set out to mistreat and stone Paul and Barnabas — in Greek, “there was a rush,” and mistreat is “treat with insult,” the word that gives us “hubris.”",
+     "text": "The Gentiles and Jews and their rulers planned to mistreat Paul and Barnabas.",
      "indices": [
       0,
       1,
@@ -187,24 +198,30 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "They planned to stone Paul and Barnabas.",
+     "indices": [
       14,
       15,
       16
      ]
     },
     {
-     "text": "Lycaonia was a region east of Iconium, and Lystra and Derbe were two of its cities.",
-     "indices": []
-    },
-    {
-     "text": "Paul and Barnabas found out about the plan and fled to the Lycaonian cities of Lystra and Derbe and to the surrounding region — in Greek, “found out about it” is “saw it together,” becoming aware.",
+     "text": "Paul and Barnabas found out about it.",
      "indices": [
       17,
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "They fled to Lystra and Derbe, cities of Lycaonia, and the region around.",
+     "indices": [
       22,
       23,
       24,
@@ -223,7 +240,7 @@
      ]
     },
     {
-     "text": "In Lycaonia, Paul and Barnabas continued to preach the gospel — in Greek, “they were there, telling the good news.”",
+     "text": "There they kept preaching the good news.",
      "indices": [
       37,
       38,
@@ -243,7 +260,7 @@
    "scripture": "In Lystra there sat a man crippled in his feet, who was lame from birth and had never walked.",
    "lines": [
     {
-     "text": "In Lystra there sat a man crippled in his feet — in Greek, crippled is “without power.”",
+     "text": "In Lystra sat a man whose feet were crippled.",
      "indices": [
       0,
       1,
@@ -258,13 +275,18 @@
      ]
     },
     {
-     "text": "The man in Lystra was lame from birth and had never walked — in Greek, “lame from his mother’s womb,” the same words as the man at the temple gate whom Peter healed (3:2).",
+     "text": "He was lame from birth.",
      "indices": [
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "He had never walked.",
+     "indices": [
       15,
       16,
       17,
@@ -280,7 +302,7 @@
    "scripture": "This man was listening to the words of Paul, who looked intently at him and saw that he had faith to be healed.",
    "lines": [
     {
-     "text": "The lame man in Lystra was listening to the words of Paul — in Greek, “heard Paul speaking.”",
+     "text": "The man was listening to Paul's words.",
      "indices": [
       0,
       1,
@@ -294,13 +316,18 @@
      ]
     },
     {
-     "text": "Paul looked intently at the lame man and saw that the man had faith to be healed — looked intently is the same Greek word as Peter looking at the lame man (3:4), and in Greek, healed is “saved,” a word that means both.",
+     "text": "Paul looked closely at him.",
      "indices": [
       9,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Paul saw that the man had faith to be healed.",
+     "indices": [
       14,
       15,
       16,
@@ -321,7 +348,7 @@
    "scripture": "In a loud voice Paul called out, “Stand up on your feet!” And the man jumped up and began to walk.",
    "lines": [
     {
-     "text": "In a loud voice Paul called out, “Stand up on your feet!” — in Greek, “stand upright on your feet.”",
+     "text": "Paul called out in a loud voice, \"Stand up on your feet!\"",
      "indices": [
       0,
       1,
@@ -338,7 +365,7 @@
      ]
     },
     {
-     "text": "The lame man in Lystra jumped up and began to walk — jumped is the same Greek word as the healed man at the temple gate “leaping” (3:8).",
+     "text": "The man jumped up and began to walk.",
      "indices": [
       12,
       13,
@@ -360,7 +387,7 @@
    "scripture": "When the crowds saw what Paul had done, they lifted up their voices in the Lycaonian language: “The gods have come down to us in human form!”",
    "lines": [
     {
-     "text": "When the crowds in Lystra saw what Paul had done, the crowds lifted up their voices in the Lycaonian language — the local language of Lycaonia, not Greek.",
+     "text": "The crowds saw what Paul had done.",
      "indices": [
       0,
       1,
@@ -369,7 +396,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "They shouted in the Lycaonian language.",
+     "indices": [
       8,
       9,
       10,
@@ -382,7 +414,7 @@
      ]
     },
     {
-     "text": "The crowds in Lystra said, “The gods have come down to us in human form!” — in Greek, “made like men.”",
+     "text": "They said the gods had come down to them in human form.",
      "indices": [
       17,
       18,
@@ -405,21 +437,34 @@
    "scripture": "Barnabas they called Zeus, and Paul they called Hermes, because he was the chief speaker.",
    "lines": [
     {
-     "text": "Zeus was the chief of the Greek gods, and Hermes was the messenger of the gods.",
-     "indices": []
+     "text": "Zeus and Hermes were false gods of the Greeks.",
+     "indices": [
+      3,
+      8
+     ]
     },
     {
-     "text": "The crowds in Lystra called Barnabas Zeus, and called Paul Hermes, because Paul was the chief speaker — in Greek, “the one leading the word.”",
+     "text": "They called Barnabas Zeus.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "They called Paul Hermes.",
+     "indices": [
       4,
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Paul was the main speaker.",
+     "indices": [
       9,
       10,
       11,
@@ -437,12 +482,8 @@
    "scripture": "The priest of Zeus, whose temple was just outside the city, brought bulls and wreaths to the city gates, hoping to offer a sacrifice along with the crowds.",
    "lines": [
     {
-     "text": "In Lystra there was a priest of Zeus, whose temple was just outside the city —“temple” is added by the translation; in Greek, “the priest of the Zeus who was before the city.”",
+     "text": "The temple of Zeus was just outside the city.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
       4,
       5,
       6,
@@ -453,8 +494,12 @@
      ]
     },
     {
-     "text": "The priest of Zeus brought bulls and wreaths to the gates, wanting to offer a sacrifice along with the crowds — “city” before gates is added by the translation, and in Greek, hoping is “wanted.”",
+     "text": "The priest of Zeus brought bulls and wreaths to the city gates.",
      "indices": [
+      0,
+      1,
+      2,
+      3,
       11,
       12,
       13,
@@ -462,7 +507,12 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "He wanted to offer a sacrifice with the crowds.",
+     "indices": [
       19,
       20,
       21,
@@ -484,11 +534,7 @@
    "scripture": "But when the apostles Barnabas and Paul found out about this, they tore their clothes and rushed into the crowd, shouting, “Men, why are you doing this? We too are only men, human like you. We are bringing you good news that you should turn from these worthless things to the living God, who made heaven and earth and sea and everything in them.",
    "lines": [
     {
-     "text": "To tear one’s clothes was a sign of grief or horror, as the high priest tore his clothes at the trial of Jesus (Matthew 26:65).",
-     "indices": []
-    },
-    {
-     "text": "When the apostles Barnabas and Paul found out about the sacrifice, Barnabas and Paul tore their clothes and rushed into the crowd, shouting — in Greek, found out is “heard.”",
+     "text": "The apostles Barnabas and Paul heard about this.",
      "indices": [
       0,
       1,
@@ -500,11 +546,21 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "They tore their clothes.",
+     "indices": [
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "They rushed into the crowd, shouting.",
+     "indices": [
       15,
       16,
       17,
@@ -514,14 +570,19 @@
      ]
     },
     {
-     "text": "Barnabas and Paul said, “Men, why are you doing this? We too are only men, human like you” — in Greek, “men of the same nature as you.”",
+     "text": "They asked the men why they were doing this.",
      "indices": [
       21,
       22,
       23,
       24,
       25,
-      26,
+      26
+     ]
+    },
+    {
+     "text": "Paul and Barnabas said they were only men, human like the crowd.",
+     "indices": [
       27,
       28,
       29,
@@ -533,14 +594,19 @@
      ]
     },
     {
-     "text": "Barnabas and Paul said, “We are bringing you good news that you should turn from these worthless things to the living God” — in Greek, worthless is “empty.”",
+     "text": "They brought good news.",
      "indices": [
       35,
       36,
       37,
       38,
       39,
-      40,
+      40
+     ]
+    },
+    {
+     "text": "The people should turn from these worthless things to the living God.",
+     "indices": [
       41,
       42,
       43,
@@ -556,7 +622,7 @@
      ]
     },
     {
-     "text": "Barnabas and Paul said the living God is the One “who made heaven and earth and sea and everything in them” — the same words the believers prayed in 4:24, and the words of Exodus 20:11.",
+     "text": "God made heaven, earth, sea, and everything in them.",
      "indices": [
       53,
       54,
@@ -580,7 +646,7 @@
    "scripture": "In past generations, He let all nations go their own way.",
    "lines": [
     {
-     "text": "Barnabas and Paul said, “In past generations, God let all nations go their own way” — in Greek, “go in their own ways,” and nations is the same word as Gentiles.",
+     "text": "In past generations God let all nations go their own way.",
      "indices": [
       0,
       1,
@@ -604,7 +670,7 @@
    "scripture": "Yet He has not left Himself without testimony to His goodness: He gives you rain from heaven and fruitful seasons, filling your hearts with food and gladness.”",
    "lines": [
     {
-     "text": "Barnabas and Paul said, “Yet God has not left Himself without testimony to His goodness” — in Greek, “not without witness, doing good.”",
+     "text": "Yet God has always shown His goodness.",
      "indices": [
       0,
       1,
@@ -620,17 +686,27 @@
      ]
     },
     {
-     "text": "Barnabas and Paul said, “God gives you rain from heaven and fruitful seasons, filling your hearts with food and gladness” — gladness is the same Greek word as in the Psalm Peter quoted, “You will fill me with gladness” (2:28).",
+     "text": "God gives rain from heaven.",
      "indices": [
       11,
       12,
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "God gives fruitful seasons.",
+     "indices": [
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "God fills hearts with food and gladness.",
+     "indices": [
       20,
       21,
       22,
@@ -649,7 +725,7 @@
    "scripture": "Even with these words, Paul and Barnabas could hardly stop the crowds from sacrificing to them.",
    "lines": [
     {
-     "text": "Even with these words, Paul and Barnabas could hardly stop the crowds in Lystra from sacrificing to Paul and Barnabas — in Greek, stop is “restrain.”",
+     "text": "Even with these words, Paul and Barnabas could hardly stop the crowds from sacrificing to them.",
      "indices": [
       0,
       1,
@@ -678,7 +754,7 @@
    "scripture": "Then some Jews arrived from Antioch and Iconium and won over the crowds. They stoned Paul and dragged him outside the city, presuming he was dead.",
    "lines": [
     {
-     "text": "Some Jews arrived in Lystra from Pisidian Antioch and Iconium and won over the crowds — in Greek, won over is “persuaded.”",
+     "text": "Some Jews came from Antioch and Iconium.",
      "indices": [
       0,
       1,
@@ -687,7 +763,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "They won the crowds over.",
+     "indices": [
       8,
       9,
       10,
@@ -696,17 +777,27 @@
      ]
     },
     {
-     "text": "Paul was stoned and dragged outside Lystra by people who presumed he was dead — dragged is the same Greek word as Saul dragging off men and women in Jerusalem (8:3).",
+     "text": "They stoned Paul.",
      "indices": [
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "They dragged Paul outside the city.",
+     "indices": [
       16,
       17,
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "They thought Paul was dead.",
+     "indices": [
       22,
       23,
       24,
@@ -722,7 +813,7 @@
    "scripture": "But after the disciples had gathered around him, he got up and went back into the city. And the next day he left with Barnabas for Derbe.",
    "lines": [
     {
-     "text": "After the disciples had gathered around Paul, Paul got up and went back into Lystra — in Greek, “the disciples surrounded him,” and “back” is added by the translation.",
+     "text": "The disciples gathered around Paul.",
      "indices": [
       0,
       1,
@@ -731,7 +822,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Paul got up and went back into the city.",
+     "indices": [
       8,
       9,
       10,
@@ -744,7 +840,7 @@
      ]
     },
     {
-     "text": "The next day Paul left Lystra with Barnabas for Derbe.",
+     "text": "The next day Paul left with Barnabas for Derbe.",
      "indices": [
       17,
       18,
@@ -768,7 +864,7 @@
    "scripture": "They preached the gospel to that city and made many disciples. Then they returned to Lystra, Iconium, and Antioch, strengthening the souls of the disciples and encouraging them to continue in the faith. “We must endure many hardships to enter the kingdom of God,” they said.",
    "lines": [
     {
-     "text": "Paul and Barnabas preached the gospel to Derbe and made many disciples — in Greek, many is “a considerable number.”",
+     "text": "Paul and Barnabas preached the good news to that city.",
      "indices": [
       0,
       1,
@@ -776,7 +872,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "They made many disciples.",
+     "indices": [
       7,
       8,
       9,
@@ -784,7 +885,7 @@
      ]
     },
     {
-     "text": "Then Paul and Barnabas returned to Lystra, Iconium, and Pisidian Antioch, strengthening the souls of the disciples and encouraging them to continue in the faith.",
+     "text": "Then they returned to Lystra, Iconium, and Antioch.",
      "indices": [
       11,
       12,
@@ -793,13 +894,23 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "They strengthened the souls of the disciples.",
+     "indices": [
       19,
       20,
       21,
       22,
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "They encouraged them to continue in the faith.",
+     "indices": [
       25,
       26,
       27,
@@ -811,7 +922,7 @@
      ]
     },
     {
-     "text": "Paul and Barnabas said, “We must endure many hardships to enter the kingdom of God” — in Greek, “through many hardships we must enter,” and endure is added by the translation; hardships is the same word as the “afflictions” of Joseph (7:10).",
+     "text": "We must go through many hardships to enter the kingdom of God.",
      "indices": [
       33,
       34,
@@ -837,11 +948,7 @@
    "scripture": "Paul and Barnabas appointed elders for them in each church, praying and fasting as they entrusted them to the Lord, in whom they had believed.",
    "lines": [
     {
-     "text": "Elders in the church are leaders who care for the believers; in Greek, the word means “older men,” as the elders of the church in Judea (11:30).",
-     "indices": []
-    },
-    {
-     "text": "Paul and Barnabas appointed elders for the disciples in each church — in Greek, appointed is a word built from “stretching out the hand.”",
+     "text": "Paul and Barnabas appointed elders for them in each church.",
      "indices": [
       0,
       1,
@@ -856,18 +963,28 @@
      ]
     },
     {
-     "text": "With prayer and fasting, Paul and Barnabas entrusted the disciples to the Lord, in whom the disciples had believed — in Greek, praying “with fastings.”",
+     "text": "They prayed and fasted.",
      "indices": [
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "They entrusted the elders to the Lord.",
+     "indices": [
       13,
       14,
       15,
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "The elders had believed in the Lord.",
+     "indices": [
       20,
       21,
       22,
@@ -884,16 +1001,17 @@
    "scripture": "After passing through Pisidia, they came to Pamphylia.",
    "lines": [
     {
-     "text": "Pisidia was the hill region around Pisidian Antioch.",
-     "indices": []
-    },
-    {
-     "text": "After passing through Pisidia, Paul and Barnabas came to Pamphylia.",
+     "text": "They passed through Pisidia.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "They came to Pamphylia.",
+     "indices": [
       4,
       5,
       6,
@@ -909,11 +1027,7 @@
    "scripture": "And when they had spoken the word in Perga, they went down to Attalia.",
    "lines": [
     {
-     "text": "Attalia was a port city on the coast of Pamphylia; today it is Antalya, in Turkey.",
-     "indices": []
-    },
-    {
-     "text": "When Paul and Barnabas had spoken the word in Perga, Paul and Barnabas went down to Attalia.",
+     "text": "They spoke the word in Perga.",
      "indices": [
       0,
       1,
@@ -923,7 +1037,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "They went down to Attalia.",
+     "indices": [
       9,
       10,
       11,
@@ -940,7 +1059,7 @@
    "scripture": "From Attalia they sailed to Antioch, where they had been commended to the grace of God for the work they had just completed.",
    "lines": [
     {
-     "text": "From Attalia, Paul and Barnabas sailed to Antioch in Syria — in Greek, “from there.”",
+     "text": "From Attalia they sailed to Antioch.",
      "indices": [
       0,
       1,
@@ -951,7 +1070,7 @@
      ]
     },
     {
-     "text": "In Antioch, Paul and Barnabas had been commended to the grace of God for the work they had now completed — the same Greek words as the Holy Spirit setting them apart “for the work” (13:2), and in Greek, commended is “handed over,” and “just” is added by the translation.",
+     "text": "In Antioch they had been entrusted to the grace of God for this work.",
      "indices": [
       6,
       7,
@@ -965,7 +1084,12 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "They had just finished the work.",
+     "indices": [
       19,
       20,
       21,
@@ -981,7 +1105,7 @@
    "scripture": "When they arrived, they gathered the church together and reported all that God had done through them, and how He had opened the door of faith to the Gentiles.",
    "lines": [
     {
-     "text": "When Paul and Barnabas arrived in Antioch, Paul and Barnabas gathered the church together and reported all that God had done through them — in Greek, “done with them.”",
+     "text": "They arrived and gathered the church together.",
      "indices": [
       0,
       1,
@@ -990,7 +1114,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "They told all that God had done through them.",
+     "indices": [
       8,
       9,
       10,
@@ -1003,7 +1132,7 @@
      ]
     },
     {
-     "text": "Paul and Barnabas reported how God had opened the door of faith to the Gentiles.",
+     "text": "God had opened the door of faith to the Gentiles.",
      "indices": [
       17,
       18,
@@ -1028,7 +1157,7 @@
    "scripture": "And they spent a long time there with the disciples.",
    "lines": [
     {
-     "text": "Paul and Barnabas spent a long time in Antioch with the disciples — in Greek, “no little time,” and “there” is added by the translation.",
+     "text": "They stayed a long time there with the disciples.",
      "indices": [
       0,
       1,

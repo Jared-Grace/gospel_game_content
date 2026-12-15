@@ -8,7 +8,13 @@
    "scripture": "On the first day of the week, very early in the morning, the women came to the tomb, bringing the spices they had prepared.",
    "lines": [
     {
-     "text": "On the first day of the week, at deep dawn, the women came to the tomb.",
+     "text": "A tomb is a place to bury the dead.",
+     "indices": [
+      17
+     ]
+    },
+    {
+     "text": "On the first day of the week, very early in the morning, the women came to the tomb.",
      "indices": [
       0,
       1,
@@ -31,7 +37,13 @@
      ]
     },
     {
-     "text": "The women were bringing the spices that the women had prepared.",
+     "text": "Spices are sweet smelling plants used to prepare a body for burial.",
+     "indices": [
+      20
+     ]
+    },
+    {
+     "text": "They brought the spices they had prepared.",
      "indices": [
       18,
       19,
@@ -40,10 +52,6 @@
       22,
       23
      ]
-    },
-    {
-     "text": "The first day of the week is Sunday, the day after the Sabbath. “Deep dawn” means very early, while it was still dark.",
-     "indices": []
     }
    ]
   },
@@ -55,7 +63,7 @@
    "scripture": "They found the stone rolled away from the tomb, but when they entered, they did not find the body of the Lord Jesus.",
    "lines": [
     {
-     "text": "The women found the stone rolled away from the tomb.",
+     "text": "They found the stone rolled away from the tomb.",
      "indices": [
       0,
       1,
@@ -69,12 +77,17 @@
      ]
     },
     {
-     "text": "The women went in, but the women did not find the body of the Lord Jesus.",
+     "text": "They entered.",
      "indices": [
-      9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "But they did not find the body of the Lord Jesus.",
+     "indices": [
+      9,
       13,
       14,
       15,
@@ -86,10 +99,6 @@
       21,
       22
      ]
-    },
-    {
-     "text": "A large round stone closed the door of such a tomb. Some copies lack “of the Lord Jesus” and say only “the body.”",
-     "indices": []
     }
    ]
   },
@@ -100,7 +109,7 @@
    "scripture": "While they were puzzling over this, suddenly two men in radiant apparel stood beside them.",
    "lines": [
     {
-     "text": "The women were at a loss about this.",
+     "text": "They were puzzling over this.",
      "indices": [
       0,
       1,
@@ -111,7 +120,14 @@
      ]
     },
     {
-     "text": "And look, two men stood by the women in clothing that flashed like lightning.",
+     "text": "Radiant apparel is shining clothes.",
+     "indices": [
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Suddenly two men in radiant apparel stood beside them.",
      "indices": [
       6,
       7,
@@ -123,10 +139,6 @@
       13,
       14
      ]
-    },
-    {
-     "text": "In 24:23 the women call these two men angels.",
-     "indices": []
     }
    ]
   },
@@ -137,7 +149,7 @@
    "scripture": "As the women bowed their faces to the ground in terror, the two men asked them, “Why do you look for the living among the dead?",
    "lines": [
     {
-     "text": "The women became afraid and bowed their faces to the ground.",
+     "text": "The women bowed their faces to the ground in terror.",
      "indices": [
       0,
       1,
@@ -153,7 +165,7 @@
      ]
     },
     {
-     "text": "The two men said to the women, “Why do you seek the living One among the dead?”",
+     "text": "The two men asked them, \"Why do you look for the living among the dead?\"",
      "indices": [
       11,
       12,
@@ -182,19 +194,24 @@
    "scripture": "He is not here; He has risen! Remember how He told you while He was still in Galilee: ‘The Son of Man must be delivered into the hands of sinful men, and be crucified, and on the third day rise again.’ ”",
    "lines": [
     {
-     "text": "The two men said to the women, “Jesus is not here, but Jesus was raised.”",
+     "text": "\"He is not here.\"",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "\"He has risen!\"",
+     "indices": [
       4,
       5,
       6
      ]
     },
     {
-     "text": "The two men said to the women, “Remember how Jesus spoke to you while Jesus was still in Galilee.”",
+     "text": "\"Remember how He told you while He was still in Galilee.\"",
      "indices": [
       7,
       8,
@@ -210,7 +227,15 @@
      ]
     },
     {
-     "text": "The two men said to the women, “Jesus said that the Son of Man must be handed over into the hands of sinful men and be crucified.”",
+     "text": "Jesus called Himself the Son of Man.",
+     "indices": [
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "\"He said, 'The Son of Man must be delivered into the hands of sinful men.'\"",
      "indices": [
       18,
       19,
@@ -224,15 +249,25 @@
       27,
       28,
       29,
-      30,
-      31,
-      32,
-      33,
-      41
+      30
      ]
     },
     {
-     "text": "The two men said to the women, “Jesus said that on the third day the Son of Man must rise up.”",
+     "text": "To crucify is to kill someone by nailing him to a cross.",
+     "indices": [
+      33
+     ]
+    },
+    {
+     "text": "\"'He must be crucified.'\"",
+     "indices": [
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "\"'On the third day He must rise again.'\"",
      "indices": [
       34,
       35,
@@ -240,12 +275,9 @@
       37,
       38,
       39,
-      40
+      40,
+      41
      ]
-    },
-    {
-     "text": "Jesus said these things in 9:22 and 9:44. Some old copies lack “He is not here, but was raised.”",
-     "indices": []
     }
    ]
   },
@@ -256,7 +288,7 @@
    "scripture": "Then they remembered His words.",
    "lines": [
     {
-     "text": "Then the women remembered the words of Jesus.",
+     "text": "Then they remembered His words.",
      "indices": [
       0,
       1,
@@ -274,7 +306,13 @@
    "scripture": "And when they returned from the tomb, they reported all these things to the Eleven and to all the others.",
    "lines": [
     {
-     "text": "The women went back from the tomb and reported all these things to the Eleven and to all the rest.",
+     "text": "The Eleven were the twelve men Jesus chose, without Judas.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "They returned from the tomb.",
      "indices": [
       0,
       1,
@@ -282,7 +320,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "They reported all these things to the Eleven and to all the others.",
+     "indices": [
       7,
       8,
       9,
@@ -297,10 +340,6 @@
       18,
       19
      ]
-    },
-    {
-     "text": "The Eleven were the apostles without Judas, who had betrayed Jesus.",
-     "indices": []
     }
    ]
   },
@@ -311,29 +350,18 @@
    "scripture": "It was Mary Magdalene, Joanna, Mary the mother of James, and the other women with them who told this to the apostles.",
    "lines": [
     {
-     "text": "These women were Mary Magdalene, Joanna, Mary the mother of James, and the rest of the women with them.",
+     "text": "An apostle is one sent out by Jesus.",
+     "indices": [
+      21
+     ]
+    },
+    {
+     "text": "Mary Magdalene told this to the apostles.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15
-     ]
-    },
-    {
-     "text": "The women kept telling these things to the apostles.",
-     "indices": [
       16,
       17,
       18,
@@ -343,8 +371,34 @@
      ]
     },
     {
-     "text": "Mary Magdalene and Joanna are named in 8:2–3. The Greek says only “Mary of James.” It may mean his mother.",
-     "indices": []
+     "text": "Joanna told it.",
+     "indices": [
+      4,
+      17
+     ]
+    },
+    {
+     "text": "Mary the mother of James told it.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      17
+     ]
+    },
+    {
+     "text": "The other women with them told it.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17
+     ]
     }
    ]
   },
@@ -355,7 +409,13 @@
    "scripture": "But their words seemed like nonsense to them, and they did not believe the women.",
    "lines": [
     {
-     "text": "These words of the women seemed like nonsense to the apostles.",
+     "text": "Nonsense is talk that makes no sense.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "But their words seemed like nonsense to them.",
      "indices": [
       0,
       1,
@@ -368,7 +428,7 @@
      ]
     },
     {
-     "text": "And the apostles kept not believing the women.",
+     "text": "They did not believe the women.",
      "indices": [
       8,
       9,
@@ -388,7 +448,7 @@
    "scripture": "Peter, however, got up and ran to the tomb. And after bending down and seeing only the linen cloths, he went away, wondering to himself what had happened.",
    "lines": [
     {
-     "text": "But Peter got up and ran to the tomb.",
+     "text": "Peter, however, got up and ran to the tomb.",
      "indices": [
       0,
       1,
@@ -402,12 +462,23 @@
      ]
     },
     {
-     "text": "Peter stooped down to look in, and Peter sees only the linen strips.",
+     "text": "He bent down.",
      "indices": [
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "Linen is cloth made from the flax plant.",
+     "indices": [
+      17
+     ]
+    },
+    {
+     "text": "He saw only the linen cloths.",
+     "indices": [
       13,
       14,
       15,
@@ -417,7 +488,7 @@
      ]
     },
     {
-     "text": "Peter went away home, amazed at what had happened.",
+     "text": "He went away, wondering to himself what had happened.",
      "indices": [
       19,
       20,
@@ -429,10 +500,6 @@
       26,
       27
      ]
-    },
-    {
-     "text": "Some old copies lack this verse. The Greek “to himself” can mean Peter went home, or Peter was amazed within himself.",
-     "indices": []
     }
    ]
   },
@@ -443,7 +510,21 @@
    "scripture": "That same day two of them were going to a village called Emmaus, about seven miles from Jerusalem.",
    "lines": [
     {
-     "text": "Look, on that same day two of the disciples were going to a village named Emmaus.",
+     "text": "Emmaus was a village about seven miles from Jerusalem.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "That same day two of them were going to Emmaus.",
      "indices": [
       0,
       1,
@@ -454,29 +535,8 @@
       6,
       7,
       8,
-      9,
-      10,
-      11,
       12
      ]
-    },
-    {
-     "text": "Emmaus was sixty stadia from Jerusalem.",
-     "indices": [
-      13,
-      14,
-      15,
-      16,
-      17
-     ]
-    },
-    {
-     "text": "A stadion was about 185 meters. So sixty stadia was about 11 kilometers, or 7 miles. Some copies say 160 stadia.",
-     "indices": []
-    },
-    {
-     "text": "“Two of them” means two of the followers of Jesus from 24:9, not two of the Eleven.",
-     "indices": []
     }
    ]
   },
@@ -487,7 +547,7 @@
    "scripture": "They were talking with each other about everything that had happened.",
    "lines": [
     {
-     "text": "The two disciples kept talking with each other about all these things that had come about.",
+     "text": "They were talking with each other about everything that had happened.",
      "indices": [
       0,
       1,
@@ -511,23 +571,29 @@
    "scripture": "And as they talked and deliberated, Jesus Himself came up and walked along with them.",
    "lines": [
     {
-     "text": "While the two disciples were talking and questioning together, Jesus Himself came near.",
+     "text": "To deliberate is to talk something over.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "They talked and deliberated.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
-      6,
-      7,
-      8,
-      9
+      5
      ]
     },
     {
-     "text": "Jesus kept going along with the two disciples.",
+     "text": "Jesus Himself came up and walked along with them.",
      "indices": [
+      6,
+      7,
+      8,
+      9,
       10,
       11,
       12,
@@ -544,7 +610,7 @@
    "scripture": "But their eyes were kept from recognizing Him.",
    "lines": [
     {
-     "text": "But the eyes of the two disciples kept being held back, so that the two disciples did not recognize Jesus.",
+     "text": "But their eyes were kept from recognizing Him.",
      "indices": [
       0,
       1,
@@ -555,10 +621,6 @@
       6,
       7
      ]
-    },
-    {
-     "text": "The Greek does not say who held their eyes back.",
-     "indices": []
     }
    ]
   },
@@ -569,7 +631,13 @@
    "scripture": "He asked them, “What are you discussing so intently as you walk along?” They stood still, with sadness on their faces.",
    "lines": [
     {
-     "text": "Jesus asked the two disciples, “What are these words that you keep tossing back and forth to each other as you walk?”",
+     "text": "Intently means closely.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "He asked them, \"What are you discussing so intently as you walk along?\"",
      "indices": [
       0,
       1,
@@ -587,21 +655,22 @@
      ]
     },
     {
-     "text": "The two disciples stood still, with gloomy faces.",
+     "text": "They stood still.",
      "indices": [
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "Sadness was on their faces.",
+     "indices": [
       16,
       17,
       18,
       19,
       20
      ]
-    },
-    {
-     "text": "Some copies read it as a question: “…as you walk, and are gloomy?”",
-     "indices": []
     }
    ]
   },
@@ -612,7 +681,7 @@
    "scripture": "One of them, named Cleopas, asked Him, “Are You the only visitor to Jerusalem who does not know the things that have happened there in recent days?”",
    "lines": [
     {
-     "text": "One of the two disciples was named Cleopas.",
+     "text": "One of them was named Cleopas.",
      "indices": [
       0,
       1,
@@ -622,7 +691,7 @@
      ]
     },
     {
-     "text": "Cleopas answered Jesus, “Are You the only one staying in Jerusalem as a stranger who did not know the things that happened there in these days?”",
+     "text": "He asked Him, \"Are You the only visitor to Jerusalem who does not know the things that have happened there in recent days?\"",
      "indices": [
       5,
       6,
@@ -647,10 +716,6 @@
       25,
       26
      ]
-    },
-    {
-     "text": "Many visitors had come to Jerusalem for the Passover feast. Cleopas thought Jesus was one of them.",
-     "indices": []
     }
    ]
   },
@@ -661,7 +726,7 @@
    "scripture": "“What things?” He asked. “The events involving Jesus of Nazareth,” they answered. “This man was a prophet, powerful in speech and action before God and all the people.",
    "lines": [
     {
-     "text": "Jesus asked the two disciples, “What things?”",
+     "text": "He asked, \"What things?\"",
      "indices": [
       0,
       1,
@@ -670,7 +735,13 @@
      ]
     },
     {
-     "text": "The two disciples said to Jesus, “The things about Jesus of Nazareth.”",
+     "text": "Nazareth was the town where Jesus grew up.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "They answered, \"The events involving Jesus of Nazareth.\"",
      "indices": [
       4,
       5,
@@ -683,13 +754,24 @@
      ]
     },
     {
-     "text": "The two disciples said to Jesus, “Jesus was a man who was a prophet, powerful in work and word before God and all the people.”",
+     "text": "A prophet is someone who speaks God's words.",
+     "indices": [
+      16
+     ]
+    },
+    {
+     "text": "\"This man was a prophet.\"",
      "indices": [
       12,
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "\"He was powerful in speech and action before God and all the people.\"",
+     "indices": [
       17,
       18,
       19,
@@ -712,7 +794,20 @@
    "scripture": "Our chief priests and rulers delivered Him up to the sentence of death, and they crucified Him.",
    "lines": [
     {
-     "text": "The two disciples said to Jesus, “Our chief priests and rulers handed Jesus over to the judgment of death and crucified Him.”",
+     "text": "The chief priests were the leaders of the priests.",
+     "indices": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "A sentence is the punishment a judge gives.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "\"Our chief priests and rulers delivered Him up to the sentence of death.\"",
      "indices": [
       0,
       1,
@@ -726,16 +821,17 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "\"They crucified Him.\"",
+     "indices": [
       13,
       14,
       15,
       16
      ]
-    },
-    {
-     "text": "The Romans did the crucifying. The two disciples blame the leaders because the leaders handed Jesus over to the Romans.",
-     "indices": []
     }
    ]
   },
@@ -746,7 +842,13 @@
    "scripture": "But we were hoping He was the One who would redeem Israel. And besides all this, it is the third day since these things took place.",
    "lines": [
     {
-     "text": "The two disciples said to Jesus, “But we kept hoping that Jesus was the One who was going to redeem Israel.”",
+     "text": "To redeem is to set free by paying a price.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "\"But we were hoping He was the One who would redeem Israel.\"",
      "indices": [
       0,
       1,
@@ -763,7 +865,7 @@
      ]
     },
     {
-     "text": "The two disciples said to Jesus, “But besides all this, today is the third day since these things happened.”",
+     "text": "\"Besides all this, it is the third day since these things took place.\"",
      "indices": [
       12,
       13,
@@ -780,14 +882,6 @@
       24,
       25
      ]
-    },
-    {
-     "text": "To redeem means to set free by paying a price. Anna spoke of the redemption of Jerusalem in 2:38.",
-     "indices": []
-    },
-    {
-     "text": "Jesus had said He would rise on the third day, in 9:22 and 18:33.",
-     "indices": []
     }
    ]
   },
@@ -799,7 +893,13 @@
    "scripture": "Furthermore, some of our women astounded us. They were at the tomb early this morning, but they did not find His body. They came and told us they had seen a vision of angels, who said that Jesus was alive.",
    "lines": [
     {
-     "text": "The two disciples said to Jesus, “But also some women from among us astounded us.”",
+     "text": "Astounded means greatly amazed.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "\"Furthermore, some of our women astounded us.\"",
      "indices": [
       0,
       1,
@@ -811,7 +911,7 @@
      ]
     },
     {
-     "text": "The two disciples said to Jesus, “The women were at the tomb early in the morning.”",
+     "text": "\"They were at the tomb early this morning.\"",
      "indices": [
       7,
       8,
@@ -824,7 +924,7 @@
      ]
     },
     {
-     "text": "The two disciples said to Jesus, “The women did not find Jesus’ body.”",
+     "text": "\"But they did not find His body.\"",
      "indices": [
       15,
       16,
@@ -836,7 +936,13 @@
      ]
     },
     {
-     "text": "The two disciples said to Jesus, “The women came, saying that the women had also seen a vision of angels.”",
+     "text": "A vision is something God lets a person see.",
+     "indices": [
+      31
+     ]
+    },
+    {
+     "text": "\"They came and told us they had seen a vision of angels.\"",
      "indices": [
       22,
       23,
@@ -853,7 +959,7 @@
      ]
     },
     {
-     "text": "The two disciples said to Jesus, “The angels say that Jesus is alive.”",
+     "text": "\"The angels said that Jesus was alive.\"",
      "indices": [
       34,
       35,
@@ -862,10 +968,6 @@
       38,
       39
      ]
-    },
-    {
-     "text": "In 24:4 Luke called them two men in flashing clothes. Here they are called angels.",
-     "indices": []
     }
    ]
   },
@@ -876,7 +978,13 @@
    "scripture": "Then some of our companions went to the tomb and found it just as the women had described. But Him they did not see.”",
    "lines": [
     {
-     "text": "The two disciples said to Jesus, “Some of those with us went off to the tomb.”",
+     "text": "A companion is a friend who goes with you.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "\"Then some of our companions went to the tomb.\"",
      "indices": [
       0,
       1,
@@ -890,7 +998,7 @@
      ]
     },
     {
-     "text": "The two disciples said to Jesus, “Those with us found the tomb just as the women had also said.”",
+     "text": "\"They found it just as the women had described.\"",
      "indices": [
       9,
       10,
@@ -904,7 +1012,7 @@
      ]
     },
     {
-     "text": "The two disciples said to Jesus, “But Jesus they did not see.”",
+     "text": "\"But they did not see Him.\"",
      "indices": [
       18,
       19,
@@ -913,10 +1021,6 @@
       22,
       23
      ]
-    },
-    {
-     "text": "In 24:12 Peter ran to the tomb. Here the two disciples say “some”, so others may have gone too.",
-     "indices": []
     }
    ]
   },
@@ -927,79 +1031,7 @@
    "scripture": "Then Jesus said to them, “O foolish ones, how slow are your hearts to believe all that the prophets have spoken!",
    "lines": [
     {
-     "text": "Jesus said to the two disciples, “O you without understanding, and slow in heart to believe all that the prophets spoke!”",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20
-     ]
-    },
-    {
-     "text": "The word here means not using the mind. It is a different word from “fool” in 11:40 and 12:20.",
-     "indices": []
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "26"
-   ],
-   "scripture": "Was it not necessary for the Christ to suffer these things and then to enter His glory?”",
-   "lines": [
-    {
-     "text": "Jesus said to the two disciples, “Was it not necessary for the Christ to suffer these things and to enter into His glory?”",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16
-     ]
-    },
-    {
-     "text": "Jesus had said the same “must” about His suffering in 9:22 and 17:25.",
-     "indices": []
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "27"
-   ],
-   "scripture": "And beginning with Moses and all the Prophets, He explained to them what was written in all the Scriptures about Himself.",
-   "lines": [
-    {
-     "text": "Jesus began from Moses and from all the prophets.",
+     "text": "Then Jesus said to them, \"O foolish ones!\"",
      "indices": [
       0,
       1,
@@ -1012,7 +1044,7 @@
      ]
     },
     {
-     "text": "Jesus explained fully to the two disciples the things about Himself in all the Scriptures.",
+     "text": "\"How slow are your hearts to believe all that the prophets have spoken!\"",
      "indices": [
       8,
       9,
@@ -1028,10 +1060,102 @@
       19,
       20
      ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "26"
+   ],
+   "scripture": "Was it not necessary for the Christ to suffer these things and then to enter His glory?”",
+   "lines": [
+    {
+     "text": "The Christ is the Messiah, the King God promised to send.",
+     "indices": [
+      6
+     ]
     },
     {
-     "text": "“Moses” means the five books Moses wrote, the first books of the Bible.",
-     "indices": []
+     "text": "\"Was it not necessary for the Christ to suffer these things?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "\"Then He would enter His glory.\"",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "27"
+   ],
+   "scripture": "And beginning with Moses and all the Prophets, He explained to them what was written in all the Scriptures about Himself.",
+   "lines": [
+    {
+     "text": "Moses and the Prophets are the books God gave through Moses and the prophets.",
+     "indices": [
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Scriptures are the holy writings of God.",
+     "indices": [
+      18
+     ]
+    },
+    {
+     "text": "He began with Moses and all the Prophets.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "He explained to them what was written in all the Scriptures about Himself.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
     }
    ]
   },
@@ -1042,7 +1166,7 @@
    "scripture": "As they approached the village where they were headed, He seemed to be going farther.",
    "lines": [
     {
-     "text": "Jesus and the two disciples came near the village where the two disciples were going.",
+     "text": "They came near the village where they were headed.",
      "indices": [
       0,
       1,
@@ -1056,7 +1180,7 @@
      ]
     },
     {
-     "text": "Jesus acted as if He was going farther.",
+     "text": "He seemed to be going farther.",
      "indices": [
       9,
       10,
@@ -1065,10 +1189,6 @@
       13,
       14
      ]
-    },
-    {
-     "text": "Jesus did not force Himself on them. Jesus waited to be invited.",
-     "indices": []
     }
    ]
   },
@@ -1079,7 +1199,162 @@
    "scripture": "But they pleaded with Him, “Stay with us, for it is nearly evening and the day is almost over.” So He went in to stay with them.",
    "lines": [
     {
-     "text": "The two disciples strongly urged Jesus, “It is toward evening, and the day has already bent low. So stay with us.”",
+     "text": "But they pleaded with Him, \"Stay with us.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "\"It is nearly evening.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "\"The day is almost over.\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "So He went in to stay with them.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "30"
+   ],
+   "scripture": "While He was reclining at the table with them, He took bread, spoke a blessing and broke it, and gave it to them.",
+   "lines": [
+    {
+     "text": "To recline is to lie on your side at a meal, as people then did.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "He was reclining at the table with them.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "He took bread.",
+     "indices": [
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "He spoke a blessing.",
+     "indices": [
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "He broke it.",
+     "indices": [
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "He gave it to them.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "31"
+   ],
+   "scripture": "Then their eyes were opened and they recognized Jesus—and He disappeared from their sight.",
+   "lines": [
+    {
+     "text": "Then their eyes were opened.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "They recognized Jesus.",
+     "indices": [
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "He disappeared from their sight.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "32"
+   ],
+   "scripture": "They asked each other, “Were not our hearts burning within us as He spoke with us on the road and opened the Scriptures to us?”",
+   "lines": [
+    {
+     "text": "They asked each other, \"Were not our hearts burning within us as He spoke with us on the road?\"",
      "indices": [
       0,
       1,
@@ -1103,135 +1378,8 @@
      ]
     },
     {
-     "text": "Jesus went in to stay with the two disciples.",
+     "text": "\"Were they not burning as He opened the Scriptures to us?\"",
      "indices": [
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "30"
-   ],
-   "scripture": "While He was reclining at the table with them, He took bread, spoke a blessing and broke it, and gave it to them.",
-   "lines": [
-    {
-     "text": "Jesus lay down at the table with the two disciples.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8
-     ]
-    },
-    {
-     "text": "Jesus took the bread and blessed it.",
-     "indices": [
-      9,
-      10,
-      11,
-      12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "Jesus broke the bread and kept giving it to the two disciples.",
-     "indices": [
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22
-     ]
-    },
-    {
-     "text": "The guest acts like the host here. Jesus did the same with the bread in 9:16 and 22:19.",
-     "indices": []
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "31"
-   ],
-   "scripture": "Then their eyes were opened and they recognized Jesus—and He disappeared from their sight.",
-   "lines": [
-    {
-     "text": "The eyes of the two disciples were opened wide, and the two disciples recognized Jesus.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8
-     ]
-    },
-    {
-     "text": "Jesus became unseen, away from the two disciples.",
-     "indices": [
-      9,
-      10,
-      11,
-      12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "In 24:16 their eyes were held back. Now their eyes were opened.",
-     "indices": []
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "32"
-   ],
-   "scripture": "They asked each other, “Were not our hearts burning within us as He spoke with us on the road and opened the Scriptures to us?”",
-   "lines": [
-    {
-     "text": "The two disciples said to each other, “Was not our heart burning within us, as Jesus kept speaking to us on the road, as Jesus kept opening wide the Scriptures to us?”",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
       19,
       20,
       21,
@@ -1239,10 +1387,6 @@
       23,
       24
      ]
-    },
-    {
-     "text": "“Opening wide” is the same word as in 24:31. Jesus opened their eyes and also opened the Scriptures.",
-     "indices": []
     }
    ]
   },
@@ -1254,7 +1398,7 @@
    "scripture": "And they got up that very hour and returned to Jerusalem. There they found the Eleven and those with them, gathered together and saying, “The Lord has indeed risen and has appeared to Simon!”",
    "lines": [
     {
-     "text": "The two disciples rose up that same hour and returned to Jerusalem.",
+     "text": "They got up that very hour.",
      "indices": [
       0,
       1,
@@ -1262,7 +1406,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "They returned to Jerusalem.",
+     "indices": [
       7,
       8,
       9,
@@ -1270,7 +1419,7 @@
      ]
     },
     {
-     "text": "The two disciples found the Eleven and those with the Eleven gathered together.",
+     "text": "There they found the Eleven and those with them gathered together.",
      "indices": [
       11,
       12,
@@ -1286,7 +1435,7 @@
      ]
     },
     {
-     "text": "The Eleven said to the two disciples, “The Lord really was raised, and was seen by Simon!”",
+     "text": "The Eleven and those with them were saying, \"The Lord has indeed risen!\"",
      "indices": [
       22,
       23,
@@ -1294,17 +1443,18 @@
       25,
       26,
       27,
-      28,
+      28
+     ]
+    },
+    {
+     "text": "\"He has appeared to Simon!\"",
+     "indices": [
       29,
       30,
       31,
       32,
       33
      ]
-    },
-    {
-     "text": "Simon is Peter. Luke does not tell the story of that meeting. Paul also names it first in 1 Corinthians 15:5.",
-     "indices": []
     }
    ]
   },
@@ -1315,7 +1465,7 @@
    "scripture": "Then the two told what had happened on the road, and how they had recognized Jesus in the breaking of the bread.",
    "lines": [
     {
-     "text": "The two disciples kept telling the Eleven the things on the road.",
+     "text": "Then the two told what had happened on the road.",
      "indices": [
       0,
       1,
@@ -1330,7 +1480,7 @@
      ]
     },
     {
-     "text": "The two disciples kept telling the Eleven how Jesus was known to the two disciples in the breaking of the bread.",
+     "text": "They told how they had recognized Jesus in the breaking of the bread.",
      "indices": [
       10,
       11,
@@ -1355,14 +1505,19 @@
    "scripture": "While they were describing these events, Jesus Himself stood among them and said, “Peace be with you.”",
    "lines": [
     {
-     "text": "While the disciples were speaking these things, Jesus Himself stood in the middle of the disciples.",
+     "text": "They were describing these events.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Then Jesus Himself stood among them.",
+     "indices": [
       6,
       7,
       8,
@@ -1371,7 +1526,7 @@
      ]
     },
     {
-     "text": "Jesus says to the disciples, “Peace to you.”",
+     "text": "He said, \"Peace be with you.\"",
      "indices": [
       11,
       12,
@@ -1380,10 +1535,6 @@
       15,
       16
      ]
-    },
-    {
-     "text": "“Peace to you” was a normal Jewish greeting. Some copies lack the words “and says to them, Peace to you.”",
-     "indices": []
     }
    ]
   },
@@ -1394,7 +1545,7 @@
    "scripture": "But they were startled and frightened, thinking they had seen a spirit.",
    "lines": [
     {
-     "text": "But the disciples were terrified and became afraid.",
+     "text": "But they were startled and frightened.",
      "indices": [
       0,
       1,
@@ -1405,7 +1556,7 @@
      ]
     },
     {
-     "text": "The disciples kept thinking that the disciples were watching a spirit.",
+     "text": "They thought they had seen a spirit.",
      "indices": [
       6,
       7,
@@ -1414,10 +1565,6 @@
       10,
       11
      ]
-    },
-    {
-     "text": "Here a spirit means a ghost, someone dead seen without a body.",
-     "indices": []
     }
    ]
   },
@@ -1428,7 +1575,7 @@
    "scripture": "“Why are you troubled,” Jesus asked, “and why do doubts arise in your hearts?",
    "lines": [
     {
-     "text": "Jesus said to the disciples, “Why are you startled?”",
+     "text": "Jesus asked, \"Why are you troubled?\"",
      "indices": [
       0,
       1,
@@ -1439,7 +1586,7 @@
      ]
     },
     {
-     "text": "Jesus said to the disciples, “Why do reasonings come up in your heart?”",
+     "text": "\"Why do doubts arise in your hearts?\"",
      "indices": [
       6,
       7,
@@ -1460,7 +1607,7 @@
    "scripture": "Look at My hands and My feet. It is I Myself. Touch Me and see—for a spirit does not have flesh and bones, as you see I have.”",
    "lines": [
     {
-     "text": "Jesus said to the disciples, “See My hands and My feet, that it is I Myself.”",
+     "text": "\"Look at My hands and My feet.\"",
      "indices": [
       0,
       1,
@@ -1468,7 +1615,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "\"It is I Myself.\"",
+     "indices": [
       7,
       8,
       9,
@@ -1476,12 +1628,23 @@
      ]
     },
     {
-     "text": "Jesus said to the disciples, “A spirit does not have flesh and bones, as you are watching Me have. So touch Me and see.”",
+     "text": "\"Touch Me and see.\"",
      "indices": [
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "Flesh is the soft part of a body.",
+     "indices": [
+      21
+     ]
+    },
+    {
+     "text": "\"A spirit does not have flesh and bones, as you see I have.\"",
+     "indices": [
       15,
       16,
       17,
@@ -1497,10 +1660,6 @@
       27,
       28
      ]
-    },
-    {
-     "text": "Luke does not say why the hands and feet. John 20:25 tells of the nail marks in Jesus’ hands.",
-     "indices": []
     }
    ]
   },
@@ -1511,7 +1670,7 @@
    "scripture": "And when He had said this, He showed them His hands and feet.",
    "lines": [
     {
-     "text": "Jesus said this to the disciples.",
+     "text": "He said this.",
      "indices": [
       0,
       1,
@@ -1522,7 +1681,7 @@
      ]
     },
     {
-     "text": "Jesus showed the disciples His hands and His feet.",
+     "text": "He showed them His hands and feet.",
      "indices": [
       6,
       7,
@@ -1532,10 +1691,6 @@
       11,
       12
      ]
-    },
-    {
-     "text": "Some copies lack this verse.",
-     "indices": []
     }
    ]
   },
@@ -1546,7 +1701,7 @@
    "scripture": "While they were still in disbelief because of their joy and amazement, He asked them, “Do you have anything here to eat?”",
    "lines": [
     {
-     "text": "The disciples still kept not believing, from the joy, and kept being amazed.",
+     "text": "They were still in disbelief because of their joy and amazement.",
      "indices": [
       0,
       1,
@@ -1563,7 +1718,7 @@
      ]
     },
     {
-     "text": "Jesus said to the disciples, “Do you have anything to eat here?”",
+     "text": "He asked them, \"Do you have anything here to eat?\"",
      "indices": [
       12,
       13,
@@ -1576,10 +1731,6 @@
       20,
       21
      ]
-    },
-    {
-     "text": "The joy seemed too good to be true. So the disciples still did not believe.",
-     "indices": []
     }
    ]
   },
@@ -1591,7 +1742,13 @@
    "scripture": "So they gave Him a piece of broiled fish, and He took it and ate it in front of them.",
    "lines": [
     {
-     "text": "The disciples gave Jesus a piece of roasted fish.",
+     "text": "Broiled means cooked over a fire.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "So they gave Him a piece of broiled fish.",
      "indices": [
       0,
       1,
@@ -1605,12 +1762,17 @@
      ]
     },
     {
-     "text": "Jesus took the fish and ate it before the eyes of the disciples.",
+     "text": "He took it.",
      "indices": [
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "He ate it in front of them.",
+     "indices": [
       13,
       14,
       15,
@@ -1619,14 +1781,6 @@
       18,
       19
      ]
-    },
-    {
-     "text": "A spirit cannot eat. So Jesus eating showed that Jesus had a real body.",
-     "indices": []
-    },
-    {
-     "text": "Some copies add “and from a honeycomb.”",
-     "indices": []
     }
    ]
   },
@@ -1637,7 +1791,7 @@
    "scripture": "Jesus said to them, “These are the words I spoke to you while I was still with you: Everything must be fulfilled that is written about Me in the Law of Moses, the Prophets, and the Psalms.”",
    "lines": [
     {
-     "text": "Jesus said to the disciples, “These are My words that I spoke to you while I was still with you.”",
+     "text": "Jesus said to them, \"These are the words I spoke to you while I was still with you.\"",
      "indices": [
       0,
       1,
@@ -1660,7 +1814,27 @@
      ]
     },
     {
-     "text": "Jesus said to the disciples, “All the things written about Me in the Law of Moses and the Prophets and Psalms must be fulfilled.”",
+     "text": "Fulfilled means made to come true.",
+     "indices": [
+      21
+     ]
+    },
+    {
+     "text": "The Law of Moses, the Prophets, and the Psalms are the holy writings of the Jews.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "text": "\"Everything written about Me in the Law of Moses, the Prophets, and the Psalms must be fulfilled.\"",
      "indices": [
       18,
       19,
@@ -1682,10 +1856,6 @@
       35,
       36
      ]
-    },
-    {
-     "text": "The Law, the Prophets and the Psalms name the three parts of the Jewish Scriptures, our Old Testament.",
-     "indices": []
     }
    ]
   },
@@ -1696,7 +1866,30 @@
    "scripture": "Then He opened their minds to understand the Scriptures.",
    "lines": [
     {
-     "text": "Then Jesus opened wide the mind of the disciples to understand the Scriptures.",
+     "text": "Then He opened their minds to understand the Scriptures.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "46",
+    "47"
+   ],
+   "scripture": "And He told them, “This is what is written: The Christ will suffer and rise from the dead on the third day, and in His name repentance and forgiveness of sins will be proclaimed to all nations, beginning in Jerusalem.",
+   "lines": [
+    {
+     "text": "He told them, \"This is what is written.\"",
      "indices": [
       0,
       1,
@@ -1710,34 +1903,17 @@
      ]
     },
     {
-     "text": "In 18:34 the disciples understood none of this. Now Jesus opens their mind.",
-     "indices": []
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "46",
-    "47"
-   ],
-   "scripture": "And He told them, “This is what is written: The Christ will suffer and rise from the dead on the third day, and in His name repentance and forgiveness of sins will be proclaimed to all nations, beginning in Jerusalem.",
-   "lines": [
-    {
-     "text": "Jesus said to the disciples, “It is written this way: the Christ suffers and rises up from the dead on the third day.”",
+     "text": "\"The Christ will suffer.\"",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "\"He will rise from the dead on the third day.\"",
+     "indices": [
       13,
       14,
       15,
@@ -1750,7 +1926,19 @@
      ]
     },
     {
-     "text": "Jesus said to the disciples, “It is written that repentance for forgiveness of sins is proclaimed in the Christ’s name to all the nations, beginning from Jerusalem.”",
+     "text": "Repentance is turning away from sin to God.",
+     "indices": [
+      26
+     ]
+    },
+    {
+     "text": "Proclaimed means announced.",
+     "indices": [
+      33
+     ]
+    },
+    {
+     "text": "\"In His name repentance and forgiveness of sins will be proclaimed to all nations.\"",
      "indices": [
       22,
       23,
@@ -1766,23 +1954,16 @@
       33,
       34,
       35,
-      36,
+      36
+     ]
+    },
+    {
+     "text": "\"It will begin in Jerusalem.\"",
+     "indices": [
       37,
       38,
       39
      ]
-    },
-    {
-     "text": "Repentance means turning the mind around, away from sin and back to God.",
-     "indices": []
-    },
-    {
-     "text": "The nations means the peoples who are not Jews.",
-     "indices": []
-    },
-    {
-     "text": "Some copies read “repentance and forgiveness” instead of “repentance for forgiveness.”",
-     "indices": []
     }
    ]
   },
@@ -1793,7 +1974,13 @@
    "scripture": "You are witnesses of these things.",
    "lines": [
     {
-     "text": "Jesus said to the disciples, “You are witnesses of these things.”",
+     "text": "A witness is someone who tells what he has seen.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "\"You are witnesses of these things.\"",
      "indices": [
       0,
       1,
@@ -1802,10 +1989,6 @@
       4,
       5
      ]
-    },
-    {
-     "text": "A witness tells what the witness has seen with the witness’s own eyes.",
-     "indices": []
     }
    ]
   },
@@ -1816,7 +1999,7 @@
    "scripture": "And behold, I am sending the promise of My Father upon you. But remain in the city until you have been clothed with power from on high.”",
    "lines": [
     {
-     "text": "Jesus said to the disciples, “Look! I am sending out the promise of My Father upon you.”",
+     "text": "\"Behold, I am sending the promise of My Father upon you.\"",
      "indices": [
       0,
       1,
@@ -1833,7 +2016,7 @@
      ]
     },
     {
-     "text": "Jesus said to the disciples, “But sit in the city until you are clothed with power from on high.”",
+     "text": "\"But remain in the city until you have been clothed with power from on high.\"",
      "indices": [
       12,
       13,
@@ -1851,14 +2034,6 @@
       25,
       26
      ]
-    },
-    {
-     "text": "“Sit” here means stay and wait.",
-     "indices": []
-    },
-    {
-     "text": "In Acts 1:4–5 Luke tells more about this promise of the Father.",
-     "indices": []
     }
    ]
   },
@@ -1869,7 +2044,13 @@
    "scripture": "When Jesus had led them out as far as Bethany, He lifted up His hands and blessed them.",
    "lines": [
     {
-     "text": "Jesus led the disciples out as far as Bethany.",
+     "text": "Bethany was a village near Jerusalem.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "Jesus led them out as far as Bethany.",
      "indices": [
       0,
       1,
@@ -1884,21 +2065,22 @@
      ]
     },
     {
-     "text": "Jesus lifted up His hands and blessed the disciples.",
+     "text": "He lifted up His hands.",
      "indices": [
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "He blessed them.",
+     "indices": [
       15,
       16,
       17
      ]
-    },
-    {
-     "text": "Bethany was a village on the Mount of Olives, near Jerusalem.",
-     "indices": []
     }
    ]
   },
@@ -1909,7 +2091,7 @@
    "scripture": "While He was blessing them, He left them and was carried up into heaven.",
    "lines": [
     {
-     "text": "While Jesus was blessing the disciples, Jesus parted from the disciples.",
+     "text": "While He was blessing them, He left them.",
      "indices": [
       0,
       1,
@@ -1922,7 +2104,7 @@
      ]
     },
     {
-     "text": "Jesus kept being carried up into heaven.",
+     "text": "He was carried up into heaven.",
      "indices": [
       8,
       9,
@@ -1931,10 +2113,6 @@
       12,
       13
      ]
-    },
-    {
-     "text": "Some copies lack the words “and kept being carried up into heaven.” Acts 1:9–11 tells this going up in more detail.",
-     "indices": []
     }
    ]
   },
@@ -1946,7 +2124,7 @@
    "scripture": "And they worshiped Him and returned to Jerusalem with great joy, praising God continually in the temple.",
    "lines": [
     {
-     "text": "The disciples worshiped Jesus.",
+     "text": "They worshiped Him.",
      "indices": [
       0,
       1,
@@ -1955,7 +2133,7 @@
      ]
     },
     {
-     "text": "The disciples returned to Jerusalem with great joy.",
+     "text": "They returned to Jerusalem with great joy.",
      "indices": [
       4,
       5,
@@ -1967,7 +2145,7 @@
      ]
     },
     {
-     "text": "The disciples were in the temple all the time, blessing God.",
+     "text": "They were praising God continually in the temple.",
      "indices": [
       11,
       12,
@@ -1976,14 +2154,6 @@
       15,
       16
      ]
-    },
-    {
-     "text": "Luke’s book began in the temple in 1:9 and ends in the temple.",
-     "indices": []
-    },
-    {
-     "text": "Some copies lack “worshiped Jesus” in 24:52.",
-     "indices": []
     }
    ]
   }

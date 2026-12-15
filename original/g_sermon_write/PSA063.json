@@ -8,12 +8,23 @@
    "scripture": "A Psalm of David, when he was in the Wilderness of Judah.",
    "lines": [
     {
-     "text": "The psalm’s title says, “A Psalm of David, when he was in the Wilderness of Judah.” — in Hebrew, “mizmôr ledāwid bihyôtô bemidbar yehûdāh,” a psalm of David, in his being in the desert of Judah. David hid in the dry hills of Judah from those who hunted him. Far from God’s house, he still sought God.",
+     "text": "This is a psalm of David.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "A wilderness is a dry, empty land.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "David wrote it when he was in the Wilderness of Judah.",
+     "indices": [
       4,
       5,
       6,
@@ -33,7 +44,7 @@
    "scripture": "O God, You are my God. Earnestly I seek You; my soul thirsts for You. My body yearns for You in a dry and weary land without water.",
    "lines": [
     {
-     "text": "The psalm says, “O God, You are my God.” — in Hebrew, “ʾĕlōhîm ʾēlî ʾattāh,” God, my God are You. He starts with belonging. Before he asks for anything, he says whose he is.",
+     "text": "God is David's God.",
      "indices": [
       0,
       1,
@@ -44,12 +55,17 @@
      ]
     },
     {
-     "text": "The psalm says, “Earnestly I seek You; my soul thirsts for You.” — in Hebrew, “ʾăshaḥărekkā tsāmʾāh lekā napshî,” I seek You early; my soul is thirsty for You. “Shāḥar” is the dawn. He seeks God as the first thing, at first light, with all his heart. Compare “My soul thirsts for God, the living God.” (42:2).",
+     "text": "David earnestly seeks God, with all his heart.",
      "indices": [
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "David's soul thirsts for God.",
+     "indices": [
       10,
       11,
       12,
@@ -58,13 +74,8 @@
      ]
     },
     {
-     "text": "The psalm says, “My body yearns for You in a dry and weary land without water.” — in Hebrew, “kāmah lekā beśārî beʾerets-tsiyyāh weʿāyēp belî-māyim,” my flesh faints for You in a land dry and tired, with no water. The desert around him is a picture of his soul. He needs God the way a body in the desert needs water.",
+     "text": "David was in a dry and weary land without water.",
      "indices": [
-      15,
-      16,
-      17,
-      18,
-      19,
       20,
       21,
       22,
@@ -73,6 +84,16 @@
       25,
       26,
       27
+     ]
+    },
+    {
+     "text": "There David's body yearns, longs, for God.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19
      ]
     }
    ]
@@ -84,7 +105,13 @@
    "scripture": "So I have seen You in the sanctuary and beheld Your power and glory.",
    "lines": [
     {
-     "text": "The psalm says, “So I have seen You in the sanctuary and beheld Your power and glory.” — in Hebrew, “kēn baqqōdesh ḥăzîtîkā lirʾôt ʿuzzekā ûkebôdekā,” so in the holy place I gazed on You, to see Your strength and Your glory. He remembers worship in God’s house. That memory feeds him in the desert. What he once saw there, he longs to see again.",
+     "text": "A sanctuary is a holy place where God is worshiped.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "David has seen God in the sanctuary.",
      "indices": [
       0,
       1,
@@ -93,11 +120,23 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "David has beheld God's power.",
+     "indices": [
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "David has beheld God's glory.",
+     "indices": [
+      9,
+      10,
       12,
       13
      ]
@@ -111,7 +150,7 @@
    "scripture": "Because Your loving devotion is better than life, my lips will glorify You.",
    "lines": [
     {
-     "text": "The psalm says, “Because Your loving devotion is better than life” — in Hebrew, “kî-ṭôb ḥasdekā mēḥayyîm,” for Your steadfast love is better than life. Life itself is not the greatest good. God’s ḥesed is. A man in the desert, in danger of death, says this. Compare “Your loving devotion, O LORD, reaches to the heavens” (36:5).",
+     "text": "God's loving devotion, His loyal love, is better than life.",
      "indices": [
       0,
       1,
@@ -124,7 +163,7 @@
      ]
     },
     {
-     "text": "The psalm says, “my lips will glorify You.” — in Hebrew, “śepātay yeshabbeḥûnekā,” my lips will praise You. “Shābaḥ” is to praise aloud. When love is better than life, praise is the natural answer.",
+     "text": "So David's lips will glorify God.",
      "indices": [
       8,
       9,
@@ -142,7 +181,7 @@
    "scripture": "So I will bless You as long as I live; in Your name I will lift my hands.",
    "lines": [
     {
-     "text": "The psalm says, “So I will bless You as long as I live” — in Hebrew, “kēn ʾăbārekkā beḥayyāy,” so I will bless You in my life. God’s love is better than life (63:3), so all of his life becomes blessing.",
+     "text": "David will bless God as long as he lives.",
      "indices": [
       0,
       1,
@@ -157,7 +196,7 @@
      ]
     },
     {
-     "text": "The psalm says, “in Your name I will lift my hands.” — in Hebrew, “beshimkā ʾeśśāʾ kappāy,” in Your name I will lift my palms. Lifted, open hands were the posture of prayer and praise. Empty hands, held up to God.",
+     "text": "In God's name David will lift his hands.",
      "indices": [
       10,
       11,
@@ -178,7 +217,7 @@
    "scripture": "My soul is satisfied as with the richest of foods; with joyful lips my mouth will praise You.",
    "lines": [
     {
-     "text": "The psalm says, “My soul is satisfied as with the richest of foods” — in Hebrew, “kemô ḥēleb wādeshen tiśbaʿ napshî,” as with fat and richness my soul will be filled. Fat was the best part of a feast. In a land without food or water (63:1), his soul eats a feast in God.",
+     "text": "David's soul is satisfied, as with the richest of foods.",
      "indices": [
       0,
       1,
@@ -193,7 +232,7 @@
      ]
     },
     {
-     "text": "The psalm says, “with joyful lips my mouth will praise You.” — in Hebrew, “weśiptê renānôt yehallel-pî,” with lips of shouting joy my mouth will praise. The thirsty soul of 63:1 is now full and singing.",
+     "text": "David's mouth will praise God with joyful lips.",
      "indices": [
       10,
       11,
@@ -214,7 +253,7 @@
    "scripture": "When I remember You on my bed, I think of You through the watches of the night.",
    "lines": [
     {
-     "text": "The psalm says, “When I remember You on my bed, I think of You through the watches of the night.” — in Hebrew, “ʾim-zekartîkā ʿal-yetsûʿāy beʾashmurôt ʾehgeh-bāk,” when I remember You on my couch, in the night watches I meditate on You. The night had watches, like a guard’s shifts. Through each one he thinks on God. “Hāgāh” is to murmur, to think over quietly. Sleepless nights become times of prayer.",
+     "text": "David remembers God on his bed.",
      "indices": [
       0,
       1,
@@ -222,7 +261,21 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "The watches of the night are the parts of the night.",
+     "indices": [
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "David thinks of God through the watches of the night.",
+     "indices": [
       7,
       8,
       9,
@@ -244,13 +297,18 @@
    "scripture": "For You are my help; I will sing for joy in the shadow of Your wings.",
    "lines": [
     {
-     "text": "The psalm says, “For You are my help; I will sing for joy in the shadow of Your wings.” — in Hebrew, “kî-hāyîtā ʿezrātāh lî ûbetsēl kenāpêkā ʾărannēn,” for You have been a help to me, and in the shade of Your wings I will shout for joy. In the desert, shade means life. God’s wings are his shade. Compare “and take refuge in the shelter of Your wings.” (61:4).",
+     "text": "God is David's help.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "David will sing for joy in the shadow of God's wings.",
+     "indices": [
       5,
       6,
       7,
@@ -273,7 +331,7 @@
    "scripture": "My soul clings to You; Your right hand upholds me.",
    "lines": [
     {
-     "text": "The psalm says, “My soul clings to You” — in Hebrew, “dābeqāh napshî ʾaḥărêkā,” my soul sticks close behind You. “Dābaq” is to cling, to be glued to. He follows close after God, not letting go.",
+     "text": "David's soul clings, holds tight, to God.",
      "indices": [
       0,
       1,
@@ -283,7 +341,7 @@
      ]
     },
     {
-     "text": "The psalm says, “Your right hand upholds me.” — in Hebrew, “bî tāmekāh yemînekā,” Your right hand holds me up. He clings to God, but it is God’s hand that holds him. Both are true. Compare “Your right hand upholds me” (18:35).",
+     "text": "God's right hand upholds David, holding him up.",
      "indices": [
       5,
       6,
@@ -301,9 +359,8 @@
    "scripture": "But those who seek my life to destroy it will go into the depths of the earth.",
    "lines": [
     {
-     "text": "The psalm says, “But those who seek my life to destroy it will go into the depths of the earth.” — in Hebrew, “wehēmmāh leshôʾāh yebaqshû napshî yābōʾû betaḥtiyyôt hāʾārets,” but they, for ruin they seek my soul; they will go into the lowest parts of the earth. David seeks God (63:1). His enemies seek his life. Those who seek to destroy end in the grave. David leaves that to God.",
+     "text": "Some people seek David's life to destroy it.",
      "indices": [
-      0,
       1,
       2,
       3,
@@ -311,7 +368,13 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "But they will go into the depths of the earth.",
+     "indices": [
+      0,
       9,
       10,
       11,
@@ -331,7 +394,7 @@
    "scripture": "They will fall to the power of the sword; they will become a portion for foxes.",
    "lines": [
     {
-     "text": "The psalm says, “They will fall to the power of the sword; they will become a portion for foxes.” — in Hebrew, “yaggîruhû ʿal-yedê-ḥereb menāt shuʿālîm yihyû,” they will be poured out by the hands of the sword; a share for jackals they will be. “Shûʿāl” can be fox or jackal, animals that eat the dead. The violent die by violence and lie unburied. It is God’s justice, not David’s revenge.",
+     "text": "They will fall to the power of the sword.",
      "indices": [
       0,
       1,
@@ -341,7 +404,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "They will become a portion, food, for foxes.",
+     "indices": [
       9,
       10,
       11,
@@ -360,7 +428,7 @@
    "scripture": "But the king will rejoice in God; all who swear by Him will exult, for the mouths of liars will be shut.",
    "lines": [
     {
-     "text": "The psalm says, “But the king will rejoice in God” — in Hebrew, “wehammelek yiśmaḥ bēʾlōhîm,” and the king will be glad in God. David speaks of himself as “the king.” His joy is not in his throne, but in God.",
+     "text": "But the king will rejoice in God.",
      "indices": [
       0,
       1,
@@ -372,7 +440,7 @@
      ]
     },
     {
-     "text": "The psalm says, “all who swear by Him will exult, for the mouths of liars will be shut.” — in Hebrew, “yithallēl kol-hannishbāʿ bô kî yissākēr pî dôberê-shāqer,” everyone who swears by Him will boast, for the mouth of those speaking lies will be stopped. To swear by God is to belong to Him and trust His truth. The liars will be silenced at last. Compare “their tongues practice deceit.” (5:9).",
+     "text": "All who swear by God will exult, rejoicing greatly.",
      "indices": [
       7,
       8,
@@ -380,7 +448,12 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "The mouths of liars will be shut.",
+     "indices": [
       14,
       15,
       16,

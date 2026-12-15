@@ -8,11 +8,7 @@
    "scripture": "If I speak in the tongues of men and of angels, but have not love, I am only a ringing gong or a clanging cymbal.",
    "lines": [
     {
-     "text": "Love, in Paul’s Greek here, is agapē, the word of “Knowledge puffs up, but love builds up” (8:1).",
-     "indices": []
-    },
-    {
-     "text": "Paul writes, “If I speak in the tongues of men and of angels” — in Greek, tongues is the same word as “various tongues” (12:28). Paul speaks of himself, “I.”",
+     "text": "Paul may speak in the tongues of men and of angels.",
      "indices": [
       0,
       1,
@@ -28,11 +24,14 @@
      ]
     },
     {
-     "text": "Readers differ: some take “tongues of angels” as a real speech of angels; others as Paul speaking to the furthest point, “even if I could.” What is plain: the condition is “if.”",
-     "indices": []
+     "text": "A gong and a cymbal are loud metal instruments.",
+     "indices": [
+      20,
+      24
+     ]
     },
     {
-     "text": "Paul writes, “but have not love, I am only a ringing gong or a clanging cymbal” — in Greek, “I have become” a sounding bronze, and only is added by the translation. Speech without love is noise and nothing more.",
+     "text": "Without love Paul is only a ringing gong or a clanging cymbal.",
      "indices": [
       11,
       12,
@@ -59,7 +58,7 @@
    "scripture": "If I have the gift of prophecy and can fathom all mysteries and all knowledge, and if I have absolute faith so as to move mountains, but have not love, I am nothing.",
    "lines": [
     {
-     "text": "Paul writes, “If I have the gift of prophecy and can fathom all mysteries and all knowledge” — in Greek, “if I have prophecy and know all the mysteries”: gift of is added, and mysteries is the word of “stewards of the mysteries of God” (4:1). Knowledge is the same word as in 8:1.",
+     "text": "Paul may have the gift of prophecy.",
      "indices": [
       0,
       1,
@@ -67,7 +66,18 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Fathom means to understand deeply.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "Paul may fathom all mysteries and all knowledge.",
+     "indices": [
       7,
       8,
       9,
@@ -79,7 +89,7 @@
      ]
     },
     {
-     "text": "Paul writes, “and if I have absolute faith so as to move mountains” — in Greek, absolute faith is “all the faith,” and faith is the gift named in 12:9.",
+     "text": "Paul may have absolute faith, enough to move mountains.",
      "indices": [
       15,
       16,
@@ -95,7 +105,7 @@
      ]
     },
     {
-     "text": "Paul writes, “but have not love, I am nothing” — in Greek, “I am nothing” is one short phrase. Without love, the one with every gift counts for nothing.",
+     "text": "Without love Paul is nothing.",
      "indices": [
       26,
       27,
@@ -115,7 +125,7 @@
    "scripture": "If I give all I possess to the poor and exult in the surrender of my body, but have not love, I gain nothing.",
    "lines": [
     {
-     "text": "Paul writes, “If I give all I possess to the poor” — in Greek, give is “feed out, give away in morsels,” and to the poor is added by the translation. Paul pictures giving away everything he owns.",
+     "text": "Paul may give all he owns to the poor.",
      "indices": [
       0,
       1,
@@ -129,7 +139,13 @@
      ]
     },
     {
-     "text": "Paul writes, “and exult in the surrender of my body” — in Greek, “and if I hand over my body so that I may boast”: hand over is the verb of “on the night He was betrayed” (11:23), and boast is the word of “Let him who boasts boast in the Lord” (1:31).",
+     "text": "Exult means to rejoice greatly.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "Paul may exult in giving up his body.",
      "indices": [
       9,
       10,
@@ -142,11 +158,7 @@
      ]
     },
     {
-     "text": "Manuscripts differ here: many have “so that I may boast”; others have “so that I may be burned.” The two Greek words differ by one letter. What is plain: Paul pictures giving up even his own body.",
-     "indices": []
-    },
-    {
-     "text": "Paul writes, “but have not love, I gain nothing” — in Greek, “I am profited nothing.” The greatest giving, without love, brings the giver no gain.",
+     "text": "Without love Paul gains nothing.",
      "indices": [
       17,
       18,
@@ -166,18 +178,29 @@
    "scripture": "Love is patient, love is kind. It does not envy, it does not boast, it is not proud.",
    "lines": [
     {
-     "text": "Paul writes, “Love is patient, love is kind” — in Greek, these are verbs: love “is long-tempered,” slow to anger, and love “acts kindly.” Love is something love does.",
+     "text": "Love is patient.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "Love is kind.",
+     "indices": [
       3,
       4,
       5
      ]
     },
     {
-     "text": "Paul writes, “It does not envy” — in Greek, “love does not envy,” naming love again, and envy is the verb of “eagerly desire the greater gifts” (12:31). The same zeal, turned against another, is envy.",
+     "text": "Envy means being unhappy at what others have.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "Love does not envy.",
      "indices": [
       6,
       7,
@@ -186,12 +209,17 @@
      ]
     },
     {
-     "text": "Paul writes, “it does not boast, it is not proud” — in Greek, boast is “brag, show off,” a different word from 1:31, and proud is “puffed up,” the same word as “Knowledge puffs up” (8:1). Love does not swell itself.",
+     "text": "Love does not boast.",
      "indices": [
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Love is not proud.",
+     "indices": [
       14,
       15,
       16,
@@ -207,7 +235,7 @@
    "scripture": "It is not rude, it is not self-seeking, it is not easily angered, it keeps no account of wrongs.",
    "lines": [
     {
-     "text": "Paul writes, “It is not rude” — in Greek, “it does not act out of shape,” the same word as “acting inappropriately” (7:36). Love does not behave unbecomingly.",
+     "text": "Love is not rude.",
      "indices": [
       0,
       1,
@@ -216,7 +244,7 @@
      ]
     },
     {
-     "text": "Paul writes, “it is not self-seeking” — in Greek, “it does not seek the things of itself,” as in “No one should seek his own good, but the good of others” (10:24).",
+     "text": "Love is not self seeking, looking out only for itself.",
      "indices": [
       4,
       5,
@@ -226,13 +254,18 @@
      ]
     },
     {
-     "text": "Paul writes, “it is not easily angered, it keeps no account of wrongs” — in Greek, easily angered is “provoked, stirred to sharpness,” with no word for easily, and keeps no account of is “does not reckon, does not count up” the evil. Love does not keep a tally of wrong.",
+     "text": "Love is not easily angered.",
      "indices": [
       9,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Love keeps no account, no record, of wrongs.",
+     "indices": [
       14,
       15,
       16,
@@ -250,7 +283,7 @@
    "scripture": "Love takes no pleasure in evil, but rejoices in the truth.",
    "lines": [
     {
-     "text": "Paul writes, “Love takes no pleasure in evil” — in Greek, “it does not rejoice at unrighteousness”: love is added, and evil is “unrighteousness,” from the root of “the wicked will not inherit the kingdom of God” (6:9).",
+     "text": "Love takes no pleasure in evil.",
      "indices": [
       0,
       1,
@@ -261,7 +294,7 @@
      ]
     },
     {
-     "text": "Paul writes, “but rejoices in the truth” — in Greek, rejoices is “rejoices with,” the same word as in 12:26, and truth is the word of “the unleavened bread of sincerity and of truth” (5:8). Love rejoices together with the truth.",
+     "text": "Love rejoices in the truth.",
      "indices": [
       6,
       7,
@@ -279,23 +312,33 @@
    "scripture": "It bears all things, believes all things, hopes all things, endures all things.",
    "lines": [
     {
-     "text": "Paul writes, “It bears all things, believes all things” — in Greek, bears is “covers, bears up,” the same word as “we put up with anything” (9:12), and believes is the verb of faith (13:2).",
+     "text": "Love bears all things.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Love believes all things.",
+     "indices": [
       4,
       5,
       6
      ]
     },
     {
-     "text": "Paul writes, “hopes all things, endures all things” — in Greek, endures is “remains under,” staying put under a load. Four times Paul says “all things”: love does not give up.",
+     "text": "Love hopes all things.",
      "indices": [
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "Love endures all things.",
+     "indices": [
       10,
       11,
       12
@@ -310,7 +353,7 @@
    "scripture": "Love never fails. But where there are prophecies, they will cease; where there are tongues, they will be restrained; where there is knowledge, it will be dismissed.",
    "lines": [
     {
-     "text": "Paul writes, “Love never fails” — in Greek, fails is “falls,” the same word as “should be careful not to fall” (10:12). Love never falls.",
+     "text": "Love never fails.",
      "indices": [
       0,
       1,
@@ -318,7 +361,7 @@
      ]
     },
     {
-     "text": "Paul writes, “But where there are prophecies, they will cease” — in Greek, “whether prophecies, they will be made idle”: cease is the same word as “to nullify the things that are” (1:28).",
+     "text": "Where there are prophecies, they will cease, they will stop.",
      "indices": [
       3,
       4,
@@ -331,7 +374,7 @@
      ]
     },
     {
-     "text": "Paul writes, “where there are tongues, they will be restrained; where there is knowledge, it will be dismissed” — in Greek, restrained is “will stop,” and dismissed is again “will be made idle,” as with prophecies. The gifts of 12:8–10 have an end; love does not.",
+     "text": "Where there are tongues, they will be restrained, held back.",
      "indices": [
       11,
       12,
@@ -340,7 +383,12 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "Where there is knowledge, it will be dismissed, set aside.",
+     "indices": [
       19,
       20,
       21,
@@ -361,7 +409,55 @@
    "scripture": "For we know in part and we prophesy in part, but when the perfect comes, the partial passes away.",
    "lines": [
     {
-     "text": "Paul writes, “For we know in part and we prophesy in part” — in Greek, in part is “out of a part,” the same phrase as “each of you is a member of it” (12:27). Even Paul, with his “we,” knows only in part.",
+     "text": "We know in part.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "We prophesy in part.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Partial means only a part.",
+     "indices": [
+      16
+     ]
+    },
+    {
+     "text": "When the perfect comes, the partial passes away.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "When I was a child, I talked like a child, I thought like a child, I reasoned like a child. When I became a man, I set aside childish ways.",
+   "lines": [
+    {
+     "text": "When Paul was a child, he talked like a child.",
      "indices": [
       0,
       1,
@@ -376,49 +472,18 @@
      ]
     },
     {
-     "text": "Paul writes, “but when the perfect comes, the partial passes away” — in Greek, perfect is “complete, full-grown,” the word of “Among the mature” (2:6), and passes away is again “will be made idle,” as in 13:8.",
+     "text": "When Paul was a child, he thought like a child.",
      "indices": [
       10,
       11,
       12,
       13,
-      14,
-      15,
-      16,
-      17,
-      18
+      14
      ]
     },
     {
-     "text": "Readers differ on what “the perfect” is: most take it as the end, when the Lord comes; others as a fullness reached within this age. What is plain: for Paul it has not yet come, and when it comes, the partial is done.",
-     "indices": []
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "11"
-   ],
-   "scripture": "When I was a child, I talked like a child, I thought like a child, I reasoned like a child. When I became a man, I set aside childish ways.",
-   "lines": [
-    {
-     "text": "Paul writes, “When I was a child, I talked like a child, I thought like a child, I reasoned like a child” — in Greek, child is “infant,” the same word as “as infants in Christ” (3:1), and reasoned is the verb of “keeps no account of wrongs” (13:5), “reckoned.”",
+     "text": "When Paul was a child, he reasoned like a child.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
       15,
       16,
       17,
@@ -427,7 +492,7 @@
      ]
     },
     {
-     "text": "Paul writes, “When I became a man, I set aside childish ways” — in Greek, set aside is the same word as “the partial passes away” (13:10), “made idle,” and childish ways is “the things of the infant.” A grown man has done with an infant’s ways.",
+     "text": "When Paul became a man, he set aside childish ways.",
      "indices": [
       20,
       21,
@@ -450,7 +515,7 @@
    "scripture": "Now we see but a dim reflection as in a mirror; then we shall see face to face. Now I know in part; then I shall know fully, even as I am fully known.",
    "lines": [
     {
-     "text": "Paul writes, “Now we see but a dim reflection as in a mirror” — in Greek, “for we see now through a mirror, in a riddle”: dim reflection is “riddle,” a thing said darkly. Now the seeing is real, but unclear.",
+     "text": "Now we see only a dim reflection, as in a mirror.",
      "indices": [
       0,
       1,
@@ -466,7 +531,7 @@
      ]
     },
     {
-     "text": "Paul writes, “then we shall see face to face” — in Greek, “but then face toward face,” with no verb: we shall see is added by the translation. Then the seeing will be direct.",
+     "text": "Then we shall see face to face.",
      "indices": [
       11,
       12,
@@ -478,13 +543,27 @@
      ]
     },
     {
-     "text": "Paul writes, “Now I know in part; then I shall know fully, even as I am fully known” — in Greek, in part is the phrase of 13:9, and know fully is “know upon,” know thoroughly. Known is from the root of “is known by God” (8:3). Paul will know as fully as he is now known.",
+     "text": "Now Paul knows in part.",
      "indices": [
       18,
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "Paul is fully known.",
+     "indices": [
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "Then Paul shall know fully, even as he is fully known.",
+     "indices": [
       23,
       24,
       25,
@@ -507,7 +586,7 @@
    "scripture": "And now these three remain: faith, hope, and love; but the greatest of these is love.",
    "lines": [
     {
-     "text": "Paul writes, “And now these three remain: faith, hope, and love” — in Greek, remain is the same word as “each one should remain in the situation he was in when God called him” (7:24), “stay, abide.” Where prophecies, tongues and knowledge will be made idle (13:8), these three stay.",
+     "text": "Now these three remain: faith, hope, and love.",
      "indices": [
       0,
       1,
@@ -521,11 +600,7 @@
      ]
     },
     {
-     "text": "Readers differ: some take “now” as time, “in this present age”; others as the close of the argument, “so then.” What is plain: faith, hope and love remain.",
-     "indices": []
-    },
-    {
-     "text": "Paul writes, “but the greatest of these is love” — in Greek, greatest is “greater,” the same word as “the greater gifts” (12:31). Of the three that remain, love is the greater.",
+     "text": "The greatest of these is love.",
      "indices": [
       9,
       10,

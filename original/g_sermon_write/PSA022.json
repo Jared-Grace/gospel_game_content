@@ -8,7 +8,7 @@
    "scripture": "For the choirmaster. To the tune of “The Doe of the Dawn.” A Psalm of David.",
    "lines": [
     {
-     "text": "The psalm’s title says, “For the choirmaster.” — in Hebrew, “lamnatstsēaḥ,” the same word as “For the choirmaster” (21:0). This cry of pain was given to the leader, to be sung by all God’s people.",
+     "text": "This psalm is for the choirmaster, the leader of the singers.",
      "indices": [
       0,
       1,
@@ -16,7 +16,7 @@
      ]
     },
     {
-     "text": "The psalm’s title says, “To the tune of “The Doe of the Dawn.”” — in Hebrew, “ʿal-ʾayyelet hashshaḥar,” upon the doe of the dawn. Most likely the name of a tune, as with “To the tune of “The Death of the Son.”” (9:0); its exact meaning is not known for sure. A doe is gentle and hunted; dawn is the end of the night. Both fit a psalm that begins in darkness and ends in praise.",
+     "text": "It is sung to the tune of \"The Doe of the Dawn.\"",
      "indices": [
       3,
       4,
@@ -30,7 +30,7 @@
      ]
     },
     {
-     "text": "The psalm’s title says, “A Psalm of David.” — in Hebrew, “mizmôr ledāwid,” the same words as “A Psalm of David” (21:0). The king who was crowned in Psalm 21 now cries out as one forsaken.",
+     "text": "It is a psalm of David.",
      "indices": [
       12,
       13,
@@ -47,7 +47,13 @@
    "scripture": "My God, my God, why have You forsaken me? Why are You so far from saving me, so far from my words of groaning?",
    "lines": [
     {
-     "text": "The psalm says, “My God, my God, why have You forsaken me?” — in Hebrew, “ʾēlî ʾēlî lāmāh ʿăzabtānî,” my God, my God, why have You left me? He still says “my God,” twice: even in the dark he holds on to God as his own. “ʿĀzab” is the same verb as “for You, O LORD, have not forsaken those who seek You” (9:10), and as “For You will not abandon my soul to Sheol” (16:10). He knows God does not forsake, and so he asks why it feels as if God has.",
+     "text": "Forsaken means left alone.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "David cries, \"My God, my God, why have You forsaken me?\"",
      "indices": [
       0,
       1,
@@ -61,7 +67,7 @@
      ]
     },
     {
-     "text": "The psalm says, “Why are You so far from saving me” — in Hebrew, “rāḥôq mîshûʿātî,” far from my salvation. The Hebrew has no second “why”; the BSB supplies it. “Rāḥôq,” far, is the same root as “Why, O LORD, do You stand far off?” (10:1). In 21:1 the king rejoiced in God’s salvation; here salvation seems far away.",
+     "text": "David asks why God is so far from saving him.",
      "indices": [
       9,
       10,
@@ -74,7 +80,7 @@
      ]
     },
     {
-     "text": "The psalm says, “so far from my words of groaning?” — in Hebrew, “dibrê shaʾăgātî,” the words of my roaring. “Shaʾăgāh” is the roar of a lion — the loud cry of a man in deep pain. The BSB supplies the second “so far.” He cries out loud and seems to get no answer.",
+     "text": "David asks why God is so far from his words of groaning.",
      "indices": [
       17,
       18,
@@ -94,7 +100,7 @@
    "scripture": "I cry out by day, O my God, but You do not answer, and by night, but I have no rest.",
    "lines": [
     {
-     "text": "The psalm says, “I cry out by day, O my God, but You do not answer” — in Hebrew, “ʾĕlōhay ʾeqrāʾ yômām welōʾ taʿăneh,” my God, I call by day, and You do not answer. “Qārāʾ” and “ʿānāh” are the same pair as “Answer us on the day we call” (20:9). There the people were sure of an answer; here the one praying calls and hears nothing. Yet he still calls God “my God.”",
+     "text": "David cries out to God by day, but God does not answer.",
      "indices": [
       0,
       1,
@@ -112,7 +118,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and by night, but I have no rest.” — in Hebrew, “welaylāh welōʾ-dûmiyyāh lî,” and by night, and no stillness for me. Day and night together are the same pair as “and on His law he meditates day and night” (1:2): this man’s whole life is turned toward God, and still he finds no quiet. “Dûmiyyāh,” stillness, is from the same root as “on your bed, search your heart and be still” (4:4).",
+     "text": "David cries out by night, but he has no rest.",
      "indices": [
       13,
       14,
@@ -133,7 +139,7 @@
    "scripture": "Yet You are holy, enthroned on the praises of Israel.",
    "lines": [
     {
-     "text": "The psalm says, “Yet You are holy” — in Hebrew, “weʾattāh qādôsh,” but You — holy. In the middle of his pain he does not accuse God of wrong. Whatever he cannot understand, he holds on to this: God is holy, set apart, without fault.",
+     "text": "Yet God is holy.",
      "indices": [
       0,
       1,
@@ -142,7 +148,7 @@
      ]
     },
     {
-     "text": "The psalm says, “enthroned on the praises of Israel.” — in Hebrew, “yôshēb tehillôt yiśrāʾēl,” sitting on the praises of Israel. “Yāshab” is the same verb as “The One enthroned in heaven laughs” (2:4). “Tehillāh” is the same word as “that I may declare all Your praises” (9:14). The praises of His people are pictured as God’s throne. The one who now has no words but groaning remembers that God is the One Israel has always praised.",
+     "text": "God is enthroned on the praises of Israel.",
      "indices": [
       4,
       5,
@@ -151,10 +157,6 @@
       8,
       9
      ]
-    },
-    {
-     "text": "Readers differ: the Hebrew can also be read “You are holy, seated as King, the praise of Israel” — God Himself being Israel’s praise. What is plain: the God who seems far away is still the holy King His people have always praised.",
-     "indices": []
     }
    ]
   },
@@ -165,7 +167,7 @@
    "scripture": "In You our fathers trusted; they trusted and You delivered them.",
    "lines": [
     {
-     "text": "The psalm says, “In You our fathers trusted” — in Hebrew, “bekā bāṭeḥû ʾăbōtênû,” in You our fathers trusted. He turns from his own pain to remember God’s people before him. “Bāṭaḥ” is the same verb as “For the king trusts in the LORD” (21:7).",
+     "text": "Our fathers trusted in God.",
      "indices": [
       0,
       1,
@@ -175,7 +177,7 @@
      ]
     },
     {
-     "text": "The psalm says, “they trusted and You delivered them.” — in Hebrew, “bāṭeḥû watepallṭēmô,” they trusted, and You brought them out safe. “Trusted” is said twice, to press it home. “Pillēṭ” is the same verb as “The LORD is my rock, my fortress, and my deliverer.” (18:2). God has always rescued those who leaned on Him — which makes His silence now so hard to bear.",
+     "text": "They trusted and God delivered them.",
      "indices": [
       5,
       6,
@@ -194,7 +196,7 @@
    "scripture": "They cried out to You and were set free; they trusted in You and were not disappointed.",
    "lines": [
     {
-     "text": "The psalm says, “They cried out to You and were set free” — in Hebrew, “ʾēlêkā zāʿăqû wenimlāṭû,” to You they cried out, and they slipped free. “Zāʿaq” is the shriek of someone in danger. The fathers were in danger too, and they cried, and God let them escape.",
+     "text": "They cried out to God and were set free.",
      "indices": [
       0,
       1,
@@ -208,7 +210,7 @@
      ]
     },
     {
-     "text": "The psalm says, “they trusted in You and were not disappointed.” — in Hebrew, “bekā bāṭeḥû welōʾ-bôshû,” in You they trusted, and were not put to shame. This is the third “trusted” in two verses. “Bôsh” is the same verb as “All my enemies will be ashamed and dismayed” (6:10): shame is for those who oppose God, not for those who lean on Him. That is why he keeps calling, even now.",
+     "text": "They trusted in God and were not disappointed.",
      "indices": [
       9,
       10,
@@ -229,7 +231,7 @@
    "scripture": "But I am a worm and not a man, scorned by men and despised by the people.",
    "lines": [
     {
-     "text": "The psalm says, “But I am a worm and not a man” — in Hebrew, “weʾānōkî tôlaʿat welōʾ-ʾîsh,” but I — a worm, and not a man. “But I” sets him against “our fathers” (22:4): they trusted and were rescued; he feels crushed underfoot. Psalm 8 marveled that God crowned man “with glory and honor” (8:5); here a man feels lower than a man.",
+     "text": "David says, \"I am a worm and not a man.\"",
      "indices": [
       0,
       1,
@@ -243,11 +245,16 @@
      ]
     },
     {
-     "text": "The psalm says, “scorned by men and despised by the people.” — in Hebrew, “ḥerpat ʾādām ûbezûy ʿām,” the scorn of mankind, and looked down on by the people. “Bāzāh,” despise, is the same verb as “who despises the vile” (15:4): the righteous man despises what is vile, but this man, who trusts God, is himself despised. He is not only abandoned by God, as it seems, but mocked by people.",
+     "text": "David is scorned by men.",
      "indices": [
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "David is despised by the people.",
+     "indices": [
       12,
       13,
       14,
@@ -265,7 +272,7 @@
    "scripture": "All who see me mock me; they sneer and shake their heads: “He trusts in the LORD, let the LORD deliver him; let the LORD rescue him, since He delights in him.”",
    "lines": [
     {
-     "text": "The psalm says, “All who see me mock me” — in Hebrew, “kol-rōʾay yalʿigû lî,” all who see me make fun of me. “Lāʿag” is the same verb as “the Lord taunts them” (2:4). In Psalm 2 God laughed at those who rose against Him; here men laugh at the one who trusts God.",
+     "text": "All who see David mock him.",
      "indices": [
       0,
       1,
@@ -276,7 +283,7 @@
      ]
     },
     {
-     "text": "The psalm says, “they sneer and shake their heads:” — in Hebrew, “yapṭîrû beśāpāh yānîʿû rōʾsh,” they open wide with the lip, they shake the head. The Hebrew says they gape with their lips; the BSB gives the sense, “sneer.” Shaking the head is a sign of scorn.",
+     "text": "They sneer and shake their heads.",
      "indices": [
       6,
       7,
@@ -287,7 +294,7 @@
      ]
     },
     {
-     "text": "The psalm says, “He trusts in the LORD, let the LORD deliver him” — in Hebrew, “gōl ʾel-YHWH yepalleṭēhû,” roll it onto the LORD — let Him deliver him. The BSB’s “He trusts” is “gōl,” to roll, said in mockery: roll your load onto the LORD then! “Pillēṭ” is the same verb as “they trusted and You delivered them” (22:4). The mockers throw the fathers’ own hope back in his face.",
+     "text": "They say, \"He trusts in the LORD; let the LORD deliver him.\"",
      "indices": [
       12,
       13,
@@ -302,11 +309,7 @@
      ]
     },
     {
-     "text": "Readers differ: “gōl” may be a command, “Commit it to the LORD!”, or may be read as “He committed himself to the LORD.” What is plain: the mockers sneer at his trust in God.",
-     "indices": []
-    },
-    {
-     "text": "The psalm says, “let the LORD rescue him, since He delights in him.” — in Hebrew, “yatstsîlēhû kî ḥāpēts bô,” let Him snatch him away, since He takes pleasure in him. “Nātsal” is the same verb as “save me and deliver me from all my pursuers” (7:1). “Kî ḥāpēts,” since He delights, is the same as in “He rescued me because He delighted in me.” (18:19). What David once sang as true, the mockers now say as a sneer — as if God’s silence proved it false.",
+     "text": "They say, \"Let the LORD rescue him, since He delights in him.\"",
      "indices": [
       22,
       23,
@@ -329,7 +332,7 @@
    "scripture": "Yet You brought me forth from the womb; You made me secure at my mother’s breast.",
    "lines": [
     {
-     "text": "The psalm says, “Yet You brought me forth from the womb” — in Hebrew, “kî-ʾattāh gōḥî mibbāṭen,” for You are the One who drew me out of the womb. He answers the mockers: God has been his God from the first moment of life. God did not meet him late; God brought him into the world.",
+     "text": "God brought David forth from the womb.",
      "indices": [
       0,
       1,
@@ -342,7 +345,7 @@
      ]
     },
     {
-     "text": "The psalm says, “You made me secure at my mother’s breast.” — in Hebrew, “mabṭîḥî ʿal-shedê ʾimmî,” You made me trust upon my mother’s breasts. “Hibṭîaḥ,” to make to trust, is from the same root as “they trusted and You delivered them” (22:4). The fathers trusted; he was taught to trust while still a nursing child. It is the same picture as “From the mouths of children and infants You have ordained praise” (8:2): even the smallest can lean on God.",
+     "text": "God made him secure at his mother's breast.",
      "indices": [
       8,
       9,
@@ -363,7 +366,7 @@
    "scripture": "From birth I was cast upon You; from my mother’s womb You have been my God.",
    "lines": [
     {
-     "text": "The psalm says, “From birth I was cast upon You” — in Hebrew, “ʿālêkā hoshlaktî mērāḥem,” upon You I was thrown from the womb. A newborn has nothing; he was thrown, helpless, into God’s care. The mockers said, “roll it onto the LORD” (22:8); he answers that he has been resting on the LORD since the day he was born.",
+     "text": "From birth David was cast upon God.",
      "indices": [
       0,
       1,
@@ -375,7 +378,7 @@
      ]
     },
     {
-     "text": "The psalm says, “from my mother’s womb You have been my God.” — in Hebrew, “mibbeṭen ʾimmî ʾēlî ʾāttāh,” from my mother’s womb, my God are You. “ʾĒlî,” my God, is the same word that opened the psalm: “My God, my God, why have You forsaken me?” (22:1). The cry “my God” is not new; it is as old as his life. He calls God “my God” because God has always been his.",
+     "text": "From his mother's womb God has been David's God.",
      "indices": [
       7,
       8,
@@ -397,7 +400,7 @@
    "scripture": "Be not far from me, for trouble is near and there is no one to help.",
    "lines": [
     {
-     "text": "The psalm says, “Be not far from me” — in Hebrew, “ʾal-tirḥaq mimmennî,” do not go far from me. Now he turns his question into a prayer. “Rāḥaq” is the same root as “Why are You so far from saving me” (22:1): he asked why God was far; now he asks God to come near.",
+     "text": "David asks God not to be far from him.",
      "indices": [
       0,
       1,
@@ -407,12 +410,17 @@
      ]
     },
     {
-     "text": "The psalm says, “for trouble is near and there is no one to help.” — in Hebrew, “kî-tsārāh qerôbāh kî-ʾên ʿôzēr,” for trouble is close, for there is no helper. God seems far and trouble is near — he asks that it be the other way around. “Tsārāh” is the same word as “May the LORD answer you in the day of trouble” (20:1), and “ʿōzēr,” helper, the same word as “You are the helper of the fatherless.” (10:14). No one else can help him; only God.",
+     "text": "Trouble is near.",
      "indices": [
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "There is no one to help.",
+     "indices": [
       9,
       10,
       11,
@@ -431,7 +439,7 @@
    "scripture": "Many bulls surround me; strong bulls of Bashan encircle me.",
    "lines": [
     {
-     "text": "The psalm says, “Many bulls surround me” — in Hebrew, “sebābûnî pārîm rabbîm,” many bulls have circled me. His enemies are pictured as strong, wild bulls. “Sābab” is the same verb as “They have tracked us down, and now surround us” (17:11), and as “The cords of Sheol entangled me” (18:5), where the Hebrew says the cords surrounded me.",
+     "text": "Many bulls surround David.",
      "indices": [
       0,
       1,
@@ -440,7 +448,13 @@
      ]
     },
     {
-     "text": "The psalm says, “strong bulls of Bashan encircle me.” — in Hebrew, “ʾabbîrê bāshān kittrûnî,” the mighty ones of Bashan have ringed me in. Bashan was a region east of the Jordan; its bulls stood for brute strength. The BSB supplies the second “bulls.” “Kittēr,” to ring in, can also mean to crown: in Psalm 21 the king was crowned with gold, but here he is ringed in by enemies.",
+     "text": "Bashan was a land known for strong cattle.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "Strong bulls of Bashan encircle him.",
      "indices": [
       4,
       5,
@@ -459,21 +473,21 @@
    "scripture": "They open their jaws against me like lions that roar and maul.",
    "lines": [
     {
-     "text": "The psalm says, “They open their jaws against me” — in Hebrew, “pātsû ʿālay pîhem,” they have opened their mouths wide at me. The bulls become beasts with open mouths. Their mouths that mocked him (22:7) now look ready to eat him.",
+     "text": "They open their jaws against David like lions.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5
+      5,
+      6,
+      7
      ]
     },
     {
-     "text": "The psalm says, “like lions that roar and maul.” — in Hebrew, “ʾaryēh ṭōrēp weshōʾēg,” a lion tearing and roaring. The Hebrew has one lion; the BSB says “lions.” “ʾAryēh” and “ṭārap” are the same pair as “or they will shred my soul like a lion and tear me to pieces” (7:2), and as “like a lion greedy for prey” (17:12). “Shāʾag,” to roar, is from the same root as “my words of groaning” (22:1): he roared to God in pain; his enemies roar at him to devour.",
+     "text": "The lions roar and maul, tear their prey.",
      "indices": [
-      6,
-      7,
       8,
       9,
       10,
@@ -489,7 +503,7 @@
    "scripture": "I am poured out like water, and all my bones are disjointed. My heart is like wax; it melts away within me.",
    "lines": [
     {
-     "text": "The psalm says, “I am poured out like water” — in Hebrew, “kammayim nishpaktî,” like the water I am spilled out. Water poured on the ground cannot be gathered up again. All his strength has drained away.",
+     "text": "David is poured out like water.",
      "indices": [
       0,
       1,
@@ -500,7 +514,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and all my bones are disjointed.” — in Hebrew, “wehitpārdû kol-ʿatsmôtāy,” and all my bones have come apart. The frame that holds a body up no longer holds. “ʿEtsem,” bone, is the same word as “heal me, O LORD, for my bones are in agony.” (6:2).",
+     "text": "All his bones are disjointed, pulled out of place.",
      "indices": [
       6,
       7,
@@ -511,13 +525,18 @@
      ]
     },
     {
-     "text": "The psalm says, “My heart is like wax; it melts away within me.” — in Hebrew, “hāyāh libbî kaddônāg nāmēs betôk mēʿāy,” my heart has become like wax, melted in the middle of my inward parts. The BSB’s “within me” is the Hebrew “inside my belly.” Wax near a fire loses its shape; his courage has gone soft and run.",
+     "text": "His heart is like wax.",
      "indices": [
       12,
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "It melts away within him.",
+     "indices": [
       17,
       18,
       19,
@@ -534,7 +553,13 @@
    "scripture": "My strength is dried up like a potsherd, and my tongue sticks to the roof of my mouth. You lay me in the dust of death.",
    "lines": [
     {
-     "text": "The psalm says, “My strength is dried up like a potsherd” — in Hebrew, “yābēsh kaḥereś kōḥî,” my strength is dry like a broken piece of pottery. A potsherd has been baked hard and has no water left in it. After being “poured out like water” (22:14), he is now bone dry.",
+     "text": "A potsherd is a piece of broken pottery.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "David's strength is dried up like a potsherd.",
      "indices": [
       0,
       1,
@@ -547,7 +572,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and my tongue sticks to the roof of my mouth.” — in Hebrew, “ûleshônî mudbāq malqôḥāy,” and my tongue is stuck to my jaws. This is terrible thirst. The tongue that should speak and pray can hardly move.",
+     "text": "His tongue sticks to the roof of his mouth.",
      "indices": [
       8,
       9,
@@ -562,7 +587,7 @@
      ]
     },
     {
-     "text": "The psalm says, “You lay me in the dust of death.” — in Hebrew, “welaʿăpar-māwet tishpeṭēnî,” and in the dust of death You set me down. He does not say only that enemies did this; he says “You.” Even near death he knows his life is in God’s hands. “ʿĀpār,” dust, is the same word as “may he trample me to the ground and leave my honor in the dust.” (7:5); “māwet,” death, the same word as “Give light to my eyes, lest I sleep in death” (13:3).",
+     "text": "God lays him in the dust of death.",
      "indices": [
       18,
       19,
@@ -583,7 +608,7 @@
    "scripture": "For dogs surround me; a band of evil men encircles me; they have pierced my hands and feet.",
    "lines": [
     {
-     "text": "The psalm says, “For dogs surround me” — in Hebrew, “kî sebābûnî kelābîm,” for dogs have circled me. First bulls (22:12), then a lion (22:13), now dogs: wild dogs that run in packs and feed on the weak. “Sābab” is the same verb as “Many bulls surround me” (22:12).",
+     "text": "Dogs surround David.",
      "indices": [
       0,
       1,
@@ -592,7 +617,7 @@
      ]
     },
     {
-     "text": "The psalm says, “a band of evil men encircles me” — in Hebrew, “ʿădat merēʿîm hiqqîpûnî,” a gathering of evildoers has closed around me. The picture now becomes plain: the dogs are men. “ʿĒdāh,” gathering, is the same word as “nor sinners in the assembly of the righteous” (1:5) — but here it is a gathering of the wicked. “Hiqqîp” is the same verb as “from my mortal enemies who surround me.” (17:9).",
+     "text": "A band of evil men encircles him.",
      "indices": [
       4,
       5,
@@ -604,7 +629,7 @@
      ]
     },
     {
-     "text": "The psalm says, “they have pierced my hands and feet.” — in Hebrew, “kāʾărî yāday weraglāy.” Most Hebrew copies read “kāʾărî,” like a lion — my hands and my feet. Some old copies and the old Greek read a verb in its place, “kāʾărû,” they dug, they pierced; the BSB follows them.",
+     "text": "They have pierced his hands and feet.",
      "indices": [
       11,
       12,
@@ -614,10 +639,6 @@
       16,
       17
      ]
-    },
-    {
-     "text": "Readers differ: “like a lion at my hands and feet” would carry on the lion of 22:13, with the hands and feet torn as by a lion; “they pierced my hands and feet” would say the evil men wounded them. What is plain: his hands and feet are attacked and he cannot fight back or run. He is helpless, surrounded, and near death.",
-     "indices": []
     }
    ]
   },
@@ -628,7 +649,7 @@
    "scripture": "I can count all my bones; they stare and gloat over me.",
    "lines": [
     {
-     "text": "The psalm says, “I can count all my bones” — in Hebrew, “ʾăsappēr kol-ʿatsmôtāy,” I count all my bones. His body is so wasted that every bone shows. “ʿEtsem” is the same word as “and all my bones are disjointed.” (22:14). “Sippēr,” count, is the same verb as “The heavens declare the glory of God” (19:1), where it means to recount — here all he can recount is his own bones.",
+     "text": "David can count all his bones.",
      "indices": [
       0,
       1,
@@ -639,7 +660,7 @@
      ]
     },
     {
-     "text": "The psalm says, “they stare and gloat over me.” — in Hebrew, “hēmmāh yabbîṭû yirʾû-bî,” they look hard; they look at me. The Hebrew says only “they see me”; the BSB’s “gloat” gives the sense of a pleased stare. No one helps; they only watch. “All who see me mock me” (22:7) — the watchers are still watching.",
+     "text": "They stare and gloat over him.",
      "indices": [
       6,
       7,
@@ -658,7 +679,7 @@
    "scripture": "They divide my garments among them and cast lots for my clothing.",
    "lines": [
     {
-     "text": "The psalm says, “They divide my garments among them” — in Hebrew, “yeḥallequ begāday lāhem,” they share out my clothes among themselves. They treat him as if he were already dead, his things already theirs. “Ḥālaq,” to divide a share, is from the same root as “The LORD is my chosen portion and my cup” (16:5), where “portion” is “ḥēleq.” They take his share of clothes; they cannot take the LORD, who is his share.",
+     "text": "They divide his garments among them.",
      "indices": [
       0,
       1,
@@ -669,7 +690,14 @@
      ]
     },
     {
-     "text": "The psalm says, “and cast lots for my clothing.” — in Hebrew, “weʿal-lebûshî yappîlû gôrāl,” and over my garment they make the lot fall. “Gôrāl,” lot, is the same word as “You have made my lot secure.” (16:5). Men throw lots for his last garment; but his true lot is held by God.",
+     "text": "Casting lots is like throwing dice to decide something.",
+     "indices": [
+      7,
+      8
+     ]
+    },
+    {
+     "text": "They cast lots for his clothing.",
      "indices": [
       6,
       7,
@@ -688,7 +716,7 @@
    "scripture": "But You, O LORD, be not far off; O my Strength, come quickly to help me.",
    "lines": [
     {
-     "text": "The psalm says, “But You, O LORD, be not far off” — in Hebrew, “weʾattāh YHWH ʾal-tirḥāq,” but You, LORD, do not go far. “But You” is how he turned before: “Yet You are holy” (22:3). Surrounded by bulls, lions and dogs, he turns away from them to God. The prayer repeats “Be not far from me” (22:11).",
+     "text": "David asks the LORD not to be far off.",
      "indices": [
       0,
       1,
@@ -701,11 +729,16 @@
      ]
     },
     {
-     "text": "The psalm says, “O my Strength, come quickly to help me.” — in Hebrew, “ʾĕyālûtî leʿezrātî ḥûshāh,” my strength, hurry to my help. “ʾĔyālût” is found only here in the Bible; it sounds like the “Doe” of the title (22:0). His own strength is “dried up like a potsherd” (22:15); now he calls God his strength. “ʿEzrāh,” help, answers “there is no one to help” (22:11): there is no helper but God.",
+     "text": "The LORD is David's Strength.",
      "indices": [
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "David asks Him to come quickly to help him.",
+     "indices": [
       11,
       12,
       13,
@@ -722,7 +755,7 @@
    "scripture": "Deliver my soul from the sword, my precious life from the power of wild dogs.",
    "lines": [
     {
-     "text": "The psalm says, “Deliver my soul from the sword” — in Hebrew, “hatstsîlāh mēḥereb napshî,” snatch my soul out from the sword. “Hatstsîl” is the same verb as “save me and deliver me from all my pursuers” (7:1). The mockers said, “let the LORD rescue him, since He delights in him.” (22:8), with this same verb; now he asks for exactly that. “Ḥereb,” sword, is the same word as “deliver me from the wicked by Your sword” (17:13) — there God’s sword saves him, here men’s sword threatens him.",
+     "text": "David asks God to deliver his soul from the sword.",
      "indices": [
       0,
       1,
@@ -733,7 +766,7 @@
      ]
     },
     {
-     "text": "The psalm says, “my precious life from the power of wild dogs.” — in Hebrew, “miyyad-keleb yeḥîdātî,” from the hand of the dog, my only one. “Yeḥîdāh” means the one and only: his single life that cannot be replaced. The BSB’s “power” is the Hebrew “hand,” and its “wild dogs” is one dog in Hebrew — the dogs of 22:16.",
+     "text": "David asks God to deliver his precious life from the power of wild dogs.",
      "indices": [
       6,
       7,
@@ -755,7 +788,7 @@
    "scripture": "Save me from the mouth of the lion; at the horns of the wild oxen You have answered me!",
    "lines": [
     {
-     "text": "The psalm says, “Save me from the mouth of the lion” — in Hebrew, “hôshîʿēnî mippî ʾaryēh,” save me out of the lion’s mouth. The lion of “like lions that roar and maul.” (22:13) has its mouth open. “Hôshîaʿ” is the same verb as “save me and deliver me from all my pursuers” (7:1), and from the same root as “yeshûʿāh,” the saving he felt was far from him (22:1).",
+     "text": "David asks God to save him from the mouth of the lion.",
      "indices": [
       0,
       1,
@@ -768,7 +801,7 @@
      ]
     },
     {
-     "text": "The psalm says, “at the horns of the wild oxen You have answered me!” — in Hebrew, “ûmiqqarnê rēmîm ʿănîtānî,” and from the horns of wild oxen You answered me. He began, “I cry out by day, O my God, but You do not answer” (22:2). Now, right at the horns, he says, “You answered me.” Same verb, “ʿānāh.” This is where the whole psalm turns.",
+     "text": "At the horns of the wild oxen God has answered David!",
      "indices": [
       8,
       9,
@@ -782,10 +815,6 @@
       17,
       18
      ]
-    },
-    {
-     "text": "Readers differ: most read “You answered me” as the moment the prayer is heard, so the cry becomes thanks; the old Greek read a noun instead, “my lowliness,” and joined it to the plea: “save … my lowly self from the horns.” What is plain: the next verses are all praise. The man who said “You do not answer” now speaks as one who has been answered.",
-     "indices": []
     }
    ]
   },
@@ -796,7 +825,7 @@
    "scripture": "I will proclaim Your name to my brothers; I will praise You in the assembly.",
    "lines": [
     {
-     "text": "The psalm says, “I will proclaim Your name to my brothers” — in Hebrew, “ʾăsappĕrāh shimkā leʾeḥāy,” I will tell Your name to my brothers. A little before, the same verb meant counting: “I can count all my bones” (22:17). Now he has something better to tell: God’s name, what God is and what He has done. The same form as “I will recount all Your wonders.” (9:1).",
+     "text": "David will proclaim God's name to his brothers.",
      "indices": [
       0,
       1,
@@ -809,7 +838,7 @@
      ]
     },
     {
-     "text": "The psalm says, “I will praise You in the assembly.” — in Hebrew, “betôk qāhāl ʾăhallelekkā,” in the middle of the congregation I will praise You. He was hemmed in by “a band of evil men” (22:16); now he stands in a different crowd, God’s people. “Hillēl,” praise, is from the same root as “tehillāh” in “enthroned on the praises of Israel.” (22:3). The one who was alone now praises among his brothers.",
+     "text": "David will praise God in the assembly.",
      "indices": [
       8,
       9,
@@ -829,7 +858,7 @@
    "scripture": "You who fear the LORD, praise Him! All descendants of Jacob, honor Him! All offspring of Israel, revere Him!",
    "lines": [
     {
-     "text": "The psalm says, “You who fear the LORD, praise Him!” — in Hebrew, “yirʾê YHWH hallûhû,” fearers of the LORD, praise Him. The one who said “I will praise You” (22:22) now calls others to join him. The Hebrew words for “who fear the LORD” and for “honor” are the same as in “but honors those who fear the LORD” (15:4).",
+     "text": "You who fear the LORD, praise Him!",
      "indices": [
       0,
       1,
@@ -841,7 +870,7 @@
      ]
     },
     {
-     "text": "The psalm says, “All descendants of Jacob, honor Him!” — in Hebrew, “kol-zeraʿ yaʿăqōb kabbedûhû,” all the seed of Jacob, give Him weight. To honor is to treat as heavy, as one who matters. These are the children of “In You our fathers trusted” (22:4): the fathers trusted, and now their children are called to praise.",
+     "text": "All descendants of Jacob, honor Him!",
      "indices": [
       7,
       8,
@@ -852,7 +881,7 @@
      ]
     },
     {
-     "text": "The psalm says, “All offspring of Israel, revere Him!” — in Hebrew, “wegûrû mimmennû kol-zeraʿ yisrāʾēl,” and stand in awe of Him, all the seed of Israel. “Zeraʿ,” seed, is the same word as “and their offspring from the sons of men.” (21:10): there, the seed of God’s enemies has no future; here, the seed that fears God is called to praise.",
+     "text": "All offspring of Israel, revere Him!",
      "indices": [
       13,
       14,
@@ -871,7 +900,7 @@
    "scripture": "For He has not despised or detested the torment of the afflicted. He has not hidden His face from him, but has attended to his cry for help.",
    "lines": [
     {
-     "text": "The psalm says, “For He has not despised or detested the torment of the afflicted.” — in Hebrew, “kî lōʾ-bāzāh welōʾ shiqqats ʿĕnût ʿānî,” for He did not scorn and did not loathe the misery of the poor one. Men said of him, “scorned by men and despised by the people.” (22:6) — the same verb, “bāzāh.” Men despised him; God did not. This is the reason for the praise in 22:23.",
+     "text": "He has not despised or detested the torment of the afflicted.",
      "indices": [
       0,
       1,
@@ -888,7 +917,7 @@
      ]
     },
     {
-     "text": "The psalm says, “He has not hidden His face from him” — in Hebrew, “welōʾ-histîr pānāyw mimmennû,” He did not hide His face from him. Another psalm asked, “How long will You hide Your face from me?” (13:1). Here is the answer: God had not turned away, even when it felt so. Notice the psalm now says “him”: he speaks of himself as one of the afflicted, so that every afflicted person can hear it.",
+     "text": "He has not hidden His face from him.",
      "indices": [
       12,
       13,
@@ -901,7 +930,7 @@
      ]
     },
     {
-     "text": "The psalm says, “but has attended to his cry for help.” — in Hebrew, “ûbeshawweʿô ʾēlāyw shāmēaʿ,” and when he cried to Him for help, He heard. “Shiwwaʿ” is the same verb as “I cried to my God for help.” (18:6), and there too, “From His temple He heard my voice.” The cry of 22:1–2 was heard after all.",
+     "text": "He has attended to his cry for help.",
      "indices": [
       20,
       21,
@@ -922,7 +951,7 @@
    "scripture": "My praise for You resounds in the great assembly; I will fulfill my vows before those who fear You.",
    "lines": [
     {
-     "text": "The psalm says, “My praise for You resounds in the great assembly” — in Hebrew, “mēʾittekā tehillātî beqāhāl rāb,” from You is my praise in the great congregation. The BSB supplies “resounds”; the Hebrew says the praise comes “from You.” God gave him the reason to praise, and even the praise itself. The assembly of 22:22 has now become “great.” “Tehillāh” is the same word as “enthroned on the praises of Israel.” (22:3).",
+     "text": "David's praise for God resounds in the great assembly.",
      "indices": [
       0,
       1,
@@ -936,7 +965,7 @@
      ]
     },
     {
-     "text": "The psalm says, “I will fulfill my vows before those who fear You.” — in Hebrew, “nedāray ʾăshallēm neged yerēʾāyw,” my vows I will pay in front of those who fear Him. In trouble he had promised God something; now that God has answered, he keeps his word, openly. The Hebrew says “fear Him”; the BSB makes it “fear You.” Those are “You who fear the LORD” of 22:23.",
+     "text": "David will fulfill his vows, his promises, before those who fear God.",
      "indices": [
       9,
       10,
@@ -959,7 +988,7 @@
    "scripture": "The poor will eat and be satisfied; those who seek the LORD will praise Him. May your hearts live forever!",
    "lines": [
     {
-     "text": "The psalm says, “The poor will eat and be satisfied” — in Hebrew, “yōʾkelû ʿănāwîm weyiśbāʿû,” the lowly will eat and be full. Right after paying his vows (22:25) he pictures a meal where the poor eat their fill. His rescue becomes food for others. “ʿĂnāwîm” is the same word as “You have heard, O LORD, the desire of the humble” (10:17). “Śābaʿ,” be satisfied, is the same verb as “when I awake, I will be satisfied in Your presence.” (17:15).",
+     "text": "The poor will eat and be satisfied.",
      "indices": [
       0,
       1,
@@ -971,7 +1000,7 @@
      ]
     },
     {
-     "text": "The psalm says, “those who seek the LORD will praise Him.” — in Hebrew, “yehalelû YHWH dōreshāyw,” those who seek Him will praise the LORD. “Dōrēsh” is the same verb as “for You, O LORD, have not forsaken those who seek You.” (9:10). Those who look to God find Him, and their answer is praise.",
+     "text": "Those who seek the LORD will praise Him.",
      "indices": [
       7,
       8,
@@ -984,7 +1013,7 @@
      ]
     },
     {
-     "text": "The psalm says, “May your hearts live forever!” — in Hebrew, “yeḥî lebabkem lāʿad,” let your heart live for ever. Now he speaks to the guests at the meal directly and blesses them. His own heart had been “like wax” and melted (22:14); now he wishes their hearts life without end. “Lēbāb,” heart, is a longer form of the same word as in “You will strengthen their hearts.” (10:17).",
+     "text": "May your hearts live forever!",
      "indices": [
       15,
       16,
@@ -1002,7 +1031,7 @@
    "scripture": "All the ends of the earth will remember and turn to the LORD. All the families of the nations will bow down before Him.",
    "lines": [
     {
-     "text": "The psalm says, “All the ends of the earth will remember and turn to the LORD.” — in Hebrew, “yizkerû weyāshubû ʾel-YHWH kol-ʾapsê-ʾārets,” they will remember and turn back to the LORD, all the ends of the earth. The praise spreads from his brothers (22:22), to Israel (22:23), to the whole world. “ʾApsê-ʾārets” is the same phrase as “the ends of the earth Your possession” (2:8). Another psalm warned of “all the nations who forget God.” (9:17); here the nations remember.",
+     "text": "All the ends of the earth will remember and turn to the LORD.",
      "indices": [
       0,
       1,
@@ -1020,7 +1049,7 @@
      ]
     },
     {
-     "text": "The psalm says, “All the families of the nations will bow down before Him.” — in Hebrew, “weyishtaḥăwû lepānêkā kol-mishpeḥôt gôyim,” and all the clans of the nations will bow low before You. The Hebrew says “before You”; the BSB makes it “before Him.” To bow down is to lie face down before a King. Not one family is left out: “all.”",
+     "text": "All the families of the nations will bow down before Him.",
      "indices": [
       13,
       14,
@@ -1044,7 +1073,7 @@
    "scripture": "For dominion belongs to the LORD and He rules over the nations.",
    "lines": [
     {
-     "text": "The psalm says, “For dominion belongs to the LORD” — in Hebrew, “kî laYHWH hammelûkāh,” for to the LORD belongs the kingship. This is why all nations will bow (22:27): He is already King. “Melûkāh” is from the same root as “The LORD is King forever and ever” (10:16).",
+     "text": "Dominion, the right to rule, belongs to the LORD.",
      "indices": [
       0,
       1,
@@ -1055,7 +1084,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and He rules over the nations.” — in Hebrew, “ûmōshēl baggôyim,” and He is ruling among the nations. Not only Israel: every nation is under His rule, whether it knows it yet or not. “Māshal,” rule, is the same verb as “You made him ruler of the works of Your hands” (8:6): God gave man rule over creation, but God Himself rules over the nations.",
+     "text": "He rules over the nations.",
      "indices": [
       6,
       7,
@@ -1074,7 +1103,7 @@
    "scripture": "All the rich of the earth will feast and worship; all who go down to the dust will kneel before Him— even those unable to preserve their lives.",
    "lines": [
     {
-     "text": "The psalm says, “All the rich of the earth will feast and worship” — in Hebrew, “ʾākelû wayyishtaḥăwû kol-dishnê-ʾerets,” all the fat ones of the earth have eaten and bowed down. “Dishnê,” the rich, are literally “the fat ones,” the well-fed. The poor ate (22:26); the rich eat too, and bow. “Dāshēn” is from the same root as “and look favorably on your burnt offerings.” (20:3), where it means to accept as rich and fat.",
+     "text": "All the rich of the earth will feast and worship.",
      "indices": [
       0,
       1,
@@ -1089,7 +1118,7 @@
      ]
     },
     {
-     "text": "The psalm says, “all who go down to the dust will kneel before Him” — in Hebrew, “lepānāyw yikreʿû kol-yôredê ʿāpār,” before Him will kneel all who go down to dust. These are the dying, the weakest of all. He himself was laid in “the dust of death” (22:15), the same word “ʿāpār.” “Kāraʿ,” kneel, is the same verb as “They collapse and fall” (20:8): there enemies sink; here everyone bends the knee to God.",
+     "text": "All who go down to the dust will kneel before Him.",
      "indices": [
       10,
       11,
@@ -1105,7 +1134,7 @@
      ]
     },
     {
-     "text": "The psalm says, “even those unable to preserve their lives.” — in Hebrew, “wenapshô lōʾ ḥiyyāh,” and his soul he did not keep alive. No one can keep himself alive. The proud rich and the helpless dying end up on the same floor, kneeling.",
+     "text": "Even those unable to preserve their lives will kneel.",
      "indices": [
       21,
       22,
@@ -1115,10 +1144,6 @@
       26,
       27
      ]
-    },
-    {
-     "text": "Readers differ: the Hebrew “and his soul he did not keep alive” sees here those who cannot save themselves from death; the old Greek read “and my soul lives for Him,” joining it to the next verse as his own vow. What is plain: no one, rich or poor, alive or dying, stands outside the worship of God.",
-     "indices": []
     }
    ]
   },
@@ -1129,7 +1154,7 @@
    "scripture": "Posterity will serve Him; they will declare the Lord to a new generation.",
    "lines": [
     {
-     "text": "The psalm says, “Posterity will serve Him” — in Hebrew, “zeraʿ yaʿabdennû,” a seed will serve Him. “Zeraʿ,” seed, is the word used for the “descendants of Jacob” (22:23). The praise does not stop when this generation dies. “ʿĀbad” is the same verb as “Serve the LORD with fear” (2:11).",
+     "text": "Posterity, people yet to come, will serve Him.",
      "indices": [
       0,
       1,
@@ -1138,7 +1163,7 @@
      ]
     },
     {
-     "text": "The psalm says, “they will declare the Lord to a new generation.” — in Hebrew, “yesuppar laʾdōnāy laddôr,” it will be told of the Lord to the generation. “Sippēr,” tell, is the same verb as “I will proclaim Your name to my brothers” (22:22): his telling becomes the telling of his children. The BSB supplies “new”; the Hebrew says “to the generation,” the one coming next. “Dôr” is the same word as “for God is in the company of the righteous.” (14:5).",
+     "text": "They will declare the Lord to a new generation.",
      "indices": [
       4,
       5,
@@ -1160,7 +1185,7 @@
    "scripture": "They will come and proclaim His righteousness to a people yet unborn— all that He has done.",
    "lines": [
     {
-     "text": "The psalm says, “They will come and proclaim His righteousness” — in Hebrew, “yābōʾû weyaggîdû tsidqātô,” they will come and make known His righteousness. “Higgîd,” make known, is the same verb as “the skies proclaim the work of His hands.” (19:1). The skies tell of God without words; His people tell it with words, one generation after another.",
+     "text": "They will come and proclaim His righteousness.",
      "indices": [
       0,
       1,
@@ -1172,7 +1197,7 @@
      ]
     },
     {
-     "text": "The psalm says, “to a people yet unborn” — in Hebrew, “leʿam nôlād,” to a people being born. Those who will hear have not yet been born when the psalm is sung. “Yālad,” to bear a child, is from the same root as “today I have become Your Father” (2:7).",
+     "text": "They will proclaim it to a people yet unborn.",
      "indices": [
       7,
       8,
@@ -1182,7 +1207,7 @@
      ]
     },
     {
-     "text": "The psalm says, “all that He has done.” — in Hebrew, “kî ʿāśāh,” that He has done it. The BSB supplies “all.” The Hebrew ends on the short plain words: He did it. The psalm opened, “My God, my God, why have You forsaken me?” and closes, “He has done it.” The cry that seemed to go unanswered ends as a story told to children not yet born.",
+     "text": "They will tell all that He has done.",
      "indices": [
       12,
       13,

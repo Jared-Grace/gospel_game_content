@@ -8,7 +8,7 @@
    "scripture": "In the beginning God created the heavens and the earth.",
    "lines": [
     {
-     "text": "Genesis says, “In the beginning God created the heavens and the earth.” — in Hebrew, “berēʾshît bārāʾ ʾĕlōhîm ʾēt hashshāmayim weʾēt hāʾārets,” in the beginning, God created the sky and the land. The first words of the Bible name God before anything else. Before the heavens and the earth were, God already was.",
+     "text": "In the beginning, God was already there.",
      "indices": [
       0,
       1,
@@ -17,14 +17,38 @@
      ]
     },
     {
-     "text": "The verb bārāʾ, “created,” has God as its subject every time the Bible uses it in this form. People make things; only God is said to create this way. “The heavens and the earth” together name the whole world, the sky above and the land below. All of it came from Him.",
+     "text": "God created the heavens, the sky above.",
      "indices": [
+      3,
       4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "God created the earth, the land below.",
+     "indices": [
+      3,
+      4,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Together, the heavens and the earth mean everything there is.",
+     "indices": [
       5,
       6,
       7,
       8,
       9
+     ]
+    },
+    {
+     "text": "So everything there is came from God.",
+     "indices": [
+      3,
+      4
      ]
     }
    ]
@@ -36,15 +60,28 @@
    "scripture": "Now the earth was formless and void, and darkness was over the surface of the deep. And the Spirit of God was hovering over the surface of the waters.",
    "lines": [
     {
-     "text": "Genesis says, “Now the earth was formless and void, and darkness was over the surface of the deep.” — in Hebrew, “wehāʾārets hāyetāh tōhû wābōhû weḥōshek ʿal-penê tehôm,” and the land was empty and bare, and dark lay on the face of the deep water. Tōhû wābōhû means shapeless and empty. The world God had made was not yet ordered or filled.",
+     "text": "At first, the earth was formless, with no shape.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "The earth was void, empty with nothing in it.",
+     "indices": [
+      1,
+      2,
+      3,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Darkness was over the deep waters.",
+     "indices": [
       7,
       8,
       9,
@@ -57,9 +94,30 @@
      ]
     },
     {
-     "text": "Genesis goes on, “And the Spirit of God was hovering over the surface of the waters.” — in Hebrew, “werûaḥ ʾĕlōhîm meraḥepet ʿal-penê hammāyim.” Rûaḥ can mean spirit, breath, or wind, so readers differ: the Spirit of God, or a wind from God. Meraḥepet pictures a bird hovering over its young. God was already near the dark and empty world, before He spoke.",
+     "text": "God had made the earth, but it was not yet in order.",
+     "indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "The Spirit of God was there too.",
      "indices": [
       16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "The Spirit of God was hovering, staying just above the waters.",
+     "indices": [
       17,
       18,
       19,

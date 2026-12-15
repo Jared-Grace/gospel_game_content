@@ -8,32 +8,13 @@
    "scripture": "Then Jesus began to speak to them in parables: “A man planted a vineyard. He put a wall around it, dug a wine vat, and built a watchtower. Then he rented it out to some tenants and went away on a journey.",
    "lines": [
     {
-     "text": "A vineyard is a field of grapevines.",
+     "text": "A parable is a story that teaches a lesson.",
      "indices": [
-      13
+      8
      ]
     },
     {
-     "text": "A wine vat is a pit dug to catch the juice when grapes are pressed.",
-     "indices": [
-      22,
-      23
-     ]
-    },
-    {
-     "text": "A watchtower is a tall tower where a guard watches over the field.",
-     "indices": [
-      27
-     ]
-    },
-    {
-     "text": "Tenants are farmers who rent land and pay the owner a share of the harvest.",
-     "indices": [
-      35
-     ]
-    },
-    {
-     "text": "Jesus began to speak to the chief priests, the scribes, and the elders in parables.",
+     "text": "Then Jesus began to speak to them in parables.",
      "indices": [
       0,
       1,
@@ -47,17 +28,24 @@
      ]
     },
     {
-     "text": "Jesus said:",
-     "indices": []
+     "text": "A vineyard is a field of grapevines.",
+     "indices": [
+      13
+     ]
     },
     {
-     "text": "\"A man planted a vineyard and put a wall around the vineyard.\"",
+     "text": "He said, \"A man planted a vineyard.\"",
      "indices": [
       9,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "He put a wall around it.",
+     "indices": [
       14,
       15,
       16,
@@ -67,16 +55,30 @@
      ]
     },
     {
-     "text": "Jesus said:",
-     "indices": []
+     "text": "A wine vat is a tub for pressing grapes.",
+     "indices": [
+      22,
+      23
+     ]
     },
     {
-     "text": "\"The man dug a wine vat and built a watchtower.\"",
+     "text": "He dug a wine vat.",
      "indices": [
       20,
       21,
       22,
-      23,
+      23
+     ]
+    },
+    {
+     "text": "A watchtower is a tower for keeping guard.",
+     "indices": [
+      27
+     ]
+    },
+    {
+     "text": "He built a watchtower.",
+     "indices": [
       24,
       25,
       26,
@@ -84,11 +86,13 @@
      ]
     },
     {
-     "text": "Jesus said:",
-     "indices": []
+     "text": "Tenants are people who rent land from its owner.",
+     "indices": [
+      35
+     ]
     },
     {
-     "text": "\"Then the man rented the vineyard out to tenants and went away to another country.\"",
+     "text": "Then he rented it out to some tenants.",
      "indices": [
       28,
       29,
@@ -97,7 +101,12 @@
       32,
       33,
       34,
-      35,
+      35
+     ]
+    },
+    {
+     "text": "He went away on a journey.",
+     "indices": [
       36,
       37,
       38,
@@ -115,11 +124,14 @@
    "scripture": "At harvest time, he sent a servant to the tenants to collect his share of the fruit of the vineyard.",
    "lines": [
     {
-     "text": "Jesus said:",
-     "indices": []
+     "text": "Harvest time is when the crops are gathered.",
+     "indices": [
+      1,
+      2
+     ]
     },
     {
-     "text": "\"At harvest time, the owner of the vineyard sent a slave to the tenants,\"",
+     "text": "At harvest time, he sent a servant to the tenants.",
      "indices": [
       0,
       1,
@@ -134,11 +146,7 @@
      ]
     },
     {
-     "text": "Jesus said:",
-     "indices": []
-    },
-    {
-     "text": "\"to collect from the tenants the owner's share of the fruit of the vineyard.\"",
+     "text": "The servant was to collect the owner's share of the fruit of the vineyard.",
      "indices": [
       10,
       11,
@@ -161,19 +169,25 @@
    "scripture": "But they seized the servant, beat him, and sent him away empty-handed.",
    "lines": [
     {
-     "text": "Jesus said:",
-     "indices": []
-    },
-    {
-     "text": "\"The tenants took the slave, beat him, and sent him away with nothing.\"",
+     "text": "But they seized the servant.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "They beat him.",
+     "indices": [
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "They sent him away empty handed.",
+     "indices": [
       7,
       8,
       9,
@@ -191,11 +205,7 @@
    "scripture": "Then he sent them another servant, and they struck him over the head and treated him shamefully.",
    "lines": [
     {
-     "text": "Jesus said:",
-     "indices": []
-    },
-    {
-     "text": "\"Again the owner sent another slave to the tenants.\"",
+     "text": "Then he sent them another servant.",
      "indices": [
       0,
       1,
@@ -206,11 +216,7 @@
      ]
     },
     {
-     "text": "Jesus said:",
-     "indices": []
-    },
-    {
-     "text": "\"The tenants struck that slave on the head and treated him shamefully.\"",
+     "text": "They struck him over the head.",
      "indices": [
       6,
       7,
@@ -218,7 +224,12 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "They treated him shamefully.",
+     "indices": [
       13,
       14,
       15,
@@ -234,16 +245,17 @@
    "scripture": "He sent still another, and this one they killed. He sent many others; some they beat and others they killed.",
    "lines": [
     {
-     "text": "Jesus said:",
-     "indices": []
-    },
-    {
-     "text": "\"The owner sent another slave, and the tenants killed that slave.\"",
+     "text": "He sent still another.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "This one they killed.",
+     "indices": [
       4,
       5,
       6,
@@ -252,19 +264,25 @@
      ]
     },
     {
-     "text": "Jesus said:",
-     "indices": []
-    },
-    {
-     "text": "\"The owner sent many others. The tenants beat some and killed others.\"",
+     "text": "He sent many others.",
      "indices": [
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "Some they beat.",
+     "indices": [
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "Others they killed.",
+     "indices": [
       16,
       17,
       18,
@@ -280,17 +298,24 @@
    "scripture": "Finally, having one beloved son, he sent him to them. ‘They will respect my son,’ he said.",
    "lines": [
     {
-     "text": "Jesus said:",
-     "indices": []
+     "text": "Beloved means dearly loved.",
+     "indices": [
+      3
+     ]
     },
     {
-     "text": "\"The owner still had one more to send: his beloved son. Last of all, the owner sent his son to the tenants.\"",
+     "text": "Finally, he had one beloved son.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "He sent him to them.",
+     "indices": [
       5,
       6,
       7,
@@ -299,20 +324,15 @@
      ]
     },
     {
-     "text": "In the story Jesus told, the owner of the vineyard said:",
-     "indices": [
-      15,
-      16
-     ]
-    },
-    {
-     "text": "\"They will respect my son.\"",
+     "text": "He said, \"They will respect my son.\"",
      "indices": [
       10,
       11,
       12,
       13,
-      14
+      14,
+      15,
+      16
      ]
     }
    ]
@@ -324,14 +344,19 @@
    "scripture": "But the tenants said to one another, ‘This is the heir. Come, let us kill him, and the inheritance will be ours.’",
    "lines": [
     {
-     "text": "An heir is the one who will receive the owner's property when the owner dies. That property is the inheritance.",
+     "text": "An heir is the one who will receive the owner's things.",
      "indices": [
-      10,
+      10
+     ]
+    },
+    {
+     "text": "The things an heir receives are the inheritance.",
+     "indices": [
       18
      ]
     },
     {
-     "text": "In the story Jesus told, the tenants said to one another:",
+     "text": "But the tenants said to one another, \"This is the heir.\"",
      "indices": [
       0,
       1,
@@ -339,16 +364,16 @@
       3,
       4,
       5,
-      6
-     ]
-    },
-    {
-     "text": "\"This is the heir. Come, let us kill him, and the inheritance will be ours.\"",
-     "indices": [
+      6,
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "They said, \"Come, let us kill him, and the inheritance will be ours.\"",
+     "indices": [
       11,
       12,
       13,
@@ -371,19 +396,25 @@
    "scripture": "So they seized the son, killed him, and threw him out of the vineyard.",
    "lines": [
     {
-     "text": "Jesus said:",
-     "indices": []
-    },
-    {
-     "text": "\"The tenants took the son, killed him, and threw him out of the vineyard.\"",
+     "text": "So they seized the son.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "They killed him.",
+     "indices": [
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "They threw him out of the vineyard.",
+     "indices": [
       7,
       8,
       9,
@@ -402,11 +433,7 @@
    "scripture": "What then will the owner of the vineyard do? He will come and kill those tenants, and will give the vineyard to others.",
    "lines": [
     {
-     "text": "Jesus said:",
-     "indices": []
-    },
-    {
-     "text": "\"What then will the lord of the vineyard, the owner, do?\"",
+     "text": "Jesus asked, \"What then will the owner of the vineyard do?\"",
      "indices": [
       0,
       1,
@@ -420,11 +447,7 @@
      ]
     },
     {
-     "text": "Jesus said:",
-     "indices": []
-    },
-    {
-     "text": "\"The owner will come and destroy those tenants, and give the vineyard to others.\"",
+     "text": "He will come and kill those tenants.",
      "indices": [
       9,
       10,
@@ -432,7 +455,12 @@
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "He will give the vineyard to others.",
+     "indices": [
       16,
       17,
       18,
@@ -441,10 +469,6 @@
       21,
       22
      ]
-    },
-    {
-     "text": "This is a warning: those who reject the ones God sends will face God's judgment.",
-     "indices": []
     }
    ]
   },
@@ -455,24 +479,25 @@
    "scripture": "Have you never read this Scripture: ‘The stone the builders rejected has become the cornerstone.",
    "lines": [
     {
-     "text": "A cornerstone is the most important stone in a building. It sits at the corner and holds the walls together.",
-     "indices": [
-      14
-     ]
-    },
-    {
-     "text": "Jesus said to the chief priests, the scribes, and the elders:",
-     "indices": []
-    },
-    {
-     "text": "\"Have you not read this Scripture: 'The stone the builders rejected has become the cornerstone'?\"",
+     "text": "Jesus asked, \"Have you never read this Scripture?\"",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "A cornerstone is the most important stone in a building.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "The stone the builders rejected has become the cornerstone.",
+     "indices": [
       6,
       7,
       8,
@@ -483,10 +508,6 @@
       13,
       14
      ]
-    },
-    {
-     "text": "This Scripture is from the book of Psalms.",
-     "indices": []
     }
    ]
   },
@@ -497,17 +518,18 @@
    "scripture": "This is from the Lord, and it is marvelous in our eyes’?”",
    "lines": [
     {
-     "text": "Jesus kept quoting the Scripture to the chief priests, the scribes, and the elders:",
-     "indices": []
-    },
-    {
-     "text": "\"This came from the Lord, and it is marvelous in our eyes.\"",
+     "text": "This is from the Lord.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "It is marvelous in our eyes.",
+     "indices": [
       5,
       6,
       7,
@@ -526,7 +548,7 @@
    "scripture": "At this, the leaders sought to arrest Jesus, for they knew that He had spoken this parable against them. But fearing the crowd, they left Him and went away.",
    "lines": [
     {
-     "text": "The chief priests, the scribes, and the elders wanted to seize Jesus.",
+     "text": "At this, the leaders sought to arrest Jesus.",
      "indices": [
       0,
       1,
@@ -539,7 +561,7 @@
      ]
     },
     {
-     "text": "The chief priests, the scribes, and the elders knew Jesus had told the parable against them.",
+     "text": "They knew that He had spoken this parable against them.",
      "indices": [
       8,
       9,
@@ -555,7 +577,7 @@
      ]
     },
     {
-     "text": "But the chief priests, the scribes, and the elders were afraid of the crowd.",
+     "text": "But they feared the crowd.",
      "indices": [
       19,
       20,
@@ -564,7 +586,7 @@
      ]
     },
     {
-     "text": "So the chief priests, the scribes, and the elders left Jesus and went away.",
+     "text": "So they left Him and went away.",
      "indices": [
       23,
       24,
@@ -573,10 +595,6 @@
       27,
       28
      ]
-    },
-    {
-     "text": "In the parable, the chief priests, the scribes, and the elders saw themselves as the tenants who rejected the owner's slaves and his son.",
-     "indices": []
     }
    ]
   },
@@ -587,7 +605,13 @@
    "scripture": "Later, they sent some of the Pharisees and Herodians to catch Jesus in His words.",
    "lines": [
     {
-     "text": "The chief priests, the scribes, and the elders sent some of the Pharisees and the Herodians to Jesus.",
+     "text": "Herodians were people who supported King Herod.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "Later, they sent some of the Pharisees and Herodians to Jesus.",
      "indices": [
       0,
       1,
@@ -597,15 +621,15 @@
       5,
       6,
       7,
-      8
+      8,
+      9,
+      11
      ]
     },
     {
-     "text": "The Pharisees and the Herodians wanted to trap Jesus in something He said, like a hunter catches an animal.",
+     "text": "They wanted to catch Him in His words.",
      "indices": [
-      9,
       10,
-      11,
       12,
       13,
       14
@@ -620,40 +644,22 @@
    "scripture": "“Teacher,” they said, “we know that You are honest and seek favor from no one. Indeed, You are impartial and teach the way of God in accordance with the truth. Is it lawful to pay taxes to Caesar or not? Should we pay them or not?”",
    "lines": [
     {
-     "text": "Caesar was the emperor of Rome. Rome ruled over the land of Israel.",
-     "indices": [
-      37
-     ]
-    },
-    {
-     "text": "The tax here was a head tax that every person paid to Rome. Many Jews hated paying the tax.",
-     "indices": [
-      35
-     ]
-    },
-    {
-     "text": "Not looking at a person's face means not treating someone better because the person is important.",
-     "indices": [
-      18
-     ]
-    },
-    {
-     "text": "The Pharisees and the Herodians came and said to Jesus:",
-     "indices": [
-      1,
-      2
-     ]
-    },
-    {
-     "text": "\"Teacher, we know that You are true, and You do not care about anyone's opinion.\"",
+     "text": "They said, \"Teacher, we know that You are honest.\"",
      "indices": [
       0,
+      1,
+      2,
       3,
       4,
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "They said, \"You seek favor from no one.\"",
+     "indices": [
       9,
       10,
       11,
@@ -663,16 +669,23 @@
      ]
     },
     {
-     "text": "The Pharisees and the Herodians said to Jesus:",
-     "indices": []
+     "text": "Impartial means treating everyone the same.",
+     "indices": [
+      18
+     ]
     },
     {
-     "text": "\"You do not look at a person's face, but You truly teach the way of God.\"",
+     "text": "They said, \"Indeed, You are impartial.\"",
      "indices": [
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "They said, \"You teach the way of God in accordance with the truth.\"",
+     "indices": [
       19,
       20,
       21,
@@ -687,11 +700,13 @@
      ]
     },
     {
-     "text": "The Pharisees and the Herodians said to Jesus:",
-     "indices": []
+     "text": "Caesar was the ruler of Rome.",
+     "indices": [
+      37
+     ]
     },
     {
-     "text": "\"Is it lawful to pay the tax to Caesar, or not? Should we pay, or should we not pay?\"",
+     "text": "They asked, \"Is it lawful to pay taxes to Caesar or not?\"",
      "indices": [
       30,
       31,
@@ -702,7 +717,12 @@
       36,
       37,
       38,
-      39,
+      39
+     ]
+    },
+    {
+     "text": "They asked, \"Should we pay them or not?\"",
+     "indices": [
       40,
       41,
       42,
@@ -710,10 +730,6 @@
       44,
       45
      ]
-    },
-    {
-     "text": "This was the trap: if Jesus said yes, the people would be angry with Jesus; if Jesus said no, Rome could arrest Jesus.",
-     "indices": []
     }
    ]
   },
@@ -724,19 +740,13 @@
    "scripture": "But Jesus saw through their hypocrisy and said, “Why are you testing Me? Bring Me a denarius to inspect.”",
    "lines": [
     {
-     "text": "Hypocrisy is pretending to be good on the outside while hiding something else inside.",
+     "text": "Hypocrisy is pretending to be good.",
      "indices": [
       5
      ]
     },
     {
-     "text": "A denarius was a Roman silver coin, about one day's pay for a worker.",
-     "indices": [
-      16
-     ]
-    },
-    {
-     "text": "Jesus knew the hypocrisy of the Pharisees and the Herodians.",
+     "text": "But Jesus saw through their hypocrisy.",
      "indices": [
       0,
       1,
@@ -747,20 +757,26 @@
      ]
     },
     {
-     "text": "Jesus said to the Pharisees and the Herodians:",
+     "text": "He said, \"Why are you testing Me?\"",
      "indices": [
       6,
-      7
-     ]
-    },
-    {
-     "text": "\"Why are you tempting Me? Bring Me a denarius so that I may see it.\"",
-     "indices": [
+      7,
       8,
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "A denarius is a silver coin, a day's pay.",
+     "indices": [
+      16
+     ]
+    },
+    {
+     "text": "He said, \"Bring Me a denarius to inspect.\"",
+     "indices": [
       13,
       14,
       15,
@@ -778,14 +794,7 @@
    "scripture": "So they brought it, and He asked them, “Whose image is this? And whose inscription?” “Caesar’s,” they answered.",
    "lines": [
     {
-     "text": "An image is a picture of a face. An inscription is writing stamped on the coin.",
-     "indices": [
-      9,
-      14
-     ]
-    },
-    {
-     "text": "The Pharisees and the Herodians brought Jesus a denarius.",
+     "text": "So they brought it.",
      "indices": [
       0,
       1,
@@ -794,37 +803,38 @@
      ]
     },
     {
-     "text": "Jesus said to the Pharisees and the Herodians:",
+     "text": "He asked them, \"Whose image is this?\"",
      "indices": [
       4,
       5,
       6,
-      7
-     ]
-    },
-    {
-     "text": "\"Whose image is this, and whose inscription?\"",
-     "indices": [
+      7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "An inscription is writing on the coin.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "He asked, \"And whose inscription?\"",
+     "indices": [
       12,
       13,
       14
      ]
     },
     {
-     "text": "The Pharisees and the Herodians said to Jesus:",
+     "text": "They answered, \"Caesar's.\"",
      "indices": [
+      15,
       16,
       17
-     ]
-    },
-    {
-     "text": "\"Caesar's.\"",
-     "indices": [
-      15
      ]
     }
    ]
@@ -836,23 +846,23 @@
    "scripture": "Then Jesus told them, “Give to Caesar what is Caesar’s, and to God what is God’s.” And they marveled at Him.",
    "lines": [
     {
-     "text": "Jesus said to the Pharisees and the Herodians:",
+     "text": "Then Jesus told them, \"Give to Caesar what is Caesar's.\"",
      "indices": [
       0,
       1,
       2,
-      3
-     ]
-    },
-    {
-     "text": "\"Give back to Caesar the things that are Caesar's, and to God the things that are God's.\"",
-     "indices": [
+      3,
       4,
       5,
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "He said, \"Give to God what is God's.\"",
+     "indices": [
       10,
       11,
       12,
@@ -862,7 +872,7 @@
      ]
     },
     {
-     "text": "The Pharisees and the Herodians marveled greatly at Jesus.",
+     "text": "They marveled at Him.",
      "indices": [
       16,
       17,
@@ -870,10 +880,6 @@
       19,
       20
      ]
-    },
-    {
-     "text": "The coin bears the image of Caesar. The book of Genesis says people are made in the image of God.",
-     "indices": []
     }
    ]
   },
@@ -885,19 +891,13 @@
    "scripture": "Then the Sadducees, who say there is no resurrection, came to Jesus and questioned Him: “Teacher, Moses wrote for us that if a man’s brother dies and leaves a wife but no children, the man is to marry his brother’s widow and raise up offspring for him.",
    "lines": [
     {
-     "text": "The Sadducees were a group of Jewish leaders, many of them priests.",
-     "indices": [
-      2
-     ]
-    },
-    {
-     "text": "Resurrection means rising from the dead — the dead coming back to life.",
+     "text": "Resurrection is rising from the dead.",
      "indices": [
       8
      ]
     },
     {
-     "text": "The Sadducees said there is no resurrection.",
+     "text": "The Sadducees say there is no resurrection.",
      "indices": [
       1,
       2,
@@ -910,8 +910,9 @@
      ]
     },
     {
-     "text": "The Sadducees came to Jesus and asked Jesus a question.",
+     "text": "Then the Sadducees came to Jesus and questioned Him.",
      "indices": [
+      0,
       9,
       10,
       11,
@@ -921,23 +922,24 @@
      ]
     },
     {
-     "text": "Offspring means children.",
-     "indices": [
-      44
-     ]
-    },
-    {
-     "text": "The Sadducees said to Jesus:",
-     "indices": []
-    },
-    {
-     "text": "\"Teacher, Moses wrote for us: if a man's brother dies and leaves a wife but no child,\"",
+     "text": "They said, \"Teacher, Moses wrote for us.\"",
      "indices": [
       15,
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "A widow is a woman whose husband has died.",
+     "indices": [
+      40
+     ]
+    },
+    {
+     "text": "A man's brother may die and leave a wife but no children.",
+     "indices": [
       20,
       21,
       22,
@@ -954,11 +956,13 @@
      ]
     },
     {
-     "text": "The Sadducees said to Jesus:",
-     "indices": []
+     "text": "Offspring are children.",
+     "indices": [
+      44
+     ]
     },
     {
-     "text": "\"the man must take his brother's wife and raise up offspring for his brother.\"",
+     "text": "Then the man is to marry his brother's widow and raise up offspring for him.",
      "indices": [
       33,
       34,
@@ -975,10 +979,6 @@
       45,
       46
      ]
-    },
-    {
-     "text": "This law of Moses kept a dead man's family name alive.",
-     "indices": []
     }
    ]
   },
@@ -989,21 +989,27 @@
    "scripture": "Now there were seven brothers. The first one married and died, leaving no children.",
    "lines": [
     {
-     "text": "The Sadducees said to Jesus:",
-     "indices": []
-    },
-    {
-     "text": "\"There were seven brothers. The first brother took a wife, and when he died, he left no offspring.\"",
+     "text": "Now there were seven brothers.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "The first one married.",
+     "indices": [
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "He died, leaving no children.",
+     "indices": [
       9,
       10,
       11,
@@ -1020,11 +1026,7 @@
    "scripture": "Then the second one married the widow, but he also died and left no children. And the third did likewise.",
    "lines": [
     {
-     "text": "The Sadducees said to Jesus:",
-     "indices": []
-    },
-    {
-     "text": "\"The second brother took the widow, and he died, leaving no offspring.\"",
+     "text": "Then the second one married the widow.",
      "indices": [
       0,
       1,
@@ -1032,7 +1034,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "But he also died and left no children.",
+     "indices": [
       7,
       8,
       9,
@@ -1044,11 +1051,7 @@
      ]
     },
     {
-     "text": "The Sadducees said to Jesus:",
-     "indices": []
-    },
-    {
-     "text": "\"And the third brother did the same.\"",
+     "text": "The third did likewise.",
      "indices": [
       15,
       16,
@@ -1066,11 +1069,7 @@
    "scripture": "In this way, none of the seven left any children. And last of all, the woman died.",
    "lines": [
     {
-     "text": "The Sadducees said to Jesus:",
-     "indices": []
-    },
-    {
-     "text": "\"None of the seven brothers left offspring. Last of all, the woman died too.\"",
+     "text": "In this way, none of the seven left any children.",
      "indices": [
       0,
       1,
@@ -1081,7 +1080,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "Last of all, the woman died.",
+     "indices": [
       10,
       11,
       12,
@@ -1100,11 +1104,7 @@
    "scripture": "In the resurrection, then, whose wife will she be? For all seven were married to her.”",
    "lines": [
     {
-     "text": "The Sadducees said to Jesus:",
-     "indices": []
-    },
-    {
-     "text": "\"In the resurrection, when they rise, whose wife will she be? All seven brothers had her as wife.\"",
+     "text": "They asked, \"In the resurrection, then, whose wife will she be?\"",
      "indices": [
       0,
       1,
@@ -1114,7 +1114,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "All seven were married to her.",
+     "indices": [
       9,
       10,
       11,
@@ -1123,10 +1128,6 @@
       14,
       15
      ]
-    },
-    {
-     "text": "The Sadducees did not believe in the resurrection. The Sadducees asked the question to make the resurrection look foolish.",
-     "indices": []
     }
    ]
   },
@@ -1137,33 +1138,32 @@
    "scripture": "Jesus said to them, “Aren’t you mistaken, because you do not know the Scriptures or the power of God?",
    "lines": [
     {
-     "text": "To go astray is to wander off the right road — to be wrong.",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "Jesus said to the Sadducees:",
+     "text": "Jesus said to them, \"Aren't you mistaken?\"",
      "indices": [
       0,
       1,
       2,
-      3
+      3,
+      4,
+      5,
+      6
      ]
     },
     {
-     "text": "\"Is this not why you go astray — because you do not know the Scriptures or the power of God?\"",
+     "text": "They did not know the Scriptures.",
      "indices": [
-      4,
-      5,
-      6,
       7,
       8,
       9,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "They did not know the power of God.",
+     "indices": [
       14,
       15,
       16,
@@ -1180,20 +1180,7 @@
    "scripture": "When the dead rise, they will neither marry nor be given in marriage. Instead, they will be like the angels in heaven.",
    "lines": [
     {
-     "text": "Being given in marriage means a father giving his daughter to a husband.",
-     "indices": [
-      9,
-      10,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "Jesus said to the Sadducees:",
-     "indices": []
-    },
-    {
-     "text": "\"When the dead rise, they neither marry nor are given in marriage.\"",
+     "text": "When the dead rise, they will neither marry nor be given in marriage.",
      "indices": [
       0,
       1,
@@ -1211,11 +1198,7 @@
      ]
     },
     {
-     "text": "Jesus said to the Sadducees:",
-     "indices": []
-    },
-    {
-     "text": "\"Instead, they are like the angels in heaven.\"",
+     "text": "Instead, they will be like the angels in heaven.",
      "indices": [
       13,
       14,
@@ -1227,10 +1210,6 @@
       20,
       21
      ]
-    },
-    {
-     "text": "Life after the resurrection is not just this life again. God makes it new.",
-     "indices": []
     }
    ]
   },
@@ -1241,8 +1220,23 @@
    "scripture": "But concerning the dead rising, have you not read about the burning bush in the Book of Moses, how God told him, ‘I am the God of Abraham, the God of Isaac, and the God of Jacob’?",
    "lines": [
     {
-     "text": "The book of Moses tells how God spoke to Moses from a bush that burned with fire but was not burned up.",
+     "text": "Jesus spoke about the dead rising.",
      "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "He asked, \"Have you not read about the burning bush in the Book of Moses?\"",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
       10,
       11,
       12,
@@ -1254,61 +1248,32 @@
      ]
     },
     {
-     "text": "Abraham, Isaac, and Jacob were the fathers of Israel. Abraham, Isaac, and Jacob had died long before Moses.",
+     "text": "There God told Moses, \"I am the God of Abraham.\"",
      "indices": [
-      27,
-      31,
-      36
-     ]
-    },
-    {
-     "text": "Jesus said to the Sadducees:",
-     "indices": []
-    },
-    {
-     "text": "\"About the dead being raised — have you not read in the book of Moses, at the bush, how God spoke to Moses?\"",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
       18,
       19,
       20,
-      21
-     ]
-    },
-    {
-     "text": "Jesus said that God said to Moses:",
-     "indices": []
-    },
-    {
-     "text": "\"I am the God of Abraham, and the God of Isaac, and the God of Jacob.\"",
-     "indices": [
+      21,
       22,
       23,
       24,
       25,
       26,
-      27,
+      27
+     ]
+    },
+    {
+     "text": "God said, \"I am the God of Isaac.\"",
+     "indices": [
       28,
       29,
       30,
-      31,
+      31
+     ]
+    },
+    {
+     "text": "God said, \"I am the God of Jacob.\"",
+     "indices": [
       32,
       33,
       34,
@@ -1325,11 +1290,7 @@
    "scripture": "He is not the God of the dead, but of the living. You are badly mistaken!”",
    "lines": [
     {
-     "text": "Jesus said to the Sadducees:",
-     "indices": []
-    },
-    {
-     "text": "\"God is not the God of the dead, but of the living.\"",
+     "text": "He is not the God of the dead.",
      "indices": [
       0,
       1,
@@ -1338,7 +1299,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "He is the God of the living.",
+     "indices": [
       8,
       9,
       10,
@@ -1346,21 +1312,13 @@
      ]
     },
     {
-     "text": "Jesus said to the Sadducees:",
-     "indices": []
-    },
-    {
-     "text": "\"You go far astray.\"",
+     "text": "Jesus said, \"You are badly mistaken!\"",
      "indices": [
       12,
       13,
       14,
       15
      ]
-    },
-    {
-     "text": "Abraham, Isaac, and Jacob had died long before, yet God still called Himself their God.",
-     "indices": []
     }
    ]
   },
@@ -1371,7 +1329,7 @@
    "scripture": "Now one of the scribes had come up and heard their debate. Noticing how well Jesus had answered them, he asked Him, “Which commandment is the most important of all?”",
    "lines": [
     {
-     "text": "One of the scribes came and heard Jesus and the Sadducees arguing.",
+     "text": "Now one of the scribes had come up.",
      "indices": [
       0,
       1,
@@ -1380,7 +1338,18 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "A debate is an argument between people.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "He heard their debate.",
+     "indices": [
       8,
       9,
       10,
@@ -1388,7 +1357,7 @@
      ]
     },
     {
-     "text": "The scribe saw that Jesus had answered the Sadducees well.",
+     "text": "He noticed how well Jesus had answered them.",
      "indices": [
       12,
       13,
@@ -1400,16 +1369,11 @@
      ]
     },
     {
-     "text": "The scribe asked Jesus:",
+     "text": "He asked Him, \"Which commandment is the most important of all?\"",
      "indices": [
       19,
       20,
-      21
-     ]
-    },
-    {
-     "text": "\"Which commandment is first of all?\"",
-     "indices": [
+      21,
       22,
       23,
       24,
@@ -1429,23 +1393,28 @@
    "scripture": "Jesus replied, “This is the most important: ‘Hear O Israel, the Lord our God, the Lord is One.",
    "lines": [
     {
-     "text": "Jesus answered the scribe:",
+     "text": "Jesus replied, \"This is the most important.\"",
      "indices": [
       0,
-      1
-     ]
-    },
-    {
-     "text": "\"The first is: 'Hear, O Israel: the Lord our God, the Lord is one.'\"",
-     "indices": [
+      1,
       2,
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Hear, O Israel.",
+     "indices": [
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "The Lord our God, the Lord is One.",
+     "indices": [
       10,
       11,
       12,
@@ -1455,10 +1424,6 @@
       16,
       17
      ]
-    },
-    {
-     "text": "These words come from the book of Deuteronomy. Israel prayed these words every day.",
-     "indices": []
     }
    ]
   },
@@ -1469,77 +1434,7 @@
    "scripture": "Love the Lord your God with all your heart and with all your soul and with all your mind and with all your strength.’",
    "lines": [
     {
-     "text": "Here \"life\" is the same word Jesus used for saving or losing your life. It means your whole living self, often called the soul.",
-     "indices": [
-      13
-     ]
-    },
-    {
-     "text": "Jesus said to the scribe:",
-     "indices": []
-    },
-    {
-     "text": "\"And you shall love the Lord your God with all your heart, and with all your life,\"",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "Jesus said to the scribe:",
-     "indices": []
-    },
-    {
-     "text": "\"and with all your mind, and with all your strength.\"",
-     "indices": [
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23
-     ]
-    },
-    {
-     "text": "Loving God with all of you means holding nothing back from God.",
-     "indices": []
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "31"
-   ],
-   "scripture": "The second is this: ‘Love your neighbor as yourself.’ No other commandment is greater than these.”",
-   "lines": [
-    {
-     "text": "Your neighbor is the person near you — anyone God puts in your path.",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "Jesus said to the scribe:",
-     "indices": []
-    },
-    {
-     "text": "\"The second is this: 'You shall love your neighbor as yourself.'\"",
+     "text": "Love the Lord your God with all your heart.",
      "indices": [
       0,
       1,
@@ -1553,11 +1448,65 @@
      ]
     },
     {
-     "text": "Jesus said to the scribe:",
-     "indices": []
+     "text": "Love Him with all your soul.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
     },
     {
-     "text": "\"There is no other commandment greater than these.\"",
+     "text": "Love Him with all your mind.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Love Him with all your strength.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "31"
+   ],
+   "scripture": "The second is this: ‘Love your neighbor as yourself.’ No other commandment is greater than these.”",
+   "lines": [
+    {
+     "text": "A neighbor is a person near you.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "The second is this: Love your neighbor as yourself.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "No other commandment is greater than these.",
      "indices": [
       9,
       10,
@@ -1567,10 +1516,6 @@
       14,
       15
      ]
-    },
-    {
-     "text": "This second commandment comes from the book of Leviticus.",
-     "indices": []
     }
    ]
   },
@@ -1582,26 +1527,18 @@
    "scripture": "“Right, Teacher,” the scribe replied. “You have stated correctly that God is One and there is no other but Him, and to love Him with all your heart and with all your understanding and with all your strength, and to love your neighbor as yourself, which is more important than all burnt offerings and sacrifices.”",
    "lines": [
     {
-     "text": "A burnt offering was an animal burned whole on the altar as a gift to God. A sacrifice is any offering given to God.",
+     "text": "The scribe replied, \"Right, Teacher.\"",
      "indices": [
-      51,
-      52,
-      54
-     ]
-    },
-    {
-     "text": "The scribe said to Jesus:",
-     "indices": [
+      0,
+      1,
       2,
       3,
       4
      ]
     },
     {
-     "text": "\"Well said, Teacher. You have truly said that God is one, and there is no other besides Him.\"",
+     "text": "He said Jesus had stated correctly that God is One.",
      "indices": [
-      0,
-      1,
       5,
       6,
       7,
@@ -1609,7 +1546,12 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "There is no other but Him.",
+     "indices": [
       13,
       14,
       15,
@@ -1620,11 +1562,16 @@
      ]
     },
     {
-     "text": "The scribe said to Jesus:",
-     "indices": []
+     "text": "Burnt offerings and sacrifices are gifts given to God on the altar.",
+     "indices": [
+      51,
+      52,
+      53,
+      54
+     ]
     },
     {
-     "text": "\"And to love God with all the heart, and with all the understanding, and with all the strength,\"",
+     "text": "To love Him with all your heart, understanding, and strength is more important than all burnt offerings and sacrifices.",
      "indices": [
       20,
       21,
@@ -1643,23 +1590,7 @@
       34,
       35,
       36,
-      37
-     ]
-    },
-    {
-     "text": "The scribe said to Jesus:",
-     "indices": []
-    },
-    {
-     "text": "\"and to love one's neighbor as oneself, is much more than all burnt offerings and sacrifices.\"",
-     "indices": [
-      38,
-      39,
-      40,
-      41,
-      42,
-      43,
-      44,
+      37,
       45,
       46,
       47,
@@ -1671,6 +1602,18 @@
       53,
       54
      ]
+    },
+    {
+     "text": "To love your neighbor as yourself is also more important than them.",
+     "indices": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+     ]
     }
    ]
   },
@@ -1681,7 +1624,7 @@
    "scripture": "When Jesus saw that the man had answered wisely, He said, “You are not far from the kingdom of God.” And no one dared to question Him any further.",
    "lines": [
     {
-     "text": "Jesus saw that the scribe had answered wisely.",
+     "text": "Jesus saw that the man had answered wisely.",
      "indices": [
       0,
       1,
@@ -1695,15 +1638,10 @@
      ]
     },
     {
-     "text": "Jesus said to the scribe:",
+     "text": "He said, \"You are not far from the kingdom of God.\"",
      "indices": [
       9,
-      10
-     ]
-    },
-    {
-     "text": "\"You are not far from the kingdom of God.\"",
-     "indices": [
+      10,
       11,
       12,
       13,
@@ -1716,11 +1654,7 @@
      ]
     },
     {
-     "text": "Not far is not yet inside. Knowing the right answer is close, but entering the kingdom of God is still needed.",
-     "indices": []
-    },
-    {
-     "text": "After that, no one dared to ask Jesus any more questions.",
+     "text": "No one dared to question Him any further.",
      "indices": [
       20,
       21,
@@ -1742,13 +1676,7 @@
    "scripture": "While Jesus was teaching in the temple courts, He asked, “How can the scribes say that the Christ is the Son of David?",
    "lines": [
     {
-     "text": "The Christ is the King God promised to send. Christ means anointed one.",
-     "indices": [
-      17
-     ]
-    },
-    {
-     "text": "Jesus was teaching in the temple.",
+     "text": "Jesus was teaching in the temple courts.",
      "indices": [
       0,
       1,
@@ -1761,15 +1689,16 @@
      ]
     },
     {
-     "text": "Jesus said to the people in the temple:",
+     "text": "The Christ is the King God promised to send.",
      "indices": [
-      8,
-      9
+      17
      ]
     },
     {
-     "text": "\"How can the scribes say that the Christ is the son of David?\"",
+     "text": "He asked, \"How can the scribes say that the Christ is the Son of David?\"",
      "indices": [
+      8,
+      9,
       10,
       11,
       12,
@@ -1794,18 +1723,7 @@
    "scripture": "Speaking by the Holy Spirit, David himself declared: ‘The Lord said to my Lord, “Sit at My right hand until I put Your enemies under Your feet.” ’",
    "lines": [
     {
-     "text": "To put enemies under your feet means to defeat them completely.",
-     "indices": [
-      21,
-      22,
-      23,
-      24,
-      25,
-      26
-     ]
-    },
-    {
-     "text": "Jesus said that David himself spoke by the Holy Spirit.",
+     "text": "David himself spoke by the Holy Spirit.",
      "indices": [
       0,
       1,
@@ -1817,14 +1735,9 @@
      ]
     },
     {
-     "text": "Jesus said that David said:",
+     "text": "David declared, \"The Lord said to my Lord.\"",
      "indices": [
-      7
-     ]
-    },
-    {
-     "text": "\"The Lord said to my Lord:\"",
-     "indices": [
+      7,
       8,
       9,
       10,
@@ -1834,11 +1747,7 @@
      ]
     },
     {
-     "text": "Jesus said that David wrote that the Lord God said to David's Lord:",
-     "indices": []
-    },
-    {
-     "text": "\"Sit at My right hand, until I put Your enemies under Your feet.\"",
+     "text": "The Lord said, \"Sit at My right hand until I put Your enemies under Your feet.\"",
      "indices": [
       14,
       15,
@@ -1855,10 +1764,6 @@
       26,
       27
      ]
-    },
-    {
-     "text": "These words of David are in the book of Psalms.",
-     "indices": []
     }
    ]
   },
@@ -1869,17 +1774,18 @@
    "scripture": "David himself calls Him ‘Lord.’ So how can He be David’s son?” And the large crowd listened to Him with delight.",
    "lines": [
     {
-     "text": "Jesus said to the people in the temple:",
-     "indices": []
-    },
-    {
-     "text": "\"David himself calls the Christ 'Lord.' So how is the Christ David's son?\"",
+     "text": "David himself calls Him Lord.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Jesus asked, \"So how can He be David's son?\"",
+     "indices": [
       5,
       6,
       7,
@@ -1890,11 +1796,7 @@
      ]
     },
     {
-     "text": "A father does not call his own son \"Lord\". So the Christ must be more than only a son of David.",
-     "indices": []
-    },
-    {
-     "text": "The large crowd listened to Jesus gladly.",
+     "text": "The large crowd listened to Him with delight.",
      "indices": [
       12,
       13,
@@ -1917,45 +1819,24 @@
    "scripture": "In His teaching Jesus also said, “Watch out for the scribes. They like to walk around in long robes, to receive greetings in the marketplaces, and to have the chief seats in the synagogues and the places of honor at banquets.",
    "lines": [
     {
-     "text": "Long robes were fine clothing that showed a person was important.",
-     "indices": [
-      17,
-      18
-     ]
-    },
-    {
-     "text": "The chief seats in the synagogue were the seats at the front, where everyone could see who sat there.",
-     "indices": [
-      29,
-      30,
-      31,
-      32,
-      33
-     ]
-    },
-    {
-     "text": "Jesus taught the people in the temple.",
+     "text": "In His teaching Jesus also said, \"Watch out for the scribes.\"",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5
-     ]
-    },
-    {
-     "text": "Jesus said to the people in the temple:",
-     "indices": []
-    },
-    {
-     "text": "\"Watch out for the scribes, who like to walk around in long robes and to be greeted in the marketplaces,\"",
-     "indices": [
+      5,
       6,
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "They like to walk around in long robes.",
+     "indices": [
       11,
       12,
       13,
@@ -1963,7 +1844,12 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "They like to receive greetings in the marketplaces.",
+     "indices": [
       19,
       20,
       21,
@@ -1973,11 +1859,13 @@
      ]
     },
     {
-     "text": "Jesus said to the people in the temple:",
-     "indices": []
+     "text": "A synagogue is a building where Jews meet to worship.",
+     "indices": [
+      33
+     ]
     },
     {
-     "text": "\"and to have the chief seats in the synagogues and the places of honor at feasts.\"",
+     "text": "They like to have the chief seats in the synagogues.",
      "indices": [
       25,
       26,
@@ -1987,7 +1875,18 @@
       30,
       31,
       32,
-      33,
+      33
+     ]
+    },
+    {
+     "text": "A banquet is a big feast.",
+     "indices": [
+      40
+     ]
+    },
+    {
+     "text": "They like the places of honor at banquets.",
+     "indices": [
       34,
       35,
       36,
@@ -1996,10 +1895,6 @@
       39,
       40
      ]
-    },
-    {
-     "text": "This is a warning: loving honor from people can take the place of loving God.",
-     "indices": []
     }
    ]
   },
@@ -2010,13 +1905,13 @@
    "scripture": "They defraud widows of their houses, and for a show make lengthy prayers. These men will receive greater condemnation.”",
    "lines": [
     {
-     "text": "A widow is a woman whose husband has died. Widows often had no one to protect them.",
+     "text": "To defraud is to cheat.",
      "indices": [
-      2
+      1
      ]
     },
     {
-     "text": "To devour widows' houses means to take away all a widow has to live on.",
+     "text": "They defraud widows of their houses.",
      "indices": [
       0,
       1,
@@ -2027,18 +1922,8 @@
      ]
     },
     {
-     "text": "Jesus said to the people in the temple:",
-     "indices": []
-    },
-    {
-     "text": "\"The scribes devour widows' houses, and for a show make long prayers.\"",
+     "text": "For a show they make lengthy prayers.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
       6,
       7,
       8,
@@ -2049,11 +1934,13 @@
      ]
     },
     {
-     "text": "Jesus said to the people in the temple:",
-     "indices": []
+     "text": "Condemnation is punishment for wrong.",
+     "indices": [
+      18
+     ]
     },
     {
-     "text": "\"These scribes will receive greater judgment.\"",
+     "text": "These men will receive greater condemnation.",
      "indices": [
       13,
       14,
@@ -2062,10 +1949,6 @@
       17,
       18
      ]
-    },
-    {
-     "text": "This is a warning: God judges more strictly those who use religion to hurt the weak.",
-     "indices": []
     }
    ]
   },
@@ -2076,13 +1959,13 @@
    "scripture": "As Jesus was sitting opposite the treasury, He watched the crowd putting money into it. And many rich people put in large amounts.",
    "lines": [
     {
-     "text": "The treasury was the place in the temple with boxes where people put their gifts of money for God.",
+     "text": "The treasury was where gifts of money were put.",
      "indices": [
       6
      ]
     },
     {
-     "text": "Jesus sat down across from the treasury.",
+     "text": "Jesus was sitting opposite the treasury.",
      "indices": [
       0,
       1,
@@ -2094,7 +1977,7 @@
      ]
     },
     {
-     "text": "Jesus watched how the crowd put money into the treasury.",
+     "text": "He watched the crowd putting money into it.",
      "indices": [
       7,
       8,
@@ -2107,7 +1990,7 @@
      ]
     },
     {
-     "text": "Many rich people put in much money.",
+     "text": "Many rich people put in large amounts.",
      "indices": [
       15,
       16,
@@ -2128,24 +2011,7 @@
    "scripture": "Then one poor widow came and put in two small copper coins, which amounted to a small fraction of a denarius.",
    "lines": [
     {
-     "text": "A lepton was the smallest copper coin. Two lepta made one quadrans, a tiny Roman coin — sixty-four quadrans made one denarius, one day's pay.",
-     "indices": [
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20
-     ]
-    },
-    {
-     "text": "One poor widow came.",
+     "text": "Then one poor widow came.",
      "indices": [
       0,
       1,
@@ -2155,7 +2021,7 @@
      ]
     },
     {
-     "text": "The poor widow put in two lepta, which make one quadrans.",
+     "text": "She put in two small copper coins.",
      "indices": [
       5,
       6,
@@ -2163,7 +2029,12 @@
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Together they were only a small fraction, a tiny part, of a denarius.",
+     "indices": [
       12,
       13,
       14,
@@ -2195,19 +2066,19 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples:",
+     "text": "He said, \"Truly I tell you.\"",
      "indices": [
       6,
-      7
-     ]
-    },
-    {
-     "text": "\"Truly I tell you, this poor widow has put in more than all those putting money into the treasury.\"",
-     "indices": [
+      7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "This poor widow has put more into the treasury than all the others.",
+     "indices": [
       12,
       13,
       14,
@@ -2232,11 +2103,13 @@
    "scripture": "For they all contributed out of their surplus, but she out of her poverty has put in all she had to live on.”",
    "lines": [
     {
-     "text": "Jesus said to His disciples:",
-     "indices": []
+     "text": "Surplus is what is left over.",
+     "indices": [
+      7
+     ]
     },
     {
-     "text": "\"All the others put in out of their extra — what they had left over.\"",
+     "text": "They all contributed, gave, out of their surplus.",
      "indices": [
       0,
       1,
@@ -2249,11 +2122,13 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples:",
-     "indices": []
+     "text": "Poverty is being poor.",
+     "indices": [
+      13
+     ]
     },
     {
-     "text": "\"But the widow, out of her need, put in everything she had — all she had to live on.\"",
+     "text": "But she out of her poverty has put in all she had to live on.",
      "indices": [
       8,
       9,
@@ -2271,10 +2146,6 @@
       21,
       22
      ]
-    },
-    {
-     "text": "God measures a gift by what it costs the giver, not by how big it is.",
-     "indices": []
     }
    ]
   }

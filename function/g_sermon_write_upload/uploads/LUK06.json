@@ -8,7 +8,7 @@
    "scripture": "One Sabbath Jesus was passing through the grainfields, and His disciples began to pick the heads of grain, rub them in their hands, and eat them.",
    "lines": [
     {
-     "text": "On a Sabbath, Jesus was going through fields of grain.",
+     "text": "One Sabbath, the day of rest, Jesus was passing through the grainfields.",
      "indices": [
       0,
       1,
@@ -21,7 +21,7 @@
      ]
     },
     {
-     "text": "The disciples of Jesus kept picking the heads of grain.",
+     "text": "His disciples began to pick the heads of grain.",
      "indices": [
       8,
       9,
@@ -36,13 +36,18 @@
      ]
     },
     {
-     "text": "The disciples rubbed the grain in their hands and kept eating the grain.",
+     "text": "They rubbed the grain in their hands.",
      "indices": [
       18,
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "They ate the grain.",
+     "indices": [
       23,
       24,
       25
@@ -57,7 +62,13 @@
    "scripture": "But some of the Pharisees asked, “Why are you doing what is unlawful on the Sabbath?”",
    "lines": [
     {
-     "text": "Some of the Pharisees asked the disciples, “Why are you doing what is not allowed on the Sabbath?”",
+     "text": "Unlawful means against the law.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "Some Pharisees asked, \"Why are you doing what is unlawful on the Sabbath?\"",
      "indices": [
       0,
       1,
@@ -75,12 +86,6 @@
       13,
       14,
       15
-     ]
-    },
-    {
-     "text": "The Pharisees taught that picking grain was work, and the Law said not to work on the Sabbath.",
-     "indices": [
-      12
      ]
     }
    ]
@@ -92,7 +97,20 @@
    "scripture": "Jesus replied, “Have you not read what David did when he and his companions were hungry?",
    "lines": [
     {
-     "text": "Jesus answered the Pharisees, “Have you not even read what King David did?”",
+     "text": "Once David and his companions were hungry.",
+     "indices": [
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Jesus asked if they had not read what David did then.",
      "indices": [
       0,
       1,
@@ -104,18 +122,6 @@
       7,
       8
      ]
-    },
-    {
-     "text": "Jesus said, “David and the men with David were hungry.”",
-     "indices": [
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15
-     ]
     }
    ]
   },
@@ -126,7 +132,7 @@
    "scripture": "He entered the house of God, took the consecrated bread and gave it to his companions, and ate what is lawful only for the priests to eat.”",
    "lines": [
     {
-     "text": "Jesus said, “David went into the house of God.”",
+     "text": "David went into the house of God.",
      "indices": [
       0,
       1,
@@ -137,31 +143,27 @@
      ]
     },
     {
-     "text": "Jesus said, “David took the bread of the Presence, ate it, and gave some to the men with him.”",
+     "text": "David took the consecrated bread, the bread set apart for God.",
      "indices": [
       6,
       7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17
-     ]
-    },
-    {
-     "text": "The bread of the Presence was holy bread set out before God in His house.",
-     "indices": [
       8,
       9
      ]
     },
     {
-     "text": "Jesus said, “Only the priests are allowed to eat that bread.”",
+     "text": "David gave it to his companions.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Only the priests were allowed to eat that bread.",
      "indices": [
       18,
       19,
@@ -173,6 +175,13 @@
       25,
       26
      ]
+    },
+    {
+     "text": "David ate it.",
+     "indices": [
+      16,
+      17
+     ]
     }
    ]
   },
@@ -183,7 +192,7 @@
    "scripture": "Then Jesus declared, “The Son of Man is Lord of the Sabbath.”",
    "lines": [
     {
-     "text": "Jesus also said to the Pharisees, “The Son of Man is Lord of the Sabbath.”",
+     "text": "Jesus declared, \"The Son of Man is Lord of the Sabbath.\"",
      "indices": [
       0,
       1,
@@ -198,12 +207,6 @@
       10,
       11
      ]
-    },
-    {
-     "text": "Jesus meant that He Himself rules over the Sabbath.",
-     "indices": [
-      8
-     ]
     }
    ]
   },
@@ -214,7 +217,7 @@
    "scripture": "On another Sabbath Jesus entered the synagogue and was teaching, and a man was there whose right hand was withered.",
    "lines": [
     {
-     "text": "On another Sabbath, Jesus went into the synagogue and taught.",
+     "text": "On another Sabbath Jesus went into the synagogue.",
      "indices": [
       0,
       1,
@@ -222,35 +225,29 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Jesus was teaching.",
+     "indices": [
       7,
       8,
       9
      ]
     },
     {
-     "text": "A man was there in the synagogue.",
+     "text": "A man was there whose right hand was withered, shriveled and weak.",
      "indices": [
       10,
       11,
       12,
       13,
-      14
-     ]
-    },
-    {
-     "text": "The right hand of the man was withered.",
-     "indices": [
+      14,
       15,
       16,
       17,
       18,
-      19
-     ]
-    },
-    {
-     "text": "A withered hand is dried up and shrunken, and it cannot work.",
-     "indices": [
       19
      ]
     }
@@ -263,12 +260,24 @@
    "scripture": "Looking for a reason to accuse Jesus, the scribes and Pharisees were watching Him closely to see if He would heal on the Sabbath.",
    "lines": [
     {
-     "text": "The scribes and the Pharisees kept watching Jesus closely.",
+     "text": "The scribes and Pharisees were looking for a reason to accuse Jesus.",
      "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "They were watching Jesus closely.",
+     "indices": [
       11,
       12,
       13,
@@ -276,7 +285,7 @@
      ]
     },
     {
-     "text": "The scribes and the Pharisees watched to see if Jesus would heal on the Sabbath.",
+     "text": "They watched to see if He would heal on the Sabbath.",
      "indices": [
       15,
       16,
@@ -288,18 +297,6 @@
       22,
       23
      ]
-    },
-    {
-     "text": "The scribes and the Pharisees wanted to find a reason to accuse Jesus.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6
-     ]
     }
    ]
   },
@@ -310,7 +307,7 @@
    "scripture": "But Jesus knew their thoughts and said to the man with the withered hand, “Get up and stand among us.” So he got up and stood there.",
    "lines": [
     {
-     "text": "But Jesus knew the thoughts of the scribes and the Pharisees.",
+     "text": "Jesus knew their thoughts.",
      "indices": [
       0,
       1,
@@ -320,7 +317,7 @@
      ]
     },
     {
-     "text": "Jesus said to the man with the withered hand, “Get up and stand in the middle.”",
+     "text": "Jesus said to the man with the withered hand, \"Get up and stand among us.\"",
      "indices": [
       5,
       6,
@@ -340,7 +337,7 @@
      ]
     },
     {
-     "text": "The man got up and stood there.",
+     "text": "So the man got up and stood there.",
      "indices": [
       20,
       21,
@@ -360,7 +357,7 @@
    "scripture": "Then Jesus said to them, “I ask you, which is lawful on the Sabbath: to do good or to do evil, to save life or to destroy it?”",
    "lines": [
     {
-     "text": "Jesus said to the scribes and the Pharisees, “I ask you this.”",
+     "text": "Jesus asked them what is lawful on the Sabbath.",
      "indices": [
       0,
       1,
@@ -369,18 +366,18 @@
       4,
       5,
       6,
-      7
-     ]
-    },
-    {
-     "text": "Jesus asked, “On the Sabbath, is it allowed to do good or to do evil?”",
-     "indices": [
+      7,
       8,
       9,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Is it lawful to do good or to do evil?",
+     "indices": [
       14,
       15,
       16,
@@ -391,7 +388,7 @@
      ]
     },
     {
-     "text": "Jesus asked, “Is it allowed to save a life or to destroy a life?”",
+     "text": "Is it lawful to save life or to destroy it?",
      "indices": [
       21,
       22,
@@ -411,7 +408,7 @@
    "scripture": "And after looking around at all of them, He said to the man, “Stretch out your hand.” He did so, and it was restored.",
    "lines": [
     {
-     "text": "Jesus looked around at all the scribes and the Pharisees.",
+     "text": "Jesus looked around at all of them.",
      "indices": [
       0,
       1,
@@ -424,7 +421,7 @@
      ]
     },
     {
-     "text": "Jesus said to the man, “Stretch out your hand.”",
+     "text": "Jesus said to the man, \"Stretch out your hand.\"",
      "indices": [
       8,
       9,
@@ -438,7 +435,7 @@
      ]
     },
     {
-     "text": "The man stretched out his hand.",
+     "text": "The man did so.",
      "indices": [
       17,
       18,
@@ -446,7 +443,7 @@
      ]
     },
     {
-     "text": "The hand of the man was made well again.",
+     "text": "His hand was restored, made well.",
      "indices": [
       20,
       21,
@@ -463,7 +460,7 @@
    "scripture": "But the scribes and Pharisees were filled with rage and began to discuss with one another what they might do to Jesus.",
    "lines": [
     {
-     "text": "But the scribes and the Pharisees were filled with senseless rage.",
+     "text": "The scribes and Pharisees were filled with rage.",
      "indices": [
       0,
       1,
@@ -477,7 +474,7 @@
      ]
     },
     {
-     "text": "The scribes and the Pharisees kept talking with one another about what they might do to Jesus.",
+     "text": "They began to discuss what they might do to Jesus.",
      "indices": [
       9,
       10,
@@ -503,7 +500,7 @@
    "scripture": "In those days Jesus went out to the mountain to pray, and He spent the night in prayer to God.",
    "lines": [
     {
-     "text": "In those days, Jesus went out to the mountain to pray.",
+     "text": "In those days Jesus went out to the mountain to pray.",
      "indices": [
       0,
       1,
@@ -519,7 +516,7 @@
      ]
     },
     {
-     "text": "Jesus kept praying to God all night long.",
+     "text": "Jesus spent the night praying to God.",
      "indices": [
       11,
       12,
@@ -544,7 +541,7 @@
    "scripture": "When daylight came, He called His disciples to Him and chose twelve of them, whom He also designated as apostles: Simon, whom He named Peter, and his brother Andrew; James and John; Philip and Bartholomew; Matthew and Thomas; James son of Alphaeus and Simon called the Zealot; Judas son of James, and Judas Iscariot, who became a traitor.",
    "lines": [
     {
-     "text": "When day came, Jesus called His disciples to Him.",
+     "text": "When daylight came, Jesus called His disciples to Him.",
      "indices": [
       0,
       1,
@@ -558,7 +555,7 @@
      ]
     },
     {
-     "text": "Jesus chose twelve of the disciples.",
+     "text": "Jesus chose twelve of them.",
      "indices": [
       9,
       10,
@@ -568,7 +565,7 @@
      ]
     },
     {
-     "text": "Jesus also named the twelve apostles.",
+     "text": "Jesus also named them apostles, men sent out.",
      "indices": [
       14,
       15,
@@ -579,19 +576,18 @@
      ]
     },
     {
-     "text": "An apostle is someone sent out with a message.",
-     "indices": [
-      19
-     ]
-    },
-    {
-     "text": "Jesus chose Simon, whom Jesus also named Peter, and Andrew, the brother of Simon.",
+     "text": "Simon was one, whom Jesus named Peter.",
      "indices": [
       20,
       21,
       22,
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "Peter's brother Andrew was one.",
+     "indices": [
       25,
       26,
       27,
@@ -599,22 +595,32 @@
      ]
     },
     {
-     "text": "Jesus chose James, John, Philip, and Bartholomew.",
+     "text": "James and John were two.",
      "indices": [
       29,
       30,
-      31,
+      31
+     ]
+    },
+    {
+     "text": "Philip and Bartholomew were two.",
+     "indices": [
       32,
       33,
       34
      ]
     },
     {
-     "text": "Jesus chose Matthew, Thomas, and James the son of Alphaeus.",
+     "text": "Matthew and Thomas were two.",
      "indices": [
       35,
       36,
-      37,
+      37
+     ]
+    },
+    {
+     "text": "James son of Alphaeus was one.",
+     "indices": [
       38,
       39,
       40,
@@ -622,7 +628,7 @@
      ]
     },
     {
-     "text": "Jesus chose Simon, who was called the Zealot.",
+     "text": "Simon called the Zealot was one.",
      "indices": [
       42,
       43,
@@ -632,13 +638,7 @@
      ]
     },
     {
-     "text": "A zealot is a person who is very eager for God and for His people.",
-     "indices": [
-      46
-     ]
-    },
-    {
-     "text": "Jesus chose Judas the son of James.",
+     "text": "Judas son of James was one.",
      "indices": [
       47,
       48,
@@ -647,20 +647,19 @@
      ]
     },
     {
-     "text": "And Jesus chose Judas Iscariot, who later became a traitor.",
+     "text": "Judas Iscariot was one.",
      "indices": [
       51,
       52,
-      53,
-      54,
-      55,
-      56,
-      57
+      53
      ]
     },
     {
-     "text": "A traitor is a person who hands a friend over to enemies.",
+     "text": "Judas Iscariot became a traitor.",
      "indices": [
+      54,
+      55,
+      56,
       57
      ]
     }
@@ -673,14 +672,19 @@
    "scripture": "Then Jesus came down with them and stood on a level place. A large crowd of His disciples was there, along with a great number of people from all over Judea, Jerusalem, and the sea coast of Tyre and Sidon.",
    "lines": [
     {
-     "text": "Jesus came down from the mountain with the twelve apostles and stood on a level place.",
+     "text": "Jesus came down with them.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Jesus stood on a level place.",
+     "indices": [
       6,
       7,
       8,
@@ -690,7 +694,7 @@
      ]
     },
     {
-     "text": "A large crowd of the disciples of Jesus was there.",
+     "text": "A large crowd of His disciples was there.",
      "indices": [
       12,
       13,
@@ -703,7 +707,7 @@
      ]
     },
     {
-     "text": "A great number of people was also there from all of Judea and from Jerusalem.",
+     "text": "A great number of people came from all over Judea and Jerusalem.",
      "indices": [
       20,
       21,
@@ -720,7 +724,7 @@
      ]
     },
     {
-     "text": "People also came from the sea coast of Tyre and Sidon.",
+     "text": "People came from the sea coast of Tyre and Sidon.",
      "indices": [
       32,
       33,
@@ -730,12 +734,6 @@
       37,
       38,
       39
-     ]
-    },
-    {
-     "text": "Tyre and Sidon were Gentile cities by the sea, north of Galilee.",
-     "indices": [
-      37
      ]
     }
    ]
@@ -747,7 +745,7 @@
    "scripture": "They had come to hear Him and to be healed of their diseases, and those troubled by unclean spirits were healed.",
    "lines": [
     {
-     "text": "The people had come to hear Jesus.",
+     "text": "They had come to hear Jesus.",
      "indices": [
       0,
       1,
@@ -758,7 +756,7 @@
      ]
     },
     {
-     "text": "The people had also come so that Jesus would heal their diseases.",
+     "text": "They had come to be healed of their diseases.",
      "indices": [
       6,
       7,
@@ -770,7 +768,7 @@
      ]
     },
     {
-     "text": "The people who were troubled by unclean spirits kept being healed.",
+     "text": "Those troubled by unclean spirits were healed.",
      "indices": [
       13,
       14,
@@ -791,22 +789,7 @@
    "scripture": "The entire crowd was trying to touch Him, because power was coming from Him and healing them all.",
    "lines": [
     {
-     "text": "Power kept going out from Jesus and kept healing all the people.",
-     "indices": [
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17
-     ]
-    },
-    {
-     "text": "So the whole crowd kept trying to touch Jesus.",
+     "text": "The whole crowd was trying to touch Jesus.",
      "indices": [
       0,
       1,
@@ -816,6 +799,26 @@
       5,
       6,
       7
+     ]
+    },
+    {
+     "text": "Power was coming from Jesus.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "The power was healing them all.",
+     "indices": [
+      14,
+      15,
+      16,
+      17
      ]
     }
    ]
@@ -827,7 +830,7 @@
    "scripture": "Looking up at His disciples, Jesus said: “Blessed are you who are poor, for yours is the kingdom of God.",
    "lines": [
     {
-     "text": "Jesus looked up at His disciples and spoke to them.",
+     "text": "Jesus looked up at His disciples and spoke.",
      "indices": [
       0,
       1,
@@ -839,7 +842,7 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “Blessed are you who are poor.”",
+     "text": "Blessed are you who are poor.",
      "indices": [
       7,
       8,
@@ -850,13 +853,7 @@
      ]
     },
     {
-     "text": "Here “blessed” means truly well off, because God is good to you.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "Jesus said to the poor, “The kingdom of God is yours.”",
+     "text": "The kingdom of God is yours.",
      "indices": [
       13,
       14,
@@ -876,14 +873,19 @@
    "scripture": "Blessed are you who hunger now, for you will be filled. Blessed are you who weep now, for you will laugh.",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “Blessed are you who are hungry now, because you will be filled.”",
+     "text": "Blessed are you who hunger now.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "You will be filled.",
+     "indices": [
       6,
       7,
       8,
@@ -892,14 +894,19 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “Blessed are you who weep now, because you will laugh.”",
+     "text": "Blessed are you who weep now.",
      "indices": [
       11,
       12,
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "You will laugh.",
+     "indices": [
       17,
       18,
       19,
@@ -915,7 +922,7 @@
    "scripture": "Blessed are you when people hate you, and when they exclude you and insult you and reject your name as evil because of the Son of Man.",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “You are blessed when people hate you because of the Son of Man.”",
+     "text": "Blessed are you when people hate you because of the Son of Man.",
      "indices": [
       0,
       1,
@@ -933,21 +940,35 @@
      ]
     },
     {
-     "text": "Jesus said, “You are blessed when people shut you out and insult you.”",
+     "text": "Blessed are you when they exclude you, shut you out.",
      "indices": [
+      0,
+      1,
+      2,
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Blessed are you when they insult you.",
+     "indices": [
+      0,
+      1,
+      2,
       12,
       13,
       14
      ]
     },
     {
-     "text": "Jesus said, “You are blessed when people throw out your name as evil.”",
+     "text": "Blessed are you when they reject your name as evil.",
      "indices": [
+      0,
+      1,
+      2,
       15,
       16,
       17,
@@ -965,7 +986,25 @@
    "scripture": "Rejoice in that day and leap for joy, because great is your reward in heaven. For their fathers treated the prophets in the same way.",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “Look, your reward in heaven is great.”",
+     "text": "Rejoice in that day.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Leap for joy.",
+     "indices": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Your reward in heaven is great.",
      "indices": [
       8,
       9,
@@ -977,20 +1016,7 @@
      ]
     },
     {
-     "text": "Jesus said, “So rejoice on that day and jump for joy.”",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7
-     ]
-    },
-    {
-     "text": "Jesus said, “The fathers of those people kept doing the same things to the prophets.”",
+     "text": "Their fathers treated the prophets the same way.",
      "indices": [
       15,
       16,
@@ -1003,12 +1029,6 @@
       23,
       24
      ]
-    },
-    {
-     "text": "Here “fathers” means the people who lived long before them.",
-     "indices": [
-      17
-     ]
     }
    ]
   },
@@ -1019,7 +1039,13 @@
    "scripture": "But woe to you who are rich, for you have already received your comfort.",
    "lines": [
     {
-     "text": "Jesus said, “But woe to you who are rich.”",
+     "text": "Woe means great sorrow is coming.",
+     "indices": [
+      1
+     ]
+    },
+    {
+     "text": "Woe to you who are rich.",
      "indices": [
       0,
       1,
@@ -1031,13 +1057,7 @@
      ]
     },
     {
-     "text": "“Woe” is a cry of sorrow that warns of trouble to come.",
-     "indices": [
-      1
-     ]
-    },
-    {
-     "text": "Jesus said to the rich, “You have already received your comfort in full.”",
+     "text": "You have already received your comfort.",
      "indices": [
       7,
       8,
@@ -1057,7 +1077,7 @@
    "scripture": "Woe to you who are well fed now, for you will hunger. Woe to you who laugh now, for you will mourn and weep.",
    "lines": [
     {
-     "text": "Jesus said, “Woe to you who are full now, because you will be hungry.”",
+     "text": "Woe to you who are well fed now.",
      "indices": [
       0,
       1,
@@ -1066,7 +1086,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "You will be hungry.",
+     "indices": [
       8,
       9,
       10,
@@ -1074,14 +1099,19 @@
      ]
     },
     {
-     "text": "Jesus said, “Woe to you who laugh now, because you will mourn and weep.”",
+     "text": "Woe to you who laugh now.",
      "indices": [
       12,
       13,
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "You will mourn and weep.",
+     "indices": [
       18,
       19,
       20,
@@ -1099,7 +1129,7 @@
    "scripture": "Woe to you when all men speak well of you, for their fathers treated the false prophets in the same way.",
    "lines": [
     {
-     "text": "Jesus said, “Woe to you when all people speak well of you.”",
+     "text": "Woe to you when all men speak well of you.",
      "indices": [
       0,
       1,
@@ -1114,7 +1144,7 @@
      ]
     },
     {
-     "text": "Jesus said, “The fathers of those people kept doing the same for the false prophets.”",
+     "text": "Their fathers treated the false prophets the same way.",
      "indices": [
       10,
       11,
@@ -1128,13 +1158,6 @@
       19,
       20
      ]
-    },
-    {
-     "text": "A false prophet is someone who claims to speak for God but does not.",
-     "indices": [
-      15,
-      16
-     ]
     }
    ]
   },
@@ -1146,7 +1169,7 @@
    "scripture": "But to those of you who will listen, I say: Love your enemies, do good to those who hate you, bless those who curse you, pray for those who mistreat you.",
    "lines": [
     {
-     "text": "Jesus said, “But I say to you who are listening: love your enemies.”",
+     "text": "Jesus spoke to those who will listen.",
      "indices": [
       0,
       1,
@@ -1157,14 +1180,19 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "Love your enemies.",
+     "indices": [
       10,
       11,
       12
      ]
     },
     {
-     "text": "Jesus said, “Do good to those who hate you.”",
+     "text": "Do good to those who hate you.",
      "indices": [
       13,
       14,
@@ -1176,7 +1204,7 @@
      ]
     },
     {
-     "text": "Jesus said, “Bless those who curse you.”",
+     "text": "Bless those who curse you.",
      "indices": [
       20,
       21,
@@ -1186,19 +1214,7 @@
      ]
     },
     {
-     "text": "To bless someone here means to ask God to do good to that person.",
-     "indices": [
-      20
-     ]
-    },
-    {
-     "text": "To curse someone means to ask for harm to come on that person.",
-     "indices": [
-      23
-     ]
-    },
-    {
-     "text": "Jesus said, “Pray for those who mistreat you.”",
+     "text": "Pray for those who mistreat you.",
      "indices": [
       25,
       26,
@@ -1217,7 +1233,7 @@
    "scripture": "If someone strikes you on one cheek, turn to him the other also. And if someone takes your cloak, do not withhold your tunic as well.",
    "lines": [
     {
-     "text": "Jesus said, “If someone hits you on the cheek, offer that person the other cheek too.”",
+     "text": "Someone may strike you on one cheek.",
      "indices": [
       0,
       1,
@@ -1225,7 +1241,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Then turn the other cheek to him too.",
+     "indices": [
       7,
       8,
       9,
@@ -1235,14 +1256,26 @@
      ]
     },
     {
-     "text": "Jesus said, “If someone takes away your cloak, do not stop that person from taking your tunic too.”",
+     "text": "A cloak is an outer coat, and a tunic is a shirt worn under it.",
+     "indices": [
+      18,
+      23
+     ]
+    },
+    {
+     "text": "Someone may take your cloak.",
      "indices": [
       13,
       14,
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "Then do not hold back your tunic either.",
+     "indices": [
       19,
       20,
       21,
@@ -1250,13 +1283,6 @@
       23,
       24,
       25
-     ]
-    },
-    {
-     "text": "A cloak was an outer garment, and a tunic was the shirt worn under it.",
-     "indices": [
-      18,
-      23
      ]
     }
    ]
@@ -1268,7 +1294,7 @@
    "scripture": "Give to everyone who asks you, and if anyone takes what is yours, do not demand it back.",
    "lines": [
     {
-     "text": "Jesus said, “Keep giving to everyone who asks you.”",
+     "text": "Give to everyone who asks you.",
      "indices": [
       0,
       1,
@@ -1279,7 +1305,7 @@
      ]
     },
     {
-     "text": "Jesus said, “If someone takes away what is yours, do not demand it back.”",
+     "text": "If anyone takes what is yours, do not demand it back.",
      "indices": [
       6,
       7,
@@ -1304,7 +1330,7 @@
    "scripture": "Do to others as you would have them do to you.",
    "lines": [
     {
-     "text": "Jesus said, “Do to other people just what you want other people to do to you.”",
+     "text": "Do to others as you would have them do to you.",
      "indices": [
       0,
       1,
@@ -1328,7 +1354,7 @@
    "scripture": "If you love those who love you, what credit is that to you? Even sinners love those who love them.",
    "lines": [
     {
-     "text": "Jesus said, “Suppose you love those who love you. What favor is that to you?”",
+     "text": "Loving those who love you earns you no credit.",
      "indices": [
       0,
       1,
@@ -1346,13 +1372,7 @@
      ]
     },
     {
-     "text": "Here “favor” means thanks or credit for something good.",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "Jesus said, “Even sinners love those who love them.”",
+     "text": "Even sinners love those who love them.",
      "indices": [
       13,
       14,
@@ -1372,7 +1392,7 @@
    "scripture": "If you do good to those who do good to you, what credit is that to you? Even sinners do the same.",
    "lines": [
     {
-     "text": "Jesus said, “Suppose you do good to those who do good to you. What favor is that to you?”",
+     "text": "Doing good to those who do good to you earns you no credit.",
      "indices": [
       0,
       1,
@@ -1394,7 +1414,7 @@
      ]
     },
     {
-     "text": "Jesus said, “Even sinners do the same.”",
+     "text": "Even sinners do the same.",
      "indices": [
       17,
       18,
@@ -1412,7 +1432,7 @@
    "scripture": "And if you lend to those from whom you expect repayment, what credit is that to you? Even sinners lend to sinners, expecting to be repaid in full.",
    "lines": [
     {
-     "text": "Jesus said, “Suppose you lend to those you hope to get it back from. What favor is that to you?”",
+     "text": "Lending to those you expect to repay you earns you no credit.",
      "indices": [
       0,
       1,
@@ -1434,7 +1454,7 @@
      ]
     },
     {
-     "text": "Jesus said, “Even sinners lend to sinners, so that they get the same amount back.”",
+     "text": "Even sinners lend to sinners and expect to be repaid in full.",
      "indices": [
       17,
       18,
@@ -1458,12 +1478,17 @@
    "scripture": "But love your enemies, do good to them, and lend to them, expecting nothing in return. Then your reward will be great, and you will be sons of the Most High; for He is kind to the ungrateful and wicked.",
    "lines": [
     {
-     "text": "Jesus said, “But love your enemies, and do good to them.”",
+     "text": "Love your enemies.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Do good to them.",
+     "indices": [
       4,
       5,
       6,
@@ -1471,7 +1496,7 @@
      ]
     },
     {
-     "text": "Jesus said, “Lend to them, and expect nothing back.”",
+     "text": "Lend to them, expecting nothing back.",
      "indices": [
       8,
       9,
@@ -1484,11 +1509,33 @@
      ]
     },
     {
-     "text": "Jesus said, “God the Most High is kind to the ungrateful and the wicked.”",
+     "text": "Then your reward will be great.",
      "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Then you will be sons of the Most High.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
       28,
       29,
-      30,
+      30
+     ]
+    },
+    {
+     "text": "God is kind to the ungrateful and wicked.",
+     "indices": [
       31,
       32,
       33,
@@ -1498,30 +1545,6 @@
       37,
       38,
       39
-     ]
-    },
-    {
-     "text": "Jesus said, “Then your reward will be great, and you will be sons of the Most High.”",
-     "indices": [
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27
-     ]
-    },
-    {
-     "text": "Being sons of the Most High means being like God, as children are like their father.",
-     "indices": [
-      26,
-      27
      ]
     }
    ]
@@ -1533,20 +1556,8 @@
    "scripture": "Be merciful, just as your Father is merciful.",
    "lines": [
     {
-     "text": "Jesus said, “Your Father in heaven is merciful.”",
+     "text": "Your Father is merciful.",
      "indices": [
-      4,
-      5,
-      6,
-      7
-     ]
-    },
-    {
-     "text": "Jesus said, “Be merciful, just as your Father is merciful.”",
-     "indices": [
-      0,
-      1,
-      2,
       3,
       4,
       5,
@@ -1555,10 +1566,11 @@
      ]
     },
     {
-     "text": "Merciful here means full of pity for people who suffer.",
+     "text": "Be merciful, just as He is.",
      "indices": [
+      0,
       1,
-      7
+      2
      ]
     }
    ]
@@ -1570,11 +1582,16 @@
    "scripture": "Do not judge, and you will not be judged. Do not condemn, and you will not be condemned. Forgive, and you will be forgiven.",
    "lines": [
     {
-     "text": "Jesus said, “Do not judge, and you will never be judged.”",
+     "text": "Do not judge.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "Then you will not be judged.",
+     "indices": [
       3,
       4,
       5,
@@ -1584,11 +1601,16 @@
      ]
     },
     {
-     "text": "Jesus said, “Do not condemn, and you will never be condemned.”",
+     "text": "Do not condemn, declare people guilty.",
      "indices": [
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Then you will not be condemned.",
+     "indices": [
       12,
       13,
       14,
@@ -1598,27 +1620,18 @@
      ]
     },
     {
-     "text": "To condemn someone means to declare that person guilty.",
+     "text": "Forgive.",
      "indices": [
-      11,
-      17
+      18
      ]
     },
     {
-     "text": "Jesus said, “Set others free, and you will be set free.”",
+     "text": "Then you will be forgiven.",
      "indices": [
-      18,
       19,
       20,
       21,
       22,
-      23
-     ]
-    },
-    {
-     "text": "Here “set free” means to forgive, to let someone go free from blame.",
-     "indices": [
-      18,
       23
      ]
     }
@@ -1631,9 +1644,14 @@
    "scripture": "Give, and it will be given to you. A good measure, pressed down, shaken together, and running over will be poured into your lap. For with the measure you use, it will be measured back to you.”",
    "lines": [
     {
-     "text": "Jesus said, “Keep giving, and it will be given to you.”",
+     "text": "Give.",
      "indices": [
-      0,
+      0
+     ]
+    },
+    {
+     "text": "Then it will be given to you.",
+     "indices": [
       1,
       2,
       3,
@@ -1644,7 +1662,7 @@
      ]
     },
     {
-     "text": "Jesus said, “They will pour a good measure into your lap.”",
+     "text": "A good measure will be poured into your lap.",
      "indices": [
       8,
       9,
@@ -1658,31 +1676,29 @@
      ]
     },
     {
-     "text": "Jesus said, “It will be pressed down, shaken together, and running over.”",
+     "text": "It will be pressed down.",
      "indices": [
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "It will be shaken together.",
+     "indices": [
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "It will be running over.",
+     "indices": [
       15,
       16,
       17
      ]
     },
     {
-     "text": "A measure was a container used to measure grain when people bought or sold it.",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "People carried grain in the fold of their clothing at the lap.",
-     "indices": [
-      23
-     ]
-    },
-    {
-     "text": "Jesus said, “The measure you use for others will be used to measure back to you.”",
+     "text": "The measure you use will be used to measure back to you.",
      "indices": [
       24,
       25,
@@ -1708,7 +1724,7 @@
    "scripture": "Jesus also told them a parable: “Can a blind man lead a blind man? Will they not both fall into a pit?",
    "lines": [
     {
-     "text": "Jesus also told the people a parable.",
+     "text": "Jesus also told them a parable, a story that teaches.",
      "indices": [
       0,
       1,
@@ -1719,7 +1735,7 @@
      ]
     },
     {
-     "text": "Jesus asked them, “Can a blind man lead a blind man?”",
+     "text": "A blind man cannot lead a blind man.",
      "indices": [
       6,
       7,
@@ -1732,7 +1748,7 @@
      ]
     },
     {
-     "text": "Jesus asked them, “Will they not both fall into a pit?”",
+     "text": "They would both fall into a pit.",
      "indices": [
       14,
       15,
@@ -1753,7 +1769,7 @@
    "scripture": "A disciple is not above his teacher, but everyone who is fully trained will be like his teacher.",
    "lines": [
     {
-     "text": "Jesus said, “A disciple is not above his teacher.”",
+     "text": "A disciple is not above his teacher.",
      "indices": [
       0,
       1,
@@ -1765,7 +1781,7 @@
      ]
     },
     {
-     "text": "Jesus said, “But everyone who is fully trained will be like his teacher.”",
+     "text": "Everyone fully trained will be like his teacher.",
      "indices": [
       7,
       8,
@@ -1789,7 +1805,14 @@
    "scripture": "Why do you look at the speck in your brother’s eye, but fail to notice the beam in your own eye?",
    "lines": [
     {
-     "text": "Jesus asked, “Why do you look at the speck in your brother’s eye?”",
+     "text": "A speck is a tiny bit, and a beam is a large wooden board.",
+     "indices": [
+      6,
+      16
+     ]
+    },
+    {
+     "text": "Why do you look at the speck in your brother's eye?",
      "indices": [
       0,
       1,
@@ -1805,13 +1828,7 @@
      ]
     },
     {
-     "text": "A speck here is a tiny bit of dry straw or wood.",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "Jesus asked, “Why do you not notice the beam in your own eye?”",
+     "text": "Why do you not notice the beam in your own eye?",
      "indices": [
       11,
       12,
@@ -1824,12 +1841,6 @@
       19,
       20
      ]
-    },
-    {
-     "text": "A beam is a large piece of wood used to hold up a roof.",
-     "indices": [
-      16
-     ]
     }
    ]
   },
@@ -1840,7 +1851,24 @@
    "scripture": "How can you say, ‘Brother, let me take the speck out of your eye,’ while you yourself fail to see the beam in your own eye? You hypocrite! First take the beam out of your own eye, and then you will see clearly to remove the speck from your brother’s eye.",
    "lines": [
     {
-     "text": "Jesus asked, “How can you say to your brother, ‘Brother, let me take out the speck in your eye’?”",
+     "text": "You fail to see the beam in your own eye.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "Then how can you offer to take the speck out of your brother's eye?",
      "indices": [
       0,
       1,
@@ -1859,37 +1887,20 @@
      ]
     },
     {
-     "text": "Jesus said, “You yourself do not see the beam in your own eye.”",
+     "text": "A hypocrite is someone who pretends to be good.",
      "indices": [
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25
+      27
      ]
     },
     {
-     "text": "Jesus said, “You hypocrite!”",
+     "text": "You hypocrite!",
      "indices": [
       26,
       27
      ]
     },
     {
-     "text": "A hypocrite is someone who acts like a good person but is not one inside.",
-     "indices": [
-      27
-     ]
-    },
-    {
-     "text": "Jesus said, “First take the beam out of your own eye.”",
+     "text": "First take the beam out of your own eye.",
      "indices": [
       28,
       29,
@@ -1903,7 +1914,7 @@
      ]
     },
     {
-     "text": "Jesus said, “Then you will see clearly to take out the speck in your brother’s eye.”",
+     "text": "Then you will see clearly to remove the speck from your brother's eye.",
      "indices": [
       37,
       38,
@@ -1930,7 +1941,7 @@
    "scripture": "No good tree bears bad fruit, nor does a bad tree bear good fruit.",
    "lines": [
     {
-     "text": "Jesus said, “No good tree bears rotten fruit.”",
+     "text": "No good tree bears bad fruit.",
      "indices": [
       0,
       1,
@@ -1941,7 +1952,7 @@
      ]
     },
     {
-     "text": "Jesus said, “And no rotten tree bears good fruit.”",
+     "text": "No bad tree bears good fruit.",
      "indices": [
       6,
       7,
@@ -1962,7 +1973,7 @@
    "scripture": "For each tree is known by its own fruit. Indeed, figs are not gathered from thornbushes, nor grapes from brambles.",
    "lines": [
     {
-     "text": "Jesus said, “Each tree is known by its own fruit.”",
+     "text": "Each tree is known by its own fruit.",
      "indices": [
       0,
       1,
@@ -1976,7 +1987,7 @@
      ]
     },
     {
-     "text": "Jesus said, “People do not gather figs from thornbushes.”",
+     "text": "Figs are not gathered from thornbushes.",
      "indices": [
       9,
       10,
@@ -1988,7 +1999,7 @@
      ]
     },
     {
-     "text": "Jesus said, “And people do not pick grapes from a bramble bush.”",
+     "text": "Grapes are not gathered from brambles, thorny bushes.",
      "indices": [
       16,
       17,
@@ -2005,16 +2016,10 @@
    "scripture": "The good man brings good things out of the good treasure of his heart, and the evil man brings evil things out of the evil treasure of his heart. For out of the overflow of the heart, the mouth speaks.",
    "lines": [
     {
-     "text": "Jesus said, “The good person brings good things out of the good treasure of his heart.”",
+     "text": "A good man has a good treasure in his heart.",
      "indices": [
-      0,
       1,
       2,
-      3,
-      4,
-      5,
-      6,
-      7,
       8,
       9,
       10,
@@ -2024,17 +2029,23 @@
      ]
     },
     {
-     "text": "Jesus said, “The evil person brings evil things out of the evil treasure of his heart.”",
+     "text": "The good man brings good things out of it.",
      "indices": [
-      14,
-      15,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "An evil man has an evil treasure in his heart.",
+     "indices": [
       16,
       17,
-      18,
-      19,
-      20,
-      21,
-      22,
       23,
       24,
       25,
@@ -2044,7 +2055,21 @@
      ]
     },
     {
-     "text": "Jesus said, “A person’s mouth speaks out of what fills his heart to overflowing.”",
+     "text": "The evil man brings evil things out of it.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "The mouth speaks out of what fills the heart.",
      "indices": [
       29,
       30,
@@ -2058,13 +2083,6 @@
       38,
       39
      ]
-    },
-    {
-     "text": "In the Bible, the heart means the inner self, where a person thinks, feels and chooses.",
-     "indices": [
-      13,
-      36
-     ]
     }
    ]
   },
@@ -2075,7 +2093,7 @@
    "scripture": "Why do you call Me ‘Lord, Lord,’ but not do what I say?",
    "lines": [
     {
-     "text": "Jesus asked the people, “Why do you call Me ‘Lord, Lord,’ and not do what I say?”",
+     "text": "Jesus asked, \"Why do you call Me 'Lord, Lord,' but not do what I say?\"",
      "indices": [
       0,
       1,
@@ -2102,12 +2120,25 @@
    "scripture": "I will show you what he is like who comes to Me and hears My words and acts on them: He is like a man building a house, who dug down deep and laid his foundation on the rock. When the flood came, the torrent crashed against that house but could not shake it, because it was well built.",
    "lines": [
     {
-     "text": "Jesus said, “Some people come to Me, hear My words, and do them.”",
+     "text": "Jesus will show what someone is like who comes to Him.",
      "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "That person hears Jesus' words and acts on them.",
+     "indices": [
       12,
       13,
       14,
@@ -2119,20 +2150,13 @@
      ]
     },
     {
-     "text": "Jesus said, “I will show you what such a person is like.”",
+     "text": "A foundation is the strong base a house stands on.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7
+      35
      ]
     },
     {
-     "text": "Jesus said, “He is like a man building a house.”",
+     "text": "He is like a man building a house.",
      "indices": [
       20,
       21,
@@ -2145,12 +2169,17 @@
      ]
     },
     {
-     "text": "Jesus said, “The man dug, went down deep, and laid a foundation on the rock.”",
+     "text": "The man dug down deep.",
      "indices": [
       28,
       29,
       30,
-      31,
+      31
+     ]
+    },
+    {
+     "text": "The man laid his foundation on the rock.",
+     "indices": [
       32,
       33,
       34,
@@ -2161,18 +2190,17 @@
      ]
     },
     {
-     "text": "A foundation is the strong base at the bottom of a building.",
-     "indices": [
-      35
-     ]
-    },
-    {
-     "text": "Jesus said, “A flood came, and the river crashed against that house.”",
+     "text": "A flood came.",
      "indices": [
       39,
       40,
       41,
-      42,
+      42
+     ]
+    },
+    {
+     "text": "The torrent, the rushing water, crashed against that house.",
+     "indices": [
       43,
       44,
       45,
@@ -2182,23 +2210,23 @@
      ]
     },
     {
-     "text": "Jesus said, “The house had been built well.”",
-     "indices": [
-      54,
-      55,
-      56,
-      57,
-      58
-     ]
-    },
-    {
-     "text": "Jesus said, “So the river could not shake that house.”",
+     "text": "It could not shake the house.",
      "indices": [
       49,
       50,
       51,
       52,
       53
+     ]
+    },
+    {
+     "text": "The house was well built.",
+     "indices": [
+      54,
+      55,
+      56,
+      57,
+      58
      ]
     }
    ]
@@ -2210,7 +2238,7 @@
    "scripture": "But the one who hears My words and does not act on them is like a man who built his house on ground without a foundation. The torrent crashed against that house, and immediately it fell—and great was its destruction!”",
    "lines": [
     {
-     "text": "Jesus said, “But some people hear My words and do not do them.”",
+     "text": "Someone may hear Jesus' words and not act on them.",
      "indices": [
       0,
       1,
@@ -2228,7 +2256,7 @@
      ]
     },
     {
-     "text": "Jesus said, “Such a person is like a man who built a house on the ground without a foundation.”",
+     "text": "He is like a man who built his house on ground without a foundation.",
      "indices": [
       13,
       14,
@@ -2246,14 +2274,19 @@
      ]
     },
     {
-     "text": "Jesus said, “The river crashed against that house, and at once it fell.”",
+     "text": "The torrent crashed against that house.",
      "indices": [
       26,
       27,
       28,
       29,
       30,
-      31,
+      31
+     ]
+    },
+    {
+     "text": "At once the house fell.",
+     "indices": [
       32,
       33,
       34,
@@ -2261,7 +2294,7 @@
      ]
     },
     {
-     "text": "Jesus said, “The ruin of that house was great.”",
+     "text": "Its destruction was great!",
      "indices": [
       36,
       37,

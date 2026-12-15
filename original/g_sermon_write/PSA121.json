@@ -8,7 +8,7 @@
    "scripture": "A song of ascents.",
    "lines": [
     {
-     "text": "The psalm’s title says, “A song of ascents.” — in Hebrew, “shîr lammaʿălôt,” a song for the goings-up. This is the second of the songs for the road up to Jerusalem. Psalm 120 began far away. Now the traveler is on the road, among the hills.",
+     "text": "This is a song of ascents, a song sung going up to Jerusalem.",
      "indices": [
       0,
       1,
@@ -25,7 +25,7 @@
    "scripture": "I lift up my eyes to the hills. From where does my help come?",
    "lines": [
     {
-     "text": "The psalm says, “I lift up my eyes to the hills. From where does my help come?” — in Hebrew, “ʾeśśāʾ ʿênay ʾel-hehārîm mēʾayin yābōʾ ʿezrî,” I lift my eyes to the mountains; from where will my help come? The hills could hide robbers. Shrines to false gods also stood on hilltops. As he looks up, he asks the real question: who can actually help?",
+     "text": "The psalmist lifts up his eyes to the hills.",
      "indices": [
       0,
       1,
@@ -34,7 +34,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "He asks where his help comes from.",
+     "indices": [
       8,
       9,
       10,
@@ -52,14 +57,19 @@
    "scripture": "My help comes from the LORD, the Maker of heaven and earth.",
    "lines": [
     {
-     "text": "The psalm says, “My help comes from the LORD, the Maker of heaven and earth.” — in Hebrew, “ʿezrî mēʿim yhwh ʿōśēh shāmayim wāʾārets,” my help is from with the LORD, maker of heavens and earth. Help does not come from the hills. It comes from the One who made the hills, and everything else too.",
+     "text": "The psalmist's help comes from the LORD.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "The LORD is the Maker of heaven and earth.",
+     "indices": [
       6,
       7,
       8,
@@ -77,7 +87,7 @@
    "scripture": "He will not allow your foot to slip; your Protector will not slumber.",
    "lines": [
     {
-     "text": "The psalm says, “He will not allow your foot to slip; your Protector will not slumber.” — in Hebrew, “ʾal-yittēn lammôṭ raglekā ʾal-yānûm shōmerekā,” may He not let your foot totter; may your keeper not doze. Now another voice answers him, speaking to “you.” “Shōmēr” means keeper or guard. It comes six times in this short psalm. On rough mountain paths, God keeps each step.",
+     "text": "The LORD will not let your foot slip.",
      "indices": [
       0,
       1,
@@ -86,7 +96,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Your Protector will not slumber, will not doze.",
+     "indices": [
       8,
       9,
       10,
@@ -103,7 +118,7 @@
    "scripture": "Behold, the Protector of Israel will neither slumber nor sleep.",
    "lines": [
     {
-     "text": "The psalm says, “Behold, the Protector of Israel will neither slumber nor sleep.” — in Hebrew, “hinnēh lōʾ-yānûm welōʾ yîshān shômēr yiśrāʾēl,” look, He does not doze and does not sleep, the keeper of Israel. A guard on night duty might nod off. God never does. The traveler can sleep because God stays awake.",
+     "text": "The Protector of Israel will never slumber or sleep.",
      "indices": [
       0,
       1,
@@ -126,13 +141,18 @@
    "scripture": "The LORD is your keeper; the LORD is the shade on your right hand.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD is your keeper; the LORD is the shade on your right hand.” — in Hebrew, “yhwh shōmerekā yhwh tsillekā ʿal-yad yemînekā,” the LORD is your keeper; the LORD is your shade at your right hand. In a hot land, shade can save a life. God stays right beside the traveler like a shadow.",
+     "text": "The LORD is your keeper.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "The LORD is your shade at your right hand.",
+     "indices": [
       5,
       6,
       7,
@@ -153,7 +173,7 @@
    "scripture": "The sun will not strike you by day, nor the moon by night.",
    "lines": [
     {
-     "text": "The psalm says, “The sun will not strike you by day, nor the moon by night.” — in Hebrew, “yômām hashshemesh lōʾ-yakkekkāh weyārēaḥ ballāylāh,” by day the sun will not strike you, nor the moon by night. The sun could strike a traveler with heatstroke. People also feared harm from the night. Day and night, God covers him.",
+     "text": "The sun will not strike you by day.",
      "indices": [
       0,
       1,
@@ -162,11 +182,17 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "The moon will not strike you by night.",
+     "indices": [
       8,
       9,
       10,
-      11
+      11,
+      12
      ]
     }
    ]
@@ -178,7 +204,7 @@
    "scripture": "The LORD will guard you from all evil; He will preserve your soul.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD will guard you from all evil; He will preserve your soul.” — in Hebrew, “yhwh yishmorkā mikkol-rāʿ yishmōr ʾet-napshekā,” the LORD will keep you from all harm; He will keep your soul. This does not promise a life with no trouble. It promises that nothing will be able to destroy the soul God keeps.",
+     "text": "The LORD will guard you from all evil.",
      "indices": [
       0,
       1,
@@ -187,11 +213,17 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "He will preserve, keep safe, your soul.",
+     "indices": [
       8,
       9,
       10,
-      11
+      11,
+      12
      ]
     }
    ]
@@ -203,7 +235,7 @@
    "scripture": "The LORD will watch over your coming and going, both now and forevermore.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD will watch over your coming and going, both now and forevermore.” — in Hebrew, “yhwh yishmor-tsēʾtekā ûbôʾekā mēʿattāh weʿad-ʿôlām,” the LORD will keep your going out and your coming in, from now and until forever. Going out and coming in means all of life: leaving home, coming back, work, travel. God keeps every part of it, and never stops.",
+     "text": "The LORD will watch over your coming and going.",
      "indices": [
       0,
       1,
@@ -213,7 +245,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "He will watch over you now and forevermore.",
+     "indices": [
       9,
       10,
       11,

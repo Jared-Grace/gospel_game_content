@@ -8,12 +8,17 @@
    "scripture": "Then Jesus entered Jericho and was passing through.",
    "lines": [
     {
-     "text": "Then Jesus entered Jericho, and Jesus kept passing through the city.",
+     "text": "Then Jesus entered Jericho.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "He was passing through the town.",
+     "indices": [
       4,
       5,
       6,
@@ -29,7 +34,7 @@
    "scripture": "And there was a man named Zacchaeus, a chief tax collector, who was very wealthy.",
    "lines": [
     {
-     "text": "And look, there was a man called by the name Zacchaeus.",
+     "text": "There was a man named Zacchaeus.",
      "indices": [
       0,
       1,
@@ -41,21 +46,29 @@
      ]
     },
     {
-     "text": "Zacchaeus was a chief tax collector, and Zacchaeus was rich.",
+     "text": "Tax collectors took tax money from the people for their rulers.",
+     "indices": [
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Zacchaeus was a chief tax collector.",
      "indices": [
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "He was very wealthy, very rich.",
+     "indices": [
       11,
       12,
       13,
       14
      ]
-    },
-    {
-     "text": "A chief tax collector was in charge of other tax collectors.",
-     "indices": []
     }
    ]
   },
@@ -66,7 +79,7 @@
    "scripture": "He was trying to see who Jesus was, but could not see over the crowd because he was small in stature.",
    "lines": [
     {
-     "text": "Zacchaeus kept trying to see who Jesus was.",
+     "text": "He was trying to see who Jesus was.",
      "indices": [
       0,
       1,
@@ -79,9 +92,14 @@
      ]
     },
     {
-     "text": "Zacchaeus was small in height.",
+     "text": "Stature is how tall a person is.",
      "indices": [
-      15,
+      20
+     ]
+    },
+    {
+     "text": "He was small in stature.",
+     "indices": [
       16,
       17,
       18,
@@ -90,7 +108,7 @@
      ]
     },
     {
-     "text": "So Zacchaeus could not see Jesus because of the crowd.",
+     "text": "So he could not see over the crowd.",
      "indices": [
       8,
       9,
@@ -98,7 +116,8 @@
       11,
       12,
       13,
-      14
+      14,
+      15
      ]
     }
    ]
@@ -110,7 +129,7 @@
    "scripture": "So he ran on ahead and climbed a sycamore tree to see Him, since Jesus was about to pass that way.",
    "lines": [
     {
-     "text": "Jesus was about to pass through that way.",
+     "text": "Jesus was about to pass that way.",
      "indices": [
       13,
       14,
@@ -123,13 +142,24 @@
      ]
     },
     {
-     "text": "So Zacchaeus ran ahead, and Zacchaeus climbed up a sycamore fig tree, so that he could see Jesus.",
+     "text": "So Zacchaeus ran on ahead.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "A sycamore is a tree with low, wide branches.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "He climbed a sycamore tree to see Him.",
+     "indices": [
       5,
       6,
       7,
@@ -139,10 +169,6 @@
       11,
       12
      ]
-    },
-    {
-     "text": "A sycamore fig tree has low, wide branches that are easy to climb.",
-     "indices": []
     }
    ]
   },
@@ -153,21 +179,36 @@
    "scripture": "When Jesus came to that place, He looked up and said, “Zacchaeus, hurry down, for I must stay at your house today.”",
    "lines": [
     {
-     "text": "Jesus came to that place, and Jesus looked up.",
+     "text": "Jesus came to that place.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "He looked up.",
+     "indices": [
       6,
       7,
       8
      ]
     },
     {
-     "text": "Jesus said to Zacchaeus, “Today I must stay at your house.”",
+     "text": "He said, \"Zacchaeus, hurry down.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "\"I must stay at your house today.\"",
      "indices": [
       14,
       15,
@@ -177,16 +218,6 @@
       19,
       20,
       21
-     ]
-    },
-    {
-     "text": "Jesus said to Zacchaeus, “So Zacchaeus, hurry and come down.”",
-     "indices": [
-      9,
-      10,
-      11,
-      12,
-      13
      ]
     }
    ]
@@ -198,7 +229,7 @@
    "scripture": "So Zacchaeus hurried down and welcomed Him joyfully.",
    "lines": [
     {
-     "text": "So Zacchaeus hurried and came down.",
+     "text": "So Zacchaeus hurried down.",
      "indices": [
       0,
       1,
@@ -207,7 +238,7 @@
      ]
     },
     {
-     "text": "And Zacchaeus welcomed Jesus into his home, rejoicing.",
+     "text": "He welcomed Jesus joyfully.",
      "indices": [
       4,
       5,
@@ -224,7 +255,13 @@
    "scripture": "And all who saw this began to grumble, saying, “He has gone to be the guest of a sinful man!”",
    "lines": [
     {
-     "text": "All the people saw this, and all the people kept grumbling about Jesus.",
+     "text": "To grumble is to complain.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "All who saw this began to grumble.",
      "indices": [
       0,
       1,
@@ -237,7 +274,7 @@
      ]
     },
     {
-     "text": "The people said to one another, “Jesus has gone in to stay with a sinful man!”",
+     "text": "They said, \"He has gone to be the guest of a sinful man!\"",
      "indices": [
       8,
       9,
@@ -262,7 +299,7 @@
    "scripture": "But Zacchaeus stood up and said to the Lord, “Look, Lord, half of my possessions I give to the poor, and if I have cheated anyone, I will repay it fourfold.”",
    "lines": [
     {
-     "text": "But Zacchaeus stood up, and Zacchaeus spoke to the Lord Jesus.",
+     "text": "But Zacchaeus stood up and spoke to the Lord.",
      "indices": [
       0,
       1,
@@ -276,7 +313,7 @@
      ]
     },
     {
-     "text": "Zacchaeus said to the Lord Jesus, “Look, Lord, I give half of my possessions to the poor.”",
+     "text": "He said, \"Look, Lord, I give half of my possessions to the poor.\"",
      "indices": [
       9,
       10,
@@ -292,29 +329,26 @@
      ]
     },
     {
-     "text": "Zacchaeus said to the Lord Jesus, “And suppose I took anything from anyone by false accusing.”",
+     "text": "Fourfold means four times as much.",
+     "indices": [
+      30
+     ]
+    },
+    {
+     "text": "\"If I have cheated anyone, I will pay it back fourfold.\"",
      "indices": [
       20,
       21,
       22,
       23,
       24,
-      25
-     ]
-    },
-    {
-     "text": "Zacchaeus said to the Lord Jesus, “Then I pay it back four times over.”",
-     "indices": [
+      25,
       26,
       27,
       28,
       29,
       30
      ]
-    },
-    {
-     "text": "Zacchaeus spoke in the present tense: I give, I pay back. Some readers say he was making a new promise that day. Others say he was telling what he already did.",
-     "indices": []
     }
    ]
   },
@@ -325,26 +359,18 @@
    "scripture": "Jesus said to him, “Today salvation has come to this house, because this man too is a son of Abraham.",
    "lines": [
     {
-     "text": "Jesus said to Zacchaeus, “This man also is a son of Abraham.”",
+     "text": "Salvation is being saved by God.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "Jesus said to him, \"Today salvation has come to this house.\"",
      "indices": [
       0,
       1,
       2,
       3,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19
-     ]
-    },
-    {
-     "text": "Jesus said to Zacchaeus, “So today salvation has come to this house.”",
-     "indices": [
       4,
       5,
       6,
@@ -355,12 +381,26 @@
      ]
     },
     {
-     "text": "A son of Abraham means a person who belongs to the family of Abraham, the family God made promises to.",
-     "indices": []
+     "text": "A son of Abraham is a man of Abraham's family.",
+     "indices": [
+      17,
+      18,
+      19
+     ]
     },
     {
-     "text": "The Greek can also mean that Jesus said this about Zacchaeus, not only to him.",
-     "indices": []
+     "text": "\"This man too is a son of Abraham.\"",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
     }
    ]
   },
@@ -371,7 +411,15 @@
    "scripture": "For the Son of Man came to seek and to save the lost.”",
    "lines": [
     {
-     "text": "Jesus said to Zacchaeus, “This is because the Son of Man came to seek and to save what was lost.”",
+     "text": "Jesus called Himself the Son of Man.",
+     "indices": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "The Son of Man came to seek the lost.",
      "indices": [
       0,
       1,
@@ -381,6 +429,18 @@
       5,
       6,
       7,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "The Son of Man came to save the lost.",
+     "indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
       8,
       9,
       10,
@@ -397,7 +457,7 @@
    "scripture": "While the people were listening to this, Jesus proceeded to tell them a parable, because He was near Jerusalem and they thought the kingdom of God would appear imminently.",
    "lines": [
     {
-     "text": "The people kept listening to these things.",
+     "text": "The people were listening to this.",
      "indices": [
       0,
       1,
@@ -411,6 +471,7 @@
     {
      "text": "Jesus was near Jerusalem.",
      "indices": [
+      14,
       15,
       16,
       17,
@@ -418,7 +479,13 @@
      ]
     },
     {
-     "text": "And the people thought that the kingdom of God was about to appear right away.",
+     "text": "Imminently means very soon.",
+     "indices": [
+      28
+     ]
+    },
+    {
+     "text": "They thought the kingdom of God would appear imminently.",
      "indices": [
       19,
       20,
@@ -433,7 +500,13 @@
      ]
     },
     {
-     "text": "So Jesus went on and told the people a parable.",
+     "text": "A parable is a story that teaches a truth.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "So Jesus went on to tell them a parable.",
      "indices": [
       7,
       8,
@@ -441,8 +514,7 @@
       10,
       11,
       12,
-      13,
-      14
+      13
      ]
     }
    ]
@@ -454,7 +526,14 @@
    "scripture": "So He said, “A man of noble birth went to a distant country to lay claim to his kingship and then return.",
    "lines": [
     {
-     "text": "So Jesus said to the people, “A certain man from a noble family went to a far country.”",
+     "text": "Noble birth means born into an important family.",
+     "indices": [
+      6,
+      7
+     ]
+    },
+    {
+     "text": "He said, \"A man of noble birth went to a distant country.\"",
      "indices": [
       0,
       1,
@@ -472,22 +551,29 @@
      ]
     },
     {
-     "text": "Jesus said to the people, “The noble man went to receive a kingdom for himself, and then to return.”",
+     "text": "Kingship is the right to rule as king.",
+     "indices": [
+      18
+     ]
+    },
+    {
+     "text": "He went to claim his kingship.",
      "indices": [
       13,
       14,
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "Then he would return.",
+     "indices": [
       19,
       20,
       21
      ]
-    },
-    {
-     "text": "In those days a man sometimes had to travel to a greater ruler far away to be made king.",
-     "indices": []
     }
    ]
   },
@@ -498,7 +584,7 @@
    "scripture": "Beforehand, he called ten of his servants and gave them ten minas. ‘Conduct business with this until I return,’ he said.",
    "lines": [
     {
-     "text": "Jesus said to the people, “The noble man called ten of his servants, and the noble man gave the servants ten minas.”",
+     "text": "Beforehand, he called ten of his servants.",
      "indices": [
       0,
       1,
@@ -506,7 +592,18 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "A mina was a large sum of money.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "He gave them ten minas.",
+     "indices": [
       7,
       8,
       9,
@@ -515,13 +612,7 @@
      ]
     },
     {
-     "text": "A mina was an amount of money. It was about what a worker earned in three or four months.",
-     "indices": [
-      11
-     ]
-    },
-    {
-     "text": "Jesus said to the people, “The noble man told the servants, ‘Do business with this until I come back.’”",
+     "text": "He said, \"Do business with this until I return.\"",
      "indices": [
       12,
       13,
@@ -543,7 +634,13 @@
    "scripture": "But his subjects hated him and sent a delegation after him to say, ‘We do not want this man to rule over us.’",
    "lines": [
     {
-     "text": "Jesus said to the people, “But the citizens of the noble man kept hating him.”",
+     "text": "His subjects were the people he would rule.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "But his subjects hated him.",
      "indices": [
       0,
       1,
@@ -553,7 +650,13 @@
      ]
     },
     {
-     "text": "Jesus said to the people, “The citizens sent a group of messengers after the noble man.”",
+     "text": "A delegation is a group sent to speak for others.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "They sent a delegation after him.",
      "indices": [
       5,
       6,
@@ -564,7 +667,7 @@
      ]
     },
     {
-     "text": "Jesus said to the people, “The messengers said, ‘We do not want this man to rule as king over us.’”",
+     "text": "They said, \"We do not want this man to rule over us.\"",
      "indices": [
       11,
       12,
@@ -589,7 +692,7 @@
    "scripture": "When he returned from procuring his kingship, he summoned the servants to whom he had given the money, to find out what each one had earned.",
    "lines": [
     {
-     "text": "Jesus said to the people, “The noble man received the kingdom, and the noble man came back.”",
+     "text": "He returned after he got his kingship.",
      "indices": [
       0,
       1,
@@ -601,7 +704,7 @@
      ]
     },
     {
-     "text": "Jesus said to the people, “The noble man had given the money to these servants. The noble man said for these servants to be called to him.”",
+     "text": "He summoned, called for, the servants he had given the money to.",
      "indices": [
       7,
       8,
@@ -617,7 +720,7 @@
      ]
     },
     {
-     "text": "Jesus said to the people, “The noble man wanted to know what each servant had gained by doing business.”",
+     "text": "He wanted to find out what each one had earned.",
      "indices": [
       18,
       19,
@@ -638,7 +741,7 @@
    "scripture": "The first servant came forward and said, ‘Master, your mina has produced ten more minas.’",
    "lines": [
     {
-     "text": "Jesus said to the people, “The first servant came to the noble man.”",
+     "text": "The first servant came forward.",
      "indices": [
       0,
       1,
@@ -648,7 +751,7 @@
      ]
     },
     {
-     "text": "Jesus said to the people, “The first servant said to him, ‘Master, your mina has worked and gained ten more minas.’”",
+     "text": "He said, \"Master, your mina has made ten more minas.\"",
      "indices": [
       5,
       6,
@@ -671,7 +774,7 @@
    "scripture": "His master replied, ‘Well done, good servant! Because you have been faithful in a very small matter, you shall have authority over ten cities.’",
    "lines": [
     {
-     "text": "Jesus said to the people, “The master said to the first servant, ‘Well done, good servant!’”",
+     "text": "His master replied, \"Well done, good servant!\"",
      "indices": [
       0,
       1,
@@ -683,7 +786,7 @@
      ]
     },
     {
-     "text": "Jesus said to the people, “The master said to the first servant, ‘This is because you were faithful in a very little.’”",
+     "text": "\"You have been faithful in a very small matter.\"",
      "indices": [
       7,
       8,
@@ -698,7 +801,13 @@
      ]
     },
     {
-     "text": "Jesus said to the people, “The master said to the first servant, ‘So have authority over ten cities.’”",
+     "text": "Authority is the right to rule.",
+     "indices": [
+      20
+     ]
+    },
+    {
+     "text": "\"You shall have authority over ten cities.\"",
      "indices": [
       17,
       18,
@@ -718,7 +827,7 @@
    "scripture": "The second servant came and said, ‘Master, your mina has made five minas.’",
    "lines": [
     {
-     "text": "Jesus said to the people, “The second servant came to the master.”",
+     "text": "The second servant came.",
      "indices": [
       0,
       1,
@@ -727,7 +836,7 @@
      ]
     },
     {
-     "text": "Jesus said to the people, “The second servant said, ‘Master, your mina has made five minas.’”",
+     "text": "He said, \"Master, your mina has made five minas.\"",
      "indices": [
       4,
       5,
@@ -749,7 +858,7 @@
    "scripture": "And to this one he said, ‘You shall have authority over five cities.’",
    "lines": [
     {
-     "text": "Jesus said to the people, “The master also said to the second servant, ‘And you, be over five cities.’”",
+     "text": "The master said to this one, \"You shall have authority over five cities.\"",
      "indices": [
       0,
       1,
@@ -775,18 +884,18 @@
    "scripture": "Then another servant came and said, ‘Master, here is your mina, which I have laid away in a piece of cloth.",
    "lines": [
     {
-     "text": "Jesus said to the people, “Then the other servant came to the master.”",
+     "text": "Then another servant came.",
      "indices": [
       0,
       1,
       2,
-      3
+      3,
+      4
      ]
     },
     {
-     "text": "Jesus said to the people, “The other servant said, ‘Master, look, here is your mina.’”",
+     "text": "He said, \"Master, here is your mina.\"",
      "indices": [
-      4,
       5,
       6,
       7,
@@ -796,7 +905,7 @@
      ]
     },
     {
-     "text": "Jesus said to the people, “The other servant said, ‘I kept your mina put away in a cloth.’”",
+     "text": "\"I have put it away in a piece of cloth.\"",
      "indices": [
       11,
       12,
@@ -819,56 +928,13 @@
    "scripture": "For I was afraid of you, because you are a harsh man. You withdraw what you did not deposit and reap what you did not sow.’",
    "lines": [
     {
-     "text": "Jesus said to the people, “The other servant said to the master, ‘You are a harsh man.’”",
+     "text": "Harsh means hard and severe.",
      "indices": [
-      6,
-      7,
-      8,
-      9,
-      10,
-      11
+      10
      ]
     },
     {
-     "text": "Jesus said to the people, “The other servant said, ‘You take up what you did not put down. And you reap what you did not sow.’”",
-     "indices": [
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25
-     ]
-    },
-    {
-     "text": "Jesus said to the people, “The other servant said, ‘So I kept being afraid of you. That is why I put your mina away.’”",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "22"
-   ],
-   "scripture": "His master replied, ‘You wicked servant, I will judge you by your own words. So you knew that I am a harsh man, withdrawing what I did not deposit and reaping what I did not sow?",
-   "lines": [
-    {
-     "text": "Jesus said to the people, “The master said to the other servant, ‘You evil servant, I will judge you out of your own mouth.’”",
+     "text": "\"I was afraid of you, because you are a harsh man.\"",
      "indices": [
       0,
       1,
@@ -881,13 +947,73 @@
       8,
       9,
       10,
+      11
+     ]
+    },
+    {
+     "text": "\"You take out what you did not put in.\"",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "To reap is to gather a harvest.",
+     "indices": [
+      20
+     ]
+    },
+    {
+     "text": "\"You reap what you did not sow, did not plant.\"",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "22"
+   ],
+   "scripture": "His master replied, ‘You wicked servant, I will judge you by your own words. So you knew that I am a harsh man, withdrawing what I did not deposit and reaping what I did not sow?",
+   "lines": [
+    {
+     "text": "His master replied, \"You wicked servant.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "\"I will judge you by your own words.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
       11,
       12,
       13
      ]
     },
     {
-     "text": "Jesus said to the people, “The master said, ‘You knew that I am a harsh man.’”",
+     "text": "\"So you knew that I am a harsh man?\"",
      "indices": [
       14,
       15,
@@ -901,14 +1027,19 @@
      ]
     },
     {
-     "text": "Jesus said to the people, “The master said, ‘You knew that I take up what I did not put down. And you knew that I reap what I did not sow.’”",
+     "text": "\"You knew I take out what I did not put in?\"",
      "indices": [
       23,
       24,
       25,
       26,
       27,
-      28,
+      28
+     ]
+    },
+    {
+     "text": "\"You knew I reap what I did not sow?\"",
+     "indices": [
       29,
       30,
       31,
@@ -917,10 +1048,6 @@
       34,
       35
      ]
-    },
-    {
-     "text": "The master is not agreeing that he is harsh. He is using the servant's own words against him.",
-     "indices": []
     }
    ]
   },
@@ -931,7 +1058,7 @@
    "scripture": "Why then did you not deposit my money in the bank, and upon my return I could have collected it with interest?’",
    "lines": [
     {
-     "text": "Jesus said to the people, “The master said to the other servant, ‘Then why did you not give my money to the bank?’”",
+     "text": "\"Then why did you not put my money in the bank?\"",
      "indices": [
       0,
       1,
@@ -947,7 +1074,13 @@
      ]
     },
     {
-     "text": "Jesus said to the people, “The master said, ‘Then I would have come and collected my money with interest.’”",
+     "text": "Interest is extra money the bank pays.",
+     "indices": [
+      21
+     ]
+    },
+    {
+     "text": "\"When I returned, I could have collected it with interest.\"",
      "indices": [
       11,
       12,
@@ -961,18 +1094,6 @@
       20,
       21
      ]
-    },
-    {
-     "text": "The word for bank means a table. Money lenders sat at a table to keep money and lend it.",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "Interest is extra money a bank pays for using someone's money.",
-     "indices": [
-      21
-     ]
     }
    ]
   },
@@ -983,19 +1104,14 @@
    "scripture": "Then he told those standing by, ‘Take the mina from him and give it to the one who has ten minas.’",
    "lines": [
     {
-     "text": "Jesus said to the people, “Then the master spoke to the people standing nearby.”",
+     "text": "Then he told those standing by, \"Take the mina from him.\"",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5
-     ]
-    },
-    {
-     "text": "Jesus said to the people, “The master told the people standing nearby, ‘Take the mina away from this servant.’”",
-     "indices": [
+      5,
       6,
       7,
       8,
@@ -1004,7 +1120,7 @@
      ]
     },
     {
-     "text": "Jesus said to the people, “The master said, ‘Give the mina to the servant who has the ten minas.’”",
+     "text": "\"Give it to the one who has ten minas.\"",
      "indices": [
       11,
       12,
@@ -1027,7 +1143,7 @@
    "scripture": "‘Master,’ they said, ‘he already has ten!’",
    "lines": [
     {
-     "text": "Jesus said to the people, “The people standing nearby said to the master, ‘Master, that servant has ten minas!’”",
+     "text": "They said, \"Master, he already has ten!\"",
      "indices": [
       0,
       1,
@@ -1037,10 +1153,6 @@
       5,
       6
      ]
-    },
-    {
-     "text": "Some old copies of Luke do not have this verse.",
-     "indices": []
     }
    ]
   },
@@ -1051,7 +1163,7 @@
    "scripture": "He replied, ‘I tell you that everyone who has will be given more; but the one who does not have, even what he has will be taken away from him.",
    "lines": [
     {
-     "text": "Jesus said to the people, “The master said to the people standing nearby, ‘I tell you that everyone who has will be given more.’”",
+     "text": "He replied, \"I tell you, everyone who has will be given more.\"",
      "indices": [
       0,
       1,
@@ -1069,7 +1181,7 @@
      ]
     },
     {
-     "text": "Jesus said to the people, “The master said, ‘But from the one who does not have, even what he has will be taken away.’”",
+     "text": "\"From the one who does not have, even what he has will be taken away.\"",
      "indices": [
       13,
       14,
@@ -1089,10 +1201,6 @@
       28,
       29
      ]
-    },
-    {
-     "text": "Some readers say the master is speaking here. Others say Jesus Himself is speaking to the crowd.",
-     "indices": []
     }
    ]
   },
@@ -1103,7 +1211,7 @@
    "scripture": "And these enemies of mine who were unwilling for me to rule over them, bring them here and slay them in front of me.’ ”",
    "lines": [
     {
-     "text": "Jesus said to the people, “The master said, ‘These are my enemies. They did not want me to rule as king over them.’”",
+     "text": "\"These enemies of mine did not want me to rule over them.\"",
      "indices": [
       0,
       1,
@@ -1122,7 +1230,13 @@
      ]
     },
     {
-     "text": "Jesus said to the people, “The master said, ‘Bring my enemies here, and kill them in front of me.’”",
+     "text": "To slay is to kill.",
+     "indices": [
+      18
+     ]
+    },
+    {
+     "text": "\"Bring them here and slay them in front of me.\"",
      "indices": [
       14,
       15,
@@ -1146,7 +1260,7 @@
    "scripture": "After Jesus had said this, He went on ahead, going up to Jerusalem.",
    "lines": [
     {
-     "text": "Jesus said these things.",
+     "text": "Jesus had said this.",
      "indices": [
       0,
       1,
@@ -1156,7 +1270,7 @@
      ]
     },
     {
-     "text": "Then Jesus kept going ahead of the people, going up to Jerusalem.",
+     "text": "Then He went on ahead, going up to Jerusalem.",
      "indices": [
       5,
       6,
@@ -1178,11 +1292,8 @@
    "scripture": "As He approached Bethphage and Bethany at the Mount of Olives, He sent out two of His disciples, saying, “Go into the village ahead of you, and as you enter it, you will find a colt tied there, on which no one has ever sat. Untie it and bring it here.",
    "lines": [
     {
-     "text": "Jesus came near Bethphage and Bethany, at the mountain called the Mount of Olives.",
+     "text": "Bethphage and Bethany were villages at the Mount of Olives.",
      "indices": [
-      0,
-      1,
-      2,
       3,
       4,
       5,
@@ -1194,14 +1305,24 @@
      ]
     },
     {
-     "text": "Bethphage and Bethany were villages near Jerusalem, on the Mount of Olives.",
+     "text": "Jesus came near Bethphage and Bethany.",
      "indices": [
+      0,
+      1,
+      2,
       3,
+      4,
       5
      ]
     },
     {
-     "text": "Jesus sent two of His disciples.",
+     "text": "A disciple is a follower who learns from a teacher.",
+     "indices": [
+      17
+     ]
+    },
+    {
+     "text": "He sent out two of His disciples.",
      "indices": [
       11,
       12,
@@ -1209,13 +1330,13 @@
       14,
       15,
       16,
-      17
+      17,
+      18
      ]
     },
     {
-     "text": "Jesus said to the two disciples, “Go into the village across from you.”",
+     "text": "\"Go into the village ahead of you.\"",
      "indices": [
-      18,
       19,
       20,
       21,
@@ -1226,7 +1347,13 @@
      ]
     },
     {
-     "text": "Jesus said to the two disciples, “As you go in, you will find a colt tied up.”",
+     "text": "A colt is a young donkey.",
+     "indices": [
+      35
+     ]
+    },
+    {
+     "text": "\"As you enter it, you will find a colt tied there.\"",
      "indices": [
       26,
       27,
@@ -1243,13 +1370,7 @@
      ]
     },
     {
-     "text": "A colt is a young animal, here a young donkey.",
-     "indices": [
-      35
-     ]
-    },
-    {
-     "text": "Jesus said to the two disciples, “No person has ever sat on the colt.”",
+     "text": "\"No one has ever sat on it.\"",
      "indices": [
       38,
       39,
@@ -1261,7 +1382,7 @@
      ]
     },
     {
-     "text": "Jesus said to the two disciples, “Untie the colt and bring it.”",
+     "text": "\"Untie it and bring it here.\"",
      "indices": [
       45,
       46,
@@ -1280,7 +1401,7 @@
    "scripture": "If anyone asks, ‘Why are you untying it?’ tell him, ‘The Lord needs it.’ ”",
    "lines": [
     {
-     "text": "Jesus said to the two disciples, “Suppose anyone asks you, ‘Why are you untying the colt?’”",
+     "text": "\"Someone may ask, 'Why are you untying it?'\"",
      "indices": [
       0,
       1,
@@ -1293,7 +1414,7 @@
      ]
     },
     {
-     "text": "Jesus said to the two disciples, “Then say this: ‘The Lord needs it.’”",
+     "text": "\"Tell him, 'The Lord needs it.'\"",
      "indices": [
       8,
       9,
@@ -1303,10 +1424,6 @@
       13,
       14
      ]
-    },
-    {
-     "text": "The same Greek word for Lord is used for the owners of the colt in verse 33.",
-     "indices": []
     }
    ]
   },
@@ -1317,7 +1434,7 @@
    "scripture": "So those who were sent went out and found it just as Jesus had told them.",
    "lines": [
     {
-     "text": "So the two disciples who had been sent went away.",
+     "text": "So those who were sent went out.",
      "indices": [
       0,
       1,
@@ -1329,7 +1446,7 @@
      ]
     },
     {
-     "text": "The two disciples found the colt just as Jesus had told them.",
+     "text": "They found it just as Jesus had told them.",
      "indices": [
       7,
       8,
@@ -1351,7 +1468,7 @@
    "scripture": "As they were untying the colt, its owners asked, “Why are you untying the colt?”",
    "lines": [
     {
-     "text": "The two disciples were untying the colt.",
+     "text": "They were untying the colt.",
      "indices": [
       0,
       1,
@@ -1362,7 +1479,7 @@
      ]
     },
     {
-     "text": "Then the owners of the colt said to the two disciples, “Why are you untying the colt?”",
+     "text": "Its owners asked, \"Why are you untying the colt?\"",
      "indices": [
       6,
       7,
@@ -1374,12 +1491,6 @@
       13,
       14
      ]
-    },
-    {
-     "text": "The word for owners is the same word as Lord. It means the ones the colt belonged to.",
-     "indices": [
-      7
-     ]
     }
    ]
   },
@@ -1390,7 +1501,7 @@
    "scripture": "“The Lord needs it,” they answered.",
    "lines": [
     {
-     "text": "The two disciples said to the owners, “The Lord needs it.”",
+     "text": "They answered, \"The Lord needs it.\"",
      "indices": [
       0,
       1,
@@ -1409,7 +1520,7 @@
    "scripture": "Then they led the colt to Jesus, threw their cloaks over it, and put Jesus on it.",
    "lines": [
     {
-     "text": "Then the two disciples brought the colt to Jesus.",
+     "text": "Then they led the colt to Jesus.",
      "indices": [
       0,
       1,
@@ -1421,13 +1532,24 @@
      ]
     },
     {
-     "text": "The two disciples threw their cloaks on the colt, and the two disciples set Jesus on the colt.",
+     "text": "A cloak is a coat.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "They threw their cloaks over it.",
      "indices": [
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "They put Jesus on it.",
+     "indices": [
       12,
       13,
       14,
@@ -1444,7 +1566,7 @@
    "scripture": "As He rode along, the people spread their cloaks on the road.",
    "lines": [
     {
-     "text": "Jesus kept going along the road.",
+     "text": "He rode along.",
      "indices": [
       0,
       1,
@@ -1453,7 +1575,7 @@
      ]
     },
     {
-     "text": "And the people kept spreading their own cloaks under Him on the road.",
+     "text": "The people spread their cloaks on the road.",
      "indices": [
       4,
       5,
@@ -1475,7 +1597,13 @@
    "scripture": "And as He approached the descent from the Mount of Olives, the whole multitude of disciples began to praise God joyfully in a loud voice for all the miracles they had seen: “Blessed is the King who comes in the name of the Lord!” “Peace in heaven and glory in the highest!”",
    "lines": [
     {
-     "text": "Jesus was already coming near the place where the road goes down the Mount of Olives.",
+     "text": "A descent is a way going down a hill.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "He came near the descent from the Mount of Olives.",
      "indices": [
       0,
       1,
@@ -1491,19 +1619,13 @@
      ]
     },
     {
-     "text": "The disciples had seen all the miracles of power.",
+     "text": "A multitude is a very large crowd.",
      "indices": [
-      25,
-      26,
-      27,
-      28,
-      29,
-      30,
-      31
+      13
      ]
     },
     {
-     "text": "So the whole multitude of the disciples began to praise God with a loud voice, rejoicing.",
+     "text": "The whole multitude of disciples began to praise God joyfully in a loud voice.",
      "indices": [
       11,
       12,
@@ -1522,7 +1644,19 @@
      ]
     },
     {
-     "text": "The multitude of the disciples said, “Blessed is the King who comes in the name of the Lord!”",
+     "text": "They praised God for all the miracles they had seen.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "text": "They said, \"Blessed is the King who comes in the name of the Lord!\"",
      "indices": [
       32,
       33,
@@ -1539,21 +1673,19 @@
      ]
     },
     {
-     "text": "The multitude of the disciples said, “Peace in heaven, and glory in the highest!”",
+     "text": "\"Peace in heaven!\"",
      "indices": [
       44,
       45,
-      46,
-      47,
-      48,
-      49,
-      50,
-      51
+      46
      ]
     },
     {
-     "text": "In the highest means in the highest heavens, where God is.",
+     "text": "\"Glory in the highest!\"",
      "indices": [
+      47,
+      48,
+      49,
       50,
       51
      ]
@@ -1567,7 +1699,13 @@
    "scripture": "But some of the Pharisees in the crowd said to Him, “Teacher, rebuke Your disciples!”",
    "lines": [
     {
-     "text": "Some of the Pharisees in the crowd spoke to Jesus.",
+     "text": "The Pharisees were strict keepers of the law.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "Some of the Pharisees in the crowd spoke to Him.",
      "indices": [
       0,
       1,
@@ -1583,7 +1721,13 @@
      ]
     },
     {
-     "text": "The Pharisees said to Jesus, “Teacher, rebuke Your disciples!”",
+     "text": "To rebuke is to speak sharply to someone who did wrong.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "They said, \"Teacher, rebuke Your disciples!\"",
      "indices": [
       11,
       12,
@@ -1600,7 +1744,7 @@
    "scripture": "“I tell you,” He answered, “if they remain silent, the very stones will cry out.”",
    "lines": [
     {
-     "text": "Jesus answered the Pharisees, “I tell you, suppose these disciples keep silent.”",
+     "text": "He answered, \"I tell you, if they keep silent, the very stones will cry out.\"",
      "indices": [
       0,
       1,
@@ -1610,12 +1754,7 @@
       5,
       6,
       7,
-      8
-     ]
-    },
-    {
-     "text": "Jesus said to the Pharisees, “Then the stones will shout.”",
-     "indices": [
+      8,
       9,
       10,
       11,
@@ -1634,12 +1773,17 @@
    "scripture": "As Jesus approached Jerusalem and saw the city, He wept over it and said, “If only you had known on this day what would bring you peace! But now it is hidden from your eyes.",
    "lines": [
     {
-     "text": "Jesus came near Jerusalem, and Jesus saw the city.",
+     "text": "Jesus came near Jerusalem.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "He saw the city.",
+     "indices": [
       4,
       5,
       6,
@@ -1647,7 +1791,7 @@
      ]
     },
     {
-     "text": "Jesus wept over the city.",
+     "text": "He wept over it.",
      "indices": [
       8,
       9,
@@ -1656,7 +1800,7 @@
      ]
     },
     {
-     "text": "Jesus said to the city of Jerusalem, “If only you also had known on this day the things that lead to peace!”",
+     "text": "He said, \"If only you had known on this day what would bring you peace!\"",
      "indices": [
       12,
       13,
@@ -1676,7 +1820,7 @@
      ]
     },
     {
-     "text": "Jesus said to the city of Jerusalem, “But now the things that lead to peace have been hidden from your eyes.”",
+     "text": "\"But now it is hidden from your eyes.\"",
      "indices": [
       27,
       28,
@@ -1697,7 +1841,7 @@
    "scripture": "For the days will come upon you when your enemies will barricade you and surround you and hem you in on every side.",
    "lines": [
     {
-     "text": "Jesus said to the city of Jerusalem, “This is because days will come upon you.”",
+     "text": "\"The days will come upon you.\"",
      "indices": [
       0,
       1,
@@ -1709,7 +1853,13 @@
      ]
     },
     {
-     "text": "Jesus said to the city of Jerusalem, “In those days your enemies will set up a wall of sharp stakes around you.”",
+     "text": "A barricade is a wall built to trap a city.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "\"Your enemies will build a barricade around you.\"",
      "indices": [
       7,
       8,
@@ -1720,11 +1870,16 @@
      ]
     },
     {
-     "text": "Jesus said to the city of Jerusalem, “Your enemies will surround you, and they will press you in on every side.”",
+     "text": "\"They will surround you.\"",
      "indices": [
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "\"They will hem you in on every side.\"",
+     "indices": [
       16,
       17,
       18,
@@ -1743,22 +1898,7 @@
    "scripture": "They will level you to the ground—you and the children within your walls. They will not leave one stone on another, because you did not recognize the time of your visitation from God.”",
    "lines": [
     {
-     "text": "Jesus said to the city of Jerusalem, “You did not know the time of your visiting.”",
-     "indices": [
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30,
-      31
-     ]
-    },
-    {
-     "text": "Jesus said to the city of Jerusalem, “So your enemies will throw you down to the ground, you and your children within you.”",
+     "text": "\"They will level you to the ground, you and the children within your walls.\"",
      "indices": [
       0,
       1,
@@ -1777,7 +1917,7 @@
      ]
     },
     {
-     "text": "Jesus said to the city of Jerusalem, “Your enemies will not leave one stone on another stone in you.”",
+     "text": "\"They will not leave one stone on another.\"",
      "indices": [
       14,
       15,
@@ -1790,8 +1930,26 @@
      ]
     },
     {
-     "text": "The Greek says only “your visiting.” In Luke 1:68 and 7:16 the same idea is used of God visiting His people.",
+     "text": "A visitation from God is a time God comes to His people.",
      "indices": [
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "\"You did not recognize the time of your visitation from God.\"",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
       32,
       33
      ]
@@ -1805,7 +1963,7 @@
    "scripture": "Then Jesus entered the temple courts and began to drive out those who were selling there.",
    "lines": [
     {
-     "text": "Then Jesus went into the temple courts.",
+     "text": "Then Jesus entered the temple courts.",
      "indices": [
       0,
       1,
@@ -1816,7 +1974,7 @@
      ]
     },
     {
-     "text": "Jesus began to drive out the people who were selling things there.",
+     "text": "He began to drive out those who were selling there.",
      "indices": [
       6,
       7,
@@ -1839,7 +1997,7 @@
    "scripture": "He declared to them, “It is written: ‘My house will be a house of prayer.’ But you have made it ‘a den of robbers.’”",
    "lines": [
     {
-     "text": "Jesus said to the people who were selling, “It has been written, ‘My house will be a house of prayer.’”",
+     "text": "He said to them, \"It is written: 'My house will be a house of prayer.'\"",
      "indices": [
       0,
       1,
@@ -1859,7 +2017,13 @@
      ]
     },
     {
-     "text": "Jesus said to the people who were selling, “But you have made My house ‘a cave of robbers.’”",
+     "text": "A den is a hiding place.",
+     "indices": [
+      21
+     ]
+    },
+    {
+     "text": "\"But you have made it 'a den of robbers.'\"",
      "indices": [
       15,
       16,
@@ -1871,10 +2035,6 @@
       22,
       23
      ]
-    },
-    {
-     "text": "These words come from the books of Isaiah and Jeremiah. In those books God says “My house” about His temple.",
-     "indices": []
     }
    ]
   },
@@ -1885,7 +2045,7 @@
    "scripture": "Jesus was teaching at the temple every day, but the chief priests, scribes, and leaders of the people were intent on killing Him.",
    "lines": [
     {
-     "text": "Jesus kept teaching in the temple courts every day.",
+     "text": "Jesus was teaching at the temple every day.",
      "indices": [
       0,
       1,
@@ -1898,7 +2058,20 @@
      ]
     },
     {
-     "text": "But the chief priests, the scribes, and the leaders of the people kept trying to destroy Jesus.",
+     "text": "The chief priests were the leaders of the priests.",
+     "indices": [
+      10,
+      11
+     ]
+    },
+    {
+     "text": "The scribes were teachers of the law.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "The chief priests, scribes, and leaders of the people wanted to kill Him.",
      "indices": [
       8,
       9,
@@ -1926,20 +2099,7 @@
    "scripture": "Yet they could not find a way to do so, because all the people hung on His words.",
    "lines": [
     {
-     "text": "All the people kept hanging on every word of Jesus as they listened to Him.",
-     "indices": [
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17
-     ]
-    },
-    {
-     "text": "So the chief priests, the scribes, and the leaders kept finding no way to do what they wanted.",
+     "text": "Yet they could not find a way to do it.",
      "indices": [
       0,
       1,
@@ -1951,6 +2111,19 @@
       7,
       8,
       9
+     ]
+    },
+    {
+     "text": "All the people hung on His words, listening closely.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
      ]
     }
    ]

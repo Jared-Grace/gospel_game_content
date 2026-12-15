@@ -8,7 +8,13 @@
    "scripture": "And a great sign appeared in heaven: a woman clothed in the sun, with the moon under her feet and a crown of twelve stars on her head.",
    "lines": [
     {
-     "text": "A great sign was seen in heaven.",
+     "text": "A sign is a picture that points to something more.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "A great sign appeared in heaven.",
      "indices": [
       0,
       1,
@@ -20,16 +26,15 @@
      ]
     },
     {
-     "text": "Sign — a picture that points beyond itself to a deeper meaning.",
+     "text": "The sign was a woman.",
      "indices": [
-      3
+      7,
+      8
      ]
     },
     {
-     "text": "The sign was a woman dressed with the sun.",
+     "text": "The woman was clothed with the sun.",
      "indices": [
-      7,
-      8,
       9,
       10,
       11,
@@ -37,7 +42,7 @@
      ]
     },
     {
-     "text": "The moon was under the woman's feet.",
+     "text": "The moon was under her feet.",
      "indices": [
       13,
       14,
@@ -48,32 +53,22 @@
      ]
     },
     {
-     "text": "On the woman's head was a crown of twelve stars.",
+     "text": "She had a crown on her head.",
      "indices": [
       19,
       20,
       21,
-      22,
-      23,
-      24,
       25,
       26,
       27
      ]
     },
     {
-     "text": "In Joseph's dream the sun, moon and stars stood for Israel's family, and twelve recalls the twelve tribes.",
+     "text": "The crown had twelve stars.",
      "indices": [
-      12,
-      15,
+      22,
       23,
       24
-     ]
-    },
-    {
-     "text": "Many read the woman as God's faithful people, from whom the Messiah came.",
-     "indices": [
-      8
      ]
     }
    ]
@@ -93,25 +88,23 @@
      ]
     },
     {
-     "text": "The woman cries out in labor pains, in agony to give birth.",
+     "text": "She cried out in pain.",
      "indices": [
       3,
       4,
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "She was in agony, giving birth.",
+     "indices": [
       9,
       10,
       11,
       12,
-      13
-     ]
-    },
-    {
-     "text": "The prophets pictured God's people as a woman in labor, waiting for God's salvation to be born.",
-     "indices": [
-      8,
       13
      ]
     }
@@ -124,7 +117,7 @@
    "scripture": "Then another sign appeared in heaven: a huge red dragon with seven heads, ten horns, and seven royal crowns on his heads.",
    "lines": [
     {
-     "text": "Another sign was seen in heaven.",
+     "text": "Then another sign appeared in heaven.",
      "indices": [
       0,
       1,
@@ -135,21 +128,31 @@
      ]
     },
     {
-     "text": "Look, a great red dragon, with seven heads and ten horns.",
+     "text": "The sign was a huge red dragon.",
      "indices": [
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "The dragon had seven heads.",
+     "indices": [
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "The dragon had ten horns.",
+     "indices": [
       13,
       14
      ]
     },
     {
-     "text": "On the dragon's heads were seven royal crowns.",
+     "text": "Seven royal crowns, crowns of kings, were on his heads.",
      "indices": [
       15,
       16,
@@ -158,25 +161,6 @@
       19,
       20,
       21
-     ]
-    },
-    {
-     "text": "Royal crown = diadema — a king's crown of ruling power, not the victor's crown = stephanos the woman wears.",
-     "indices": [
-      17,
-      18
-     ]
-    },
-    {
-     "text": "Verse 9 names the dragon: the dragon is Satan, the devil.",
-     "indices": [
-      9
-     ]
-    },
-    {
-     "text": "Red is the color of blood, and the dragon is a murderer from the beginning, as Jesus said.",
-     "indices": [
-      8
      ]
     }
    ]
@@ -188,7 +172,7 @@
    "scripture": "His tail swept a third of the stars from the sky, tossing them to the earth. And the dragon stood before the woman who was about to give birth, ready to devour her child as soon as she gave birth.",
    "lines": [
     {
-     "text": "The dragon's tail sweeps away a third of the stars of heaven and threw the stars to the earth.",
+     "text": "The dragon's tail swept a third of the stars from the sky.",
      "indices": [
       0,
       1,
@@ -200,7 +184,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "His tail tossed the stars to the earth.",
+     "indices": [
       11,
       12,
       13,
@@ -209,7 +198,7 @@
      ]
     },
     {
-     "text": "The dragon stood before the woman who was about to give birth.",
+     "text": "The dragon stood before the woman.",
      "indices": [
       16,
       17,
@@ -217,7 +206,12 @@
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "The woman was about to give birth.",
+     "indices": [
       23,
       24,
       25,
@@ -227,7 +221,7 @@
      ]
     },
     {
-     "text": "The dragon stood there so that, when the woman gave birth, the dragon could devour the woman's child.",
+     "text": "The dragon was ready to devour, to eat up, her child as soon as she gave birth.",
      "indices": [
       29,
       30,
@@ -241,19 +235,6 @@
       38,
       39
      ]
-    },
-    {
-     "text": "Some read the fallen stars as angels who followed Satan in rebellion.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "King Herod tried to kill the child Jesus, and many see the dragon working behind Herod.",
-     "indices": [
-      31,
-      33
-     ]
     }
    ]
   },
@@ -264,7 +245,7 @@
    "scripture": "And she gave birth to a son, a male child, who will rule all the nations with an iron scepter. And her child was caught up to God and to His throne.",
    "lines": [
     {
-     "text": "The woman gave birth to a son, a male child.",
+     "text": "The woman gave birth to a son.",
      "indices": [
       0,
       1,
@@ -272,14 +253,25 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "The son was a male child.",
+     "indices": [
       7,
       8,
       9
      ]
     },
     {
-     "text": "The male child is going to shepherd all the nations with an iron rod.",
+     "text": "A scepter is a rod a king holds to rule.",
+     "indices": [
+      19
+     ]
+    },
+    {
+     "text": "The child will rule all the nations with an iron scepter.",
      "indices": [
       10,
       11,
@@ -294,14 +286,7 @@
      ]
     },
     {
-     "text": "Psalm 2 says this of the Messiah, so the male child is Jesus Christ.",
-     "indices": [
-      12,
-      19
-     ]
-    },
-    {
-     "text": "The woman's child was snatched up to God and to God's throne.",
+     "text": "Her child was caught up to God.",
      "indices": [
       20,
       21,
@@ -310,18 +295,16 @@
       24,
       25,
       26,
-      27,
+      27
+     ]
+    },
+    {
+     "text": "Her child was caught up to God's throne.",
+     "indices": [
       28,
       29,
       30,
       31
-     ]
-    },
-    {
-     "text": "In one line John moves from Jesus' birth to Jesus' ascension, and the dragon could not devour Jesus.",
-     "indices": [
-      3,
-      24
      ]
     }
    ]
@@ -332,6 +315,12 @@
    ],
    "scripture": "And the woman fled into the wilderness, where God had prepared a place for her to be nourished for 1,260 days.",
    "lines": [
+    {
+     "text": "The wilderness is a wild, empty land.",
+     "indices": [
+      6
+     ]
+    },
     {
      "text": "The woman fled into the wilderness.",
      "indices": [
@@ -345,65 +334,7 @@
      ]
     },
     {
-     "text": "In the wilderness the woman has a place prepared by God.",
-     "indices": [
-      7,
-      8,
-      9,
-      10,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "In the wilderness the woman is fed for 1,260 days.",
-     "indices": [
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20
-     ]
-    },
-    {
-     "text": "God fed Israel with manna in the wilderness, and God fed Elijah in the wilderness.",
-     "indices": [
-      6,
-      17
-     ]
-    },
-    {
-     "text": "The wilderness is hard, but God provides for God's people there.",
-     "indices": [
-      10,
-      17
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "7"
-   ],
-   "scripture": "Then a war broke out in heaven: Michael and his angels fought against the dragon, and the dragon and his angels fought back.",
-   "lines": [
-    {
-     "text": "War broke out in heaven.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6
-     ]
-    },
-    {
-     "text": "Michael and Michael's angels fought against the dragon.",
+     "text": "God had prepared a place there for her.",
      "indices": [
       7,
       8,
@@ -416,29 +347,75 @@
      ]
     },
     {
-     "text": "The dragon and the dragon's angels fought back.",
+     "text": "There she would be nourished, fed and cared for.",
      "indices": [
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "She would be nourished for 1,260 days.",
+     "indices": [
       18,
       19,
-      20,
-      21,
-      22
+      20
      ]
-    },
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "Then a war broke out in heaven: Michael and his angels fought against the dragon, and the dragon and his angels fought back.",
+   "lines": [
     {
-     "text": "Michael — a chief angel who, in Daniel, stands guard over God's people.",
+     "text": "Then war broke out in heaven.",
      "indices": [
-      7
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
      ]
     },
     {
-     "text": "The dragon's enemy here is only an angel; Satan is a creature, never an equal to God.",
+     "text": "Michael had angels.",
      "indices": [
       7,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Michael and his angels fought against the dragon.",
+     "indices": [
+      8,
+      11,
+      12,
+      13,
       14
+     ]
+    },
+    {
+     "text": "The dragon had angels.",
+     "indices": [
+      17,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "The dragon and his angels fought back.",
+     "indices": [
+      15,
+      16,
+      18,
+      21,
+      22
      ]
     }
    ]
@@ -462,7 +439,7 @@
      ]
     },
     {
-     "text": "No place was found any longer in heaven for the dragon and the dragon's angels.",
+     "text": "There was no longer any place in heaven for the dragon.",
      "indices": [
       7,
       8,
@@ -474,17 +451,15 @@
       14,
       15,
       16,
-      17,
-      18,
-      19,
-      20
+      17
      ]
     },
     {
-     "text": "Satan's power is real, but Satan's power is limited and losing.",
+     "text": "There was no longer any place in heaven for his angels.",
      "indices": [
-      4,
-      5
+      18,
+      19,
+      20
      ]
     }
    ]
@@ -496,7 +471,7 @@
    "scripture": "And the great dragon was hurled down—that ancient serpent called the devil and Satan, the deceiver of the whole world. He was hurled to the earth, and his angels with him.",
    "lines": [
     {
-     "text": "The great dragon was thrown down.",
+     "text": "The great dragon was hurled down, thrown down hard.",
      "indices": [
       0,
       1,
@@ -508,16 +483,31 @@
      ]
     },
     {
-     "text": "The great dragon is the ancient serpent, called the devil and Satan, who deceives the whole world.",
+     "text": "The dragon is that ancient serpent, the old snake.",
      "indices": [
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "The dragon is called the devil.",
+     "indices": [
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "The dragon is called Satan.",
+     "indices": [
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "The dragon deceives, tricks, the whole world.",
+     "indices": [
       15,
       16,
       17,
@@ -527,38 +517,24 @@
      ]
     },
     {
-     "text": "Devil = diabolos — the slanderer, who accuses and twists the truth.",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "The ancient serpent is the serpent who deceived Eve in the garden.",
-     "indices": [
-      8,
-      9
-     ]
-    },
-    {
-     "text": "The dragon was thrown down to the earth, and the dragon's angels were thrown down with the dragon.",
+     "text": "He was hurled to the earth.",
      "indices": [
       21,
       22,
       23,
       24,
       25,
-      26,
+      26
+     ]
+    },
+    {
+     "text": "His angels were hurled down with him.",
+     "indices": [
       27,
       28,
       29,
       30,
       31
-     ]
-    },
-    {
-     "text": "Satan's main weapon is deception, so the truth of God's word is the defense.",
-     "indices": [
-      16
      ]
     }
    ]
@@ -579,27 +555,42 @@
       4,
       5,
       6,
-      7
+      7,
+      8
      ]
     },
     {
-     "text": "The loud voice said, “Now the salvation, the power and the kingdom of our God have come, and the authority of God's Christ.”",
+     "text": "The voice said, “Now the salvation of our God has come.”",
      "indices": [
-      8,
       9,
       10,
       11,
       12,
       13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "The voice said, “Now the power of our God has come.”",
+     "indices": [
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "The voice said, “Now the kingdom of our God has come.”",
+     "indices": [
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "The voice said, “Now the authority of His Christ has come.”",
+     "indices": [
       23,
       24,
       25,
@@ -609,7 +600,13 @@
      ]
     },
     {
-     "text": "The loud voice said, “The accuser of our brothers and sisters has been thrown down.”",
+     "text": "An accuser is someone who blames others for wrong.",
+     "indices": [
+      31
+     ]
+    },
+    {
+     "text": "The accuser of our brothers has been thrown down.",
      "indices": [
       29,
       30,
@@ -624,31 +621,23 @@
      ]
     },
     {
-     "text": "The loud voice said, “The accuser accuses them before our God day and night.”",
+     "text": "He accused them before our God.",
      "indices": [
       39,
       40,
       41,
       42,
-      43,
-      44,
-      45,
       46,
       47,
       48
      ]
     },
     {
-     "text": "Accuser = kategor — a prosecutor in court; in Job, Satan accuses Job before God.",
+     "text": "He accused them day and night.",
      "indices": [
-      31
-     ]
-    },
-    {
-     "text": "In Christ there is no condemnation, so the accuser has lost the case against God's people.",
-     "indices": [
-      37,
-      41
+      43,
+      44,
+      45
      ]
     }
    ]
@@ -660,7 +649,7 @@
    "scripture": "They have conquered him by the blood of the Lamb and by the word of their testimony. And they did not love their lives so as to shy away from death.",
    "lines": [
     {
-     "text": "The brothers and sisters conquered the accuser because of the blood of the Lamb.",
+     "text": "Our brothers conquered the accuser by the blood of the Lamb.",
      "indices": [
       0,
       1,
@@ -675,7 +664,7 @@
      ]
     },
     {
-     "text": "The brothers and sisters conquered the accuser because of the word of their testimony.",
+     "text": "They conquered him by the word of their testimony, what they said was true.",
      "indices": [
       10,
       11,
@@ -687,7 +676,7 @@
      ]
     },
     {
-     "text": "The brothers and sisters did not love their lives so much that they ran from death.",
+     "text": "They did not love their lives so much that they ran from death.",
      "indices": [
       17,
       18,
@@ -704,20 +693,6 @@
       29,
       30
      ]
-    },
-    {
-     "text": "The victory is first the Lamb's: Jesus' blood paid for sin, so the accuser has nothing left to charge.",
-     "indices": [
-      6,
-      9
-     ]
-    },
-    {
-     "text": "Jesus said, “Whoever loses his life for My sake will find it.”",
-     "indices": [
-      21,
-      23
-     ]
     }
    ]
   },
@@ -728,12 +703,17 @@
    "scripture": "Therefore rejoice, O heavens, and you who dwell in them! But woe to the earth and the sea; with great fury the devil has come down to you, knowing he has only a short time.”",
    "lines": [
     {
-     "text": "The loud voice said, “So rejoice, heavens, and you who dwell in the heavens!”",
+     "text": "The voice said, “Rejoice, heavens!”",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "The voice said, “Rejoice, you who dwell in the heavens!”",
+     "indices": [
       4,
       5,
       6,
@@ -743,25 +723,32 @@
      ]
     },
     {
-     "text": "Dwell = skenoo — to live in a tent; God's people dwell with God.",
+     "text": "Woe means great sorrow is coming.",
      "indices": [
-      7
+      11
      ]
     },
     {
-     "text": "The loud voice said, “Woe to the earth and the sea, because the devil has come down to you with great fury.”",
+     "text": "The voice said, “Woe to the earth!”",
      "indices": [
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "The voice said, “Woe to the sea!”",
+     "indices": [
       15,
       16,
-      17,
-      18,
-      19,
-      20,
+      17
+     ]
+    },
+    {
+     "text": "The devil has come down to the earth and the sea.",
+     "indices": [
       21,
       22,
       23,
@@ -772,7 +759,15 @@
      ]
     },
     {
-     "text": "The loud voice said, “The devil knows that the devil has only a short time.”",
+     "text": "The devil has come down with great fury, great anger.",
+     "indices": [
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "The devil knows he has only a short time.",
      "indices": [
       28,
       29,
@@ -781,13 +776,6 @@
       32,
       33,
       34
-     ]
-    },
-    {
-     "text": "The devil's rage is the rage of a loser whose time is running out.",
-     "indices": [
-      20,
-      33
      ]
     }
    ]
@@ -799,7 +787,7 @@
    "scripture": "And when the dragon saw that he had been thrown to the earth, he pursued the woman who had given birth to the male child.",
    "lines": [
     {
-     "text": "The dragon saw that the dragon had been thrown down to the earth.",
+     "text": "The dragon saw that he had been thrown to the earth.",
      "indices": [
       0,
       1,
@@ -817,12 +805,17 @@
      ]
     },
     {
-     "text": "The dragon pursued the woman who had given birth to the male child.",
+     "text": "He pursued, chased, the woman.",
      "indices": [
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "This was the woman who had given birth to the male child.",
+     "indices": [
       17,
       18,
       19,
@@ -831,13 +824,6 @@
       22,
       23,
       24
-     ]
-    },
-    {
-     "text": "The dragon cannot reach Christ in heaven, so the dragon attacks Christ's people on earth.",
-     "indices": [
-      14,
-      16
      ]
     }
    ]
@@ -849,7 +835,7 @@
    "scripture": "But the woman was given two wings of a great eagle to fly from the presence of the serpent to her place in the wilderness, where she was nourished for a time, and times, and half a time.",
    "lines": [
     {
-     "text": "The two wings of the great eagle were given to the woman.",
+     "text": "The woman was given two wings of a great eagle.",
      "indices": [
       0,
       1,
@@ -865,7 +851,7 @@
      ]
     },
     {
-     "text": "The woman flew away from the serpent into the wilderness, to the woman's place.",
+     "text": "With the wings she flew away from the serpent.",
      "indices": [
       11,
       12,
@@ -874,7 +860,12 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "She flew to her place in the wilderness.",
+     "indices": [
       19,
       20,
       21,
@@ -884,12 +875,17 @@
      ]
     },
     {
-     "text": "In the wilderness the woman is fed for a time, times and half a time.",
+     "text": "There she was nourished, fed and cared for.",
      "indices": [
       25,
       26,
       27,
-      28,
+      28
+     ]
+    },
+    {
+     "text": "She was nourished for a time, and times, and half a time.",
+     "indices": [
       29,
       30,
       31,
@@ -899,21 +895,6 @@
       35,
       36,
       37
-     ]
-    },
-    {
-     "text": "God said to Israel, “I carried you on eagles' wings and brought you to Myself.”",
-     "indices": [
-      6,
-      10
-     ]
-    },
-    {
-     "text": "A time, times and half a time is Daniel's phrase for three and a half years, the same span as the 1,260 days.",
-     "indices": [
-      31,
-      33,
-      35
      ]
     }
    ]
@@ -925,7 +906,7 @@
    "scripture": "Then from the mouth of the serpent spewed water like a river to overtake the woman and sweep her away in the torrent.",
    "lines": [
     {
-     "text": "The serpent poured water like a river out of the serpent's mouth after the woman.",
+     "text": "Water poured from the serpent's mouth.",
      "indices": [
       0,
       1,
@@ -935,10 +916,20 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "The water was like a river.",
+     "indices": [
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "The serpent wanted the water to overtake the woman.",
+     "indices": [
       12,
       13,
       14,
@@ -946,7 +937,7 @@
      ]
     },
     {
-     "text": "The serpent wanted the river to sweep the woman away.",
+     "text": "The serpent wanted the torrent, the rushing water, to sweep her away.",
      "indices": [
       16,
       17,
@@ -955,20 +946,6 @@
       20,
       21,
       22
-     ]
-    },
-    {
-     "text": "In the Psalms, floods of water picture enemies and troubles that try to drown God's people.",
-     "indices": [
-      11,
-      22
-     ]
-    },
-    {
-     "text": "Some read the river from the mouth as a flood of lies and false teaching.",
-     "indices": [
-      3,
-      8
      ]
     }
    ]
@@ -980,7 +957,7 @@
    "scripture": "But the earth helped the woman and opened its mouth to swallow up the river that had poured from the dragon’s mouth.",
    "lines": [
     {
-     "text": "The earth helped the woman.",
+     "text": "But the earth helped the woman.",
      "indices": [
       0,
       1,
@@ -991,17 +968,27 @@
      ]
     },
     {
-     "text": "The earth opened the earth's mouth and swallowed the river the dragon had poured out of the dragon's mouth.",
+     "text": "The earth opened its mouth.",
      "indices": [
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "The earth swallowed up the river.",
+     "indices": [
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "The river had poured from the dragon's mouth.",
+     "indices": [
       15,
       16,
       17,
@@ -1009,20 +996,6 @@
       19,
       20,
       21
-     ]
-    },
-    {
-     "text": "God's creation itself serves God's purpose to protect God's people.",
-     "indices": [
-      2,
-      3
-     ]
-    },
-    {
-     "text": "God opened the sea for Israel and closed the sea over Pharaoh's army.",
-     "indices": [
-      7,
-      11
      ]
     }
    ]
@@ -1034,7 +1007,7 @@
    "scripture": "And the dragon was enraged at the woman, and went to make war with the rest of her children, who keep the commandments of God and hold to the testimony of Jesus. And the dragon stood on the shore of the sea.",
    "lines": [
     {
-     "text": "The dragon was enraged at the woman.",
+     "text": "The dragon was enraged, very angry, at the woman.",
      "indices": [
       0,
       1,
@@ -1047,15 +1020,8 @@
      ]
     },
     {
-     "text": "The dragon went off to make war on the rest of the woman's offspring.",
+     "text": "The woman had other children.",
      "indices": [
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
       15,
       16,
       17,
@@ -1063,14 +1029,31 @@
      ]
     },
     {
-     "text": "The rest of the woman's offspring keep the commandments of God and hold the testimony of Jesus.",
+     "text": "The dragon went to make war with the rest of her children.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Her children keep the commandments of God.",
      "indices": [
       19,
       20,
       21,
       22,
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "Her children hold to the testimony of Jesus.",
+     "indices": [
       25,
       26,
       27,
@@ -1081,13 +1064,7 @@
      ]
     },
     {
-     "text": "Offspring = sperma — seed; God promised Eve that her seed would crush the serpent's head.",
-     "indices": [
-      18
-     ]
-    },
-    {
-     "text": "The dragon stood on the sand of the sea.",
+     "text": "The dragon stood on the shore of the sea.",
      "indices": [
       32,
       33,
@@ -1099,13 +1076,6 @@
       39,
       40,
       41
-     ]
-    },
-    {
-     "text": "Everyone who follows Jesus belongs to this family, so the reader is part of the story too.",
-     "indices": [
-      15,
-      31
      ]
     }
    ]

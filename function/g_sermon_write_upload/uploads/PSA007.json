@@ -8,7 +8,13 @@
    "scripture": "A Shiggaion of David, which he sang to the LORD concerning the words of Cush, a Benjamite.",
    "lines": [
     {
-     "text": "The psalm’s title says, “A Shiggaion of David” — in Hebrew, “shiggāyôn ledāwid.” The word “shiggāyôn” is found only here in the Psalms, so its exact meaning is not known for sure.",
+     "text": "A Shiggaion is a kind of song.",
+     "indices": [
+      1
+     ]
+    },
+    {
+     "text": "This is a Shiggaion of David.",
      "indices": [
       0,
       1,
@@ -17,11 +23,7 @@
      ]
     },
     {
-     "text": "Readers differ: some take “shiggāyôn” from a root meaning to wander or to reel, and so a song full of strong, stirring feeling; others take it as a name for a kind of song or tune. What is plain: it is a song, and it carries David’s name.",
-     "indices": []
-    },
-    {
-     "text": "The psalm’s title says, “which he sang to the LORD” — in Hebrew, “ʾăsher-shār laYHWH,” which he sang to the LORD. This song is sung to the LORD Himself.",
+     "text": "David sang it to the LORD.",
      "indices": [
       4,
       5,
@@ -32,7 +34,13 @@
      ]
     },
     {
-     "text": "The psalm’s title says, “concerning the words of Cush, a Benjamite.” — in Hebrew, “ʿal-dibrê kûsh ben-yemînî,” about the words of Cush, a man of the tribe of Benjamin. The title tells us the song came from what a man said; it does not tell us what he said.",
+     "text": "A Benjamite is a man from the tribe of Benjamin.",
+     "indices": [
+      16
+     ]
+    },
+    {
+     "text": "The song is about the words of Cush, a Benjamite.",
      "indices": [
       10,
       11,
@@ -53,7 +61,7 @@
    "scripture": "O LORD my God, I take refuge in You; save me and deliver me from all my pursuers, or they will shred my soul like a lion and tear me to pieces with no one to rescue me.",
    "lines": [
     {
-     "text": "The psalm says, “O LORD my God, I take refuge in You” — in Hebrew, “bekā ḥāsîtî,” in You I have taken refuge, the same root as “But let all who take refuge in You rejoice” (5:11). He has already run to the LORD for shelter before he asks for anything.",
+     "text": "David takes refuge in the LORD his God.",
      "indices": [
       0,
       1,
@@ -67,7 +75,7 @@
      ]
     },
     {
-     "text": "The psalm says, “save me and deliver me from all my pursuers” — in Hebrew, save me is “hôshîʿēnî,” the same word as “Save me, O my God!” (3:7), pursuers are “rōdepay,” those who run after me, and deliver me is “hatstsîlēnî,” snatch me away. Men are chasing him, and he asks to be pulled out of their reach.",
+     "text": "David asks God to save and deliver him from all his pursuers.",
      "indices": [
       9,
       10,
@@ -81,7 +89,7 @@
      ]
     },
     {
-     "text": "The psalm says, “or they will shred my soul like a lion and tear me to pieces” — in Hebrew, “pen-yiṭrōp keʾaryēh napshî,” lest he tear my life like a lion, “pōrēq,” breaking it apart. The danger is not small; it is like a lion on its prey.",
+     "text": "Otherwise they will shred his soul like a lion.",
      "indices": [
       18,
       19,
@@ -91,17 +99,17 @@
       23,
       24,
       25,
-      26,
+      26
+     ]
+    },
+    {
+     "text": "They would tear him to pieces with no one to rescue him.",
+     "indices": [
       27,
       28,
       29,
       30,
-      31
-     ]
-    },
-    {
-     "text": "The psalm says, “with no one to rescue me.” — in Hebrew, “weʾên matstsîl,” and none to snatch away, the same root as “deliver me” (7:1). If the LORD does not snatch him away, no one else will.",
-     "indices": [
+      31,
       32,
       33,
       34,
@@ -122,7 +130,7 @@
    "scripture": "O LORD my God, if I have done this, if injustice is on my hands, if I have rewarded my ally with evil, if I have plundered my foe without cause, then may my enemy pursue me and overtake me; may he trample me to the ground and leave my honor in the dust. Selah Arise, O LORD, in Your anger; rise up against the fury of my enemies. Awake, my God, and ordain judgment.",
    "lines": [
     {
-     "text": "The psalm says, “O LORD my God, if I have done this” — in Hebrew, “ʾim-ʿāsîtî zōʾt,” if I have done this. He does not say what “this” is; he only brings the charge against him before the LORD.",
+     "text": "David says, \"If I have done this, may my enemy pursue me.\"",
      "indices": [
       0,
       1,
@@ -132,22 +140,31 @@
       5,
       6,
       7,
-      8
+      8,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
      ]
     },
     {
-     "text": "The psalm says, “if injustice is on my hands” — in Hebrew, injustice is “ʿāwel,” wrong, crookedness, and hands is “kappāy,” my palms. He holds out his hands to be looked at.",
+     "text": "David says, \"If injustice is on my hands, may my enemy overtake me.\"",
      "indices": [
       9,
       10,
       11,
       12,
       13,
-      14
+      14,
+      37,
+      38,
+      39
      ]
     },
     {
-     "text": "The psalm says, “if I have rewarded my ally with evil” — in Hebrew, rewarded is “gāmaltî,” paid back, and my ally is “shôlemî,” the one at peace with me, from the root of “shālôm,” the same root as “I will lie down and sleep in peace” (4:8). To pay back a friend with evil would be a betrayal.",
+     "text": "If David has rewarded his ally, his friend, with evil, he says his enemy may trample him to the ground.",
      "indices": [
       15,
       16,
@@ -156,11 +173,18 @@
       19,
       20,
       21,
-      22
+      22,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
      ]
     },
     {
-     "text": "The psalm says, “if I have plundered my foe without cause” — in Hebrew, plundered is “waʾăḥallətsāh,” the same word as “Turn, O LORD, and deliver my soul” (6:4), and “without cause” is “rêqām,” emptily, from the same root as “vanity” in “How long will you love vanity” (4:2). The word can mean to strip, or to pull free.",
+     "text": "If David has plundered, robbed, his foe without cause, he says his enemy may leave his honor in the dust.",
      "indices": [
       23,
       24,
@@ -169,37 +193,7 @@
       27,
       28,
       29,
-      30
-     ]
-    },
-    {
-     "text": "Readers differ: because “ḥālats” can mean to strip or to rescue, many read “if I have plundered my foe without cause,” while others read “no — I even rescued the one who was my foe without cause.” What is plain: he says he has not done evil to those around him.",
-     "indices": []
-    },
-    {
-     "text": "The psalm says, “then may my enemy pursue me and overtake me” — in Hebrew, “yiraddōp ʾôyēb napshî,” let the enemy chase my life, the same root as “my pursuers” (7:1), “weyassēg,” and catch it. If he is guilty, he asks for the very thing he fears.",
-     "indices": [
-      31,
-      32,
-      33,
-      34,
-      35,
-      36,
-      37,
-      38,
-      39
-     ]
-    },
-    {
-     "text": "The psalm says, “may he trample me to the ground and leave my honor in the dust.” — in Hebrew, trample is “weyirmōs,” tread down, and “my honor” is “kebôdî,” the same word as “How long, O men, will my honor be maligned?” (4:2), laid down in the dust, “leʿāpār.” He stakes his whole life and good name on being innocent of this charge.",
-     "indices": [
-      40,
-      41,
-      42,
-      43,
-      44,
-      45,
-      46,
+      30,
       47,
       48,
       49,
@@ -210,13 +204,13 @@
      ]
     },
     {
-     "text": "The psalm says, “Selah” — “selāh,” a word whose meaning is not known for sure, often taken as a pause. A pause after he has staked everything.",
+     "text": "Selah marks a pause in the song.",
      "indices": [
       54
      ]
     },
     {
-     "text": "The psalm says, “Arise, O LORD, in Your anger” — in Hebrew, “qûmāh YHWH,” the same words as “Arise, O LORD!” (3:7), and “beʾappekā,” in Your anger, the same word as “O LORD, do not rebuke me in Your anger” (6:1). In Psalm 6 the singer begged that the anger not fall on him; here he asks it to rise against wrong.",
+     "text": "David asks the LORD to arise in His anger.",
      "indices": [
       55,
       56,
@@ -227,7 +221,7 @@
      ]
     },
     {
-     "text": "The psalm says, “rise up against the fury of my enemies.” — in Hebrew, rise up is “hinnāśēʾ,” lift Yourself up, and fury is “ʿabrôt,” outbursts of rage, of “tsôrerāy,” those who hem me in, the same word as “they grow dim because of all my foes” (6:7). Their rage is great; he asks the LORD to stand up over it.",
+     "text": "David asks the LORD to rise up against the fury of his enemies.",
      "indices": [
       61,
       62,
@@ -240,7 +234,7 @@
      ]
     },
     {
-     "text": "The psalm says, “Awake, my God, and ordain judgment.” — in Hebrew, awake is “weʿûrāh,” wake up, and “ordain judgment” is “mishpāṭ tsiwwîtā,” You have commanded justice, written as done. He asks the LORD to act on the justice He has already commanded.",
+     "text": "David asks his God to awake and ordain judgment, to command justice.",
      "indices": [
       69,
       70,
@@ -249,10 +243,6 @@
       73,
       74
      ]
-    },
-    {
-     "text": "Readers differ: the Hebrew letters can be read “ʾēlî,” my God, or “ʾēlay,” for me — “awake for me.” What is plain: he calls on the LORD to wake and judge.",
-     "indices": []
     }
    ]
   },
@@ -263,7 +253,7 @@
    "scripture": "Let the assembled peoples gather around You; take Your seat over them on high.",
    "lines": [
     {
-     "text": "The psalm says, “Let the assembled peoples gather around You” — in Hebrew, assembly is “ʿădat,” the same word as “nor sinners in the assembly of the righteous” (1:5), peoples is “leʾummîm,” the same word as in “the peoples plot in vain” (2:1), and gather around is “tesôbebekkā,” encircle You. In Psalm 2 the peoples plotted against the LORD; here they stand around Him as at a court.",
+     "text": "Let the assembled peoples gather around the LORD.",
      "indices": [
       0,
       1,
@@ -275,7 +265,7 @@
      ]
     },
     {
-     "text": "The psalm says, “take Your seat over them on high.” — in Hebrew, “weʿālêhā lammārôm shûbāh,” and over it, to the height, return; “shûbāh” is the same word as “Turn, O LORD” (6:4). He asks the LORD to go back up to His high seat as Judge over the peoples.",
+     "text": "David asks the LORD to take His seat over them on high.",
      "indices": [
       7,
       8,
@@ -285,10 +275,6 @@
       12,
       13
      ]
-    },
-    {
-     "text": "Readers differ: the Hebrew “shûbāh” means return; some take it as the LORD returning to His seat on high, others read a very similar word meaning sit, as the English does — “take Your seat.” What is plain: the LORD is asked to sit as Judge above all the peoples.",
-     "indices": []
     }
    ]
   },
@@ -299,7 +285,7 @@
    "scripture": "The LORD judges the peoples; vindicate me, O LORD, according to my righteousness and integrity.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD judges the peoples” — in Hebrew, “YHWH yādîn ʿammîm,” the LORD brings the peoples to judgment, and “ʿammîm” is the plural of “people” in “may Your blessing be on Your people” (3:8). The Judge on high is over every people.",
+     "text": "The LORD judges the peoples.",
      "indices": [
       0,
       1,
@@ -309,12 +295,17 @@
      ]
     },
     {
-     "text": "The psalm says, “vindicate me, O LORD, according to my righteousness and integrity.” — in Hebrew, vindicate is “shopṭēnî,” judge me, the same root as “be admonished, O judges of the earth” (2:10), “ketsidqî,” by my rightness, the same word as “O God of my righteousness!” (4:1), and “ûketummî,” by my wholeness, my innocence. He asks the Judge to rule on the charge he has just denied (7:3-5), and to rule by the truth of his life.",
+     "text": "David asks the LORD to vindicate him, to show he is right.",
      "indices": [
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "David asks this according to his righteousness and integrity.",
+     "indices": [
       9,
       10,
       11,
@@ -332,7 +323,7 @@
    "scripture": "Put an end to the evil of the wicked, but establish the righteous, O righteous God who searches hearts and minds.",
    "lines": [
     {
-     "text": "The psalm says, “Put an end to the evil of the wicked” — in Hebrew, “yigmor-nāʾ,” let it come to an end, please, “raʿ reshāʿîm,” the evil of the wicked, the same word as “who does not walk in the counsel of the wicked” (1:1). He asks that wickedness be finished.",
+     "text": "David asks God to put an end to the evil of the wicked.",
      "indices": [
       0,
       1,
@@ -346,7 +337,7 @@
      ]
     },
     {
-     "text": "The psalm says, “but establish the righteous” — in Hebrew, establish is “ûtekônēn,” make firm, set upright, the same root as “For not a word they speak can be trusted” (5:9), and the righteous one is “tsaddîq,” the same word as “For surely You, O LORD, bless the righteous” (5:12). Nothing in the liars’ mouths stands firm; he asks the LORD to make the righteous stand firm.",
+     "text": "David asks God to establish the righteous.",
      "indices": [
       9,
       10,
@@ -355,11 +346,16 @@
      ]
     },
     {
-     "text": "The psalm says, “O righteous God who searches hearts and minds.” — in Hebrew, searches is “bōḥēn,” tests, as metal is tested in fire, hearts are “libbôt,” and minds are “kelāyôt,” kidneys, the hidden inner self. The Judge does not look only at the outside; He tests what is hidden inside.",
+     "text": "God is righteous.",
      "indices": [
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "God searches hearts and minds.",
+     "indices": [
       16,
       17,
       18,
@@ -376,7 +372,7 @@
    "scripture": "My shield is with God, who saves the upright in heart.",
    "lines": [
     {
-     "text": "The psalm says, “My shield is with God” — in Hebrew, “māginnî ʿal-ʾĕlōhîm,” my shield rests on God, and “māgēn” is the same word as “But You, O LORD, are a shield around me” (3:3). His protection does not lie in himself; it is held up by God.",
+     "text": "David's shield is with God.",
      "indices": [
       0,
       1,
@@ -386,7 +382,7 @@
      ]
     },
     {
-     "text": "The psalm says, “who saves the upright in heart.” — in Hebrew, “môshîaʿ,” the One who saves, from the same root as “Save me, O my God!” (3:7), and the upright are “yishrê-lēb,” the straight in heart, from the same root as “make straight Your way before me” (5:8). The God who tests hearts (7:9) saves those whose hearts are straight.",
+     "text": "God saves the upright in heart.",
      "indices": [
       5,
       6,
@@ -405,7 +401,7 @@
    "scripture": "God is a righteous judge and a God who feels indignation each day.",
    "lines": [
     {
-     "text": "The psalm says, “God is a righteous judge” — in Hebrew, “ʾĕlōhîm shôpēṭ tsaddîq,” God is a judge who is righteous; “shôpēṭ” is the same word as “be admonished, O judges of the earth” (2:10). The judges of the earth were warned; God Himself is the Judge who is right.",
+     "text": "God is a righteous judge.",
      "indices": [
       0,
       1,
@@ -415,7 +411,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and a God who feels indignation each day.” — in Hebrew, “weʾēl,” the Mighty One, the same word as “For You are not a God who delights in wickedness” (5:4), “zōʿēm,” angry, stirred against wrong, “bekol-yôm,” every day. His anger at evil is not a mood that comes and goes; it is there every day.",
+     "text": "God feels indignation, anger at wrong, each day.",
      "indices": [
       5,
       6,
@@ -436,18 +432,13 @@
    "scripture": "If one does not repent, God will sharpen His sword; He has bent and strung His bow.",
    "lines": [
     {
-     "text": "The psalm says, “If one does not repent” — in Hebrew, “ʾim-lōʾ yāshûb,” if he does not turn back, the same root as “Turn, O LORD” (6:4) and “they will turn back in sudden disgrace” (6:10). The door to turn is still open before the judgment falls.",
+     "text": "If one does not repent, God will sharpen His sword.",
      "indices": [
       0,
       1,
       2,
       3,
-      4
-     ]
-    },
-    {
-     "text": "The psalm says, “God will sharpen His sword” — in Hebrew, “ḥarbô yilṭôsh,” his sword he will hammer to an edge. The English adds “God,” because the Hebrew says only “he.”",
-     "indices": [
+      4,
       5,
       6,
       7,
@@ -456,7 +447,7 @@
      ]
     },
     {
-     "text": "The psalm says, “He has bent and strung His bow.” — in Hebrew, “qashtô dārak,” his bow he has trodden, bent with the foot, the root of “derek,” way, and “wayekônenehā,” and made it ready, the same root as “but establish the righteous” (7:9). The bow is already strung and aimed.",
+     "text": "God has bent and strung His bow.",
      "indices": [
       10,
       11,
@@ -466,10 +457,6 @@
       15,
       16
      ]
-    },
-    {
-     "text": "Readers differ: the Hebrew says only “he”; many take “he” as God, readying His weapons against the one who will not turn, as the English does; others take “he” as the wicked man, sharpening his sword against the innocent, whose weapons then turn back on himself (7:15-16). What is plain: the one who will not turn faces a weapon that is ready.",
-     "indices": []
     }
    ]
   },
@@ -480,7 +467,7 @@
    "scripture": "He has prepared His deadly weapons; He ordains His arrows with fire.",
    "lines": [
     {
-     "text": "The psalm says, “He has prepared His deadly weapons” — in Hebrew, “welô hēkîn kelê-māwet,” and for him he has made ready the tools of death; “hēkîn” is the same root as “He has bent and strung His bow” (7:12), and “māwet” is the same word as “For there is no mention of You in death” (6:5). The Hebrew “for him” can mean against him, or for himself.",
+     "text": "God has prepared His deadly weapons.",
      "indices": [
       0,
       1,
@@ -491,7 +478,7 @@
      ]
     },
     {
-     "text": "The psalm says, “He ordains His arrows with fire.” — in Hebrew, “ḥitstsāyw ledōleqîm yipʿāl,” his arrows he makes into burning ones; “yipʿāl” is from the same root as “You hate all workers of iniquity” (5:5). Whether these are the Judge’s arrows or the evildoer’s, they are aimed and on fire.",
+     "text": "God ordains His arrows with fire.",
      "indices": [
       6,
       7,
@@ -510,7 +497,7 @@
    "scripture": "Behold, the wicked man travails with evil; he conceives trouble and births falsehood.",
    "lines": [
     {
-     "text": "The psalm says, “Behold, the wicked man travails with evil” — in Hebrew, “hinnēh yeḥabbel-ʾāwen,” look, he is in labor with wrong; “ʾāwen” is the same word as “You hate all workers of iniquity” (5:5). Evil is pictured as a child he carries and labors to bring out.",
+     "text": "The wicked man travails with evil, like a woman in labor.",
      "indices": [
       0,
       1,
@@ -522,11 +509,16 @@
      ]
     },
     {
-     "text": "The psalm says, “he conceives trouble and births falsehood.” — in Hebrew, “wehārāh ʿāmāl,” he conceives toil, wearing trouble, “weyālad shāqer,” and gives birth to a lie. What he planted in secret comes out at last as a lie; what is born from evil is not real.",
+     "text": "He conceives trouble.",
      "indices": [
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "He births falsehood, lies.",
+     "indices": [
       10,
       11,
       12
@@ -541,7 +533,7 @@
    "scripture": "He has dug a hole and hollowed it out; he has fallen into a pit of his own making.",
    "lines": [
     {
-     "text": "The psalm says, “He has dug a hole and hollowed it out” — in Hebrew, “bôr kārāh,” a pit he dug, “wayyaḥperēhû,” and he dug it deep. He worked hard on a trap for someone else.",
+     "text": "The wicked man has dug a hole and hollowed it out.",
      "indices": [
       0,
       1,
@@ -555,7 +547,7 @@
      ]
     },
     {
-     "text": "The psalm says, “he has fallen into a pit of his own making.” — in Hebrew, “wayyippōl beshaḥat yipʿāl,” and he fell into the pit he was making; “yipʿāl” is the same word as “He ordains His arrows with fire” (7:13). The trap he made for another took him instead.",
+     "text": "He has fallen into a pit of his own making.",
      "indices": [
       9,
       10,
@@ -578,7 +570,7 @@
    "scripture": "His trouble recoils on himself, and his violence falls on his own head.",
    "lines": [
     {
-     "text": "The psalm says, “His trouble recoils on himself” — in Hebrew, “yāshûb ʿămālô beroʾshô,” his toil turns back onto his head; “yāshûb” is the same word as “If one does not repent” (7:12), and “ʿāmāl” is the same word as “he conceives trouble” (7:14). He would not turn back from evil, so his evil turns back on him.",
+     "text": "His trouble recoils, comes back, on himself.",
      "indices": [
       0,
       1,
@@ -588,7 +580,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and his violence falls on his own head.” — in Hebrew, “weʿal qodqodô ḥămāsô yērēd,” and onto the crown of his head his violence comes down. What he threw at others comes down on him.",
+     "text": "His violence falls on his own head.",
      "indices": [
       5,
       6,
@@ -609,7 +601,7 @@
    "scripture": "I will thank the LORD for His righteousness and sing praise to the name of the LORD Most High.",
    "lines": [
     {
-     "text": "The psalm says, “I will thank the LORD for His righteousness” — in Hebrew, “ʾôdeh YHWH,” I will give thanks to the LORD, the same root as “who can praise You from Sheol?” (6:5), and “ketsidqô,” by His righteousness, the same word he used for himself in “according to my righteousness” (7:8). He asked to be judged by his own rightness; he gives thanks for the LORD’s.",
+     "text": "David will thank the LORD for His righteousness.",
      "indices": [
       0,
       1,
@@ -622,7 +614,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and sing praise to the name of the LORD Most High.” — in Hebrew, “waʾăzammerāh,” let me make music, “shēm,” the name, the same word as “that those who love Your name may rejoice in You” (5:11), and “ʿelyôn,” Most High, the One above all. The psalm began with a man hunted like prey (7:2); it ends with him singing.",
+     "text": "David will sing praise to the name of the LORD Most High.",
      "indices": [
       8,
       9,

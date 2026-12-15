@@ -8,11 +8,8 @@
    "scripture": "For the choirmaster. A Psalm of David. When Nathan the prophet came to him after his adultery with Bathsheba.",
    "lines": [
     {
-     "text": "The psalm’s title says, “For the choirmaster. A Psalm of David.” — in Hebrew, “lamnatstsēaḥ mizmôr ledāwid,” for the leader, a psalm of David. The king gave this prayer to the choir. His confession was meant to be sung by the whole people.",
+     "text": "This is a psalm of David.",
      "indices": [
-      0,
-      1,
-      2,
       3,
       4,
       5,
@@ -20,20 +17,44 @@
      ]
     },
     {
-     "text": "The psalm’s title says, “When Nathan the prophet came to him after his adultery with Bathsheba.” — in Hebrew, “bebôʾ-ʾēlāyw nātān hannābîʾ kaʾăsher-bāʾ ʾel-bat-shāḇaʿ,” when Nathan the prophet came to him, as he had gone in to Bathsheba. The same verb “come” is used twice: David had gone in to her; then the prophet came in to him. David had sinned greatly. God sent a prophet, and David did not defend himself. This psalm is his answer.",
+     "text": "It was given to the choirmaster, the leader of the singers.",
      "indices": [
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Adultery is sex with someone who is not your spouse.",
+     "indices": [
+      16
+     ]
+    },
+    {
+     "text": "David committed adultery with Bathsheba.",
+     "indices": [
       15,
       16,
       17,
       18
+     ]
+    },
+    {
+     "text": "Nathan was a prophet, a man who spoke God's message.",
+     "indices": [
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "David wrote it when Nathan the prophet came to him after his adultery.",
+     "indices": [
+      7,
+      11,
+      12,
+      13,
+      14
      ]
     }
    ]
@@ -45,7 +66,7 @@
    "scripture": "Have mercy on me, O God, according to Your loving devotion; according to Your great compassion, blot out my transgressions.",
    "lines": [
     {
-     "text": "The psalm says, “Have mercy on me, O God, according to Your loving devotion” — in Hebrew, “ḥonnēnî ʾĕlōhîm keḥasdekā,” be gracious to me, O God, by Your steadfast love. David asks for nothing on the basis of his own record. He appeals only to who God is.",
+     "text": "David asks God to have mercy on him according to His loving devotion.",
      "indices": [
       0,
       1,
@@ -61,7 +82,13 @@
      ]
     },
     {
-     "text": "The psalm says, “according to Your great compassion, blot out my transgressions.” — in Hebrew, “kerōb raḥămêkā meḥēh feshāʿāy,” by the greatness of Your mercies, wipe out my rebellions. “Rahămîm” is the tender love of a mother for her child. “Māḥāh” is to wipe clean, as writing is wiped from a record. “Peshaʿ” is rebellion, not just a mistake.",
+     "text": "Transgressions are sins, breaking God's law.",
+     "indices": [
+      19
+     ]
+    },
+    {
+     "text": "David asks God to blot out, wipe away, his transgressions according to His great compassion.",
      "indices": [
       11,
       12,
@@ -83,31 +110,19 @@
    "scripture": "Wash me clean of my iniquity and cleanse me from my sin.",
    "lines": [
     {
-     "text": "The psalm says, “Wash me clean of my iniquity and cleanse me from my sin.” — in Hebrew, “harbēh kabbesēnî mēʿăwōnî ûmēḥaṭṭāʾtî ṭahărēnî,” thoroughly wash me from my guilt, and from my sin make me clean. “Kābas” is to scrub clothes, to beat out deep dirt. “Harbēh” means “much, again and again.” A light rinse will not do.",
+     "text": "David asks God to wash him clean of his iniquity.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11
+      5
      ]
     },
     {
-     "text": "Three words for wrong, in 51:1-2: “peshaʿ,” rebellion; “ʿāwōn,” twisting, guilt; “ḥaṭṭāʾt,” missing the mark. Three words for cleansing: blot out, wash, make clean. David names his sin from every side, and asks God to deal with every side. Compare “Blessed is he whose transgressions are forgiven” (32:1).",
+     "text": "David asks God to cleanse him from his sin.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
       6,
       7,
       8,
@@ -125,7 +140,7 @@
    "scripture": "For I know my transgressions, and my sin is always before me.",
    "lines": [
     {
-     "text": "The psalm says, “For I know my transgressions” — in Hebrew, “kî-fshāʿay ʾănî ʾēdāʿ,” for my rebellions I myself know. “I” is stressed: no one has to argue him into it now. He owns what he did.",
+     "text": "David knows his transgressions.",
      "indices": [
       0,
       1,
@@ -135,7 +150,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and my sin is always before me.” — in Hebrew, “weḥaṭṭāʾtî negdî tāmîd,” and my sin is in front of me continually. He cannot stop seeing it. Compare “Then I acknowledged my sin to You and did not hide my iniquity.” (32:5).",
+     "text": "David's sin is always before him.",
      "indices": [
       5,
       6,
@@ -155,7 +170,7 @@
    "scripture": "Against You, You only, have I sinned and done what is evil in Your sight, so that You may be proved right when You speak and blameless when You judge.",
    "lines": [
     {
-     "text": "The psalm says, “Against You, You only, have I sinned and done what is evil in Your sight” — in Hebrew, “lekā lebaddekā ḥāṭāʾtî wehāraʿ beʿênêkā ʿāśîtî,” against You alone I sinned, and the evil in Your eyes I did. David had badly wronged people too. But every sin against a person is first a sin against the God who made that person and gave the command. That is what makes sin so serious.",
+     "text": "Against God, God only, David has sinned.",
      "indices": [
       0,
       1,
@@ -163,7 +178,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "David has done what is evil in God's sight.",
+     "indices": [
       7,
       8,
       9,
@@ -175,7 +195,7 @@
      ]
     },
     {
-     "text": "The psalm says, “so that You may be proved right when You speak and blameless when You judge.” — in Hebrew, “lemaʿan titsdaq bedobrekā tizkeh beshofṭekā,” so that You are righteous in Your word, pure in Your judging. David does not argue with the verdict. Whatever God says about his sin is true and fair.",
+     "text": "So God is proved right when He speaks.",
      "indices": [
       15,
       16,
@@ -186,7 +206,12 @@
       21,
       22,
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "So God is blameless when He judges.",
+     "indices": [
       25,
       26,
       27,
@@ -203,7 +228,7 @@
    "scripture": "Surely I was brought forth in iniquity; I was sinful when my mother conceived me.",
    "lines": [
     {
-     "text": "The psalm says, “Surely I was brought forth in iniquity; I was sinful when my mother conceived me.” — in Hebrew, “hēn-beʿāwôn ḥôlāltî ûbḥēṭʾ yeḥĕmatnî ʾimmî,” look, in guilt I was born, and in sin my mother conceived me. This is not blaming his mother, and it is not an excuse. He is saying his sin is not a single slip. It goes back to the root of who he is, from the very start. He needs more than a cleaned record. He needs a new heart (51:10).",
+     "text": "David was brought forth, born, in iniquity.",
      "indices": [
       0,
       1,
@@ -211,7 +236,18 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "To conceive is to begin a baby in the womb.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "David was sinful when his mother conceived him.",
+     "indices": [
       7,
       8,
       9,
@@ -231,7 +267,14 @@
    "scripture": "Surely You desire truth in the inmost being; You teach me wisdom in the inmost place.",
    "lines": [
     {
-     "text": "The psalm says, “Surely You desire truth in the inmost being” — in Hebrew, “hēn-ʾĕmet ḥāfatstā baṭṭuḥôt,” look, You delight in truth in the hidden parts. Two “surely”s face each other: in 51:5, the sin he was born with; here, the truth God wants deep inside. God wants honesty not only on the lips but at the center.",
+     "text": "The inmost being is the deepest part of a person.",
+     "indices": [
+      6,
+      7
+     ]
+    },
+    {
+     "text": "God desires truth in the inmost being.",
      "indices": [
       0,
       1,
@@ -244,7 +287,7 @@
      ]
     },
     {
-     "text": "The psalm says, “You teach me wisdom in the inmost place.” — in Hebrew, “ûbsātum ḥokmāh tôdîʿēnî,” and in the secret place You make me know wisdom. What God wants inside, He Himself puts there. David cannot fix his own heart. God teaches it.",
+     "text": "God teaches David wisdom in the inmost place.",
      "indices": [
       8,
       9,
@@ -265,7 +308,13 @@
    "scripture": "Purify me with hyssop, and I will be clean; wash me, and I will be whiter than snow.",
    "lines": [
     {
-     "text": "The psalm says, “Purify me with hyssop, and I will be clean” — in Hebrew, “teḥaṭṭeʾēnî beʾēzôb weʾeṭhār,” un-sin me with hyssop, and I shall be clean. Hyssop was a small bushy plant used to sprinkle water or blood in Israel’s cleansing rites. The verb is built from the word “sin”: literally, “de-sin me.” Only God can do it.",
+     "text": "Hyssop is a small plant used to sprinkle water in cleansing.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "David asks God to purify him with hyssop, and he will be clean.",
      "indices": [
       0,
       1,
@@ -279,7 +328,7 @@
      ]
     },
     {
-     "text": "The psalm says, “wash me, and I will be whiter than snow.” — in Hebrew, “tekabbesēnî ûmishshelegh ʾalbîn,” scrub me, and I shall be whiter than snow. The same scrubbing verb as 51:2. Snow is the whitest thing he knows. God’s cleansing does not leave a faded stain. It makes new.",
+     "text": "David asks God to wash him, and he will be whiter than snow.",
      "indices": [
       9,
       10,
@@ -301,7 +350,7 @@
    "scripture": "Let me hear joy and gladness; let the bones You have crushed rejoice.",
    "lines": [
     {
-     "text": "The psalm says, “Let me hear joy and gladness” — in Hebrew, “tashmîʿēnî śāśôn weśimḥāh,” make me hear joy and gladness. Sin had silenced his joy. He asks to hear it again, perhaps the word of forgiveness, perhaps the songs of worship.",
+     "text": "David asks God to let him hear joy and gladness.",
      "indices": [
       0,
       1,
@@ -312,14 +361,19 @@
      ]
     },
     {
-     "text": "The psalm says, “let the bones You have crushed rejoice.” — in Hebrew, “tāgēlnāh ʿătsāmôt dikkîtā,” let the bones You crushed rejoice. Guilt felt like broken bones. Compare “there is no rest in my bones because of my sin.” (38:3). He accepts the crushing as God’s hand, and asks that the same hand now heal.",
+     "text": "God has crushed David's bones.",
      "indices": [
-      6,
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "David asks God to let the bones He has crushed rejoice.",
+     "indices": [
+      6,
       12
      ]
     }
@@ -332,14 +386,19 @@
    "scripture": "Hide Your face from my sins and blot out all my iniquities.",
    "lines": [
     {
-     "text": "The psalm says, “Hide Your face from my sins and blot out all my iniquities.” — in Hebrew, “hastēr pānêkā mēḥăṭāʾāy wekol-ʿăwōnōtay meḥēh,” hide Your face from my sins, and all my guilt wipe out. Elsewhere David begged, “How long will You hide Your face from me?” (13:1). Here he asks God to hide His face, not from him, but from his sins. Look away from the sin; keep looking at me.",
+     "text": "David asks God to hide His face from his sins.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "David asks God to blot out all his iniquities.",
+     "indices": [
       6,
       7,
       8,
@@ -357,7 +416,7 @@
    "scripture": "Create in me a clean heart, O God, and renew a right spirit within me.",
    "lines": [
     {
-     "text": "The psalm says, “Create in me a clean heart, O God” — in Hebrew, “lēb ṭāhôr berāʾ-lî ʾĕlōhîm,” a pure heart create for me, O God. “Bārāʾ,” create, is used in the Bible only with God as the one acting. It is making something from nothing. David does not ask God to repair his old heart. He asks for a new one.",
+     "text": "David asks God to create in him a clean heart.",
      "indices": [
       0,
       1,
@@ -370,7 +429,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and renew a right spirit within me.” — in Hebrew, “werûaḥ nākôn ḥaddēsh beqirbî,” and a steadfast spirit make new inside me. “Nākôn” is firm, settled, steady. He had been unsteady and fallen. He asks for a spirit that stands firm.",
+     "text": "David asks God to renew a right spirit within him.",
      "indices": [
       8,
       9,
@@ -390,7 +449,7 @@
    "scripture": "Cast me not away from Your presence; take not Your Holy Spirit from me.",
    "lines": [
     {
-     "text": "The psalm says, “Cast me not away from Your presence” — in Hebrew, “ʾal-tashlîkēnî millefānêkā,” do not throw me away from before Your face. His worst fear is not punishment. It is being sent away from God.",
+     "text": "David asks God not to cast him away from His presence.",
      "indices": [
       0,
       1,
@@ -402,7 +461,7 @@
      ]
     },
     {
-     "text": "The psalm says, “take not Your Holy Spirit from me.” — in Hebrew, “werûaḥ qodshekā ʾal-tiqqaḥ mimmennî,” and the Spirit of Your holiness do not take from me. The Spirit of God had rested on him as king. He knows he does not deserve to keep that gift, so he pleads for it. Here the “right spirit” of 51:10 and the Holy Spirit stand side by side: God’s Spirit is what makes a human spirit steady.",
+     "text": "David asks God not to take His Holy Spirit from him.",
      "indices": [
       7,
       8,
@@ -422,7 +481,7 @@
    "scripture": "Restore to me the joy of Your salvation, and sustain me with a willing spirit.",
    "lines": [
     {
-     "text": "The psalm says, “Restore to me the joy of Your salvation” — in Hebrew, “hāshîbāh lî śeśôn yishʿekā,” bring back to me the gladness of Your rescue. He had known it before. Sin did not take away God’s salvation, but it took away the joy of it. “Shûb,” bring back, is the same root as “He restores my soul” (23:3).",
+     "text": "David asks God to restore to him the joy of His salvation.",
      "indices": [
       0,
       1,
@@ -435,7 +494,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and sustain me with a willing spirit.” — in Hebrew, “werûaḥ nedîbāh tismekēnî,” and with a generous spirit hold me up. “Nādîb” is free-hearted, giving gladly. He wants to obey not by force but gladly, and he knows he needs God to hold him up even in that.",
+     "text": "David asks God to sustain, hold up, him with a willing spirit.",
      "indices": [
       8,
       9,
@@ -455,7 +514,13 @@
    "scripture": "Then I will teach transgressors Your ways, and sinners will return to You.",
    "lines": [
     {
-     "text": "The psalm says, “Then I will teach transgressors Your ways” — in Hebrew, “ʾălammedāh fōsheʿîm derākêkā,” I will teach rebels Your ways. “Pōsheʿîm,” rebels, is from the same word as his own “transgressions” in 51:1. Once forgiven, the rebel becomes a teacher of rebels. He can say from experience how God forgives. Compare “therefore He shows sinners the way.” (25:8).",
+     "text": "Transgressors are those who break God's law.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "Then David will teach transgressors God's ways.",
      "indices": [
       0,
       1,
@@ -467,7 +532,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and sinners will return to You.” — in Hebrew, “weḥaṭṭāʾîm ʾēlêkā yāshûbû,” and sinners will turn back to You. The same verb as “restore” in 51:12. God turned David back; now David’s story turns others back.",
+     "text": "Then sinners will return to God.",
      "indices": [
       7,
       8,
@@ -486,12 +551,8 @@
    "scripture": "Deliver me from bloodguilt, O God, the God of my salvation, and my tongue will sing of Your righteousness.",
    "lines": [
     {
-     "text": "The psalm says, “Deliver me from bloodguilt, O God, the God of my salvation” — in Hebrew, “hatstsîlēnî middāmîm ʾĕlōhîm ʾĕlōhê teshûʿātî,” rescue me from bloods, O God, God of my rescue. “Dāmîm,” bloods, is guilt for blood that was shed. His sin had cost a life. He names it plainly, and still calls God “the God of my salvation.”",
+     "text": "God is the God of David's salvation.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
       4,
       5,
       6,
@@ -502,7 +563,22 @@
      ]
     },
     {
-     "text": "The psalm says, “and my tongue will sing of Your righteousness.” — in Hebrew, “terannēn leshônî tsidqātekā,” my tongue will shout for joy at Your righteousness. Strange: a guilty man singing of God’s righteousness. But God’s righteousness here is His faithfulness to keep His word and save. The just God is the one who forgives.",
+     "text": "Bloodguilt is the guilt of shedding blood.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "David asks God to deliver him from bloodguilt.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Then David's tongue will sing of God's righteousness.",
      "indices": [
       11,
       12,
@@ -523,13 +599,18 @@
    "scripture": "O Lord, open my lips, and my mouth will declare Your praise.",
    "lines": [
     {
-     "text": "The psalm says, “O Lord, open my lips, and my mouth will declare Your praise.” — in Hebrew, “ʾădōnāy śefātay tiftāḥ ûfî yaggîd tehillātekā,” Lord, open my lips, and my mouth will tell Your praise. Guilt had shut his mouth. He cannot even praise unless God opens it. Even worship is a gift of grace.",
+     "text": "David asks the Lord to open his lips.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Then David's mouth will declare the Lord's praise.",
+     "indices": [
       5,
       6,
       7,
@@ -548,7 +629,7 @@
    "scripture": "For You do not delight in sacrifice, or I would bring it; You take no pleasure in burnt offerings.",
    "lines": [
     {
-     "text": "The psalm says, “For You do not delight in sacrifice, or I would bring it” — in Hebrew, “kî lōʾ-taḥpōts zebaḥ weʾettēnāh,” for You do not want a sacrifice, or I would give it. If an animal could pay for this, David would gladly bring one. But no animal can pay for adultery and blood. Compare “Sacrifice and offering You did not desire” (40:6).",
+     "text": "God does not delight in sacrifice.",
      "indices": [
       0,
       1,
@@ -556,7 +637,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Otherwise David would bring it.",
+     "indices": [
       7,
       8,
       9,
@@ -565,7 +651,7 @@
      ]
     },
     {
-     "text": "The psalm says, “You take no pleasure in burnt offerings.” — in Hebrew, “ʿôlāh lōʾ tirtseh,” a burnt offering You will not accept. Not that offerings are wrong. Without a changed heart they are empty, as God said to His people in “Sacrifice a thank offering to God” (50:14).",
+     "text": "God takes no pleasure in burnt offerings.",
      "indices": [
       12,
       13,
@@ -585,7 +671,7 @@
    "scripture": "The sacrifices of God are a broken spirit; a broken and a contrite heart, O God, You will not despise.",
    "lines": [
     {
-     "text": "The psalm says, “The sacrifices of God are a broken spirit” — in Hebrew, “zibḥê ʾĕlōhîm rûaḥ nishbārāh,” the sacrifices God wants are a broken spirit. What God wants is a spirit broken of its pride — one that no longer defends itself. This is what David brings.",
+     "text": "The sacrifices of God are a broken spirit.",
      "indices": [
       0,
       1,
@@ -598,7 +684,13 @@
      ]
     },
     {
-     "text": "The psalm says, “a broken and a contrite heart, O God, You will not despise.” — in Hebrew, “lēb-nishbār wenidkeh ʾĕlōhîm lōʾ tibzeh,” a heart broken and crushed, O God, You will not despise. “Dākāh,” crushed, is the same root as “the bones You have crushed” (51:8). A crushed heart is not rejected. It is the very offering God receives. Compare “The LORD is near to the brokenhearted” (34:18).",
+     "text": "Contrite means sorry for sin.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "God will not despise a broken and contrite heart.",
      "indices": [
       8,
       9,
@@ -623,7 +715,13 @@
    "scripture": "In Your good pleasure, cause Zion to prosper; build up the walls of Jerusalem.",
    "lines": [
     {
-     "text": "The psalm says, “In Your good pleasure, cause Zion to prosper; build up the walls of Jerusalem.” — in Hebrew, “hêṭîbāh birtsônekā ʾet-tsiyyôn tibneh ḥômôt yerûshālāim,” do good in Your favor to Zion; build the walls of Jerusalem. The prayer widens from one man to the whole city. A king’s sin hurts his people. His forgiveness and their good belong together. Some think these last two verses were added when the city lay in ruins and the people prayed this psalm as their own.",
+     "text": "Zion is the hill where Jerusalem stands.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "David asks God in His good pleasure to cause Zion to prosper.",
      "indices": [
       0,
       1,
@@ -632,7 +730,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "David asks God to build up the walls of Jerusalem.",
+     "indices": [
       8,
       9,
       10,
@@ -650,7 +753,7 @@
    "scripture": "Then You will delight in righteous sacrifices, in whole burnt offerings; then bulls will be offered on Your altar.",
    "lines": [
     {
-     "text": "The psalm says, “Then You will delight in righteous sacrifices, in whole burnt offerings” — in Hebrew, “ʾāz taḥpōts zibḥê-tsedeq ʿôlāh wekālîl,” then You will want right sacrifices, burnt offering and whole offering. “Then” is the key word. Once the heart is broken and made new, offerings are welcome again. The same verb “delight” that was denied in 51:16 is now given. Compare “Offer the sacrifices of the righteous” (4:5).",
+     "text": "Then God will delight in righteous sacrifices.",
      "indices": [
       0,
       1,
@@ -658,7 +761,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Then God will delight in whole burnt offerings.",
+     "indices": [
       7,
       8,
       9,
@@ -666,7 +774,7 @@
      ]
     },
     {
-     "text": "The psalm says, “then bulls will be offered on Your altar.” — in Hebrew, “ʾāz yaʿălû ʿal-mizbaḥăkā fārîm,” then they will offer bulls on Your altar. Worship is restored. It began with a broken heart and ends with a full altar.",
+     "text": "Then bulls will be offered on God's altar.",
      "indices": [
       11,
       12,

@@ -8,7 +8,7 @@
    "scripture": "Paul came to Derbe and then to Lystra, where he found a disciple named Timothy, the son of a believing Jewish woman and a Greek father.",
    "lines": [
     {
-     "text": "Paul came to Derbe and then to Lystra — in Greek, “and also to Derbe and to Lystra,” so “then” is added by the translation.",
+     "text": "Paul came to Derbe and then to Lystra.",
      "indices": [
       0,
       1,
@@ -21,11 +21,7 @@
      ]
     },
     {
-     "text": "The name Timothy means “honoring God” in Greek.",
-     "indices": []
-    },
-    {
-     "text": "In Lystra there was a disciple named Timothy — in Greek, “and look, a certain disciple was there,” so “he found” is added by the translation.",
+     "text": "There Paul found a disciple named Timothy.",
      "indices": [
       8,
       9,
@@ -37,7 +33,7 @@
      ]
     },
     {
-     "text": "Timothy was the son of a believing Jewish woman and a Greek father.",
+     "text": "Timothy's mother was a Jewish believer.",
      "indices": [
       15,
       16,
@@ -45,7 +41,12 @@
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "Timothy's father was a Greek.",
+     "indices": [
       22,
       23,
       24,
@@ -61,7 +62,7 @@
    "scripture": "The brothers in Lystra and Iconium spoke well of him.",
    "lines": [
     {
-     "text": "The brothers in Lystra and Iconium spoke well of Timothy — in Greek, “Timothy was testified to,” the same word as the seven men in Jerusalem “confirmed to be full of the Spirit and wisdom” (6:3).",
+     "text": "The brothers in Lystra and Iconium spoke well of Timothy.",
      "indices": [
       0,
       1,
@@ -84,20 +85,20 @@
    "scripture": "Paul wanted Timothy to accompany him, so he took him and circumcised him on account of the Jews in that area, for they all knew that his father was a Greek.",
    "lines": [
     {
-     "text": "Paul wanted Timothy to go out with him — “so” is added by the translation.",
+     "text": "Paul wanted Timothy to travel with him.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
-      6
+      5
      ]
     },
     {
-     "text": "Paul took Timothy and circumcised him on account of the Jews in that area.",
+     "text": "Paul circumcised Timothy because of the Jews in that area.",
      "indices": [
+      6,
       7,
       8,
       9,
@@ -115,7 +116,7 @@
      ]
     },
     {
-     "text": "The Jews in that area all knew that Timothy’s father was a Greek.",
+     "text": "They all knew that Timothy's father was a Greek.",
      "indices": [
       21,
       22,
@@ -138,7 +139,7 @@
    "scripture": "As they went from town to town, they delivered the decisions handed down by the apostles and elders in Jerusalem for the people to obey.",
    "lines": [
     {
-     "text": "As Paul, Silas and Timothy went from town to town, they delivered the decisions of the apostles and elders in Jerusalem — in Greek, decisions is dogmata, the word behind English “dogma,” and handed down is “judged,” the same word as James saying, “It is my judgment” (15:19).",
+     "text": "They went from town to town.",
      "indices": [
       0,
       1,
@@ -146,7 +147,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "They gave the people the decisions of the apostles and elders in Jerusalem.",
+     "indices": [
       7,
       8,
       9,
@@ -163,7 +169,7 @@
      ]
     },
     {
-     "text": "The decisions were delivered for the people to obey — in Greek, “to guard,” and “the people” is added by the translation; the Greek says “to them.”",
+     "text": "The people were to obey them.",
      "indices": [
       20,
       21,
@@ -181,7 +187,7 @@
    "scripture": "So the churches were strengthened in the faith and grew daily in numbers.",
    "lines": [
     {
-     "text": "The churches were strengthened in the faith and grew in number every day — in Greek, strengthened is “made firm,” the same word as the lame man’s feet and ankles being “made strong” (3:7), and grew is “abounded.”",
+     "text": "So the churches were made strong in the faith.",
      "indices": [
       0,
       1,
@@ -190,7 +196,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "The churches grew in numbers every day.",
+     "indices": [
       8,
       9,
       10,
@@ -207,11 +218,7 @@
    "scripture": "After the Holy Spirit had prevented them from speaking the word in the province of Asia, they traveled through the region of Phrygia and Galatia.",
    "lines": [
     {
-     "text": "Asia here is the Roman province of Asia, in the west of what is now Turkey, not the continent.",
-     "indices": []
-    },
-    {
-     "text": "Paul and his companions were prevented by the Holy Spirit from speaking the word in the province of Asia — “after” is added by the translation, and in Greek, prevented is “forbidden.”",
+     "text": "The Holy Spirit kept them from speaking the word in the province of Asia.",
      "indices": [
       0,
       1,
@@ -232,7 +239,7 @@
      ]
     },
     {
-     "text": "Paul and his companions traveled through the region of Phrygia and Galatia — in Greek, “the Phrygian and Galatian country.”",
+     "text": "They traveled through the region of Phrygia and Galatia.",
      "indices": [
       16,
       17,
@@ -254,11 +261,7 @@
    "scripture": "And when they came to the border of Mysia, they tried to enter Bithynia, but the Spirit of Jesus would not permit them.",
    "lines": [
     {
-     "text": "Mysia and Bithynia were regions in the northwest of what is now Turkey; Bithynia lay along the Black Sea.",
-     "indices": []
-    },
-    {
-     "text": "When Paul and his companions came to the border of Mysia, they tried to go into Bithynia — in Greek, border is “down by,” and tried is the same word as Peter asking why they “test God” (15:10).",
+     "text": "They came to the border of Mysia.",
      "indices": [
       0,
       1,
@@ -268,7 +271,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "They tried to enter Bithynia.",
+     "indices": [
       9,
       10,
       11,
@@ -277,7 +285,7 @@
      ]
     },
     {
-     "text": "The Spirit of Jesus would not permit Paul and his companions to go into Bithynia.",
+     "text": "The Spirit of Jesus would not let them.",
      "indices": [
       14,
       15,
@@ -299,11 +307,7 @@
    "scripture": "So they passed by Mysia and went down to Troas.",
    "lines": [
     {
-     "text": "Troas was a port city on the Aegean Sea, in the northwest of what is now Turkey.",
-     "indices": []
-    },
-    {
-     "text": "Paul and his companions passed by Mysia and went down to Troas — “so” is added by the translation.",
+     "text": "So they passed by Mysia and went down to Troas.",
      "indices": [
       0,
       1,
@@ -326,11 +330,7 @@
    "scripture": "During the night, Paul had a vision of a man of Macedonia standing and pleading with him, “Come over to Macedonia and help us.”",
    "lines": [
     {
-     "text": "Macedonia was a Roman province in what is now northern Greece, across the Aegean Sea from Troas.",
-     "indices": []
-    },
-    {
-     "text": "During the night a vision appeared to Paul: a man of Macedonia was standing and pleading with him — in Greek, “a vision was seen by Paul,” and pleading is “urging,” from the same Greek root as the “encouragement” of the letter (15:31).",
+     "text": "During the night Paul had a vision.",
      "indices": [
       0,
       1,
@@ -338,7 +338,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "In the vision a man of Macedonia was standing and begging Paul.",
+     "indices": [
       7,
       8,
       9,
@@ -352,7 +357,7 @@
      ]
     },
     {
-     "text": "The man of Macedonia said, “Come over to Macedonia and help us.”",
+     "text": "The man asked Paul to come over to Macedonia and help them.",
      "indices": [
       17,
       18,
@@ -372,11 +377,7 @@
    "scripture": "As soon as Paul had seen the vision, we got ready to leave for Macedonia, concluding that God had called us to preach the gospel to them.",
    "lines": [
     {
-     "text": "From here the account of Paul’s journey is told with “we” instead of “they.”",
-     "indices": []
-    },
-    {
-     "text": "As soon as Paul had seen the vision, the narrator says, “we got ready to leave for Macedonia” — in Greek, “he saw the vision,” and got ready is “sought.”",
+     "text": "Paul saw the vision.",
      "indices": [
       0,
       1,
@@ -385,7 +386,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "At once Paul and his companions got ready to leave for Macedonia.",
+     "indices": [
       8,
       9,
       10,
@@ -396,7 +402,7 @@
      ]
     },
     {
-     "text": "The narrator says they were “concluding that God had called us to preach the gospel to them” — concluding is the same Greek word as Saul “proving” that Jesus is the Christ (9:22), and called is the same word as the Holy Spirit saying, “for the work to which I have called them” (13:2).",
+     "text": "They were sure God had called them to preach the good news there.",
      "indices": [
       15,
       16,
@@ -421,11 +427,7 @@
    "scripture": "We sailed from Troas straight to Samothrace, and the following day on to Neapolis.",
    "lines": [
     {
-     "text": "Samothrace is an island in the northern Aegean Sea; Neapolis, meaning “New City,” was the port for Philippi, now Kavala in Greece.",
-     "indices": []
-    },
-    {
-     "text": "The narrator says, “We sailed from Troas straight to Samothrace, and the following day on to Neapolis” — in Greek, straight is “ran a straight course.”",
+     "text": "They sailed from Troas straight to Samothrace.",
      "indices": [
       0,
       1,
@@ -433,7 +435,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "The next day they went on to Neapolis.",
+     "indices": [
       7,
       8,
       9,
@@ -452,26 +459,32 @@
    "scripture": "From there we went to the Roman colony of Philippi, the leading city of that district of Macedonia. And we stayed there several days.",
    "lines": [
     {
-     "text": "A Roman colony was a city settled by Roman citizens and governed under Roman law; Philippi was named after Philip, the father of Alexander the Great.",
-     "indices": []
-    },
-    {
-     "text": "The narrator says, “From there we went to the Roman colony of Philippi” — “we went” and “Roman” are added by the translation; the Greek says “and from there to Philippi, … a colony.”",
+     "text": "From there they went to Philippi.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
-      6,
-      7,
       8,
       9
      ]
     },
     {
-     "text": "The narrator calls Philippi “the leading city of that district of Macedonia” — in Greek, “a first city of the part of Macedonia.”",
+     "text": "A Roman colony was a town settled by Roman citizens.",
+     "indices": [
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Philippi was a Roman colony.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "Philippi was the leading city of that part of Macedonia.",
      "indices": [
       10,
       11,
@@ -484,7 +497,7 @@
      ]
     },
     {
-     "text": "The narrator says, “And we stayed there several days” — stayed is the same Greek word as Paul and Barnabas who “remained” in Antioch (15:35).",
+     "text": "They stayed there several days.",
      "indices": [
       18,
       19,
@@ -503,7 +516,7 @@
    "scripture": "On the Sabbath we went outside the city gate along the river, where it was customary to find a place of prayer. After sitting down, we spoke to the women who had gathered there.",
    "lines": [
     {
-     "text": "The narrator says, “On the Sabbath we went outside the city gate along the river” — “city” is added by the translation; the Greek says “outside the gate.”",
+     "text": "On the Sabbath they went outside the city gate to the river.",
      "indices": [
       0,
       1,
@@ -520,7 +533,7 @@
      ]
     },
     {
-     "text": "By the river, the narrator says, was “where it was customary to find a place of prayer” — in Greek, “where we supposed a place of prayer to be,” from a word that also means to hold as a custom.",
+     "text": "They expected to find a place of prayer there.",
      "indices": [
       12,
       13,
@@ -535,11 +548,16 @@
      ]
     },
     {
-     "text": "The narrator says, “After sitting down, we spoke to the women who had gathered there” — “there” is added by the translation.",
+     "text": "They sat down.",
      "indices": [
       22,
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "They spoke to the women who had gathered there.",
+     "indices": [
       25,
       26,
       27,
@@ -560,11 +578,7 @@
    "scripture": "Among those listening was a woman named Lydia, a dealer in purple cloth from the city of Thyatira, who was a worshiper of God. The Lord opened her heart to respond to Paul’s message.",
    "lines": [
     {
-     "text": "Thyatira is a city in western Turkey, now called Akhisar, in the region once called Lydia; purple cloth was dyed with a costly purple dye.",
-     "indices": []
-    },
-    {
-     "text": "Among the women listening was a woman named Lydia, a dealer in purple cloth from the city of Thyatira — “among those” is added by the translation; the Greek says “and a certain woman … was listening.”",
+     "text": "A woman named Lydia was listening.",
      "indices": [
       0,
       1,
@@ -573,12 +587,22 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Lydia sold purple cloth.",
+     "indices": [
       8,
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "Lydia was from the city of Thyatira.",
+     "indices": [
       13,
       14,
       15,
@@ -587,7 +611,7 @@
      ]
     },
     {
-     "text": "Lydia was a worshiper of God — in Greek, the same word as the “devout” converts who followed Paul and Barnabas in Pisidian Antioch (13:43).",
+     "text": "Lydia worshiped God.",
      "indices": [
       18,
       19,
@@ -598,7 +622,7 @@
      ]
     },
     {
-     "text": "The Lord opened Lydia’s heart to respond to Paul’s message — in Greek, “opened up,” the same word as Jesus who “opened their minds to understand the Scriptures” (Luke 24:45), and respond is “pay attention to the things spoken by Paul.”",
+     "text": "The Lord opened her heart to respond to Paul's message.",
      "indices": [
       24,
       25,
@@ -621,7 +645,7 @@
    "scripture": "And when she and her household had been baptized, she urged us, “If you consider me a believer in the Lord, come and stay at my house.” And she persuaded us.",
    "lines": [
     {
-     "text": "When Lydia and her household had been baptized, Lydia urged Paul and his companions — urged is the same Greek word as the man of Macedonia “pleading” (16:9).",
+     "text": "Lydia and her household were baptized.",
      "indices": [
       0,
       1,
@@ -631,24 +655,15 @@
       5,
       6,
       7,
-      8,
-      9,
-      10,
-      11
+      8
      ]
     },
     {
-     "text": "Lydia said, “If you consider me a believer in the Lord, come and stay at my house” — in Greek, “if you have judged me to be faithful to the Lord, come into my house and stay.”",
+     "text": "Lydia begged Paul and his companions to come and stay at her house.",
      "indices": [
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
+      9,
+      10,
+      11,
       21,
       22,
       23,
@@ -658,7 +673,21 @@
      ]
     },
     {
-     "text": "The narrator says, “And she persuaded us” — in Greek, persuaded is “compelled,” the same word as the two disciples who “urged” Jesus to stay with them at Emmaus (Luke 24:29).",
+     "text": "She asked this if they judged her a believer in the Lord.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "She persuaded them.",
      "indices": [
       27,
       28,
@@ -675,11 +704,7 @@
    "scripture": "One day as we were going to the place of prayer, we were met by a slave girl with a spirit of divination, who earned a large income for her masters by fortune-telling.",
    "lines": [
     {
-     "text": "In Greek myth, Python was the serpent of Delphi, the place of the famous oracle where people went to have the future told.",
-     "indices": []
-    },
-    {
-     "text": "The narrator says, “One day as we were going to the place of prayer, we were met by a slave girl” — “one day” is added by the translation; the Greek says “it happened,” and slave girl is “young servant girl.”",
+     "text": "One day they were going to the place of prayer.",
      "indices": [
       0,
       1,
@@ -691,19 +716,25 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Divination is telling the future by an evil spirit.",
+     "indices": [
+      22
+     ]
+    },
+    {
+     "text": "A slave girl with a spirit of divination met them.",
+     "indices": [
       11,
       12,
       13,
       14,
       15,
       16,
-      17
-     ]
-    },
-    {
-     "text": "The slave girl had a spirit of divination — in Greek, “a spirit, a python.”",
-     "indices": [
+      17,
       18,
       19,
       20,
@@ -712,7 +743,7 @@
      ]
     },
     {
-     "text": "The slave girl earned a large income for her masters by fortune-telling — in Greek, income is “work” or “business,” and masters is “lords.”",
+     "text": "She earned much money for her masters by telling fortunes.",
      "indices": [
       23,
       24,
@@ -736,7 +767,7 @@
    "scripture": "This girl followed Paul and the rest of us, shouting, “These men are servants of the Most High God, who are proclaiming to you the way of salvation!”",
    "lines": [
     {
-     "text": "The slave girl followed Paul and the rest of the group, shouting — “the rest of” is added by the translation; the Greek says “Paul and us,” and shouting is “crying out.”",
+     "text": "This girl followed Paul and the others.",
      "indices": [
       0,
       1,
@@ -746,13 +777,13 @@
       5,
       6,
       7,
-      8,
-      9
+      8
      ]
     },
     {
-     "text": "The slave girl shouted, “These men are servants of the Most High God, who are proclaiming to you the way of salvation!” — in Greek, servants is “slaves,” and the Greek says “a way of salvation.”",
+     "text": "She shouted that these men were servants of the Most High God.",
      "indices": [
+      9,
       10,
       11,
       12,
@@ -761,7 +792,12 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "She shouted that they were telling the way of salvation.",
+     "indices": [
       19,
       20,
       21,
@@ -782,7 +818,7 @@
    "scripture": "She continued this for many days. Eventually Paul grew so aggravated that he turned and said to the spirit, “In the name of Jesus Christ I command you to come out of her!” And the spirit left her at that very moment.",
    "lines": [
     {
-     "text": "The slave girl continued this for many days.",
+     "text": "She kept doing this for many days.",
      "indices": [
       0,
       1,
@@ -793,13 +829,18 @@
      ]
     },
     {
-     "text": "Eventually Paul grew so aggravated that he turned and said to the spirit — “eventually” is added by the translation, and aggravated is the same Greek word as the leaders who were “greatly disturbed” (4:2).",
+     "text": "At last Paul became very troubled.",
      "indices": [
       6,
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Paul turned and spoke to the spirit.",
+     "indices": [
       11,
       12,
       13,
@@ -811,7 +852,7 @@
      ]
     },
     {
-     "text": "Paul said to the spirit, “In the name of Jesus Christ I command you to come out of her!”",
+     "text": "In the name of Jesus Christ, Paul commanded the spirit to come out of her.",
      "indices": [
       19,
       20,
@@ -830,7 +871,7 @@
      ]
     },
     {
-     "text": "The spirit left the slave girl at that very moment — in Greek, “it came out in that very hour.”",
+     "text": "At that very moment the spirit left her.",
      "indices": [
       33,
       34,
@@ -852,7 +893,7 @@
    "scripture": "When the girl’s owners saw that their hope of making money was gone, they seized Paul and Silas and dragged them before the authorities in the marketplace.",
    "lines": [
     {
-     "text": "The slave girl’s owners saw that their hope of making money was gone — in Greek, owners is “lords,” making money is “their business,” and gone is “came out,” the same word as the spirit that “came out” of her (16:18).",
+     "text": "The girl's owners saw that their hope of making money was gone.",
      "indices": [
       0,
       1,
@@ -870,13 +911,18 @@
      ]
     },
     {
-     "text": "The slave girl’s owners seized Paul and Silas and dragged them before the authorities in the marketplace — in Greek, authorities is “rulers.”",
+     "text": "They grabbed Paul and Silas.",
      "indices": [
       13,
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "They dragged them before the rulers in the marketplace.",
+     "indices": [
       18,
       19,
       20,
@@ -898,25 +944,36 @@
    "scripture": "They brought them to the magistrates and said, “These men are Jews and are throwing our city into turmoil by promoting customs that are unlawful for us Romans to adopt or practice.”",
    "lines": [
     {
-     "text": "The slave girl’s owners brought Paul and Silas to the magistrates and said — in Greek, magistrates is “generals,” the title of the chief officials of the city.",
+     "text": "Magistrates were city judges.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "They brought Paul and Silas to the magistrates.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
-      6,
-      7
+      5
      ]
     },
     {
-     "text": "The slave girl’s owners said, “These men are Jews and are throwing our city into turmoil” — in Greek, “being Jews” comes after “our city.”",
+     "text": "They said these men were Jews.",
      "indices": [
+      6,
+      7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "They said these men were throwing the city into turmoil.",
+     "indices": [
       12,
       13,
       14,
@@ -927,7 +984,7 @@
      ]
     },
     {
-     "text": "The owners went on, “by promoting customs that are unlawful for us Romans to adopt or practice” — in Greek, “and they proclaim customs,” the same word as the slave girl shouting that these men are “proclaiming to you the way of salvation” (16:17).",
+     "text": "They said these men taught customs that Romans may not accept or practice.",
      "indices": [
       19,
       20,
@@ -953,7 +1010,7 @@
    "scripture": "The crowd joined in the attack against Paul and Silas, and the magistrates ordered that they be stripped and beaten with rods.",
    "lines": [
     {
-     "text": "The crowd joined in the attack against Paul and Silas — in Greek, “the crowd rose up together against them.”",
+     "text": "The crowd joined the attack against Paul and Silas.",
      "indices": [
       0,
       1,
@@ -968,7 +1025,7 @@
      ]
     },
     {
-     "text": "The magistrates ordered that Paul and Silas be stripped and beaten with rods — in Greek, “the generals, tearing off their garments, ordered them beaten with rods.”",
+     "text": "The magistrates ordered them stripped and beaten with rods.",
      "indices": [
       10,
       11,
@@ -993,7 +1050,7 @@
    "scripture": "And after striking them with many blows, they threw them into prison and ordered the jailer to guard them securely.",
    "lines": [
     {
-     "text": "After many blows were laid on Paul and Silas, the two were thrown into prison — in Greek, “laying many blows on them, they threw them into prison.”",
+     "text": "They beat Paul and Silas with many blows.",
      "indices": [
       0,
       1,
@@ -1001,7 +1058,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "They threw them into prison.",
+     "indices": [
       7,
       8,
       9,
@@ -1010,7 +1072,7 @@
      ]
     },
     {
-     "text": "The jailer was ordered to guard Paul and Silas securely — ordered is the same Greek word as Paul saying to the spirit, “I command you” (16:18), and securely is the same word as Peter’s “know with certainty” (2:36).",
+     "text": "They ordered the jailer to guard them carefully.",
      "indices": [
       12,
       13,
@@ -1031,12 +1093,17 @@
    "scripture": "On receiving this order, he placed them in the inner cell and fastened their feet in the stocks.",
    "lines": [
     {
-     "text": "On receiving this order, the jailer placed Paul and Silas in the inner cell — in Greek, placed is “threw,” and inner cell is “the inner prison.”",
+     "text": "The jailer received this order.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "He put them in the inner cell.",
+     "indices": [
       4,
       5,
       6,
@@ -1047,7 +1114,13 @@
      ]
     },
     {
-     "text": "The jailer fastened the feet of Paul and Silas in the stocks — fastened is from the same Greek root as “securely” (16:23), and stocks is “the wood,” the same word as the “tree” of 5:30.",
+     "text": "Stocks were wooden frames that held a prisoner's feet.",
+     "indices": [
+      17
+     ]
+    },
+    {
+     "text": "He fastened their feet in the stocks.",
      "indices": [
       11,
       12,
@@ -1067,7 +1140,7 @@
    "scripture": "About midnight Paul and Silas were praying and singing hymns to God, and the other prisoners were listening to them.",
    "lines": [
     {
-     "text": "About midnight Paul and Silas were praying and singing hymns to God — in Greek, “praying, they were singing hymns to God.”",
+     "text": "About midnight Paul and Silas were praying.",
      "indices": [
       0,
       1,
@@ -1075,7 +1148,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "They were singing hymns to God.",
+     "indices": [
       7,
       8,
       9,
@@ -1084,7 +1162,7 @@
      ]
     },
     {
-     "text": "The other prisoners were listening to Paul and Silas — “other” is added by the translation; the Greek says “the prisoners,” and listening is “listening closely.”",
+     "text": "The other prisoners were listening to them.",
      "indices": [
       12,
       13,
@@ -1105,7 +1183,7 @@
    "scripture": "Suddenly a strong earthquake shook the foundations of the prison. At once all the doors flew open and everyone’s chains came loose.",
    "lines": [
     {
-     "text": "Suddenly a strong earthquake shook the foundations of the prison — in Greek, “a great earthquake happened, so that the foundations of the prison were shaken,” the same word as when, after the believers had prayed, “their meeting place was shaken” (4:31).",
+     "text": "Suddenly a strong earthquake shook the foundations of the prison.",
      "indices": [
       0,
       1,
@@ -1120,7 +1198,7 @@
      ]
     },
     {
-     "text": "At once all the prison doors flew open and the chains of every prisoner came loose — in Greek, “were opened,” and came loose is “were unfastened.”",
+     "text": "At once all the doors flew open.",
      "indices": [
       10,
       11,
@@ -1128,7 +1206,12 @@
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "Everyone's chains came loose.",
+     "indices": [
       17,
       18,
       19,
@@ -1145,7 +1228,7 @@
    "scripture": "When the jailer woke up and saw the prison doors open, he drew his sword and was about to kill himself, presuming that the prisoners had escaped.",
    "lines": [
     {
-     "text": "The jailer woke up and saw the prison doors open — in Greek, “having become awake.”",
+     "text": "The jailer woke up and saw the prison doors open.",
      "indices": [
       0,
       1,
@@ -1161,7 +1244,18 @@
      ]
     },
     {
-     "text": "The jailer drew his sword and was about to kill himself — in Greek, “the sword.”",
+     "text": "He thought the prisoners had escaped.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "He drew his sword to kill himself.",
      "indices": [
       11,
       12,
@@ -1174,17 +1268,6 @@
       19,
       20
      ]
-    },
-    {
-     "text": "The jailer was presuming that the prisoners had escaped — presuming is the same Greek word as “where we supposed a place of prayer to be” (16:13).",
-     "indices": [
-      21,
-      22,
-      23,
-      24,
-      25,
-      26
-     ]
     }
    ]
   },
@@ -1195,7 +1278,7 @@
    "scripture": "But Paul called out in a loud voice, “Do not harm yourself! We are all here!”",
    "lines": [
     {
-     "text": "Paul called out in a loud voice to the jailer — in Greek, loud is “great.”",
+     "text": "Paul called out in a loud voice.",
      "indices": [
       0,
       1,
@@ -1208,12 +1291,17 @@
      ]
     },
     {
-     "text": "Paul said, “Do not harm yourself! We are all here!” — in Greek, “do nothing bad to yourself, for we are all here.”",
+     "text": "Paul told the jailer not to harm himself.",
      "indices": [
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Paul said they were all there.",
+     "indices": [
       12,
       13,
       14,
@@ -1229,7 +1317,7 @@
    "scripture": "Calling for lights, the jailer rushed in and fell trembling before Paul and Silas.",
    "lines": [
     {
-     "text": "Calling for lights, the jailer rushed in — in Greek, “asking for lights, he leaped in”; “the jailer” is added by the translation.",
+     "text": "The jailer called for lights and rushed in.",
      "indices": [
       0,
       1,
@@ -1241,7 +1329,7 @@
      ]
     },
     {
-     "text": "The jailer fell trembling before Paul and Silas — in Greek, “becoming trembling,” the same word as in Stephen’s words, “Moses trembled with fear” (7:32).",
+     "text": "He fell trembling before Paul and Silas.",
      "indices": [
       7,
       8,
@@ -1261,20 +1349,20 @@
    "scripture": "Then he brought them out and asked, “Sirs, what must I do to be saved?”",
    "lines": [
     {
-     "text": "The jailer brought Paul and Silas out and asked them a question.",
+     "text": "Then he brought them out.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
-      5,
-      6
+      4
      ]
     },
     {
-     "text": "The jailer asked, “Sirs, what must I do to be saved?” — in Greek, sirs is “lords,” the same word as the slave girl’s “masters” (16:16).",
+     "text": "He asked, \"Sirs, what must I do to be saved?\"",
      "indices": [
+      5,
+      6,
       7,
       8,
       9,
@@ -1294,20 +1382,20 @@
    "scripture": "They replied, “Believe in the Lord Jesus and you will be saved, you and your household.”",
    "lines": [
     {
-     "text": "Paul and Silas replied to the jailer.",
+     "text": "Paul and Silas told him to believe in the Lord Jesus.",
      "indices": [
       0,
-      1
-     ]
-    },
-    {
-     "text": "Paul and Silas said, “Believe in the Lord Jesus and you will be saved, you and your household” — in Greek, household is “house,” as when the angel told Cornelius “you and all your household will be saved” (11:14).",
-     "indices": [
+      1,
       2,
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Then he would be saved, he and his household.",
+     "indices": [
       7,
       8,
       9,
@@ -1328,7 +1416,7 @@
    "scripture": "Then Paul and Silas spoke the word of the Lord to him and to everyone in his house.",
    "lines": [
     {
-     "text": "Paul and Silas spoke the word of the Lord to the jailer and to everyone in his house — “Paul and Silas” is added by the translation; the Greek says “they spoke.”",
+     "text": "Paul and Silas spoke the word of the Lord to him.",
      "indices": [
       0,
       1,
@@ -1341,7 +1429,12 @@
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "They spoke it to everyone in his house.",
+     "indices": [
       12,
       13,
       14,
@@ -1359,7 +1452,7 @@
    "scripture": "At that hour of the night, the jailer took them and washed their wounds. And without delay, he and all his household were baptized.",
    "lines": [
     {
-     "text": "At that hour of the night, the jailer took Paul and Silas and washed their wounds — in Greek, “washed them from the blows,” the same word as the “many blows” laid on them (16:23).",
+     "text": "At that hour of the night the jailer washed their wounds.",
      "indices": [
       0,
       1,
@@ -1378,7 +1471,7 @@
      ]
     },
     {
-     "text": "Without delay, the jailer and all his household were baptized — “household” is added by the translation; the Greek says “he and all his.”",
+     "text": "At once he and all his household were baptized.",
      "indices": [
       14,
       15,
@@ -1401,7 +1494,7 @@
    "scripture": "Then he brought them into his home and set a meal before them. So he and all his household rejoiced that they had come to believe in God.",
    "lines": [
     {
-     "text": "The jailer brought Paul and Silas into his home and set a meal before them — in Greek, “set a table.”",
+     "text": "He brought them into his home.",
      "indices": [
       0,
       1,
@@ -1409,7 +1502,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "He set a meal before them.",
+     "indices": [
       7,
       8,
       9,
@@ -1419,7 +1517,7 @@
      ]
     },
     {
-     "text": "The jailer and all his household rejoiced that they had come to believe in God — in Greek, “he rejoiced with all his household, having believed in God,” and rejoiced is the same word as “my tongue rejoices” (2:26).",
+     "text": "He and all his household rejoiced that they had come to believe in God.",
      "indices": [
       13,
       14,
@@ -1447,7 +1545,7 @@
    "scripture": "When daylight came, the magistrates sent their officers with the order: “Release those men.”",
    "lines": [
     {
-     "text": "When daylight came, the magistrates sent their officers — in Greek, officers is “rod-bearers,” officials who carried rods as a sign of authority.",
+     "text": "When daylight came, the magistrates sent their officers.",
      "indices": [
       0,
       1,
@@ -1460,7 +1558,7 @@
      ]
     },
     {
-     "text": "The magistrates sent the order, “Release those men” — in Greek, “saying, release those men”; “with the order” is added by the translation.",
+     "text": "The officers had the order to let those men go.",
      "indices": [
       8,
       9,
@@ -1479,17 +1577,12 @@
    "scripture": "The jailer informed Paul: “The magistrates have sent orders to release you. Now you may go on your way in peace.”",
    "lines": [
     {
-     "text": "The jailer informed Paul — in Greek, “reported these words to Paul.”",
+     "text": "The jailer told Paul that the magistrates had ordered them released.",
      "indices": [
       0,
       1,
       2,
-      3
-     ]
-    },
-    {
-     "text": "The jailer said, “The magistrates have sent orders to release you” — “orders” is added by the translation; the Greek says “the generals have sent, that you be released.”",
-     "indices": [
+      3,
       4,
       5,
       6,
@@ -1501,7 +1594,7 @@
      ]
     },
     {
-     "text": "The jailer said, “Now you may go on your way in peace” — in Greek, “now then, coming out, go in peace,” as when the brothers in Antioch “sent them off in peace” (15:33).",
+     "text": "The jailer said they could now go in peace.",
      "indices": [
       12,
       13,
@@ -1523,11 +1616,7 @@
    "scripture": "But Paul said to the officers, “They beat us publicly without a trial and threw us into prison, even though we are Roman citizens. And now do they want to send us away secretly? Absolutely not! Let them come themselves and escort us out!”",
    "lines": [
     {
-     "text": "Roman law forbade beating a Roman citizen without a trial.",
-     "indices": []
-    },
-    {
-     "text": "Paul spoke to the officers — in Greek, “Paul said to them.”",
+     "text": "But Paul spoke to the officers.",
      "indices": [
       0,
       1,
@@ -1538,7 +1627,7 @@
      ]
     },
     {
-     "text": "Paul said of the magistrates, “They beat us publicly without a trial and threw us into prison, even though we are Roman citizens” — in Greek, “uncondemned men, being Romans.”",
+     "text": "The magistrates had beaten Paul and Silas in public without a trial.",
      "indices": [
       6,
       7,
@@ -1546,12 +1635,22 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "They had thrown them into prison.",
+     "indices": [
       13,
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "Paul and Silas were Roman citizens.",
+     "indices": [
       18,
       19,
       20,
@@ -1561,7 +1660,7 @@
      ]
     },
     {
-     "text": "Paul asked, “And now do they want to send us away secretly?” — “want to” is added by the translation; in Greek, “and now they are throwing us out secretly,” from the same root as Paul’s words “threw us into prison.”",
+     "text": "Paul asked if now they wanted to send them away secretly.",
      "indices": [
       24,
       25,
@@ -1576,10 +1675,15 @@
      ]
     },
     {
-     "text": "Paul said, “Absolutely not! Let them come themselves and escort us out!” — in Greek, “no indeed, but let them come themselves and lead us out.”",
+     "text": "Paul said no.",
      "indices": [
       34,
-      35,
+      35
+     ]
+    },
+    {
+     "text": "Paul said the magistrates must come and lead them out themselves.",
+     "indices": [
       36,
       37,
       38,
@@ -1599,7 +1703,7 @@
    "scripture": "So the officers relayed this message to the magistrates, who were alarmed to hear that Paul and Silas were Roman citizens.",
    "lines": [
     {
-     "text": "The officers relayed this message to the magistrates — in Greek, “the rod-bearers reported these words to the generals”; “so” is added by the translation.",
+     "text": "The officers told this to the magistrates.",
      "indices": [
       0,
       1,
@@ -1613,7 +1717,7 @@
      ]
     },
     {
-     "text": "The magistrates were alarmed to hear that Paul and Silas were Roman citizens — in Greek, alarmed is “afraid,” and the Greek says “that they are Romans.”",
+     "text": "The magistrates were alarmed to hear that Paul and Silas were Roman citizens.",
      "indices": [
       9,
       10,
@@ -1638,7 +1742,7 @@
    "scripture": "They came to appease them and led them out, requesting that they leave the city.",
    "lines": [
     {
-     "text": "The magistrates came to appease Paul and Silas — in Greek, appease is “pleaded with,” the same word as the man of Macedonia “pleading” (16:9).",
+     "text": "The magistrates came and calmed Paul and Silas.",
      "indices": [
       0,
       1,
@@ -1648,12 +1752,17 @@
      ]
     },
     {
-     "text": "The magistrates led Paul and Silas out, requesting that they leave the city — led out is the same Greek word as Paul’s “let them come themselves and lead us out” (16:37), and requesting is “kept asking.”",
+     "text": "They led them out.",
      "indices": [
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "They asked them to leave the city.",
+     "indices": [
       9,
       10,
       11,
@@ -1671,7 +1780,7 @@
    "scripture": "After Paul and Silas came out of the prison, they went to Lydia’s house to see the brothers and encourage them. Then they left the city.",
    "lines": [
     {
-     "text": "After Paul and Silas came out of the prison, the two went to Lydia’s house — “house” is added by the translation; the Greek says “went in to Lydia.”",
+     "text": "Paul and Silas came out of the prison.",
      "indices": [
       0,
       1,
@@ -1681,17 +1790,22 @@
       5,
       6,
       7,
-      8,
-      9,
-      10,
-      11,
-      12
+      8
      ]
     },
     {
-     "text": "Paul and Silas saw the brothers and encouraged them — encourage is the same Greek word as the magistrates who “pleaded with” Paul and Silas (16:39).",
+     "text": "They went to Lydia's house.",
      "indices": [
-      13,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "They saw the brothers and encouraged them.",
+     "indices": [
       14,
       15,
       16,
@@ -1702,7 +1816,7 @@
      ]
     },
     {
-     "text": "Then Paul and Silas left the city — in Greek, “they went out”; “the city” is added by the translation.",
+     "text": "Then they left the city.",
      "indices": [
       21,
       22,

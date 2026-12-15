@@ -8,11 +8,32 @@
    "scripture": "For the choirmaster. To the tune of “The Lily of the Covenant.” A Miktam of David for instruction. When he fought Aram-naharaim and Aram-zobah, and Joab returned and struck down 12,000 Edomites in the Valley of Salt.",
    "lines": [
     {
-     "text": "The psalm’s title says, “For the choirmaster. To the tune of ‘The Lily of the Covenant.’ A Miktam of David for instruction.” — in Hebrew, “lamnatstsēaḥ ʿal-shûshan ʿēdût miktām ledāwid lelammēd,” for the leader, on “Lily of testimony,” a Miktam of David, to teach. “Lelammēd” is to teach. This song was meant to be learned, perhaps by the soldiers themselves.",
+     "text": "This psalm is a Miktam of David, a kind of psalm.",
+     "indices": [
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "It is for instruction, for teaching.",
+     "indices": [
+      16,
+      17
+     ]
+    },
+    {
+     "text": "It was given to the choirmaster, the leader of the singers.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "It is sung to the tune of \"The Lily of the Covenant.\"",
+     "indices": [
       3,
       4,
       5,
@@ -21,34 +42,48 @@
       8,
       9,
       10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17
+      11
      ]
     },
     {
-     "text": "The psalm’s title says, “When he fought Aram-naharaim and Aram-zobah, and Joab returned and struck down 12,000 Edomites in the Valley of Salt.” — in Hebrew, “behatstsôtô ʾet ʾăram nahărayim weʾet-ʾăram tsôbāh wayyāshob yôʾāb wayyak ʾet-ʾĕdôm begêʾ-melaḥ shenêm ʿāśār ʾālep,” when he fought with Aram of the two rivers and Aram Zobah, and Joab turned back and struck Edom in the Valley of Salt, twelve thousand. While David fought in the north, Edom attacked from the south. The psalm begins in that crisis and ends in victory.",
+     "text": "Aram-naharaim and Aram-zobah were enemy lands.",
+     "indices": [
+      21,
+      22,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "David wrote it when he fought Aram-naharaim and Aram-zobah.",
      "indices": [
       18,
       19,
       20,
-      21,
-      22,
-      23,
-      24,
-      25,
+      23
+     ]
+    },
+    {
+     "text": "Joab was the commander of David's army.",
+     "indices": [
+      27
+     ]
+    },
+    {
+     "text": "The Edomites were people from Edom.",
+     "indices": [
+      33
+     ]
+    },
+    {
+     "text": "Joab returned and struck down 12,000 Edomites in the Valley of Salt.",
+     "indices": [
       26,
-      27,
       28,
       29,
       30,
       31,
       32,
-      33,
       34,
       35,
       36,
@@ -65,14 +100,19 @@
    "scripture": "You have rejected us, O God; You have broken us; You have been angry; restore us!",
    "lines": [
     {
-     "text": "The psalm says, “You have rejected us, O God; You have broken us” — in Hebrew, “ʾĕlōhîm zenaḥtānû peratstānû,” God, You cast us off, You broke through us. “Pārats” is to break through, like a breach in a wall. A defeat had come. David does not blame chance or the enemy. He says God allowed it.",
+     "text": "God has rejected His people.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "God has broken them.",
+     "indices": [
       6,
       7,
       8,
@@ -80,12 +120,17 @@
      ]
     },
     {
-     "text": "The psalm says, “You have been angry; restore us!” — in Hebrew, “ʾānaptā teshôbēb lānû,” You were angry; turn back to us. The same God who struck can restore. So he brings the trouble to God, not away from Him.",
+     "text": "God has been angry.",
      "indices": [
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "His people ask God to restore them!",
+     "indices": [
       14,
       15
      ]
@@ -99,7 +144,7 @@
    "scripture": "You have shaken the land and torn it open. Heal its fractures, for it is quaking.",
    "lines": [
     {
-     "text": "The psalm says, “You have shaken the land and torn it open.” — in Hebrew, “hirʿashtāh ʾerets petsamtāh,” You made the land quake, You split it open. The defeat felt like an earthquake. The whole nation was cracked.",
+     "text": "God has shaken the land and torn it open.",
      "indices": [
       0,
       1,
@@ -113,7 +158,13 @@
      ]
     },
     {
-     "text": "The psalm says, “Heal its fractures, for it is quaking.” — in Hebrew, “repāh shebārêhā kî-māṭāh,” heal its breaks, for it totters. “Rāpāʾ” is to heal, as a doctor heals. Only the One who shook the land can mend it.",
+     "text": "Fractures are cracks.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "His people ask God to heal its fractures, for it is quaking.",
      "indices": [
       9,
       10,
@@ -133,7 +184,7 @@
    "scripture": "You have shown Your people hardship; we are staggered from the wine You made us drink.",
    "lines": [
     {
-     "text": "The psalm says, “You have shown Your people hardship” — in Hebrew, “hirʾîtāh ʿammekā qāshāh,” You made Your people see hard things. They are still “Your people.” Even in hardship, they belong to God.",
+     "text": "God has shown His people hardship.",
      "indices": [
       0,
       1,
@@ -144,18 +195,29 @@
      ]
     },
     {
-     "text": "The psalm says, “we are staggered from the wine You made us drink.” — in Hebrew, “hishqîtānû yayin tarʿēlāh,” You gave us wine of reeling to drink. “Tarʿēlāh” is staggering. The defeat left them dizzy like drunk men. The cup of God’s anger is a picture for judgment.",
+     "text": "God made His people drink wine.",
      "indices": [
-      6,
-      7,
-      8,
-      9,
       10,
       11,
       12,
       13,
       14,
       15
+     ]
+    },
+    {
+     "text": "Staggered means made to stumble.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "They are staggered from the wine.",
+     "indices": [
+      6,
+      7,
+      8,
+      9
      ]
     }
    ]
@@ -168,7 +230,13 @@
    "scripture": "You have raised a banner for those who fear You, that they may flee the bow. Selah Respond and save us with Your right hand, that Your beloved may be delivered.",
    "lines": [
     {
-     "text": "The psalm says, “You have raised a banner for those who fear You, that they may flee the bow.” — in Hebrew, “nātattāh lîrēʾêkā nēs lehitnôsēs mippenê qōshet,” You gave those who fear You a banner, to rally to it from before the bow. A banner was raised on a pole so scattered soldiers could gather to it. God Himself gives His people a place to gather.",
+     "text": "A banner is a flag for gathering people.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "God has raised a banner for those who fear Him.",
      "indices": [
       0,
       1,
@@ -179,7 +247,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "So they may flee the bow.",
+     "indices": [
       10,
       11,
       12,
@@ -189,17 +262,13 @@
      ]
     },
     {
-     "text": "Readers differ on “qōshet” in 60:4. It may be a form of “qeshet,” bow: they gather away from the enemy’s arrows, as the BSB reads. Or it may be “qōshet,” truth: a banner raised for the sake of truth. Either way, the banner is God’s gift to those who fear Him.",
-     "indices": []
-    },
-    {
-     "text": "\"Selah\" — in Hebrew, \"selāh,\" a pause. A pause at the banner, before the plea.",
+     "text": "Selah is a pause in the song.",
      "indices": [
       16
      ]
     },
     {
-     "text": "The psalm says, “Respond and save us with Your right hand, that Your beloved may be delivered.” — in Hebrew, “lemaʿan yēḥāletsûn yedîdêkā hôshîʿāh yemînekā waʿănēnû,” so that Your beloved ones may be rescued, save with Your right hand and answer us. “Yādîd” is beloved, dearly loved. Though rejected for a time (60:1), they are still God’s beloved. That is the ground of the prayer.",
+     "text": "His people ask God to respond and save them with His right hand.",
      "indices": [
       17,
       18,
@@ -208,7 +277,12 @@
       21,
       22,
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "Then God's beloved may be delivered.",
+     "indices": [
       25,
       26,
       27,
@@ -226,7 +300,13 @@
    "scripture": "God has spoken from His sanctuary: “I will triumph! I will parcel out Shechem and apportion the Valley of Succoth.",
    "lines": [
     {
-     "text": "The psalm says, “God has spoken from His sanctuary” — in Hebrew, “ʾĕlōhîm dibbēr beqodshô,” God spoke in His holiness. “Qōdesh” can mean His holy place or His holiness. Either way, His word is sure. Now God Himself answers.",
+     "text": "A sanctuary is a holy place.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "God has spoken from His sanctuary.",
      "indices": [
       0,
       1,
@@ -237,22 +317,37 @@
      ]
     },
     {
-     "text": "The psalm says, “‘I will triumph! I will parcel out Shechem and apportion the Valley of Succoth.’” — in Hebrew, “ʾeʿlōzāh ʾăḥalleqāh shekem weʿēmeq sukkôt ʾămaddēd,” I will exult; I will divide Shechem and measure out the valley of Succoth. Shechem lay west of the Jordan, Succoth to the east. God speaks as the owner who divides His land as He wills. The land was never lost to Him.",
+     "text": "God said, \"I will triumph!\"",
      "indices": [
       6,
       7,
-      8,
-      9,
-      10,
-      11,
-      12,
+      8
+     ]
+    },
+    {
+     "text": "Shechem and the Valley of Succoth are places in the land.",
+     "indices": [
       13,
-      14,
-      15,
-      16,
       17,
       18,
       19
+     ]
+    },
+    {
+     "text": "God will parcel out, divide up, Shechem.",
+     "indices": [
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "God will apportion, give out shares of, the Valley of Succoth.",
+     "indices": [
+      14,
+      15,
+      16
      ]
     }
    ]
@@ -264,7 +359,7 @@
    "scripture": "Gilead is Mine, and Manasseh is Mine; Ephraim is My helmet, Judah is My scepter.",
    "lines": [
     {
-     "text": "The psalm says, “Gilead is Mine, and Manasseh is Mine” — in Hebrew, “lî gilʿād welî menashsheh,” Mine is Gilead, and Mine is Manasseh. These lands lay on both sides of the Jordan. God names each tribe as His own.",
+     "text": "God said, \"Gilead is Mine, and Manasseh is Mine.\"",
      "indices": [
       0,
       1,
@@ -276,12 +371,23 @@
      ]
     },
     {
-     "text": "The psalm says, “Ephraim is My helmet, Judah is My scepter.” — in Hebrew, “weʾeprayim māʿôz rōʾshî yehûdāh meḥōqeqî,” and Ephraim is the strength of My head, Judah My lawgiver. Ephraim, the strong northern tribe, is like a soldier’s helmet. Judah, the tribe of the king, holds the scepter. God uses His people as His own equipment.",
+     "text": "God said, \"Ephraim is My helmet.\"",
      "indices": [
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "A scepter is a king's staff.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "God said, \"Judah is My scepter.\"",
+     "indices": [
       11,
       12,
       13,
@@ -297,19 +403,25 @@
    "scripture": "Moab is My washbasin; upon Edom I toss My sandal; over Philistia I shout in triumph.”",
    "lines": [
     {
-     "text": "The psalm says, “Moab is My washbasin” — in Hebrew, “môʾāb sîr raḥtsî,” Moab is the pot I wash in. A washbasin was a lowly thing. The proud nation becomes a servant’s bowl.",
+     "text": "Moab, Edom, and Philistia were enemy nations.",
      "indices": [
       0,
+      5,
+      11
+     ]
+    },
+    {
+     "text": "God said, \"Moab is My washbasin.\"",
+     "indices": [
       1,
       2,
       3
      ]
     },
     {
-     "text": "The psalm says, “upon Edom I toss My sandal” — in Hebrew, “ʿal-ʾĕdôm ʾashlîk naʿălî,” on Edom I will throw My shoe. Throwing a sandal on land was a sign of taking it. Edom, who attacked while David was away (title), is claimed by God.",
+     "text": "God said, \"Upon Edom I toss My sandal.\"",
      "indices": [
       4,
-      5,
       6,
       7,
       8,
@@ -317,10 +429,9 @@
      ]
     },
     {
-     "text": "The psalm says, “over Philistia I shout in triumph.” — in Hebrew, “ʿālay pelleshet hitrōʿāʿî,” over Me, Philistia, shout. The Hebrew here is a command to Philistia. The BSB follows the twin line in Psalm 108, where God shouts. Either way, Philistia’s shout ends under God’s rule.",
+     "text": "God said, \"Over Philistia I shout in triumph.\"",
      "indices": [
       10,
-      11,
       12,
       13,
       14,
@@ -336,16 +447,26 @@
    "scripture": "Who will bring me to the fortified city? Who will lead me to Edom?",
    "lines": [
     {
-     "text": "The psalm says, “Who will bring me to the fortified city? Who will lead me to Edom?” — in Hebrew, “mî yōbilēnî ʿîr mātsôr mî nāḥanî ʿad-ʾĕdôm,” who will carry me to the city of siege? who will guide me to Edom? Edom’s cities sat high among rocks. David knows he cannot take them alone. The question looks for a leader greater than himself.",
+     "text": "A fortified city is a city with strong walls.",
+     "indices": [
+      6,
+      7
+     ]
+    },
+    {
+     "text": "David asks, \"Who will bring me to the fortified city?\"",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
-      6,
-      7,
+      5
+     ]
+    },
+    {
+     "text": "David asks, \"Who will lead me to Edom?\"",
+     "indices": [
       8,
       9,
       10,
@@ -363,7 +484,7 @@
    "scripture": "Have You not rejected us, O God? Will You no longer march out, O God, with our armies?",
    "lines": [
     {
-     "text": "The psalm says, “Have You not rejected us, O God?” — in Hebrew, “hălōʾ-ʾattāh ʾĕlōhîm zenaḥtānû,” is it not You, God, who cast us off? The same word as 60:1. He answers his own question: the One who rejected them is the only One who can lead them.",
+     "text": "His people ask, \"Have You not rejected us, O God?\"",
      "indices": [
       0,
       1,
@@ -375,7 +496,7 @@
      ]
     },
     {
-     "text": "The psalm says, “Will You no longer march out, O God, with our armies?” — in Hebrew, “welōʾ-tētsēʾ ʾĕlōhîm betsibʾôtênû,” and will You not go out, God, with our hosts? The battle was lost because God did not go with them. The prayer is that He would go out again.",
+     "text": "They ask, \"Will You no longer march out, O God, with our armies?\"",
      "indices": [
       7,
       8,
@@ -399,7 +520,7 @@
    "scripture": "Give us aid against the enemy, for the help of man is worthless.",
    "lines": [
     {
-     "text": "The psalm says, “Give us aid against the enemy” — in Hebrew, “hābāh-lānû ʿezrāt mitstsār,” give us help from the foe. “ʿEzrāh” is help that comes alongside. He asks plainly for what he needs.",
+     "text": "His people ask God to give them aid against the enemy.",
      "indices": [
       0,
       1,
@@ -410,14 +531,21 @@
      ]
     },
     {
-     "text": "The psalm says, “for the help of man is worthless.” — in Hebrew, “weshāwʾ teshûʿat ʾādām,” and empty is the salvation of man. “Shāwʾ” is emptiness, nothing. David had armies and allies. He does not trust them. Only God saves. Compare “Many will see and fear and put their trust in the LORD.” (40:3).",
+     "text": "Worthless means of no use.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "The help of man is worthless.",
      "indices": [
       6,
       7,
       8,
       9,
       10,
-      11
+      11,
+      12
      ]
     }
    ]
@@ -429,7 +557,13 @@
    "scripture": "With God we will perform with valor, and He will trample our enemies.",
    "lines": [
     {
-     "text": "The psalm says, “With God we will perform with valor” — in Hebrew, “bēʾlōhîm naʿăśeh-ḥāyil,” in God we will do strength. The army still fights. But the strength is “in God.” Trust in God does not mean doing nothing.",
+     "text": "Valor is courage in battle.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "With God we will perform with valor.",
      "indices": [
       0,
       1,
@@ -441,7 +575,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and He will trample our enemies.” — in Hebrew, “wehûʾ yābûs tsārênû,” and He, He will tread down our foes. “Hûʾ,” He, is stressed. They fight, but He wins. The psalm that began with “You have rejected us” ends with sure victory.",
+     "text": "God will trample our enemies.",
      "indices": [
       7,
       8,

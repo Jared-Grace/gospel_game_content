@@ -127,49 +127,38 @@
    "scripture": "Without father or mother or genealogy, without beginning of days or end of life, like the Son of God, he remains a priest for all time.",
    "lines": [
     {
-     "text": "A genealogy is a written record of a person’s family line.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "Israel’s priests had to prove from a genealogy that they came from the family of Aaron.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "Melchizedek is without father, without mother, without genealogy.",
+     "text": "Melchizedek is without father.",
      "indices": [
       0,
-      1,
+      1
+     ]
+    },
+    {
+     "text": "He is without mother.",
+     "indices": [
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "He is without genealogy, a written family line.",
+     "indices": [
       4,
       5
      ]
     },
     {
-     "text": "Genesis, the book of the Scriptures that tells about Melchizedek, does not name his father or mother or anyone else in his family line.",
-     "indices": [
-      1,
-      3,
-      5
-     ]
-    },
-    {
-     "text": "So Melchizedek did not become a priest because of his family.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "Melchizedek has no beginning of days and no end of life.",
+     "text": "He has no beginning of days.",
      "indices": [
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "He has no end of life.",
+     "indices": [
       10,
       11,
       12,
@@ -177,16 +166,7 @@
      ]
     },
     {
-     "text": "Genesis does not tell when Melchizedek was born or when he died.",
-     "indices": [
-      7,
-      9,
-      11,
-      13
-     ]
-    },
-    {
-     "text": "Melchizedek is made like the Son of God, who has no beginning and no end.",
+     "text": "He is like the Son of God.",
      "indices": [
       14,
       15,
@@ -196,7 +176,7 @@
      ]
     },
     {
-     "text": "Melchizedek remains a priest for all time.",
+     "text": "He remains a priest for all time.",
      "indices": [
       19,
       20,
@@ -216,40 +196,6 @@
    "scripture": "Consider how great Melchizedek was: Even the patriarch Abraham gave him a tenth of the plunder.",
    "lines": [
     {
-     "text": "A patriarch is the father of a whole people — Abraham is the father of the people of Israel.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "Plunder is what the winners of a battle take from the enemies they defeated.",
-     "indices": [
-      15
-     ]
-    },
-    {
-     "text": "The plunder here means the best of what Abraham took from the kings he defeated.",
-     "indices": [
-      15
-     ]
-    },
-    {
-     "text": "Even the patriarch Abraham gave Melchizedek a tenth of the plunder.",
-     "indices": [
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15
-     ]
-    },
-    {
      "text": "Consider how great Melchizedek was.",
      "indices": [
       0,
@@ -260,10 +206,25 @@
      ]
     },
     {
-     "text": "Abraham was great, yet Abraham gave to Melchizedek, so Melchizedek was greater still.",
+     "text": "Abraham was a patriarch, a father of a whole people.",
      "indices": [
-      2,
-      5
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Even Abraham gave Melchizedek a tenth of the plunder, the goods taken in battle.",
+     "indices": [
+      5,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
      ]
     }
    ]
@@ -275,19 +236,7 @@
    "scripture": "Now the law commands the sons of Levi who become priests to collect a tenth from the people—that is, from their brothers—though they too are descended from Abraham.",
    "lines": [
     {
-     "text": "The law here is the law God gave to Israel through Moses.",
-     "indices": [
-      2
-     ]
-    },
-    {
-     "text": "Levi was a son of Jacob, and Jacob was a grandson of Abraham.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "Some of the sons of Levi become priests.",
+     "text": "Some sons of Levi become priests.",
      "indices": [
       4,
       5,
@@ -299,7 +248,7 @@
      ]
     },
     {
-     "text": "Now the law commands those priests to collect a tenth from the people.",
+     "text": "The law commands them to collect a tenth from the people.",
      "indices": [
       0,
       1,
@@ -315,7 +264,7 @@
      ]
     },
     {
-     "text": "Those people are the priests’ own brothers — their fellow Israelites.",
+     "text": "Those people are their brothers.",
      "indices": [
       18,
       19,
@@ -325,7 +274,7 @@
      ]
     },
     {
-     "text": "Though the priests collect a tenth from the people, the priests too are descended from Abraham.",
+     "text": "Those brothers too are descended from Abraham.",
      "indices": [
       23,
       24,
@@ -345,7 +294,7 @@
    "scripture": "But Melchizedek, who did not trace his descent from Levi, collected a tenth from Abraham and blessed him who had the promises.",
    "lines": [
     {
-     "text": "But Melchizedek did not trace his descent from Levi.",
+     "text": "Melchizedek did not come from the family of Levi.",
      "indices": [
       0,
       1,
@@ -360,14 +309,7 @@
      ]
     },
     {
-     "text": "So the law gave Melchizedek no right to collect a tenth from anyone.",
-     "indices": [
-      0,
-      4
-     ]
-    },
-    {
-     "text": "Yet Melchizedek collected a tenth from Abraham.",
+     "text": "But Melchizedek collected a tenth from Abraham.",
      "indices": [
       10,
       11,
@@ -377,7 +319,7 @@
      ]
     },
     {
-     "text": "Abraham was the one who had the promises of God.",
+     "text": "Abraham had the promises.",
      "indices": [
       17,
       18,
@@ -387,7 +329,7 @@
      ]
     },
     {
-     "text": "And Melchizedek blessed Abraham, the one who had the promises.",
+     "text": "Melchizedek blessed Abraham.",
      "indices": [
       15,
       16
@@ -402,13 +344,7 @@
    "scripture": "And indisputably, the lesser is blessed by the greater.",
    "lines": [
     {
-     "text": "“Indisputably” means that no one can argue against it.",
-     "indices": [
-      1
-     ]
-    },
-    {
-     "text": "And indisputably, the lesser person is blessed by the greater person.",
+     "text": "Beyond all argument, the lesser is blessed by the greater.",
      "indices": [
       0,
       1,
@@ -418,21 +354,6 @@
       5,
       6,
       7,
-      8
-     ]
-    },
-    {
-     "text": "The one who blesses is greater than the one who is blessed.",
-     "indices": [
-      3,
-      5,
-      8
-     ]
-    },
-    {
-     "text": "Melchizedek blessed Abraham, so Melchizedek is greater than Abraham.",
-     "indices": [
-      5,
       8
      ]
     }
@@ -445,20 +366,7 @@
    "scripture": "In the case of the Levites, mortal men collect the tenth; but in the case of Melchizedek, it is affirmed that he lives on.",
    "lines": [
     {
-     "text": "The Levites are the priests from the family of Levi.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "Mortal men are men who die.",
-     "indices": [
-      6,
-      7
-     ]
-    },
-    {
-     "text": "In the case of the Levites, mortal men collect the tenth.",
+     "text": "The Levites collect the tenth.",
      "indices": [
       0,
       1,
@@ -466,21 +374,20 @@
       3,
       4,
       5,
-      6,
-      7,
       8,
       9,
       10
      ]
     },
     {
-     "text": "To affirm something is to speak as a witness that it is true.",
+     "text": "The Levites are mortal men, men who die.",
      "indices": [
-      19
+      6,
+      7
      ]
     },
     {
-     "text": "But in the case of Melchizedek, the Scriptures affirm that Melchizedek lives on.",
+     "text": "But it is affirmed, declared true, that Melchizedek lives on.",
      "indices": [
       11,
       12,
@@ -506,21 +413,7 @@
    "scripture": "And so to speak, Levi, who collects the tenth, paid the tenth through Abraham.",
    "lines": [
     {
-     "text": "“So to speak” means the writer is saying it as a picture, not exactly word for word.",
-     "indices": [
-      1,
-      2,
-      3
-     ]
-    },
-    {
-     "text": "Levi here means Levi together with all the priests who came from Levi.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "Levi is the one who collects the tenth from the people.",
+     "text": "Levi collects the tenth.",
      "indices": [
       4,
       5,
@@ -530,7 +423,7 @@
      ]
     },
     {
-     "text": "And so to speak, Levi paid the tenth through Abraham.",
+     "text": "So to speak, Levi paid the tenth through Abraham.",
      "indices": [
       0,
       1,
@@ -542,13 +435,6 @@
       12,
       13
      ]
-    },
-    {
-     "text": "So even Levi, who collects the tenth, paid a tenth to Melchizedek.",
-     "indices": [
-      6,
-      9
-     ]
     }
    ]
   },
@@ -559,7 +445,14 @@
    "scripture": "For when Melchizedek met Abraham, Levi was still in the loin of his ancestor.",
    "lines": [
     {
-     "text": "When Melchizedek met Abraham, Levi had not yet been born.",
+     "text": "Abraham was an ancestor of Levi.",
+     "indices": [
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Melchizedek met Abraham.",
      "indices": [
       1,
       2,
@@ -568,34 +461,16 @@
      ]
     },
     {
-     "text": "“In the loin of his ancestor” means Levi would later be born from the family line of Abraham.",
+     "text": "At that time Levi was still in the loin, the body, of his ancestor.",
      "indices": [
-      8,
-      9,
-      10,
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "Levi was still in the loin of his ancestor Abraham.",
-     "indices": [
+      0,
       5,
       6,
       7,
       8,
       9,
       10,
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "For that reason, Levi can be said to have paid the tenth through Abraham.",
-     "indices": [
-      0
+      11
      ]
     }
    ]
@@ -607,7 +482,7 @@
    "scripture": "Now if perfection could have been attained through the Levitical priesthood (for on this basis the people received the law), why was there still need for another priest to appear—one in the order of Melchizedek and not in the order of Aaron?",
    "lines": [
     {
-     "text": "The Levitical priesthood is the priests who came from the family of Levi.",
+     "text": "The Levitical priesthood is the priests from the family of Levi.",
      "indices": [
       8,
       9,
@@ -615,13 +490,7 @@
      ]
     },
     {
-     "text": "Perfection here means making people complete — fully right with God.",
-     "indices": [
-      2
-     ]
-    },
-    {
-     "text": "On the basis of the Levitical priesthood, the people received the law.",
+     "text": "On the basis of that priesthood, the people received the law.",
      "indices": [
       11,
       12,
@@ -635,7 +504,7 @@
      ]
     },
     {
-     "text": "Now suppose perfection could have been attained through the Levitical priesthood.",
+     "text": "Suppose perfection, being made complete, could come through that priesthood.",
      "indices": [
       0,
       1,
@@ -648,7 +517,7 @@
      ]
     },
     {
-     "text": "Then why was there still need for another priest to appear?",
+     "text": "Then why was another priest still needed?",
      "indices": [
       20,
       21,
@@ -663,7 +532,7 @@
      ]
     },
     {
-     "text": "That other priest is one in the order of Melchizedek.",
+     "text": "That priest is in the order, the line, of Melchizedek.",
      "indices": [
       30,
       31,
@@ -674,7 +543,7 @@
      ]
     },
     {
-     "text": "That other priest is not in the order of Aaron.",
+     "text": "That priest is not in the order of Aaron.",
      "indices": [
       36,
       37,
@@ -683,13 +552,6 @@
       40,
       41,
       42
-     ]
-    },
-    {
-     "text": "So perfection did not come through the Levitical priesthood.",
-     "indices": [
-      2,
-      10
      ]
     }
    ]
@@ -701,23 +563,7 @@
    "scripture": "For when the priesthood is changed, the law must be changed as well.",
    "lines": [
     {
-     "text": "The priesthood is changed when the new priest is in the order of Melchizedek, not in the order of Aaron.",
-     "indices": [
-      2,
-      3,
-      4,
-      5
-     ]
-    },
-    {
-     "text": "The people received the law on the basis of the priesthood.",
-     "indices": [
-      3,
-      7
-     ]
-    },
-    {
-     "text": "For when the priesthood is changed, the law must be changed as well.",
+     "text": "When the priesthood is changed, the law must be changed as well.",
      "indices": [
       0,
       1,
@@ -743,7 +589,7 @@
    "scripture": "He of whom these things are said belonged to a different tribe, from which no one has ever served at the altar.",
    "lines": [
     {
-     "text": "These things are said about Jesus, the priest in the order of Melchizedek.",
+     "text": "These things are said about a priest.",
      "indices": [
       0,
       1,
@@ -755,13 +601,7 @@
      ]
     },
     {
-     "text": "A tribe of Israel is one of the twelve large families that came from the sons of Jacob.",
-     "indices": [
-      11
-     ]
-    },
-    {
-     "text": "Jesus belonged to a different tribe, not to the tribe of Levi.",
+     "text": "He belonged to a different tribe, a different family line.",
      "indices": [
       7,
       8,
@@ -771,13 +611,7 @@
      ]
     },
     {
-     "text": "An altar is the place where priests offered sacrifices to God.",
-     "indices": [
-      21
-     ]
-    },
-    {
-     "text": "No one from the tribe of Jesus has ever served at the altar.",
+     "text": "No one from that tribe has ever served at the altar, the place of sacrifice.",
      "indices": [
       12,
       13,
@@ -800,20 +634,7 @@
    "scripture": "For it is clear that our Lord descended from Judah, a tribe as to which Moses said nothing about priests.",
    "lines": [
     {
-     "text": "Our Lord is Jesus.",
-     "indices": [
-      5,
-      6
-     ]
-    },
-    {
-     "text": "Judah was a son of Jacob, and the tribe of Judah came from Judah.",
-     "indices": [
-      9
-     ]
-    },
-    {
-     "text": "For it is clear that our Lord Jesus descended from Judah.",
+     "text": "It is clear that our Lord descended from Judah.",
      "indices": [
       0,
       1,
@@ -828,10 +649,15 @@
      ]
     },
     {
-     "text": "In the law, Moses said nothing about priests from the tribe of Judah.",
+     "text": "Judah is a tribe.",
      "indices": [
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Moses said nothing about priests from that tribe.",
+     "indices": [
       12,
       13,
       14,
@@ -852,14 +678,7 @@
    "scripture": "And this point is even more clear if another priest like Melchizedek appears, one who has become a priest not by a law of succession, but by the power of an indestructible life.",
    "lines": [
     {
-     "text": "This point is that the priesthood has been changed, and so the law has been changed as well.",
-     "indices": [
-      1,
-      2
-     ]
-    },
-    {
-     "text": "And this point is even more clear if another priest like Melchizedek appears.",
+     "text": "This point is even more clear.",
      "indices": [
       0,
       1,
@@ -867,7 +686,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "It is clear if another priest like Melchizedek appears.",
+     "indices": [
       7,
       8,
       9,
@@ -877,24 +701,7 @@
      ]
     },
     {
-     "text": "That other priest like Melchizedek is Jesus.",
-     "indices": [
-      8,
-      9,
-      10,
-      11
-     ]
-    },
-    {
-     "text": "A law of succession is a rule that the son of a priest becomes a priest after his father, because of the family he was born into.",
-     "indices": [
-      22,
-      23,
-      24
-     ]
-    },
-    {
-     "text": "Jesus is one who has become a priest not by a law of succession.",
+     "text": "He became a priest not by a law of succession, a rule passing it from father to son.",
      "indices": [
       13,
       14,
@@ -911,14 +718,7 @@
      ]
     },
     {
-     "text": "An indestructible life is a life that can never be destroyed.",
-     "indices": [
-      31,
-      32
-     ]
-    },
-    {
-     "text": "But Jesus has become a priest by the power of an indestructible life.",
+     "text": "He became a priest by the power of an indestructible life, a life that cannot be destroyed.",
      "indices": [
       25,
       26,
@@ -927,12 +727,6 @@
       29,
       30,
       31,
-      32
-     ]
-    },
-    {
-     "text": "Jesus rose from the dead, and the life of Jesus can never end.",
-     "indices": [
       32
      ]
     }
@@ -945,13 +739,7 @@
    "scripture": "For it is testified: “You are a priest forever in the order of Melchizedek.”",
    "lines": [
     {
-     "text": "To testify is to speak as a witness that something is true.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "For the Scriptures testify that God said to Jesus: “You are a priest forever.”",
+     "text": "It is testified, declared as true: “You are a priest forever.”",
      "indices": [
       0,
       1,
@@ -965,19 +753,13 @@
      ]
     },
     {
-     "text": "God said to Jesus: “You are a priest in the order of Melchizedek.”",
+     "text": "This priest is in the order of Melchizedek.",
      "indices": [
       9,
       10,
       11,
       12,
       13
-     ]
-    },
-    {
-     "text": "A priest forever fits Jesus, because the life of Jesus can never end.",
-     "indices": [
-      8
      ]
     }
    ]
@@ -990,22 +772,7 @@
    "scripture": "So the former commandment is set aside because it was weak and useless (for the law made nothing perfect), and a better hope is introduced, by which we draw near to God.",
    "lines": [
     {
-     "text": "The former commandment is the rule that priests must come from the family of Levi.",
-     "indices": [
-      1,
-      2,
-      3
-     ]
-    },
-    {
-     "text": "To set aside a commandment is to stop using that commandment.",
-     "indices": [
-      5,
-      6
-     ]
-    },
-    {
-     "text": "So the former commandment is set aside.",
+     "text": "The former commandment is set aside, put away.",
      "indices": [
       0,
       1,
@@ -1017,7 +784,7 @@
      ]
     },
     {
-     "text": "The former commandment was weak, because it could not make people perfect.",
+     "text": "It was weak.",
      "indices": [
       7,
       8,
@@ -1026,14 +793,14 @@
      ]
     },
     {
-     "text": "And the former commandment was useless for making people perfect.",
+     "text": "It was useless.",
      "indices": [
       11,
       12
      ]
     },
     {
-     "text": "For the law made nothing perfect.",
+     "text": "The law made nothing perfect.",
      "indices": [
       13,
       14,
@@ -1044,7 +811,7 @@
      ]
     },
     {
-     "text": "And a better hope is introduced.",
+     "text": "A better hope is introduced.",
      "indices": [
       19,
       20,
@@ -1055,7 +822,7 @@
      ]
     },
     {
-     "text": "By that better hope, we draw near to God.",
+     "text": "By that hope we draw near to God.",
      "indices": [
       25,
       26,
@@ -1076,7 +843,7 @@
    "scripture": "And none of this happened without an oath. For others became priests without an oath, but Jesus became a priest with an oath by the One who said to Him: “The Lord has sworn and will not change His mind: ‘You are a priest forever.’ ”",
    "lines": [
     {
-     "text": "And Jesus becoming a priest forever did not happen without an oath.",
+     "text": "None of this happened without an oath, a sworn promise.",
      "indices": [
       0,
       1,
@@ -1089,7 +856,7 @@
      ]
     },
     {
-     "text": "For the priests from the family of Levi became priests without an oath.",
+     "text": "Others became priests without an oath.",
      "indices": [
       8,
       9,
@@ -1101,7 +868,7 @@
      ]
     },
     {
-     "text": "But Jesus became a priest with an oath.",
+     "text": "Jesus became a priest with an oath.",
      "indices": [
       15,
       16,
@@ -1114,7 +881,7 @@
      ]
     },
     {
-     "text": "God is the One who said to Jesus: “The Lord has sworn.”",
+     "text": "The One who made the oath said to Jesus, “The Lord has sworn.”",
      "indices": [
       23,
       24,
@@ -1141,7 +908,7 @@
      ]
     },
     {
-     "text": "God said to Jesus: “You are a priest forever.”",
+     "text": "He said, “You are a priest forever.”",
      "indices": [
       40,
       41,
@@ -1160,19 +927,15 @@
    "scripture": "Because of this oath, Jesus has become the guarantee of a better covenant.",
    "lines": [
     {
-     "text": "A covenant is a binding agreement that God makes with His people.",
+     "text": "There is a better covenant, a better binding agreement.",
      "indices": [
+      10,
+      11,
       12
      ]
     },
     {
-     "text": "A guarantee is a person who makes sure that a promise will be kept.",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "Because of this oath of God, Jesus has become the guarantee.",
+     "text": "Because of this oath, Jesus has become its guarantee, the one who makes sure it is kept.",
      "indices": [
       0,
       1,
@@ -1182,22 +945,8 @@
       5,
       6,
       7,
-      8
-     ]
-    },
-    {
-     "text": "Jesus is the guarantee of a better covenant.",
-     "indices": [
-      9,
-      10,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "The better covenant is better than the covenant God made with Israel through Moses.",
-     "indices": [
-      11
+      8,
+      9
      ]
     }
    ]
@@ -1209,13 +958,7 @@
    "scripture": "Now there have been many other priests, since death prevented them from continuing in office.",
    "lines": [
     {
-     "text": "The office of a priest is the work a priest is given to do.",
-     "indices": [
-      14
-     ]
-    },
-    {
-     "text": "Death prevented each priest from the family of Levi from continuing in office.",
+     "text": "Death stopped priests from staying in office, in their work.",
      "indices": [
       7,
       8,
@@ -1228,7 +971,7 @@
      ]
     },
     {
-     "text": "Now because of death, there have been many other priests.",
+     "text": "So there have been many other priests.",
      "indices": [
       0,
       1,
@@ -1248,28 +991,21 @@
    "scripture": "But because Jesus lives forever, He has a permanent priesthood.",
    "lines": [
     {
-     "text": "But Jesus lives forever.",
+     "text": "Jesus lives forever.",
      "indices": [
       0,
+      1,
       2,
       3,
       4
      ]
     },
     {
-     "text": "Because Jesus lives forever, Jesus has a permanent priesthood.",
+     "text": "So He has a permanent priesthood, one that never passes to another.",
      "indices": [
-      1,
       5,
       6,
       7,
-      8,
-      9
-     ]
-    },
-    {
-     "text": "A permanent priesthood is one that never passes on to another priest.",
-     "indices": [
       8,
       9
      ]
@@ -1283,6 +1019,19 @@
    "scripture": "Therefore He is able to save completely those who draw near to God through Him, since He always lives to intercede for them.",
    "lines": [
     {
+     "text": "Some people draw near to God through Jesus.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
      "text": "Jesus always lives.",
      "indices": [
       15,
@@ -1292,13 +1041,7 @@
      ]
     },
     {
-     "text": "To intercede for people is to ask God to help them.",
-     "indices": [
-      20
-     ]
-    },
-    {
-     "text": "Jesus always lives to intercede for those who draw near to God through Jesus.",
+     "text": "He lives to intercede for them, to plead for them.",
      "indices": [
       19,
       20,
@@ -1307,14 +1050,7 @@
      ]
     },
     {
-     "text": "To save completely is to save fully and for all time, with nothing left undone.",
-     "indices": [
-      5,
-      6
-     ]
-    },
-    {
-     "text": "Therefore Jesus is able to save completely those who draw near to God through Jesus.",
+     "text": "So He is able to save them completely.",
      "indices": [
       0,
       1,
@@ -1322,15 +1058,7 @@
       3,
       4,
       5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14
+      6
      ]
     }
    ]
@@ -1342,13 +1070,7 @@
    "scripture": "Such a high priest truly befits us—One who is holy, innocent, undefiled, set apart from sinners, and exalted above the heavens.",
    "lines": [
     {
-     "text": "To befit someone is to fit that person well, or to be just right for that person.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "Such a high priest truly befits us.",
+     "text": "Such a high priest truly befits us, fits what we need.",
      "indices": [
       0,
       1,
@@ -1360,7 +1082,7 @@
      ]
     },
     {
-     "text": "Jesus is One who is holy.",
+     "text": "He is holy.",
      "indices": [
       7,
       8,
@@ -1369,25 +1091,19 @@
      ]
     },
     {
-     "text": "Jesus is innocent.",
+     "text": "He is innocent.",
      "indices": [
       11
      ]
     },
     {
-     "text": "Jesus is undefiled — no sin has ever made Jesus unclean.",
+     "text": "He is undefiled, without any stain.",
      "indices": [
       12
      ]
     },
     {
-     "text": "Jesus never sinned, though Jesus came close to sinners to save them.",
-     "indices": [
-      16
-     ]
-    },
-    {
-     "text": "Jesus is set apart from sinners.",
+     "text": "He is set apart from sinners.",
      "indices": [
       13,
       14,
@@ -1396,13 +1112,7 @@
      ]
     },
     {
-     "text": "To be exalted is to be lifted up high, to the place of honor.",
-     "indices": [
-      18
-     ]
-    },
-    {
-     "text": "And Jesus is exalted above the heavens.",
+     "text": "He is exalted, lifted up, above the heavens.",
      "indices": [
       17,
       18,
@@ -1420,31 +1130,30 @@
    "scripture": "Unlike the other high priests, He does not need to offer daily sacrifices, first for His own sins and then for the sins of the people; He sacrificed for sin once for all when He offered up Himself.",
    "lines": [
     {
-     "text": "Unlike the other high priests, Jesus does not need to offer daily sacrifices.",
+     "text": "The other high priests offer sacrifices daily.",
      "indices": [
-      0,
       1,
       2,
       3,
       4,
-      5,
-      6,
-      7,
-      8,
-      9,
       10,
       11,
       12
      ]
     },
     {
-     "text": "The other high priests offered sacrifices first for their own sins, and then for the sins of the people.",
+     "text": "They offer first for their own sins.",
      "indices": [
       13,
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "Then they offer for the sins of the people.",
+     "indices": [
       18,
       19,
       20,
@@ -1456,23 +1165,18 @@
      ]
     },
     {
-     "text": "Jesus had no sins of His own to offer a sacrifice for.",
+     "text": "Jesus does not need to do this.",
      "indices": [
-      15,
-      16,
-      17
+      0,
+      5,
+      6,
+      7,
+      8,
+      9
      ]
     },
     {
-     "text": "“Once for all” means one time, and that one time is enough for all people and for all time.",
-     "indices": [
-      30,
-      31,
-      32
-     ]
-    },
-    {
-     "text": "Jesus sacrificed for sin once for all.",
+     "text": "He sacrificed for sin once for all.",
      "indices": [
       26,
       27,
@@ -1484,7 +1188,7 @@
      ]
     },
     {
-     "text": "Jesus sacrificed for sin when Jesus offered up Himself on the cross.",
+     "text": "He did it when He offered up Himself.",
      "indices": [
       33,
       34,
@@ -1502,7 +1206,7 @@
    "scripture": "For the law appoints as high priests men who are weak; but the oath, which came after the law, appointed the Son, who has been made perfect forever.",
    "lines": [
     {
-     "text": "For the law appoints as high priests men who are weak.",
+     "text": "The law appoints weak men as high priests.",
      "indices": [
       0,
       1,
@@ -1518,7 +1222,7 @@
      ]
     },
     {
-     "text": "The oath of God came after the law.",
+     "text": "An oath came after the law.",
      "indices": [
       12,
       13,
@@ -1530,25 +1234,12 @@
      ]
     },
     {
-     "text": "But the oath of God appointed the Son as high priest.",
+     "text": "The oath appointed the Son.",
      "indices": [
       11,
       19,
       20,
       21
-     ]
-    },
-    {
-     "text": "The Son is Jesus, the Son of God.",
-     "indices": [
-      21
-     ]
-    },
-    {
-     "text": "Made perfect here means made fully ready to be our high priest — Jesus never had any sin.",
-     "indices": [
-      25,
-      26
      ]
     },
     {

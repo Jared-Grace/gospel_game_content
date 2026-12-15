@@ -8,24 +8,63 @@
    "scripture": "A song. A Psalm of the sons of Korah. For the choirmaster. According to Mahalath Leannoth. A Maskil of Heman the Ezrahite.",
    "lines": [
     {
-     "text": "The psalm’s title says, “A song. A Psalm of the sons of Korah. For the choirmaster. According to Mahalath Leannoth. A Maskil of Heman the Ezrahite.” — in Hebrew, “shîr mizmôr libnê qōraḥ lamnatstsēaḥ ʿal-maḥălat leʿannôt maśkîl lehêmān hāʾezrāḥî,” a song, a psalm of the sons of Korah, for the leader, on Mahalath Leannoth, a teaching psalm of Heman the Ezrahite. Readers differ on “Mahalath Leannoth”; it may mean “sickness, to afflict.” This is the darkest psalm. It has no happy ending. Yet it is in God’s book, and it is a prayer.",
+     "text": "This is a song.",
      "indices": [
       0,
-      1,
+      1
+     ]
+    },
+    {
+     "text": "It is a psalm of the sons of Korah.",
+     "indices": [
       2,
       3,
       4,
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "A choirmaster is the leader of the singers.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "This psalm is for the choirmaster.",
+     "indices": [
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Mahalath Leannoth is a music word whose meaning is uncertain.",
+     "indices": [
+      14,
+      15
+     ]
+    },
+    {
+     "text": "It is sung according to Mahalath Leannoth.",
+     "indices": [
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "A Maskil is a kind of psalm, perhaps a teaching song.",
+     "indices": [
+      17
+     ]
+    },
+    {
+     "text": "It is a Maskil of Heman the Ezrahite.",
+     "indices": [
       16,
       17,
       18,
@@ -43,7 +82,7 @@
    "scripture": "O LORD, the God of my salvation, day and night I cry out before You.",
    "lines": [
     {
-     "text": "The psalm says, “O LORD, the God of my salvation, day and night I cry out before You.” — in Hebrew, “yhwh ʾĕlōhê yeshûʿātî yôm-tsāʿaqtî ballaylāh negdekā,” LORD, God of my salvation, by day I cried, in the night before You. This is the one bright word in the whole psalm: “God of my salvation.” Even in deep darkness, he still calls Him that.",
+     "text": "The LORD is the God of Heman's salvation.",
      "indices": [
       0,
       1,
@@ -51,7 +90,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Day and night Heman cries out before the LORD.",
+     "indices": [
       7,
       8,
       9,
@@ -71,14 +115,26 @@
    "scripture": "May my prayer come before You; incline Your ear to my cry.",
    "lines": [
     {
-     "text": "The psalm says, “May my prayer come before You; incline Your ear to my cry.” — in Hebrew, “tābôʾ lepānêkā tepillātî haṭṭēh-ʾoznekā lerinnātî,” let my prayer come before You; bend Your ear to my cry. He feels far from God. But he still believes prayer can reach Him.",
+     "text": "Heman asked that his prayer come before God.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "To incline the ear is to bend down and listen.",
+     "indices": [
+      6,
+      8
+     ]
+    },
+    {
+     "text": "Heman asked God to incline His ear to his cry.",
+     "indices": [
       6,
       7,
       8,
@@ -96,7 +152,7 @@
    "scripture": "For my soul is full of troubles, and my life draws near to Sheol.",
    "lines": [
     {
-     "text": "The psalm says, “For my soul is full of troubles, and my life draws near to Sheol.” — in Hebrew, “kî-śābeʿāh beraʿôt napshî weḥayyay lishʾôl higgîʿû,” for my soul is filled with evils, and my life has touched Sheol. “Śābeʿāh” is to be filled up, sated. He has had more than enough trouble. Death feels close.",
+     "text": "Heman's soul is full of troubles.",
      "indices": [
       0,
       1,
@@ -104,7 +160,18 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Sheol is the place of the dead.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "Heman's life draws near to Sheol.",
+     "indices": [
       7,
       8,
       9,
@@ -123,7 +190,13 @@
    "scripture": "I am counted among those descending to the Pit. I am like a man without strength.",
    "lines": [
     {
-     "text": "The psalm says, “I am counted among those descending to the Pit. I am like a man without strength.” — in Hebrew, “neḥshabtî ʿim-yôrdê bôr hāyîtî kegeber ʾên-ʾĕyāl,” I am reckoned with those going down to the pit; I became like a man with no strength. People already treat him as dead. He feels he has nothing left.",
+     "text": "The Pit is a name for the grave.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "Heman is counted among those going down to the Pit.",
      "indices": [
       0,
       1,
@@ -133,7 +206,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Heman is like a man without strength.",
+     "indices": [
       9,
       10,
       11,
@@ -152,14 +230,31 @@
    "scripture": "I am forsaken among the dead, like the slain who lie in the grave, whom You remember no more, who are cut off from Your care.",
    "lines": [
     {
-     "text": "The psalm says, “I am forsaken among the dead, like the slain who lie in the grave” — in Hebrew, “bammētîm ḥopshî kemô ḥălālîm shōkebê qeber,” among the dead set loose, like the slain lying in the grave. “Ḥopshî” usually means set free. Here it is a bitter freedom: cut loose from life.",
+     "text": "Forsaken means left alone.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "Heman is forsaken among the dead.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "The slain are people who have been killed.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "Heman is like the slain who lie in the grave.",
+     "indices": [
       6,
       7,
       8,
@@ -171,13 +266,18 @@
      ]
     },
     {
-     "text": "The psalm says, “whom You remember no more, who are cut off from Your care.” — in Hebrew, “ʾăsher lōʾ zekartām ʿôd wehēmmāh miyyādekā nigzārû,” whom You remember no more, and they are cut off from Your hand. This is how he feels: forgotten by God. The Hebrew says “from Your hand.” He is honest about the feeling, and he says it to God.",
+     "text": "Heman says God remembers them no more.",
      "indices": [
       14,
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "Heman says they are cut off from God's care.",
+     "indices": [
       19,
       20,
       21,
@@ -196,7 +296,7 @@
    "scripture": "You have laid me in the lowest Pit, in the darkest of the depths.",
    "lines": [
     {
-     "text": "The psalm says, “You have laid me in the lowest Pit, in the darkest of the depths.” — in Hebrew, “shattanî bebôr taḥtiyyôt bemaḥăshakkîm bimtsōlôt,” You put me in the lowest pit, in dark places, in the deeps. He does not blame chance. He believes God is in charge even of this. That is why he brings it to God.",
+     "text": "God has laid Heman in the lowest Pit.",
      "indices": [
       0,
       1,
@@ -205,7 +305,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Heman is in the darkest of the depths.",
+     "indices": [
       8,
       9,
       10,
@@ -224,25 +329,41 @@
    "scripture": "Your wrath weighs heavily upon me; all Your waves have submerged me. Selah You have removed my friends from me; You have made me repulsive to them; I am confined and cannot escape.",
    "lines": [
     {
-     "text": "The psalm says, “Your wrath weighs heavily upon me; all Your waves have submerged me. Selah” — in Hebrew, “ʿālay sāmkāh ḥămātekā wekol-mishbārêkā ʿinnîtā selāh,” on me Your wrath has leaned, and with all Your breakers You afflicted me. He feels crushed and drowning. Compare “all Your breakers and waves have rolled over me.” (42:7).",
+     "text": "Wrath is God's strong anger against sin.",
+     "indices": [
+      1
+     ]
+    },
+    {
+     "text": "God's wrath weighs heavily upon Heman.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "All God's waves have submerged, sunk, Heman.",
+     "indices": [
       6,
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Selah is a word in the psalms that may mean pause.",
+     "indices": [
       12
      ]
     },
     {
-     "text": "The psalm says, “You have removed my friends from me; You have made me repulsive to them; I am confined and cannot escape.” — in Hebrew, “hirḥaqtā meyuddāʿay mimmennî shattanî tôʿēbôt lāmô kālūʾ welōʾ ʾētsēʾ,” You put my friends far from me; You made me a disgust to them; shut in, and I cannot go out. Suffering often brings loneliness too. Readers differ whether this was illness, like leprosy, or prison.",
+     "text": "God has removed Heman's friends from him.",
      "indices": [
       13,
       14,
@@ -250,14 +371,30 @@
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "Repulsive means disgusting, someone people turn away from.",
+     "indices": [
+      24
+     ]
+    },
+    {
+     "text": "God has made Heman repulsive to them.",
+     "indices": [
       20,
       21,
       22,
       23,
       24,
       25,
-      26,
+      26
+     ]
+    },
+    {
+     "text": "Heman is confined, shut in, and cannot escape.",
+     "indices": [
       27,
       28,
       29,
@@ -275,7 +412,7 @@
    "scripture": "My eyes grow dim with grief. I call to You daily, O LORD; I spread out my hands to You.",
    "lines": [
     {
-     "text": "The psalm says, “My eyes grow dim with grief.” — in Hebrew, “ʿênî dāʾăbāh minnî ʿōnî,” my eye has faded from affliction. Long weeping wore his eyes out.",
+     "text": "Heman's eyes grow dim with grief.",
      "indices": [
       0,
       1,
@@ -286,7 +423,7 @@
      ]
     },
     {
-     "text": "The psalm says, “I call to You daily, O LORD; I spread out my hands to You.” — in Hebrew, “qerāʾtîkā yhwh bekol-yôm shiṭṭaḥtî ʾēlêkā kappāy,” I called You, LORD, every day; I spread my palms to You. He gets no answer, but he keeps praying every day. That is faith that does not let go.",
+     "text": "Heman calls to the LORD daily.",
      "indices": [
       6,
       7,
@@ -294,7 +431,12 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "Heman spreads out his hands to the LORD.",
+     "indices": [
       13,
       14,
       15,
@@ -314,7 +456,7 @@
    "scripture": "Do You work wonders for the dead? Do departed spirits rise up to praise You? Selah Can Your loving devotion be proclaimed in the grave, Your faithfulness in Abaddon ?",
    "lines": [
     {
-     "text": "The psalm says, “Do You work wonders for the dead? Do departed spirits rise up to praise You? Selah” — in Hebrew, “hălammētîm taʿăśeh-peleʾ ʾim-repāʾîm yāqûmû yôdûkā selāh,” for the dead will You do a wonder? Will the shades rise and thank You? “Repāʾîm” are the shades, the weak dead. His argument: if I die, I cannot praise You here. Save me so I can. Compare “who can praise You from Sheol?” (6:5).",
+     "text": "Heman asked, \"Do You work wonders for the dead?\"",
      "indices": [
       0,
       1,
@@ -322,7 +464,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Heman asked, \"Do departed spirits rise up to praise You?\"",
+     "indices": [
       7,
       8,
       9,
@@ -330,12 +477,24 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "Selah is a word in the psalms that may mean pause.",
+     "indices": [
       15
      ]
     },
     {
-     "text": "The psalm says, “Can Your loving devotion be proclaimed in the grave, Your faithfulness in Abaddon?” — in Hebrew, “hayesuppar baqqeber ḥasdekā ʾĕmûnātekā bāʾăbaddôn,” will Your steadfast love be told in the grave, Your faithfulness in Destruction? “ʾĂbaddôn” means ruin, destruction, a name for the place of the dead. He wants to live to tell of God’s love.",
+     "text": "Loving devotion is God's faithful, loyal love.",
+     "indices": [
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Heman asked, \"Can Your loving devotion be proclaimed in the grave?\"",
      "indices": [
       16,
       17,
@@ -345,7 +504,18 @@
       21,
       22,
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "Abaddon means destruction, a name for the place of the dead.",
+     "indices": [
+      28
+     ]
+    },
+    {
+     "text": "Heman asked if God's faithfulness can be proclaimed in Abaddon.",
+     "indices": [
       25,
       26,
       27,
@@ -362,7 +532,7 @@
    "scripture": "Will Your wonders be known in the darkness, or Your righteousness in the land of oblivion?",
    "lines": [
     {
-     "text": "The psalm says, “Will Your wonders be known in the darkness, or Your righteousness in the land of oblivion?” — in Hebrew, “hayiwwādaʿ baḥōshek pilʾekā wetsidqātekā beʾerets neshiyyāh,” will Your wonder be known in the dark, and Your righteousness in the land of forgetting? “Neshiyyāh” is forgetfulness. He asks God to act now, in the land of the living, where His deeds can be seen and told.",
+     "text": "Heman asked, \"Will Your wonders be known in the darkness?\"",
      "indices": [
       0,
       1,
@@ -371,7 +541,18 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Oblivion is being forgotten.",
+     "indices": [
+      15
+     ]
+    },
+    {
+     "text": "Heman asked if God's righteousness will be known in the land of oblivion.",
+     "indices": [
       8,
       9,
       10,
@@ -391,7 +572,7 @@
    "scripture": "But to You, O LORD, I cry for help; in the morning my prayer comes before You.",
    "lines": [
     {
-     "text": "The psalm says, “But to You, O LORD, I cry for help; in the morning my prayer comes before You.” — in Hebrew, “waʾănî ʾēlêkā yhwh shiwwaʿtî ûbabbōqer tepillātî teqaddemekkā,” but I, to You, LORD, I cried for help, and in the morning my prayer meets You. “Teqaddemekkā” is to come before, to be early. His prayer is there first thing, waiting for God.",
+     "text": "But Heman cries to the LORD for help.",
      "indices": [
       0,
       1,
@@ -401,7 +582,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "In the morning Heman's prayer comes before God.",
+     "indices": [
       9,
       10,
       11,
@@ -421,7 +607,7 @@
    "scripture": "Why, O LORD, do You reject me? Why do You hide Your face from me?",
    "lines": [
     {
-     "text": "The psalm says, “Why, O LORD, do You reject me? Why do You hide Your face from me?” — in Hebrew, “lāmāh yhwh tiznaḥ napshî tastîr pānêkā mimmennî,” why, LORD, do You reject my soul, hide Your face from me? He asks “why” and gets no answer in the psalm. God allows His children to ask hard questions. Compare “How long will You hide Your face from me?” (13:1).",
+     "text": "Heman asked, \"Why, O LORD, do You reject me?\"",
      "indices": [
       0,
       1,
@@ -429,7 +615,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Heman asked, \"Why do You hide Your face from me?\"",
+     "indices": [
       7,
       8,
       9,
@@ -449,7 +640,13 @@
    "scripture": "From my youth I was afflicted and near death. I have borne Your terrors; I am in despair.",
    "lines": [
     {
-     "text": "The psalm says, “From my youth I was afflicted and near death. I have borne Your terrors; I am in despair.” — in Hebrew, “ʿānî ʾănî wegōwēaʿ minnōʿar nāśāʾtî ʾēmêkā ʾāpûnāh,” afflicted am I and dying from youth; I have carried Your terrors; I am helpless. Readers differ on “ʾāpûnāh,” a rare word: helpless, distracted, or numb. This was not one bad day. It was a whole life of suffering.",
+     "text": "Afflicted means made to suffer.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "From his youth Heman was afflicted and near death.",
      "indices": [
       0,
       1,
@@ -459,12 +656,28 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Heman has borne, carried, God's terrors.",
+     "indices": [
       9,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Despair is having no hope.",
+     "indices": [
+      17
+     ]
+    },
+    {
+     "text": "Heman is in despair.",
+     "indices": [
       14,
       15,
       16,
@@ -480,14 +693,19 @@
    "scripture": "Your wrath has swept over me; Your terrors have destroyed me.",
    "lines": [
     {
-     "text": "The psalm says, “Your wrath has swept over me; Your terrors have destroyed me.” — in Hebrew, “ʿālay ʿāberû ḥărônêkā biʿûtêkā tsimmetûtunî,” over me Your burning angers passed; Your terrors silenced me. “Ḥărônêkā” is plural: wave after wave of heat. He feels God’s hand against him, and still speaks to God, not away from Him.",
+     "text": "God's wrath has swept over Heman.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "God's terrors have destroyed Heman.",
+     "indices": [
       6,
       7,
       8,
@@ -504,7 +722,7 @@
    "scripture": "All day long they engulf me like water; they enclose me on every side.",
    "lines": [
     {
-     "text": "The psalm says, “All day long they engulf me like water; they enclose me on every side.” — in Hebrew, “sabbûnî kammayim kol-hayyôm hiqqîpû ʿālay yāḥad,” they surround me like water all the day; they close in on me together. A drowning man sees water on every side. That is how his troubles feel.",
+     "text": "All day long they engulf Heman like water.",
      "indices": [
       0,
       1,
@@ -513,7 +731,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "They enclose, surround, Heman on every side.",
+     "indices": [
       8,
       9,
       10,
@@ -531,7 +754,7 @@
    "scripture": "You have removed my beloved and my friend; darkness is my closest companion.",
    "lines": [
     {
-     "text": "The psalm says, “You have removed my beloved and my friend; darkness is my closest companion.” — in Hebrew, “hirḥaqtā mimmennî ʾōhēb wārēaʿ meyuddāʿay maḥshāk,” You put far from me lover and friend; my companions are darkness. The psalm ends in the dark, with the last word “darkness.” There is no neat ending. But the whole psalm was spoken to God. Even here, he never stopped praying. That is the hope hidden in it.",
+     "text": "God has removed Heman's beloved and his friend.",
      "indices": [
       0,
       1,
@@ -540,7 +763,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Darkness is Heman's closest companion.",
+     "indices": [
       8,
       9,
       10,

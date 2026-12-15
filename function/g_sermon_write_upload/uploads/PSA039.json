@@ -8,17 +8,27 @@
    "scripture": "For the choirmaster. For Jeduthun. A Psalm of David.",
    "lines": [
     {
-     "text": "The psalm’s title says, “For the choirmaster. For Jeduthun. A Psalm of David.” — in Hebrew, “lamnatstsēaḥ lîdîtûn mizmôr ledāwid,” for the leader, for Jeduthun, a song of David. Jeduthun was a leader of the temple singers. David gave this song to him to lead.",
+     "text": "This is a psalm of David.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
       5,
       6,
       7,
       8
+     ]
+    },
+    {
+     "text": "It was given to the choirmaster, the leader of the singers.",
+     "indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Jeduthun was a leader of music.",
+     "indices": [
+      3,
+      4
      ]
     }
    ]
@@ -30,7 +40,7 @@
    "scripture": "I said, “I will watch my ways so that I will not sin with my tongue; I will guard my mouth with a muzzle as long as the wicked are present.”",
    "lines": [
     {
-     "text": "The psalm says, “I said, “I will watch my ways so that I will not sin with my tongue” — in Hebrew, “ʾāmartî ʾeshmerāh derākay mēḥăṭôʾ bilshônî,” I said, I will guard my ways from sinning with my tongue. David knows how easily the tongue sins when a man is hurting. Compare “Keep your tongue from evil” (34:13).",
+     "text": "David said, \"I will watch my ways so that I will not sin with my tongue.\"",
      "indices": [
       0,
       1,
@@ -51,7 +61,13 @@
      ]
     },
     {
-     "text": "The psalm says, “I will guard my mouth with a muzzle as long as the wicked are present.”” — in Hebrew, “ʾeshmerāh lefî maḥsôm beʿōd rāshāʿ lenegdî,” I will keep a muzzle on my mouth while the wicked man is in front of me. “Maḥsôm” is the muzzle put on an animal. He will not complain about God where the wicked can hear and mock.",
+     "text": "A muzzle is a cover over the mouth.",
+     "indices": [
+      23
+     ]
+    },
+    {
+     "text": "David said he would guard his mouth with a muzzle while the wicked are present.",
      "indices": [
       16,
       17,
@@ -79,7 +95,7 @@
    "scripture": "I was speechless and still; I remained silent, even from speaking good, and my sorrow was stirred.",
    "lines": [
     {
-     "text": "The psalm says, “I was speechless and still” — in Hebrew, “neʾĕlamtî dûmiyyāh,” I was bound mute, in silence. “ʾĀlam” is the root of “mute man” in “and like a mute man, I do not open my mouth.” (38:13). David keeps his promise: he says nothing.",
+     "text": "David was speechless and still.",
      "indices": [
       0,
       1,
@@ -89,7 +105,7 @@
      ]
     },
     {
-     "text": "The psalm says, “I remained silent, even from speaking good” — in Hebrew, “heḥĕshêtî miṭṭôb,” I held my peace, away from good. The BSB adds “even” and “speaking.” He would not speak at all, not even good words. The silence cost him.",
+     "text": "David remained silent, even from speaking good.",
      "indices": [
       5,
       6,
@@ -101,7 +117,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and my sorrow was stirred.” — in Hebrew, “ûkeʾēbî neʿkār,” and my pain was stirred up. “ʿĀkar” is to stir water until it goes muddy. Holding it in did not make the pain go away. It only churned inside him. The same root as “and my pain is ever with me.” (38:17).",
+     "text": "David's sorrow was stirred.",
      "indices": [
       12,
       13,
@@ -120,14 +136,19 @@
    "scripture": "My heart grew hot within me; as I mused, the fire burned. Then I spoke with my tongue: “Show me, O LORD, my end and the measure of my days. Let me know how fleeting my life is.",
    "lines": [
     {
-     "text": "The psalm says, “My heart grew hot within me; as I mused, the fire burned.” — in Hebrew, “ḥam-libbî beqirbî bahăgîgî tibʿar-ʾēsh,” my heart was hot inside me; in my murmuring a fire burned. “Hăgîg” is the same word as “consider my groaning.” (5:1). His silent thoughts became a fire he could not hold in.",
+     "text": "David's heart grew hot within him.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "As David mused, thought deeply, the fire burned.",
+     "indices": [
       6,
       7,
       8,
@@ -137,7 +158,7 @@
      ]
     },
     {
-     "text": "The psalm says, “Then I spoke with my tongue” — in Hebrew, “dibbartî bilshônî,” I spoke with my tongue. The BSB adds “Then.” He had vowed not to sin with his tongue (39:1). Now he speaks at last, but notice to whom: not to the wicked, but to the LORD.",
+     "text": "Then David spoke with his tongue.",
      "indices": [
       12,
       13,
@@ -148,7 +169,7 @@
      ]
     },
     {
-     "text": "The psalm says, ““Show me, O LORD, my end and the measure of my days.” — in Hebrew, “hôdîʿēnî YHWH qitstsî ûmiddat yāmay mah-hîʾ,” make me know, O LORD, my end, and what is the measure of my days. He does not ask how long until his pain ends. He asks to understand how short life is.",
+     "text": "David asked the LORD to show him his end and the measure of his days.",
      "indices": [
       18,
       19,
@@ -165,7 +186,13 @@
      ]
     },
     {
-     "text": "The psalm says, “Let me know how fleeting my life is.” — in Hebrew, “ʾēdʿāh meh-ḥādēl ʾānî,” let me know how ceasing I am. “Ḥādēl” is something that stops, that comes to an end. The BSB adds “my life.” Knowing that life is short is wisdom, not despair.",
+     "text": "Fleeting means passing quickly.",
+     "indices": [
+      34
+     ]
+    },
+    {
+     "text": "David asked to know how fleeting his life is.",
      "indices": [
       30,
       31,
@@ -187,7 +214,13 @@
    "scripture": "You, indeed, have made my days as handbreadths, and my lifetime as nothing before You. Truly each man at his best exists as but a breath. Selah Surely every man goes about like a phantom; surely he bustles in vain; he heaps up riches not knowing who will haul them away.",
    "lines": [
     {
-     "text": "The psalm says, “You, indeed, have made my days as handbreadths” — in Hebrew, “hinnēh ṭepāḥôt nātattāh yāmay,” look, You have made my days a few hand-widths. A handbreadth is the width of four fingers, one of the smallest measures. A whole life can be measured with a hand.",
+     "text": "A handbreadth is the width of a hand.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "The LORD has made David's days as handbreadths.",
      "indices": [
       0,
       1,
@@ -200,7 +233,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and my lifetime as nothing before You.” — in Hebrew, “weḥeldî keʾayin negdekā,” and my lifespan is as nothing in front of You. God has no beginning or end. Next to Him, the longest human life is like nothing at all.",
+     "text": "David's lifetime is as nothing before the LORD.",
      "indices": [
       8,
       9,
@@ -212,7 +245,7 @@
      ]
     },
     {
-     "text": "The psalm says, “Truly each man at his best exists as but a breath.” — in Hebrew, “ʾak kol-hebel kol-ʾādām nitstsāb,” surely every man standing firm is all a breath. “Hebel” is a breath, a puff of vapor you see on a cold day and then it is gone. Even a man at his strongest, standing tall, is only that.",
+     "text": "Each man at his best exists as but a breath.",
      "indices": [
       15,
       16,
@@ -228,13 +261,19 @@
      ]
     },
     {
-     "text": "The psalm says, “Selah” — in Hebrew, “selāh,” a pause. Stop and think on this: your life is a breath.",
+     "text": "Selah is a pause in the song.",
      "indices": [
       26
      ]
     },
     {
-     "text": "The psalm says, “Surely every man goes about like a phantom” — in Hebrew, “ʾak-betselem yithallek-ʾîsh,” surely in a shadow a man walks about. “Tselem” is an image, a likeness, here a mere shadow. Man walks around busy, but he is more shadow than substance.",
+     "text": "A phantom is a shadow, a ghost.",
+     "indices": [
+      34
+     ]
+    },
+    {
+     "text": "Every man goes about like a phantom.",
      "indices": [
       27,
       28,
@@ -247,17 +286,27 @@
      ]
     },
     {
-     "text": "The psalm says, “surely he bustles in vain; he heaps up riches not knowing who will haul them away.” — in Hebrew, “ʾak-hebel yehĕmāyûn yitsbōr welōʾ-yēdaʿ mî-ʾōsefām,” surely for a breath they make noise; he piles up and does not know who will gather it. “Hebel” again. The BSB adds “riches.” Compare 37:16, “Better is the little of the righteous.” A man cannot keep what he piles up.",
+     "text": "Man bustles, hurries about, in vain.",
      "indices": [
       35,
       36,
       37,
       38,
-      39,
+      39
+     ]
+    },
+    {
+     "text": "Man heaps up riches.",
+     "indices": [
       40,
       41,
       42,
-      43,
+      43
+     ]
+    },
+    {
+     "text": "Man does not know who will haul his riches away.",
+     "indices": [
       44,
       45,
       46,
@@ -276,7 +325,7 @@
    "scripture": "And now, O Lord, for what do I wait? My hope is in You.",
    "lines": [
     {
-     "text": "The psalm says, “And now, O Lord, for what do I wait?” — in Hebrew, “weʿattāh mah-qiwwîtî ʾădōnāy,” and now, what have I waited for, Lord? Life is a breath (39:5–6). Riches go to others. So what is worth waiting for? The same verb as “Wait for the LORD and keep His way” (37:34).",
+     "text": "David asks the Lord, \"For what do I wait?\"",
      "indices": [
       0,
       1,
@@ -290,7 +339,7 @@
      ]
     },
     {
-     "text": "The psalm says, “My hope is in You.” — in Hebrew, “tôḥaltî lekā hîʾ,” my hope, it is in You. Here is the turning point of the psalm. If everything else is a breath, then only God is left to hope in. The same root as “I wait for You, O LORD” (38:15).",
+     "text": "David's hope is in the Lord.",
      "indices": [
       9,
       10,
@@ -308,7 +357,7 @@
    "scripture": "Deliver me from all my transgressions; do not make me the reproach of fools.",
    "lines": [
     {
-     "text": "The psalm says, “Deliver me from all my transgressions” — in Hebrew, “mikkol-peshāʿay hatstsîlēnî,” from all my rebellions snatch me. David does not ask first to be free of pain, but of his sins. “Peshaʿ” is rebellion against God.",
+     "text": "David asks the Lord to deliver him from all his transgressions, his sins.",
      "indices": [
       0,
       1,
@@ -319,7 +368,13 @@
      ]
     },
     {
-     "text": "The psalm says, “do not make me the reproach of fools.” — in Hebrew, “ḥerpat nābāl ʾal-teśîmēnî,” do not set me as the scorn of the fool. “Nābāl” is the fool of “The fool says in his heart” (14:1), who lives as if there were no God. David fears that his suffering will give such men a reason to mock.",
+     "text": "A reproach is something mocked.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "David asks the Lord not to make him the reproach of fools.",
      "indices": [
       6,
       7,
@@ -340,23 +395,23 @@
    "scripture": "I have become mute; I do not open my mouth because of what You have done.",
    "lines": [
     {
-     "text": "The psalm says, “I have become mute; I do not open my mouth” — in Hebrew, “neʾĕlamtî lōʾ ʾeftaḥ-pî,” I am bound mute; I will not open my mouth. The same verb as 39:2. But now his silence is different. Before, he held in his anger. Now he is quiet before God.",
+     "text": "David has become mute, silent.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "David does not open his mouth because of what the Lord has done.",
+     "indices": [
       4,
       5,
       6,
       7,
       8,
-      9
-     ]
-    },
-    {
-     "text": "The psalm says, “because of what You have done.” — in Hebrew, “kî ʾattāh ʿāśîtā,” for You, You have done it. The BSB adds “of what.” He sees God’s hand in his trouble. So he does not argue. He accepts it from God, and brings his plea to God alone.",
-     "indices": [
+      9,
       10,
       11,
       12,
@@ -374,7 +429,13 @@
    "scripture": "Remove Your scourge from me; I am perishing by the force of Your hand.",
    "lines": [
     {
-     "text": "The psalm says, “Remove Your scourge from me” — in Hebrew, “hāsēr mēʿālay nigʿekā,” turn away from me Your stroke. “Negaʿ” is a blow, the word for the disease in “My beloved and friends shun my disease” (38:11). He accepts it from God, and he asks God to take it away.",
+     "text": "A scourge is a whip.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "David asks the LORD to remove His scourge from him.",
      "indices": [
       0,
       1,
@@ -384,7 +445,7 @@
      ]
     },
     {
-     "text": "The psalm says, “I am perishing by the force of Your hand.” — in Hebrew, “mittigrat yādekā ʾănî kālîtî,” from the blow of Your hand I am finished. “Kālāh,” to come to an end. Compare “and Your hand has pressed down on me.” (38:2). He cannot last much longer.",
+     "text": "David is perishing by the force of the LORD's hand.",
      "indices": [
       5,
       6,
@@ -407,7 +468,7 @@
    "scripture": "You discipline and correct a man for his iniquity, consuming like a moth what he holds dear; surely each man is but a vapor. Selah Hear my prayer, O LORD, and give ear to my cry for help; do not be deaf to my weeping. For I am a foreigner dwelling with You, a stranger like all my fathers.",
    "lines": [
     {
-     "text": "The psalm says, “You discipline and correct a man for his iniquity” — in Hebrew, “betôkāḥôt ʿal-ʿāwōn yissartā ʾîsh,” with rebukes for iniquity You discipline a man. The same two words as Psalm 38: “rebuke” and “discipline” (38:1). God’s correction has a purpose: it is for sin, to turn a man back.",
+     "text": "The LORD disciplines and corrects a man for his iniquity.",
      "indices": [
       0,
       1,
@@ -421,7 +482,7 @@
      ]
     },
     {
-     "text": "The psalm says, “consuming like a moth what he holds dear” — in Hebrew, “wattemes kāʿāsh ḥămûdô,” and You melt away like a moth what he treasures. A moth eats a fine garment slowly, in secret, until it falls apart. So the things a man loves wear away.",
+     "text": "Like a moth, the LORD consumes what a man holds dear.",
      "indices": [
       9,
       10,
@@ -434,7 +495,7 @@
      ]
     },
     {
-     "text": "The psalm says, “surely each man is but a vapor.” — in Hebrew, “ʾak hebel kol-ʾādām,” surely every man is a breath. “Hebel” a third time (39:5, 6). The BSB adds “is.” It is the refrain of the psalm.",
+     "text": "Each man is but a vapor, a mist.",
      "indices": [
       17,
       18,
@@ -446,19 +507,24 @@
      ]
     },
     {
-     "text": "The psalm says, “Selah” — in Hebrew, “selāh,” a pause. Stop again, and let it sink in.",
+     "text": "Selah is a pause in the song.",
      "indices": [
       24
      ]
     },
     {
-     "text": "The psalm says, “Hear my prayer, O LORD, and give ear to my cry for help” — in Hebrew, “shimʿāh-tepillātî YHWH weshawʿātî haʾăzînāh,” hear my prayer, O LORD, and to my cry lend Your ear. David had kept silent before men (39:1, 9). Now he pours out his heart to God.",
+     "text": "David asks the LORD to hear his prayer.",
      "indices": [
       25,
       26,
       27,
       28,
-      29,
+      29
+     ]
+    },
+    {
+     "text": "David asks the LORD to give ear to his cry for help.",
+     "indices": [
       30,
       31,
       32,
@@ -470,7 +536,7 @@
      ]
     },
     {
-     "text": "The psalm says, “do not be deaf to my weeping.” — in Hebrew, “ʾel-dimʿātî ʾal-teḥĕrash,” to my tears do not be silent. The same verb as “be not deaf to me, O my Rock.” (28:1). David was deaf to his enemies (38:13); he begs God not to be deaf to him. “Dimʿāh” is tears, as in “and drench my couch with tears.” (6:6).",
+     "text": "David asks the LORD not to be deaf to his weeping.",
      "indices": [
       38,
       39,
@@ -482,7 +548,7 @@
      ]
     },
     {
-     "text": "The psalm says, “For I am a foreigner dwelling with You, a stranger like all my fathers.” — in Hebrew, “kî gēr ʾānōkî ʿimmāk tôshāb kekol-ʾăbôtāy,” for I am a guest with You, a sojourner like all my fathers. A “gēr” lives in a land that is not his own and depends on the kindness of its owner. The land is God’s, and David lives there as His guest. A guest may ask his host for mercy.",
+     "text": "David is a foreigner dwelling with the LORD.",
      "indices": [
       45,
       46,
@@ -491,7 +557,12 @@
       49,
       50,
       51,
-      52,
+      52
+     ]
+    },
+    {
+     "text": "David is a stranger like all his fathers.",
+     "indices": [
       53,
       54,
       55,
@@ -509,25 +580,25 @@
    "scripture": "Turn Your gaze away from me, that I may again be cheered before I depart and am no more.”",
    "lines": [
     {
-     "text": "The psalm says, “Turn Your gaze away from me, that I may again be cheered” — in Hebrew, “hāshaʿ mimmennî weʾablîgāh,” look away from me, that I may brighten up. David does not ask God to leave him. He asks God to turn away His look of anger, so that he may smile again.",
+     "text": "David asks the LORD to turn His gaze away from him.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "David wants to be cheered again before he departs and is no more.",
+     "indices": [
       6,
       7,
       8,
       9,
       10,
-      11
-     ]
-    },
-    {
-     "text": "The psalm says, “before I depart and am no more.”” — in Hebrew, “beṭerem ʾēlēk weʾênennî,” before I go and I am not. The same words as the wicked man in “yet he passed away and was no more” (37:36). Every man is a breath, and David knows he too will go. He asks for joy from God before then. The psalm ends with no answer yet, only with a man still praying.",
-     "indices": [
+      11,
       12,
       13,
       14,

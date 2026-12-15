@@ -8,13 +8,37 @@
    "scripture": "Jesus said to His disciples, “It is inevitable that stumbling blocks will come, but woe to the one through whom they come!",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “It is impossible that things that make people stumble will not come.”",
+     "text": "A disciple is a follower who learns from a teacher.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "Jesus spoke to His disciples.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "A stumbling block is something that makes a person fall into sin.",
+     "indices": [
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Inevitable means sure to happen.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "It is inevitable that stumbling blocks will come.",
+     "indices": [
       5,
       6,
       7,
@@ -26,11 +50,13 @@
      ]
     },
     {
-     "text": "Things that make people stumble are traps that lead people into sin.",
-     "indices": []
+     "text": "Woe means great sorrow and trouble.",
+     "indices": [
+      14
+     ]
     },
     {
-     "text": "Jesus said to His disciples, “But woe to the person through whom they come.”",
+     "text": "But woe to the one through whom they come!",
      "indices": [
       13,
       14,
@@ -52,8 +78,18 @@
    "scripture": "It would be better for him to have a millstone hung around his neck and to be thrown into the sea than to cause one of these little ones to stumble.",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “Suppose a millstone were hung around that person's neck, and he were thrown into the sea.”",
+     "text": "A millstone is a huge, heavy stone used to grind grain.",
      "indices": [
+      9
+     ]
+    },
+    {
+     "text": "He could have a millstone hung around his neck and be thrown into the sea.",
+     "indices": [
+      0,
+      1,
+      2,
+      5,
       6,
       7,
       8,
@@ -72,18 +108,10 @@
      ]
     },
     {
-     "text": "A millstone was a heavy round stone used to grind grain.",
-     "indices": []
-    },
-    {
-     "text": "Jesus said to His disciples, “That would be better for him than making one of these little ones stumble.”",
+     "text": "That would be better for him than to cause one of these little ones to stumble.",
      "indices": [
-      0,
-      1,
-      2,
       3,
       4,
-      5,
       21,
       22,
       23,
@@ -105,14 +133,20 @@
    "scripture": "Watch yourselves. If your brother sins, rebuke him; and if he repents, forgive him.",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “Keep watching yourselves.”",
+     "text": "Watch yourselves.",
      "indices": [
       0,
       1
      ]
     },
     {
-     "text": "Jesus said to His disciples, “Suppose your brother sinned. Then rebuke him.”",
+     "text": "To rebuke is to warn someone that he did wrong.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "If your brother sins, rebuke him.",
      "indices": [
       2,
       3,
@@ -123,7 +157,13 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “And suppose your brother repented. Then forgive him.”",
+     "text": "To repent is to turn away from sin to God.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "If he repents, forgive him.",
      "indices": [
       8,
       9,
@@ -142,7 +182,7 @@
    "scripture": "Even if he sins against you seven times in a day, and seven times returns to say, ‘I repent,’ you must forgive him.”",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “Suppose your brother sinned against you seven times in a day.”",
+     "text": "He may sin against you seven times in a day.",
      "indices": [
       0,
       1,
@@ -158,7 +198,7 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “And suppose he turned back to you seven times, saying, ‘I repent.’”",
+     "text": "He may come back seven times and say, \"I repent.\"",
      "indices": [
       11,
       12,
@@ -171,7 +211,7 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “Then you will forgive him.”",
+     "text": "You must forgive him.",
      "indices": [
       19,
       20,
@@ -188,7 +228,13 @@
    "scripture": "The apostles said to the Lord, “Increase our faith!”",
    "lines": [
     {
-     "text": "The apostles said to the Lord Jesus, “Add faith to us.”",
+     "text": "An apostle is someone Jesus sent out with His message.",
+     "indices": [
+      1
+     ]
+    },
+    {
+     "text": "The apostles said to the Lord, \"Increase our faith!\"",
      "indices": [
       0,
       1,
@@ -210,7 +256,14 @@
    "scripture": "And the Lord answered, “If you have faith the size of a mustard seed, you can say to this mulberry tree, ‘Be uprooted and planted in the sea,’ and it will obey you.",
    "lines": [
     {
-     "text": "The Lord Jesus said to the apostles, “Suppose you had faith like a mustard seed.”",
+     "text": "A mustard seed is a very small seed.",
+     "indices": [
+      12,
+      13
+     ]
+    },
+    {
+     "text": "The Lord answered, \"You may have faith the size of a mustard seed.\"",
      "indices": [
       0,
       1,
@@ -229,7 +282,20 @@
      ]
     },
     {
-     "text": "The Lord Jesus said to the apostles, “Then you would say to this mulberry tree, ‘Be uprooted and be planted in the sea.’”",
+     "text": "A mulberry tree is a tree with deep roots.",
+     "indices": [
+      19,
+      20
+     ]
+    },
+    {
+     "text": "To be uprooted is to be pulled out by the roots.",
+     "indices": [
+      22
+     ]
+    },
+    {
+     "text": "\"Then you can say to this mulberry tree, 'Be uprooted and planted in the sea.'\"",
      "indices": [
       14,
       15,
@@ -248,7 +314,7 @@
      ]
     },
     {
-     "text": "The Lord Jesus said to the apostles, “And the mulberry tree would obey you.”",
+     "text": "\"It will obey you.\"",
      "indices": [
       28,
       29,
@@ -266,31 +332,31 @@
    "scripture": "Which of you whose servant comes in from plowing or shepherding in the field will say to him, ‘Come at once and sit down to eat’?",
    "lines": [
     {
-     "text": "Jesus said to the apostles, “Suppose one of you has a servant who is plowing or shepherding.”",
+     "text": "One of you may have a servant.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
-      8,
-      9,
-      10
+      4
      ]
     },
     {
-     "text": "Jesus said to the apostles, “The servant comes in from the field.”",
+     "text": "The servant comes in from plowing or shepherding in the field.",
      "indices": [
       5,
       6,
       7,
+      8,
+      9,
+      10,
       11,
       12,
       13
      ]
     },
     {
-     "text": "Jesus asked the apostles, “Which of you will say to the servant, ‘Come at once and recline at the table’?”",
+     "text": "Will you say to him, \"Come at once and sit down to eat\"?",
      "indices": [
       14,
       15,
@@ -305,10 +371,6 @@
       24,
       25
      ]
-    },
-    {
-     "text": "People at that time lay down beside a low table to eat.",
-     "indices": []
     }
    ]
   },
@@ -319,7 +381,7 @@
    "scripture": "Instead, won’t he tell him, ‘Prepare my meal and dress yourself to serve me while I eat and drink; and afterward you may eat and drink’?",
    "lines": [
     {
-     "text": "Jesus asked the apostles, “Instead, will the master not say to the servant, ‘Prepare something for me to have for supper’?”",
+     "text": "Instead, won't you tell him, \"Prepare my meal\"?",
      "indices": [
       0,
       1,
@@ -332,7 +394,7 @@
      ]
     },
     {
-     "text": "Jesus said to the apostles, “The master will say to the servant, ‘Tie your belt around yourself, and keep serving me while I eat and drink.’”",
+     "text": "\"Dress yourself to serve me while I eat and drink.\"",
      "indices": [
       8,
       9,
@@ -348,7 +410,7 @@
      ]
     },
     {
-     "text": "Jesus said to the apostles, “The master will say to the servant, ‘After these things, you will eat and drink.’”",
+     "text": "\"Afterward you may eat and drink.\"",
      "indices": [
       19,
       20,
@@ -368,9 +430,10 @@
    "scripture": "Does he thank the servant because he did what he was told?",
    "lines": [
     {
-     "text": "Jesus said to the apostles, “The servant did the things he was commanded.”",
+     "text": "The servant did what he was told.",
      "indices": [
-      5,
+      3,
+      4,
       6,
       7,
       8,
@@ -380,13 +443,14 @@
      ]
     },
     {
-     "text": "Jesus asked the apostles, “So the master does not thank the servant, does he?”",
+     "text": "Does the master thank the servant because of that?",
      "indices": [
       0,
       1,
       2,
       3,
-      4
+      4,
+      5
      ]
     }
    ]
@@ -398,7 +462,7 @@
    "scripture": "So you also, when you have done everything commanded of you, should say, ‘We are unworthy servants; we have only done our duty.’ ”",
    "lines": [
     {
-     "text": "Jesus said to the apostles, “In the same way, you also will do all the things you were commanded.”",
+     "text": "So you also may have done everything commanded of you.",
      "indices": [
       0,
       1,
@@ -414,14 +478,19 @@
      ]
     },
     {
-     "text": "Jesus said to the apostles, “Then keep saying, ‘We are unworthy servants. We have done what we ought to do.’”",
+     "text": "Then you should say, \"We are unworthy servants.\"",
      "indices": [
       11,
       12,
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "\"We have only done our duty.\"",
+     "indices": [
       17,
       18,
       19,
@@ -430,10 +499,6 @@
       22,
       23
      ]
-    },
-    {
-     "text": "The word for “unworthy” means servants who have earned no special reward.",
-     "indices": []
     }
    ]
   },
@@ -444,7 +509,7 @@
    "scripture": "While Jesus was on His way to Jerusalem, He was passing between Samaria and Galilee.",
    "lines": [
     {
-     "text": "Jesus was going to Jerusalem.",
+     "text": "Jesus was on His way to Jerusalem.",
      "indices": [
       0,
       1,
@@ -457,7 +522,15 @@
      ]
     },
     {
-     "text": "Jesus kept passing through the region between Samaria and Galilee.",
+     "text": "Samaria and Galilee were two lands next to each other.",
+     "indices": [
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "He was passing between Samaria and Galilee.",
      "indices": [
       8,
       9,
@@ -478,7 +551,7 @@
    "scripture": "As He entered one of the villages, He was met by ten lepers. They stood at a distance and raised their voices, shouting, “Jesus, Master, have mercy on us!”",
    "lines": [
     {
-     "text": "Jesus was entering a certain village.",
+     "text": "He entered one of the villages.",
      "indices": [
       0,
       1,
@@ -490,7 +563,13 @@
      ]
     },
     {
-     "text": "Ten men with leprosy met Jesus.",
+     "text": "A leper is someone with leprosy, a skin disease.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "Ten lepers met Him.",
      "indices": [
       7,
       8,
@@ -501,11 +580,7 @@
      ]
     },
     {
-     "text": "Leprosy was a skin disease. People with leprosy had to live apart from others.",
-     "indices": []
-    },
-    {
-     "text": "The ten men stood far away.",
+     "text": "They stood at a distance, far away.",
      "indices": [
       13,
       14,
@@ -515,12 +590,17 @@
      ]
     },
     {
-     "text": "The ten men lifted up their voices and said to Jesus, “Jesus, Master, have mercy on us.”",
+     "text": "They raised their voices.",
      "indices": [
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "They shouted, \"Jesus, Master, have mercy on us!\"",
+     "indices": [
       22,
       23,
       24,
@@ -539,7 +619,7 @@
    "scripture": "When Jesus saw them, He said, “Go, show yourselves to the priests.” And as they were on their way, they were cleansed.",
    "lines": [
     {
-     "text": "Jesus saw the ten men.",
+     "text": "Jesus saw them.",
      "indices": [
       0,
       1,
@@ -548,7 +628,13 @@
      ]
     },
     {
-     "text": "Jesus said to the ten men, “Go and show yourselves to the priests.”",
+     "text": "A priest served God at the temple.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "He said, \"Go, show yourselves to the priests.\"",
      "indices": [
       4,
       5,
@@ -561,11 +647,13 @@
      ]
     },
     {
-     "text": "In the Law, a priest checked a person healed of leprosy and declared him clean.",
-     "indices": []
+     "text": "To be cleansed is to be made clean.",
+     "indices": [
+      21
+     ]
     },
     {
-     "text": "Then while the ten men were going, they were cleansed.",
+     "text": "As they went on their way, they were cleansed.",
      "indices": [
       12,
       13,
@@ -588,7 +676,7 @@
    "scripture": "When one of them saw that he was healed, he came back, praising God in a loud voice.",
    "lines": [
     {
-     "text": "One of the ten men saw that he was healed.",
+     "text": "One of them saw that he was healed.",
      "indices": [
       0,
       1,
@@ -602,11 +690,16 @@
      ]
     },
     {
-     "text": "So that man turned back, glorifying God with a loud voice.",
+     "text": "He came back.",
      "indices": [
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "He praised God in a loud voice.",
+     "indices": [
       12,
       13,
       14,
@@ -624,14 +717,19 @@
    "scripture": "He fell facedown at Jesus’ feet in thanksgiving to Him—and he was a Samaritan.",
    "lines": [
     {
-     "text": "The man fell on his face at the feet of Jesus, giving thanks to Jesus.",
+     "text": "He fell facedown at Jesus' feet.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "He gave thanks to Jesus.",
+     "indices": [
       6,
       7,
       8,
@@ -639,7 +737,13 @@
      ]
     },
     {
-     "text": "And the man was a Samaritan.",
+     "text": "A Samaritan is someone from Samaria.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "He was a Samaritan.",
      "indices": [
       10,
       11,
@@ -647,10 +751,6 @@
       13,
       14
      ]
-    },
-    {
-     "text": "Jews and Samaritans did not get along, and many Jews looked down on Samaritans.",
-     "indices": []
     }
    ]
   },
@@ -661,7 +761,7 @@
    "scripture": "“Were not all ten cleansed?” Jesus asked. “Where then are the other nine?",
    "lines": [
     {
-     "text": "Jesus asked the Samaritan man, “The ten were cleansed, were they not?”",
+     "text": "Jesus asked, \"Were not all ten cleansed?\"",
      "indices": [
       0,
       1,
@@ -673,7 +773,7 @@
      ]
     },
     {
-     "text": "Jesus asked, “But where are the nine?”",
+     "text": "\"Where are the other nine?\"",
      "indices": [
       7,
       8,
@@ -692,7 +792,13 @@
    "scripture": "Was no one found except this foreigner to return and give glory to God?”",
    "lines": [
     {
-     "text": "Jesus asked, “Were none found who turned back to give glory to God, except this foreigner?”",
+     "text": "A foreigner is someone from another people.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "\"Was no one found to return and give glory to God except this foreigner?\"",
      "indices": [
       0,
       1,
@@ -709,10 +815,6 @@
       12,
       13
      ]
-    },
-    {
-     "text": "A foreigner here means a man who was not from the people of Israel.",
-     "indices": []
     }
    ]
   },
@@ -723,7 +825,7 @@
    "scripture": "Then Jesus said to him, “Rise and go; your faith has made you well!”",
    "lines": [
     {
-     "text": "Jesus said to the Samaritan man, “Get up and go. Your faith has saved you.”",
+     "text": "Then Jesus said to him, \"Rise and go.\"",
      "indices": [
       0,
       1,
@@ -732,7 +834,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "\"Your faith has made you well!\"",
+     "indices": [
       8,
       9,
       10,
@@ -740,10 +847,6 @@
       12,
       13
      ]
-    },
-    {
-     "text": "The Greek word for saved can also mean made well. Readers differ on whether Jesus meant his body, his soul, or both.",
-     "indices": []
     }
    ]
   },
@@ -754,7 +857,13 @@
    "scripture": "When asked by the Pharisees when the kingdom of God would come, Jesus replied, “The kingdom of God will not come with observable signs.",
    "lines": [
     {
-     "text": "Jesus was asked by the Pharisees when the kingdom of God is coming.",
+     "text": "The Pharisees were strict keepers of the law.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "The Pharisees asked when the kingdom of God would come.",
      "indices": [
       0,
       1,
@@ -771,7 +880,13 @@
      ]
     },
     {
-     "text": "Jesus answered the Pharisees, “The kingdom of God is not coming with careful watching.”",
+     "text": "Observable means able to be seen.",
+     "indices": [
+      22
+     ]
+    },
+    {
+     "text": "Jesus replied, \"The kingdom of God will not come with observable signs.\"",
      "indices": [
       12,
       13,
@@ -786,10 +901,6 @@
       22,
       23
      ]
-    },
-    {
-     "text": "Careful watching means watching closely for signs, to see when something will happen.",
-     "indices": []
     }
    ]
   },
@@ -800,7 +911,39 @@
    "scripture": "Nor will people say, ‘Look, here it is,’ or ‘There it is.’ For you see, the kingdom of God is in your midst.”",
    "lines": [
     {
-     "text": "Jesus said to the Pharisees, “This is because, look, the kingdom of God is within you.”",
+     "text": "People will not say, \"Look, here it is.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "People will not say, \"There it is.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Midst means middle.",
+     "indices": [
+      22
+     ]
+    },
+    {
+     "text": "For you see, the kingdom of God is in your midst.",
      "indices": [
       12,
       13,
@@ -814,27 +957,6 @@
       21,
       22
      ]
-    },
-    {
-     "text": "The Greek word for within can also mean among. Readers differ on whether Jesus meant inside people, or among them in Jesus Himself.",
-     "indices": []
-    },
-    {
-     "text": "Jesus said to the Pharisees, “So people will not say, ‘Look, here it is,’ or, ‘There it is.’”",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11
-     ]
     }
    ]
   },
@@ -845,23 +967,31 @@
    "scripture": "Then He said to the disciples, “The time is coming when you will long to see one of the days of the Son of Man, but you will not see it.",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “Days will come.”",
+     "text": "Then He spoke to the disciples.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
-      6,
-      7,
-      8,
-      9
+      5
      ]
     },
     {
-     "text": "Jesus said to His disciples, “In those days you will long to see one of the days of the Son of Man.”",
+     "text": "Jesus called Himself the Son of Man.",
      "indices": [
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "\"The time is coming when you will long to see one of the days of the Son of Man.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
       10,
       11,
       12,
@@ -880,7 +1010,7 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “And you will not see it.”",
+     "text": "\"But you will not see it.\"",
      "indices": [
       25,
       26,
@@ -899,7 +1029,7 @@
    "scripture": "People will tell you, ‘Look, there He is!’ or ‘Look, here He is!’ Do not go out or chase after them.",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “People will say to you, ‘Look, there,’ or, ‘Look, here.’”",
+     "text": "People will tell you, \"Look, there He is!\"",
      "indices": [
       0,
       1,
@@ -908,7 +1038,16 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "People will tell you, \"Look, here He is!\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
       8,
       9,
       10,
@@ -917,12 +1056,17 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “Do not go away, and do not run after them.”",
+     "text": "Do not go out.",
      "indices": [
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "Do not chase after them.",
+     "indices": [
       17,
       18,
       19,
@@ -938,7 +1082,7 @@
    "scripture": "For just as the lightning flashes and lights up the sky from one end to the other, so will be the Son of Man in His day.",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “This is because lightning flashes from one side under the sky and shines to the other side under the sky.”",
+     "text": "Lightning flashes and lights up the sky from one end to the other.",
      "indices": [
       0,
       1,
@@ -960,7 +1104,7 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “The Son of Man will be like that in His day.”",
+     "text": "So will the Son of Man be in His day.",
      "indices": [
       17,
       18,
@@ -983,7 +1127,7 @@
    "scripture": "But first He must suffer many things and be rejected by this generation.",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “But first the Son of Man must suffer many things.”",
+     "text": "But first He must suffer many things.",
      "indices": [
       0,
       1,
@@ -995,7 +1139,13 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “And the Son of Man must be rejected by this generation.”",
+     "text": "A generation is the people living at one time.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "He must be rejected by this generation.",
      "indices": [
       7,
       8,
@@ -1015,7 +1165,7 @@
    "scripture": "Just as it was in the days of Noah, so also will it be in the days of the Son of Man: People were eating and drinking, marrying and being given in marriage, up to the day Noah entered the ark. Then the flood came and destroyed them all.",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “It will be in the days of the Son of Man just as it was in the days of Noah.”",
+     "text": "As it was in the days of Noah, so it will be in the days of the Son of Man.",
      "indices": [
       0,
       1,
@@ -1042,11 +1192,7 @@
      ]
     },
     {
-     "text": "Noah built a big boat called the ark. God told Noah to build the ark before a great flood.",
-     "indices": []
-    },
-    {
-     "text": "Jesus said to His disciples, “In the days of Noah, people kept eating and kept drinking.”",
+     "text": "People were eating and drinking.",
      "indices": [
       22,
       23,
@@ -1056,7 +1202,7 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “People kept marrying and kept being given in marriage.”",
+     "text": "People were marrying and being given in marriage.",
      "indices": [
       27,
       28,
@@ -1067,7 +1213,13 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “People kept doing this until the day Noah entered the ark.”",
+     "text": "The ark was a huge boat.",
+     "indices": [
+      40
+     ]
+    },
+    {
+     "text": "They did this up to the day Noah entered the ark.",
      "indices": [
       33,
       34,
@@ -1080,12 +1232,17 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “Then the flood came and destroyed them all.”",
+     "text": "Then the flood came.",
      "indices": [
       41,
       42,
       43,
-      44,
+      44
+     ]
+    },
+    {
+     "text": "It destroyed them all.",
+     "indices": [
       45,
       46,
       47,
@@ -1101,7 +1258,13 @@
    "scripture": "It was the same in the days of Lot: People were eating and drinking, buying and selling, planting and building.",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “It was the same in the days of Lot.”",
+     "text": "Lot was a nephew of Abraham.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "It was the same in the days of Lot.",
      "indices": [
       0,
       1,
@@ -1115,11 +1278,7 @@
      ]
     },
     {
-     "text": "Lot was Abraham's nephew. Lot lived in the city of Sodom.",
-     "indices": []
-    },
-    {
-     "text": "Jesus said to His disciples, “People kept eating and kept drinking.”",
+     "text": "People were eating and drinking.",
      "indices": [
       9,
       10,
@@ -1129,7 +1288,7 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “People kept buying and kept selling.”",
+     "text": "People were buying and selling.",
      "indices": [
       14,
       15,
@@ -1137,7 +1296,7 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “People kept planting and kept building.”",
+     "text": "People were planting and building.",
      "indices": [
       17,
       18,
@@ -1153,15 +1312,29 @@
    "scripture": "But on the day Lot left Sodom, fire and sulfur rained down from heaven and destroyed them all.",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “But on the day Lot went out from Sodom, it rained fire and sulfur from heaven.”",
+     "text": "Lot left Sodom one day.",
      "indices": [
-      0,
       1,
       2,
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Sulfur is a yellow rock that burns.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "But on that day fire and sulfur rained down from heaven.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
       7,
       8,
       9,
@@ -1172,11 +1345,7 @@
      ]
     },
     {
-     "text": "Sulfur is a yellow rock that burns with a terrible smell.",
-     "indices": []
-    },
-    {
-     "text": "Jesus said to His disciples, “And the fire and sulfur destroyed them all.”",
+     "text": "It destroyed them all.",
      "indices": [
       14,
       15,
@@ -1193,7 +1362,13 @@
    "scripture": "It will be just like that on the day the Son of Man is revealed.",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “It will be the same on the day the Son of Man is revealed.”",
+     "text": "To be revealed is to be shown openly.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "It will be just like that on the day the Son of Man is revealed.",
      "indices": [
       0,
       1,
@@ -1221,36 +1396,33 @@
    "scripture": "On that day, let no one on the housetop come down to retrieve his possessions. Likewise, let no one in the field return for anything he has left behind.",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “Suppose on that day someone is on the roof, and his things are in the house.”",
+     "text": "A housetop is the flat roof of a house.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "On that day, let no one on the housetop come down to get his possessions.",
      "indices": [
       0,
       1,
       2,
+      3,
+      4,
       5,
       6,
       7,
       8,
+      9,
+      10,
+      11,
+      12,
       13,
       14
      ]
     },
     {
-     "text": "Jesus said to His disciples, “Then that person must not come down to take his things away.”",
-     "indices": [
-      3,
-      4,
-      9,
-      10,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "Houses then had flat roofs. People often went up on the roof by stairs on the outside of the house.",
-     "indices": []
-    },
-    {
-     "text": "Jesus said to His disciples, “In the same way, the person in the field must not turn back to the things behind.”",
+     "text": "Likewise, let no one in the field go back for anything he left behind.",
      "indices": [
       15,
       16,
@@ -1277,16 +1449,12 @@
    "scripture": "Remember Lot’s wife!",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “Keep remembering Lot's wife.”",
+     "text": "Remember Lot's wife!",
      "indices": [
       0,
       1,
       2
      ]
-    },
-    {
-     "text": "In Genesis, Lot's wife looked back at Sodom as she fled. She became a pillar of salt.",
-     "indices": []
     }
    ]
   },
@@ -1297,7 +1465,7 @@
    "scripture": "Whoever tries to save his life will lose it, but whoever loses his life will preserve it.",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “Suppose someone seeks to keep his life for himself. Then he will lose his life.”",
+     "text": "Whoever tries to save his life will lose it.",
      "indices": [
       0,
       1,
@@ -1311,7 +1479,7 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “But suppose someone loses his life. Then he will keep his life alive.”",
+     "text": "Whoever loses his life will preserve it, keep it safe.",
      "indices": [
       9,
       10,
@@ -1332,7 +1500,7 @@
    "scripture": "I tell you, on that night two people will be in one bed: One will be taken and the other left.",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “I tell you, on that night there will be two people on one bed.”",
+     "text": "Jesus tells you that on that night two people will be in one bed.",
      "indices": [
       0,
       1,
@@ -1350,25 +1518,22 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “One will be taken, and the other will be left.”",
+     "text": "One will be taken.",
      "indices": [
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "The other will be left.",
+     "indices": [
       17,
       18,
       19,
       20
      ]
-    },
-    {
-     "text": "Readers differ on what taken means here. Some say taken to be with Jesus. Others say taken away in judgment, like the flood took people away.",
-     "indices": []
-    },
-    {
-     "text": "The Greek word for left is the same word Jesus used for forgive in verses 3 and 4.",
-     "indices": []
     }
    ]
   },
@@ -1379,7 +1544,7 @@
    "scripture": "Two women will be grinding grain together: One will be taken and the other left.”",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “Two women will be grinding grain together.”",
+     "text": "Two women will be grinding grain together.",
      "indices": [
       0,
       1,
@@ -1391,16 +1556,17 @@
      ]
     },
     {
-     "text": "Grinding grain means crushing grain between two stones to make flour.",
-     "indices": []
-    },
-    {
-     "text": "Jesus said to His disciples, “One will be taken, and the other will be left.”",
+     "text": "One will be taken.",
      "indices": [
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "The other will be left.",
+     "indices": [
       11,
       12,
       13,
@@ -1416,7 +1582,7 @@
    "scripture": "“Where, Lord?” they asked. Jesus answered, “Wherever there is a carcass, there the vultures will gather.”",
    "lines": [
     {
-     "text": "The disciples answered and said to Jesus, “Where, Lord?”",
+     "text": "They asked, \"Where, Lord?\"",
      "indices": [
       0,
       1,
@@ -1425,7 +1591,19 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “Where the body is, there the eagles will also be gathered together.”",
+     "text": "A carcass is a dead body.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "A vulture is a big bird that eats dead animals.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "Jesus answered, \"Wherever there is a carcass, there the vultures will gather.\"",
      "indices": [
       4,
       5,
@@ -1440,18 +1618,6 @@
       14,
       15
      ]
-    },
-    {
-     "text": "The Greek word for eagles can also mean vultures, birds that eat dead bodies.",
-     "indices": []
-    },
-    {
-     "text": "Readers differ on what Jesus meant. Many say judgment will be as easy to find as birds circling over a dead body.",
-     "indices": []
-    },
-    {
-     "text": "Some old copies of Luke have a verse 36 about two men in a field. The oldest copies do not have it.",
-     "indices": []
     }
    ]
   }

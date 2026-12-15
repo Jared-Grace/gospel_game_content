@@ -8,7 +8,7 @@
    "scripture": "A Psalm.",
    "lines": [
     {
-     "text": "The psalm’s title says, “A Psalm.” — in Hebrew, “mizmôr,” a psalm, a song sung with music. Just one word. This psalm is very close to Psalm 96. It calls the whole world to sing to God the King.",
+     "text": "This is a psalm.",
      "indices": [
       0,
       1
@@ -23,7 +23,7 @@
    "scripture": "Sing to the LORD a new song, for He has done wonders; His right hand and holy arm have gained Him the victory.",
    "lines": [
     {
-     "text": "The psalm says, “Sing to the LORD a new song, for He has done wonders” — in Hebrew, “shîrû layhwh shîr ḥādāsh kî-niplāʾôt ʿāśāh,” sing to the LORD a new song, for wonders He has done. Compare “Sing to the LORD a new song; sing to the LORD, all the earth.” (96:1). Here the reason is given: He has done wonders.",
+     "text": "Sing to the LORD a new song.",
      "indices": [
       0,
       1,
@@ -31,7 +31,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "He has done wonders.",
+     "indices": [
       7,
       8,
       9,
@@ -40,7 +45,7 @@
      ]
     },
     {
-     "text": "The psalm says, “His right hand and holy arm have gained Him the victory.” — in Hebrew, “hôshîʿāh-llô yemînô ûzerôaʿ qodshô,” His right hand has saved for Him, and His holy arm. God won by Himself. No one helped Him. “Hôshîʿāh” is to save, the root of “salvation.”",
+     "text": "His right hand and holy arm have gained Him the victory.",
      "indices": [
       12,
       13,
@@ -64,7 +69,7 @@
    "scripture": "The LORD has proclaimed His salvation and revealed His righteousness to the nations.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD has proclaimed His salvation and revealed His righteousness to the nations.” — in Hebrew, “hôdîaʿ yhwh yeshûʿātô leʿênê haggôyim gillāh tsidqātô,” the LORD made known His salvation; before the eyes of the nations He uncovered His righteousness. God did not save in secret. He did it where the whole world could see.",
+     "text": "The LORD has proclaimed His salvation to the nations.",
      "indices": [
       0,
       1,
@@ -72,13 +77,18 @@
       3,
       4,
       5,
-      6,
-      7,
-      8,
-      9,
       10,
       11,
       12
+     ]
+    },
+    {
+     "text": "He has revealed His righteousness to the nations.",
+     "indices": [
+      6,
+      7,
+      8,
+      9
      ]
     }
    ]
@@ -90,20 +100,30 @@
    "scripture": "He has remembered His love and faithfulness to the house of Israel; all the ends of the earth have seen the salvation of our God.",
    "lines": [
     {
-     "text": "The psalm says, “He has remembered His love and faithfulness to the house of Israel; all the ends of the earth have seen the salvation of our God.” — in Hebrew, “zākar ḥasdô weʾĕmûnātô lebêt yiśrāʾēl rāʾû kol-ʾapsê-ʾārets ʾēt yeshûʿat ʾĕlōhênû,” He remembered His steadfast love and faithfulness to the house of Israel; all the ends of the earth saw the salvation of our God. God kept His word to Israel. Through that, the whole earth sees Him save.",
+     "text": "He has remembered His love to the house of Israel.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
-      6,
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "He has remembered His faithfulness to Israel.",
+     "indices": [
+      5,
+      6
+     ]
+    },
+    {
+     "text": "All the ends of the earth have seen the salvation of our God.",
+     "indices": [
       12,
       13,
       14,
@@ -128,7 +148,7 @@
    "scripture": "Make a joyful noise to the LORD, all the earth; break forth—let your cry ring out, and sing praises!",
    "lines": [
     {
-     "text": "The psalm says, “Make a joyful noise to the LORD, all the earth; break forth let your cry ring out, and sing praises!” — in Hebrew, “hārîʿû layhwh kol-hāʾārets pitsḥû werannenû wezammērû,” shout to the LORD, all the earth; burst out and ring out and make music! Four verbs pile up. Joy at God’s salvation cannot be quiet.",
+     "text": "All the earth, make a joyful noise to the LORD.",
      "indices": [
       0,
       1,
@@ -139,14 +159,24 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "Break forth, let your cry ring out.",
+     "indices": [
       10,
       11,
       12,
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "Sing praises!",
+     "indices": [
       17,
       18,
       19
@@ -161,7 +191,7 @@
    "scripture": "Sing praises to the LORD with the lyre, in melodious song with the harp.",
    "lines": [
     {
-     "text": "The psalm says, “Sing praises to the LORD with the lyre, in melodious song with the harp.” — in Hebrew, “zammerû layhwh bekinnôr bekinnôr weqôl zimrāh,” make music to the LORD with the lyre, with the lyre and the sound of song. Voice and strings together. Music is a gift to give back to God.",
+     "text": "Sing praises to the LORD with the lyre.",
      "indices": [
       0,
       1,
@@ -170,7 +200,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Sing in melodious, sweet sounding, song with the harp.",
+     "indices": [
       8,
       9,
       10,
@@ -188,23 +223,33 @@
    "scripture": "With trumpets and the blast of the ram’s horn shout for joy before the LORD, the King.",
    "lines": [
     {
-     "text": "The psalm says, “With trumpets and the blast of the ram’s horn shout for joy before the LORD, the King.” — in Hebrew, “baḥătsōtserôt weqôl shôpār hārîʿû lipnê hammelek yhwh,” with trumpets and the sound of the shofar, shout before the King, the LORD. Trumpets and the ram’s horn were blown when a king was crowned. This is a coronation shout for the LORD.",
+     "text": "Shout for joy with trumpets before the LORD.",
      "indices": [
       0,
       1,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Shout for joy with the blast of the ram's horn.",
+     "indices": [
       2,
       3,
       4,
       5,
       6,
       7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
+      8
+     ]
+    },
+    {
+     "text": "The LORD is the King.",
+     "indices": [
       15,
       16
      ]
@@ -218,7 +263,7 @@
    "scripture": "Let the sea resound, and all that fills it, the world, and all who dwell in it.",
    "lines": [
     {
-     "text": "The psalm says, “Let the sea resound, and all that fills it, the world, and all who dwell in it.” — in Hebrew, “yirʿam hayyām ûmelōʾô tēbēl weyōshebê bāh,” let the sea thunder and its fullness, the world and those living in it. Sea and land, fish and people. All are called to praise.",
+     "text": "Let the sea resound, and all that fills it.",
      "indices": [
       0,
       1,
@@ -228,7 +273,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Let the world resound, and all who dwell in it.",
+     "indices": [
       9,
       10,
       11,
@@ -249,14 +299,19 @@
    "scripture": "Let the rivers clap their hands, let the mountains sing together for joy before the LORD, for He comes to judge the earth. He will judge the world with righteousness and the peoples with equity.",
    "lines": [
     {
-     "text": "The psalm says, “Let the rivers clap their hands, let the mountains sing together for joy before the LORD” — in Hebrew, “nehārôt yimḥăʾû-kāp yaḥad hārîm yerannēnû lipnê-yhwh,” let rivers clap a hand; together let mountains ring out before the LORD. Rushing water sounds like clapping. Creation is pictured as a crowd cheering its King.",
+     "text": "Let the rivers clap their hands.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Let the mountains sing together for joy before the LORD.",
+     "indices": [
       6,
       7,
       8,
@@ -270,7 +325,7 @@
      ]
     },
     {
-     "text": "The psalm says, “for He comes to judge the earth. He will judge the world with righteousness and the peoples with equity.” — in Hebrew, “kî bāʾ lishpōṭ hāʾārets yishpōṭ-tēbēl betsedeq weʿammîm bemêshārîm,” for He comes to judge the earth; He will judge the world in righteousness and peoples with fairness. As in Psalm 96, the Judge’s coming is cause for joy. He will set the world right.",
+     "text": "He comes to judge the earth.",
      "indices": [
       16,
       17,
@@ -278,14 +333,24 @@
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "He will judge the world with righteousness.",
+     "indices": [
       23,
       24,
       25,
       26,
       27,
       28,
-      29,
+      29
+     ]
+    },
+    {
+     "text": "He will judge the peoples with equity, with fairness.",
+     "indices": [
       30,
       31,
       32,

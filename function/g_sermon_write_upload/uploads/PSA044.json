@@ -8,18 +8,28 @@
    "scripture": "For the choirmaster. A Maskil of the sons of Korah.",
    "lines": [
     {
-     "text": "The psalm’s title says, “For the choirmaster. A Maskil of the sons of Korah.” — in Hebrew, “lamnatstsēaḥ libnê-qōraḥ maśkîl,” for the leader, of the sons of Korah, a teaching song. Psalm 42 was one man’s lament. This one is the whole nation’s.",
+     "text": "This psalm is a Maskil, a song that teaches.",
      "indices": [
-      0,
-      1,
-      2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "It is of the sons of Korah, a family of temple singers.",
+     "indices": [
       5,
       6,
       7,
       8,
       9
+     ]
+    },
+    {
+     "text": "It was given to the choirmaster, the leader of the singers.",
+     "indices": [
+      0,
+      1,
+      2
      ]
     }
    ]
@@ -31,7 +41,7 @@
    "scripture": "We have heard with our ears, O God; our fathers have told us the work You did in their days, in the days of old.",
    "lines": [
     {
-     "text": "The psalm says, “We have heard with our ears, O God; our fathers have told us” — in Hebrew, “ʾĕlōhîm beʾoznênû shāmaʿnû ʾăbôtênû sipperû-lānû,” O God, with our ears we heard; our fathers recounted to us. Faith was passed down by telling. Compare “In You our fathers trusted” (22:4).",
+     "text": "God's people have heard with their ears.",
      "indices": [
       0,
       1,
@@ -40,17 +50,17 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Their fathers told them the work God did in their days, the days of old.",
+     "indices": [
       8,
       9,
       10,
       11,
-      12
-     ]
-    },
-    {
-     "text": "The psalm says, “the work You did in their days, in the days of old.” — in Hebrew, “pōʿal pāʿaltā bîmêhem bîmê qedem,” the deed You did in their days, in days long ago. The story they heard was not about their fathers’ strength. It was about what God did.",
-     "indices": [
+      12,
       13,
       14,
       15,
@@ -74,7 +84,7 @@
    "scripture": "With Your hand You drove out the nations and planted our fathers there; You crushed the peoples and cast them out.",
    "lines": [
     {
-     "text": "The psalm says, “With Your hand You drove out the nations and planted our fathers there” — in Hebrew, “ʾattāh yādkā gôyim hôrashtā wattiṭṭāʿēm,” You, with Your hand, dispossessed nations, and You planted them. God is pictured as a farmer clearing a field and planting a vine. Israel was put in the land by God, like a tree set in the ground.",
+     "text": "With His hand God drove out the nations.",
      "indices": [
       0,
       1,
@@ -83,7 +93,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "God planted their fathers in the land.",
+     "indices": [
       8,
       9,
       10,
@@ -92,7 +107,7 @@
      ]
     },
     {
-     "text": "The psalm says, “You crushed the peoples and cast them out.” — in Hebrew, “tāraʿ leʾummîm watteshallḥēm,” You broke peoples and sent them away. Readers take the last verb in two ways: You sent them (the nations) away, or You sent them (our fathers) out like spreading branches. The BSB takes the first.",
+     "text": "God crushed the peoples and cast them out.",
      "indices": [
       13,
       14,
@@ -113,7 +128,7 @@
    "scripture": "For it was not by their sword that they took the land; their arm did not bring them victory. It was by Your right hand, Your arm, and the light of Your face, because You favored them.",
    "lines": [
     {
-     "text": "The psalm says, “For it was not by their sword that they took the land; their arm did not bring them victory.” — in Hebrew, “kî lōʾ beḥarbām yāreshû ʾārets ûzerôʿām lōʾ-hôshîʿāh lāmô,” for not by their sword did they possess the land, and their own arm did not save them. Compare “Some trust in chariots and others in horses” (20:7). They fought, but the fighting was not what won.",
+     "text": "Their fathers did not take the land by their sword.",
      "indices": [
       0,
       1,
@@ -126,7 +141,12 @@
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Their arm did not bring them victory.",
+     "indices": [
       12,
       13,
       14,
@@ -137,7 +157,7 @@
      ]
     },
     {
-     "text": "The psalm says, “It was by Your right hand, Your arm, and the light of Your face” — in Hebrew, “kî-yemînekā ûzerôʿăkā weʾôr pānêkā,” but Your right hand and Your arm and the light of Your face. Their arm against God’s arm. Compare “Shine the light of Your face upon us, O LORD.” (4:6). God’s face turned toward them in favor.",
+     "text": "Victory came by God's right hand and His arm.",
      "indices": [
       19,
       20,
@@ -146,7 +166,12 @@
       23,
       24,
       25,
-      26,
+      26
+     ]
+    },
+    {
+     "text": "Victory came by the light of God's face.",
+     "indices": [
       27,
       28,
       29,
@@ -156,7 +181,7 @@
      ]
     },
     {
-     "text": "The psalm says, “because You favored them.” — in Hebrew, “kî retsîtām,” for You took pleasure in them. Not because they were great, but because God chose to delight in them. Grace is the root of the whole story.",
+     "text": "God favored them.",
      "indices": [
       33,
       34,
@@ -173,14 +198,25 @@
    "scripture": "You are my King, O God, who ordains victories for Jacob.",
    "lines": [
     {
-     "text": "The psalm says, “You are my King, O God, who ordains victories for Jacob.” — in Hebrew, “ʾattāh-hûʾ malkî ʾĕlōhîm tsawwēh yeshûʿôt yaʿăqōb,” You are He, my King, O God; command salvations for Jacob. The verb can be a plea: “command!” Compare “my King and my God” (5:2). A king gives orders; this King can order rescue for His people.",
+     "text": "God is the psalmist's King.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Jacob is another name for Israel.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "God ordains, commands, victories for Jacob.",
+     "indices": [
       6,
       7,
       8,
@@ -197,14 +233,25 @@
    "scripture": "Through You we repel our foes; through Your name we trample our enemies.",
    "lines": [
     {
-     "text": "The psalm says, “Through You we repel our foes; through Your name we trample our enemies.” — in Hebrew, “bekā tsārênû nenaggēaḥ beshimkā nābûs qāmênû,” by You we push down our foes; by Your name we tread down those who rise against us. “Nāgaḥ” is how an ox butts with its horns. They do the fighting, but “through You” and “through Your name” comes first.",
+     "text": "Foes are enemies.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "Through God His people repel, push back, their foes.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Through God's name His people trample their enemies.",
+     "indices": [
       6,
       7,
       8,
@@ -223,7 +270,7 @@
    "scripture": "For I do not trust in my bow, nor does my sword save me.",
    "lines": [
     {
-     "text": "The psalm says, “For I do not trust in my bow, nor does my sword save me.” — in Hebrew, “kî lōʾ beqashtî ʾebṭāḥ weḥarbî lōʾ tôshîʿēnî,” for not in my bow do I trust, and my sword will not save me. Now one voice speaks for the people. What was true of the fathers (44:3) is true of him. He carries a bow, but he does not lean on it. Compare “A horse is a vain hope for salvation” (33:17).",
+     "text": "The psalmist does not trust in his bow.",
      "indices": [
       0,
       1,
@@ -232,7 +279,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "The psalmist's sword does not save him.",
+     "indices": [
       8,
       9,
       10,
@@ -250,7 +302,7 @@
    "scripture": "For You save us from our enemies; You put those who hate us to shame.",
    "lines": [
     {
-     "text": "The psalm says, “For You save us from our enemies; You put those who hate us to shame.” — in Hebrew, “kî hôshaʿtānû mitstsārênû ûmeśanʾênû hĕbîshôtā,” for You have saved us from our foes, and those who hate us You have shamed. The same verb “yāshaʿ” as 44:6: my sword will not save me, but You save us.",
+     "text": "God saves His people from their enemies.",
      "indices": [
       0,
       1,
@@ -258,7 +310,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "God puts those who hate His people to shame.",
+     "indices": [
       7,
       8,
       9,
@@ -279,7 +336,7 @@
    "scripture": "In God we have boasted all day long, and Your name we will praise forever. Selah But You have rejected and humbled us; You no longer go forth with our armies.",
    "lines": [
     {
-     "text": "The psalm says, “In God we have boasted all day long, and Your name we will praise forever.” — in Hebrew, “bēʾlōhîm hillalnû kol-hayyôm weshimkā leʿôlām nôdeh,” in God we have praised all the day, and Your name forever we will thank. Compare “My soul boasts in the LORD” (34:2). They did not boast in their bow; they boasted in God.",
+     "text": "God's people have boasted in God all day long.",
      "indices": [
       0,
       1,
@@ -288,7 +345,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "They will praise God's name forever.",
+     "indices": [
       8,
       9,
       10,
@@ -299,13 +361,13 @@
      ]
     },
     {
-     "text": "\"Selah\" — in Hebrew, \"selāh,\" a pause. A pause after the praise. Everything so far has been true and good. Now comes the turn.",
+     "text": "Selah is a pause in the song.",
      "indices": [
       15
      ]
     },
     {
-     "text": "The psalm says, “But You have rejected and humbled us” — in Hebrew, “ʾaf-zānaḥtā wattaklîmēnû,” yet You have cast us off and disgraced us. The same verb as “Why have You rejected me?” (43:2), now said by a whole nation. They boasted in God, and God seems to have walked away.",
+     "text": "But God has rejected and humbled His people.",
      "indices": [
       16,
       17,
@@ -317,7 +379,7 @@
      ]
     },
     {
-     "text": "The psalm says, “You no longer go forth with our armies.” — in Hebrew, “welōʾ-tētsēʾ betsibʾôtênû,” and You do not go out with our hosts. In the old days God went out ahead of them. Now the army marches, and God is not with it.",
+     "text": "God no longer goes forth with their armies.",
      "indices": [
       23,
       24,
@@ -338,7 +400,7 @@
    "scripture": "You have made us retreat from the foe, and those who hate us have plundered us.",
    "lines": [
     {
-     "text": "The psalm says, “You have made us retreat from the foe” — in Hebrew, “teshîbēnû ʾāḥôr minnî-tsār,” You make us turn back from the enemy. Before, “through You we repel our foes” (44:5). Now it is they who run. And he says “You” made it happen.",
+     "text": "God has made His people retreat from the foe.",
      "indices": [
       0,
       1,
@@ -351,7 +413,13 @@
      ]
     },
     {
-     "text": "The psalm says, “and those who hate us have plundered us.” — in Hebrew, “ûmeśanʾênû shāsû lāmô,” and those who hate us take spoil for themselves. In 44:7 God shamed those who hate us. Now the same haters carry off their goods.",
+     "text": "To plunder is to rob by force.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "Those who hate them have plundered them.",
      "indices": [
       8,
       9,
@@ -372,7 +440,7 @@
    "scripture": "You have given us up as sheep to be devoured; You have scattered us among the nations.",
    "lines": [
     {
-     "text": "The psalm says, “You have given us up as sheep to be devoured” — in Hebrew, “tittenēnû ketsōʾn maʾăkāl,” You give us like sheep for food. Sheep cannot defend themselves. They were meant to have a shepherd. Now it feels as if the Shepherd has handed them to the butcher.",
+     "text": "God has given His people up as sheep to be devoured, eaten.",
      "indices": [
       0,
       1,
@@ -387,7 +455,7 @@
      ]
     },
     {
-     "text": "The psalm says, “You have scattered us among the nations.” — in Hebrew, “ûbaggôyim zērîtānû,” and among the nations You have winnowed us. “Zārāh” is to scatter grain to the wind. God once planted them (44:2). Now He scatters them.",
+     "text": "God has scattered them among the nations.",
      "indices": [
       10,
       11,
@@ -407,14 +475,19 @@
    "scripture": "You sell Your people for nothing; no profit do You gain from their sale.",
    "lines": [
     {
-     "text": "The psalm says, “You sell Your people for nothing; no profit do You gain from their sale.” — in Hebrew, “timkōr-ʿammekā belōʾ-hôn welōʾ-ribbîtā bimḥîrêhem,” You sell Your people for no wealth, and You did not grow rich by their price. The sharpest cry yet. Even a slave is sold for a price. They feel sold off cheap, as if worth nothing to God. He still calls them “Your people.”",
+     "text": "God sells His people for nothing.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "God gains no profit from their sale.",
+     "indices": [
       6,
       7,
       8,
@@ -434,7 +507,13 @@
    "scripture": "You have made us a reproach to our neighbors, a mockery and derision to those around us.",
    "lines": [
     {
-     "text": "The psalm says, “You have made us a reproach to our neighbors, a mockery and derision to those around us.” — in Hebrew, “teśîmēnû ḥerpāh lishkēnênû laʿag wāqeles lisbîbôtênû,” You set us as a disgrace to our neighbors, scorn and jeering to those around us. Compare “Among all my enemies I am a disgrace” (31:11). What one man felt there, a whole nation feels here.",
+     "text": "A reproach is something mocked.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "God has made His people a reproach to their neighbors.",
      "indices": [
       0,
       1,
@@ -444,7 +523,18 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Derision is scornful laughter.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "They are a mockery and derision to those around them.",
+     "indices": [
       9,
       10,
       11,
@@ -464,7 +554,13 @@
    "scripture": "You have made us a byword among the nations, a laughingstock among the peoples.",
    "lines": [
     {
-     "text": "The psalm says, “You have made us a byword among the nations, a laughingstock among the peoples.” — in Hebrew, “teśîmēnû māshāl baggôyim menôd-rōʾsh balʾummîm,” You make us a proverb among the nations, a shaking of the head among the peoples. Their name has become a saying for ruin. People shake their heads at them, as in “they sneer and shake their heads:” (22:7).",
+     "text": "A byword is a name used as an insult.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "God has made His people a byword among the nations.",
      "indices": [
       0,
       1,
@@ -474,7 +570,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "They are a laughingstock among the peoples.",
+     "indices": [
       9,
       10,
       11,
@@ -492,7 +593,7 @@
    "scripture": "All day long my disgrace is before me, and shame has covered my face, at the voice of the scorner and reviler, because of the enemy, bent on revenge.",
    "lines": [
     {
-     "text": "The psalm says, “All day long my disgrace is before me, and shame has covered my face” — in Hebrew, “kol-hayyôm kelimmātî negdî ûbōshet pānay kissātenî,” all the day my disgrace is in front of me, and the shame of my face covers me. The single voice again. He cannot look away from it. In 44:3 the light of God’s face won the land. Now shame covers his own face.",
+     "text": "All day long the psalmist's disgrace is before him.",
      "indices": [
       0,
       1,
@@ -501,7 +602,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Shame has covered the psalmist's face.",
+     "indices": [
       8,
       9,
       10,
@@ -511,7 +617,15 @@
      ]
     },
     {
-     "text": "The psalm says, “at the voice of the scorner and reviler, because of the enemy, bent on revenge.” — in Hebrew, “miqqôl meḥārēf ûmegaddēf mippenê ʾôyēb ûmitnaqqēm,” from the voice of one who taunts and blasphemes, before the enemy and the avenger. “Gādaf” is to revile, often used of insulting God. When they mock His people, they mock Him.",
+     "text": "A scorner and a reviler are people who mock and insult.",
+     "indices": [
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "This shame comes at the voice of the scorner and reviler.",
      "indices": [
       14,
       15,
@@ -520,7 +634,12 @@
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "It comes because of the enemy, bent on revenge.",
+     "indices": [
       22,
       23,
       24,
@@ -539,20 +658,36 @@
    "scripture": "All this has come upon us, though we have not forgotten You or betrayed Your covenant.",
    "lines": [
     {
-     "text": "The psalm says, “All this has come upon us, though we have not forgotten You or betrayed Your covenant.” — in Hebrew, “kol-zōʾt bāʾatnû welōʾ shekaḥănûkā welōʾ-shiqqarnû bibrîtekā,” all this has come on us, yet we have not forgotten You, nor been false to Your covenant. This is the heart of the psalm. Many laments confess sin. This one says: we suffer, and it is not because we turned away. Compare “to those who keep His covenant and His decrees.” (25:10).",
+     "text": "All this has come upon God's people.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "God's people have not forgotten God.",
+     "indices": [
       6,
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "A covenant is a binding promise.",
+     "indices": [
+      15
+     ]
+    },
+    {
+     "text": "God's people have not betrayed His covenant.",
+     "indices": [
       12,
       13,
       14,
@@ -568,7 +703,7 @@
    "scripture": "Our hearts have not turned back; our steps have not strayed from Your path.",
    "lines": [
     {
-     "text": "The psalm says, “Our hearts have not turned back” — in Hebrew, “lōʾ-nāsôg ʾāḥôr libbēnû,” our heart has not drawn back. In 44:10 God made them turn back from the foe. But their hearts did not turn back from God.",
+     "text": "Their hearts have not turned back.",
      "indices": [
       0,
       1,
@@ -579,7 +714,7 @@
      ]
     },
     {
-     "text": "The psalm says, “our steps have not strayed from Your path.” — in Hebrew, “wattēṭ ʾăshurênû minnî ʾorḥekā,” nor have our steps turned aside from Your way. Compare “My steps have held to Your paths” (17:5). They do not claim to be sinless. They claim they stayed loyal, and still they suffer. Not all suffering is punishment.",
+     "text": "Their steps have not strayed from God's path.",
      "indices": [
       6,
       7,
@@ -600,7 +735,13 @@
    "scripture": "But You have crushed us in the lair of jackals; You have covered us with deepest darkness.",
    "lines": [
     {
-     "text": "The psalm says, “But You have crushed us in the lair of jackals” — in Hebrew, “kî dikkîtānû bimqôm tannîm,” yet You have broken us in a place of jackals. A place of jackals is a ruin where no one lives. The “but” sets this right after their loyalty (44:18). They kept faith, and still they were broken.",
+     "text": "A lair is a wild animal's den.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "God has crushed His people in the lair of jackals, wild dogs.",
      "indices": [
       0,
       1,
@@ -615,7 +756,7 @@
      ]
     },
     {
-     "text": "The psalm says, “You have covered us with deepest darkness.” — in Hebrew, “wattekas ʿālênû betsalmāwet,” and You covered over us with the shadow of death. The same word as “Even though I walk through the valley of the shadow of death” (23:4). There God was with the one walking. Here they feel covered by it, and alone.",
+     "text": "God has covered them with deepest darkness.",
      "indices": [
       10,
       11,
@@ -636,7 +777,20 @@
    "scripture": "If we had forgotten the name of our God or spread out our hands to a foreign god, would not God have discovered, since He knows the secrets of the heart?",
    "lines": [
     {
-     "text": "The psalm says, “If we had forgotten the name of our God or spread out our hands to a foreign god” — in Hebrew, “ʾim-shākaḥnû shēm ʾĕlōhênû wannifrōś kappênû leʾēl zār,” if we forgot the name of our God and spread our palms to a strange god. Spreading the hands was the posture of prayer. They did not pray to another god. The same verb “forget” as 44:17.",
+     "text": "God knows the secrets of the heart.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "If they had forgotten the name of their God, would not God have discovered it?",
      "indices": [
       0,
       1,
@@ -647,6 +801,16 @@
       6,
       7,
       8,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "If they had spread out their hands to a foreign god, God would have discovered it.",
+     "indices": [
       9,
       10,
       11,
@@ -656,24 +820,6 @@
       15,
       16,
       17
-     ]
-    },
-    {
-     "text": "The psalm says, “would not God have discovered, since He knows the secrets of the heart?” — in Hebrew, “hălōʾ ʾĕlōhîm yaḥăqor-zōʾt kî-hûʾ yōdēaʿ taʿălumôt lēb,” would not God search this out? For He knows the hidden things of the heart. They do not hide behind words. They appeal to the One who sees inside. If they were guilty, He would know it.",
-     "indices": [
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30
      ]
     }
    ]
@@ -685,7 +831,7 @@
    "scripture": "Yet for Your sake we face death all day long; we are considered as sheep to be slaughtered.",
    "lines": [
     {
-     "text": "The psalm says, “Yet for Your sake we face death all day long” — in Hebrew, “kî-ʿālêkā hōragnû kol-hayyôm,” for on account of You we are killed all the day. Not in spite of being God’s people, but because they are. Their loyalty to Him is what makes them a target.",
+     "text": "For God's sake His people face death all day long.",
      "indices": [
       0,
       1,
@@ -700,7 +846,7 @@
      ]
     },
     {
-     "text": "The psalm says, “we are considered as sheep to be slaughtered.” — in Hebrew, “neḥshabnû ketsōʾn ṭibḥāh,” we are counted as sheep for slaughter. Compare 44:11, “as sheep to be devoured.” Suffering for God’s sake is real, and Scripture does not hide it. Faith does not always look like winning.",
+     "text": "They are considered as sheep to be slaughtered.",
      "indices": [
       10,
       11,
@@ -721,12 +867,17 @@
    "scripture": "Wake up, O Lord! Why are You sleeping? Arise! Do not reject us forever.",
    "lines": [
     {
-     "text": "The psalm says, “Wake up, O Lord! Why are You sleeping?” — in Hebrew, “ʿûrāh lāmmāh tîshan ʾădōnāy,” rouse Yourself! Why do You sleep, Lord? Bold words. God does not sleep. But to the sufferer it feels that way, and he says so to God’s face. Compare “Awake and rise to my defense” (35:23).",
+     "text": "The psalmist cries, \"Wake up, O Lord!\"",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "The psalmist asks, \"Why are You sleeping?\"",
+     "indices": [
       4,
       5,
       6,
@@ -734,9 +885,14 @@
      ]
     },
     {
-     "text": "The psalm says, “Arise! Do not reject us forever.” — in Hebrew, “hāqîtsāh ʾal-tiznaḥ lānetsaḥ,” wake up! Do not cast off for good. The same verb as 44:9, “You have rejected.” They admit it feels like rejection. They beg that it not be the last word.",
+     "text": "The psalmist cries, \"Arise!\"",
      "indices": [
-      8,
+      8
+     ]
+    },
+    {
+     "text": "The psalmist asks the Lord not to reject them forever.",
+     "indices": [
       9,
       10,
       11,
@@ -753,14 +909,19 @@
    "scripture": "Why do You hide Your face and forget our affliction and oppression?",
    "lines": [
     {
-     "text": "The psalm says, “Why do You hide Your face and forget our affliction and oppression?” — in Hebrew, “lāmmāh-pānêkā tastîr tishkaḥ ʿonyēnû welaḥătsēnû,” why do You hide Your face, forget our misery and our crushing? Compare “How long will You hide Your face from me?” (13:1). In 44:3 the light of God’s face won the land. Now that face is hidden. And they had not forgotten God (44:17); it feels as if God has forgotten them.",
+     "text": "The psalmist asks God, \"Why do You hide Your face?\"",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "He asks, \"Why do You forget our affliction and oppression?\"",
+     "indices": [
       6,
       7,
       8,
@@ -778,7 +939,7 @@
    "scripture": "For our soul has sunk to the dust; our bodies cling to the earth.",
    "lines": [
     {
-     "text": "The psalm says, “For our soul has sunk to the dust; our bodies cling to the earth.” — in Hebrew, “kî shāḥāh leʿāfār napshēnû dābqāh lāʾārets biṭnēnû,” for our soul is bowed down to the dust; our belly clings to the ground. They lie face down, flat on the ground, like the dead or the defeated. Compare “You lay me in the dust of death.” (22:15).",
+     "text": "Their soul has sunk to the dust.",
      "indices": [
       0,
       1,
@@ -787,7 +948,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Their bodies cling to the earth.",
+     "indices": [
       8,
       9,
       10,
@@ -805,7 +971,7 @@
    "scripture": "Rise up; be our help! Redeem us on account of Your loving devotion.",
    "lines": [
     {
-     "text": "The psalm says, “Rise up; be our help!” — in Hebrew, “qûmāh ʿezrātāh lānû,” arise, a help for us! They lie in the dust (44:25), and they ask God to stand up.",
+     "text": "The psalmist asks God to rise up and be their help.",
      "indices": [
       0,
       1,
@@ -815,7 +981,7 @@
      ]
     },
     {
-     "text": "The psalm says, “Redeem us on account of Your loving devotion.” — in Hebrew, “ûfedēnû lemaʿan ḥasdekā,” and ransom us for the sake of Your steadfast love. They began by saying they had not failed God. They end by asking, not for what they earned, but for God’s “ḥesed.” Compare “Redeem Israel, O God” (25:22). The psalm ends with no answer yet, only this plea.",
+     "text": "The psalmist asks God to redeem, rescue, them because of His loving devotion.",
      "indices": [
       5,
       6,

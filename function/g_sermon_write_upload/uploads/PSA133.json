@@ -8,12 +8,17 @@
    "scripture": "A song of ascents. Of David.",
    "lines": [
     {
-     "text": "The psalm’s title says, “A song of ascents. Of David.” — in Hebrew, “shîr hammaʿălôt ledāwid,” a song of the goings-up, of David. In this fourteenth song of the road, pilgrims from every tribe gather in one city. The song is about the joy of being one.",
+     "text": "This is a song of ascents, a song sung going up to Jerusalem.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "This song is by David.",
+     "indices": [
       4,
       5
      ]
@@ -27,7 +32,7 @@
    "scripture": "Behold, how good and pleasant it is when brothers live together in harmony!",
    "lines": [
     {
-     "text": "The psalm says, “Behold, how good and pleasant it is when brothers live together in harmony!” — in Hebrew, “hinnēh mah-ṭṭôb ûmah-nnāʿîm shebet ʾaḥîm gam-yāḥad,” look, how good and how lovely is the sitting of brothers also together. Brothers who live in peace are a rare and beautiful thing. They are not just in one place. They are one in heart.",
+     "text": "It is good and pleasant when brothers live together in harmony, in peace.",
      "indices": [
       0,
       1,
@@ -53,7 +58,13 @@
    "scripture": "It is like fine oil on the head, running down on the beard, running down Aaron’s beard over the collar of his robes.",
    "lines": [
     {
-     "text": "The psalm says, “It is like fine oil on the head, running down on the beard, running down Aaron’s beard over the collar of his robes.” — in Hebrew, “kashshemen haṭṭôb ʿal-hārōʾsh yōrēd ʿal-hazzāqān zeqan-ʾahărōn sheyyōrēd ʿal-pî middôtāyw,” like the good oil on the head, coming down on the beard, Aaron’s beard, coming down on the edge of his garments. Aaron was the first high priest. He was anointed with sweet oil so rich it flowed down. Unity among God’s people is like that: holy, fragrant, and flowing over everyone.",
+     "text": "Aaron was Israel's first high priest.",
+     "indices": [
+      15
+     ]
+    },
+    {
+     "text": "Living in harmony is like fine oil on the head.",
      "indices": [
       0,
       1,
@@ -62,7 +73,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "The oil runs down on the beard, on Aaron's beard.",
+     "indices": [
       8,
       9,
       10,
@@ -71,7 +87,12 @@
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "It runs over the collar of his robes.",
+     "indices": [
       17,
       18,
       19,
@@ -89,7 +110,13 @@
    "scripture": "It is like the dew of Hermon falling on the mountains of Zion. For there the LORD has bestowed the blessing of life forevermore.",
    "lines": [
     {
-     "text": "The psalm says, “It is like the dew of Hermon falling on the mountains of Zion.” — in Hebrew, “keṭal-ḥermôn sheyyōrēd ʿal-harerê tsiyyôn,” like the dew of Hermon that comes down on the mountains of Zion. Hermon is a tall mountain in the far north, known for heavy dew. Picture that dew falling on dry Zion in the south. Unity is like fresh water that comes from God and brings life.",
+     "text": "Hermon is a high mountain.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "Living in harmony is like the dew of Hermon falling on the mountains of Zion.",
      "indices": [
       0,
       1,
@@ -107,7 +134,7 @@
      ]
     },
     {
-     "text": "The psalm says, “For there the LORD has bestowed the blessing of life forevermore.” — in Hebrew, “kî shām tsiwwāh yhwh ʾet-habberākāh ḥayyîm ʿad-hāʿôlām,” for there the LORD commanded the blessing, life until forever. The oil came down, and the dew came down. Now the blessing comes down too. Where God’s people dwell as one, God commands life.",
+     "text": "There the LORD has given the blessing of life forevermore.",
      "indices": [
       13,
       14,

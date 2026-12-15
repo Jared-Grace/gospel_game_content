@@ -9,6 +9,12 @@
    "scripture": "This is the revelation of Jesus Christ, which God gave Him to show His servants what must soon come to pass. He made it known by sending His angel to His servant John, who testifies to everything he saw. This is the word of God and the testimony of Jesus Christ.",
    "lines": [
     {
+     "text": "A revelation shows what was hidden.",
+     "indices": [
+      3
+     ]
+    },
+    {
      "text": "This is the revelation of Jesus Christ.",
      "indices": [
       0,
@@ -21,24 +27,17 @@
      ]
     },
     {
-     "text": "Revelation — an unveiling, showing what was hidden.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "Christ — the Messiah, God's Anointed King.",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "God gave this revelation to Jesus Christ to show the servants of God the things that must soon take place.",
+     "text": "God gave this revelation to Jesus.",
      "indices": [
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "It shows His servants what must soon come to pass.",
+     "indices": [
       11,
       12,
       13,
@@ -52,13 +51,7 @@
      ]
     },
     {
-     "text": "Some read “soon” as the events beginning in the days of John, some read it as events still to come, and some read it as both.",
-     "indices": [
-      17
-     ]
-    },
-    {
-     "text": "The revelation was made known through an angel sent to John, a servant of God.",
+     "text": "He made it known by sending His angel.",
      "indices": [
       21,
       22,
@@ -67,7 +60,12 @@
       25,
       26,
       27,
-      28,
+      28
+     ]
+    },
+    {
+     "text": "The angel went to His servant John.",
+     "indices": [
       29,
       30,
       31,
@@ -75,20 +73,30 @@
      ]
     },
     {
-     "text": "John testified to the word of God and the testimony of Jesus Christ, all that John saw.",
+     "text": "John testifies, tells as a witness, to everything he saw.",
      "indices": [
       33,
       34,
       35,
       36,
       37,
-      38,
+      38
+     ]
+    },
+    {
+     "text": "What John saw is the word of God.",
+     "indices": [
       39,
       40,
       41,
       42,
       43,
-      44,
+      44
+     ]
+    },
+    {
+     "text": "What John saw is the testimony of Jesus Christ.",
+     "indices": [
       45,
       46,
       47,
@@ -106,7 +114,13 @@
    "scripture": "Blessed is the one who reads aloud the words of this prophecy, and blessed are those who hear and obey what is written in it, because the time is near.",
    "lines": [
     {
-     "text": "Blessed is the one who reads aloud the words of this prophecy.",
+     "text": "A prophecy is a message from God.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "Blessed is the one who reads this prophecy aloud.",
      "indices": [
       0,
       1,
@@ -123,14 +137,19 @@
      ]
     },
     {
-     "text": "Blessed are those who hear the words of this prophecy and keep what is written in it.",
+     "text": "Blessed are those who hear it.",
      "indices": [
       12,
       13,
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "Blessed are those who obey what is written in it.",
+     "indices": [
       18,
       19,
       20,
@@ -141,27 +160,13 @@
      ]
     },
     {
-     "text": "These words must be kept, because the time is near.",
+     "text": "The time is near.",
      "indices": [
       25,
       26,
       27,
       28,
       29
-     ]
-    },
-    {
-     "text": "The words of this prophecy were read aloud to gathered believers, and the hearers were blessed.",
-     "indices": [
-      5,
-      6,
-      17
-     ]
-    },
-    {
-     "text": "This prophecy is given to be kept and lived, not only studied.",
-     "indices": [
-      19
      ]
     }
    ]
@@ -175,7 +180,7 @@
    "scripture": "John, To the seven churches in the province of Asia: Grace and peace to you from Him who is and was and is to come, and from the seven Spirits before His throne, and from Jesus Christ, the faithful witness, the firstborn from the dead, and the ruler of the kings of the earth. To Him who loves us and has released us from our sins by His blood, who has made us to be a kingdom, priests to His God and Father—to Him be the glory and power forever and ever! Amen.",
    "lines": [
     {
-     "text": "John wrote to the seven churches in Asia.",
+     "text": "John wrote to the seven churches in the province, the region, of Asia.",
      "indices": [
       0,
       1,
@@ -190,21 +195,24 @@
      ]
     },
     {
-     "text": "Asia — a Roman province, in what is now western Turkey.",
+     "text": "Grace is kindness from God that we do not earn.",
      "indices": [
-      7,
-      8,
-      9
+      10
      ]
     },
     {
-     "text": "John wrote, “Grace to you and peace from the One who is, who was, and who is coming.”",
+     "text": "John wished them grace and peace.",
      "indices": [
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "Grace and peace come from Him who is, and was, and is to come.",
+     "indices": [
       15,
       16,
       17,
@@ -218,15 +226,13 @@
      ]
     },
     {
-     "text": "John left this name of God in its plain form against the grammar, and some read this as showing that God does not change.",
+     "text": "A throne is the seat of a king.",
      "indices": [
-      16,
-      17,
-      18
+      32
      ]
     },
     {
-     "text": "Grace and peace also come from the seven Spirits before the throne of God.",
+     "text": "Grace and peace come from the seven Spirits before His throne.",
      "indices": [
       25,
       26,
@@ -239,14 +245,7 @@
      ]
     },
     {
-     "text": "Many read the seven Spirits as the Holy Spirit in fullness, and some read them as seven angels.",
-     "indices": [
-      28,
-      29
-     ]
-    },
-    {
-     "text": "Grace and peace also come from Jesus Christ.",
+     "text": "Grace and peace come from Jesus Christ.",
      "indices": [
       33,
       34,
@@ -255,16 +254,26 @@
      ]
     },
     {
-     "text": "Jesus Christ is the faithful witness, the firstborn from the dead, and the ruler of the kings of the earth.",
+     "text": "Jesus Christ is the faithful witness.",
      "indices": [
       37,
       38,
-      39,
+      39
+     ]
+    },
+    {
+     "text": "Jesus Christ is the firstborn from the dead.",
+     "indices": [
       40,
       41,
       42,
       43,
-      44,
+      44
+     ]
+    },
+    {
+     "text": "Jesus Christ is the ruler of the kings of the earth.",
+     "indices": [
       45,
       46,
       47,
@@ -277,36 +286,37 @@
      ]
     },
     {
-     "text": "Firstborn from the dead — the first to rise from death never to die again, and the One with the highest rank.",
-     "indices": [
-      41,
-      42,
-      43,
-      44
-     ]
-    },
-    {
-     "text": "Jesus Christ keeps loving us, and Jesus Christ set us free from our sins by His blood.",
+     "text": "Jesus loves us.",
      "indices": [
       54,
       55,
       56,
       57,
-      58,
+      58
+     ]
+    },
+    {
+     "text": "Jesus has released us, set us free, from our sins.",
+     "indices": [
       59,
       60,
       61,
       62,
       63,
       64,
-      65,
+      65
+     ]
+    },
+    {
+     "text": "Jesus set us free by His blood.",
+     "indices": [
       66,
       67,
       68
      ]
     },
     {
-     "text": "Jesus Christ made us a kingdom, priests to His God and Father.",
+     "text": "Jesus has made us a kingdom.",
      "indices": [
       69,
       70,
@@ -315,7 +325,18 @@
       73,
       74,
       75,
-      76,
+      76
+     ]
+    },
+    {
+     "text": "A priest is someone who serves God.",
+     "indices": [
+      77
+     ]
+    },
+    {
+     "text": "Jesus has made us priests to His God and Father.",
+     "indices": [
       77,
       78,
       79,
@@ -325,27 +346,29 @@
      ]
     },
     {
-     "text": "John wrote, “To Jesus Christ be the glory and the power forever and ever. Amen.”",
+     "text": "To Jesus be the glory forever and ever!",
      "indices": [
       83,
       84,
       85,
       86,
       87,
-      88,
-      89,
       90,
       91,
-      92,
-      93
+      92
      ]
     },
     {
-     "text": "Father, Spirit, and Son together are the source of grace and peace.",
+     "text": "To Jesus be the power forever and ever!",
      "indices": [
-      15,
-      26,
-      34
+      88,
+      89
+     ]
+    },
+    {
+     "text": "Amen, so be it!",
+     "indices": [
+      93
      ]
     }
    ]
@@ -357,7 +380,7 @@
    "scripture": "Behold, He is coming with the clouds, and every eye will see Him—even those who pierced Him. And all the tribes of the earth will mourn because of Him. So shall it be! Amen.",
    "lines": [
     {
-     "text": "Look, Jesus Christ is coming with the clouds.",
+     "text": "Behold, look, He is coming with the clouds.",
      "indices": [
       0,
       1,
@@ -369,14 +392,19 @@
      ]
     },
     {
-     "text": "Every eye will see Jesus Christ, even those who pierced Him.",
+     "text": "Every eye will see Him.",
      "indices": [
       7,
       8,
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "Even those who pierced Him will see Him.",
+     "indices": [
       13,
       14,
       15,
@@ -385,7 +413,7 @@
      ]
     },
     {
-     "text": "All the tribes of the earth will mourn over Jesus Christ.",
+     "text": "All the tribes of the earth will mourn, weep with sorrow, because of Him.",
      "indices": [
       18,
       19,
@@ -402,27 +430,18 @@
      ]
     },
     {
-     "text": "John said, “Yes. Amen.”",
+     "text": "So shall it be!",
      "indices": [
       30,
       31,
       32,
-      33,
-      34
+      33
      ]
     },
     {
-     "text": "Amen — “so be it”, “it is true”.",
+     "text": "Amen, so be it!",
      "indices": [
       34
-     ]
-    },
-    {
-     "text": "The coming of Jesus Christ will not be hidden, because every eye will see Him.",
-     "indices": [
-      8,
-      9,
-      11
      ]
     }
    ]
@@ -433,6 +452,18 @@
    ],
    "scripture": "“I am the Alpha and the Omega,” says the Lord God, who is and was and is to come—the Almighty.",
    "lines": [
+    {
+     "text": "Alpha is the first letter of the Greek alphabet.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "Omega is the last letter of the Greek alphabet.",
+     "indices": [
+      6
+     ]
+    },
     {
      "text": "The Lord God says, “I am the Alpha and the Omega.”",
      "indices": [
@@ -450,14 +481,7 @@
      ]
     },
     {
-     "text": "Alpha and Omega — the first and the last letters of the Greek alphabet.",
-     "indices": [
-      3,
-      6
-     ]
-    },
-    {
-     "text": "The Lord God is the One who is, who was, and who is coming.",
+     "text": "The Lord God is the One who is, and was, and is to come.",
      "indices": [
       11,
       12,
@@ -470,23 +494,10 @@
      ]
     },
     {
-     "text": "The Lord God is the Almighty.",
+     "text": "The Lord God is the Almighty, the One with all power.",
      "indices": [
       19,
       20
-     ]
-    },
-    {
-     "text": "Almighty — ruler over all things.",
-     "indices": [
-      20
-     ]
-    },
-    {
-     "text": "Later, Jesus calls Himself the Alpha and the Omega, the same title as the Lord God.",
-     "indices": [
-      3,
-      6
      ]
     }
    ]
@@ -498,73 +509,78 @@
    "scripture": "I, John, your brother and partner in the tribulation and kingdom and perseverance that are in Jesus, was on the island of Patmos because of the word of God and my testimony about Jesus.",
    "lines": [
     {
-     "text": "John wrote, “I, John, am your brother and your partner in Jesus.”",
+     "text": "John was a brother to the churches.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Tribulation means great trouble.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "John was their partner in the tribulation that is in Jesus.",
+     "indices": [
       4,
       5,
+      6,
+      7,
+      8,
+      13,
+      14,
       15,
       16
      ]
     },
     {
-     "text": "John shared with the churches the suffering, the kingdom, and the patient endurance that are in Jesus.",
+     "text": "John was their partner in the kingdom that is in Jesus.",
      "indices": [
-      6,
-      7,
-      8,
       9,
-      10,
-      11,
-      12,
-      13,
-      14
+      10
      ]
     },
     {
-     "text": "John was on the island called Patmos because of the word of God and the testimony of Jesus.",
+     "text": "John was their partner in the perseverance, the patient endurance, that is in Jesus.",
+     "indices": [
+      11,
+      12
+     ]
+    },
+    {
+     "text": "John was on the island of Patmos.",
      "indices": [
       17,
       18,
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "John was there because of the word of God.",
+     "indices": [
       23,
       24,
       25,
       26,
       27,
-      28,
+      28
+     ]
+    },
+    {
+     "text": "John was there because of his testimony about Jesus.",
+     "indices": [
       29,
       30,
       31,
       32,
       33
-     ]
-    },
-    {
-     "text": "Many read this to mean John was exiled for preaching, and some read it to mean John went there to receive the word.",
-     "indices": [
-      23,
-      24
-     ]
-    },
-    {
-     "text": "Patmos —a small rocky island in the Aegean Sea, used by Rome as a place of exile.",
-     "indices": [
-      22
-     ]
-    },
-    {
-     "text": "Suffering and the kingdom go together for the followers of Jesus, and endurance holds them together.",
-     "indices": [
-      8,
-      10,
-      12
      ]
     }
    ]
@@ -591,23 +607,7 @@
      ]
     },
     {
-     "text": "Many read the Lord's day as the first day of the week, the day Jesus rose.",
-     "indices": [
-      1,
-      2,
-      3
-     ]
-    },
-    {
-     "text": "In the Spirit — moved and shown things by the Holy Spirit.",
-     "indices": [
-      6,
-      7,
-      8
-     ]
-    },
-    {
-     "text": "John heard behind John a loud voice like a trumpet.",
+     "text": "John heard a loud voice behind him.",
      "indices": [
       9,
       10,
@@ -616,14 +616,25 @@
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "The voice was like a trumpet.",
+     "indices": [
       17,
       18,
       19
      ]
     },
     {
-     "text": "The voice said, “Write what you see in a scroll, and send it to the seven churches.”",
+     "text": "A scroll is a long roll of paper for writing.",
+     "indices": [
+      24
+     ]
+    },
+    {
+     "text": "The voice said, “Write on a scroll what you see.”",
      "indices": [
       20,
       21,
@@ -632,7 +643,12 @@
       24,
       25,
       26,
-      27,
+      27
+     ]
+    },
+    {
+     "text": "The voice said, “Send it to the seven churches.”",
+     "indices": [
       28,
       29,
       30,
@@ -643,23 +659,46 @@
      ]
     },
     {
-     "text": "The seven churches were in Ephesus, Smyrna, Pergamum, Thyatira, Sardis, Philadelphia, and Laodicea.",
+     "text": "Send it to Ephesus.",
      "indices": [
       35,
-      36,
-      37,
-      38,
-      39,
-      40,
-      41,
-      42,
-      43
+      36
      ]
     },
     {
-     "text": "These seven cities lay along a road in Asia, in the order a messenger would walk it.",
+     "text": "Send it to Smyrna.",
      "indices": [
-      36,
+      37
+     ]
+    },
+    {
+     "text": "Send it to Pergamum.",
+     "indices": [
+      38
+     ]
+    },
+    {
+     "text": "Send it to Thyatira.",
+     "indices": [
+      39
+     ]
+    },
+    {
+     "text": "Send it to Sardis.",
+     "indices": [
+      40
+     ]
+    },
+    {
+     "text": "Send it to Philadelphia.",
+     "indices": [
+      41
+     ]
+    },
+    {
+     "text": "Send it to Laodicea.",
+     "indices": [
+      42,
       43
      ]
     }
@@ -673,7 +712,7 @@
    "scripture": "Then I turned to see the voice that was speaking with me. And having turned, I saw seven golden lampstands, and among the lampstands was One like the Son of Man, dressed in a long robe, with a golden sash around His chest.",
    "lines": [
     {
-     "text": "John turned to see the voice that was speaking with John.",
+     "text": "John turned to see the voice speaking with him.",
      "indices": [
       0,
       1,
@@ -690,7 +729,13 @@
      ]
     },
     {
-     "text": "When John turned, John saw seven golden lampstands.",
+     "text": "A lampstand holds up a lamp to give light.",
+     "indices": [
+      19
+     ]
+    },
+    {
+     "text": "When John turned, he saw seven golden lampstands.",
      "indices": [
       12,
       13,
@@ -703,7 +748,7 @@
      ]
     },
     {
-     "text": "In the middle of the lampstands was One like a son of man.",
+     "text": "Among the lampstands was One like the Son of Man.",
      "indices": [
       20,
       21,
@@ -719,21 +764,24 @@
      ]
     },
     {
-     "text": "Son of Man — the heavenly King in the prophet Daniel, the title Jesus used for Himself.",
-     "indices": [
-      28,
-      29,
-      30
-     ]
-    },
-    {
-     "text": "The One like a son of man wore a robe down to the feet and a golden sash around His chest.",
+     "text": "He was dressed in a long robe.",
      "indices": [
       31,
       32,
       33,
       34,
-      35,
+      35
+     ]
+    },
+    {
+     "text": "A sash is a wide band of cloth.",
+     "indices": [
+      39
+     ]
+    },
+    {
+     "text": "He had a golden sash around His chest.",
+     "indices": [
       36,
       37,
       38,
@@ -741,22 +789,6 @@
       40,
       41,
       42
-     ]
-    },
-    {
-     "text": "Many read the long robe and golden sash as the clothing of a high priest.",
-     "indices": [
-      34,
-      35,
-      39
-     ]
-    },
-    {
-     "text": "Jesus stands among the churches.",
-     "indices": [
-      21,
-      23,
-      25
      ]
     }
    ]
@@ -768,7 +800,7 @@
    "scripture": "The hair of His head was white like wool, as white as snow, and His eyes were like a blazing fire.",
    "lines": [
     {
-     "text": "The head and hair of the Son of Man were white like white wool, like snow.",
+     "text": "The hair on His head was white like wool.",
      "indices": [
       0,
       1,
@@ -778,7 +810,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "His hair was as white as snow.",
+     "indices": [
       9,
       10,
       11,
@@ -786,7 +823,7 @@
      ]
     },
     {
-     "text": "The eyes of the Son of Man were like a flame of fire.",
+     "text": "His eyes were like a blazing fire.",
      "indices": [
       13,
       14,
@@ -794,21 +831,6 @@
       16,
       17,
       18,
-      19,
-      20
-     ]
-    },
-    {
-     "text": "In the prophet Daniel, the Ancient of Days has hair white like wool, and here the Son of Man looks the same.",
-     "indices": [
-      6,
-      8
-     ]
-    },
-    {
-     "text": "Eyes like fire see everything, and nothing is hidden from Jesus.",
-     "indices": [
-      15,
       19,
       20
      ]
@@ -822,14 +844,25 @@
    "scripture": "His feet were like polished bronze refined in a furnace, and His voice was like the roar of many waters.",
    "lines": [
     {
-     "text": "The feet of the Son of Man were like fine bronze, glowing as if fired in a furnace.",
+     "text": "Bronze is a shiny brown metal.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "His feet were like polished bronze.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "The bronze was refined, made pure, in a furnace.",
+     "indices": [
       6,
       7,
       8,
@@ -837,7 +870,7 @@
      ]
     },
     {
-     "text": "The voice of the Son of Man was like the sound of many waters.",
+     "text": "His voice was like the roar of many waters.",
      "indices": [
       10,
       11,
@@ -847,14 +880,6 @@
       15,
       16,
       17,
-      18,
-      19
-     ]
-    },
-    {
-     "text": "In the prophet Ezekiel, the voice of the glory of God was like the sound of many waters.",
-     "indices": [
-      16,
       18,
       19
      ]
@@ -868,7 +893,7 @@
    "scripture": "He held in His right hand seven stars, and a sharp double-edged sword came from His mouth. His face was like the sun shining at its brightest.",
    "lines": [
     {
-     "text": "The Son of Man held seven stars in His right hand.",
+     "text": "He held seven stars in His right hand.",
      "indices": [
       0,
       1,
@@ -881,13 +906,11 @@
      ]
     },
     {
-     "text": "A sharp two-edged sword came out of the mouth of the Son of Man.",
+     "text": "A sharp sword came from His mouth.",
      "indices": [
       8,
       9,
       10,
-      11,
-      12,
       13,
       14,
       15,
@@ -896,33 +919,30 @@
      ]
     },
     {
-     "text": "The sword from the mouth is the word of Jesus, which judges and cuts to the heart.",
+     "text": "The sword was double edged, sharp on both sides.",
      "indices": [
-      13,
-      17
+      11,
+      12
      ]
     },
     {
-     "text": "The face of the Son of Man was like the sun shining in its full strength.",
+     "text": "His face was like the sun.",
      "indices": [
       18,
       19,
       20,
       21,
       22,
-      23,
+      23
+     ]
+    },
+    {
+     "text": "The sun was shining at its brightest.",
+     "indices": [
       24,
       25,
       26,
       27
-     ]
-    },
-    {
-     "text": "The right hand is the hand of power, and Jesus holds the seven stars there.",
-     "indices": [
-      4,
-      5,
-      7
      ]
     }
    ]
@@ -935,7 +955,7 @@
    "scripture": "When I saw Him, I fell at His feet like a dead man. But He placed His right hand on me and said, “Do not be afraid. I am the First and the Last, the Living One. I was dead, and behold, now I am alive forever and ever! And I hold the keys of Death and of Hades.",
    "lines": [
     {
-     "text": "When John saw the Son of Man, John fell at His feet like a dead man.",
+     "text": "When John saw Him, John fell at His feet.",
      "indices": [
       0,
       1,
@@ -945,7 +965,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "John fell like a dead man.",
+     "indices": [
       9,
       10,
       11,
@@ -953,7 +978,7 @@
      ]
     },
     {
-     "text": "The Son of Man laid His right hand on John.",
+     "text": "He placed His right hand on John.",
      "indices": [
       13,
       14,
@@ -966,7 +991,7 @@
      ]
     },
     {
-     "text": "The Son of Man said, “Stop being afraid.”",
+     "text": "He said, “Do not be afraid.”",
      "indices": [
       21,
       22,
@@ -977,7 +1002,7 @@
      ]
     },
     {
-     "text": "The Son of Man said, “I am the First and the Last, and the Living One.”",
+     "text": "He said, “I am the First and the Last.”",
      "indices": [
       27,
       28,
@@ -985,25 +1010,28 @@
       30,
       31,
       32,
-      33,
+      33
+     ]
+    },
+    {
+     "text": "He said, “I am the Living One.”",
+     "indices": [
       34,
       35,
       36
      ]
     },
     {
-     "text": "In the prophet Isaiah, the Lord God says, “I am the First and I am the Last.”",
-     "indices": [
-      30,
-      33
-     ]
-    },
-    {
-     "text": "The Son of Man said, “I became dead, and look, I am alive forever and ever.”",
+     "text": "He said, “I was dead.”",
      "indices": [
       37,
       38,
-      39,
+      39
+     ]
+    },
+    {
+     "text": "He said, “Now I am alive forever and ever!”",
+     "indices": [
       40,
       41,
       42,
@@ -1016,7 +1044,13 @@
      ]
     },
     {
-     "text": "The Son of Man said, “I have the keys of Death and of Hades.”",
+     "text": "Hades is the place of the dead.",
+     "indices": [
+      58
+     ]
+    },
+    {
+     "text": "He said, “I hold the keys of Death and of Hades.”",
      "indices": [
       49,
       50,
@@ -1029,30 +1063,6 @@
       57,
       58
      ]
-    },
-    {
-     "text": "Hades — the realm of the dead.",
-     "indices": [
-      58
-     ]
-    },
-    {
-     "text": "Jesus died and rose, and Jesus holds authority over death itself.",
-     "indices": [
-      39,
-      45,
-      53
-     ]
-    },
-    {
-     "text": "The hand that holds the stars was laid on John to comfort, not to strike.",
-     "indices": [
-      16,
-      17,
-      18,
-      19,
-      20
-     ]
     }
    ]
   },
@@ -1063,7 +1073,7 @@
    "scripture": "Therefore write down the things you have seen, and the things that are, and the things that will happen after this.",
    "lines": [
     {
-     "text": "The Son of Man said to John, “So write what you saw, what is, and what is about to happen after these things.”",
+     "text": "He said, “Write down the things you have seen.”",
      "indices": [
       0,
       1,
@@ -1072,12 +1082,22 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "He said, “Write down the things that are.”",
+     "indices": [
       8,
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "He said, “Write down the things that will happen after this.”",
+     "indices": [
       13,
       14,
       15,
@@ -1086,14 +1106,6 @@
       18,
       19,
       20
-     ]
-    },
-    {
-     "text": "Some read these three parts as an outline of the whole book, and some read them as one vision seen as both present and future.",
-     "indices": [
-      7,
-      12,
-      18
      ]
     }
    ]
@@ -1105,7 +1117,13 @@
    "scripture": "This is the mystery of the seven stars you saw in My right hand and of the seven golden lampstands: The seven stars are the angels of the seven churches, and the seven lampstands are the seven churches.",
    "lines": [
     {
-     "text": "The Son of Man explained the mystery of the seven stars in His right hand and the seven golden lampstands.",
+     "text": "A mystery is a secret that God makes known.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "He told the mystery of the seven stars in His right hand.",
      "indices": [
       0,
       1,
@@ -1120,7 +1138,12 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "He told the mystery of the seven golden lampstands.",
+     "indices": [
       14,
       15,
       16,
@@ -1130,13 +1153,7 @@
      ]
     },
     {
-     "text": "Mystery — a secret of God, now made known.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "The Son of Man said, “The seven stars are the angels of the seven churches.”",
+     "text": "The seven stars are the angels of the seven churches.",
      "indices": [
       20,
       21,
@@ -1151,13 +1168,7 @@
      ]
     },
     {
-     "text": "Angel — a messenger, and some read these angels as heavenly beings, and some read them as the leaders of the churches.",
-     "indices": [
-      25
-     ]
-    },
-    {
-     "text": "The Son of Man said, “The seven lampstands are the seven churches.”",
+     "text": "The seven lampstands are the seven churches.",
      "indices": [
       30,
       31,
@@ -1166,13 +1177,6 @@
       34,
       35,
       36,
-      37
-     ]
-    },
-    {
-     "text": "A church is a lampstand, made to hold up light in the world.",
-     "indices": [
-      33,
       37
      ]
     }

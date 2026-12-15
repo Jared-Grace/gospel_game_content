@@ -8,18 +8,39 @@
    "scripture": "For the choirmaster. With stringed instruments. A Psalm of Asaph. A song.",
    "lines": [
     {
-     "text": "The psalm’s title says, “For the choirmaster. With stringed instruments. A Psalm of Asaph. A song.” — in Hebrew, “lamnatstsēaḥ binegînōt mizmôr leʾāsāp shîr,” for the leader, on strings, a psalm of Asaph, a song. This psalm celebrates a day when God broke an army attacking Jerusalem. Psalm 75 said God judges in His time. Here His time has come.",
+     "text": "A choirmaster is the leader of the singers.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "It is played with stringed instruments.",
+     "indices": [
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "It is a psalm of Asaph.",
+     "indices": [
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "It is a song.",
+     "indices": [
       10,
       11
      ]
@@ -33,13 +54,18 @@
    "scripture": "God is known in Judah; His name is great in Israel.",
    "lines": [
     {
-     "text": "The psalm says, “God is known in Judah; His name is great in Israel.” — in Hebrew, “nôdāʿ bîhûdāh ʾĕlōhîm beyiśrāʾēl gādôl shemô,” known in Judah is God; in Israel great is His name. “Nôdāʿ” is made known. God is not a stranger to His people. He has shown them who He is by what He has done.",
+     "text": "God is known in Judah.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "God's name is great in Israel.",
+     "indices": [
       5,
       6,
       7,
@@ -57,13 +83,30 @@
    "scripture": "His tent is in Salem, His dwelling place in Zion.",
    "lines": [
     {
-     "text": "The psalm says, “His tent is in Salem, His dwelling place in Zion.” — in Hebrew, “wayhî beshālēm sukkô ûmeʿônātô betsiyyôn,” and His shelter was in Salem, and His den in Zion. Salem is an old name for Jerusalem; it sounds like “shālôm,” peace. “Sukkāh” is a booth. “Meʿônāh” is a lair, like a lion’s den. The God of peace lives there like a lion guarding his home.",
+     "text": "Salem is another name for Jerusalem.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "God's tent is in Salem.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Zion is the hill of Jerusalem where God was worshiped.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "God's dwelling place is in Zion.",
+     "indices": [
       5,
       6,
       7,
@@ -81,33 +124,65 @@
    "scripture": "There He shattered the flaming arrows, the shield and sword and weapons of war. Selah You are resplendent with light, more majestic than mountains filled with game.",
    "lines": [
     {
-     "text": "The psalm says, “There He shattered the flaming arrows, the shield and sword and weapons of war. Selah” — in Hebrew, “shāmmāh shibbar rishpê-qāshet māgēn weḥereb ûmilḥāmāh selāh,” there He broke the flames of the bow, shield and sword and war. “Reshep” is a flash of fire; “flames of the bow” are arrows. He did not just win the war. He broke war itself. Compare “He breaks the bow and shatters the spear; He burns the shields in the fire.” (46:9).",
+     "text": "There God shattered the flaming arrows.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "There God shattered the shield and sword.",
+     "indices": [
+      0,
+      1,
+      2,
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "There God shattered the weapons of war.",
+     "indices": [
+      0,
+      1,
+      2,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Selah is a word in the psalms that may mean pause.",
+     "indices": [
       14
      ]
     },
     {
-     "text": "The psalm says, “You are resplendent with light, more majestic than mountains filled with game.” — in Hebrew, “nāʾôr ʾattāh ʾaddîr mēharrê-ṭārep,” glorious are You, majestic, more than the mountains of prey. Readers differ: “mountains of prey” may picture the hills where enemies hunted, or where the lion God took His prey. Either way, God outshines every power that hunts.",
+     "text": "God is resplendent, shining brightly, with light.",
      "indices": [
       15,
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "Game means wild animals that are hunted.",
+     "indices": [
+      26
+     ]
+    },
+    {
+     "text": "God is more majestic than mountains filled with game.",
+     "indices": [
       20,
       21,
       22,
@@ -126,17 +201,33 @@
    "scripture": "The valiant lie plundered; they sleep their last sleep. No men of might could lift a hand.",
    "lines": [
     {
-     "text": "The psalm says, “The valiant lie plundered; they sleep their last sleep. No men of might could lift a hand.” — in Hebrew, “ʾeshtôlelû ʾabbîrê lēb nāmû shenātām welōʾ-mātseʾû kol-ʾanshê-ḥayil yedêhem,” the stout of heart were stripped; they slumbered their sleep; and none of the men of strength found their hands. The strongest soldiers could not find their own hands. Their strength was gone at God’s word.",
+     "text": "The valiant are brave warriors.",
+     "indices": [
+      1
+     ]
+    },
+    {
+     "text": "The valiant lie plundered, robbed of all they had.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "They sleep their last sleep.",
+     "indices": [
       4,
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "No men of might could lift a hand.",
+     "indices": [
       9,
       10,
       11,
@@ -156,15 +247,26 @@
    "scripture": "At Your rebuke, O God of Jacob, both horse and rider lie stunned.",
    "lines": [
     {
-     "text": "The psalm says, “At Your rebuke, O God of Jacob, both horse and rider lie stunned.” — in Hebrew, “miggaʿărātekā ʾĕlōhê yaʿăqōb nirdām werekeb wāsûs,” from Your rebuke, God of Jacob, sunk in deep sleep are chariot and horse. The BSB has “rider”; the Hebrew says “chariot.” “Nirdām” is a heavy sleep. God did not need weapons. One word from Him, and the army fell asleep.",
+     "text": "A rebuke is a strong scolding.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "God is the God of Jacob.",
+     "indices": [
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "At God's rebuke both horse and rider lie stunned.",
      "indices": [
       0,
       1,
       2,
-      3,
-      4,
-      5,
-      6,
       7,
       8,
       9,
@@ -182,14 +284,19 @@
    "scripture": "You alone are to be feared. When You are angry, who can stand before You?",
    "lines": [
     {
-     "text": "The psalm says, “You alone are to be feared. When You are angry, who can stand before You?” — in Hebrew, “ʾattāh nôrāʾ ʾattāh ûmî-yaʿămōd lepāneykā mēʾāz ʾappekā,” You, You are fearsome; and who can stand before You once You are angry? The BSB writes “alone” for the doubled “You.” The soldiers once looked fearsome. Now only God is. To fear Him is wisdom; the soldiers learned it too late.",
+     "text": "God alone is to be feared.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "When God is angry, who can stand before Him?",
+     "indices": [
       6,
       7,
       8,
@@ -212,13 +319,18 @@
    "scripture": "From heaven You pronounced judgment, and the earth feared and was still when God rose up to judge, to save all the lowly of the earth. Selah Even the wrath of man shall praise You; with the survivors of wrath You will clothe Yourself.",
    "lines": [
     {
-     "text": "The psalm says, “From heaven You pronounced judgment, and the earth feared and was still” — in Hebrew, “mishshāmayim hishmaʿtā dîn ʾerets yāreʾāh weshāqāṭāh,” from heaven You made judgment heard; the earth feared and grew quiet. The noise of war stopped. When God speaks, the whole earth goes silent. Compare “Be still and know that I am God” (46:10).",
+     "text": "From heaven God pronounced judgment.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "The earth feared and was still.",
+     "indices": [
       5,
       6,
       7,
@@ -229,14 +341,28 @@
      ]
     },
     {
-     "text": "The psalm says, “when God rose up to judge, to save all the lowly of the earth. Selah” — in Hebrew, “beqûm-lammishpāṭ ʾĕlōhîm lehôshîaʿ kol-ʿanwê-ʾerets selāh,” when God arose for justice, to save all the humble of the earth. Why does God judge? To save. His justice is good news for the humble and the weak, everywhere on earth.",
+     "text": "God rose up to judge.",
      "indices": [
       12,
       13,
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "The lowly are humble, poor people.",
+     "indices": [
+      22
+     ]
+    },
+    {
+     "text": "God rose up to save all the lowly of the earth.",
+     "indices": [
+      13,
+      14,
+      15,
       18,
       19,
       20,
@@ -244,12 +370,23 @@
       22,
       23,
       24,
-      25,
+      25
+     ]
+    },
+    {
+     "text": "Selah is a word in the psalms that may mean pause.",
+     "indices": [
       26
      ]
     },
     {
-     "text": "The psalm says, “Even the wrath of man shall praise You; with the survivors of wrath You will clothe Yourself.” — in Hebrew, “kî-ḥămat ʾādām tôdekkā sheʾērît ḥēmōt taḥgōr,” for the rage of man will praise You; the remnant of rages You will gird on. Readers differ on the second half; it may mean God wears what is left of man’s anger like a belt, or holds it back. Either way, human fury ends up serving God’s glory.",
+     "text": "Wrath is strong anger.",
+     "indices": [
+      29
+     ]
+    },
+    {
+     "text": "Even the wrath of man shall praise God.",
      "indices": [
       27,
       28,
@@ -258,7 +395,12 @@
       31,
       32,
       33,
-      34,
+      34
+     ]
+    },
+    {
+     "text": "God will clothe Himself with the survivors of wrath.",
+     "indices": [
       35,
       36,
       37,
@@ -279,9 +421,27 @@
    "scripture": "Make and fulfill your vows to the LORD your God; let all the neighboring lands bring tribute to Him who is to be feared.",
    "lines": [
     {
-     "text": "The psalm says, “Make and fulfill your vows to the LORD your God” — in Hebrew, “nidărû weshallemû layhwh ʾĕlōhêkem,” vow, and pay, to the LORD your God. Promises made in danger are easy. Keeping them after the danger passes is the test. God rescued; now keep your word.",
+     "text": "A vow is a solemn promise to God.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "Make your vows to the LORD your God.",
      "indices": [
       0,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Fulfill your vows to the LORD your God.",
+     "indices": [
       1,
       2,
       3,
@@ -294,7 +454,13 @@
      ]
     },
     {
-     "text": "The psalm says, “let all the neighboring lands bring tribute to Him who is to be feared.” — in Hebrew, “kol-sebîbāyw yôbîlû shay lammôrāʾ,” let all around Him bring a gift to the Fearsome One. The BSB has “neighboring lands”; the Hebrew says “all around Him.” Even the nations are called to honor Him.",
+     "text": "Tribute is payment given to a greater king.",
+     "indices": [
+      16
+     ]
+    },
+    {
+     "text": "Let all the neighboring lands bring tribute to God.",
      "indices": [
       10,
       11,
@@ -304,7 +470,12 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "God is to be feared.",
+     "indices": [
       19,
       20,
       21,
@@ -321,14 +492,19 @@
    "scripture": "He breaks the spirits of princes; He is feared by the kings of the earth.",
    "lines": [
     {
-     "text": "The psalm says, “He breaks the spirits of princes; He is feared by the kings of the earth.” — in Hebrew, “yibtsōr rûaḥ negîdîm nôrāʾ lemalkê-ʾārets,” He cuts off the spirit of leaders; He is fearsome to the kings of the earth. “Bātsar” is to cut off, as one picks grapes. Proud rulers are gathered like a harvest. No throne stands above His.",
+     "text": "God breaks the spirits of princes.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "God is feared by the kings of the earth.",
+     "indices": [
       6,
       7,
       8,

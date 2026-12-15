@@ -8,7 +8,7 @@
    "scripture": "“To the angel of the church in Sardis write: These are the words of the One who holds the seven Spirits of God and the seven stars. I know your deeds; you have a reputation for being alive, yet you are dead.",
    "lines": [
     {
-     "text": "Jesus said to John, “Write to the angel of the church in Sardis.”",
+     "text": "John was told to write to the angel of the church in Sardis.",
      "indices": [
       0,
       1,
@@ -22,13 +22,7 @@
      ]
     },
     {
-     "text": "Sardis — a once-great city of Asia, proud of its past.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "Jesus said, “These are the words of the One who has the seven Spirits of God and the seven stars.”",
+     "text": "These are the words of the One who holds the seven Spirits of God.",
      "indices": [
       9,
       10,
@@ -43,7 +37,12 @@
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "He holds the seven stars.",
+     "indices": [
       23,
       24,
       25,
@@ -51,7 +50,7 @@
      ]
     },
     {
-     "text": "Jesus said to the church in Sardis, “I know your works.”",
+     "text": "Jesus knows your deeds.",
      "indices": [
       27,
       28,
@@ -60,7 +59,7 @@
      ]
     },
     {
-     "text": "Jesus said to the church in Sardis, “You have a name that you are alive, but you are dead.”",
+     "text": "You have a reputation, a name, for being alive.",
      "indices": [
       31,
       32,
@@ -68,26 +67,16 @@
       34,
       35,
       36,
-      37,
+      37
+     ]
+    },
+    {
+     "text": "Yet you are dead.",
+     "indices": [
       38,
       39,
       40,
       41
-     ]
-    },
-    {
-     "text": "A church can look alive to people and still be dead before God.",
-     "indices": [
-      34,
-      37,
-      41
-     ]
-    },
-    {
-     "text": "To a dead church, Jesus comes as the One who holds the Spirit who gives life.",
-     "indices": [
-      20,
-      22
      ]
     }
    ]
@@ -99,12 +88,15 @@
    "scripture": "Wake up and strengthen what remains, which was about to die; for I have found your deeds incomplete in the sight of My God.",
    "lines": [
     {
-     "text": "Jesus said to the church in Sardis, “Become watchful, and strengthen what remains, which is about to die.”",
+     "text": "Wake up!",
      "indices": [
       0,
-      1,
-      2,
-      3,
+      1
+     ]
+    },
+    {
+     "text": "Something remains, but it was about to die.",
+     "indices": [
       4,
       5,
       6,
@@ -115,7 +107,16 @@
      ]
     },
     {
-     "text": "Jesus said to the church in Sardis, “I have not found your works complete before My God.”",
+     "text": "Strengthen what remains.",
+     "indices": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Jesus has found your deeds incomplete, not finished.",
      "indices": [
       11,
       12,
@@ -123,27 +124,18 @@
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "They are incomplete in the sight of His God.",
+     "indices": [
       18,
       19,
       20,
       21,
       22,
       23
-     ]
-    },
-    {
-     "text": "Sardis was taken twice in its history because its guards were not watching.",
-     "indices": [
-      0,
-      1
-     ]
-    },
-    {
-     "text": "Something in Sardis was still alive, and Jesus called the church to guard it.",
-     "indices": [
-      3,
-      5
      ]
     }
    ]
@@ -155,7 +147,7 @@
    "scripture": "Remember, then, what you have received and heard. Keep it and repent. If you do not wake up, I will come like a thief, and you will not know the hour when I will come upon you.",
    "lines": [
     {
-     "text": "Jesus said to the church in Sardis, “So keep remembering how you received and heard the message.”",
+     "text": "Remember what you have received and heard.",
      "indices": [
       0,
       1,
@@ -168,16 +160,21 @@
      ]
     },
     {
-     "text": "Jesus said to the church in Sardis, “Keep it, and repent.”",
+     "text": "Keep it.",
      "indices": [
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "Repent, turn away from sin.",
+     "indices": [
       10,
       11
      ]
     },
     {
-     "text": "Jesus said, “If you do not wake up, I will come like a thief.”",
+     "text": "If you do not wake up, Jesus will come like a thief.",
      "indices": [
       12,
       13,
@@ -194,7 +191,7 @@
      ]
     },
     {
-     "text": "Jesus said, “You will never know at what hour I will come upon you.”",
+     "text": "You will not know the hour when Jesus will come upon you.",
      "indices": [
       24,
       25,
@@ -210,13 +207,6 @@
       35,
       36
      ]
-    },
-    {
-     "text": "A thief comes without warning, so the only way to be ready is to stay awake.",
-     "indices": [
-      16,
-      23
-     ]
     }
    ]
   },
@@ -227,7 +217,7 @@
    "scripture": "But you do have a few people in Sardis who have not soiled their garments, and because they are worthy, they will walk with Me in white.",
    "lines": [
     {
-     "text": "Jesus said to the church in Sardis, “But you have a few names in Sardis who have not stained their clothes.”",
+     "text": "A few people in Sardis have not soiled, made dirty, their garments, their clothes.",
      "indices": [
       0,
       1,
@@ -247,19 +237,18 @@
      ]
     },
     {
-     "text": "Names — people, each one known to Jesus by name.",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "Jesus said, “They will walk with Me in white, because they are worthy.”",
+     "text": "They are worthy.",
      "indices": [
       15,
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "They will walk with Jesus in white.",
+     "indices": [
       20,
       21,
       22,
@@ -267,19 +256,6 @@
       24,
       25,
       26
-     ]
-    },
-    {
-     "text": "White clothes are a picture of purity, victory, and celebration.",
-     "indices": [
-      26
-     ]
-    },
-    {
-     "text": "Even in a dead church, Jesus sees the few who stay faithful.",
-     "indices": [
-      5,
-      8
      ]
     }
    ]
@@ -291,13 +267,18 @@
    "scripture": "Like them, he who overcomes will be dressed in white. And I will never blot out his name from the Book of Life, but I will confess his name before My Father and His angels.",
    "lines": [
     {
-     "text": "Jesus said, “The one who conquers will be clothed like this, in white clothes.”",
+     "text": "Let us overcome.",
+     "indices": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Then we will be dressed in white, like them.",
      "indices": [
       0,
       1,
-      2,
-      3,
-      4,
       5,
       6,
       7,
@@ -306,7 +287,15 @@
      ]
     },
     {
-     "text": "Jesus said, “I will never wipe out the name of that person from the book of life.”",
+     "text": "The Book of Life has names written in it.",
+     "indices": [
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Then Jesus will never blot out, erase, our name from the Book of Life.",
      "indices": [
       10,
       11,
@@ -324,15 +313,7 @@
      ]
     },
     {
-     "text": "Book of life — the record God keeps of those who belong to God and will live with God.",
-     "indices": [
-      20,
-      21,
-      22
-     ]
-    },
-    {
-     "text": "Jesus said, “I will confess the name of that person before My Father and before His angels.”",
+     "text": "Then Jesus will confess, speak openly, our name before His Father.",
      "indices": [
       23,
       24,
@@ -342,23 +323,15 @@
       28,
       29,
       30,
-      31,
-      32,
-      33,
-      34
-     ]
-    },
-    {
-     "text": "Jesus also said in the Gospels, “Whoever confesses Me before people, I will confess before My Father.”",
-     "indices": [
-      26,
       31
      ]
     },
     {
-     "text": "Jesus gives this promise to comfort the faithful, with the word “never” made double in Greek.",
+     "text": "Then Jesus will confess our name before the angels of His Father.",
      "indices": [
-      13
+      32,
+      33,
+      34
      ]
     }
    ]
@@ -370,7 +343,7 @@
    "scripture": "He who has an ear, let him hear what the Spirit says to the churches.",
    "lines": [
     {
-     "text": "Jesus said, “Whoever has an ear, let that person hear what the Spirit says to the churches.”",
+     "text": "Whoever has an ear, let him hear what the Spirit says to the churches.",
      "indices": [
       0,
       1,
@@ -386,13 +359,6 @@
       11,
       12,
       13,
-      14
-     ]
-    },
-    {
-     "text": "The call to wake up in Sardis is a call to every church that has grown sleepy.",
-     "indices": [
-      7,
       14
      ]
     }
@@ -405,7 +371,7 @@
    "scripture": "To the angel of the church in Philadelphia write: These are the words of the One who is holy and true, who holds the key of David. What He opens no one can shut, and what He shuts no one can open.",
    "lines": [
     {
-     "text": "Jesus said to John, “Write to the angel of the church in Philadelphia.”",
+     "text": "John was told to write to the angel of the church in Philadelphia.",
      "indices": [
       0,
       1,
@@ -419,13 +385,7 @@
      ]
     },
     {
-     "text": "Philadelphia — “brotherly love”, a small city of Asia often shaken by earthquakes.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "Jesus said, “These are the words of the Holy One, the True One, who has the key of David.”",
+     "text": "These are the words of the One who is holy.",
      "indices": [
       9,
       10,
@@ -436,9 +396,19 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "He is true.",
+     "indices": [
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "He holds the key of David.",
+     "indices": [
       21,
       22,
       23,
@@ -448,15 +418,7 @@
      ]
     },
     {
-     "text": "Key of David — in the prophet Isaiah, the key of the house of King David, given to the one with full authority.",
-     "indices": [
-      24,
-      25,
-      26
-     ]
-    },
-    {
-     "text": "Jesus opens, and no one will shut.",
+     "text": "What He opens, no one can shut.",
      "indices": [
       27,
       28,
@@ -468,7 +430,7 @@
      ]
     },
     {
-     "text": "Jesus shuts, and no one opens.",
+     "text": "What He shuts, no one can open.",
      "indices": [
       34,
       35,
@@ -478,12 +440,6 @@
       39,
       40,
       41
-     ]
-    },
-    {
-     "text": "In the Old Testament, the Holy One is a name for God, and Jesus wears that name.",
-     "indices": [
-      18
      ]
     }
    ]
@@ -495,7 +451,7 @@
    "scripture": "I know your deeds. See, I have placed before you an open door, which no one can shut. For you have only a little strength, yet you have kept My word and have not denied My name.",
    "lines": [
     {
-     "text": "Jesus said to the church in Philadelphia, “I know your works.”",
+     "text": "Jesus knows your deeds.",
      "indices": [
       0,
       1,
@@ -504,7 +460,7 @@
      ]
     },
     {
-     "text": "Jesus said, “Look, I have set before you an open door, which no one is able to shut.”",
+     "text": "Jesus has placed an open door before you.",
      "indices": [
       4,
       5,
@@ -514,7 +470,12 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "No one can shut that door.",
+     "indices": [
       13,
       14,
       15,
@@ -523,7 +484,7 @@
      ]
     },
     {
-     "text": "Jesus said to the church in Philadelphia, “You have a little power, and you kept My word, and you did not deny My name.”",
+     "text": "You have only a little strength.",
      "indices": [
       18,
       19,
@@ -531,34 +492,29 @@
       21,
       22,
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "Yet you have kept the word of Jesus.",
+     "indices": [
       25,
       26,
       27,
       28,
       29,
-      30,
+      30
+     ]
+    },
+    {
+     "text": "You have not denied the name of Jesus.",
+     "indices": [
       31,
       32,
       33,
       34,
       35,
       36
-     ]
-    },
-    {
-     "text": "Some read the open door as an opening to spread the good news, and some read it as the open way into the kingdom.",
-     "indices": [
-      11,
-      12
-     ]
-    },
-    {
-     "text": "Jesus does not ask for great strength, only for faithfulness with the little strength there is.",
-     "indices": [
-      23,
-      24,
-      28
      ]
     }
    ]
@@ -570,7 +526,13 @@
    "scripture": "Look at those who belong to the synagogue of Satan, who claim to be Jews but are liars instead. I will make them come and bow down at your feet, and they will know that I love you.",
    "lines": [
     {
-     "text": "Jesus said, “Look, I will give some from the synagogue of Satan, who say they are Jews and are not, but lie.”",
+     "text": "A synagogue is a place where Jews meet.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "Some belong to the synagogue of Satan.",
      "indices": [
       0,
       1,
@@ -581,12 +543,22 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "They claim to be Jews.",
+     "indices": [
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "But they are liars.",
+     "indices": [
       15,
       16,
       17,
@@ -594,15 +566,7 @@
      ]
     },
     {
-     "text": "As in Smyrna, Jesus spoke of one local group that opposed the church, not of the Jewish people as a whole.",
-     "indices": [
-      2,
-      7,
-      14
-     ]
-    },
-    {
-     "text": "Jesus said, “I will make them come and bow down before your feet.”",
+     "text": "Jesus will make them come and bow down at your feet.",
      "indices": [
       19,
       20,
@@ -618,7 +582,7 @@
      ]
     },
     {
-     "text": "Jesus said, “They will know that I have loved you.”",
+     "text": "They will know that Jesus loves you.",
      "indices": [
       30,
       31,
@@ -628,21 +592,6 @@
       35,
       36,
       37
-     ]
-    },
-    {
-     "text": "In the prophet Isaiah, the nations come to bow before Israel, and here the small church is shown to be loved by Jesus.",
-     "indices": [
-      25,
-      26,
-      36
-     ]
-    },
-    {
-     "text": "Some read the bowing as their turning to faith, and some read it as being made to admit the truth.",
-     "indices": [
-      25,
-      33
      ]
     }
    ]
@@ -654,12 +603,8 @@
    "scripture": "Because you have kept My command to persevere, I will also keep you from the hour of testing that is about to come upon the whole world, to test those who dwell on the earth.",
    "lines": [
     {
-     "text": "Jesus said to the church in Philadelphia, “You kept My word about patient endurance.”",
+     "text": "Jesus gave a command to persevere, to keep going.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
       4,
       5,
       6,
@@ -667,14 +612,17 @@
      ]
     },
     {
-     "text": "Jesus said, “I also will keep you from the hour of testing that is about to come on the whole world.”",
+     "text": "You have kept His command.",
      "indices": [
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "An hour of testing is about to come upon the whole world.",
+     "indices": [
       14,
       15,
       16,
@@ -691,7 +639,7 @@
      ]
     },
     {
-     "text": "The hour of testing will come to test those who live on the earth.",
+     "text": "It will test those who dwell, live, on the earth.",
      "indices": [
       27,
       28,
@@ -704,18 +652,14 @@
      ]
     },
     {
-     "text": "The church kept the word of Jesus, and Jesus keeps the church: the same Greek word.",
+     "text": "Jesus will also keep you from the hour of testing.",
      "indices": [
-      3,
-      11
-     ]
-    },
-    {
-     "text": "Some read “keep you from” as keeping the church out of the hour of testing, and some read it as keeping the church safe through it.",
-     "indices": [
+      8,
+      9,
+      10,
       11,
-      13,
-      15
+      12,
+      13
      ]
     }
    ]
@@ -727,7 +671,7 @@
    "scripture": "I am coming soon. Hold fast to what you have, so that no one will take your crown.",
    "lines": [
     {
-     "text": "Jesus said, “I am coming quickly.”",
+     "text": "Jesus is coming soon.",
      "indices": [
       0,
       1,
@@ -736,14 +680,19 @@
      ]
     },
     {
-     "text": "Jesus said to the church in Philadelphia, “Hold fast what you have, so that no one may take your crown.”",
+     "text": "Hold fast to what you have.",
      "indices": [
       4,
       5,
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "Then no one will take your crown.",
+     "indices": [
       10,
       11,
       12,
@@ -751,13 +700,6 @@
       14,
       15,
       16,
-      17
-     ]
-    },
-    {
-     "text": "The crown is already held by the faithful, and the call is to keep holding it.",
-     "indices": [
-      5,
       17
      ]
     }
@@ -770,12 +712,23 @@
    "scripture": "The one who overcomes I will make a pillar in the temple of My God, and he will never again leave it. Upon him I will write the name of My God, and the name of the city of My God (the new Jerusalem that comes down out of heaven from My God), and My new name.",
    "lines": [
     {
-     "text": "Jesus said, “The one who conquers, I will make a pillar in the temple of My God.”",
+     "text": "A pillar is a tall post that holds up a building.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "Let us overcome.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Then Jesus will make us a pillar in the temple of His God.",
+     "indices": [
       4,
       5,
       6,
@@ -790,7 +743,7 @@
      ]
     },
     {
-     "text": "Jesus said, “That person will never again go out of the temple.”",
+     "text": "Then we will never again leave it.",
      "indices": [
       15,
       16,
@@ -802,15 +755,7 @@
      ]
     },
     {
-     "text": "In a city shaken by earthquakes, Jesus promises a place that will never be shaken.",
-     "indices": [
-      8,
-      18,
-      20
-     ]
-    },
-    {
-     "text": "Jesus said, “I will write on that person the name of My God.”",
+     "text": "Then Jesus will write on us the name of His God.",
      "indices": [
       22,
       23,
@@ -825,12 +770,8 @@
      ]
     },
     {
-     "text": "Jesus said, “I will write the name of the city of My God, the new Jerusalem, which comes down out of heaven from My God.”",
+     "text": "The city of His God is the new Jerusalem.",
      "indices": [
-      32,
-      33,
-      34,
-      35,
       36,
       37,
       38,
@@ -838,7 +779,12 @@
       40,
       41,
       42,
-      43,
+      43
+     ]
+    },
+    {
+     "text": "The new Jerusalem comes down out of heaven from His God.",
+     "indices": [
       44,
       45,
       46,
@@ -851,26 +797,26 @@
      ]
     },
     {
-     "text": "Jesus said, “I will write My new name.”",
+     "text": "Then Jesus will write on us the name of that city.",
      "indices": [
-      53,
+      32,
+      33,
+      34,
+      35
+     ]
+    },
+    {
+     "text": "Jesus has a new name.",
+     "indices": [
       54,
       55,
       56
      ]
     },
     {
-     "text": "Jesus says “My God” as the Son who became human, and Jesus is also God the Son.",
+     "text": "Then Jesus will write on us His new name.",
      "indices": [
-      13,
-      14
-     ]
-    },
-    {
-     "text": "A name written on a person marks that the person belongs.",
-     "indices": [
-      26,
-      28
+      53
      ]
     }
    ]
@@ -882,7 +828,7 @@
    "scripture": "He who has an ear, let him hear what the Spirit says to the churches.",
    "lines": [
     {
-     "text": "Jesus said, “Whoever has an ear, let that person hear what the Spirit says to the churches.”",
+     "text": "Whoever has an ear, let him hear what the Spirit says to the churches.",
      "indices": [
       0,
       1,
@@ -900,13 +846,6 @@
       13,
       14
      ]
-    },
-    {
-     "text": "Jesus found nothing to blame in Philadelphia, and every church can learn from its faithfulness.",
-     "indices": [
-      10,
-      14
-     ]
     }
    ]
   },
@@ -917,7 +856,7 @@
    "scripture": "To the angel of the church in Laodicea write: These are the words of the Amen, the faithful and true Witness, the Originator of God’s creation.",
    "lines": [
     {
-     "text": "Jesus said to John, “Write to the angel of the church in Laodicea.”",
+     "text": "John was told to write to the angel of the church in Laodicea.",
      "indices": [
       0,
       1,
@@ -931,13 +870,13 @@
      ]
     },
     {
-     "text": "Laodicea — a rich banking city of Asia, known for its cloth and its eye medicine.",
+     "text": "Amen means so be it, it is true.",
      "indices": [
-      7
+      15
      ]
     },
     {
-     "text": "Jesus said, “These are the words of the Amen, the faithful and true Witness.”",
+     "text": "These are the words of the Amen.",
      "indices": [
       9,
       10,
@@ -945,7 +884,12 @@
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "He is the faithful and true Witness.",
+     "indices": [
       16,
       17,
       18,
@@ -954,31 +898,12 @@
      ]
     },
     {
-     "text": "Jesus is the Amen, the One whose every word is true and sure.",
-     "indices": [
-      15
-     ]
-    },
-    {
-     "text": "Jesus said, “These are the words of the Beginning of the creation of God.”",
+     "text": "He is the Originator, the source, of God's creation.",
      "indices": [
       21,
       22,
       23,
       24,
-      25
-     ]
-    },
-    {
-     "text": "Beginning — in Greek “arche”, the source and ruler from which a thing comes.",
-     "indices": [
-      22
-     ]
-    },
-    {
-     "text": "Jesus is not part of creation: Jesus is the source and ruler of all that God created.",
-     "indices": [
-      22,
       25
      ]
     }
@@ -991,22 +916,32 @@
    "scripture": "I know your deeds; you are neither cold nor hot. How I wish you were one or the other!",
    "lines": [
     {
-     "text": "Jesus said to the church in Laodicea, “I know your works: you are neither cold nor hot.”",
+     "text": "Jesus knows your deeds.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "You are not cold.",
+     "indices": [
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "You are not hot.",
+     "indices": [
       8,
       9
      ]
     },
     {
-     "text": "Jesus said to the church in Laodicea, “I wish you were cold or hot.”",
+     "text": "Jesus wishes you were one or the other!",
      "indices": [
       10,
       11,
@@ -1017,22 +952,6 @@
       16,
       17,
       18
-     ]
-    },
-    {
-     "text": "Many read hot and cold as two kinds of useful water: hot water heals and cold water refreshes.",
-     "indices": [
-      7,
-      9
-     ]
-    },
-    {
-     "text": "Laodicea had no spring of its own and piped in lukewarm water from far away.",
-     "indices": [
-      6,
-      7,
-      8,
-      9
      ]
     }
    ]
@@ -1044,17 +963,28 @@
    "scripture": "So because you are lukewarm—neither hot nor cold—I am about to vomit you out of My mouth!",
    "lines": [
     {
-     "text": "Jesus said to the church in Laodicea, “So, because you are lukewarm, neither hot nor cold, I am about to spit you out of My mouth.”",
+     "text": "Lukewarm means only a little warm.",
      "indices": [
-      0,
-      1,
+      4
+     ]
+    },
+    {
+     "text": "You are lukewarm, neither hot nor cold.",
+     "indices": [
       2,
       3,
       4,
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "So Jesus is about to vomit, spit, you out of His mouth!",
+     "indices": [
+      0,
+      1,
       9,
       10,
       11,
@@ -1066,20 +996,6 @@
       17,
       18
      ]
-    },
-    {
-     "text": "Lukewarm water makes a person sick, and a lukewarm church is no use to anyone.",
-     "indices": [
-      4,
-      13
-     ]
-    },
-    {
-     "text": "Jesus says “about to”, so there is still time to change.",
-     "indices": [
-      10,
-      11
-     ]
     }
    ]
   },
@@ -1090,24 +1006,34 @@
    "scripture": "You say, ‘I am rich; I have grown wealthy and need nothing.’ But you do not realize that you are wretched, pitiful, poor, blind, and naked.",
    "lines": [
     {
-     "text": "Jesus said to the church in Laodicea, “You say, ‘I am rich, I have become wealthy, and I need nothing.’”",
+     "text": "You say, “I am rich.”",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "You say, “I have grown wealthy.”",
+     "indices": [
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "You say, “I need nothing.”",
+     "indices": [
       9,
       10,
       11
      ]
     },
     {
-     "text": "Jesus said to the church in Laodicea, “You do not know that you are wretched, pitiful, poor, blind, and naked.”",
+     "text": "But you do not realize that you are wretched, very unhappy.",
      "indices": [
       12,
       13,
@@ -1117,27 +1043,32 @@
       17,
       18,
       19,
-      20,
-      21,
-      22,
-      23,
+      20
+     ]
+    },
+    {
+     "text": "You are pitiful.",
+     "indices": [
+      21
+     ]
+    },
+    {
+     "text": "You are poor.",
+     "indices": [
+      22
+     ]
+    },
+    {
+     "text": "You are blind.",
+     "indices": [
+      23
+     ]
+    },
+    {
+     "text": "You are naked.",
+     "indices": [
       24,
       25
-     ]
-    },
-    {
-     "text": "Laodicea was proud of its money, its cloth, and its eye medicine, but Jesus called the church poor, naked, and blind.",
-     "indices": [
-      22,
-      23,
-      25
-     ]
-    },
-    {
-     "text": "Smyrna was poor and yet rich, but Laodicea was rich and yet poor.",
-     "indices": [
-      4,
-      22
      ]
     }
    ]
@@ -1149,7 +1080,7 @@
    "scripture": "I counsel you to buy from Me gold refined by fire so that you may become rich, white garments so that you may be clothed and your shameful nakedness not exposed, and salve to anoint your eyes so that you may see.",
    "lines": [
     {
-     "text": "Jesus said to the church in Laodicea, “I advise you to buy from Me gold refined by fire, so that you may be rich.”",
+     "text": "Jesus counsels, advises, you to buy from Him.",
      "indices": [
       0,
       1,
@@ -1157,11 +1088,21 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Buy gold refined, made pure, by fire.",
+     "indices": [
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Then you may become rich.",
+     "indices": [
       11,
       12,
       13,
@@ -1171,51 +1112,64 @@
      ]
     },
     {
-     "text": "Jesus said, “Buy white clothes, so that you may be clothed and the shame of your nakedness may not be shown.”",
+     "text": "Buy white garments, clothes.",
      "indices": [
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "Then you may be clothed.",
+     "indices": [
       19,
       20,
       21,
       22,
       23,
-      24,
-      25,
+      24
+     ]
+    },
+    {
+     "text": "Your nakedness is shameful.",
+     "indices": [
       26,
       27,
-      28,
+      28
+     ]
+    },
+    {
+     "text": "Then your shameful nakedness will not be exposed, shown.",
+     "indices": [
+      25,
       29,
       30
      ]
     },
     {
-     "text": "Jesus said, “Buy salve to put on your eyes, so that you may see.”",
+     "text": "Salve is a cream for healing.",
+     "indices": [
+      32
+     ]
+    },
+    {
+     "text": "Buy salve to put on your eyes.",
      "indices": [
       31,
       32,
       33,
       34,
       35,
-      36,
+      36
+     ]
+    },
+    {
+     "text": "Then you may see.",
+     "indices": [
       37,
       38,
       39,
       40,
       41
-     ]
-    },
-    {
-     "text": "Salve — a healing cream for the eyes.",
-     "indices": [
-      32
-     ]
-    },
-    {
-     "text": "Jesus offers to the rich city what money cannot buy, and in the prophet Isaiah God invites people to buy without money.",
-     "indices": [
-      4,
-      6
      ]
     }
    ]
@@ -1227,38 +1181,35 @@
    "scripture": "Those I love, I rebuke and discipline. Therefore be earnest and repent.",
    "lines": [
     {
-     "text": "Jesus said, “As many as I love, I rebuke and discipline.”",
+     "text": "Jesus rebukes, scolds, those He loves.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Jesus disciplines, corrects, those He loves.",
+     "indices": [
       5,
       6
      ]
     },
     {
-     "text": "Jesus said to the church in Laodicea, “So be zealous, and repent.”",
+     "text": "So be earnest, serious.",
      "indices": [
       7,
       8,
-      9,
-      10,
-      11
-     ]
-    },
-    {
-     "text": "Zealous — burning hot with eagerness, the opposite of lukewarm.",
-     "indices": [
       9
      ]
     },
     {
-     "text": "The hard words of Jesus to Laodicea come from love, not from rejection.",
+     "text": "Repent, turn away from sin.",
      "indices": [
-      2,
-      4
+      10,
+      11
      ]
     }
    ]
@@ -1270,30 +1221,45 @@
    "scripture": "Behold, I stand at the door and knock. If anyone hears My voice and opens the door, I will come in and dine with him, and he with Me.",
    "lines": [
     {
-     "text": "Jesus said, “Look, I stand at the door and keep knocking.”",
+     "text": "Behold, look, Jesus stands at the door.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Jesus knocks.",
+     "indices": [
       6,
       7
      ]
     },
     {
-     "text": "Jesus said, “If anyone hears My voice and opens the door, I will come in to that person.”",
+     "text": "Let us hear His voice.",
      "indices": [
       8,
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "Let us open the door.",
+     "indices": [
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "Then Jesus will come in.",
+     "indices": [
       17,
       18,
       19,
@@ -1301,37 +1267,21 @@
      ]
     },
     {
-     "text": "Jesus said, “I will eat with that person, and that person with Me.”",
+     "text": "Then Jesus will dine, eat a meal, with us.",
      "indices": [
       21,
       22,
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "Then we will dine with Jesus.",
+     "indices": [
       25,
       26,
       27,
       28
-     ]
-    },
-    {
-     "text": "Jesus was standing outside the church in Laodicea, knocking to come in.",
-     "indices": [
-      2,
-      5,
-      7
-     ]
-    },
-    {
-     "text": "To eat together was a sign of close friendship.",
-     "indices": [
-      22
-     ]
-    },
-    {
-     "text": "Jesus calls to each person, saying “anyone”, and Jesus waits for the door to be opened.",
-     "indices": [
-      9,
-      14
      ]
     }
    ]
@@ -1343,13 +1293,39 @@
    "scripture": "To the one who overcomes, I will grant the right to sit with Me on My throne, just as I overcame and sat down with My Father on His throne.",
    "lines": [
     {
-     "text": "Jesus said, “To the one who conquers, I will give to sit with Me on My throne.”",
+     "text": "Jesus overcame.",
+     "indices": [
+      19,
+      20
+     ]
+    },
+    {
+     "text": "Jesus sat down with His Father on His Father's throne.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Let us overcome.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Then Jesus will grant us the right to sit with Him on His throne.",
+     "indices": [
       5,
       6,
       7,
@@ -1365,35 +1341,10 @@
      ]
     },
     {
-     "text": "Jesus said, “I also conquered and sat down with My Father on His throne.”",
+     "text": "It is just as Jesus overcame and sat with His Father.",
      "indices": [
       17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29
-     ]
-    },
-    {
-     "text": "Jesus conquered by His death and rising, and the faithful conquer by following Jesus.",
-     "indices": [
-      4,
-      20
-     ]
-    },
-    {
-     "text": "Jesus shares the throne of the Father, and Jesus offers to share His throne with the faithful.",
-     "indices": [
-      16,
-      29
+      18
      ]
     }
    ]
@@ -1405,7 +1356,7 @@
    "scripture": "He who has an ear, let him hear what the Spirit says to the churches.”",
    "lines": [
     {
-     "text": "Jesus said, “Whoever has an ear, let that person hear what the Spirit says to the churches.”",
+     "text": "Whoever has an ear, let him hear what the Spirit says to the churches.",
      "indices": [
       0,
       1,
@@ -1421,13 +1372,6 @@
       11,
       12,
       13,
-      14
-     ]
-    },
-    {
-     "text": "The seven letters end with the same call, because every church needs to hear all seven.",
-     "indices": [
-      7,
       14
      ]
     }

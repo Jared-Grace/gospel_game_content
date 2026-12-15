@@ -8,11 +8,16 @@
    "scripture": "For the choirmaster. A Psalm of David.",
    "lines": [
     {
-     "text": "The psalm’s title says, “For the choirmaster. A Psalm of David.” — in Hebrew, “lamenatstsēaḥ ledāwid mizmôr,” for the leader, of David, a psalm. This song was given to the temple choir. It is one of the most personal prayers in the whole book: a man alone before the God who knows him completely.",
+     "text": "This psalm is for the choirmaster, the leader of the singers.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "It is a psalm by David.",
+     "indices": [
       3,
       4,
       5,
@@ -28,7 +33,7 @@
    "scripture": "O LORD, You have searched me and known me.",
    "lines": [
     {
-     "text": "The psalm says, “O LORD, You have searched me and known me.” — in Hebrew, “yhwh ḥăqartanî wattēdāʿ,” LORD, You have searched me out, and You know. “Ḥāqar” is to dig deep, like searching a mine. God has looked into every corner of David’s life. Nothing in him is unknown to God.",
+     "text": "The LORD has searched David and known him.",
      "indices": [
       0,
       1,
@@ -50,7 +55,7 @@
    "scripture": "You know when I sit and when I rise; You understand my thoughts from afar.",
    "lines": [
     {
-     "text": "The psalm says, “You know when I sit and when I rise; You understand my thoughts from afar.” — in Hebrew, “ʾattāh yādaʿtā shibtî weqûmî bantāh lerēʿî mērāḥôq,” You know my sitting and my rising; You discern my thought from far away. Sitting and rising means everything in between. God knows the small moves of the body and the hidden thoughts of the heart.",
+     "text": "The LORD knows when David sits and when he rises.",
      "indices": [
       0,
       1,
@@ -60,7 +65,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "He understands David's thoughts from far away.",
+     "indices": [
       9,
       10,
       11,
@@ -78,7 +88,7 @@
    "scripture": "You search out my path and my lying down; You are aware of all my ways.",
    "lines": [
     {
-     "text": "The psalm says, “You search out my path and my lying down; You are aware of all my ways.” — in Hebrew, “ʾorḥî weribʿî zērîtā wekol-derākay hiskantāh,” my path and my lying down You have sifted, and with all my ways You are familiar. “Zārāh” is to winnow, like sifting grain. God sorts through every road David walks and every night he rests.",
+     "text": "The LORD searches out David's path and his lying down.",
      "indices": [
       0,
       1,
@@ -88,7 +98,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "He is aware of all David's ways.",
+     "indices": [
       9,
       10,
       11,
@@ -107,7 +122,7 @@
    "scripture": "Even before a word is on my tongue, You know all about it, O LORD.",
    "lines": [
     {
-     "text": "The psalm says, “Even before a word is on my tongue, You know all about it, O LORD.” — in Hebrew, “kî ʾên millāh bilshônî hēn yhwh yādaʿtā kullāh,” for there is not yet a word on my tongue, look, LORD, You know it all. God hears the sentence before it is spoken. Prayer does not tell Him news. It opens the heart to the One who already knows.",
+     "text": "Before a word is on David's tongue, the LORD knows all about it.",
      "indices": [
       0,
       1,
@@ -135,7 +150,7 @@
    "scripture": "You hem me in behind and before; You have laid Your hand upon me.",
    "lines": [
     {
-     "text": "The psalm says, “You hem me in behind and before; You have laid Your hand upon me.” — in Hebrew, “ʾāḥôr wāqedem tsartānî wattāshet ʿālay kappekāh,” behind and in front You have closed me in, and You set Your palm on me. At first this could feel like being trapped. But the hand on him is a hand that guards. God surrounds His child on every side.",
+     "text": "The LORD hems David in, closes him in, behind and before.",
      "indices": [
       0,
       1,
@@ -143,7 +158,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "He has laid His hand upon David.",
+     "indices": [
       7,
       8,
       9,
@@ -162,7 +182,7 @@
    "scripture": "Such knowledge is too wonderful for me, too lofty for me to attain.",
    "lines": [
     {
-     "text": "The psalm says, “Such knowledge is too wonderful for me, too lofty for me to attain.” — in Hebrew, “peliʾāh daʿat mimmennî niśgebāh lōʾ-ʾûkal lāh,” knowledge too wonderful for me; it is high, I cannot reach it. David cannot understand how God knows so much. He does not try to solve it. He bows before it in wonder.",
+     "text": "Such knowledge is too wonderful for David.",
      "indices": [
       0,
       1,
@@ -170,7 +190,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "It is too lofty, too high, for him to reach.",
+     "indices": [
       7,
       8,
       9,
@@ -188,7 +213,7 @@
    "scripture": "Where can I go to escape Your Spirit? Where can I flee from Your presence?",
    "lines": [
     {
-     "text": "The psalm says, “Where can I go to escape Your Spirit? Where can I flee from Your presence?” — in Hebrew, “ʾānāh ʾēlēk mērûḥekā weʾānāh mippānêkā ʾebrāḥ,” where shall I go from Your Spirit, and where from Your face shall I flee? These are not questions of fear. They are questions of wonder. There is no place without God.",
+     "text": "David asks where he can go to escape the LORD's Spirit.",
      "indices": [
       0,
       1,
@@ -197,7 +222,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "He asks where he can flee from the LORD's presence.",
+     "indices": [
       8,
       9,
       10,
@@ -216,7 +246,13 @@
    "scripture": "If I ascend to the heavens, You are there; if I make my bed in Sheol, You are there.",
    "lines": [
     {
-     "text": "The psalm says, “If I ascend to the heavens, You are there; if I make my bed in Sheol, You are there.” — in Hebrew, “ʾim-ʾessaq shāmayim shām ʾāttāh weʾatstsîʿāh sheʾôl hinnekkā,” if I climb to the heavens, there You are; if I spread my bed in Sheol, look, You. Sheol is the place of the dead. From the highest place to the lowest, God is already there.",
+     "text": "Sheol is the place of the dead.",
+     "indices": [
+      15
+     ]
+    },
+    {
+     "text": "If David goes up to the heavens, the LORD is there.",
      "indices": [
       0,
       1,
@@ -226,7 +262,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "If he makes his bed in Sheol, the LORD is there.",
+     "indices": [
       9,
       10,
       11,
@@ -249,7 +290,7 @@
    "scripture": "If I rise on the wings of the dawn, if I settle by the farthest sea, even there Your hand will guide me; Your right hand will hold me fast.",
    "lines": [
     {
-     "text": "The psalm says, “If I rise on the wings of the dawn, if I settle by the farthest sea,” — in Hebrew, “ʾeśśāʾ kanpê-shāḥar ʾeshkenāh beʾaḥărît yām,” I lift the wings of dawn, I dwell at the far end of the sea. Dawn rises in the east. The sea lies to the west. From one end of the world to the other, as fast as light can travel.",
+     "text": "David may rise on the wings of the dawn.",
      "indices": [
       0,
       1,
@@ -259,7 +300,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "He may settle by the farthest sea.",
+     "indices": [
       9,
       10,
       11,
@@ -270,7 +316,7 @@
      ]
     },
     {
-     "text": "The psalm says, “even there Your hand will guide me; Your right hand will hold me fast.” — in Hebrew, “gam-shām yādekā tanḥēnî wetōʾḥăzēnî yemînekā,” even there Your hand will lead me, and Your right hand will grab hold of me. God is not only there. He takes David by the hand. However far you go, you never go beyond His grip.",
+     "text": "Even there the LORD's hand will guide him.",
      "indices": [
       16,
       17,
@@ -278,7 +324,12 @@
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "The LORD's right hand will hold him fast.",
+     "indices": [
       23,
       24,
       25,
@@ -298,7 +349,7 @@
    "scripture": "If I say, “Surely the darkness will hide me, and the light become night around me”— even the darkness is not dark to You, but the night shines like the day, for darkness is as light to You.",
    "lines": [
     {
-     "text": "The psalm says, “If I say, “Surely the darkness will hide me, and the light become night around me”” — in Hebrew, “wāʾōmar ʾak-ḥōshek yeshûpēnî welaylāh ʾôr baʿădēnî,” and I say, Surely darkness will cover me, and night be the light around me. People hide in the dark. It feels like no one can see. David imagines trying it with God.",
+     "text": "David may say that the darkness will hide him.",
      "indices": [
       0,
       1,
@@ -308,7 +359,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "He may say the light around him will become night.",
+     "indices": [
       9,
       10,
       11,
@@ -319,7 +375,7 @@
      ]
     },
     {
-     "text": "The psalm says, “even the darkness is not dark to You, but the night shines like the day, for darkness is as light to You.” — in Hebrew, “gam-ḥōshek lōʾ-yaḥshîk mimmekā welaylāh kayyôm yāʾîr kaḥăshêkāh kāʾôrāh,” even darkness is not dark from You, and night shines like day; darkness and light are the same. To God, midnight is as bright as noon. No sin is hidden, and no sorrow is unseen.",
+     "text": "Even the darkness is not dark to the LORD.",
      "indices": [
       16,
       17,
@@ -328,14 +384,24 @@
       20,
       21,
       22,
-      23,
+      23
+     ]
+    },
+    {
+     "text": "The night shines like the day.",
+     "indices": [
       24,
       25,
       26,
       27,
       28,
       29,
-      30,
+      30
+     ]
+    },
+    {
+     "text": "Darkness is as light to the LORD.",
+     "indices": [
       31,
       32,
       33,
@@ -354,14 +420,19 @@
    "scripture": "For You formed my inmost being; You knit me together in my mother’s womb.",
    "lines": [
     {
-     "text": "The psalm says, “For You formed my inmost being; You knit me together in my mother’s womb.” — in Hebrew, “kî-ʾattāh qānîtā kilyōtāy tesukkēnî bebeṭen ʾimmî,” for You created my kidneys; You wove me in my mother’s belly. The kidneys stood for the deepest feelings. God knows David so well because God made him. Before birth, God was already at work, weaving a person.",
+     "text": "The LORD formed David's inmost being.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "He knit David together in his mother's womb.",
+     "indices": [
       6,
       7,
       8,
@@ -381,12 +452,17 @@
    "scripture": "I praise You, for I am fearfully and wonderfully made. Marvelous are Your works, and I know this very well.",
    "lines": [
     {
-     "text": "The psalm says, “I praise You, for I am fearfully and wonderfully made.” — in Hebrew, “ʾôdekā ʿal kî nôrāʾôt niplêtî,” I thank You, because with awesome things I am wonderfully set apart. Every human life is a marvel. God’s work in one person deserves awe and praise.",
+     "text": "David praises the LORD.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "David is fearfully and wonderfully made.",
+     "indices": [
       4,
       5,
       6,
@@ -396,12 +472,17 @@
      ]
     },
     {
-     "text": "The psalm says, “Marvelous are Your works, and I know this very well.” — in Hebrew, “niplāʾîm maʿăśêkā wenapshî yōdaʿat meʾōd,” wonderful are Your works, and my soul knows it very much. David does not just believe it. His whole soul knows it. He has seen it in his own life.",
+     "text": "The LORD's works are marvelous.",
      "indices": [
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "David knows this very well.",
+     "indices": [
       14,
       15,
       16,
@@ -419,7 +500,7 @@
    "scripture": "My frame was not hidden from You when I was made in secret, when I was woven together in the depths of the earth.",
    "lines": [
     {
-     "text": "The psalm says, “My frame was not hidden from You when I was made in secret, when I was woven together in the depths of the earth.” — in Hebrew, “lōʾ-nikḥad ʿotsmî mimmekā ʾăsher-ʿuśśêtî bassēter ruqqamtî betaḥtiyyôt ʾārets,” my bones were not hidden from You when I was made in the secret place, embroidered in the depths of the earth. “Rāqam” is the colorful weaving of a skilled artist. The womb is hidden like the deep earth. But God saw every bone being formed.",
+     "text": "David's frame, his body, was not hidden from the LORD.",
      "indices": [
       0,
       1,
@@ -427,13 +508,23 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "He was made in secret.",
+     "indices": [
       7,
       8,
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "He was woven together in the depths of the earth.",
+     "indices": [
       13,
       14,
       15,
@@ -456,7 +547,7 @@
    "scripture": "Your eyes saw my unformed body; all my days were written in Your book and ordained for me before one of them came to be.",
    "lines": [
     {
-     "text": "The psalm says, “Your eyes saw my unformed body;” — in Hebrew, “golmî rāʾû ʿênêkā,” my embryo Your eyes saw. “Gōlem” is something rolled up, not yet shaped. God was watching David when he was still too small to see. Life in the womb was already under God’s loving eye.",
+     "text": "The LORD's eyes saw David's unformed body.",
      "indices": [
       0,
       1,
@@ -467,7 +558,7 @@
      ]
     },
     {
-     "text": "The psalm says, “all my days were written in Your book and ordained for me before one of them came to be.” — in Hebrew, “weʿal-sipreka kullām yikkātēbû yāmîm yutstsārû welōʾ ʾeḥād bāhem,” and in Your book all of them were written, days that were formed, when not one of them was yet. David’s life was not random. Every day was known to God before the first one began.",
+     "text": "All David's days were written in the LORD's book.",
      "indices": [
       6,
       7,
@@ -476,7 +567,12 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "They were ordained for him before one of them came to be.",
+     "indices": [
       14,
       15,
       16,
@@ -499,7 +595,7 @@
    "scripture": "How precious to me are Your thoughts, O God, how vast is their sum!",
    "lines": [
     {
-     "text": "The psalm says, “How precious to me are Your thoughts, O God, how vast is their sum!” — in Hebrew, “welî mah-yāqerû rēʿêkā ʾēl meh ʿātsemû rāʾshêhem,” and to me how precious are Your thoughts, God; how mighty is their total! God knows every thought of David. And God’s own thoughts toward David are more than he can count.",
+     "text": "God's thoughts are precious to David.",
      "indices": [
       0,
       1,
@@ -509,7 +605,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "The sum of God's thoughts is vast.",
+     "indices": [
       9,
       10,
       11,
@@ -526,7 +627,7 @@
    "scripture": "If I were to count them, they would outnumber the grains of sand; and when I awake, I am still with You.",
    "lines": [
     {
-     "text": "The psalm says, “If I were to count them, they would outnumber the grains of sand;” — in Hebrew, “ʾespērēm mēḥôl yirbûn,” I would count them; they are more than sand. Try counting the sand on a beach. God’s thoughts toward His child are even more.",
+     "text": "If David counted them, they would outnumber the grains of sand.",
      "indices": [
       0,
       1,
@@ -544,7 +645,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and when I awake, I am still with You.” — in Hebrew, “heqîtsōtî weʿôdî ʿimmāk,” I wake up, and I am still with You. David falls asleep counting and wakes up, and God is still there. Night after night, morning after morning, he is never alone.",
+     "text": "When he wakes up, he is still with God.",
      "indices": [
       13,
       14,
@@ -567,7 +668,7 @@
    "scripture": "O God, that You would slay the wicked— away from me, you bloodthirsty men— who speak of You deceitfully; Your enemies take Your name in vain.",
    "lines": [
     {
-     "text": "The psalm says, “O God, that You would slay the wicked away from me, you bloodthirsty men” — in Hebrew, “ʾim-tiqṭōl ʾĕlôah rāshāʿ weʾanshê dāmîm sûrû mennî,” oh that You would kill the wicked, God; and men of blood, turn away from me! David turns suddenly from wonder to wickedness. Men who shed blood were all around him. He asks God to judge them. He tells them to leave him.",
+     "text": "David asks God to slay the wicked.",
      "indices": [
       0,
       1,
@@ -576,23 +677,33 @@
       4,
       5,
       6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13
+      7
      ]
     },
     {
-     "text": "The psalm says, “who speak of You deceitfully; Your enemies take Your name in vain.” — in Hebrew, “ʾăsher yōmerukā limzimmāh nāśuʾ lashshāwʾ ʿārêkā,” who speak of You with evil schemes; Your enemies lift up for emptiness. They used God’s name to cover their evil plans. The Hebrew of the last words is hard, but the sense is clear: they treated God’s name as nothing.",
+     "text": "He wants them away from him.",
      "indices": [
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Bloodthirsty men speak of God deceitfully.",
+     "indices": [
+      11,
+      12,
+      13,
       14,
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "God's enemies take His name in vain; they misuse it.",
+     "indices": [
       19,
       20,
       21,
@@ -611,7 +722,7 @@
    "scripture": "Do I not hate those who hate You, O LORD, and detest those who rise against You?",
    "lines": [
     {
-     "text": "The psalm says, “Do I not hate those who hate You, O LORD, and detest those who rise against You?” — in Hebrew, “halôʾ-meśanʾêkā yhwh ʾeśnāʾ ûbitqômemêkā ʾetqôṭāṭ,” do I not hate those hating You, LORD, and loathe those rising against You? David stands on God’s side. He will not be neutral toward those who fight against God.",
+     "text": "David hates those who hate the LORD.",
      "indices": [
       0,
       1,
@@ -622,7 +733,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "He detests those who rise against the LORD.",
+     "indices": [
       10,
       11,
       12,
@@ -641,14 +757,19 @@
    "scripture": "I hate them with perfect hatred; I count them as my enemies.",
    "lines": [
     {
-     "text": "The psalm says, “I hate them with perfect hatred; I count them as my enemies.” — in Hebrew, “taklît śinʾāh śenēʾtîm leʾôyebîm hāyû lî,” with complete hatred I hate them; they have become enemies to me. This is not personal spite. David takes God’s enemies as his own. And he does not stop there. In the next breath he turns the search light on his own heart.",
+     "text": "David hates them with perfect hatred.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "He counts them as his enemies.",
+     "indices": [
       6,
       7,
       8,
@@ -666,7 +787,7 @@
    "scripture": "Search me, O God, and know my heart; test me and know my concerns.",
    "lines": [
     {
-     "text": "The psalm says, “Search me, O God, and know my heart; test me and know my concerns.” — in Hebrew, “ḥoqrēnî ʾēl wedaʿ lebābî beḥānēnî wedaʿ śarʿappāy,” search me, God, and know my heart; test me and know my anxious thoughts. Compare “O LORD, You have searched me and known me.” (139:1). The psalm began by saying God had searched him. It ends with David asking Him to do it again. He does not trust his own heart to judge itself.",
+     "text": "David asks God to search him and know his heart.",
      "indices": [
       0,
       1,
@@ -675,7 +796,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "He asks God to test him and know his concerns.",
+     "indices": [
       8,
       9,
       10,
@@ -693,7 +819,7 @@
    "scripture": "See if there is any offensive way in me; lead me in the way everlasting.",
    "lines": [
     {
-     "text": "The psalm says, “See if there is any offensive way in me;” — in Hebrew, “ûreʾēh ʾim-derek-ʿōtseb bî,” and see if there is a way of pain in me. “ʿŌtseb” can mean hurt, or an idol. David asks God to find any road in him that leads to harm or false worship. The man who hated evil in others asks God to root it out of himself first.",
+     "text": "David asks God to see if there is any offensive way in him.",
      "indices": [
       0,
       1,
@@ -707,7 +833,7 @@
      ]
     },
     {
-     "text": "The psalm says, “lead me in the way everlasting.” — in Hebrew, “unḥēnî bederek ʿôlām,” and lead me in the everlasting way. The God who held his hand at the ends of the earth is asked to lead him on. The way that lasts forever is the way God walks with him.",
+     "text": "He asks God to lead him in the way everlasting.",
      "indices": [
       9,
       10,

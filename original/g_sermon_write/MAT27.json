@@ -8,11 +8,16 @@
    "scripture": "When morning came, all the chief priests and elders of the people conspired against Jesus to put Him to death.",
    "lines": [
     {
-     "text": "When morning came, all the chief priests and the elders of the people plotted against Jesus, so as to put Him to death.",
+     "text": "Morning came.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "All the chief priests and elders of the people plotted against Jesus.",
+     "indices": [
       3,
       4,
       5,
@@ -24,37 +29,17 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "They planned to put Him to death.",
+     "indices": [
       15,
       16,
       17,
       18,
       19
-     ]
-    },
-    {
-     "text": "\"Plotted\" is the word used when the Pharisees plotted against Jesus, how they might destroy Jesus.",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "In the night they said, \"He is liable to death.\" In the morning they meet again to carry it out.",
-     "indices": [
-      0,
-      1,
-      2,
-      15,
-      16,
-      17,
-      18,
-      19
-     ]
-    },
-    {
-     "text": "\"All\" of them agree. Not one of the leaders stands against it.",
-     "indices": [
-      3
      ]
     }
    ]
@@ -66,7 +51,18 @@
    "scripture": "They bound Him, led Him away, and handed Him over to Pilate the governor.",
    "lines": [
     {
-     "text": "A governor was a ruler set over a land by the Roman emperor.",
+     "text": "They tied Him up and led Him away.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Pilate was the Roman governor, the ruler of the land.",
      "indices": [
       11,
       12,
@@ -74,14 +70,8 @@
      ]
     },
     {
-     "text": "And they bound Jesus, led Him away, and handed Him over to Pilate the governor.",
+     "text": "They handed Him over to Pilate.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
       6,
       7,
       8,
@@ -90,28 +80,6 @@
       11,
       12,
       13
-     ]
-    },
-    {
-     "text": "\"Handed over\" is the word in \"and hand Him over to the Gentiles to mock and flog and crucify.\"",
-     "indices": [
-      7,
-      8,
-      9
-     ]
-    },
-    {
-     "text": "Jesus told His disciples, \"you will be brought before governors and kings because of Me.\" Now He goes first.",
-     "indices": [
-      12,
-      13
-     ]
-    },
-    {
-     "text": "Jesus, who set many free from demons and sickness, lets Himself be bound.",
-     "indices": [
-      1,
-      2
      ]
     }
    ]
@@ -123,14 +91,19 @@
    "scripture": "When Judas, who had betrayed Him, saw that Jesus was condemned, he was filled with remorse and returned the thirty pieces of silver to the chief priests and elders.",
    "lines": [
     {
-     "text": "Then Judas, who handed Him over, saw that Jesus was condemned.",
+     "text": "Judas had betrayed Jesus.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Judas saw that Jesus was condemned, judged guilty.",
+     "indices": [
       6,
       7,
       8,
@@ -139,19 +112,24 @@
      ]
     },
     {
-     "text": "\"Condemned\" is built on the word in \"And they will condemn Him to death\".",
+     "text": "Remorse is a deep sorrow for something you did.",
      "indices": [
-      10
+      15
      ]
     },
     {
-     "text": "He changed his mind and brought back the thirty pieces of silver to the chief priests and elders.",
+     "text": "Judas was filled with remorse.",
      "indices": [
       11,
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "He gave the thirty pieces of silver back to the chief priests and elders.",
+     "indices": [
       16,
       17,
       18,
@@ -166,22 +144,6 @@
       27,
       28
      ]
-    },
-    {
-     "text": "\"Changed his mind\" is the word used of the first son: \"But later the first child changed his mind and went.\" It is a different word from \"repent\". It means to regret, to feel sorry and think again.",
-     "indices": [
-      13,
-      14,
-      15
-     ]
-    },
-    {
-     "text": "Judas sees what he has done, and he is sorry. He gives the money back.",
-     "indices": [
-      6,
-      15,
-      17
-     ]
     }
    ]
   },
@@ -192,21 +154,7 @@
    "scripture": "“I have sinned by betraying innocent blood,” he said. “What is that to us?” they replied. “You bear the responsibility.”",
    "lines": [
     {
-     "text": "\"Innocent blood\" means the life of someone who has done nothing wrong.",
-     "indices": [
-      5,
-      6
-     ]
-    },
-    {
-     "text": "Judas said:",
-     "indices": [
-      7,
-      8
-     ]
-    },
-    {
-     "text": "\"I have sinned by handing over innocent blood.\"",
+     "text": "Judas said, \"I have sinned by betraying innocent blood.\"",
      "indices": [
       0,
       1,
@@ -214,49 +162,25 @@
       3,
       4,
       5,
-      6
+      6,
+      7,
+      8
      ]
     },
     {
-     "text": "\"Sinned\" is the word in \"If your brother sins against you, go and show them their fault\".",
-     "indices": [
-      2
-     ]
-    },
-    {
-     "text": "But they said:",
-     "indices": [
-      14,
-      15
-     ]
-    },
-    {
-     "text": "\"What is that to us? You see to it.\"",
+     "text": "They answered, \"What is that to us?\"",
      "indices": [
       9,
       10,
       11,
       12,
       13,
-      16,
-      17,
-      18,
-      19
+      14,
+      15
      ]
     },
     {
-     "text": "Judas says Jesus is innocent. The leaders do not deny it. They only say, \"What is that to us?\"",
-     "indices": [
-      5,
-      9,
-      10,
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "They used Judas, and now they turn him away. Those who lead others into sin do not carry them afterward.",
+     "text": "\"That is your problem.\"",
      "indices": [
       16,
       17,
@@ -273,7 +197,7 @@
    "scripture": "So Judas threw the silver into the temple and left. Then he went away and hanged himself.",
    "lines": [
     {
-     "text": "And Judas threw the pieces of silver into the sanctuary and went away.",
+     "text": "Judas threw the silver into the temple and left.",
      "indices": [
       0,
       1,
@@ -288,43 +212,13 @@
      ]
     },
     {
-     "text": "\"Sanctuary\" is the word in \"the gold, or the sanctuary that made the gold holy?\"",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "And he went away and hanged himself.",
+     "text": "Then he went away and hanged himself.",
      "indices": [
       10,
       11,
       12,
       13,
       14,
-      15,
-      16
-     ]
-    },
-    {
-     "text": "Peter and Judas both sinned against Jesus that night. Peter wept. Judas brought his sorrow to the chief priests, and they sent him away.",
-     "indices": [
-      1,
-      2,
-      4
-     ]
-    },
-    {
-     "text": "Matthew does not say Judas went to Jesus with his sin.",
-     "indices": [
-      10,
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "If you are in deep sorrow over what you have done, do not carry it alone. Jesus said, \"Come to Me, all who are weary and burdened, and I will give you rest.\"",
-     "indices": [
       15,
       16
      ]
@@ -338,13 +232,7 @@
    "scripture": "The chief priests picked up the pieces of silver and said, “It is unlawful to put this into the treasury, since it is blood money.”",
    "lines": [
     {
-     "text": "The treasury was the temple's money chest, where gifts to God were kept.",
-     "indices": [
-      19
-     ]
-    },
-    {
-     "text": "But the chief priests took the pieces of silver and said:",
+     "text": "The chief priests picked up the pieces of silver.",
      "indices": [
       0,
       1,
@@ -354,14 +242,20 @@
       5,
       6,
       7,
-      8,
-      9,
-      10
+      8
      ]
     },
     {
-     "text": "\"It is not allowed to put them into the treasury, since it is the price of blood.\"",
+     "text": "The treasury was where the temple's money was kept.",
      "indices": [
+      19
+     ]
+    },
+    {
+     "text": "They said it was against the law to put it into the treasury.",
+     "indices": [
+      9,
+      10,
       11,
       12,
       13,
@@ -370,31 +264,15 @@
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "It was money paid for blood.",
+     "indices": [
       20,
       21,
       22,
-      23,
-      24
-     ]
-    },
-    {
-     "text": "\"Allowed\" is the word in \"Is it allowed to pay taxes to Caesar, or not?\" It asks what God's law permits.",
-     "indices": [
-      13
-     ]
-    },
-    {
-     "text": "\"The price of blood\" means money paid for a man's death.",
-     "indices": [
-      23,
-      24
-     ]
-    },
-    {
-     "text": "They are careful about where the money goes. They are not careful about the innocent man it paid for.",
-     "indices": [
-      13,
       23,
       24
      ]
@@ -408,17 +286,22 @@
    "scripture": "After conferring together, they used the money to buy the potter’s field as a burial place for foreigners.",
    "lines": [
     {
-     "text": "A potter is someone who makes pots and jars from clay.",
+     "text": "They talked it over together.",
+     "indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "text": "A potter is someone who makes clay pots.",
      "indices": [
       10
      ]
     },
     {
-     "text": "And they plotted together, and with the silver they bought the potter's field, as a burial place for strangers.",
+     "text": "They used the money to buy the potter's field.",
      "indices": [
-      0,
-      1,
-      2,
       3,
       4,
       5,
@@ -427,40 +310,14 @@
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "It became a place to bury foreigners.",
+     "indices": [
       12,
       13,
-      14,
-      15,
-      16,
-      17
-     ]
-    },
-    {
-     "text": "\"Plotted\" is the same word as in \"all the chief priests and the elders of the people plotted against Jesus\".",
-     "indices": [
-      1,
-      2
-     ]
-    },
-    {
-     "text": "\"Strangers\" is the word in \"I was a stranger, and you gathered Me in.\"",
-     "indices": [
-      17
-     ]
-    },
-    {
-     "text": "\"Burial\" is from the same family as the word in \"she did it to prepare Me for burial.\"",
-     "indices": [
-      14,
-      15
-     ]
-    },
-    {
-     "text": "The money paid for Jesus' death buys a place to bury strangers.",
-     "indices": [
-      5,
-      6,
       14,
       15,
       16,
@@ -476,7 +333,7 @@
    "scripture": "That is why it has been called the Field of Blood to this day.",
    "lines": [
     {
-     "text": "For this reason that field has been called the Field of Blood to this day.",
+     "text": "That is why it is still called the Field of Blood today.",
      "indices": [
       0,
       1,
@@ -493,22 +350,6 @@
       12,
       13
      ]
-    },
-    {
-     "text": "\"To this day\" means up to the time Matthew was writing. People still knew the place by that name.",
-     "indices": [
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "The leaders said, \"What is that to us?\" But the name of the field kept telling what was done.",
-     "indices": [
-      8,
-      9,
-      10
-     ]
     }
    ]
   },
@@ -520,7 +361,7 @@
    "scripture": "Then what was spoken through Jeremiah the prophet was fulfilled: “They took the thirty pieces of silver, the price set on Him by the people of Israel, and they gave them for the potter’s field, as the Lord had commanded me.”",
    "lines": [
     {
-     "text": "Then what was spoken through Jeremiah the prophet was fulfilled, saying:",
+     "text": "Then what was spoken through Jeremiah the prophet came true.",
      "indices": [
       0,
       1,
@@ -535,7 +376,7 @@
      ]
     },
     {
-     "text": "\"And they took the thirty pieces of silver, the price of the one whose price was set by the sons of Israel. And they gave them for the potter's field, as the Lord directed me.\"",
+     "text": "\"They took the thirty pieces of silver.\"",
      "indices": [
       10,
       11,
@@ -543,7 +384,12 @@
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "\"It was the price set on Him by the people of Israel.\"",
+     "indices": [
       17,
       18,
       19,
@@ -553,7 +399,12 @@
       23,
       24,
       25,
-      26,
+      26
+     ]
+    },
+    {
+     "text": "\"They gave them for the potter's field, as the Lord had commanded me.\"",
+     "indices": [
       27,
       28,
       29,
@@ -569,41 +420,6 @@
       39,
       40
      ]
-    },
-    {
-     "text": "\"Price\" is the word in \"it is the price of blood.\"",
-     "indices": [
-      18,
-      19
-     ]
-    },
-    {
-     "text": "Readers differ on these words. Much of them is like the prophet Zechariah, who was paid thirty pieces of silver and threw them to the potter. Some say Matthew names Jeremiah because Jeremiah also spoke of a potter and bought a field. Others say Matthew joins words from both prophets and names the better-known one. What is plain: Matthew says God's word was fulfilled.",
-     "indices": [
-      5,
-      6,
-      7
-     ]
-    },
-    {
-     "text": "Manuscripts differ here. Most say \"Jeremiah\". A few say \"Zechariah\", and a few give no name.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "\"The one whose price was set\": a price was put on the life of God's Son. It was thirty pieces of silver.",
-     "indices": [
-      17,
-      18,
-      19,
-      20,
-      21,
-      13,
-      14,
-      15,
-      16
-     ]
     }
    ]
   },
@@ -614,22 +430,22 @@
    "scripture": "Meanwhile Jesus stood before the governor, who questioned Him: “Are You the King of the Jews?” “You have said so,” Jesus replied.",
    "lines": [
     {
-     "text": "Now Jesus stood before the governor, and the governor questioned Him, saying:",
+     "text": "Jesus stood before the governor.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
-      6,
-      7,
-      8
+      5
      ]
     },
     {
-     "text": "\"Are You the King of the Jews?\"",
+     "text": "The governor asked Him, \"Are You the King of the Jews?\"",
      "indices": [
+      6,
+      7,
+      8,
       9,
       10,
       11,
@@ -640,44 +456,14 @@
      ]
     },
     {
-     "text": "And Jesus said:",
+     "text": "Jesus answered, \"You have said so.\"",
      "indices": [
+      16,
+      17,
+      18,
+      19,
       20,
       21
-     ]
-    },
-    {
-     "text": "\"You say so.\"",
-     "indices": [
-      16,
-      17,
-      18,
-      19
-     ]
-    },
-    {
-     "text": "\"King of the Jews\" is what the wise men asked about at His birth: \"Where is the One who has been born King of the Jews?\"",
-     "indices": [
-      12,
-      13,
-      14,
-      15
-     ]
-    },
-    {
-     "text": "\"You say so\" is like His answer to the high priest, \"You have said it.\" Jesus does not deny it.",
-     "indices": [
-      16,
-      17,
-      18,
-      19
-     ]
-    },
-    {
-     "text": "Before the high priest the question was \"the Christ, the Son of God\". Before the governor it is \"King\".",
-     "indices": [
-      11,
-      12
      ]
     }
    ]
@@ -689,7 +475,7 @@
    "scripture": "And when He was accused by the chief priests and elders, He gave no answer.",
    "lines": [
     {
-     "text": "And while He was being accused by the chief priests and elders, He answered nothing.",
+     "text": "The chief priests and elders accused Him.",
      "indices": [
       0,
       1,
@@ -701,29 +487,11 @@
       7,
       8,
       9,
-      10,
-      11,
-      12,
-      13,
-      14
+      10
      ]
     },
     {
-     "text": "To accuse someone is to charge them with doing wrong.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "The high priest had asked Him, \"Do You answer nothing?\" Now again He answers nothing.",
-     "indices": [
-      12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "Jesus answered when He was asked who He is. He does not answer the charges against Him.",
+     "text": "He gave no answer.",
      "indices": [
       11,
       12,
@@ -740,17 +508,12 @@
    "scripture": "Then Pilate asked Him, “Do You not hear how many charges they are bringing against You?”",
    "lines": [
     {
-     "text": "Then Pilate says to Him:",
+     "text": "Pilate asked Him, \"Do You not hear how many charges they bring against You?\"",
      "indices": [
       0,
       1,
       2,
-      3
-     ]
-    },
-    {
-     "text": "\"Do You not hear how many things they witness against You?\"",
-     "indices": [
+      3,
       4,
       5,
       6,
@@ -763,23 +526,6 @@
       13,
       14,
       15
-     ]
-    },
-    {
-     "text": "\"Witness against\" is the word the high priest used: \"What is it that these men witness against You?\"",
-     "indices": [
-      10,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "The high priest asked Jesus almost the same question, and Jesus kept quiet.",
-     "indices": [
-      4,
-      5,
-      6,
-      7
      ]
     }
    ]
@@ -791,7 +537,7 @@
    "scripture": "But Jesus gave no answer, not even to a single charge, much to the governor’s amazement.",
    "lines": [
     {
-     "text": "And He did not answer him, not even to one word, so that the governor was greatly amazed.",
+     "text": "Jesus gave no answer, not even to one charge.",
      "indices": [
       0,
       1,
@@ -803,32 +549,17 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "The governor was very amazed.",
+     "indices": [
       11,
       12,
       13,
       14,
       15
-     ]
-    },
-    {
-     "text": "\"Amazed\" is the word in \"they were amazed. And they left Jesus and went away.\"",
-     "indices": [
-      15
-     ]
-    },
-    {
-     "text": "Many things are said against Jesus. He does not argue or plead. He stays silent.",
-     "indices": [
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10
      ]
     }
    ]
@@ -840,13 +571,7 @@
    "scripture": "Now it was the governor’s custom at the feast to release to the crowd a prisoner of their choosing.",
    "lines": [
     {
-     "text": "A prisoner is someone held in chains or in prison.",
-     "indices": [
-      15
-     ]
-    },
-    {
-     "text": "Now at the feast the governor used to release one prisoner to the crowd, whomever they wanted.",
+     "text": "At the feast the governor used to set one prisoner free.",
      "indices": [
       0,
       1,
@@ -859,32 +584,17 @@
       8,
       9,
       10,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "The crowd chose the prisoner.",
+     "indices": [
       11,
       12,
       13,
-      14,
-      15,
       16,
-      17,
-      18
-     ]
-    },
-    {
-     "text": "The feast is the Passover.",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "\"Release\" is the word in \"the master of that slave had compassion, and released him\".",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "Each year the crowd chose who would go free.",
-     "indices": [
-      13,
       17,
       18
      ]
@@ -898,13 +608,7 @@
    "scripture": "At that time they were holding a notorious prisoner named Barabbas.",
    "lines": [
     {
-     "text": "\"Notorious\" means well known, known by many.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "And at that time they had a notorious prisoner, called Barabbas.",
+     "text": "At that time they held a well known prisoner named Barabbas.",
      "indices": [
       0,
       1,
@@ -918,19 +622,6 @@
       9,
       10
      ]
-    },
-    {
-     "text": "Manuscripts differ here. Most say \"Barabbas\". Some say \"Jesus Barabbas\".",
-     "indices": [
-      9,
-      10
-     ]
-    },
-    {
-     "text": "\"Prisoner\" is the same word as in \"the governor used to release one prisoner to the crowd\".",
-     "indices": [
-      8
-     ]
     }
    ]
   },
@@ -941,22 +632,22 @@
    "scripture": "So when the crowd had assembled, Pilate asked them, “Which one do you want me to release to you: Barabbas, or Jesus who is called Christ?”",
    "lines": [
     {
-     "text": "So when they had gathered together, Pilate said to them:",
+     "text": "The crowd gathered.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
-      6,
-      7,
-      8
+      5
      ]
     },
     {
-     "text": "\"Whom do you want me to release to you, Barabbas, or Jesus who is called Christ?\"",
+     "text": "Pilate asked them which one they wanted him to set free.",
      "indices": [
+      6,
+      7,
+      8,
       9,
       10,
       11,
@@ -966,7 +657,12 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "\"Barabbas, or Jesus who is called Christ?\"",
+     "indices": [
       19,
       20,
       21,
@@ -974,33 +670,6 @@
       23,
       24,
       25
-     ]
-    },
-    {
-     "text": "Manuscripts differ here as well. Some say \"Jesus Barabbas, or Jesus who is called Christ\".",
-     "indices": [
-      19,
-      21
-     ]
-    },
-    {
-     "text": "\"Jesus who is called Christ\" are the words Matthew used at the start: \"Jesus, who is called Christ, was born of Mary.\"",
-     "indices": [
-      21,
-      22,
-      23,
-      24,
-      25
-     ]
-    },
-    {
-     "text": "The choice is set before the people: a well-known prisoner, or the Christ.",
-     "indices": [
-      9,
-      10,
-      19,
-      20,
-      21
      ]
     }
    ]
@@ -1012,13 +681,13 @@
    "scripture": "For he knew it was out of envy that they had handed Jesus over to him.",
    "lines": [
     {
-     "text": "Envy is being unhappy that someone else has what you want, and wanting to bring them down.",
+     "text": "Envy is being upset that someone else has what you want.",
      "indices": [
       7
      ]
     },
     {
-     "text": "For Pilate knew that they had handed Jesus over because of envy.",
+     "text": "Pilate knew they had handed Jesus over to him out of envy.",
      "indices": [
       0,
       1,
@@ -1037,26 +706,6 @@
       14,
       15
      ]
-    },
-    {
-     "text": "\"Handed over\" is the word in \"led Him away, and handed Him over to Pilate the governor.\"",
-     "indices": [
-      11,
-      13
-     ]
-    },
-    {
-     "text": "Matthew tells us what Pilate knew. Pilate knows the real reason is envy.",
-     "indices": [
-      1,
-      2
-     ]
-    },
-    {
-     "text": "A warning in love: envy can make religious people hand over the innocent. Ask God to make your heart glad when He blesses others.",
-     "indices": [
-      7
-     ]
     }
    ]
   },
@@ -1067,15 +716,7 @@
    "scripture": "While Pilate was sitting on the judgment seat, his wife sent him this message: “Have nothing to do with that innocent man, for I have suffered terribly in a dream today because of Him.”",
    "lines": [
     {
-     "text": "The judgment seat was the raised seat where a ruler sat to judge cases.",
-     "indices": [
-      5,
-      6,
-      7
-     ]
-    },
-    {
-     "text": "And while Pilate was sitting on the judgment seat, his wife sent word to him, saying:",
+     "text": "Pilate was sitting on the judge's seat.",
      "indices": [
       0,
       1,
@@ -1084,7 +725,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "His wife sent him a message.",
+     "indices": [
       8,
       9,
       10,
@@ -1094,7 +740,7 @@
      ]
     },
     {
-     "text": "\"Have nothing to do with that righteous man, for I suffered many things today in a dream because of Him.\"",
+     "text": "\"Have nothing to do with that innocent man.\"",
      "indices": [
       14,
       15,
@@ -1103,7 +749,12 @@
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "\"I have suffered greatly in a dream today because of Him.\"",
+     "indices": [
       22,
       23,
       24,
@@ -1117,33 +768,6 @@
       32,
       33
      ]
-    },
-    {
-     "text": "\"Righteous\" is the word for Joseph: \"Joseph, the husband of Mary, was a righteous man.\"",
-     "indices": [
-      20
-     ]
-    },
-    {
-     "text": "\"Suffered many things\" is the phrase in \"He must suffer many things from the elders, the chief priests, and the scribes.\"",
-     "indices": [
-      25,
-      26
-     ]
-    },
-    {
-     "text": "In this book God spoke to Joseph and to the Magi in dreams. Matthew does not say who sent this dream.",
-     "indices": [
-      29
-     ]
-    },
-    {
-     "text": "The leaders hand Jesus over. The governor's own wife calls Him righteous.",
-     "indices": [
-      9,
-      20,
-      21
-     ]
     }
    ]
   },
@@ -1154,13 +778,7 @@
    "scripture": "But the chief priests and elders persuaded the crowds to ask for Barabbas and to have Jesus put to death.",
    "lines": [
     {
-     "text": "To persuade someone is to talk them into something.",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "But the chief priests and the elders persuaded the crowds to ask for Barabbas, and to destroy Jesus.",
+     "text": "The chief priests and elders talked the crowds into asking for Barabbas.",
      "indices": [
       0,
       1,
@@ -1174,7 +792,12 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "They talked them into having Jesus put to death.",
+     "indices": [
       13,
       14,
       15,
@@ -1182,29 +805,6 @@
       17,
       18,
       19
-     ]
-    },
-    {
-     "text": "\"Destroy\" is the word in \"The Pharisees plotted against Jesus, how they might destroy Jesus.\" What was plotted then is pushed through now.",
-     "indices": [
-      17,
-      18,
-      19
-     ]
-    },
-    {
-     "text": "\"Ask\" is the word in \"Ask, and it will be given to you.\" The crowds are taught to ask for the wrong thing.",
-     "indices": [
-      10,
-      11
-     ]
-    },
-    {
-     "text": "A warning in love: a crowd can be led. Do not let others choose for you what you ask for.",
-     "indices": [
-      6,
-      7,
-      8
      ]
     }
    ]
@@ -1216,15 +816,7 @@
    "scripture": "“Which of the two do you want me to release to you?” asked the governor. “Barabbas,” they replied.",
    "lines": [
     {
-     "text": "And the governor answered and said to them:",
-     "indices": [
-      12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "\"Which of the two do you want me to release to you?\"",
+     "text": "The governor asked, \"Which of the two do you want me to set free?\"",
      "indices": [
       0,
       1,
@@ -1237,27 +829,18 @@
       8,
       9,
       10,
-      11
+      11,
+      12,
+      13,
+      14
      ]
     },
     {
-     "text": "And they said:",
+     "text": "They answered, \"Barabbas.\"",
      "indices": [
+      15,
       16,
       17
-     ]
-    },
-    {
-     "text": "\"Barabbas.\"",
-     "indices": [
-      15
-     ]
-    },
-    {
-     "text": "Pilate asks the same question a second time. The crowds give the answer they were persuaded to give.",
-     "indices": [
-      0,
-      15
      ]
     }
    ]
@@ -1269,14 +852,7 @@
    "scripture": "“What then should I do with Jesus who is called Christ?” Pilate asked. They all answered, “Crucify Him!”",
    "lines": [
     {
-     "text": "Pilate says to them:",
-     "indices": [
-      11,
-      12
-     ]
-    },
-    {
-     "text": "\"Then what shall I do with Jesus who is called Christ?\"",
+     "text": "Pilate asked, \"Then what should I do with Jesus who is called Christ?\"",
      "indices": [
       0,
       1,
@@ -1288,41 +864,19 @@
       7,
       8,
       9,
-      10
+      10,
+      11,
+      12
      ]
     },
     {
-     "text": "To crucify is to nail or tie someone to a wooden cross and leave them to die.",
-     "indices": [
-      16
-     ]
-    },
-    {
-     "text": "They all say:",
+     "text": "They all answered, \"Crucify Him!\"",
      "indices": [
       13,
       14,
-      15
-     ]
-    },
-    {
-     "text": "\"Let Him be crucified!\"",
-     "indices": [
+      15,
       16,
       17
-     ]
-    },
-    {
-     "text": "Jesus had said, \"and hand Him over to the Gentiles to mock and flog and crucify\". Now the crowd asks for it.",
-     "indices": [
-      16,
-      17
-     ]
-    },
-    {
-     "text": "\"All\": no one in the crowd speaks for Him.",
-     "indices": [
-      14
      ]
     }
    ]
@@ -1334,16 +888,11 @@
    "scripture": "“Why?” asked Pilate. “What evil has He done?” But they shouted all the louder, “Crucify Him!”",
    "lines": [
     {
-     "text": "And Pilate said:",
-     "indices": [
-      1,
-      2
-     ]
-    },
-    {
-     "text": "\"Why, what evil has He done?\"",
+     "text": "Pilate asked, \"Why? What evil has He done?\"",
      "indices": [
       0,
+      1,
+      2,
       3,
       4,
       5,
@@ -1352,37 +901,16 @@
      ]
     },
     {
-     "text": "But they cried out all the more, saying:",
+     "text": "But they shouted even louder, \"Crucify Him!\"",
      "indices": [
       8,
       9,
       10,
       11,
       12,
-      13
-     ]
-    },
-    {
-     "text": "\"Let Him be crucified!\"",
-     "indices": [
+      13,
       14,
       15
-     ]
-    },
-    {
-     "text": "Pilate asks for the evil Jesus has done. No one names any.",
-     "indices": [
-      3,
-      4,
-      5,
-      6,
-      7
-     ]
-    },
-    {
-     "text": "\"Cried out\" is the word for the crowds on the road into Jerusalem, who cried out, \"Hosanna to the Son of David!\"",
-     "indices": [
-      10
      ]
     }
    ]
@@ -1394,13 +922,7 @@
    "scripture": "When Pilate saw that he was accomplishing nothing, but that instead a riot was breaking out, he took water and washed his hands before the crowd. “I am innocent of this man’s blood,” he said. “You bear the responsibility.”",
    "lines": [
     {
-     "text": "A riot is a crowd out of control, shouting and fighting.",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "And when Pilate saw that nothing was helping, but rather a riot was starting, he took water and washed his hands in front of the crowd, saying:",
+     "text": "Pilate saw he was getting nowhere.",
      "indices": [
       0,
       1,
@@ -1409,7 +931,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "A riot was starting instead.",
+     "indices": [
       8,
       9,
       10,
@@ -1417,7 +944,12 @@
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "He took water and washed his hands before the crowd.",
+     "indices": [
       16,
       17,
       18,
@@ -1427,13 +959,11 @@
       22,
       23,
       24,
-      25,
-      33,
-      34
+      25
      ]
     },
     {
-     "text": "\"I am innocent of this blood. You see to it.\"",
+     "text": "He said, \"I am innocent of this man's blood.\"",
      "indices": [
       26,
       27,
@@ -1442,60 +972,17 @@
       30,
       31,
       32,
+      33,
+      34
+     ]
+    },
+    {
+     "text": "\"It is your doing.\"",
+     "indices": [
       35,
       36,
       37,
       38
-     ]
-    },
-    {
-     "text": "Manuscripts differ here. Some say \"this righteous man's blood\". Others say \"this man's blood\" or \"this blood\".",
-     "indices": [
-      30,
-      31,
-      32
-     ]
-    },
-    {
-     "text": "\"Helped\" is the word in \"For what will a person be helped, if they gain the whole world but lose their soul?\"",
-     "indices": [
-      6,
-      7
-     ]
-    },
-    {
-     "text": "\"Riot\" is the word the leaders feared: \"Not during the feast, so that there will not be a riot among the people.\"",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "\"Innocent\" and \"You see to it\" are the words of the leaders and Judas: \"innocent blood\", \"What is that to us? You see to it.\"",
-     "indices": [
-      28,
-      35,
-      36,
-      37,
-      38
-     ]
-    },
-    {
-     "text": "Pilate washes his hands, but he is the governor, and he is still on the judgment seat.",
-     "indices": [
-      20,
-      21,
-      22
-     ]
-    },
-    {
-     "text": "A warning in love: water on the hands does not wash the heart. Saying \"it is not my fault\" does not make it so.",
-     "indices": [
-      17,
-      18,
-      19,
-      20,
-      21,
-      22
      ]
     }
    ]
@@ -1507,17 +994,12 @@
    "scripture": "All the people answered, “His blood be on us and on our children!”",
    "lines": [
     {
-     "text": "And all the people answered and said:",
+     "text": "All the people answered, \"His blood be on us and on our children!\"",
      "indices": [
       0,
       1,
       2,
-      3
-     ]
-    },
-    {
-     "text": "\"His blood be on us and on our children!\"",
-     "indices": [
+      3,
       4,
       5,
       6,
@@ -1527,36 +1009,6 @@
       10,
       11,
       12
-     ]
-    },
-    {
-     "text": "\"His blood be on us\" means: we take the blame for His death.",
-     "indices": [
-      4,
-      5,
-      6,
-      7,
-      8
-     ]
-    },
-    {
-     "text": "Pilate said, \"I am innocent of this blood.\" The crowd answers by taking it on themselves.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "A warning in love: these words have been misused to hate the Jewish people. That is a great sin. Jesus and His disciples were Jews, and Jesus came to save.",
-     "indices": [
-      0,
-      1,
-      2
-     ]
-    },
-    {
-     "text": "Jesus had said of His blood, \"which is poured out for many for the forgiveness of sins.\" The blood they call down on themselves is the blood poured out to forgive sins.",
-     "indices": [
-      5
      ]
     }
    ]
@@ -1568,54 +1020,40 @@
    "scripture": "So Pilate released Barabbas to them. But he had Jesus flogged, and handed Him over to be crucified.",
    "lines": [
     {
-     "text": "To scourge is to beat someone with a whip of leather straps.",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "Then Pilate released Barabbas to them. But Jesus he scourged and handed over to be crucified.",
+     "text": "So Pilate set Barabbas free for them.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17
+      5
      ]
     },
     {
-     "text": "\"Scourge\" is a different word from \"flog\" in \"to mock and flog and crucify\", but it means the same kind of beating.",
+     "text": "To flog is to beat with a whip.",
      "indices": [
       10
      ]
     },
     {
-     "text": "\"Handed over\": Judas handed Him over, the leaders handed Him over, and now Pilate hands Him over.",
+     "text": "He had Jesus flogged.",
      "indices": [
-      12,
-      13,
-      14
+      6,
+      7,
+      8,
+      9,
+      10
      ]
     },
     {
-     "text": "The notorious prisoner goes free. The righteous man is handed over to be crucified.",
+     "text": "He handed Him over to be crucified.",
      "indices": [
-      2,
-      3,
-      9,
+      11,
+      12,
+      13,
+      14,
+      15,
       16,
       17
      ]
@@ -1629,19 +1067,13 @@
    "scripture": "Then the governor’s soldiers took Jesus into the Praetorium and gathered the whole company around Him.",
    "lines": [
     {
-     "text": "The Praetorium was the governor's headquarters.",
+     "text": "The Praetorium was the governor's palace.",
      "indices": [
       8
      ]
     },
     {
-     "text": "A company is a large band of soldiers.",
-     "indices": [
-      13
-     ]
-    },
-    {
-     "text": "Then the governor's soldiers took Jesus into the Praetorium and gathered the whole company together against Him.",
+     "text": "The governor's soldiers took Jesus into the Praetorium.",
      "indices": [
       0,
       1,
@@ -1651,26 +1083,15 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "They gathered the whole group of soldiers around Him.",
+     "indices": [
       9,
       10,
       11,
-      12,
-      13,
-      14,
-      15
-     ]
-    },
-    {
-     "text": "\"Gathered together\" is the word for the chief priests and the elders, who gathered together to plot against Jesus. Now the soldiers gather too.",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "One man, bound and scourged, and a whole company around Him.",
-     "indices": [
-      5,
       12,
       13,
       14,
@@ -1686,18 +1107,16 @@
    "scripture": "They stripped Him and put a scarlet robe on Him.",
    "lines": [
     {
-     "text": "Scarlet is a bright, deep red. A robe here is a cloak, worn over the shoulders.",
-     "indices": [
-      6,
-      7
-     ]
-    },
-    {
-     "text": "And they stripped Him and put a scarlet robe around Him.",
+     "text": "They took off His clothes.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "They put a red robe on Him.",
+     "indices": [
       3,
       4,
       5,
@@ -1705,19 +1124,6 @@
       7,
       8,
       9
-     ]
-    },
-    {
-     "text": "Manuscripts differ here. Most say \"stripped Him\". Some say \"clothed Him\".",
-     "indices": [
-      1
-     ]
-    },
-    {
-     "text": "Jesus is stripped in front of a whole company of soldiers. He is shamed, and He bears it.",
-     "indices": [
-      1,
-      2
      ]
     }
    ]
@@ -1729,14 +1135,7 @@
    "scripture": "And they twisted together a crown of thorns and set it on His head. They put a staff in His right hand and knelt down before Him to mock Him, saying, “Hail, King of the Jews!”",
    "lines": [
     {
-     "text": "A crown is a ring worn on the head by a king. A reed is a tall, thin water plant.",
-     "indices": [
-      5,
-      17
-     ]
-    },
-    {
-     "text": "And they wove a crown out of thorns and put it on His head, and a reed in His right hand.",
+     "text": "They twisted thorns together into a crown.",
      "indices": [
       0,
       1,
@@ -1745,13 +1144,23 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "They put it on His head.",
+     "indices": [
       8,
       9,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "They put a staff in His right hand.",
+     "indices": [
       14,
       15,
       16,
@@ -1763,13 +1172,13 @@
      ]
     },
     {
-     "text": "\"Thorns\" is the word in \"Other seeds fell among the thorns, and the thorns grew up and choked them.\"",
+     "text": "To mock is to make fun of someone.",
      "indices": [
-      7
+      28
      ]
     },
     {
-     "text": "Then they knelt down before Him and mocked Him, saying:",
+     "text": "They knelt before Him to mock Him.",
      "indices": [
       22,
       23,
@@ -1778,39 +1187,14 @@
       26,
       27,
       28,
-      29,
-      30
+      29
      ]
     },
     {
-     "text": "\"Greetings, King of the Jews!\"",
+     "text": "They said, \"Hail, King of the Jews!\"",
      "indices": [
+      30,
       31,
-      32,
-      33,
-      34,
-      35
-     ]
-    },
-    {
-     "text": "\"Knelt down before Him\" are the words for the man who came to Jesus for his son: \"A man came up to Jesus and knelt down before Him.\" That man meant it. The soldiers do not.",
-     "indices": [
-      23,
-      24,
-      25,
-      26
-     ]
-    },
-    {
-     "text": "\"Mocked\" is the word Jesus used: \"to mock and flog and crucify\". \"Greetings\" is the word Judas used: \"Greetings, Rabbi.\"",
-     "indices": [
-      28,
-      31
-     ]
-    },
-    {
-     "text": "They mean it as a joke. But He is the King of the Jews.",
-     "indices": [
       32,
       33,
       34,
@@ -1826,13 +1210,18 @@
    "scripture": "Then they spit on Him and took the staff and struck Him on the head repeatedly.",
    "lines": [
     {
-     "text": "And they spat on Him, and took the reed and kept beating Him on the head.",
+     "text": "They spit on Him.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "They took the staff and hit Him on the head again and again.",
+     "indices": [
       5,
       6,
       7,
@@ -1845,28 +1234,6 @@
       14,
       15
      ]
-    },
-    {
-     "text": "\"Spat\" is the word in \"Then they spat in His face\". In the high priest's house and in the governor's house, they spit on Him.",
-     "indices": [
-      2,
-      3,
-      4
-     ]
-    },
-    {
-     "text": "\"Beating\" is the word in \"And he begins to beat his fellow slaves\".",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "The reed they put in His right hand is now used to hit Him.",
-     "indices": [
-      6,
-      7,
-      8
-     ]
     }
    ]
   },
@@ -1877,7 +1244,7 @@
    "scripture": "After they had mocked Him, they removed the robe and put His own clothes back on Him. Then they led Him away to crucify Him.",
    "lines": [
     {
-     "text": "And when they had mocked Him, they stripped the robe off Him and put His own clothes on Him, and led Him away to crucify Him.",
+     "text": "After they mocked Him, they took off the robe.",
      "indices": [
       0,
       1,
@@ -1887,7 +1254,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "They put His own clothes back on Him.",
+     "indices": [
       9,
       10,
       11,
@@ -1895,28 +1267,17 @@
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "Then they led Him away to crucify Him.",
+     "indices": [
       17,
       18,
       19,
       20,
       21,
-      22,
-      23,
-      24
-     ]
-    },
-    {
-     "text": "\"Led Him away\" are the words in \"And they bound Jesus, led Him away, and handed Him over to Pilate the governor.\"",
-     "indices": [
-      19,
-      20,
-      21
-     ]
-    },
-    {
-     "text": "Jesus had told His disciples this would come. It is coming now, step by step.",
-     "indices": [
       22,
       23,
       24
@@ -1931,13 +1292,7 @@
    "scripture": "Along the way they found a man from Cyrene, named Simon, and they forced him to carry the cross of Jesus.",
    "lines": [
     {
-     "text": "Cyrene was a city in Africa, across the sea from Israel.",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "And as they were going out, they found a man of Cyrene, named Simon. They forced him to take up His cross.",
+     "text": "On the way they found a man from Cyrene named Simon.",
      "indices": [
       0,
       1,
@@ -1949,7 +1304,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "They made him carry Jesus' cross.",
+     "indices": [
       11,
       12,
       13,
@@ -1960,26 +1320,6 @@
       18,
       19,
       20
-     ]
-    },
-    {
-     "text": "\"Forced\" is the word in \"And whoever forces you to go one mile, go with him two.\"",
-     "indices": [
-      13
-     ]
-    },
-    {
-     "text": "\"Take up His cross\" is the phrase Jesus used: \"let them deny themselves, and take up their cross, and follow Me.\"",
-     "indices": [
-      16,
-      17,
-      18
-     ]
-    },
-    {
-     "text": "This Simon is not Simon Peter. A stranger is made to carry the cross.",
-     "indices": [
-      10
      ]
     }
    ]
@@ -1992,13 +1332,7 @@
    "scripture": "And when they came to a place called Golgotha, which means The Place of the Skull, they offered Him wine to drink, mixed with gall; but after tasting it, He refused to drink it.",
    "lines": [
     {
-     "text": "A skull is the bone of the head.",
-     "indices": [
-      15
-     ]
-    },
-    {
-     "text": "And they came to a place called Golgotha, which is called Place of a Skull.",
+     "text": "They came to a place called Golgotha.",
      "indices": [
       0,
       1,
@@ -2008,7 +1342,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Golgotha means The Place of the Skull.",
+     "indices": [
       9,
       10,
       11,
@@ -2019,13 +1358,13 @@
      ]
     },
     {
-     "text": "Gall is something very bitter.",
+     "text": "Gall is a bitter liquid.",
      "indices": [
       24
      ]
     },
     {
-     "text": "They gave Him wine mixed with gall to drink. And when He tasted it, He was not willing to drink.",
+     "text": "They gave Him wine mixed with gall to drink.",
      "indices": [
       16,
       17,
@@ -2035,32 +1374,20 @@
       21,
       22,
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "He tasted it.",
+     "indices": [
       25,
       26,
       27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33
+      28
      ]
     },
     {
-     "text": "Manuscripts differ here. Most say \"wine\". Some say \"sour wine\".",
-     "indices": [
-      19
-     ]
-    },
-    {
-     "text": "\"Tasted\" is the word in \"who will not taste death until they see the Son of Man coming in His kingdom.\"",
-     "indices": [
-      27
-     ]
-    },
-    {
-     "text": "Readers differ on why He would not drink. Some say He was keeping His word: \"I will not drink from now on of this fruit of the vine\". Others say the drink was given to dull pain, and He chose to bear the pain awake. What is plain: He tasted it, and He would not drink it.",
+     "text": "He would not drink it.",
      "indices": [
       29,
       30,
@@ -2078,40 +1405,7 @@
    "scripture": "When they had crucified Him, they divided up His garments by casting lots.",
    "lines": [
     {
-     "text": "To cast lots is to throw marked stones or sticks to decide something by chance.",
-     "indices": [
-      11,
-      12
-     ]
-    },
-    {
-     "text": "And when they had crucified Him, they divided His clothes among themselves, casting lots.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "Manuscripts differ here. Some add words from a psalm: \"They divided My clothes among them, and for My clothing they cast lots.\" Most leave them out.",
-     "indices": [
-      6,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "Matthew says it in few words: they crucified Him.",
+     "text": "They crucified Him.",
      "indices": [
       0,
       1,
@@ -2121,12 +1415,23 @@
      ]
     },
     {
-     "text": "His own clothes were put back on Him. Now they are taken and shared out. He is left with nothing.",
+     "text": "Casting lots is a game of chance used to decide things.",
      "indices": [
+      11,
+      12
+     ]
+    },
+    {
+     "text": "They divided His clothes by casting lots.",
+     "indices": [
+      5,
       6,
       7,
       8,
-      9
+      9,
+      10,
+      11,
+      12
      ]
     }
    ]
@@ -2138,7 +1443,7 @@
    "scripture": "And sitting down, they kept watch over Him there.",
    "lines": [
     {
-     "text": "And they sat down and kept Him there under guard.",
+     "text": "They sat down and kept watch over Him there.",
      "indices": [
       0,
       1,
@@ -2150,22 +1455,6 @@
       7,
       8
      ]
-    },
-    {
-     "text": "\"Kept\" is the word in \"keep the commandments\". It means to hold on to, to guard.",
-     "indices": [
-      4,
-      5
-     ]
-    },
-    {
-     "text": "It is a different word from \"keep watch\" in \"Stay here and keep watch with Me.\" His friends were asked to watch with Him and slept. These soldiers watch Him to guard Him.",
-     "indices": [
-      4,
-      5,
-      6,
-      7
-     ]
     }
    ]
   },
@@ -2176,13 +1465,7 @@
    "scripture": "Above His head they posted the written charge against Him: THIS IS JESUS, THE KING OF THE JEWS.",
    "lines": [
     {
-     "text": "A charge is the wrong someone is said to have done.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "And they put up above His head the charge against Him, written:",
+     "text": "Above His head they put up the charge against Him.",
      "indices": [
       0,
       1,
@@ -2197,27 +1480,11 @@
      ]
     },
     {
-     "text": "\"THIS IS JESUS, THE KING OF THE JEWS.\"",
+     "text": "It said, \"THIS IS JESUS, THE KING OF THE JEWS.\"",
      "indices": [
       10,
       11,
       12,
-      13,
-      14,
-      15,
-      16,
-      17
-     ]
-    },
-    {
-     "text": "\"Charge\" is the word \"reason\" in \"Is it allowed for a man to divorce his wife for any reason?\" Here it means the reason He is put to death.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "The soldiers called Him King to mock Him. The sign says it over His head for all to read. It is true.",
-     "indices": [
       13,
       14,
       15,
@@ -2234,51 +1501,29 @@
    "scripture": "Two robbers were crucified with Him, one on His right hand and the other on His left.",
    "lines": [
     {
-     "text": "Then two robbers are crucified with Him, one at His right hand and one at His left.",
+     "text": "Two robbers were crucified with Him.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16
+      5
      ]
     },
     {
-     "text": "\"Robber\" is the word Jesus used: \"to seize Me as if against a robber?\" Now He is counted with robbers.",
-     "indices": [
-      1
-     ]
-    },
-    {
-     "text": "A mother once asked, \"Say that these two sons of mine may sit, one at Your right hand and one at Your left, in Your kingdom.\"",
-     "indices": [
-      8,
-      9,
-      10,
-      15,
-      16
-     ]
-    },
-    {
-     "text": "On the cross, the places at His right and His left are taken by two robbers.",
+     "text": "One was on His right.",
      "indices": [
       6,
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "The other was on His left.",
+     "indices": [
       11,
       12,
       13,
@@ -2297,14 +1542,7 @@
    "scripture": "And those who passed by heaped abuse on Him, shaking their heads and saying, “You who are going to destroy the temple and rebuild it in three days, save Yourself! If You are the Son of God, come down from the cross!”",
    "lines": [
     {
-     "text": "To blaspheme is to insult God, to speak evil against Him.",
-     "indices": [
-      5,
-      6
-     ]
-    },
-    {
-     "text": "And those passing by blasphemed Him, shaking their heads and saying:",
+     "text": "Those passing by insulted Him and shook their heads.",
      "indices": [
       0,
       1,
@@ -2317,14 +1555,14 @@
       8,
       9,
       10,
-      11,
-      12,
-      13
+      11
      ]
     },
     {
-     "text": "\"You who tear down the sanctuary and build it in three days, save Yourself! If You are the Son of God, come down from the cross!\"",
+     "text": "They said, \"You were going to destroy the temple and build it in three days.\"",
      "indices": [
+      12,
+      13,
       14,
       15,
       16,
@@ -2338,9 +1576,19 @@
       24,
       25,
       26,
-      27,
+      27
+     ]
+    },
+    {
+     "text": "\"Save Yourself!\"",
+     "indices": [
       28,
-      29,
+      29
+     ]
+    },
+    {
+     "text": "\"If You are the Son of God, come down from the cross!\"",
+     "indices": [
       30,
       31,
       32,
@@ -2354,46 +1602,6 @@
       40,
       41
      ]
-    },
-    {
-     "text": "\"Blasphemed\" is the word the high priest used against Jesus: \"He has blasphemed!\" Now it is said of those who insult Jesus.",
-     "indices": [
-      5,
-      6
-     ]
-    },
-    {
-     "text": "They repeat the false witnesses: \"I am able to tear down the sanctuary of God and build it in three days.\"",
-     "indices": [
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27
-     ]
-    },
-    {
-     "text": "\"If You are the Son of God\" are the devil's words in the wilderness: \"If You are the Son of God, say that these stones should become bread.\"",
-     "indices": [
-      30,
-      31,
-      32,
-      33,
-      34,
-      35,
-      36
-     ]
-    },
-    {
-     "text": "Jesus had said, \"For whoever desires to save their life will lose it\". He does not save Himself.",
-     "indices": [
-      28,
-      29
-     ]
     }
    ]
   },
@@ -2405,7 +1613,7 @@
    "scripture": "In the same way, the chief priests, scribes, and elders mocked Him, saying, “He saved others, but He cannot save Himself. He is the King of Israel! Let Him come down now from the cross, and we will believe in Him.",
    "lines": [
     {
-     "text": "In the same way the chief priests also, with the scribes and elders, were mocking Him and saying:",
+     "text": "The chief priests, scribes, and elders mocked Him too.",
      "indices": [
       0,
       1,
@@ -2423,7 +1631,7 @@
      ]
     },
     {
-     "text": "\"He saved others; Himself He cannot save. He is the King of Israel; let Him come down now from the cross, and we will believe in Him.\"",
+     "text": "\"He saved others, but He cannot save Himself.\"",
      "indices": [
       13,
       14,
@@ -2432,31 +1640,11 @@
       17,
       18,
       19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33,
-      34,
-      35,
-      36,
-      37,
-      38,
-      39,
-      40
+      20
      ]
     },
     {
-     "text": "Manuscripts differ here. Most say \"He is the King of Israel\". Some say \"If He is the King of Israel\".",
+     "text": "\"He is the King of Israel!\"",
      "indices": [
       21,
       22,
@@ -2467,24 +1655,7 @@
      ]
     },
     {
-     "text": "\"He saved others\" is true. Jesus said to the woman who touched the fringe of His garment, \"Take heart, daughter. Your faith has saved you.\"",
-     "indices": [
-      13,
-      14,
-      15
-     ]
-    },
-    {
-     "text": "\"Himself He cannot save\" is not true. Jesus had said, \"Or do you think that I cannot beg My Father, and He would at once send Me more than twelve legions of angels?\"",
-     "indices": [
-      17,
-      18,
-      19,
-      20
-     ]
-    },
-    {
-     "text": "He stays on the cross, not because He cannot come down. He said He came \"to give His life as a ransom for many.\"",
+     "text": "\"Let Him come down now from the cross.\"",
      "indices": [
       27,
       28,
@@ -2497,7 +1668,7 @@
      ]
     },
     {
-     "text": "\"We will believe\": they ask for a sign. Jesus had said, \"An evil and adulterous generation chases after a sign, and no sign will be given to it except the sign of Jonah.\"",
+     "text": "\"Then we will believe in Him.\"",
      "indices": [
       35,
       36,
@@ -2516,19 +1687,17 @@
    "scripture": "He trusts in God. Let God deliver Him now if He wants Him. For He said, ‘I am the Son of God.’ ”",
    "lines": [
     {
-     "text": "The chief priests go on mocking:",
-     "indices": [
-      0,
-      1
-     ]
-    },
-    {
-     "text": "\"He has trusted in God; let God rescue Him now, if He desires Him. For He said, 'I am the Son of God.'\"",
+     "text": "\"He trusts in God.\"",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "\"Let God rescue Him now if He wants Him.\"",
+     "indices": [
       4,
       5,
       6,
@@ -2537,7 +1706,12 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "\"He said, 'I am the Son of God.'\"",
+     "indices": [
       13,
       14,
       15,
@@ -2549,44 +1723,6 @@
       21,
       22
      ]
-    },
-    {
-     "text": "To rescue is to pull someone out of danger and set them free.",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "\"Rescue\" is the word Jesus taught us to pray: \"but rescue us from evil.\"",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "These words are very like a psalm, where a sufferer's enemies say, \"He trusted in the Lord; let Him rescue him.\"",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7
-     ]
-    },
-    {
-     "text": "The Father had said, \"This is My Son, the One I love. I am well pleased with Him.\" The mockers think God does not want Him. They are wrong.",
-     "indices": [
-      9,
-      10,
-      11,
-      12,
-      18,
-      19,
-      20,
-      21
-     ]
     }
    ]
   },
@@ -2597,7 +1733,7 @@
    "scripture": "In the same way, even the robbers who were crucified with Him berated Him.",
    "lines": [
     {
-     "text": "And in the same way the robbers who were crucified with Him were insulting Him.",
+     "text": "The robbers crucified with Him insulted Him too.",
      "indices": [
       0,
       1,
@@ -2611,29 +1747,6 @@
       9,
       10,
       11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "\"Insulting\" is the word in \"Blessed are you when people insult you and persecute you\". It is also the word \"reproach\", for when Jesus reproached the cities.",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "Those passing by, the chief priests, the scribes, the elders, and even the men dying beside Him: all of them insult Him.",
-     "indices": [
-      4,
-      5,
-      6,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "He had taught, \"Blessed are you when people insult you\". Now He is the one insulted, and He does not insult back.",
-     "indices": [
       12,
       13
      ]
@@ -2647,16 +1760,7 @@
    "scripture": "From the sixth hour until the ninth hour darkness came over all the land.",
    "lines": [
     {
-     "text": "The sixth hour was about noon. The ninth hour was about three in the afternoon.",
-     "indices": [
-      2,
-      3,
-      6,
-      7
-     ]
-    },
-    {
-     "text": "Now from the sixth hour there was darkness over all the land until the ninth hour.",
+     "text": "From noon until three in the afternoon, darkness came over all the land.",
      "indices": [
       0,
       1,
@@ -2673,27 +1777,6 @@
       12,
       13
      ]
-    },
-    {
-     "text": "Readers differ on \"all the land\". Some say the land of Israel. Others say the whole earth. The same word can mean either. What is plain: darkness came in the middle of the day.",
-     "indices": [
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "Matthew does not say how. He says it was so for three hours.",
-     "indices": [
-      8,
-      9
-     ]
-    },
-    {
-     "text": "When Jesus began to preach, Matthew wrote, \"The people sitting in darkness have seen a great light.\" Now the Light hangs on the cross, and darkness comes over the land.",
-     "indices": [
-      8
-     ]
     }
    ]
   },
@@ -2704,7 +1787,7 @@
    "scripture": "About the ninth hour Jesus cried out in a loud voice, “Eli, Eli, lema sabachthani?” which means, “My God, My God, why have You forsaken Me?”",
    "lines": [
     {
-     "text": "And about the ninth hour Jesus called out with a loud voice, saying:",
+     "text": "About three in the afternoon Jesus cried out in a loud voice in His own language.",
      "indices": [
       0,
       1,
@@ -2716,12 +1799,7 @@
       7,
       8,
       9,
-      10
-     ]
-    },
-    {
-     "text": "\"Eli, Eli, lema sabachthani?\"",
-     "indices": [
+      10,
       11,
       12,
       13,
@@ -2729,65 +1807,16 @@
      ]
     },
     {
-     "text": "Matthew tells us what these words mean:",
+     "text": "To forsake is to leave someone alone.",
+     "indices": [
+      24
+     ]
+    },
+    {
+     "text": "He said, \"My God, My God, why have You forsaken Me?\"",
      "indices": [
       15,
-      16
-     ]
-    },
-    {
-     "text": "\"My God, My God, why have You forsaken Me?\"",
-     "indices": [
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25
-     ]
-    },
-    {
-     "text": "To forsake is to leave someone alone, to abandon them.",
-     "indices": [
-      24
-     ]
-    },
-    {
-     "text": "Manuscripts differ here. Most say \"Eli, Eli\". Some say \"Eloi, Eloi\". Both mean \"My God, My God\".",
-     "indices": [
-      11,
-      12
-     ]
-    },
-    {
-     "text": "These words are the first line of a psalm, which begins in suffering and ends in praise.",
-     "indices": [
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25
-     ]
-    },
-    {
-     "text": "Readers differ on what Jesus meant. Some say He felt the full weight of being forsaken as He bore sin. Others say He prayed the whole psalm, which ends in trust. What is plain: the Son truly suffered, and even now He calls Him \"My God\".",
-     "indices": [
-      17,
-      18,
-      21,
-      24
-     ]
-    },
-    {
-     "text": "If you have ever felt forsaken by God, Jesus has prayed that prayer before you. You may pray it too.",
-     "indices": [
+      16,
       17,
       18,
       19,
@@ -2808,7 +1837,7 @@
    "scripture": "When some of those standing there heard this, they said, “He is calling Elijah.”",
    "lines": [
     {
-     "text": "And some of those standing there heard it and were saying:",
+     "text": "Some standing there heard this.",
      "indices": [
       0,
       1,
@@ -2817,30 +1846,17 @@
       4,
       5,
       6,
-      7,
-      8,
-      9
+      7
      ]
     },
     {
-     "text": "\"This man is calling Elijah.\"",
+     "text": "They said, \"He is calling Elijah.\"",
      "indices": [
+      8,
+      9,
       10,
       11,
       12,
-      13
-     ]
-    },
-    {
-     "text": "\"Eli\" sounds like the name \"Elijah\". Matthew does not say whether they misheard or were mocking.",
-     "indices": [
-      12,
-      13
-     ]
-    },
-    {
-     "text": "Jesus had said, \"But I tell you that Elijah has already come, and they did not recognize him.\" Now they do not recognize what Jesus is saying.",
-     "indices": [
       13
      ]
     }
@@ -2853,15 +1869,7 @@
    "scripture": "One of them quickly ran and brought a sponge. He filled it with sour wine, put it on a reed, and held it up for Jesus to drink.",
    "lines": [
     {
-     "text": "A sponge is a soft thing that soaks up water. Sour wine was a cheap, sharp drink.",
-     "indices": [
-      8,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "And at once one of them ran and took a sponge, filled it with sour wine, put it on a reed, and was giving Him a drink.",
+     "text": "One of them ran and got a sponge.",
      "indices": [
       0,
       1,
@@ -2871,13 +1879,23 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "He filled it with sour wine.",
+     "indices": [
       9,
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "He put it on a stick and held it up for Jesus to drink.",
+     "indices": [
       15,
       16,
       17,
@@ -2892,34 +1910,6 @@
       26,
       27
      ]
-    },
-    {
-     "text": "\"Reed\" is the same word as the reed put in His right hand, and used to beat Him on the head.",
-     "indices": [
-      19
-     ]
-    },
-    {
-     "text": "\"Giving Him a drink\" is the word in \"I was thirsty, and you gave Me something to drink.\"",
-     "indices": [
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27
-     ]
-    },
-    {
-     "text": "Matthew does not say why this man did it.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4
-     ]
     }
    ]
   },
@@ -2930,49 +1920,26 @@
    "scripture": "But the others said, “Leave Him alone. Let us see if Elijah comes to save Him.”",
    "lines": [
     {
-     "text": "But the rest were saying:",
+     "text": "The others said, \"Leave Him alone.\"",
      "indices": [
       0,
       1,
       2,
-      3
-     ]
-    },
-    {
-     "text": "\"Leave it. Let us see whether Elijah comes to save Him.\"",
-     "indices": [
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15
-     ]
-    },
-    {
-     "text": "\"Leave it\" can also mean \"Wait\". They tell the man to stop, and watch.",
-     "indices": [
+      3,
       4,
       5,
       6
      ]
     },
     {
-     "text": "Manuscripts differ here. Some old copies add: \"And another took a spear and pierced His side, and water and blood came out.\" Most copies do not have these words here.",
+     "text": "\"Let us see if Elijah comes to save Him.\"",
      "indices": [
-      14,
-      15
-     ]
-    },
-    {
-     "text": "\"To save Him\": the passersby said, \"save Yourself!\" The leaders said, \"Himself He cannot save.\" Now these wait to see if Elijah will.",
-     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
       13,
       14,
       15
@@ -2987,7 +1954,7 @@
    "scripture": "When Jesus had cried out again in a loud voice, He yielded up His spirit.",
    "lines": [
     {
-     "text": "And Jesus cried out again with a loud voice, and let go His spirit.",
+     "text": "Jesus cried out again in a loud voice.",
      "indices": [
       0,
       1,
@@ -2998,43 +1965,13 @@
       6,
       7,
       8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14
+      9
      ]
     },
     {
-     "text": "\"Let go His spirit\" means He died.",
-     "indices": [
-      11,
-      12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "\"Let go\" is the word the others just used, \"Leave it\". It is also the word in \"And forgive us our debts\".",
-     "indices": [
-      11,
-      12
-     ]
-    },
-    {
-     "text": "Matthew says He let go His spirit. His life was not simply taken from Him. He gave it up.",
+     "text": "He gave up His spirit.",
      "indices": [
       10,
-      11,
-      12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "He had said, \"to give His life as a ransom for many.\" Now He has given it.",
-     "indices": [
       11,
       12,
       13,
@@ -3050,22 +1987,23 @@
    "scripture": "At that moment the veil of the temple was torn in two from top to bottom. The earth quaked and the rocks were split.",
    "lines": [
     {
-     "text": "The veil was a great curtain in the sanctuary. It hung before the holiest place, where God's presence was, and kept people out.",
+     "text": "The veil of the temple was the curtain before the most holy place.",
      "indices": [
-      4
+      3,
+      4,
+      5,
+      6,
+      7
      ]
     },
     {
-     "text": "And look, the veil of the sanctuary was torn in two from top to bottom.",
+     "text": "At that moment the veil was torn in two from top to bottom.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
-      6,
-      7,
       8,
       9,
       10,
@@ -3077,38 +2015,20 @@
      ]
     },
     {
-     "text": "\"From top to bottom\": it was torn from above, not by a man from below.",
-     "indices": [
-      12,
-      13,
-      14,
-      15
-     ]
-    },
-    {
-     "text": "Readers differ on what the torn veil means. Some say the way into God's presence is now open. Others say it is a sign of judgment on the temple, as Jesus said: \"not one stone will be left here on another\". What is plain: when Jesus died, the veil was torn from above.",
-     "indices": [
-      4,
-      9
-     ]
-    },
-    {
-     "text": "And the earth was shaken, and the rocks were split.",
+     "text": "The earth shook.",
      "indices": [
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "The rocks split.",
+     "indices": [
       19,
       20,
       21,
       22,
-      23
-     ]
-    },
-    {
-     "text": "\"Shaken\" is the word in \"the whole city was shaken.\" \"Split\" is the same word as \"torn\" for the veil.",
-     "indices": [
-      18,
       23
      ]
     }
@@ -3121,18 +2041,23 @@
    "scripture": "The tombs broke open, and the bodies of many saints who had fallen asleep were raised.",
    "lines": [
     {
-     "text": "A tomb is a place where the dead are buried, often cut into rock.",
-     "indices": [
-      1
-     ]
-    },
-    {
-     "text": "And the tombs were opened, and many bodies of the holy ones who had fallen asleep were raised.",
+     "text": "The tombs broke open.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Saints are God's holy people.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "The bodies of many saints who had died were raised.",
+     "indices": [
       4,
       5,
       6,
@@ -3145,30 +2070,6 @@
       13,
       14,
       15
-     ]
-    },
-    {
-     "text": "\"Holy ones\" means God's people, set apart for Him. \"Fallen asleep\" means they had died.",
-     "indices": [
-      9,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "\"Raised\" is the word Jesus used of Himself: \"and on the third day He will be raised.\"",
-     "indices": [
-      14,
-      15
-     ]
-    },
-    {
-     "text": "The rocks were split, and the tombs were opened. Jesus' death breaks open death for others.",
-     "indices": [
-      0,
-      1,
-      2,
-      3
      ]
     }
    ]
@@ -3180,14 +2081,13 @@
    "scripture": "After Jesus’ resurrection, when they had come out of the tombs, they entered the holy city and appeared to many people.",
    "lines": [
     {
-     "text": "The holy city is Jerusalem, the city of God's temple.",
+     "text": "Resurrection means rising from the dead.",
      "indices": [
-      14,
-      15
+      2
      ]
     },
     {
-     "text": "And coming out of the tombs after His raising, they went into the holy city and appeared to many.",
+     "text": "After Jesus' resurrection they came out of the tombs.",
      "indices": [
       0,
       1,
@@ -3199,40 +2099,23 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "They went into the holy city.",
+     "indices": [
       11,
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "They appeared to many people.",
+     "indices": [
       16,
-      17,
-      18,
-      19,
-      20
-     ]
-    },
-    {
-     "text": "\"His raising\" means Jesus being raised from the dead. Matthew says it here, before he tells of it.",
-     "indices": [
-      0,
-      1,
-      2
-     ]
-    },
-    {
-     "text": "Readers differ on the timing. Some say the holy ones were raised when Jesus died, and came out after He rose. Others say Matthew tells it all at once here, and all of it happened after He rose. What is plain: they came out after Jesus was raised. He is the first.",
-     "indices": [
-      0,
-      1,
-      2,
-      6,
-      7
-     ]
-    },
-    {
-     "text": "\"Appeared to many\": they were seen in the city, by many people.",
-     "indices": [
       17,
       18,
       19,
@@ -3248,13 +2131,13 @@
    "scripture": "When the centurion and those with him who were guarding Jesus saw the earthquake and all that had happened, they were terrified and said, “Truly this was the Son of God.”",
    "lines": [
     {
-     "text": "A centurion was a Roman army officer in command of about a hundred soldiers.",
+     "text": "A centurion was a Roman officer over one hundred soldiers.",
      "indices": [
       2
      ]
     },
     {
-     "text": "Now the centurion, and those with him keeping guard over Jesus, saw the earthquake and the things that happened. They were very much afraid, and said:",
+     "text": "The centurion and those with him were guarding Jesus.",
      "indices": [
       0,
       1,
@@ -3266,7 +2149,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "They saw the earthquake and all that happened.",
+     "indices": [
       11,
       12,
       13,
@@ -3274,48 +2162,22 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "They were terrified.",
+     "indices": [
       19,
-      20,
-      21,
-      22,
-      23
-     ]
-    },
-    {
-     "text": "\"Truly this was the Son of God.\"",
-     "indices": [
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30
-     ]
-    },
-    {
-     "text": "\"Keeping guard\" is the word in \"And they sat down and kept Him there under guard.\"",
-     "indices": [
-      9
-     ]
-    },
-    {
-     "text": "\"Very much afraid\" are the words for the disciples on the mountain, when they heard the Father's voice: \"They were very much afraid.\"",
-     "indices": [
       20,
       21
      ]
     },
     {
-     "text": "\"Truly\" is the word the disciples used in the boat: \"Truly You are the Son of God.\"",
+     "text": "They said, \"Truly this was the Son of God.\"",
      "indices": [
-      24
-     ]
-    },
-    {
-     "text": "The mockers said, \"If You are the Son of God\". The soldiers who guarded Him say, \"Truly this was the Son of God.\"",
-     "indices": [
+      22,
+      23,
       24,
       25,
       26,
@@ -3334,7 +2196,7 @@
    "scripture": "And many women were there, watching from a distance. They had followed Jesus from Galilee to minister to Him.",
    "lines": [
     {
-     "text": "And many women were there, watching from far off. They had followed Jesus from Galilee, serving Him.",
+     "text": "Many women were there, watching from far away.",
      "indices": [
       0,
       1,
@@ -3344,7 +2206,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "They had followed Jesus from Galilee to serve Him.",
+     "indices": [
       9,
       10,
       11,
@@ -3355,41 +2222,6 @@
       16,
       17,
       18
-     ]
-    },
-    {
-     "text": "\"From far off\" are the words for Peter: \"But Peter followed Him from far off\".",
-     "indices": [
-      6,
-      7,
-      8
-     ]
-    },
-    {
-     "text": "\"Serving\" is the word in \"Peter's mother-in-law got up and began to serve Jesus.\"",
-     "indices": [
-      16,
-      17,
-      18
-     ]
-    },
-    {
-     "text": "The disciples had fled. These women are still there, and still watching.",
-     "indices": [
-      1,
-      2,
-      3,
-      4,
-      5
-     ]
-    },
-    {
-     "text": "Jesus came \"not to be served, but to serve\". These women served Him all the way from Galilee to the cross.",
-     "indices": [
-      11,
-      13,
-      14,
-      16
      ]
     }
    ]
@@ -3401,58 +2233,36 @@
    "scripture": "Among them were Mary Magdalene, Mary the mother of James and Joseph, and the mother of Zebedee’s sons.",
    "lines": [
     {
-     "text": "\"Magdalene\" means from Magdala, a town.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "Among them were Mary Magdalene, and Mary the mother of James and Joseph, and the mother of the sons of Zebedee.",
+     "text": "Mary Magdalene was among them.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Mary the mother of James and Joseph was among them.",
+     "indices": [
       5,
       6,
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "The mother of Zebedee's sons was among them.",
+     "indices": [
       12,
       13,
       14,
       15,
       16,
       17
-     ]
-    },
-    {
-     "text": "Manuscripts differ here. Most say \"Joseph\". Some say \"Joses\", another form of the same name.",
-     "indices": [
-      11
-     ]
-    },
-    {
-     "text": "The mother of the sons of Zebedee once asked, \"one at Your right hand and one at Your left\". Now she sees who is at His right and His left.",
-     "indices": [
-      13,
-      14,
-      15,
-      16,
-      17
-     ]
-    },
-    {
-     "text": "Matthew names these women. They saw Him die.",
-     "indices": [
-      3,
-      4,
-      5,
-      13,
-      14
      ]
     }
    ]
@@ -3464,18 +2274,17 @@
    "scripture": "When it was evening, there came a rich man from Arimathea named Joseph, who himself was a disciple of Jesus.",
    "lines": [
     {
-     "text": "Arimathea was a town.",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "And when evening came, a rich man from Arimathea came, named Joseph, who had himself also become a disciple of Jesus.",
+     "text": "Evening came.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "A rich man named Joseph came from Arimathea.",
+     "indices": [
       4,
       5,
       6,
@@ -3484,7 +2293,12 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "He was a disciple of Jesus.",
+     "indices": [
       13,
       14,
       15,
@@ -3492,32 +2306,6 @@
       17,
       18,
       19
-     ]
-    },
-    {
-     "text": "Jesus had said, \"it is easier for a camel to go through the eye of a needle than for a rich person to enter the kingdom of God.\" He also said, \"but with God all things are possible.\"",
-     "indices": [
-      6,
-      7,
-      8
-     ]
-    },
-    {
-     "text": "Here is a rich man who has become a disciple.",
-     "indices": [
-      7,
-      8,
-      16,
-      17,
-      18,
-      19
-     ]
-    },
-    {
-     "text": "The disciples had fled. This disciple comes.",
-     "indices": [
-      4,
-      5
      ]
     }
    ]
@@ -3529,7 +2317,7 @@
    "scripture": "He went to Pilate to ask for the body of Jesus, and Pilate ordered that it be given to him.",
    "lines": [
     {
-     "text": "This man went to Pilate and asked for the body of Jesus. Then Pilate ordered it to be given to him.",
+     "text": "He went to Pilate to ask for the body of Jesus.",
      "indices": [
       0,
       1,
@@ -3541,7 +2329,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Pilate ordered that it be given to him.",
+     "indices": [
       11,
       12,
       13,
@@ -3551,21 +2344,6 @@
       17,
       18,
       19
-     ]
-    },
-    {
-     "text": "\"Asked\" is the word for the crowds, who were persuaded \"to ask for Barabbas\". The crowds asked for a prisoner. Joseph asks for the body of Jesus.",
-     "indices": [
-      5,
-      6
-     ]
-    },
-    {
-     "text": "Jesus had said of the woman's perfume, \"For in putting this perfume on My body, she did it to prepare Me for burial.\"",
-     "indices": [
-      8,
-      9,
-      10
      ]
     }
    ]
@@ -3578,20 +2356,18 @@
    "scripture": "So Joseph took the body, wrapped it in a clean linen cloth, and placed it in his own new tomb that he had cut into the rock. Then he rolled a great stone across the entrance to the tomb and went away.",
    "lines": [
     {
-     "text": "Linen is cloth made from the flax plant.",
-     "indices": [
-      10,
-      11
-     ]
-    },
-    {
-     "text": "And Joseph took the body and wrapped it in clean linen cloth.",
+     "text": "Joseph took the body.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "He wrapped it in a clean linen cloth.",
+     "indices": [
       5,
       6,
       7,
@@ -3602,18 +2378,8 @@
      ]
     },
     {
-     "text": "\"Clean\" is the word in \"Blessed are the pure in heart, for they will see God.\"",
+     "text": "He had cut a new tomb for himself in the rock.",
      "indices": [
-      9
-     ]
-    },
-    {
-     "text": "And he laid it in his own new tomb, which he had cut in the rock.",
-     "indices": [
-      12,
-      13,
-      14,
-      15,
       16,
       17,
       18,
@@ -3628,19 +2394,16 @@
      ]
     },
     {
-     "text": "\"New\" is the word Jesus used at the supper: \"until that day when I drink it new with you in the kingdom of My Father.\"",
+     "text": "He laid the body in it.",
      "indices": [
-      18
+      12,
+      13,
+      14,
+      15
      ]
     },
     {
-     "text": "\"Rock\" is the word in \"like a wise man who built his house on the rock.\"",
-     "indices": [
-      26
-     ]
-    },
-    {
-     "text": "And he rolled a great stone to the door of the tomb, and went away.",
+     "text": "He rolled a large stone across the door of the tomb.",
      "indices": [
       27,
       28,
@@ -3653,19 +2416,15 @@
       35,
       36,
       37,
-      38,
-      39,
-      40,
-      41
+      38
      ]
     },
     {
-     "text": "A rich man gives his own new tomb. Jesus said, \"the Son of Man has nowhere to lay His head.\" Now He is laid in another man's tomb.",
+     "text": "Then he went away.",
      "indices": [
-      16,
-      17,
-      18,
-      19
+      39,
+      40,
+      41
      ]
     }
    ]
@@ -3677,7 +2436,7 @@
    "scripture": "Mary Magdalene and the other Mary were sitting there opposite the tomb.",
    "lines": [
     {
-     "text": "And Mary Magdalene was there, and the other Mary, sitting opposite the tomb.",
+     "text": "Mary Magdalene and the other Mary were sitting there across from the tomb.",
      "indices": [
       0,
       1,
@@ -3691,29 +2450,6 @@
       9,
       10,
       11
-     ]
-    },
-    {
-     "text": "\"The other Mary\": Matthew has just named another Mary, the mother of James and Joseph.",
-     "indices": [
-      3,
-      4,
-      5
-     ]
-    },
-    {
-     "text": "Matthew uses a second word for \"tomb\" here. It is the word in \"you are like whitewashed tombs\".",
-     "indices": [
-      11
-     ]
-    },
-    {
-     "text": "They watched Him die. Now they sit and watch where He is laid.",
-     "indices": [
-      6,
-      7,
-      8,
-      9
      ]
     }
    ]
@@ -3725,14 +2461,14 @@
    "scripture": "The next day, the one after Preparation Day, the chief priests and Pharisees assembled before Pilate.",
    "lines": [
     {
-     "text": "The Preparation was the day before the Sabbath, when people got ready for the day of rest.",
+     "text": "Preparation Day was the day to get ready for the Sabbath.",
      "indices": [
       6,
       7
      ]
     },
     {
-     "text": "On the next day, which is after the Preparation, the chief priests and the Pharisees gathered together before Pilate.",
+     "text": "The next day, the one after Preparation Day, came.",
      "indices": [
       0,
       1,
@@ -3741,7 +2477,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "The chief priests and Pharisees gathered before Pilate.",
+     "indices": [
       8,
       9,
       10,
@@ -3750,22 +2491,6 @@
       13,
       14,
       15
-     ]
-    },
-    {
-     "text": "\"Gathered together\" is the word in \"Then the chief priests and the elders of the people gathered together in the courtyard of the high priest\".",
-     "indices": [
-      13
-     ]
-    },
-    {
-     "text": "Jesus is in the tomb. His enemies are still working against Him.",
-     "indices": [
-      0,
-      1,
-      2,
-      5,
-      6
      ]
     }
    ]
@@ -3777,22 +2502,11 @@
    "scripture": "“Sir,” they said, “we remember that while He was alive that deceiver said, ‘After three days I will rise again.’",
    "lines": [
     {
-     "text": "A deceiver is one who leads people astray.",
-     "indices": [
-      11
-     ]
-    },
-    {
-     "text": "The chief priests and the Pharisees said to Pilate:",
-     "indices": [
-      1,
-      2
-     ]
-    },
-    {
-     "text": "\"Sir, we remember that while that deceiver was still alive, He said, 'After three days I will be raised.'\"",
+     "text": "They said, \"Sir, we remember what that deceiver said while He was alive.\"",
      "indices": [
       0,
+      1,
+      2,
       3,
       4,
       5,
@@ -3802,7 +2516,12 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "\"He said, 'After three days I will rise again.'\"",
+     "indices": [
       13,
       14,
       15,
@@ -3810,38 +2529,6 @@
       17,
       18,
       19
-     ]
-    },
-    {
-     "text": "\"Deceiver\" is from the same word as \"Watch out that no one leads you astray.\"",
-     "indices": [
-      11
-     ]
-    },
-    {
-     "text": "\"Remember\" is the word in \"And Peter remembered the word Jesus had said\". Peter remembered and wept. These men remember and plan.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "\"Raised\" is the word Jesus used: \"and on the third day He will be raised.\"",
-     "indices": [
-      18,
-      19
-     ]
-    },
-    {
-     "text": "His enemies remember His words about being raised.",
-     "indices": [
-      3,
-      4,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18
      ]
     }
    ]
@@ -3853,22 +2540,7 @@
    "scripture": "So give the order that the tomb be secured until the third day. Otherwise, His disciples may come and steal Him away and tell the people He has risen from the dead. And this last deception would be worse than the first.”",
    "lines": [
     {
-     "text": "To secure something is to make it safe, so no one can get in.",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "The chief priests and the Pharisees go on speaking to Pilate:",
-     "indices": [
-      0,
-      1,
-      2,
-      3
-     ]
-    },
-    {
-     "text": "\"So order the tomb to be made secure until the third day. Otherwise His disciples may come and steal Him, and say to the people, 'He was raised from the dead.' And the last deception will be worse than the first.\"",
+     "text": "\"So order the tomb to be made secure until the third day.\"",
      "indices": [
       0,
       1,
@@ -3882,7 +2554,12 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "\"Or His disciples may come and steal Him away.\"",
+     "indices": [
       13,
       14,
       15,
@@ -3891,7 +2568,12 @@
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "\"They may tell the people He has risen from the dead.\"",
+     "indices": [
       22,
       23,
       24,
@@ -3901,7 +2583,12 @@
       28,
       29,
       30,
-      31,
+      31
+     ]
+    },
+    {
+     "text": "\"This last lie would be worse than the first.\"",
+     "indices": [
       32,
       33,
       34,
@@ -3913,40 +2600,6 @@
       40,
       41
      ]
-    },
-    {
-     "text": "\"Order\" is the word in \"Then Pilate ordered it to be given to him.\"",
-     "indices": [
-      1,
-      2,
-      3
-     ]
-    },
-    {
-     "text": "\"Deception\" is from the same word as \"deceiver\" and \"leads you astray\".",
-     "indices": [
-      35
-     ]
-    },
-    {
-     "text": "\"The last will be worse than the first\" sounds like the words of Jesus: \"And the last state of that person becomes worse than the first.\"",
-     "indices": [
-      33,
-      34,
-      35,
-      36,
-      37,
-      38,
-      39,
-      40,
-      41
-     ]
-    },
-    {
-     "text": "They call Jesus a deceiver, yet they guard against His words.",
-     "indices": [
-      35
-     ]
     }
    ]
   },
@@ -3957,49 +2610,25 @@
    "scripture": "“You have a guard,” Pilate said. “Go, make the tomb as secure as you know how.”",
    "lines": [
     {
-     "text": "A guard here means a group of soldiers set to watch a place.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "Pilate said to them:",
-     "indices": [
-      4,
-      5
-     ]
-    },
-    {
-     "text": "\"You have a guard. Go, make it as secure as you know how.\"",
+     "text": "Pilate said, \"You have a guard.\"",
      "indices": [
       0,
       1,
       2,
       3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "\"Go, make the tomb as secure as you know how.\"",
+     "indices": [
       6,
       7,
       8,
       9,
       10,
       11,
-      12,
-      13,
-      14,
-      15
-     ]
-    },
-    {
-     "text": "Readers differ on Pilate's words. Some say he means, \"You may have a guard\", and he gives them soldiers. Others say he means, \"You have your own guard\", the temple guard. What is plain: a guard will watch the tomb.",
-     "indices": [
-      0,
-      1,
-      2,
-      3
-     ]
-    },
-    {
-     "text": "\"As you know how\": they will do all that people can do.",
-     "indices": [
       12,
       13,
       14,
@@ -4015,13 +2644,7 @@
    "scripture": "So they went and secured the tomb by sealing the stone and posting the guard.",
    "lines": [
     {
-     "text": "To seal a stone is to put a mark on it, so anyone can see if it has been moved.",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "And they went and made the tomb secure, sealing the stone, with the guard.",
+     "text": "So they went and made the tomb secure.",
      "indices": [
       0,
       1,
@@ -4029,30 +2652,25 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "They sealed the stone.",
+     "indices": [
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "They set the guard there.",
+     "indices": [
       11,
       12,
       13,
       14
-     ]
-    },
-    {
-     "text": "A great stone, a seal, and soldiers on guard. They have done all that people can do.",
-     "indices": [
-      4,
-      8,
-      10,
-      14
-     ]
-    },
-    {
-     "text": "But Jesus said, \"With people this is impossible, but with God all things are possible.\"",
-     "indices": [
-      4
      ]
     }
    ]

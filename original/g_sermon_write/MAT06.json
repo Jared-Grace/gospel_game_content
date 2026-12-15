@@ -8,18 +8,7 @@
    "scripture": "“Be careful not to perform your righteous acts before men to be seen by them. If you do, you will have no reward from your Father in heaven.",
    "lines": [
     {
-     "text": "Righteousness is what is right in God's eyes: doing all that God asks.",
-     "indices": [
-      6,
-      7
-     ]
-    },
-    {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"Be careful not to do your righteousness in front of people, in order to be seen by them.\"",
+     "text": "Be careful not to do your good deeds before people to be seen by them.",
      "indices": [
       0,
       1,
@@ -39,11 +28,7 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"Otherwise you have no reward from your Father in heaven.\"",
+     "text": "If you do, you will have no reward from your Father in heaven.",
      "indices": [
       15,
       16,
@@ -59,20 +44,6 @@
       26,
       27
      ]
-    },
-    {
-     "text": "Jesus said, \"let your light shine so people see your good works and glorify your Father.\" Here He warns against works done so people will praise you.",
-     "indices": [
-      10,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "The difference is the aim: glory for the Father, or glory for yourself.",
-     "indices": [
-      25
-     ]
     }
    ]
   },
@@ -83,26 +54,19 @@
    "scripture": "So when you give to the needy, do not sound a trumpet before you, as the hypocrites do in the synagogues and on the streets, to be honored by men. Truly I tell you, they already have their full reward.",
    "lines": [
     {
-     "text": "Giving to the poor is called an act of mercy here. It is the same word family as \"Blessed are the merciful\".",
+     "text": "The needy are people who do not have enough.",
      "indices": [
-      3,
-      4,
-      5,
       6
      ]
     },
     {
-     "text": "A hypocrite is an actor: someone who plays a part, showing a face that is not their true heart.",
+     "text": "Hypocrites are people who pretend to be good.",
      "indices": [
       16
      ]
     },
     {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"So when you give to the poor, do not blow a trumpet before you, as the hypocrites do in the synagogues and in the streets, so that they may be glorified by people.\"",
+     "text": "When you give to the needy, do not blow a trumpet before you.",
      "indices": [
       0,
       1,
@@ -117,7 +81,12 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "The hypocrites do that in the synagogues and on the streets.",
+     "indices": [
       14,
       15,
       16,
@@ -128,7 +97,12 @@
       21,
       22,
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "The hypocrites want to be honored by people.",
+     "indices": [
       25,
       26,
       27,
@@ -137,11 +111,7 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"Truly I tell you: they have received their reward in full.\"",
+     "text": "Truly, they already have their full reward.",
      "indices": [
       30,
       31,
@@ -151,20 +121,6 @@
       35,
       36,
       37,
-      38,
-      39
-     ]
-    },
-    {
-     "text": "\"Glorified\" is the same word as \"glorify your Father\". The hypocrites take for themselves the glory that belongs to God.",
-     "indices": [
-      27
-     ]
-    },
-    {
-     "text": "People's praise is all the reward they get. Nothing more is coming from God.",
-     "indices": [
-      35,
       38,
       39
      ]
@@ -179,11 +135,7 @@
    "scripture": "But when you give to the needy, do not let your left hand know what your right hand is doing, so that your giving may be in secret. And your Father, who sees what is done in secret, will reward you.",
    "lines": [
     {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"But when you give to the poor, do not let your left hand know what your right hand is doing,\"",
+     "text": "When you give to the needy, do not let your left hand know what your right hand is doing.",
      "indices": [
       0,
       1,
@@ -208,11 +160,7 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"so that your giving may be in secret. And your Father, who sees in secret, will pay you back.\"",
+     "text": "Then your giving will be in secret.",
      "indices": [
       20,
       21,
@@ -221,7 +169,12 @@
       24,
       25,
       26,
-      27,
+      27
+     ]
+    },
+    {
+     "text": "Your Father sees what is done in secret.",
+     "indices": [
       28,
       29,
       30,
@@ -231,24 +184,17 @@
       34,
       35,
       36,
-      37,
+      37
+     ]
+    },
+    {
+     "text": "Your Father will reward you.",
+     "indices": [
+      29,
+      30,
       38,
       39,
       40
-     ]
-    },
-    {
-     "text": "\"Left hand, right hand\" means: give so quietly that you hardly notice it yourself. Do not keep score.",
-     "indices": [
-      11,
-      16
-     ]
-    },
-    {
-     "text": "\"Pay back\" is the same word as paying back a debt. No gift to the poor is forgotten: God Himself repays it.",
-     "indices": [
-      38,
-      39
      ]
     }
    ]
@@ -260,863 +206,23 @@
    "scripture": "And when you pray, do not be like the hypocrites. For they love to pray standing in the synagogues and on the street corners to be seen by men. Truly I tell you, they already have their full reward.",
    "lines": [
     {
-     "text": "A hypocrite is an actor: someone who plays a part, showing a face that is not their true heart.",
+     "text": "When you pray, do not be like the hypocrites.",
      "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
       9
      ]
     },
     {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"And when you pray, do not be like the hypocrites. For they like to stand and pray in the synagogues and on the street corners, so that people will see them.\"",
+     "text": "The hypocrites love to pray standing in the synagogues and on the street corners.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28
-     ]
-    },
-    {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"Truly I tell you: they have received their reward in full.\"",
-     "indices": [
-      29,
-      30,
-      31,
-      32,
-      33,
-      34,
-      35,
-      36,
-      37,
-      38
-     ]
-    },
-    {
-     "text": "Their prayer is spoken toward people, not toward God. People's eyes are all the reward it gets.",
-     "indices": [
-      26,
-      38
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "6"
-   ],
-   "scripture": "But when you pray, go into your inner room, shut your door, and pray to your Father, who is unseen. And your Father, who sees what is done in secret, will reward you.",
-   "lines": [
-    {
-     "text": "The inner room was a small storeroom inside the house, the most private place in a home.",
-     "indices": [
-      7,
-      8
-     ]
-    },
-    {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"But you, when you pray, go into your inner room, shut your door, and pray to your Father who is in secret.\"",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19
-     ]
-    },
-    {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"And your Father, who sees in secret, will pay you back.\"",
-     "indices": [
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30,
-      31,
-      32
-     ]
-    },
-    {
-     "text": "No one else sees, but the Father does. Prayer is speaking to Him, not performing for people.",
-     "indices": [
-      16,
-      24
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "7"
-   ],
-   "scripture": "And when you pray, do not babble on like pagans, for they think that by their many words they will be heard.",
-   "lines": [
-    {
-     "text": "Gentiles are people who are not Jews, who did not know the God of Israel.",
-     "indices": [
-      9
-     ]
-    },
-    {
-     "text": "To babble is to pile up empty words, saying the same things over and over.",
-     "indices": [
-      6,
-      7
-     ]
-    },
-    {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"And when you pray, do not babble like the Gentiles. For they think they will be heard because of their many words.\"",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21
-     ]
-    },
-    {
-     "text": "The hypocrites prayed to be seen. The Gentiles prayed as if God must be worn down by words. Jesus rejects both.",
-     "indices": [
-      16,
-      17
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "8"
-   ],
-   "scripture": "Do not be like them, for your Father knows what you need before you ask Him.",
-   "lines": [
-    {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"So do not be like them. For your Father knows what you need before you ask Him.\"",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15
-     ]
-    },
-    {
-     "text": "We do not pray to tell God something He does not know. We pray because He is our Father, and He already cares.",
-     "indices": [
-      7,
-      8
-     ]
-    },
-    {
-     "text": "Jesus still says \"before you ask\". His children are meant to ask.",
-     "indices": [
-      14
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "9"
-   ],
-   "scripture": "So then, this is how you should pray: ‘Our Father in heaven, hallowed be Your name.",
-   "lines": [
-    {
-     "text": "\"Hallowed\" means treated as holy: honored as set apart from everything else.",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "God's name stands for God Himself: who He is, as He has made Himself known.",
-     "indices": [
-      15
-     ]
-    },
-    {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"So you pray like this: 'Our Father in heaven, may Your name be hallowed.'\"",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15
-     ]
-    },
-    {
-     "text": "Jesus teaches His followers to say \"our\" Father. They pray as one family, not alone.",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "The prayer begins with God, not with our needs: first that God be honored as holy.",
-     "indices": [
-      12,
-      15
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "10"
-   ],
-   "scripture": "Your kingdom come, Your will be done, on earth as it is in heaven.",
-   "lines": [
-    {
-     "text": "God's kingdom is God's rule as King.",
-     "indices": [
-      1
-     ]
-    },
-    {
-     "text": "God's will is what God wants.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "Jesus taught His disciples to pray:",
-     "indices": []
-    },
-    {
-     "text": "\"May Your kingdom come. May Your will be done, as in heaven, so also on earth.\"",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "Jesus has been preaching that the kingdom of heaven has come near. Now He teaches His followers to ask for it to come.",
-     "indices": [
-      1,
-      2
-     ]
-    },
-    {
-     "text": "In heaven, God's will is done fully and gladly. The prayer asks for earth to become like that.",
-     "indices": [
-      8,
-      13
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "11"
-   ],
-   "scripture": "Give us this day our daily bread.",
-   "lines": [
-    {
-     "text": "Jesus taught His disciples to pray:",
-     "indices": []
-    },
-    {
-     "text": "\"Give us today our daily bread.\"",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6
-     ]
-    },
-    {
-     "text": "The Greek word for \"daily\" is very rare. It may mean \"for today\", \"for the coming day\", or \"what we need\". Translators are divided, but each one asks God for what we need now.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "In the wilderness, Jesus would not make bread for Himself. He trusted the Father. Here He teaches His followers to ask the Father for bread.",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "We ask for today, not for years ahead. We depend on God one day at a time.",
-     "indices": [
-      2,
-      3
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "12"
-   ],
-   "scripture": "And forgive us our debts, as we also have forgiven our debtors.",
-   "lines": [
-    {
-     "text": "To forgive is to let go of what someone owes you, and not hold it against them. The Greek word means \"let go\".",
-     "indices": [
-      1
-     ]
-    },
-    {
-     "text": "Debts here are our sins: what we owe God because we have wronged Him.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "Jesus taught His disciples to pray:",
-     "indices": []
-    },
-    {
-     "text": "\"And forgive us our debts, as we also have forgiven those who owe us.\"",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11
-     ]
-    },
-    {
-     "text": "Jesus warned that a debt to the judge is paid to the last coin. Here His followers ask God to let their debt go.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "Those who ask for forgiveness must also give it.",
-     "indices": [
-      9
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "13"
-   ],
-   "scripture": "And lead us not into temptation, but deliver us from the evil one.’",
-   "lines": [
-    {
-     "text": "Temptation here is a time of testing, when we are pulled toward sin.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "To rescue is to pull someone out of danger and set them free.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "Jesus taught His disciples to pray:",
-     "indices": []
-    },
-    {
-     "text": "\"And do not bring us into temptation, but rescue us from evil.\"",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "As before, the Greek can mean \"from evil\" or \"from the evil one\", that is, the devil. Translators are divided.",
-     "indices": [
-      10,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "\"Temptation\" is the same word family as when the devil tempted Jesus in the wilderness. Jesus stood firm. His followers ask the Father to keep them too.",
-     "indices": [
-      5
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "14"
-   ],
-   "scripture": "For if you forgive men their trespasses, your heavenly Father will also forgive you.",
-   "lines": [
-    {
-     "text": "Trespasses are wrong steps: times someone crosses the line and wrongs another.",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"For if you forgive people their trespasses, your heavenly Father will also forgive you.\"",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "Of everything in the prayer, Jesus comes back to this one: forgiving others.",
-     "indices": [
-      3
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "15"
-   ],
-   "scripture": "But if you do not forgive men their trespasses, neither will your Father forgive yours.",
-   "lines": [
-    {
-     "text": "Jesus warned His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"But if you do not forgive people their trespasses, neither will your Father forgive your trespasses.\"",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "This is a warning: a heart that refuses to forgive others cannot hold on to God's forgiveness.",
-     "indices": [
-      4,
-      5
-     ]
-    },
-    {
-     "text": "Blessed are the merciful, for they will be shown mercy. The same is true here, said the other way around.",
-     "indices": [
-      13
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "16"
-   ],
-   "scripture": "When you fast, do not be somber like the hypocrites, for they disfigure their faces to show men they are fasting. Truly I tell you, they already have their full reward.",
-   "lines": [
-    {
-     "text": "To fast is to go without food for a time, to give that time to God in prayer.",
-     "indices": [
-      2
-     ]
-    },
-    {
-     "text": "A hypocrite is an actor: someone who plays a part, showing a face that is not their true heart.",
-     "indices": [
-      9
-     ]
-    },
-    {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"And when you fast, do not look gloomy like the hypocrites. For they make their faces unseen, so that they may be seen by people as fasting.\"",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20
-     ]
-    },
-    {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"Truly I tell you: they have received their reward in full.\"",
-     "indices": [
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30
-     ]
-    },
-    {
-     "text": "Jesus plays on words in Greek: they hide their faces, so that they can be seen.",
-     "indices": [
-      12,
-      16
-     ]
-    },
-    {
-     "text": "Jesus Himself fasted forty days in the wilderness, where only the Father saw.",
-     "indices": [
-      2
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "17",
-    "18"
-   ],
-   "scripture": "But when you fast, anoint your head and wash your face, so that your fasting will not be obvious to men, but only to your Father, who is unseen. And your Father, who sees what is done in secret, will reward you.",
-   "lines": [
-    {
-     "text": "To put oil on your head was what people did on normal days, to look cared for.",
-     "indices": [
-      4,
-      5,
-      6
-     ]
-    },
-    {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"But you, when you fast, put oil on your head and wash your face,\"",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10
-     ]
-    },
-    {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"so that you are not seen by people as fasting, but by your Father who is in secret. And your Father, who sees in secret, will pay you back.\"",
-     "indices": [
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33,
-      34,
-      35,
-      36,
-      37,
-      38,
-      39,
-      40,
-      41
-     ]
-    },
-    {
-     "text": "Giving, praying, fasting: three times Jesus says the same thing. Do it for the Father who sees in secret, and He will pay you back.",
-     "indices": [
-      33,
-      39,
-      40
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "19"
-   ],
-   "scripture": "Do not store up for yourselves treasures on earth, where moth and rust destroy, and where thieves break in and steal.",
-   "lines": [
-    {
-     "text": "Treasures are the things a person values most and keeps safe: money, fine clothes, riches.",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "Houses then had walls of mud brick. Thieves could dig right through them.",
-     "indices": [
-      17,
-      18
-     ]
-    },
-    {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"Do not store up for yourselves treasures on earth, where moth and rust make them disappear, and where thieves dig through and steal.\"",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20
-     ]
-    },
-    {
-     "text": "\"Make disappear\" is the same word as the hypocrites making their faces unseen. Earthly treasure vanishes the same way.",
-     "indices": [
-      13
-     ]
-    },
-    {
-     "text": "The Greek word for \"rust\" means \"eating\". It may be rust, or worms and decay that eat things away.",
-     "indices": [
-      12
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "20"
-   ],
-   "scripture": "But store up for yourselves treasures in heaven, where moth and rust do not destroy, and where thieves do not break in and steal.",
-   "lines": [
-    {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"But store up for yourselves treasures in heaven, where neither moth nor rust makes them disappear, and where thieves do not dig through or steal.\"",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
       10,
       11,
       12,
@@ -1134,34 +240,364 @@
      ]
     },
     {
-     "text": "Treasure in heaven is the reward the Father gives for what is done for Him: giving, praying and fasting in secret.",
+     "text": "The hypocrites want to be seen by people.",
      "indices": [
-      5,
-      7
+      24,
+      25,
+      26,
+      27,
+      28
      ]
     },
     {
-     "text": "Nothing can touch what is kept with God.",
+     "text": "Truly, they already have their full reward.",
      "indices": [
-      12,
-      13,
-      14
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
      ]
     }
    ]
   },
   {
    "verse_numbers": [
-    "21"
+    "6"
    ],
-   "scripture": "For where your treasure is, there your heart will be also.",
+   "scripture": "But when you pray, go into your inner room, shut your door, and pray to your Father, who is unseen. And your Father, who sees what is done in secret, will reward you.",
    "lines": [
     {
-     "text": "Jesus said to His disciples:",
-     "indices": []
+     "text": "When you pray, go into your inner room.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
     },
     {
-     "text": "\"For where your treasure is, there your heart will be also.\"",
+     "text": "Shut your door.",
+     "indices": [
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Pray to your Father, who is unseen.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Your Father sees what is done in secret.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Your Father will reward you.",
+     "indices": [
+      21,
+      22,
+      30,
+      31,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "And when you pray, do not babble on like pagans, for they think that by their many words they will be heard.",
+   "lines": [
+    {
+     "text": "Pagans are people who do not know the true God.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "When you pray, do not babble on, say empty words over and over, like pagans.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Pagans think they will be heard because of their many words.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "Do not be like them, for your Father knows what you need before you ask Him.",
+   "lines": [
+    {
+     "text": "Do not be like them.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Your Father knows what you need before you ask Him.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "So then, this is how you should pray: ‘Our Father in heaven, hallowed be Your name.",
+   "lines": [
+    {
+     "text": "This is how you should pray.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Our Father is in heaven.",
+     "indices": [
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Hallowed means kept holy.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "Hallowed be Your name.",
+     "indices": [
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "Your kingdom come, Your will be done, on earth as it is in heaven.",
+   "lines": [
+    {
+     "text": "Your kingdom come.",
+     "indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Your will be done on earth as it is in heaven.",
+     "indices": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "Give us this day our daily bread.",
+   "lines": [
+    {
+     "text": "Give us this day our daily bread.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "And forgive us our debts, as we also have forgiven our debtors.",
+   "lines": [
+    {
+     "text": "A debt is what someone owes.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "Forgive us our debts.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "We also have forgiven our debtors, those who owe us.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "And lead us not into temptation, but deliver us from the evil one.’",
+   "lines": [
+    {
+     "text": "Temptation is a pull to do wrong.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "Lead us not into temptation.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Deliver us, save us, from the evil one.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "For if you forgive men their trespasses, your heavenly Father will also forgive you.",
+   "lines": [
+    {
+     "text": "A trespass is a wrong done against someone.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "If you forgive people their trespasses, your heavenly Father will also forgive you.",
      "indices": [
       0,
       1,
@@ -1173,42 +609,22 @@
       7,
       8,
       9,
-      10
-     ]
-    },
-    {
-     "text": "The heart follows what it treasures. What you store up shows what you love.",
-     "indices": [
-      3,
-      7
-     ]
-    },
-    {
-     "text": "God sees the heart. So the question is not only what you own, but where your heart is.",
-     "indices": [
-      7
+      10,
+      11,
+      12,
+      13
      ]
     }
    ]
   },
   {
    "verse_numbers": [
-    "22"
+    "15"
    ],
-   "scripture": "The eye is the lamp of the body. If your eyes are good, your whole body will be full of light.",
+   "scripture": "But if you do not forgive men their trespasses, neither will your Father forgive yours.",
    "lines": [
     {
-     "text": "The Greek word for a \"healthy\" eye means \"single\" or \"simple\". It can mean healthy, or fixed on one thing, or generous. Translators are divided.",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"The lamp of the body is the eye. So if your eye is healthy, your whole body will be full of light.\"",
+     "text": "If you do not forgive people their trespasses, your Father will not forgive yours.",
      "indices": [
       0,
       1,
@@ -1224,6 +640,116 @@
       11,
       12,
       13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "When you fast, do not be somber like the hypocrites, for they disfigure their faces to show men they are fasting. Truly I tell you, they already have their full reward.",
+   "lines": [
+    {
+     "text": "To fast is to go without food.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "When you fast, do not look somber, gloomy, like the hypocrites.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "The hypocrites disfigure, mess up, their faces.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "They want to show people they are fasting.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "Truly, they already have their full reward.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17",
+    "18"
+   ],
+   "scripture": "But when you fast, anoint your head and wash your face, so that your fasting will not be obvious to men, but only to your Father, who is unseen. And your Father, who sees what is done in secret, will reward you.",
+   "lines": [
+    {
+     "text": "To anoint is to put oil on.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "When you fast, anoint your head.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "When you fast, wash your face.",
+     "indices": [
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Then your fasting will not be seen by people.",
+     "indices": [
+      11,
+      12,
+      13,
       14,
       15,
       16,
@@ -1234,16 +760,195 @@
      ]
     },
     {
-     "text": "A lamp lets light in so you can see where to go. What your eye is fixed on fills your whole life.",
+     "text": "Your fasting will be seen only by your Father, who is unseen.",
      "indices": [
-      4,
-      20
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
      ]
     },
     {
-     "text": "Jesus has just spoken of treasure. An eye fixed on God's treasure fills a person with light.",
+     "text": "Your Father sees what is done in secret.",
      "indices": [
-      1
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+     ]
+    },
+    {
+     "text": "Your Father will reward you.",
+     "indices": [
+      30,
+      31,
+      39,
+      40,
+      41
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19"
+   ],
+   "scripture": "Do not store up for yourselves treasures on earth, where moth and rust destroy, and where thieves break in and steal.",
+   "lines": [
+    {
+     "text": "Do not store up for yourselves treasures on earth.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "On earth moths and rust destroy.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "On earth thieves break in and steal.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "20"
+   ],
+   "scripture": "But store up for yourselves treasures in heaven, where moth and rust do not destroy, and where thieves do not break in and steal.",
+   "lines": [
+    {
+     "text": "Store up for yourselves treasures in heaven.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "In heaven moths and rust do not destroy.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "In heaven thieves do not break in and steal.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "21"
+   ],
+   "scripture": "For where your treasure is, there your heart will be also.",
+   "lines": [
+    {
+     "text": "Where your treasure is, your heart will be there too.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "22"
+   ],
+   "scripture": "The eye is the lamp of the body. If your eyes are good, your whole body will be full of light.",
+   "lines": [
+    {
+     "text": "The eye is the lamp of the body.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "If your eyes are good, your whole body will be full of light.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
      ]
     }
    ]
@@ -1255,11 +960,7 @@
    "scripture": "But if your eyes are bad, your whole body will be full of darkness. If then the light within you is darkness, how great is that darkness!",
    "lines": [
     {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"But if your eye is evil, your whole body will be full of darkness.\"",
+     "text": "If your eyes are bad, your whole body will be full of darkness.",
      "indices": [
       0,
       1,
@@ -1278,11 +979,7 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"So if the light in you is darkness, how great is that darkness!\"",
+     "text": "The light within you may be darkness.",
      "indices": [
       14,
       15,
@@ -1291,25 +988,17 @@
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "Then how great is that darkness!",
+     "indices": [
       22,
       23,
       24,
       25,
       26
-     ]
-    },
-    {
-     "text": "Among the Jews, \"an evil eye\" was a way of saying a greedy, stingy eye that grudges giving.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "This is a warning: when the very thing meant to give you light is fixed on the wrong treasure, the whole life goes dark.",
-     "indices": [
-      17,
-      21
      ]
     }
    ]
@@ -1321,30 +1010,19 @@
    "scripture": "No one can serve two masters: Either he will hate the one and love the other, or he will be devoted to the one and despise the other. You cannot serve both God and money.",
    "lines": [
     {
-     "text": "To serve here is to serve as a slave: to belong wholly to a master.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "Mammon is an Aramaic word for money and possessions, as if they were a master.",
-     "indices": [
-      34
-     ]
-    },
-    {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"No one can serve two masters. Either he will hate the one and love the other, or he will hold on to one and look down on the other.\"",
+     "text": "No one can serve two masters.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "He will hate the one and love the other.",
+     "indices": [
       6,
       7,
       8,
@@ -1354,7 +1032,12 @@
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "Or he will be devoted to the one and despise, look down on, the other.",
+     "indices": [
       16,
       17,
       18,
@@ -1370,11 +1053,7 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"You cannot serve God and mammon.\"",
+     "text": "You cannot serve both God and money.",
      "indices": [
       28,
       29,
@@ -1382,14 +1061,6 @@
       31,
       32,
       33,
-      34
-     ]
-    },
-    {
-     "text": "A slave cannot belong to two owners. Money wants your whole heart, and so does God. You must choose.",
-     "indices": [
-      5,
-      32,
       34
      ]
     }
@@ -1402,17 +1073,7 @@
    "scripture": "Therefore I tell you, do not worry about your life, what you will eat or drink; or about your body, what you will wear. Is not life more than food, and the body more than clothes?",
    "lines": [
     {
-     "text": "To worry is to be anxious: your mind pulled in pieces by fear of what may happen.",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"Because of this I tell you: do not worry about your life, what you will eat or what you will drink, or about your body, what you will wear.\"",
+     "text": "Do not worry about your life, what you will eat.",
      "indices": [
       0,
       1,
@@ -1427,9 +1088,19 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Do not worry about what you will drink.",
+     "indices": [
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "Do not worry about your body, what you will wear.",
+     "indices": [
       16,
       17,
       18,
@@ -1441,38 +1112,25 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"Is not life more than food, and the body more than clothing?\"",
+     "text": "Life is more than food.",
      "indices": [
       24,
       25,
       26,
       27,
       28,
-      29,
+      29
+     ]
+    },
+    {
+     "text": "The body is more than clothes.",
+     "indices": [
       30,
       31,
       32,
       33,
       34,
       35
-     ]
-    },
-    {
-     "text": "\"Because of this\" points back: you cannot serve God and mammon. Worry about money is serving it.",
-     "indices": [
-      0
-     ]
-    },
-    {
-     "text": "God gave you life and a body. He who gave the greater gift will not fail with the smaller.",
-     "indices": [
-      26,
-      27,
-      32
      ]
     }
    ]
@@ -1484,18 +1142,7 @@
    "scripture": "Look at the birds of the air: They do not sow or reap or gather into barns—and yet your heavenly Father feeds them. Are you not much more valuable than they?",
    "lines": [
     {
-     "text": "To sow is to plant seed. To reap is to cut the grown grain at harvest.",
-     "indices": [
-      10,
-      12
-     ]
-    },
-    {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"Look at the birds of the sky. They do not sow, or reap, or gather into barns, and your heavenly Father feeds them.\"",
+     "text": "Look at the birds of the air.",
      "indices": [
       0,
       1,
@@ -1503,17 +1150,49 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "To sow is to plant seed.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "To reap is to cut and gather a crop.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "The birds do not sow.",
+     "indices": [
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "The birds do not reap.",
+     "indices": [
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "The birds do not gather into barns.",
+     "indices": [
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "Yet your heavenly Father feeds them.",
+     "indices": [
       17,
       18,
       19,
@@ -1524,11 +1203,7 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"Are you not worth much more than they are?\"",
+     "text": "You are much more valuable than the birds.",
      "indices": [
       24,
       25,
@@ -1538,20 +1213,6 @@
       29,
       30,
       31
-     ]
-    },
-    {
-     "text": "Jesus does not say birds are lazy. They do their part, and the Father feeds them. Worry adds nothing.",
-     "indices": [
-      22
-     ]
-    },
-    {
-     "text": "God is the birds' Creator. He is your Father.",
-     "indices": [
-      19,
-      20,
-      21
      ]
     }
    ]
@@ -1563,11 +1224,7 @@
    "scripture": "Who of you by worrying can add a single hour to his life?",
    "lines": [
     {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"And which of you, by worrying, can add one cubit to the length of his life?\"",
+     "text": "No one can add a single hour to his life by worrying.",
      "indices": [
       0,
       1,
@@ -1582,20 +1239,6 @@
       10,
       11,
       12
-     ]
-    },
-    {
-     "text": "A cubit was a measure of length, about half a meter, from elbow to fingertip. The Greek word for \"life\" here can mean a lifespan or a person's height. Translators are divided, but the point is the same.",
-     "indices": [
-      9,
-      12
-     ]
-    },
-    {
-     "text": "Worry cannot add even a little to your life. It only takes from today.",
-     "indices": [
-      4,
-      6
      ]
     }
    ]
@@ -1607,23 +1250,7 @@
    "scripture": "And why do you worry about clothes? Consider how the lilies of the field grow: They do not labor or spin.",
    "lines": [
     {
-     "text": "Lilies here are the wild flowers that grow in the fields.",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "To spin is to twist wool or flax into thread for making cloth.",
-     "indices": [
-      20
-     ]
-    },
-    {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"And why do you worry about clothing? Learn from the lilies of the field, how they grow. They do not work hard, and they do not spin.\"",
+     "text": "Why do you worry about clothes?",
      "indices": [
       0,
       1,
@@ -1631,7 +1258,18 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Lilies are wild flowers.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "Think about how the lilies of the field grow.",
+     "indices": [
       7,
       8,
       9,
@@ -1639,20 +1277,23 @@
       11,
       12,
       13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20
+      14
      ]
     },
     {
-     "text": "First the birds and food, now the flowers and clothing. Jesus answers each worry He named.",
+     "text": "The lilies do not labor, work hard.",
      "indices": [
-      6,
-      10
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "The lilies do not spin thread for cloth.",
+     "indices": [
+      19,
+      20
      ]
     }
    ]
@@ -1664,17 +1305,17 @@
    "scripture": "Yet I tell you that not even Solomon in all his glory was adorned like one of these.",
    "lines": [
     {
-     "text": "Solomon was King David's son, the richest and most splendid king of Israel.",
+     "text": "Solomon was a king with great glory.",
      "indices": [
-      7
+      7,
+      8,
+      9,
+      10,
+      11
      ]
     },
     {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"But I tell you: not even Solomon in all his glory was dressed like one of these.\"",
+     "text": "Not even Solomon was dressed as beautifully as one of these lilies.",
      "indices": [
       0,
       1,
@@ -1684,23 +1325,12 @@
       5,
       6,
       7,
-      8,
-      9,
-      10,
-      11,
       12,
       13,
       14,
       15,
       16,
       17
-     ]
-    },
-    {
-     "text": "Solomon's robes were made by many hands. A wild flower is dressed by God Himself, and it is more beautiful.",
-     "indices": [
-      11,
-      13
      ]
     }
    ]
@@ -1712,17 +1342,7 @@
    "scripture": "If that is how God clothes the grass of the field, which is here today and tomorrow is thrown into the furnace, will He not much more clothe you, O you of little faith?",
    "lines": [
     {
-     "text": "Dry grass was burned in the oven as fuel for baking bread.",
-     "indices": [
-      21
-     ]
-    },
-    {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"If God dresses the grass of the field like this, which is here today and tomorrow is thrown into the oven, will He not much more dress you, you of little faith?\"",
+     "text": "God clothes the grass of the field.",
      "indices": [
       0,
       1,
@@ -1734,48 +1354,56 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "The grass is here today.",
+     "indices": [
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "A furnace is a very hot oven.",
+     "indices": [
+      21
+     ]
+    },
+    {
+     "text": "Tomorrow the grass is thrown into the furnace.",
+     "indices": [
       15,
       16,
       17,
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "God will much more clothe you.",
+     "indices": [
       22,
       23,
       24,
       25,
       26,
       27,
-      28,
+      28
+     ]
+    },
+    {
+     "text": "Jesus called them, \"You of little faith.\"",
+     "indices": [
       29,
       30,
       31,
       32,
       33
-     ]
-    },
-    {
-     "text": "\"You of little faith\" is a gentle rebuke. Worry shows that our trust in the Father is small.",
-     "indices": [
-      30,
-      31,
-      32,
-      33
-     ]
-    },
-    {
-     "text": "Grass lasts a day, yet God dresses it in beauty. He will care much more for His children.",
-     "indices": [
-      14,
-      16,
-      25,
-      26
      ]
     }
    ]
@@ -1787,11 +1415,7 @@
    "scripture": "Therefore do not worry, saying, ‘What shall we eat?’ or ‘What shall we drink?’ or ‘What shall we wear?’",
    "lines": [
     {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"So do not worry, saying, 'What will we eat?' or 'What will we drink?' or 'What will we wear?'\"",
+     "text": "So do not worry, saying, \"What shall we eat?\"",
      "indices": [
       0,
       1,
@@ -1801,24 +1425,26 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Do not worry, saying, \"What shall we drink?\"",
+     "indices": [
       9,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Do not worry, saying, \"What shall we wear?\"",
+     "indices": [
       14,
       15,
       16,
       17,
-      18
-     ]
-    },
-    {
-     "text": "These are the very things people worry about most. Jesus names each one and lays it in the Father's hands.",
-     "indices": [
-      8,
-      13,
       18
      ]
     }
@@ -1831,17 +1457,13 @@
    "scripture": "For the Gentiles strive after all these things, and your heavenly Father knows that you need them.",
    "lines": [
     {
-     "text": "Gentiles are people who are not Jews, who did not know the God of Israel.",
+     "text": "Gentiles are people who are not Jews.",
      "indices": [
       2
      ]
     },
     {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"For the Gentiles chase after all these things. And your heavenly Father knows that you need them all.\"",
+     "text": "The Gentiles strive, chase, after all these things.",
      "indices": [
       0,
       1,
@@ -1850,7 +1472,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Your heavenly Father knows that you need them.",
+     "indices": [
       8,
       9,
       10,
@@ -1860,20 +1487,6 @@
       14,
       15,
       16
-     ]
-    },
-    {
-     "text": "Jesus said before, \"Your Father knows what you need before you ask Him.\" He says it again here.",
-     "indices": [
-      12,
-      15
-     ]
-    },
-    {
-     "text": "Those who do not know God as Father must chase their needs alone. God's children do not.",
-     "indices": [
-      3,
-      11
      ]
     }
    ]
@@ -1885,23 +1498,7 @@
    "scripture": "But seek first the kingdom of God and His righteousness, and all these things will be added unto you.",
    "lines": [
     {
-     "text": "God's kingdom is God's rule as King.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "Righteousness is what is right in God's eyes: doing all that God asks.",
-     "indices": [
-      9
-     ]
-    },
-    {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"But seek first the kingdom of God and His righteousness, and all these things will be added to you.\"",
+     "text": "Seek first the kingdom of God.",
      "indices": [
       0,
       1,
@@ -1909,10 +1506,20 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Seek first His righteousness.",
+     "indices": [
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "Then all these things will be added to you.",
+     "indices": [
       10,
       11,
       12,
@@ -1922,18 +1529,6 @@
       16,
       17,
       18
-     ]
-    },
-    {
-     "text": "\"Seek\" is the same word as \"chase after\", without the extra part. The Gentiles chase food and clothing. God's children seek God's rule first.",
-     "indices": [
-      1
-     ]
-    },
-    {
-     "text": "\"Added\" is the same word as before: worry cannot add one cubit to your life. But God adds all these things.",
-     "indices": [
-      16
      ]
     }
    ]
@@ -1945,24 +1540,30 @@
    "scripture": "Therefore do not worry about tomorrow, for tomorrow will worry about itself. Today has enough trouble of its own.",
    "lines": [
     {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"So do not worry about tomorrow, for tomorrow will worry about itself. Each day has enough trouble of its own.\"",
+     "text": "So do not worry about tomorrow.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Tomorrow will worry about itself.",
+     "indices": [
       6,
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Today has enough trouble of its own.",
+     "indices": [
       12,
       13,
       14,
@@ -1970,19 +1571,6 @@
       16,
       17,
       18
-     ]
-    },
-    {
-     "text": "Jesus does not say life has no trouble. He says carry only today's, with the Father.",
-     "indices": [
-      15
-     ]
-    },
-    {
-     "text": "His followers pray for bread for today. They live today, and leave tomorrow to God.",
-     "indices": [
-      5,
-      12
      ]
     }
    ]

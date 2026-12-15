@@ -8,11 +8,22 @@
    "scripture": "For the choirmaster. A Psalm of the sons of Korah.",
    "lines": [
     {
-     "text": "The psalm’s title says, “For the choirmaster. A Psalm of the sons of Korah.” — in Hebrew, “lamnatstsēaḥ libnê-qōraḥ mizmôr,” for the leader, of the sons of Korah, a psalm. This psalm remembers God’s past mercy, asks for it again, and then listens for His answer of peace.",
+     "text": "A choirmaster is the leader of the singers.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "It is a psalm of the sons of Korah.",
+     "indices": [
       3,
       4,
       5,
@@ -31,7 +42,13 @@
    "scripture": "You showed favor to Your land, O LORD; You restored Jacob from captivity.",
    "lines": [
     {
-     "text": "The psalm says, “You showed favor to Your land, O LORD; You restored Jacob from captivity.” — in Hebrew, “rātsîtā yhwh ʾartsekā shabtā shebût yaʿăqōb,” You were pleased, LORD, with Your land; You turned back the captivity of Jacob. “Shabtā shebût” is a play on words: You turned the turning. Readers differ whether it means return from exile or a general restoring of fortunes. The psalm starts by remembering what God already did.",
+     "text": "Favor is kindness and goodwill.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "The LORD showed favor to His land.",
      "indices": [
       0,
       1,
@@ -40,7 +57,18 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Captivity is being held as a prisoner.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "The LORD restored Jacob from captivity.",
+     "indices": [
       8,
       9,
       10,
@@ -58,7 +86,13 @@
    "scripture": "You forgave the iniquity of Your people; You covered all their sin. Selah You withheld all Your fury; You turned from Your burning anger.",
    "lines": [
     {
-     "text": "The psalm says, “You forgave the iniquity of Your people; You covered all their sin. Selah” — in Hebrew, “nāśāʾtā ʿăwōn ʿammekā kissîtā kol-ḥaṭṭāʾtām selāh,” You lifted the guilt of Your people; You covered all their sin. “Nāśāʾ” is to lift and carry away. God took the weight of their guilt off them. Compare “whose sins are covered.” (32:1).",
+     "text": "Iniquity means sin.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "God forgave the iniquity of His people.",
      "indices": [
       0,
       1,
@@ -66,23 +100,38 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "God covered all their sin.",
+     "indices": [
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Selah is a word in the psalms that may mean pause.",
+     "indices": [
       12
      ]
     },
     {
-     "text": "The psalm says, “You withheld all Your fury; You turned from Your burning anger.” — in Hebrew, “ʾāsaptā kol-ʿebrātekā hĕshîbôtā mēḥărôn ʾappekā,” You gathered in all Your wrath; You turned back from the heat of Your anger. God’s anger was real. And God Himself drew it back. Forgiveness came from Him.",
+     "text": "God withheld, held back, all His fury.",
      "indices": [
       13,
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "God turned from His burning anger.",
+     "indices": [
       18,
       19,
       20,
@@ -100,7 +149,13 @@
    "scripture": "Restore us, O God of our salvation, and put away Your displeasure toward us.",
    "lines": [
     {
-     "text": "The psalm says, “Restore us, O God of our salvation, and put away Your displeasure toward us.” — in Hebrew, “shûbēnû ʾĕlōhê yishʿēnû wehāpēr kaʿaskā ʿimmānû,” turn us back, God of our salvation, and break off Your vexation with us. The same verb “turn” again. God turned once; now they ask Him to turn them. Compare “Restore us, O God, and cause Your face to shine upon us, that we may be saved.” (80:3).",
+     "text": "To restore is to make new again.",
+     "indices": [
+      0
+     ]
+    },
+    {
+     "text": "The psalmist asked the God of our salvation to restore us.",
      "indices": [
       0,
       1,
@@ -108,7 +163,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "The psalmist asked God to put away His displeasure toward us.",
+     "indices": [
       7,
       8,
       9,
@@ -127,7 +187,7 @@
    "scripture": "Will You be angry with us forever? Will You draw out Your anger to all generations?",
    "lines": [
     {
-     "text": "The psalm says, “Will You be angry with us forever? Will You draw out Your anger to all generations?” — in Hebrew, “haleʿôlām teʾĕnap-bānû timshōk ʾappekā ledōr wādōr,” forever will You be angry with us? Will You stretch out Your anger to generation and generation? The singer knows God forgave before. So he dares to ask: surely this anger will not last forever? Compare “How long, O LORD? Will You be angry forever? Will Your jealousy burn like fire?” (79:5).",
+     "text": "The psalmist asked, \"Will You be angry with us forever?\"",
      "indices": [
       0,
       1,
@@ -135,7 +195,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "The psalmist asked, \"Will You draw out Your anger to all generations?\"",
+     "indices": [
       7,
       8,
       9,
@@ -156,14 +221,25 @@
    "scripture": "Will You not revive us again, that Your people may rejoice in You?",
    "lines": [
     {
-     "text": "The psalm says, “Will You not revive us again, that Your people may rejoice in You?” — in Hebrew, “hălōʾ-ʾattāh tāshûb teḥayyēnû weʿammekā yiśmeḥû-bāk,” will You not turn and make us live, so Your people will be glad in You? “Teḥayyēnû” is make us alive. They do not just want better times. They want life, and joy in God Himself.",
+     "text": "To revive is to make alive again.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "The psalmist asked, \"Will You not revive us again?\"",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Then God's people may rejoice in Him.",
+     "indices": [
       6,
       7,
       8,
@@ -182,7 +258,7 @@
    "scripture": "Show us Your loving devotion, O LORD, and grant us Your salvation.",
    "lines": [
     {
-     "text": "The psalm says, “Show us Your loving devotion, O LORD, and grant us Your salvation.” — in Hebrew, “harʾēnû yhwh ḥasdekā weyeshʿăkā titten-lānû,” make us see, LORD, Your steadfast love, and give us Your salvation. “Ḥesed” is God’s loyal covenant love. They ask to see it again with their own eyes.",
+     "text": "The psalmist asked the LORD to show us His loving devotion.",
      "indices": [
       0,
       1,
@@ -190,7 +266,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "The psalmist asked God to grant us His salvation.",
+     "indices": [
       7,
       8,
       9,
@@ -207,7 +288,7 @@
    "scripture": "I will listen to what God the LORD will say; for He will surely speak peace to His people and His saints; He will not let them return to folly.",
    "lines": [
     {
-     "text": "The psalm says, “I will listen to what God the LORD will say” — in Hebrew, “ʾeshmeʿāh mah-yedabbēr hāʾēl yhwh,” let me hear what God, the LORD, will speak. After praying, the singer stops talking and listens. Prayer is not only speaking to God. It is waiting to hear Him.",
+     "text": "The psalmist will listen to what God the LORD will say.",
      "indices": [
       0,
       1,
@@ -222,7 +303,13 @@
      ]
     },
     {
-     "text": "The psalm says, “for He will surely speak peace to His people and His saints; He will not let them return to folly.” — in Hebrew, “kî yedabbēr shālôm ʾel-ʿammô weʾel-ḥăsîdāyw weʾal-yāshûbû lekislāh,” for He will speak peace to His people and to His faithful ones; and let them not turn back to foolishness. Note: the Hebrew reads as a warning, “let them not turn back,” while the BSB makes it God’s promise. God speaks peace, and peace calls for not going back to the old folly.",
+     "text": "Saints are God's holy people.",
+     "indices": [
+      21
+     ]
+    },
+    {
+     "text": "God will surely speak peace to His people and His saints.",
      "indices": [
       10,
       11,
@@ -235,7 +322,18 @@
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "Folly means foolishness.",
+     "indices": [
+      29
+     ]
+    },
+    {
+     "text": "God will not let them return to folly.",
+     "indices": [
       22,
       23,
       24,
@@ -255,7 +353,7 @@
    "scripture": "Surely His salvation is near to those who fear Him, that His glory may dwell in our land.",
    "lines": [
     {
-     "text": "The psalm says, “Surely His salvation is near to those who fear Him, that His glory may dwell in our land.” — in Hebrew, “ʾak qārôb lîrēʾāyw yishʿô lishkōn kābôd beʾartsēnû,” surely near to those who fear Him is His salvation, for glory to dwell in our land. Salvation is not far off. And the goal is more than rescue: God’s own glory living among them.",
+     "text": "Surely God's salvation is near to those who fear Him.",
      "indices": [
       0,
       1,
@@ -266,7 +364,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "Then God's glory may dwell in our land.",
+     "indices": [
       10,
       11,
       12,
@@ -286,7 +389,7 @@
    "scripture": "Loving devotion and faithfulness have joined together; righteousness and peace have kissed.",
    "lines": [
     {
-     "text": "The psalm says, “Loving devotion and faithfulness have joined together; righteousness and peace have kissed.” — in Hebrew, “ḥesed-weʾĕmet nipgāshû tsedeq weshālôm nāshāqû,” steadfast love and truth have met; righteousness and peace have kissed. Four of God’s gifts are pictured as friends meeting and embracing. Mercy does not cancel truth. Justice and peace are not enemies. In God they meet.",
+     "text": "Loving devotion and faithfulness have joined together.",
      "indices": [
       0,
       1,
@@ -294,7 +397,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Righteousness and peace have kissed.",
+     "indices": [
       7,
       8,
       9,
@@ -311,13 +419,18 @@
    "scripture": "Faithfulness sprouts from the earth, and righteousness looks down from heaven.",
    "lines": [
     {
-     "text": "The psalm says, “Faithfulness sprouts from the earth, and righteousness looks down from heaven.” — in Hebrew, “ʾĕmet mēʾerets titsmāḥ wetsedeq mishshāmayim nishqāp,” truth from the earth springs up, and righteousness from heaven looks down. Earth reaches up, heaven bends down. The picture is of heaven and earth set right with each other.",
+     "text": "Faithfulness sprouts, springs up, from the earth.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Righteousness looks down from heaven.",
+     "indices": [
       5,
       6,
       7,
@@ -335,7 +448,7 @@
    "scripture": "The LORD will indeed provide what is good, and our land will yield its increase.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD will indeed provide what is good, and our land will yield its increase.” — in Hebrew, “gam-yhwh yittēn haṭṭôb weʾartsēnû tittēn yebûlāh,” also the LORD will give the good, and our land will give its harvest. God gives, and so the land gives. Spiritual and everyday blessing come from the same hand.",
+     "text": "The LORD will indeed provide what is good.",
      "indices": [
       0,
       1,
@@ -344,7 +457,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Our land will yield, give, its increase, its harvest.",
+     "indices": [
       8,
       9,
       10,
@@ -363,13 +481,19 @@
    "scripture": "Righteousness will go before Him to prepare the way for His steps.",
    "lines": [
     {
-     "text": "The psalm says, “Righteousness will go before Him to prepare the way for His steps.” — in Hebrew, “tsedeq lepānāyw yehallēk weyāśēm lederek peʿāmāyw,” righteousness will walk before Him and make His footsteps a way. Readers differ: righteousness makes a path for God, or makes His steps a path for us to follow. Either way, where God goes, right goes first.",
+     "text": "Righteousness will go before the LORD.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Righteousness will prepare the way for His steps.",
+     "indices": [
+      0,
       5,
       6,
       7,

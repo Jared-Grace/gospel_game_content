@@ -8,7 +8,7 @@
    "scripture": "For the choirmaster. To the tune of “The Death of the Son.” A Psalm of David.",
    "lines": [
     {
-     "text": "The psalm’s title says, “For the choirmaster” — in Hebrew, “lamnatstsēaḥ,” the same word as the title of Psalm 8, “For the choirmaster” (8:0). Another song given to the leader of the singing.",
+     "text": "This psalm is for the choirmaster, the leader of the singers.",
      "indices": [
       0,
       1,
@@ -16,7 +16,7 @@
      ]
     },
     {
-     "text": "The psalm’s title says, “To the tune of “The Death of the Son.”” — in Hebrew, “ʿalmût labbēn,” words whose meaning is not known for sure. Many take them as the name of a tune, “Death for the son”; others read “ʿalāmôt,” for young women’s voices, a high voice.",
+     "text": "It is sung to the tune of \"The Death of the Son.\"",
      "indices": [
       3,
       4,
@@ -30,7 +30,7 @@
      ]
     },
     {
-     "text": "The psalm’s title says, “A Psalm of David” — in Hebrew, “mizmôr ledāwid,” the same words as “A Psalm of David” (8:0). Another song carrying David’s name.",
+     "text": "It is a psalm of David.",
      "indices": [
       12,
       13,
@@ -47,7 +47,7 @@
    "scripture": "I will give thanks to the LORD with all my heart; I will recount all Your wonders.",
    "lines": [
     {
-     "text": "The psalm says, “I will give thanks to the LORD with all my heart” — in Hebrew, “ʾôdeh YHWH,” the same words as “I will thank the LORD for His righteousness” (7:17), “bekol-libbî,” with all my heart. Not part of him, but the whole of him, gives thanks.",
+     "text": "David will give thanks to the LORD with all his heart.",
      "indices": [
       0,
       1,
@@ -63,7 +63,7 @@
      ]
     },
     {
-     "text": "The psalm says, “I will recount all Your wonders.” — in Hebrew, “ʾăsapperāh,” let me tell them over, count them out one by one, “kol-niplʾôtêkā,” all Your wonders, the things too great to be done by anyone else. Thanks becomes a story told to others.",
+     "text": "David will recount, tell again, all the LORD's wonders.",
      "indices": [
       11,
       12,
@@ -82,7 +82,7 @@
    "scripture": "I will be glad and rejoice in You; I will sing praise to Your name, O Most High.",
    "lines": [
     {
-     "text": "The psalm says, “I will be glad and rejoice in You” — in Hebrew, “ʾeśmeḥāh,” let me be glad, from the same root as “You have filled my heart with more joy” (4:7), “weʾeʿeltsāh bāk,” and let me leap for joy in You, the same word as “that those who love Your name may rejoice in You” (5:11). His joy is not in the win itself but “in You.”",
+     "text": "David will be glad and rejoice in God.",
      "indices": [
       0,
       1,
@@ -95,7 +95,7 @@
      ]
     },
     {
-     "text": "The psalm says, “I will sing praise to Your name, O Most High.” — in Hebrew, “ʾăzammerāh shimkā ʿelyôn,” let me make music to Your name, Most High, the same words as “sing praise to the name of the LORD Most High” (7:17). Psalm 7 ended with this promise; Psalm 9 keeps it.",
+     "text": "David will sing praise to God's name.",
      "indices": [
       8,
       9,
@@ -103,7 +103,12 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "God is the Most High.",
+     "indices": [
       15,
       16,
       17
@@ -118,19 +123,19 @@
    "scripture": "When my enemies retreat, they stumble and perish before You.",
    "lines": [
     {
-     "text": "The psalm says, “When my enemies retreat” — in Hebrew, “beshûb-ʾôyebay ʾāḥôr,” when my enemies turn backward, the same words “my enemies” and “turn back” as “All my enemies will be ashamed and dismayed; they will turn back in sudden disgrace” (6:10). What Psalm 6 hoped for, Psalm 9 sees.",
+     "text": "When David's enemies retreat, they stumble.",
      "indices": [
       0,
       1,
       2,
-      3
+      3,
+      4,
+      5
      ]
     },
     {
-     "text": "The psalm says, “they stumble and perish before You.” — in Hebrew, “yikkāshelû,” their legs give way, “weyōʾbedû,” and they are lost, the same word as “but the way of the wicked will perish” (1:6), “mippānêkā,” from before Your face. They do not fall because of the singer’s strength; they fall in front of the LORD.",
+     "text": "They perish before God.",
      "indices": [
-      4,
-      5,
       6,
       7,
       8,
@@ -146,7 +151,7 @@
    "scripture": "For You have upheld my just cause; You sit on Your throne judging righteously.",
    "lines": [
     {
-     "text": "The psalm says, “For You have upheld my just cause” — in Hebrew, “kî-ʿāśîtā mishpāṭî wedînî,” for You have done my justice and my case; “mishpāṭ” is the same word as “Awake, my God, and ordain judgment” (7:6), and “dîn” is from the same root as “The LORD judges the peoples” (7:8). In Psalm 7 he asked for a ruling; here it is told as done.",
+     "text": "God has upheld David's just cause.",
      "indices": [
       0,
       1,
@@ -158,7 +163,7 @@
      ]
     },
     {
-     "text": "The psalm says, “You sit on Your throne judging righteously.” — in Hebrew, “yāshabtā lekissēʾ,” You have sat down on the throne, the same root as “The One enthroned in heaven laughs” (2:4), “shôpēṭ tsedeq,” a judge of what is right, the same words as “God is a righteous judge” (7:11). The Judge has taken His seat.",
+     "text": "God sits on His throne judging righteously.",
      "indices": [
       7,
       8,
@@ -178,7 +183,7 @@
    "scripture": "You have rebuked the nations; You have destroyed the wicked; You have erased their name forever and ever.",
    "lines": [
     {
-     "text": "The psalm says, “You have rebuked the nations” — in Hebrew, “gāʿartā gôyim,” You have shouted down the nations, the same word “nations” as “Why do the nations rage” (2:1). The nations that raged are silenced by one rebuke.",
+     "text": "God has rebuked the nations.",
      "indices": [
       0,
       1,
@@ -188,7 +193,7 @@
      ]
     },
     {
-     "text": "The psalm says, “You have destroyed the wicked” — in Hebrew, “ʾibbadtā rāshāʿ,” You have made the wicked one perish, the same root as “they stumble and perish before You” (9:3) and “but the way of the wicked will perish” (1:6). What Psalm 1 said would happen is told here as done.",
+     "text": "God has destroyed the wicked.",
      "indices": [
       5,
       6,
@@ -198,7 +203,7 @@
      ]
     },
     {
-     "text": "The psalm says, “You have erased their name forever and ever.” — in Hebrew, “shemām māḥîtā,” their name You have wiped out, as writing is rubbed off, “leʿôlām wāʿed,” for all time and beyond. The LORD’s name is majestic in all the earth (8:1); the name of those who fight Him is wiped away.",
+     "text": "God has erased their name forever and ever.",
      "indices": [
       10,
       11,
@@ -219,7 +224,7 @@
    "scripture": "The enemy has come to eternal ruin, and You have uprooted their cities; the very memory of them has vanished.",
    "lines": [
     {
-     "text": "The psalm says, “The enemy has come to eternal ruin” — in Hebrew, “hāʾôyēb tammû ḥorābôt lānetsaḥ,” the enemy — finished, ruins for good; “tammû” is from the same root as “according to my righteousness and integrity” (7:8), whole, complete. The enemy’s end is complete.",
+     "text": "The enemy has come to eternal ruin.",
      "indices": [
       0,
       1,
@@ -231,7 +236,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and You have uprooted their cities” — in Hebrew, “weʿārîm nātashtā,” and cities You have torn out, as a plant is pulled up by the roots. Not only the people, but the places they built, are pulled up.",
+     "text": "God has uprooted their cities.",
      "indices": [
       7,
       8,
@@ -242,7 +247,7 @@
      ]
     },
     {
-     "text": "The psalm says, “the very memory of them has vanished.” — in Hebrew, “ʾābad zikrām hēmmāh,” lost is the memory of them — them!, “ʾābad” from the same root as “You have destroyed the wicked” (9:5), and “zēker,” memory, the same word as “For there is no mention of You in death” (6:5). God keeps small man in mind (8:4); the enemy of God is not remembered at all.",
+     "text": "The very memory of them has vanished.",
      "indices": [
       13,
       14,
@@ -262,7 +267,7 @@
    "scripture": "But the LORD abides forever; He has established His throne for judgment.",
    "lines": [
     {
-     "text": "The psalm says, “But the LORD abides forever” — in Hebrew, “waYHWH leʿôlām yēshēb,” but the LORD sits forever, the same word as “You sit on Your throne judging righteously” (9:4), and “leʿôlām,” forever, the same word as “You have erased their name forever and ever” (9:5). The enemy’s name is gone forever; the LORD sits forever.",
+     "text": "The LORD abides forever.",
      "indices": [
       0,
       1,
@@ -272,7 +277,7 @@
      ]
     },
     {
-     "text": "The psalm says, “He has established His throne for judgment.” — in Hebrew, “kônēn lammishpāṭ kisʾô,” He has set firm His throne for justice, the same root as “the moon and the stars, which You have set in place” (8:3). The One who fixed the stars has fixed His seat of judgment just as firmly.",
+     "text": "He has established His throne for judgment.",
      "indices": [
       5,
       6,
@@ -292,7 +297,7 @@
    "scripture": "He judges the world with justice; He governs the people with equity.",
    "lines": [
     {
-     "text": "The psalm says, “He judges the world with justice” — in Hebrew, “wehûʾ yishpōṭ-tēbēl,” and He Himself will judge the world, all the lived-in land, “betsedeq,” in rightness, the same word as “You sit on Your throne judging righteously” (9:4). His judging reaches the whole inhabited earth.",
+     "text": "He judges the world with justice.",
      "indices": [
       0,
       1,
@@ -303,7 +308,7 @@
      ]
     },
     {
-     "text": "The psalm says, “He governs the people with equity.” — in Hebrew, “yādîn leʾummîm,” He will judge the peoples, the same words as “The LORD judges the peoples” (7:8) and “Let the assembled peoples gather around You” (7:7), “bemêshārîm,” with straightness, the same root as “who saves the upright in heart” (7:10). He judges every people by the same straight line.",
+     "text": "He governs the people with equity, with fairness.",
      "indices": [
       6,
       7,
@@ -322,7 +327,7 @@
    "scripture": "The LORD is a refuge for the oppressed, a stronghold in times of trouble.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD is a refuge for the oppressed” — in Hebrew, “wîhî YHWH misgāb laddāk,” and may the LORD be a high fortress for the crushed one. “Misgāb” is a high place out of reach of attack; “dak” is someone pressed down and broken. The Judge of the world is also the safe height for the one who is crushed.",
+     "text": "The LORD is a refuge for the oppressed.",
      "indices": [
       0,
       1,
@@ -335,7 +340,7 @@
      ]
     },
     {
-     "text": "The psalm says, “a stronghold in times of trouble.” — in Hebrew, “misgāb,” the same word again, “leʿittôt batstsārāh,” for times of tight distress, from the same root as “You have relieved my distress” (4:1). He says the word twice: a high fortress, a high fortress.",
+     "text": "He is a stronghold in times of trouble.",
      "indices": [
       8,
       9,
@@ -354,7 +359,7 @@
    "scripture": "Those who know Your name trust in You, for You, O LORD, have not forsaken those who seek You.",
    "lines": [
     {
-     "text": "The psalm says, “Those who know Your name trust in You” — in Hebrew, “weyibṭeḥû bekā,” and they will trust in You, the same word as “and trust in the LORD” (4:5), “yôdeʿê shemekā,” those who know Your name, from the same root as “For the LORD guards the path of the righteous” (1:6), where the Hebrew says the LORD “knows.” To know who He is, is to lean on Him.",
+     "text": "Those who know God's name trust in Him.",
      "indices": [
       0,
       1,
@@ -367,7 +372,7 @@
      ]
     },
     {
-     "text": "The psalm says, “for You, O LORD, have not forsaken those who seek You.” — in Hebrew, “kî lōʾ-ʿāzabtā,” for You have not let go of, “dōreshêkā,” those who seek You out. The reason to trust is what He has already done: He has never let go of one who looked for Him.",
+     "text": "The LORD has not forsaken those who seek Him.",
      "indices": [
       8,
       9,
@@ -391,13 +396,18 @@
    "scripture": "Sing praises to the LORD, who dwells in Zion; proclaim His deeds among the nations.",
    "lines": [
     {
-     "text": "The psalm says, “Sing praises to the LORD, who dwells in Zion” — in Hebrew, “zammerû,” make music, all of you, the same root as “I will sing praise to Your name” (9:2), “yōshēb tsiyyôn,” the One sitting in Zion, the same word as “But the LORD abides forever” (9:7), and Zion as in “I have installed My King on Zion” (2:6). One voice’s song becomes a call for everyone to sing.",
+     "text": "Sing praises to the LORD.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "The LORD dwells in Zion.",
+     "indices": [
       5,
       6,
       7,
@@ -405,7 +415,7 @@
      ]
     },
     {
-     "text": "The psalm says, “proclaim His deeds among the nations.” — in Hebrew, “haggîdû bāʿammîm ʿălîlôtāyw,” make known among the peoples His mighty acts. The nations were rebuked (9:5); now they are to be told what the LORD has done.",
+     "text": "Proclaim His deeds among the nations.",
      "indices": [
       9,
       10,
@@ -424,7 +434,7 @@
    "scripture": "For the Avenger of bloodshed remembers; He does not ignore the cry of the afflicted.",
    "lines": [
     {
-     "text": "The psalm says, “For the Avenger of bloodshed remembers” — in Hebrew, “kî-dōrēsh dāmîm,” for the One who seeks out blood, the same word as “those who seek You” (9:10), and “dāmîm,” blood that was shed, as in “the LORD abhors the man of bloodshed and deceit” (5:6), “ʾôtām zākār,” them He has remembered, the same root as “what is man that You are mindful of him” (8:4). The humble seek Him; He seeks out every life taken wrongly.",
+     "text": "The Avenger of bloodshed remembers.",
      "indices": [
       0,
       1,
@@ -435,7 +445,7 @@
      ]
     },
     {
-     "text": "The psalm says, “He does not ignore the cry of the afflicted.” — in Hebrew, “lōʾ-shākaḥ,” He has not forgotten, “tsaʿăqat ʿăniyyîm,” the scream of the poor and pressed-down. The memory of the enemy has vanished (9:6); the cry of the poor has not been forgotten.",
+     "text": "He does not ignore the cry of the afflicted.",
      "indices": [
       6,
       7,
@@ -458,14 +468,19 @@
    "scripture": "Be merciful to me, O LORD; see how my enemies afflict me! Lift me up from the gates of death, that I may declare all Your praises— that within the gates of Daughter Zion I may rejoice in Your salvation.",
    "lines": [
     {
-     "text": "The psalm says, “Be merciful to me, O LORD; see how my enemies afflict me!” — in Hebrew, “ḥonnēnî YHWH,” bend down to me in kindness, LORD, the same word as “Be merciful to me, O LORD, for I am frail” (6:2), “reʾēh ʿonyî missōneʾāy,” see my misery from those who hate me. The song of thanks turns into a prayer: the God who hears the afflicted (9:12) is asked to look at this one.",
+     "text": "David asks the LORD to be merciful to him.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "David asks the LORD to see how his enemies afflict him.",
+     "indices": [
       6,
       7,
       8,
@@ -475,7 +490,7 @@
      ]
     },
     {
-     "text": "The psalm says, “Lift me up from the gates of death” — in Hebrew, “merômemî,” You who lift me high, “mishshaʿărê māwet,” from the gates of death, the same word “death” as “For there is no mention of You in death” (6:5). Death is pictured as a city with gates, and he is standing at them.",
+     "text": "David asks the LORD to lift him up from the gates of death.",
      "indices": [
       12,
       13,
@@ -488,7 +503,7 @@
      ]
     },
     {
-     "text": "The psalm says, “that I may declare all Your praises that within the gates of Daughter Zion” — in Hebrew, “ʾăsapperāh,” let me tell over, the same word as “I will recount all Your wonders” (9:1), “bshaʿărê bat-tsiyyôn,” in the gates of Daughter Zion, Zion named as a daughter. Lifted from the gates of death, he would stand in the gates of Zion and praise.",
+     "text": "Then David may declare all the LORD's praises.",
      "indices": [
       20,
       21,
@@ -496,19 +511,26 @@
       23,
       24,
       25,
-      26,
+      26
+     ]
+    },
+    {
+     "text": "Daughter Zion means the people of Zion.",
+     "indices": [
+      32,
+      33
+     ]
+    },
+    {
+     "text": "Then within the gates of Daughter Zion David may rejoice in the LORD's salvation.",
+     "indices": [
       27,
       28,
       29,
       30,
       31,
       32,
-      33
-     ]
-    },
-    {
-     "text": "The psalm says, “I may rejoice in Your salvation.” — in Hebrew, “ʾāgîlāh,” let me rejoice, the same word as “and rejoice with trembling” (2:11), “bîshûʿātekā,” in Your saving, the same word as “Salvation belongs to the LORD” (3:8). His joy is in being saved by Him.",
-     "indices": [
+      33,
       34,
       35,
       36,
@@ -526,7 +548,7 @@
    "scripture": "The nations have fallen into a pit of their making; their feet are caught in the net they have hidden.",
    "lines": [
     {
-     "text": "The psalm says, “The nations have fallen into a pit of their making” — in Hebrew, “ṭābeʿû gôyim,” the nations have sunk down, “beshaḥat ʿāśû,” into the pit they made, the same word “pit” as “he has fallen into a pit of his own making” (7:15). What was true of one wicked man in Psalm 7 is true of whole nations here.",
+     "text": "The nations have fallen into a pit of their own making.",
      "indices": [
       0,
       1,
@@ -541,7 +563,7 @@
      ]
     },
     {
-     "text": "The psalm says, “their feet are caught in the net they have hidden.” — in Hebrew, “berēshet-zû ṭāmānû,” in the net that they hid, “nilkedāh raglām,” their own foot is caught. The trap set in secret for others closed on the one who set it.",
+     "text": "Their feet are caught in the net they have hidden.",
      "indices": [
       10,
       11,
@@ -565,7 +587,7 @@
    "scripture": "The LORD is known by the justice He brings; the wicked are ensnared by the work of their hands. Higgaion Selah The wicked will return to Sheol— all the nations who forget God.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD is known by the justice He brings” — in Hebrew, “nôdaʿ YHWH,” the LORD has made Himself known, “mishpāṭ ʿāśāh,” He has done justice, the same words as “For You have upheld my just cause” (9:4). People come to know who He is by watching what He does.",
+     "text": "The LORD is known by the justice He brings.",
      "indices": [
       0,
       1,
@@ -579,7 +601,7 @@
      ]
     },
     {
-     "text": "The psalm says, “the wicked are ensnared by the work of their hands.” — in Hebrew, “bepōʿal kappāyw,” by the doing of his own palms, from the same root as “You hate all workers of iniquity” (5:5), “nôqēsh rāshāʿ,” the wicked is caught in a noose. His own hands made the trap that holds him.",
+     "text": "The wicked are ensnared, trapped, by the work of their hands.",
      "indices": [
       9,
       10,
@@ -594,19 +616,20 @@
      ]
     },
     {
-     "text": "The psalm says, “Higgaion” — in Hebrew, “higgāyôn,” from the same root as “and on His law he meditates day and night” (1:2), a low murmuring. Its meaning here is not known for sure; it may be a musical mark, a quiet sound, or a call to think it over.",
+     "text": "Higgaion and Selah are words about the music.",
      "indices": [
-      19
-     ]
-    },
-    {
-     "text": "The psalm says, “Selah” — “selāh,” a word whose meaning is not known for sure, often taken as a pause. Here it comes right after the wicked are caught in their own trap.",
-     "indices": [
+      19,
       20
      ]
     },
     {
-     "text": "The psalm says, “The wicked will return to Sheol” — in Hebrew, “yāshûbû reshāʿîm lishʾôlāh,” the wicked will turn back to Sheol, the place of the dead, the same word as “who can praise You from Sheol?” (6:5). The enemies turned back before the LORD (9:3); their road turns back down to the grave.",
+     "text": "Sheol is the place of the dead.",
+     "indices": [
+      26
+     ]
+    },
+    {
+     "text": "The wicked will return to Sheol.",
      "indices": [
       21,
       22,
@@ -617,7 +640,7 @@
      ]
     },
     {
-     "text": "The psalm says, “all the nations who forget God.” — in Hebrew, “kol-gôyim shekēḥê ʾĕlōhîm,” all the nations forgetful of God, from the same root as “He does not ignore the cry of the afflicted” (9:12). God has not forgotten the poor; these nations have forgotten God.",
+     "text": "All the nations who forget God will return to Sheol.",
      "indices": [
       27,
       28,
@@ -636,7 +659,7 @@
    "scripture": "For the needy will not always be forgotten; nor the hope of the oppressed forever dashed.",
    "lines": [
     {
-     "text": "The psalm says, “For the needy will not always be forgotten” — in Hebrew, “kî lōʾ lānetsaḥ yishshākaḥ ʾebyôn,” for not forever will the poor man be forgotten; “lānetsaḥ” is the same word as “The enemy has come to eternal ruin” (9:6), and the verb is the same root as “all the nations who forget God” (9:17). The enemy is finished for good; the poor is not forgotten for good.",
+     "text": "The needy will not always be forgotten.",
      "indices": [
       0,
       1,
@@ -649,7 +672,7 @@
      ]
     },
     {
-     "text": "The psalm says, “nor the hope of the oppressed forever dashed.” — in Hebrew, hope is “tiqwat,” a cord, something to hold on to, “ʿănāwîm,” of the lowly and pressed-down, “tōʾbad lāʿad,” will be lost forever, the same root as “the very memory of them has vanished” (9:6). The wicked’s memory is lost; the lowly’s hope is not.",
+     "text": "The hope of the oppressed will not be forever dashed.",
      "indices": [
       8,
       9,
@@ -670,12 +693,17 @@
    "scripture": "Rise up, O LORD, do not let man prevail; let the nations be judged in Your presence.",
    "lines": [
     {
-     "text": "The psalm says, “Rise up, O LORD, do not let man prevail” — in Hebrew, “qûmāh YHWH,” the same words as “Arise, O LORD, in Your anger” (7:6), “ʾal-yāʿōz ʾĕnôsh,” let not mortal man be strong, from the same root as “You have ordained praise” (8:2), where the Hebrew “ʿōz” means strength, and “ʾĕnôsh” the same word as “what is man that You are mindful of him” (8:4). Weak, mortal man should not be allowed to act strong against God.",
+     "text": "David asks the LORD to rise up.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "David asks the LORD not to let man prevail.",
+     "indices": [
       4,
       5,
       6,
@@ -684,7 +712,7 @@
      ]
     },
     {
-     "text": "The psalm says, “let the nations be judged in Your presence.” — in Hebrew, “yishshāpeṭû gôyim ʿal-pānêkā,” let the nations be judged before Your face, the same root as “He judges the world with justice” (9:8). He asks for what he has already sung of.",
+     "text": "David asks that the nations be judged in the LORD's presence.",
      "indices": [
       9,
       10,
@@ -705,7 +733,7 @@
    "scripture": "Lay terror upon them, O LORD; let the nations know they are but men. Selah",
    "lines": [
     {
-     "text": "The psalm says, “Lay terror upon them, O LORD” — in Hebrew, “shîtāh YHWH môrāh lāhem,” put, LORD, a fear on them, the same root as “You have placed everything under his feet” (8:6). The One who put the world under man’s feet is asked to put fear on the proud.",
+     "text": "David asks the LORD to lay terror upon them.",
      "indices": [
       0,
       1,
@@ -716,11 +744,7 @@
      ]
     },
     {
-     "text": "Readers differ: the Hebrew letters of “môrāh,” fear, are very close to “môreh,” a teacher, and some read “set a teacher over them”; most read “terror,” as the English does. What is plain: he asks the LORD to bring the nations to learn something.",
-     "indices": []
-    },
-    {
-     "text": "The psalm says, “let the nations know they are but men.” — in Hebrew, “yēdeʿû gôyim,” let the nations know, the same root as “The LORD is known by the justice He brings” (9:16), “ʾĕnôsh hēmmāh,” mortal men are they, the same word as “do not let man prevail” (9:19). The nations that raged against God (2:1) must learn that they are only weak humans.",
+     "text": "David asks that the nations know they are only men.",
      "indices": [
       6,
       7,
@@ -729,12 +753,7 @@
       10,
       11,
       12,
-      13
-     ]
-    },
-    {
-     "text": "The psalm says, “Selah” — “selāh,” a word whose meaning is not known for sure, often taken as a pause. The psalm ends on that pause, with the nations reminded that they are only men.",
-     "indices": [
+      13,
       14
      ]
     }

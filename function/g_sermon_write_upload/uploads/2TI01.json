@@ -9,14 +9,25 @@
    "scripture": "Paul, an apostle of Christ Jesus by the will of God, according to the promise of life in Christ Jesus, To Timothy, my beloved child: Grace, mercy, and peace from God the Father and Christ Jesus our Lord.",
    "lines": [
     {
-     "text": "Paul wrote this letter as an apostle of Christ Jesus by the will of God.",
+     "text": "An apostle is someone sent out by Christ.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "Paul is an apostle of Christ Jesus.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Paul is an apostle by the will of God.",
+     "indices": [
       6,
       7,
       8,
@@ -25,7 +36,7 @@
      ]
     },
     {
-     "text": "Paul was sent to tell of the promised life that is in Christ Jesus.",
+     "text": "God promised life in Christ Jesus.",
      "indices": [
       11,
       12,
@@ -39,45 +50,58 @@
      ]
     },
     {
-     "text": "Paul wrote to Timothy, Paul's dear child.",
+     "text": "Paul wrote to Timothy.",
      "indices": [
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "Timothy is Paul's dearly loved child.",
+     "indices": [
       22,
       23,
       24
      ]
     },
     {
-     "text": "Paul wrote, “Grace, mercy and peace from God the Father and Christ Jesus our Lord.”",
+     "text": "Grace is God's kindness we do not earn.",
+     "indices": [
+      25
+     ]
+    },
+    {
+     "text": "Mercy is kindness to someone in need.",
+     "indices": [
+      26
+     ]
+    },
+    {
+     "text": "Paul wished him grace, mercy and peace.",
      "indices": [
       25,
       26,
       27,
-      28,
+      28
+     ]
+    },
+    {
+     "text": "They come from God the Father.",
+     "indices": [
       29,
       30,
       31,
-      32,
+      32
+     ]
+    },
+    {
+     "text": "They come from Christ Jesus our Lord.",
+     "indices": [
       33,
       34,
       35,
       36,
       37
-     ]
-    },
-    {
-     "text": "Grace, mercy and peace come from the Father and the Son together: the Son is God.",
-     "indices": [
-      29,
-      32,
-      34
-     ]
-    },
-    {
-     "text": "Many read this as Paul's last letter, written from prison in Rome shortly before Paul's death.",
-     "indices": [
-      0
      ]
     }
    ]
@@ -89,18 +113,26 @@
    "scripture": "I thank God, whom I serve with a clear conscience as did my forefathers, as I constantly remember you night and day in my prayers.",
    "lines": [
     {
-     "text": "Paul wrote, “I thank God, whom I serve with a clean conscience, as my ancestors did.”",
+     "text": "Your conscience tells you what is right and wrong.",
      "indices": [
-      0,
-      1,
-      2,
+      9
+     ]
+    },
+    {
+     "text": "Paul serves God with a clear conscience.",
+     "indices": [
       3,
       4,
       5,
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "Paul's forefathers served God too.",
+     "indices": [
       10,
       11,
       12,
@@ -108,7 +140,7 @@
      ]
     },
     {
-     "text": "Paul wrote, “I remember you constantly in my prayers, night and day.”",
+     "text": "Paul remembers Timothy in his prayers night and day.",
      "indices": [
       14,
       15,
@@ -124,10 +156,11 @@
      ]
     },
     {
-     "text": "Paul served the same God as Israel's faithful ancestors: faith in Jesus fulfills that faith, not replaces it with another God.",
+     "text": "Paul thanks God.",
      "indices": [
-      2,
-      13
+      0,
+      1,
+      2
      ]
     }
    ]
@@ -139,7 +172,14 @@
    "scripture": "Recalling your tears, I long to see you so that I may be filled with joy.",
    "lines": [
     {
-     "text": "Paul wrote, “I remember your tears.”",
+     "text": "Timothy shed tears.",
+     "indices": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Paul remembers Timothy's tears.",
      "indices": [
       0,
       1,
@@ -147,13 +187,18 @@
      ]
     },
     {
-     "text": "Paul wrote, “I long to see you, so that I may be filled with joy.”",
+     "text": "Paul longs to see Timothy.",
      "indices": [
       3,
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Then Paul will be filled with joy.",
+     "indices": [
       8,
       9,
       10,
@@ -162,12 +207,6 @@
       13,
       14,
       15
-     ]
-    },
-    {
-     "text": "Many read Timothy's tears as from their last parting; godly love is not ashamed to weep.",
-     "indices": [
-      2
      ]
     }
    ]
@@ -179,27 +218,38 @@
    "scripture": "I am reminded of your sincere faith, which first dwelt in your grandmother Lois and your mother Eunice, and I am convinced is in you as well.",
    "lines": [
     {
-     "text": "Paul wrote, “I am reminded of your sincere faith.”",
+     "text": "Lois is Timothy's grandmother.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6
+      11,
+      12,
+      13
      ]
     },
     {
-     "text": "That faith lived first in Timothy's grandmother Lois and Timothy's mother Eunice.",
+     "text": "Eunice is Timothy's mother.",
      "indices": [
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Sincere faith lived first in Lois.",
+     "indices": [
+      5,
+      6,
       7,
       8,
       9,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Sincere faith lived in Eunice.",
+     "indices": [
       14,
       15,
       16,
@@ -207,7 +257,7 @@
      ]
     },
     {
-     "text": "Paul wrote, “I am sure that faith lives in you too.”",
+     "text": "Paul is sure this faith is in Timothy too.",
      "indices": [
       18,
       19,
@@ -221,16 +271,15 @@
      ]
     },
     {
-     "text": "Sincere = anypokritos — without hypocrisy, not wearing a mask.",
+     "text": "Paul is reminded of Timothy's sincere faith.",
      "indices": [
-      5
-     ]
-    },
-    {
-     "text": "Faith passed down through a family is a gift; still, each person must believe for themselves.",
-     "indices": [
-      9,
-      24
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
      ]
     }
    ]
@@ -242,30 +291,7 @@
    "scripture": "For this reason I remind you to fan into flame the gift of God, which is in you through the laying on of my hands.",
    "lines": [
     {
-     "text": "Paul wrote, “So I remind you to fan into flame the gift of God that is in you.”",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17
-     ]
-    },
-    {
-     "text": "Timothy received this gift when Paul laid hands on Timothy.",
+     "text": "Paul laid his hands on Timothy.",
      "indices": [
       18,
       19,
@@ -277,17 +303,31 @@
      ]
     },
     {
-     "text": "Fan into flame = anazōpyreō — to stir up a fire that is still burning; a gift from God grows when it is used.",
+     "text": "Through it, the gift of God is in Timothy.",
      "indices": [
-      7,
-      8,
-      9
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
      ]
     },
     {
-     "text": "Gift = charisma — a gift of grace from God, given for serving others.",
+     "text": "So Paul reminds Timothy to fan the gift into flame, like stirring up a fire.",
      "indices": [
-      11
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
      ]
     }
    ]
@@ -299,7 +339,7 @@
    "scripture": "For God has not given us a spirit of fear, but of power, love, and self-control.",
    "lines": [
     {
-     "text": "God did not give us a spirit of cowardice.",
+     "text": "God has not given us a spirit of fear.",
      "indices": [
       0,
       1,
@@ -314,32 +354,23 @@
      ]
     },
     {
-     "text": "God gave us a spirit of power, love and a sound mind.",
+     "text": "God has given us a spirit of power.",
      "indices": [
       10,
       11,
-      12,
-      13,
+      12
+     ]
+    },
+    {
+     "text": "God has given us a spirit of love.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "God has given us a spirit of self-control.",
+     "indices": [
       14,
-      15,
-      16
-     ]
-    },
-    {
-     "text": "Fear = deilia — timidity, shrinking back from what God calls us to.",
-     "indices": [
-      9
-     ]
-    },
-    {
-     "text": "Many read “spirit” here as the Holy Spirit, who gives power, love and self-control.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "Self-control = sōphronismos — a disciplined, clear mind.",
-     "indices": [
       15,
       16
      ]
@@ -353,7 +384,13 @@
    "scripture": "So do not be ashamed of the testimony of our Lord, or of me, His prisoner. Instead, join me in suffering for the gospel by the power of God.",
    "lines": [
     {
-     "text": "Paul wrote, “So do not be ashamed of the testimony about our Lord.”",
+     "text": "Testimony is what someone tells is true.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "Do not be ashamed of the testimony about our Lord.",
      "indices": [
       0,
       1,
@@ -369,17 +406,22 @@
      ]
     },
     {
-     "text": "Paul wrote, “Do not be ashamed of me, the Lord's prisoner.”",
+     "text": "Paul is the Lord's prisoner.",
      "indices": [
-      11,
-      12,
-      13,
       14,
       15
      ]
     },
     {
-     "text": "Paul wrote, “Instead, share in suffering for the good news, by the power of God.”",
+     "text": "Do not be ashamed of Paul.",
+     "indices": [
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Join Paul in suffering for the gospel.",
      "indices": [
       16,
       17,
@@ -388,26 +430,16 @@
       20,
       21,
       22,
-      23,
+      23
+     ]
+    },
+    {
+     "text": "Suffer by the power of God.",
+     "indices": [
       24,
       25,
       26,
       27,
-      28
-     ]
-    },
-    {
-     "text": "Paul was a prisoner of the Lord, not of Rome: Jesus held Paul's life, not Caesar.",
-     "indices": [
-      14,
-      15
-     ]
-    },
-    {
-     "text": "Suffering for the gospel is carried by God's power, not by our own strength.",
-     "indices": [
-      20,
-      26,
       28
      ]
     }
@@ -420,12 +452,17 @@
    "scripture": "He has saved us and called us to a holy calling, not because of our works, but by His own purpose and by the grace He granted us in Christ Jesus before time began.",
    "lines": [
     {
-     "text": "God saved us and called us with a holy calling.",
+     "text": "God has saved us.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "God has called us to a holy calling.",
+     "indices": [
       4,
       5,
       6,
@@ -436,7 +473,7 @@
      ]
     },
     {
-     "text": "God did this not because of our works.",
+     "text": "He did not do it because of our works.",
      "indices": [
       11,
       12,
@@ -446,13 +483,18 @@
      ]
     },
     {
-     "text": "God did this because of God's own purpose and grace.",
+     "text": "He did it by His own purpose.",
      "indices": [
       16,
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "He did it by His grace.",
+     "indices": [
       21,
       22,
       23,
@@ -460,22 +502,12 @@
      ]
     },
     {
-     "text": "God gave us this grace in Christ Jesus before the ages began.",
+     "text": "He gave us this grace in Christ Jesus before time began.",
      "indices": [
       25,
       26,
       27,
       28,
-      29,
-      30,
-      31,
-      32,
-      33
-     ]
-    },
-    {
-     "text": "Grace given “in Christ Jesus before time began” means the Son was there before creation: Jesus is eternal God.",
-     "indices": [
       29,
       30,
       31,
@@ -493,7 +525,24 @@
    "scripture": "And now He has revealed this grace through the appearing of our Savior, Christ Jesus, who has abolished death and illuminated the way to life and immortality through the gospel, to which I was appointed as a preacher, an apostle, and a teacher.",
    "lines": [
     {
-     "text": "Now this grace has been revealed through the appearing of our Savior, Christ Jesus.",
+     "text": "Christ Jesus is our Savior.",
+     "indices": [
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Christ Jesus appeared.",
+     "indices": [
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Now God has revealed this grace through the appearing of Christ Jesus.",
      "indices": [
       0,
       1,
@@ -513,7 +562,7 @@
      ]
     },
     {
-     "text": "Christ Jesus destroyed death.",
+     "text": "Christ Jesus has abolished death.",
      "indices": [
       15,
       16,
@@ -522,7 +571,13 @@
      ]
     },
     {
-     "text": "Through the good news, Christ Jesus brought life and immortality to light.",
+     "text": "Immortality is life that never dies.",
+     "indices": [
+      26
+     ]
+    },
+    {
+     "text": "He has shined light on the way to life and immortality.",
      "indices": [
       19,
       20,
@@ -531,14 +586,19 @@
       23,
       24,
       25,
-      26,
+      26
+     ]
+    },
+    {
+     "text": "He did this through the gospel.",
+     "indices": [
       27,
       28,
       29
      ]
     },
     {
-     "text": "Paul wrote, “For this good news I was appointed a preacher, an apostle and a teacher.”",
+     "text": "God appointed Paul to the gospel as a preacher.",
      "indices": [
       30,
       31,
@@ -547,25 +607,22 @@
       34,
       35,
       36,
-      37,
+      37
+     ]
+    },
+    {
+     "text": "God appointed Paul as an apostle.",
+     "indices": [
       38,
-      39,
+      39
+     ]
+    },
+    {
+     "text": "God appointed Paul as a teacher.",
+     "indices": [
       40,
       41,
       42
-     ]
-    },
-    {
-     "text": "Abolished = katargeō — made powerless; death still comes, but it no longer has the final word, because Jesus rose.",
-     "indices": [
-      17
-     ]
-    },
-    {
-     "text": "Paul wrote this while facing death, yet unafraid: Jesus had already defeated it.",
-     "indices": [
-      18,
-      26
      ]
     }
    ]
@@ -577,18 +634,23 @@
    "scripture": "For this reason, even though I suffer as I do, I am not ashamed; for I know whom I have believed, and I am convinced that He is able to guard what I have entrusted to Him for that day.",
    "lines": [
     {
-     "text": "Paul wrote, “That is why I suffer these things, but I am not ashamed.”",
+     "text": "Paul suffers.",
      "indices": [
-      0,
-      1,
-      2,
       3,
       4,
       5,
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "So Paul is not ashamed.",
+     "indices": [
+      0,
+      1,
+      2,
       10,
       11,
       12,
@@ -596,7 +658,7 @@
      ]
     },
     {
-     "text": "Paul wrote, “I know whom I have believed.”",
+     "text": "Paul knows whom he has believed.",
      "indices": [
       14,
       15,
@@ -608,7 +670,18 @@
      ]
     },
     {
-     "text": "Paul wrote, “I am convinced He is able to guard what I have entrusted to Him until that day.”",
+     "text": "Paul has entrusted something to Him.",
+     "indices": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "text": "Paul is sure He is able to guard it until that day.",
      "indices": [
       21,
       22,
@@ -620,32 +693,7 @@
       28,
       29,
       30,
-      31,
-      32,
-      33,
-      34,
-      35,
-      36,
       37,
-      38,
-      39
-     ]
-    },
-    {
-     "text": "Paul knew a Person, not only facts: “whom I have believed.”",
-     "indices": [
-      17
-     ]
-    },
-    {
-     "text": "Entrusted = parathēkē — a deposit left in safe keeping. Many read it as Paul's life, handed to Jesus; some read it as the gospel God entrusted to Paul.",
-     "indices": [
-      34
-     ]
-    },
-    {
-     "text": "“That day” is the day Jesus returns and judges.",
-     "indices": [
       38,
       39
      ]
@@ -659,14 +707,8 @@
    "scripture": "Hold on to the pattern of sound teaching you have heard from me, with the faith and love that are in Christ Jesus.",
    "lines": [
     {
-     "text": "Paul wrote, “Hold on to the pattern of healthy words you heard from me.”",
+     "text": "Timothy heard sound, healthy, teaching from Paul.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
       6,
       7,
       8,
@@ -677,13 +719,22 @@
      ]
     },
     {
-     "text": "Timothy was to hold it with the faith and love that are in Christ Jesus.",
+     "text": "Hold on to its pattern.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Hold on with the faith in Christ Jesus.",
      "indices": [
       13,
       14,
       15,
-      16,
-      17,
       18,
       19,
       20,
@@ -692,9 +743,9 @@
      ]
     },
     {
-     "text": "Pattern = hypotypōsis — an outline or sketch to follow; truth is held with love, not with harshness.",
+     "text": "Hold on with the love in Christ Jesus.",
      "indices": [
-      4,
+      16,
       17
      ]
     }
@@ -707,9 +758,8 @@
    "scripture": "Guard the treasure entrusted to you, with the help of the Holy Spirit who dwells in us.",
    "lines": [
     {
-     "text": "Paul wrote, “Guard the good deposit entrusted to you.”",
+     "text": "A treasure was entrusted to Timothy.",
      "indices": [
-      0,
       1,
       2,
       3,
@@ -718,12 +768,16 @@
      ]
     },
     {
-     "text": "Timothy was to guard it through the Holy Spirit, who lives in us.",
+     "text": "Guard the treasure.",
      "indices": [
-      6,
-      7,
-      8,
-      9,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "text": "The Holy Spirit lives in us.",
+     "indices": [
       10,
       11,
       12,
@@ -734,11 +788,15 @@
      ]
     },
     {
-     "text": "The same word as verse 12: Jesus guards what Paul entrusted, and Timothy guards what was entrusted to Timothy, by the Spirit's strength.",
+     "text": "Guard it with the help of the Holy Spirit.",
      "indices": [
-      0,
-      2,
-      3
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
      ]
     }
    ]
@@ -750,7 +808,16 @@
    "scripture": "You know that everyone in the Province of Asia has deserted me, including Phygelus and Hermogenes.",
    "lines": [
     {
-     "text": "Paul wrote, “You know that everyone in Asia turned away from me.”",
+     "text": "Asia was a Roman province, a region.",
+     "indices": [
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Everyone in Asia has deserted Paul.",
      "indices": [
       0,
       1,
@@ -767,26 +834,17 @@
      ]
     },
     {
-     "text": "Phygelus and Hermogenes were among them.",
+     "text": "Phygelus deserted Paul.",
      "indices": [
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Hermogenes deserted Paul.",
+     "indices": [
       14,
       15
-     ]
-    },
-    {
-     "text": "Asia here means the Roman province in what is now western Turkey, not the whole continent.",
-     "indices": [
-      6,
-      7,
-      8
-     ]
-    },
-    {
-     "text": "Paul names facts, not motives: we are not told why they left.",
-     "indices": [
-      10
      ]
     }
    ]
@@ -798,7 +856,37 @@
    "scripture": "May the Lord grant mercy to the household of Onesiphorus, because he has often refreshed me and was unashamed of my chains.",
    "lines": [
     {
-     "text": "Paul wrote, “May the Lord show mercy to the household of Onesiphorus.”",
+     "text": "Onesiphorus often refreshed Paul.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Paul was in chains.",
+     "indices": [
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Onesiphorus was not ashamed of Paul's chains.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Paul prays the Lord gives mercy to the household of Onesiphorus.",
      "indices": [
       0,
       1,
@@ -810,35 +898,6 @@
       7,
       8,
       9
-     ]
-    },
-    {
-     "text": "Onesiphorus often refreshed Paul and was not ashamed of Paul's chains.",
-     "indices": [
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21
-     ]
-    },
-    {
-     "text": "While others turned away (v15), Onesiphorus stayed: one faithful friend is a great gift.",
-     "indices": [
-      18
-     ]
-    },
-    {
-     "text": "Refreshed = anapsychō — to give breath again, to revive.",
-     "indices": [
-      14
      ]
     }
    ]
@@ -850,14 +909,19 @@
    "scripture": "Indeed, when he arrived in Rome, he searched diligently until he found me.",
    "lines": [
     {
-     "text": "When Onesiphorus came to Rome, Onesiphorus searched hard for Paul and found Paul.",
+     "text": "Onesiphorus arrived in Rome.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "He searched hard until he found Paul.",
+     "indices": [
       6,
       7,
       8,
@@ -865,13 +929,6 @@
       10,
       11,
       12
-     ]
-    },
-    {
-     "text": "Finding a prisoner in Rome took effort and courage: love goes looking for the suffering.",
-     "indices": [
-      7,
-      8
      ]
     }
    ]
@@ -883,7 +940,7 @@
    "scripture": "May the Lord grant Onesiphorus His mercy on that day. You know very well how much he ministered to me in Ephesus.",
    "lines": [
     {
-     "text": "Paul wrote, “May the Lord grant Onesiphorus to find mercy from the Lord on that day.”",
+     "text": "Paul prays the Lord gives Onesiphorus His mercy on that day.",
      "indices": [
       0,
       1,
@@ -898,14 +955,8 @@
      ]
     },
     {
-     "text": "Paul wrote, “You know very well how much Onesiphorus served in Ephesus.”",
+     "text": "Onesiphorus served Paul in Ephesus.",
      "indices": [
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
       16,
       17,
       18,
@@ -915,18 +966,14 @@
      ]
     },
     {
-     "text": "In Greek, Onesiphorus “found” Paul (v17), and Paul prays Onesiphorus will “find” mercy: God sees the one who seeks out the suffering.",
+     "text": "Timothy knows very well how much he served.",
      "indices": [
-      3,
-      6
-     ]
-    },
-    {
-     "text": "Some read Paul's prayer for the household (v16) and for “that day” as a hint that Onesiphorus had died; the text does not say.",
-     "indices": [
-      4,
-      8,
-      9
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
      ]
     }
    ]

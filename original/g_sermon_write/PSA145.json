@@ -8,12 +8,17 @@
    "scripture": "A Psalm of praise. Of David.",
    "lines": [
     {
-     "text": "The psalm’s title says, “A Psalm of praise. Of David.” — in Hebrew, “tehillāh ledāwid,” a praise of David. This is the only psalm whose title is “tehillāh,” praise, the word that gives the whole book its Hebrew name. It is also an alphabet poem: each verse begins with the next Hebrew letter. Praise from A to Z.",
+     "text": "This is a psalm of praise.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "It is by David.",
+     "indices": [
       4,
       5
      ]
@@ -27,7 +32,7 @@
    "scripture": "I will exalt You, my God and King; I will bless Your name forever and ever.",
    "lines": [
     {
-     "text": "The psalm says, “I will exalt You, my God and King; I will bless Your name forever and ever.” — in Hebrew, “ʾărômimkā ʾĕlôhay hammelek waʾăbārăkāh shimkā leʿôlām wāʿed,” I will lift You high, my God, the King, and bless Your name forever and ever. King David calls God “the King.” The earthly king bows to the true King. And his praise is not for a season. It is forever.",
+     "text": "David will exalt his God and King.",
      "indices": [
       0,
       1,
@@ -36,7 +41,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "He will bless God's name forever and ever.",
+     "indices": [
       8,
       9,
       10,
@@ -56,14 +66,19 @@
    "scripture": "Every day I will bless You, and I will praise Your name forever and ever.",
    "lines": [
     {
-     "text": "The psalm says, “Every day I will bless You, and I will praise Your name forever and ever.” — in Hebrew, “bekol-yôm ʾăbārăkekkā waʾăhalelāh shimkā leʿôlām wāʿed,” in every day I will bless You and praise Your name forever and ever. Forever starts today. Praise that lasts forever is built one day at a time.",
+     "text": "Every day David will bless God.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "He will praise God's name forever and ever.",
+     "indices": [
       6,
       7,
       8,
@@ -84,7 +99,7 @@
    "scripture": "Great is the LORD and greatly to be praised; His greatness is unsearchable.",
    "lines": [
     {
-     "text": "The psalm says, “Great is the LORD and greatly to be praised; His greatness is unsearchable.” — in Hebrew, “gādôl yhwh ûmehullāl meʾōd weligdullātô ʾên ḥēqer,” great is the LORD and much to be praised, and to His greatness there is no searching. You can never reach the end of God. However much you learn about Him, there is always more.",
+     "text": "The LORD is great and greatly to be praised.",
      "indices": [
       0,
       1,
@@ -94,7 +109,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "His greatness is unsearchable, beyond finding out.",
+     "indices": [
       9,
       10,
       11,
@@ -111,7 +131,7 @@
    "scripture": "One generation will commend Your works to the next, and will proclaim Your mighty acts— the glorious splendor of Your majesty. And I will meditate on Your wondrous works.",
    "lines": [
     {
-     "text": "The psalm says, “One generation will commend Your works to the next, and will proclaim Your mighty acts” — in Hebrew, “dôr ledôr yeshabbaḥ maʿăśêkā ûgebûrōtêkā yaggîdû,” generation to generation will praise Your works and tell Your mighty deeds. Parents tell children. Children tell their children. Faith is passed on by telling what God has done.",
+     "text": "One generation will commend, praise, God's works to the next.",
      "indices": [
       0,
       1,
@@ -121,24 +141,29 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "It will proclaim His mighty acts and the glorious splendor of His majesty.",
+     "indices": [
       9,
       10,
       11,
       12,
       13,
-      14
-     ]
-    },
-    {
-     "text": "The psalm says, “the glorious splendor of Your majesty. And I will meditate on Your wondrous works.” — in Hebrew, “hădar kebôd hôdekā wedibrê niplʾōtêkā ʾāśîḥāh,” the splendor of the glory of Your majesty, and the matters of Your wonders I will muse on. Glory, splendor, majesty: David piles up words and still falls short. So he does what he can. He thinks about God’s wonders slowly and often.",
-     "indices": [
+      14,
       15,
       16,
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "David will meditate on God's wondrous works.",
+     "indices": [
       21,
       22,
       23,
@@ -158,7 +183,7 @@
    "scripture": "They will proclaim the power of Your awesome deeds, and I will declare Your greatness.",
    "lines": [
     {
-     "text": "The psalm says, “They will proclaim the power of Your awesome deeds, and I will declare Your greatness.” — in Hebrew, “weʿĕzûz nôreʾôtêkā yōʾmērû ûgedûllōtêkā ʾăsappĕrennāh,” and the strength of Your fearsome deeds they will speak, and Your great things I will recount. Others will tell, and David will tell. Praise is meant to be a chorus, not a solo.",
+     "text": "They will proclaim the power of God's awesome deeds.",
      "indices": [
       0,
       1,
@@ -168,7 +193,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "David will declare God's greatness.",
+     "indices": [
       9,
       10,
       11,
@@ -186,7 +216,7 @@
    "scripture": "They will extol the fame of Your abundant goodness and sing joyfully of Your righteousness.",
    "lines": [
     {
-     "text": "The psalm says, “They will extol the fame of Your abundant goodness and sing joyfully of Your righteousness.” — in Hebrew, “zēker rab-ṭûbekā yabbîʿû wetsidqātekā yerannēnû,” the memory of Your great goodness they will pour out, and of Your righteousness they will shout for joy. “Nābaʿ” is to bubble up like a spring. Remembering God’s goodness makes praise overflow.",
+     "text": "They will extol, praise highly, the fame of God's abundant goodness.",
      "indices": [
       0,
       1,
@@ -196,7 +226,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "They will sing joyfully of His righteousness.",
+     "indices": [
       9,
       10,
       11,
@@ -214,17 +249,27 @@
    "scripture": "The LORD is gracious and compassionate, slow to anger and abounding in loving devotion.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD is gracious and compassionate, slow to anger and abounding in loving devotion.” — in Hebrew, “ḥannûn weraḥûm yhwh ʾerek ʾappayim ûgedol-ḥāsed,” gracious and compassionate is the LORD, long of anger and great of steadfast love. This is how God describes Himself, and Israel sang it again and again. His anger is slow. His love is huge.",
+     "text": "The LORD is gracious and compassionate.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "He is slow to anger.",
+     "indices": [
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "He abounds in loving devotion, His faithful, loyal love.",
+     "indices": [
       9,
       10,
       11,
@@ -241,14 +286,19 @@
    "scripture": "The LORD is good to all; His compassion rests on all He has made.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD is good to all; His compassion rests on all He has made.” — in Hebrew, “ṭôb-yhwh lakkōl weraḥămāyw ʿal-kol-maʿăśāyw,” good is the LORD to all, and His mercies are over all His works. Not only to Israel. Not only to good people. God’s kindness covers everything He made.",
+     "text": "The LORD is good to all.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "His compassion rests on all He has made.",
+     "indices": [
       6,
       7,
       8,
@@ -268,7 +318,7 @@
    "scripture": "All You have made will give You thanks, O LORD, and Your saints will bless You.",
    "lines": [
     {
-     "text": "The psalm says, “All You have made will give You thanks, O LORD, and Your saints will bless You.” — in Hebrew, “yôdûkā yhwh kol-maʿăśêkā waḥăsîdêkā yebārăkûkāh,” all Your works will thank You, LORD, and Your faithful ones will bless You. Creation thanks God simply by being what He made. His faithful people add their voices on purpose.",
+     "text": "All the LORD has made will give Him thanks.",
      "indices": [
       0,
       1,
@@ -279,7 +329,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "The LORD's saints, His holy people, will bless Him.",
+     "indices": [
       10,
       11,
       12,
@@ -298,7 +353,7 @@
    "scripture": "They will tell of the glory of Your kingdom and speak of Your might, to make known to men Your mighty acts and the glorious splendor of Your kingdom.",
    "lines": [
     {
-     "text": "The psalm says, “They will tell of the glory of Your kingdom and speak of Your might,” — in Hebrew, “kebôd malkûtekā yōʾmērû ûgebûrātekā yedabbērû,” the glory of Your kingdom they will speak, and of Your might they will talk. Now the theme is God’s kingdom. Those who belong to the King talk about His rule.",
+     "text": "They will tell of the glory of God's kingdom.",
      "indices": [
       0,
       1,
@@ -308,7 +363,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "They will speak of His might.",
+     "indices": [
       9,
       10,
       11,
@@ -317,7 +377,7 @@
      ]
     },
     {
-     "text": "The psalm says, “to make known to men Your mighty acts and the glorious splendor of Your kingdom.” — in Hebrew, “lehôdîaʿ libnê hāʾādām gebûrōtāyw ûkebôd hădar malkûtô,” to make known to the sons of man His mighty deeds and the glory of the splendor of His kingdom. The point of telling is that everyone may know. God’s kingdom is good news meant for all people.",
+     "text": "They will make His mighty acts known to men.",
      "indices": [
       14,
       15,
@@ -326,7 +386,12 @@
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "They will make known the glorious splendor of His kingdom.",
+     "indices": [
       22,
       23,
       24,
@@ -345,14 +410,19 @@
    "scripture": "Your kingdom is an everlasting kingdom, and Your dominion endures through all generations. The LORD is faithful in all His words and kind in all His actions.",
    "lines": [
     {
-     "text": "The psalm says, “Your kingdom is an everlasting kingdom, and Your dominion endures through all generations.” — in Hebrew, “malkûtekā malkût kol-ʿōlāmîm ûmemshaltekā bekol-dôr wādōr,” Your kingdom is a kingdom of all ages, and Your rule in every generation. Every human kingdom rises and falls. David’s too. God’s kingdom never ends.",
+     "text": "God's kingdom is an everlasting kingdom.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "His dominion, His rule, endures through all generations.",
+     "indices": [
       6,
       7,
       8,
@@ -363,7 +433,7 @@
      ]
     },
     {
-     "text": "The psalm says, “The LORD is faithful in all His words and kind in all His actions.” — in Hebrew, “neʾĕmān yhwh bekol-debārāyw weḥāsîd bekol-maʿăśāyw,” faithful is the LORD in all His words, and kind in all His works. This line is missing from most Hebrew copies, leaving a gap in the alphabet where the letter Nun belongs. An ancient Hebrew scroll and the old Greek have it, and the BSB includes it. It fills the gap perfectly.",
+     "text": "The LORD is faithful in all His words.",
      "indices": [
       13,
       14,
@@ -372,7 +442,12 @@
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "He is kind in all His actions.",
+     "indices": [
       21,
       22,
       23,
@@ -390,14 +465,19 @@
    "scripture": "The LORD upholds all who fall and lifts up all who are bowed down.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD upholds all who fall and lifts up all who are bowed down.” — in Hebrew, “sômēk yhwh lekol-hannōpelîm wezôqēp lekol-hakkepûpîm,” the LORD supports all who are falling and raises up all who are bent over. The great King of verse 13 bends down to the weakest. He catches those who stumble and straightens those bent low by sorrow.",
+     "text": "The LORD upholds all who fall.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "He lifts up all who are bowed down.",
+     "indices": [
       6,
       7,
       8,
@@ -417,7 +497,7 @@
    "scripture": "The eyes of all look to You, and You give them their food in season.",
    "lines": [
     {
-     "text": "The psalm says, “The eyes of all look to You, and You give them their food in season.” — in Hebrew, “ʿênê-kōl ʾēlêkā yeśabbērû weʾattāh nôtēn-lāhem ʾet-ʾoklām beʿittô,” the eyes of all wait for You, and You give them their food in its time. Every creature looks up, waiting, like a pet at mealtime. And God feeds them, right on time.",
+     "text": "The eyes of all look to the LORD.",
      "indices": [
       0,
       1,
@@ -425,7 +505,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "He gives them their food in season.",
+     "indices": [
       7,
       8,
       9,
@@ -445,12 +530,17 @@
    "scripture": "You open Your hand and satisfy the desire of every living thing.",
    "lines": [
     {
-     "text": "The psalm says, “You open Your hand and satisfy the desire of every living thing.” — in Hebrew, “pôtēaḥ ʾet-yādekā ûmaśbîaʿ lekol-ḥay rātsôn,” opening Your hand and satisfying every living thing with favor. God does not hand out food with a closed fist. He opens His hand wide. It is easy for Him to give, and He gives gladly.",
+     "text": "The LORD opens His hand.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "He satisfies the desire of every living thing.",
+     "indices": [
       4,
       5,
       6,
@@ -470,7 +560,7 @@
    "scripture": "The LORD is righteous in all His ways and kind in all His deeds.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD is righteous in all His ways and kind in all His deeds.” — in Hebrew, “tsaddîq yhwh bekol-derākāyw weḥāsîd bekol-maʿăśāyw,” righteous is the LORD in all His ways and kind in all His works. God is never only fair or only kind. He is both, always, in everything He does.",
+     "text": "The LORD is righteous in all His ways.",
      "indices": [
       0,
       1,
@@ -479,7 +569,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "He is kind in all His deeds.",
+     "indices": [
       8,
       9,
       10,
@@ -497,7 +592,7 @@
    "scripture": "The LORD is near to all who call on Him, to all who call out to Him in truth.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD is near to all who call on Him, to all who call out to Him in truth.” — in Hebrew, “qārôb yhwh lekol-qōreʾāyw lekōl ʾăsher yiqrāʾuhû beʾĕmet,” near is the LORD to all who call Him, to all who call Him in truth. The King of an endless kingdom is close enough to hear a whisper. All He asks is that you mean it.",
+     "text": "The LORD is near to all who call on Him.",
      "indices": [
       0,
       1,
@@ -508,7 +603,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "He is near to all who call out to Him in truth.",
+     "indices": [
       10,
       11,
       12,
@@ -529,7 +629,7 @@
    "scripture": "He fulfills the desires of those who fear Him; He hears their cry and saves them.",
    "lines": [
     {
-     "text": "The psalm says, “He fulfills the desires of those who fear Him; He hears their cry and saves them.” — in Hebrew, “retsôn-yerēʾāyw yaʿăśeh weʾet-shawʿātām yishmaʿ weyôshîʿēm,” the desire of those who fear Him He does; and their cry for help He hears and saves them. Those who fear God learn to want what He wants. He gives them that, and He comes when they cry.",
+     "text": "He fulfills the desires of those who fear Him.",
      "indices": [
       0,
       1,
@@ -539,11 +639,21 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "He hears their cry.",
+     "indices": [
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "He saves them.",
+     "indices": [
       13,
       14,
       15
@@ -558,7 +668,7 @@
    "scripture": "The LORD preserves all who love Him, but all the wicked He will destroy.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD preserves all who love Him, but all the wicked He will destroy.” — in Hebrew, “shômēr yhwh ʾet-kol-ʾōhăbāyw weʾēt kol-hārshāʿîm yashmîd,” the LORD keeps all who love Him, and all the wicked He will wipe out. God’s kindness is wide, but it is not careless. In the end He keeps those who love Him, and evil will not last. That judgment is His.",
+     "text": "The LORD preserves all who love Him.",
      "indices": [
       0,
       1,
@@ -566,7 +676,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "But He will destroy all the wicked.",
+     "indices": [
       7,
       8,
       9,
@@ -585,7 +700,7 @@
    "scripture": "My mouth will declare the praise of the LORD; let every creature bless His holy name forever and ever.",
    "lines": [
     {
-     "text": "The psalm says, “My mouth will declare the praise of the LORD; let every creature bless His holy name forever and ever.” — in Hebrew, “tehillat yhwh yedabber-pî wîbārēk kol-bāśār shēm qodshô leʿôlām wāʿed,” the praise of the LORD my mouth will speak, and let all flesh bless His holy name forever and ever. It began with one man’s praise. It ends with all flesh joining in. This opens the door to the five Hallelujah psalms that close the book.",
+     "text": "David's mouth will declare the praise of the LORD.",
      "indices": [
       0,
       1,
@@ -595,7 +710,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Let every creature bless His holy name forever and ever.",
+     "indices": [
       9,
       10,
       11,

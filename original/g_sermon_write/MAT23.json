@@ -9,7 +9,7 @@
    "scripture": "Then Jesus spoke to the crowds and to His disciples: “The scribes and Pharisees sit in Moses’ seat.",
    "lines": [
     {
-     "text": "Then Jesus spoke to the crowds and to His disciples.",
+     "text": "Jesus spoke to the crowds and to His disciples.",
      "indices": [
       0,
       1,
@@ -24,26 +24,15 @@
      ]
     },
     {
-     "text": "The scribes were teachers who copied and explained the law of God.",
+     "text": "Moses' seat is the place of teaching God's law.",
      "indices": [
-      11
-     ]
-    },
-    {
-     "text": "\"Moses' seat\" is the place of the one who teaches the law of Moses. To sit in it is to teach with his authority.",
-     "indices": [
-      14,
       15,
       16,
       17
      ]
     },
     {
-     "text": "Jesus said to the crowds and to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"The scribes and the Pharisees have sat down on the seat of Moses.\"",
+     "text": "The scribes and Pharisees sit in Moses' seat.",
      "indices": [
       10,
       11,
@@ -53,26 +42,6 @@
       15,
       16,
       17
-     ]
-    },
-    {
-     "text": "\"Seat\" is the word for the seats of those selling doves, which Jesus turned over in the temple.",
-     "indices": [
-      17
-     ]
-    },
-    {
-     "text": "Readers differ on \"have sat down\". Some say Jesus means they rightly hold the place of teachers. Others say He means they took the seat for themselves. What is plain: they teach from the law of Moses.",
-     "indices": [
-      14
-     ]
-    },
-    {
-     "text": "Jesus has silenced His questioners. Now He speaks to the crowds and His disciples about them.",
-     "indices": [
-      2,
-      5,
-      9
      ]
     }
    ]
@@ -84,11 +53,7 @@
    "scripture": "So practice and observe everything they tell you. But do not do what they do, for they do not practice what they preach.",
    "lines": [
     {
-     "text": "Jesus said to the crowds and to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"So do and keep everything they tell you. But do not do according to their works. For they say, and do not do.\"",
+     "text": "So do and keep everything they tell you.",
      "indices": [
       0,
       1,
@@ -97,14 +62,24 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Do not do what they do.",
+     "indices": [
       8,
       9,
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "They do not practice what they preach.",
+     "indices": [
       15,
       16,
       17,
@@ -112,44 +87,6 @@
       19,
       20,
       21,
-      22
-     ]
-    },
-    {
-     "text": "\"Keep\" is the word in \"keep the commandments,\" which Jesus told the rich young man.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "\"Works\" means deeds: what a person actually does.",
-     "indices": [
-      12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "Readers differ on \"everything they tell you\". Some say Jesus means all that they teach from the law of Moses. Others say He speaks with a sharp edge, before showing where their teaching fails. What is plain: their lives do not match their words.",
-     "indices": [
-      4,
-      5,
-      6
-     ]
-    },
-    {
-     "text": "Jesus already warned about \"the tradition of the elders\", which steps across God's commandment. He does not bind His disciples to that.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "A warning in love: it is easy to say the right words. God looks for words and deeds together.",
-     "indices": [
-      16,
-      17,
-      18,
-      19,
       22
      ]
     }
@@ -162,24 +99,30 @@
    "scripture": "They tie up heavy, burdensome loads and lay them on men’s shoulders, but they themselves are not willing to lift a finger to move them.",
    "lines": [
     {
-     "text": "Jesus said to the crowds and to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"They tie up heavy burdens, hard to carry, and lay them on people's shoulders. But they themselves do not want to move them with their finger.\"",
+     "text": "They tie up heavy loads.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "They lay them on people's shoulders.",
+     "indices": [
       6,
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "They will not lift a finger to move them.",
+     "indices": [
       12,
       13,
       14,
@@ -194,28 +137,6 @@
       23,
       24
      ]
-    },
-    {
-     "text": "\"Burdens\" is the word in \"For My yoke is kind, and My burden is light.\"",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "Their burdens are heavy. Jesus' burden is light.",
-     "indices": [
-      3,
-      5
-     ]
-    },
-    {
-     "text": "\"Not move them with their finger\": they will not give even the smallest help to the people who carry these loads.",
-     "indices": [
-      16,
-      17,
-      21,
-      23
-     ]
     }
    ]
   },
@@ -226,23 +147,7 @@
    "scripture": "All their deeds are done for men to see. They broaden their phylacteries and lengthen their tassels.",
    "lines": [
     {
-     "text": "Phylacteries were small boxes holding verses of the law, tied on the forehead and arm during prayer.",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "The fringe was the tassels God told Israel to wear on the corners of their garments, to remember His commands.",
-     "indices": [
-      16
-     ]
-    },
-    {
-     "text": "Jesus said to the crowds and to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"And they do all their works in order to be seen by people. For they make their phylacteries wide, and make their fringes long.\"",
+     "text": "They do all their deeds for people to see.",
      "indices": [
       0,
       1,
@@ -252,36 +157,30 @@
       5,
       6,
       7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16
-     ]
-    },
-    {
-     "text": "\"To be seen\" is the word in \"Be careful not to do your righteousness in front of people, in order to be seen by them.\"",
-     "indices": [
-      7,
       8
      ]
     },
     {
-     "text": "\"Fringe\" is the word for what the sick woman touched on Jesus' garment.",
+     "text": "Phylacteries are small boxes with Scripture in them, worn on the body.",
      "indices": [
-      16
+      12
      ]
     },
     {
-     "text": "These things were good, given by God to help His people remember. They made them bigger, so people would notice.",
+     "text": "They make their phylacteries wide.",
      "indices": [
+      9,
       10,
-      12,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "They make the tassels on their clothes long.",
+     "indices": [
+      13,
       14,
+      15,
       16
      ]
     }
@@ -295,32 +194,7 @@
    "scripture": "They love the places of honor at banquets, the chief seats in the synagogues, the greetings in the marketplaces, and the title of ‘Rabbi’ by which they are addressed.",
    "lines": [
     {
-     "text": "The first place at a meal was the seat of highest honor, nearest the host.",
-     "indices": [
-      3,
-      4,
-      5
-     ]
-    },
-    {
-     "text": "The first seats in the synagogue were the seats in front, where everyone could see who sat there.",
-     "indices": [
-      9,
-      10
-     ]
-    },
-    {
-     "text": "\"Rabbi\" means \"my great one\". People called their teachers by it, to honor them.",
-     "indices": [
-      23
-     ]
-    },
-    {
-     "text": "Jesus said to the crowds and to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"And they love the first place at the dinners, and the first seats in the synagogues, and the greetings in the marketplaces, and being called 'Rabbi' by people.\"",
+     "text": "They love the places of honor at feasts.",
      "indices": [
       0,
       1,
@@ -329,18 +203,45 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "A synagogue is a Jewish meeting house.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "They love the best seats in the synagogues.",
+     "indices": [
       8,
       9,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "They love greetings in the marketplaces.",
+     "indices": [
       14,
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "Rabbi means teacher.",
+     "indices": [
+      23
+     ]
+    },
+    {
+     "text": "They love to be called Rabbi.",
+     "indices": [
       19,
       20,
       21,
@@ -352,42 +253,6 @@
       27,
       28
      ]
-    },
-    {
-     "text": "\"Love\" is the word in \"Whoever loves father or mother more than Me is not worthy of Me.\" It is the love of what we hold dear.",
-     "indices": [
-      1
-     ]
-    },
-    {
-     "text": "\"Greetings\" is from the same family as \"As you enter the house, greet it.\"",
-     "indices": [
-      15
-     ]
-    },
-    {
-     "text": "The marketplace was the open square in a town, where people bought and sold.",
-     "indices": [
-      18
-     ]
-    },
-    {
-     "text": "\"Called\" is the word for those called to the wedding feast.",
-     "indices": [
-      21,
-      27,
-      28
-     ]
-    },
-    {
-     "text": "What they love is honor from people.",
-     "indices": [
-      1,
-      5,
-      10,
-      15,
-      23
-     ]
     }
    ]
   },
@@ -398,11 +263,7 @@
    "scripture": "But you are not to be called ‘Rabbi,’ for you have one Teacher, and you are all brothers.",
    "lines": [
     {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"But you, do not be called 'Rabbi'. For One is your Teacher, and you are all brothers.\"",
+     "text": "You are not to be called Rabbi.",
      "indices": [
       0,
       1,
@@ -411,50 +272,27 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "You have one Teacher.",
+     "indices": [
       8,
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "You are all brothers.",
+     "indices": [
       13,
       14,
       15,
       16,
       17
-     ]
-    },
-    {
-     "text": "\"Rabbi\" means \"my great one\", the name the scribes and Pharisees love to be called.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "\"Teacher\" is the word the Pharisees' disciples used for Jesus: \"Teacher, we know that You are true.\"",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "Manuscripts differ here. Some copies have a different word for \"Teacher\" in this verse. The meaning is the same: there is one Teacher.",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "\"Brothers\": Jesus said, \"whoever does the will of My Father in heaven, that one is My brother and sister and mother.\" All His disciples are one family.",
-     "indices": [
-      16,
-      17
-     ]
-    },
-    {
-     "text": "No disciple stands above the others. Each one is a learner under the one Teacher.",
-     "indices": [
-      11,
-      12,
-      16
      ]
     }
    ]
@@ -466,11 +304,7 @@
    "scripture": "And do not call anyone on earth your father, for you have one Father, who is in heaven.",
    "lines": [
     {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"And do not call anyone on earth your father. For One is your Father, the heavenly One.\"",
+     "text": "Do not call anyone on earth your father.",
      "indices": [
       0,
       1,
@@ -480,7 +314,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "You have one Father, who is in heaven.",
+     "indices": [
       9,
       10,
       11,
@@ -490,27 +329,6 @@
       15,
       16,
       17
-     ]
-    },
-    {
-     "text": "\"Heavenly\" is the word in \"your heavenly Father\", which Jesus said often on the mountain.",
-     "indices": [
-      16,
-      17
-     ]
-    },
-    {
-     "text": "Jesus Himself said, \"Honor your father and mother.\" So He is not speaking about the father who raised you.",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "Readers differ on what Jesus forbids here. Some say He forbids \"father\" as a title for any teacher or leader. Others say He forbids treating any person as the source of life and truth, the way only God is. What is plain: no one on earth takes the place of the Father in heaven.",
-     "indices": [
-      3,
-      8,
-      13
      ]
     }
    ]
@@ -522,18 +340,7 @@
    "scripture": "Nor are you to be called instructors, for you have one Instructor, the Christ.",
    "lines": [
     {
-     "text": "A leader here is one who leads others and teaches them the way to go.",
-     "indices": [
-      6,
-      11
-     ]
-    },
-    {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"Nor be called leaders, for One is your Leader, the Christ.\"",
+     "text": "You are not to be called instructors.",
      "indices": [
       0,
       1,
@@ -541,7 +348,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "You have one Instructor, the Christ.",
+     "indices": [
       7,
       8,
       9,
@@ -549,26 +361,6 @@
       11,
       12,
       13
-     ]
-    },
-    {
-     "text": "\"Christ\" means Anointed One, the King God promised to send.",
-     "indices": [
-      13
-     ]
-    },
-    {
-     "text": "Jesus asked the Pharisees, \"What do you think about the Christ?\" Here He names the Christ as the one Leader of His disciples.",
-     "indices": [
-      11,
-      13
-     ]
-    },
-    {
-     "text": "One Teacher, one Father, one Leader. The disciples are brothers under them all.",
-     "indices": [
-      10,
-      11
      ]
     }
    ]
@@ -580,11 +372,7 @@
    "scripture": "The greatest among you shall be your servant.",
    "lines": [
     {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"And the greatest among you will be your servant.\"",
+     "text": "The greatest among you shall be your servant.",
      "indices": [
       0,
       1,
@@ -593,25 +381,6 @@
       4,
       5,
       6,
-      7
-     ]
-    },
-    {
-     "text": "\"Greatest\" is the word in the disciples' question: \"Who then is the greatest in the kingdom of heaven?\"",
-     "indices": [
-      1
-     ]
-    },
-    {
-     "text": "\"Servant\" is the word in \"whoever wants to become great among you will be your servant.\" A servant waits on others.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "The scribes and Pharisees love the first seats. Jesus says greatness is found in serving.",
-     "indices": [
-      1,
       7
      ]
     }
@@ -624,11 +393,13 @@
    "scripture": "For whoever exalts himself will be humbled, and whoever humbles himself will be exalted.",
    "lines": [
     {
-     "text": "Jesus said to His disciples:",
-     "indices": []
+     "text": "To exalt is to lift up high.",
+     "indices": [
+      2
+     ]
     },
     {
-     "text": "\"And whoever lifts himself up will be humbled, and whoever humbles himself will be lifted up.\"",
+     "text": "Whoever lifts himself up will be brought low.",
      "indices": [
       0,
       1,
@@ -636,7 +407,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Whoever makes himself low will be lifted up.",
+     "indices": [
       7,
       8,
       9,
@@ -644,38 +420,6 @@
       11,
       12,
       13
-     ]
-    },
-    {
-     "text": "\"Lifted up\" is the word in \"And you, Capernaum, will you be lifted up to heaven? You will go down to Hades.\"",
-     "indices": [
-      2,
-      13
-     ]
-    },
-    {
-     "text": "\"Humbles\" is the word in \"whoever humbles themselves like this little child is the greatest in the kingdom of heaven.\"",
-     "indices": [
-      6,
-      9
-     ]
-    },
-    {
-     "text": "\"Will be humbled\" and \"will be lifted up\": Jesus does not name who does it. Many readers see God's hand here, the Father who sees in secret.",
-     "indices": [
-      4,
-      5,
-      6,
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "To humble yourself is to take the low place freely, the way a servant does.",
-     "indices": [
-      9,
-      10
      ]
     }
    ]
@@ -687,23 +431,19 @@
    "scripture": "Woe to you, scribes and Pharisees, you hypocrites! You shut the kingdom of heaven in men’s faces. You yourselves do not enter, nor will you let in those who wish to enter.",
    "lines": [
     {
-     "text": "\"Woe\" is a cry of grief and warning: trouble is coming to you.",
+     "text": "Woe means great sorrow and trouble.",
      "indices": [
       0
      ]
     },
     {
-     "text": "A hypocrite is an actor: someone who plays a part, showing a face that is not their true heart.",
+     "text": "A hypocrite is someone who pretends to be good.",
      "indices": [
       7
      ]
     },
     {
-     "text": "Jesus said to the scribes and the Pharisees:",
-     "indices": []
-    },
-    {
-     "text": "\"But woe to you, scribes and Pharisees, hypocrites! For you shut the kingdom of heaven in front of people. For you do not go in yourselves, and you do not let those who are going in enter.\"",
+     "text": "Jesus said, \"Woe to you, scribes and Pharisees, you hypocrites!\"",
      "indices": [
       0,
       1,
@@ -712,7 +452,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "They shut the kingdom of heaven in people's faces.",
+     "indices": [
       8,
       9,
       10,
@@ -721,12 +466,22 @@
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "They do not go in themselves.",
+     "indices": [
       17,
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "They do not let in those who want to go in.",
+     "indices": [
       22,
       23,
       24,
@@ -738,39 +493,6 @@
       30,
       31
      ]
-    },
-    {
-     "text": "\"Woe\" is the cry Jesus spoke over Chorazin and Bethsaida.",
-     "indices": [
-      0
-     ]
-    },
-    {
-     "text": "\"Shut\" is the word in \"go into your inner room, shut your door, and pray.\" Here they shut a door on others.",
-     "indices": [
-      9
-     ]
-    },
-    {
-     "text": "\"Enter\" is the word in \"you will never enter the kingdom of heaven\", which Jesus said about the righteousness of the scribes and Pharisees.",
-     "indices": [
-      21,
-      31
-     ]
-    },
-    {
-     "text": "Jesus now speaks to the scribes and Pharisees directly.",
-     "indices": [
-      2,
-      3,
-      5
-     ]
-    },
-    {
-     "text": "\"Woe\" is not hatred. It is the grief of a warning given in love, while there is still time to turn.",
-     "indices": [
-      0
-     ]
     }
    ]
   },
@@ -781,35 +503,7 @@
    "scripture": "Woe to you, scribes and Pharisees, you hypocrites! You traverse land and sea to win a single convert, and when he becomes one, you make him twice as much a son of hell as you are.",
    "lines": [
     {
-     "text": "Manuscripts differ here. Some copies add one more woe before this one, about taking widows' houses and making long prayers. Many early copies do not have it.",
-     "indices": []
-    },
-    {
-     "text": "A convert is a Gentile who turns to follow the God of Israel and His law.",
-     "indices": [
-      17
-     ]
-    },
-    {
-     "text": "\"Hell\" is Gehenna: the place of God's final punishment.",
-     "indices": [
-      32
-     ]
-    },
-    {
-     "text": "\"Son of hell\" means one who belongs to hell, headed there.",
-     "indices": [
-      30,
-      31,
-      32
-     ]
-    },
-    {
-     "text": "Jesus said to the scribes and the Pharisees:",
-     "indices": []
-    },
-    {
-     "text": "\"Woe to you, scribes and Pharisees, hypocrites! For you go around the sea and the dry land to make one convert. And when he becomes one, you make him a son of hell, twice as much as yourselves.\"",
+     "text": "Jesus said, \"Woe to you, scribes and Pharisees, you hypocrites!\"",
      "indices": [
       0,
       1,
@@ -818,7 +512,18 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "A convert is someone who changes to a new belief.",
+     "indices": [
+      17
+     ]
+    },
+    {
+     "text": "They travel over land and sea to win one convert.",
+     "indices": [
       8,
       9,
       10,
@@ -828,7 +533,12 @@
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "They make him twice as much a son of hell as they are.",
+     "indices": [
       18,
       19,
       20,
@@ -848,23 +558,6 @@
       34,
       35
      ]
-    },
-    {
-     "text": "Great effort is not the same as a good work. They work hard, but they lead people the wrong way.",
-     "indices": [
-      9,
-      10,
-      12,
-      24
-     ]
-    },
-    {
-     "text": "A warning in love: a teacher passes on what he is. Those who follow a hypocrite can become worse than he is.",
-     "indices": [
-      24,
-      26,
-      30
-     ]
     }
    ]
   },
@@ -875,38 +568,30 @@
    "scripture": "Woe to you, blind guides! You say, ‘If anyone swears by the temple, it means nothing; but if anyone swears by the gold of the temple, he is bound by his oath.’",
    "lines": [
     {
-     "text": "A guide is someone who leads others along the way. A blind guide cannot see the way himself.",
-     "indices": [
-      3,
-      4
-     ]
-    },
-    {
-     "text": "To swear here is to make an oath, a solemn promise calling God to witness.",
-     "indices": [
-      9,
-      19
-     ]
-    },
-    {
-     "text": "\"The sanctuary\" is the holy house at the center of the temple, where God's presence dwelt. It is a different word from \"temple\" in \"Jesus went into the temple\", which means the whole temple grounds.",
-     "indices": [
-      12,
-      25
-     ]
-    },
-    {
-     "text": "Jesus said to the scribes and the Pharisees:",
-     "indices": []
-    },
-    {
-     "text": "\"Woe to you, blind guides, who say, 'Whoever swears by the sanctuary, it is nothing. But whoever swears by the gold of the sanctuary owes it.'\"",
+     "text": "Jesus said, \"Woe to you, blind guides!\"",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "To swear is to make a promise, calling on something holy.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "An oath is such a promise.",
+     "indices": [
+      31
+     ]
+    },
+    {
+     "text": "They say swearing by the temple means nothing.",
+     "indices": [
       5,
       6,
       7,
@@ -917,7 +602,12 @@
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "They say swearing by the gold of the temple binds a man to his oath.",
+     "indices": [
       16,
       17,
       18,
@@ -935,29 +625,6 @@
       30,
       31
      ]
-    },
-    {
-     "text": "\"Blind guides\" is what Jesus called the Pharisees before: \"They are blind guides of the blind.\"",
-     "indices": [
-      3,
-      4
-     ]
-    },
-    {
-     "text": "\"Owes it\" is the word for the slave who owed a hundred denarii. It means he is bound to keep that oath.",
-     "indices": [
-      26,
-      27,
-      28
-     ]
-    },
-    {
-     "text": "Jesus told His disciples on the mountain not to swear at all. These teachers made rules about which oaths count, so people could break the others.",
-     "indices": [
-      9,
-      14,
-      15
-     ]
     }
    ]
   },
@@ -968,29 +635,22 @@
    "scripture": "You blind fools! Which is greater: the gold, or the temple that makes it sacred?",
    "lines": [
     {
-     "text": "To make something holy is to set it apart for God. \"Hallowed\" in the Lord's Prayer is the same word.",
+     "text": "Jesus called them blind fools.",
      "indices": [
-      12,
-      13,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Sacred means holy, set apart for God.",
+     "indices": [
       14
      ]
     },
     {
-     "text": "Jesus said to the scribes and the Pharisees:",
-     "indices": []
-    },
-    {
-     "text": "\"Fools and blind! For which is greater, the gold, or the sanctuary that made the gold holy?\"",
+     "text": "The temple makes the gold sacred.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
       9,
       10,
       11,
@@ -1000,30 +660,14 @@
      ]
     },
     {
-     "text": "\"Fools\" is the word in \"whoever says, 'You fool!' will be liable to the hell of fire.\" Jesus warned against saying it in anger, to hurt a brother.",
+     "text": "He asked which is greater, the gold or the temple.",
      "indices": [
-      2
-     ]
-    },
-    {
-     "text": "Readers differ on why Jesus may say \"fools\" here. Some say He speaks as the Judge, naming what is true, not out of anger. Others say what Jesus forbade was contempt for a brother, and a true warning is not contempt. What is plain: Jesus says it to warn them of their blindness.",
-     "indices": [
-      2
-     ]
-    },
-    {
-     "text": "\"The sanctuary\" is the holy house at the center of the temple, where God's presence dwelt.",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "The gold was holy only because it belonged to God's house. They honored the gift more than the God it was given to.",
-     "indices": [
+      3,
+      4,
+      5,
+      6,
       7,
-      10,
-      12,
-      14
+      8
      ]
     }
    ]
@@ -1035,22 +679,17 @@
    "scripture": "And you say, ‘If anyone swears by the altar, it means nothing; but if anyone swears by the gift on it, he is bound by his oath.’",
    "lines": [
     {
-     "text": "The altar was in the temple in Jerusalem. There people offered gifts and sacrifices to God.",
+     "text": "An altar is a table where gifts are offered to God.",
      "indices": [
       8
      ]
     },
     {
-     "text": "Jesus said to the scribes and the Pharisees that they also say:",
+     "text": "They say swearing by the altar means nothing.",
      "indices": [
       0,
       1,
-      2
-     ]
-    },
-    {
-     "text": "\"'Whoever swears by the altar, it is nothing. But whoever swears by the gift that is on it owes it.'\"",
-     "indices": [
+      2,
       3,
       4,
       5,
@@ -1059,7 +698,12 @@
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "They say swearing by the gift on it binds a man to his oath.",
+     "indices": [
       12,
       13,
       14,
@@ -1075,20 +719,6 @@
       24,
       25,
       26
-     ]
-    },
-    {
-     "text": "\"Gift\" is the word in \"if you are offering your gift at the altar.\"",
-     "indices": [
-      18
-     ]
-    },
-    {
-     "text": "\"Owes it\": he is bound to keep that oath, as in the oath by the gold of the sanctuary.",
-     "indices": [
-      21,
-      22,
-      23
      ]
     }
    ]
@@ -1100,21 +730,16 @@
    "scripture": "You blind men! Which is greater: the gift, or the altar that makes it sacred?",
    "lines": [
     {
-     "text": "Jesus said to the scribes and the Pharisees:",
-     "indices": []
-    },
-    {
-     "text": "\"Blind! For which is greater, the gift, or the altar that makes the gift holy?\"",
+     "text": "Jesus called them blind men.",
      "indices": [
       0,
       1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
+      2
+     ]
+    },
+    {
+     "text": "The altar makes the gift sacred.",
+     "indices": [
       9,
       10,
       11,
@@ -1124,25 +749,14 @@
      ]
     },
     {
-     "text": "Manuscripts differ here. Some copies say \"Fools and blind!\", as in the question about the gold.",
+     "text": "He asked which is greater, the gift or the altar.",
      "indices": [
-      1,
-      2
-     ]
-    },
-    {
-     "text": "\"Makes holy\" is the word for the sanctuary that made the gold holy.",
-     "indices": [
-      12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "The gift is holy because it is given on God's altar. The greater thing is what belongs to God.",
-     "indices": [
+      3,
+      4,
+      5,
+      6,
       7,
-      10
+      8
      ]
     }
    ]
@@ -1154,11 +768,7 @@
    "scripture": "So then, he who swears by the altar swears by it and by everything on it.",
    "lines": [
     {
-     "text": "Jesus said to the scribes and the Pharisees:",
-     "indices": []
-    },
-    {
-     "text": "\"So whoever swears by the altar swears by it and by everything on it.\"",
+     "text": "He who swears by the altar swears by it.",
      "indices": [
       0,
       1,
@@ -1170,20 +780,17 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "He swears by everything on it too.",
+     "indices": [
       11,
       12,
       13,
       14,
       15
-     ]
-    },
-    {
-     "text": "There is no small oath. Every oath reaches past the thing it names.",
-     "indices": [
-      4,
-      8,
-      13
      ]
     }
    ]
@@ -1195,11 +802,7 @@
    "scripture": "And he who swears by the temple swears by it and by the One who dwells in it.",
    "lines": [
     {
-     "text": "Jesus said to the scribes and the Pharisees:",
-     "indices": []
-    },
-    {
-     "text": "\"And whoever swears by the sanctuary swears by it and by the One who lives in it.\"",
+     "text": "He who swears by the temple swears by it.",
      "indices": [
       0,
       1,
@@ -1210,7 +813,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "He swears by the One who lives in it too.",
+     "indices": [
       10,
       11,
       12,
@@ -1219,26 +827,6 @@
       15,
       16,
       17
-     ]
-    },
-    {
-     "text": "\"The sanctuary\" is the holy house at the center of the temple.",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "\"Lives\" is the word in \"Jesus left Nazareth and came and lived in Capernaum.\" To live in a place is to make it your home.",
-     "indices": [
-      15
-     ]
-    },
-    {
-     "text": "\"The One who lives in it\" is God. An oath by His house is an oath by Him.",
-     "indices": [
-      13,
-      14,
-      15
      ]
     }
    ]
@@ -1250,17 +838,7 @@
    "scripture": "And he who swears by heaven swears by God’s throne and by the One who sits on it.",
    "lines": [
     {
-     "text": "A throne is the seat of a king, where he sits to rule.",
-     "indices": [
-      9
-     ]
-    },
-    {
-     "text": "Jesus said to the scribes and the Pharisees:",
-     "indices": []
-    },
-    {
-     "text": "\"And whoever swears by heaven swears by the throne of God and by the One who sits on it.\"",
+     "text": "He who swears by heaven swears by God's throne.",
      "indices": [
       0,
       1,
@@ -1271,7 +849,12 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "He swears by the One who sits on it too.",
+     "indices": [
       10,
       11,
       12,
@@ -1280,28 +863,6 @@
       15,
       16,
       17
-     ]
-    },
-    {
-     "text": "Jesus said this on the mountain too: \"do not swear at all. Not by heaven, because it is God's throne.\"",
-     "indices": [
-      5,
-      8,
-      9
-     ]
-    },
-    {
-     "text": "\"Sits\" is the word for the scribes and Pharisees who \"have sat down on the seat of Moses.\" Above them all, God sits on His throne.",
-     "indices": [
-      15
-     ]
-    },
-    {
-     "text": "People tried to swear without naming God. But every oath leads back to Him. There is no way around God.",
-     "indices": [
-      3,
-      6,
-      13
      ]
     }
    ]
@@ -1313,26 +874,7 @@
    "scripture": "Woe to you, scribes and Pharisees, you hypocrites! You pay tithes of mint, dill, and cumin. But you have disregarded the weightier matters of the law: justice, mercy, and faithfulness. You should have practiced the latter, without neglecting the former.",
    "lines": [
     {
-     "text": "To tithe is to give God a tenth of what you have. The law told Israel to tithe their crops.",
-     "indices": [
-      9,
-      10
-     ]
-    },
-    {
-     "text": "Mint, dill and cumin are small garden herbs used for flavor.",
-     "indices": [
-      12,
-      13,
-      15
-     ]
-    },
-    {
-     "text": "Jesus said to the scribes and the Pharisees:",
-     "indices": []
-    },
-    {
-     "text": "\"Woe to you, scribes and Pharisees, hypocrites! For you tithe mint and dill and cumin, and you have left the heavier things of the law: judgment, and mercy, and faith. These you ought to have done, and not left the others.\"",
+     "text": "Jesus said, \"Woe to you, scribes and Pharisees, you hypocrites!\"",
      "indices": [
       0,
       1,
@@ -1341,7 +883,18 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "A tithe is a tenth part given to God.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "They give a tenth of their mint, dill, and cumin, small herbs.",
+     "indices": [
       8,
       9,
       10,
@@ -1349,7 +902,12 @@
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "They have neglected the more important parts of the law.",
+     "indices": [
       16,
       17,
       18,
@@ -1359,56 +917,46 @@
       22,
       23,
       24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33,
-      34,
-      35,
-      36,
-      37,
-      38,
-      39
+      25
      ]
     },
     {
-     "text": "\"Heavier\" is from the same family as the \"heavy burdens\" they lay on others. The heavy things they leave undone are these three.",
-     "indices": [
-      21
-     ]
-    },
-    {
-     "text": "\"Judgment\" here means right judgment: doing what is just and fair. It is the word in \"Until He sends out judgment to victory.\"",
+     "text": "Justice is an important part of the law.",
      "indices": [
       26
      ]
     },
     {
-     "text": "\"Mercy\" is the word in \"I desire mercy, and not sacrifice.\"",
+     "text": "Mercy is an important part of the law.",
      "indices": [
       27
      ]
     },
     {
-     "text": "\"Faith\" is the word Jesus used for the centurion's faith. Here it also means being faithful: true to God and to people.",
+     "text": "Faithfulness is an important part of the law.",
      "indices": [
+      28,
       29
      ]
     },
     {
-     "text": "Jesus does not tell them to stop tithing. He says do both, but do not leave the heavier things.",
+     "text": "They should have done these.",
      "indices": [
       30,
       31,
       32,
       33,
+      34,
+      35
+     ]
+    },
+    {
+     "text": "They should have done these without leaving the tithe undone.",
+     "indices": [
       36,
-      37
+      37,
+      38,
+      39
      ]
     }
    ]
@@ -1420,52 +968,35 @@
    "scripture": "You blind guides! You strain out a gnat but swallow a camel.",
    "lines": [
     {
-     "text": "A gnat is a tiny flying insect. People poured their drinks through a cloth to strain out any gnat that fell in.",
+     "text": "Jesus called them blind guides.",
      "indices": [
-      4,
-      5,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "text": "A gnat is a tiny fly.",
+     "indices": [
       7
      ]
     },
     {
-     "text": "Jesus said to the scribes and the Pharisees:",
-     "indices": []
-    },
-    {
-     "text": "\"Blind guides, who strain out the gnat but swallow the camel!\"",
+     "text": "They strain out a gnat from their drink.",
      "indices": [
-      0,
-      1,
-      2,
       3,
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "They swallow a camel.",
+     "indices": [
       8,
       9,
       10,
-      11
-     ]
-    },
-    {
-     "text": "A camel was the largest animal people in Israel knew.",
-     "indices": [
-      11
-     ]
-    },
-    {
-     "text": "\"Camel\" is the word in \"it is easier for a camel to go through the eye of a needle.\"",
-     "indices": [
-      11
-     ]
-    },
-    {
-     "text": "They are careful about the smallest things, and swallow the biggest wrong whole. This is the herbs and the heavier things of the law, put in a picture.",
-     "indices": [
-      4,
-      7,
-      9,
       11
      ]
     }
@@ -1478,24 +1009,7 @@
    "scripture": "Woe to you, scribes and Pharisees, you hypocrites! You clean the outside of the cup and dish, but inside they are full of greed and self-indulgence.",
    "lines": [
     {
-     "text": "Seizing here means taking from others by force: robbery, grabbing what is not yours.",
-     "indices": [
-      23
-     ]
-    },
-    {
-     "text": "Lack of self-control means giving in to every desire, with nothing holding you back.",
-     "indices": [
-      25,
-      26
-     ]
-    },
-    {
-     "text": "Jesus said to the scribes and the Pharisees:",
-     "indices": []
-    },
-    {
-     "text": "\"Woe to you, scribes and Pharisees, hypocrites! For you clean the outside of the cup and the dish, but inside they are full of seizing and lack of self-control.\"",
+     "text": "Jesus said, \"Woe to you, scribes and Pharisees, you hypocrites!\"",
      "indices": [
       0,
       1,
@@ -1504,7 +1018,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "They clean the outside of the cup and dish.",
+     "indices": [
       8,
       9,
       10,
@@ -1513,36 +1032,27 @@
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "Inside they are full of greed.",
+     "indices": [
       17,
       18,
       19,
       20,
       21,
       22,
-      23,
-      24,
-      25,
-      26
-     ]
-    },
-    {
-     "text": "\"Seizing\" is from the same family as \"forceful people seize it.\"",
-     "indices": [
       23
      ]
     },
     {
-     "text": "\"Clean\" is the word Jesus said to the leper: \"I am willing. Be clean!\" Jesus made the leper clean inside and out.",
+     "text": "Inside they are full of self indulgence, giving themselves whatever they want.",
      "indices": [
-      9
-     ]
-    },
-    {
-     "text": "Readers differ on \"inside\". Some say Jesus means the cups are filled by robbery: bought with what they took from others. Others say the cup is a picture of their own hearts. What is plain: the inside is what God sees.",
-     "indices": [
-      18,
-      21
+      24,
+      25,
+      26
      ]
     }
    ]
@@ -1554,14 +1064,15 @@
    "scripture": "Blind Pharisee! First clean the inside of the cup and dish, so that the outside may become clean as well.",
    "lines": [
     {
-     "text": "Jesus said to the Pharisees:",
-     "indices": []
-    },
-    {
-     "text": "\"Blind Pharisee! First clean the inside of the cup and the dish, so that its outside also may become clean.\"",
+     "text": "Jesus said, \"Blind Pharisee!\"",
      "indices": [
       0,
-      1,
+      1
+     ]
+    },
+    {
+     "text": "First clean the inside of the cup and dish.",
+     "indices": [
       2,
       3,
       4,
@@ -1570,7 +1081,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Then the outside will become clean too.",
+     "indices": [
       11,
       12,
       13,
@@ -1580,37 +1096,6 @@
       17,
       18,
       19
-     ]
-    },
-    {
-     "text": "Manuscripts differ here. Some early copies do not have \"and the dish\". The meaning is the same.",
-     "indices": [
-      9,
-      10
-     ]
-    },
-    {
-     "text": "\"Clean\" at the end is the word in \"Blessed are the pure in heart, for they will see God.\" Pure and clean are one word in Greek.",
-     "indices": [
-      17
-     ]
-    },
-    {
-     "text": "Jesus speaks to one Pharisee, as if to each of them. The way is open: clean the inside first.",
-     "indices": [
-      1,
-      2,
-      3
-     ]
-    },
-    {
-     "text": "Cleaning starts in the heart. When the heart is made clean, the life outside follows.",
-     "indices": [
-      2,
-      5,
-      14,
-      16,
-      17
      ]
     }
    ]
@@ -1622,23 +1107,7 @@
    "scripture": "Woe to you, scribes and Pharisees, you hypocrites! You are like whitewashed tombs, which look beautiful on the outside, but on the inside are full of dead men’s bones and every kind of impurity.",
    "lines": [
     {
-     "text": "Tombs were caves or rooms cut in rock for the dead. The law of Moses said touching the dead made someone unclean.",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "Whitewashed means painted white with lime. Tombs were painted white, so people could see them and not touch them by mistake.",
-     "indices": [
-      11
-     ]
-    },
-    {
-     "text": "Jesus said to the scribes and the Pharisees:",
-     "indices": []
-    },
-    {
-     "text": "\"Woe to you, scribes and Pharisees, hypocrites! For you are like whitewashed tombs, which outwardly appear beautiful, but inside are full of dead men's bones and of all uncleanness.\"",
+     "text": "Jesus said, \"Woe to you, scribes and Pharisees, you hypocrites!\"",
      "indices": [
       0,
       1,
@@ -1647,18 +1116,33 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "They are like tombs painted white.",
+     "indices": [
       8,
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "The tombs look beautiful on the outside.",
+     "indices": [
       13,
       14,
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "Inside they are full of dead men's bones.",
+     "indices": [
       19,
       20,
       21,
@@ -1668,34 +1152,17 @@
       25,
       26,
       27,
-      28,
+      28
+     ]
+    },
+    {
+     "text": "Inside they are full of every kind of uncleanness.",
+     "indices": [
       29,
       30,
       31,
       32,
       33
-     ]
-    },
-    {
-     "text": "\"Appear\" is the word in \"they make their faces unseen, so that they may be seen by people as fasting.\"",
-     "indices": [
-      14
-     ]
-    },
-    {
-     "text": "\"Uncleanness\" is from the same family as \"unclean spirits\". It is the opposite of \"clean\" in the cup and the dish.",
-     "indices": [
-      33
-     ]
-    },
-    {
-     "text": "A tomb can be bright and beautiful, and still hold only death inside.",
-     "indices": [
-      11,
-      15,
-      22,
-      26,
-      28
      ]
     }
    ]
@@ -1707,23 +1174,7 @@
    "scripture": "In the same way, on the outside you appear to be righteous, but on the inside you are full of hypocrisy and wickedness.",
    "lines": [
     {
-     "text": "Hypocrisy is acting a part: showing a face that is not your true heart.",
-     "indices": [
-      20
-     ]
-    },
-    {
-     "text": "Lawlessness is living as if God's law did not apply to you.",
-     "indices": [
-      22
-     ]
-    },
-    {
-     "text": "Jesus said to the scribes and the Pharisees:",
-     "indices": []
-    },
-    {
-     "text": "\"So you also outwardly appear righteous to people, but inside you are full of hypocrisy and lawlessness.\"",
+     "text": "On the outside they seem righteous, good before God.",
      "indices": [
       0,
       1,
@@ -1736,7 +1187,12 @@
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "On the inside they are full of hypocrisy, pretending.",
+     "indices": [
       12,
       13,
       14,
@@ -1745,31 +1201,14 @@
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "On the inside they are full of wickedness.",
+     "indices": [
       21,
       22
-     ]
-    },
-    {
-     "text": "\"Lawlessness\" is the word in \"Go away from Me, you who work lawlessness.\"",
-     "indices": [
-      22
-     ]
-    },
-    {
-     "text": "They were known as teachers of the law. Inside, Jesus says, they are full of lawlessness.",
-     "indices": [
-      15,
-      18,
-      22
-     ]
-    },
-    {
-     "text": "A warning in love: people see the outside. God sees the inside, and He offers to make it clean.",
-     "indices": [
-      6,
-      8,
-      15
      ]
     }
    ]
@@ -1781,17 +1220,7 @@
    "scripture": "Woe to you, scribes and Pharisees, you hypocrites! You build tombs for the prophets and decorate the monuments of the righteous.",
    "lines": [
     {
-     "text": "Prophets were people God sent to speak His word to Israel.",
-     "indices": [
-      13
-     ]
-    },
-    {
-     "text": "Jesus said to the scribes and the Pharisees:",
-     "indices": []
-    },
-    {
-     "text": "\"Woe to you, scribes and Pharisees, hypocrites! For you build the tombs of the prophets and put in order the graves of the righteous.\"",
+     "text": "Jesus said, \"Woe to you, scribes and Pharisees, you hypocrites!\"",
      "indices": [
       0,
       1,
@@ -1800,46 +1229,29 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "They build tombs for the prophets.",
+     "indices": [
       8,
       9,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "They decorate the monuments of the righteous.",
+     "indices": [
       14,
       15,
       16,
       17,
       18,
       19,
-      20
-     ]
-    },
-    {
-     "text": "\"Tombs\" is the word for the whitewashed tombs.",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "\"Graves\" is a different word, from the word for \"remember\". It was used for the tombs the two demon-possessed men came out of.",
-     "indices": [
-      17
-     ]
-    },
-    {
-     "text": "\"Put in order\" is the word for the house the unclean spirit found \"empty, swept, and put in order.\" Here it means to decorate and make beautiful.",
-     "indices": [
-      15
-     ]
-    },
-    {
-     "text": "They honor the prophets who are dead, with fine buildings.",
-     "indices": [
-      9,
-      13,
-      15,
       20
      ]
     }
@@ -1852,49 +1264,11 @@
    "scripture": "And you say, ‘If we had lived in the days of our fathers, we would not have been partners with them in shedding the blood of the prophets.’",
    "lines": [
     {
-     "text": "\"The blood of the prophets\" means their killing. Israel's fathers had killed some of the prophets God sent.",
+     "text": "Their fathers shed the blood of the prophets.",
      "indices": [
-      24,
-      25,
-      26,
-      27
-     ]
-    },
-    {
-     "text": "A partner is one who shares in something with others.",
-     "indices": [
-      18
-     ]
-    },
-    {
-     "text": "Jesus said to the scribes and the Pharisees that they say:",
-     "indices": [
-      0,
-      1,
-      2
-     ]
-    },
-    {
-     "text": "\"'If we had been in the days of our fathers, we would not have been partners with them in the blood of the prophets.'\"",
-     "indices": [
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
       10,
       11,
       12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
       21,
       22,
       23,
@@ -1905,19 +1279,26 @@
      ]
     },
     {
-     "text": "They are sure they would have done better than their fathers.",
+     "text": "They say they would not have joined their fathers in it.",
      "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
       13,
       14,
       15,
-      18
-     ]
-    },
-    {
-     "text": "Jesus has already told of the tenant farmers: \"One they beat, one they killed, one they stoned.\"",
-     "indices": [
-      24,
-      27
+      16,
+      17,
+      18,
+      19,
+      20
      ]
     }
    ]
@@ -1929,23 +1310,18 @@
    "scripture": "So you testify against yourselves that you are the sons of those who murdered the prophets.",
    "lines": [
     {
-     "text": "To testify is to speak as a witness, telling what is true.",
-     "indices": [
-      2
-     ]
-    },
-    {
-     "text": "Jesus said to the scribes and the Pharisees:",
-     "indices": []
-    },
-    {
-     "text": "\"So you testify about yourselves that you are sons of those who murdered the prophets.\"",
+     "text": "So they speak against themselves.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "They are the sons of those who murdered the prophets.",
+     "indices": [
       5,
       6,
       7,
@@ -1958,32 +1334,6 @@
       14,
       15
      ]
-    },
-    {
-     "text": "\"Testify\" is from the same family as \"testimony\" in \"as a testimony to them\".",
-     "indices": [
-      2
-     ]
-    },
-    {
-     "text": "\"Murdered\" is the word in \"You shall not murder.\"",
-     "indices": [
-      13
-     ]
-    },
-    {
-     "text": "They called them \"our fathers\". By their own words, they are the sons.",
-     "indices": [
-      6,
-      7,
-      9
-     ]
-    },
-    {
-     "text": "Readers differ on \"sons\". Some say Jesus means only that they come from that family line. Others say He means they are like their fathers in heart. What is plain: they are not as different from their fathers as they claim.",
-     "indices": [
-      9
-     ]
     }
    ]
   },
@@ -1994,17 +1344,16 @@
    "scripture": "Fill up, then, the measure of the sin of your fathers.",
    "lines": [
     {
-     "text": "A measure was a basket or jar used to measure out grain when buying and selling.",
+     "text": "Their fathers sinned.",
      "indices": [
-      4
+      7,
+      8,
+      9,
+      10
      ]
     },
     {
-     "text": "Jesus said to the scribes and the Pharisees:",
-     "indices": []
-    },
-    {
-     "text": "\"And you, fill up the measure of your fathers.\"",
+     "text": "Jesus told them to fill up the measure of their fathers' sin.",
      "indices": [
       0,
       1,
@@ -2012,43 +1361,7 @@
       3,
       4,
       5,
-      6,
-      8,
-      9,
-      10
-     ]
-    },
-    {
-     "text": "\"Fill up\" is the word Jesus used in \"I did not come to abolish them, but to fulfill them.\" Here it means to fill to the top.",
-     "indices": [
-      0,
-      1
-     ]
-    },
-    {
-     "text": "\"Measure\" is the word in \"with the measure you measure, it will be measured to you.\"",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "The words \"of the sin\" are not in the Greek. They are added in English to explain what the measure holds.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "Jesus speaks as if the fathers' wrongs were a jar not yet full. Their sons will fill it to the top.",
-     "indices": [
-      0,
-      4,
-      10
-     ]
-    },
-    {
-     "text": "This is a warning in love, not a wish. Jesus names where their road leads.",
-     "indices": [
-      0
+      6
      ]
     }
    ]
@@ -2060,26 +1373,30 @@
    "scripture": "You snakes! You brood of vipers! How will you escape the sentence of hell?",
    "lines": [
     {
-     "text": "Vipers are poisonous snakes. To call people \"born of vipers\" said their hearts were deadly and deceiving.",
+     "text": "Jesus called them snakes.",
      "indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "text": "A viper is a poisonous snake.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "He called them a brood, a family, of vipers.",
+     "indices": [
+      2,
       3,
       4,
       5
      ]
     },
     {
-     "text": "Jesus said to the scribes and the Pharisees:",
-     "indices": []
-    },
-    {
-     "text": "\"Snakes! You who were born of vipers! How will you run away from the judgment of hell?\"",
+     "text": "He asked how they will escape being sentenced to hell.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
       6,
       7,
       8,
@@ -2088,35 +1405,6 @@
       11,
       12,
       13
-     ]
-    },
-    {
-     "text": "John the Baptist said the same words to the Pharisees and Sadducees: \"You who were born of vipers! Who warned you to run away from the wrath that is coming?\"",
-     "indices": [
-      3,
-      4,
-      5,
-      9
-     ]
-    },
-    {
-     "text": "\"Run away\" is the same word in both. John asked who warned them. Jesus now asks how they will run away.",
-     "indices": [
-      6,
-      9
-     ]
-    },
-    {
-     "text": "\"Judgment\" is the word in \"the heavier things of the law: judgment, and mercy, and faith.\" They left judgment, and now judgment is coming to them.",
-     "indices": [
-      11
-     ]
-    },
-    {
-     "text": "This is a warning in love. Jesus warns them because the way of escape is still open: turn to God.",
-     "indices": [
-      6,
-      9
      ]
     }
    ]
@@ -2128,11 +1416,7 @@
    "scripture": "Because of this, I am sending you prophets and wise men and teachers. Some of them you will kill and crucify, and others you will flog in your synagogues and persecute in town after town.",
    "lines": [
     {
-     "text": "Jesus said to the scribes and the Pharisees:",
-     "indices": []
-    },
-    {
-     "text": "\"Because of this, look, I am sending to you prophets and wise men and scribes. Some of them you will kill and crucify, and some of them you will flog in your synagogues and persecute from town to town.\"",
+     "text": "Jesus is sending them prophets.",
      "indices": [
       0,
       1,
@@ -2141,20 +1425,45 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "He is sending them wise men.",
+     "indices": [
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "He is sending them teachers.",
+     "indices": [
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "They will kill some of them.",
+     "indices": [
       13,
       14,
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "They will crucify some of them.",
+     "indices": [
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "They will whip others in their synagogues.",
+     "indices": [
       21,
       22,
       23,
@@ -2162,52 +1471,24 @@
       25,
       26,
       27,
-      28,
+      28
+     ]
+    },
+    {
+     "text": "To persecute is to hunt and hurt someone for what he believes.",
+     "indices": [
+      30
+     ]
+    },
+    {
+     "text": "They will persecute them from town to town.",
+     "indices": [
       29,
       30,
       31,
       32,
       33,
       34
-     ]
-    },
-    {
-     "text": "\"I am sending\" is the word in \"Look, I am sending you out like sheep in the middle of wolves.\" Jesus Himself sends them.",
-     "indices": [
-      3,
-      4,
-      5
-     ]
-    },
-    {
-     "text": "\"Scribes\" is the same word as the scribes Jesus is speaking to. Jesus also said: \"every scribe who has been made a disciple for the kingdom of heaven is like a man who is head of a house.\"",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "\"Flog\" is the word in Jesus' warning to His followers: \"they will hand you over to councils and flog you.\"",
-     "indices": [
-      25
-     ]
-    },
-    {
-     "text": "\"Crucify\" is the word Jesus used of Himself: \"to mock and flog and crucify.\"",
-     "indices": [
-      20
-     ]
-    },
-    {
-     "text": "\"Persecute\" is the word Jesus used to His followers: \"For in the same way they persecuted the prophets who were before you.\"",
-     "indices": [
-      30
-     ]
-    },
-    {
-     "text": "They said they would not have killed the prophets. Jesus says they will do the same to the ones He sends.",
-     "indices": [
-      7,
-      18
      ]
     }
    ]
@@ -2219,23 +1500,7 @@
    "scripture": "And so upon you will come all the righteous blood shed on earth, from the blood of righteous Abel to the blood of Zechariah son of Berechiah, whom you murdered between the temple and the altar.",
    "lines": [
     {
-     "text": "Abel was the son of Adam and Eve. His brother Cain killed him. His was the first killing in the Scriptures.",
-     "indices": [
-      18
-     ]
-    },
-    {
-     "text": "Zechariah is a man killed near the altar, near the end of the Scriptures as the Jews ordered them.",
-     "indices": [
-      23
-     ]
-    },
-    {
-     "text": "Jesus said to the scribes and the Pharisees:",
-     "indices": []
-    },
-    {
-     "text": "\"So that on you may come all the righteous blood poured out on the earth, from the blood of righteous Abel to the blood of Zechariah son of Berechiah, whom you murdered between the sanctuary and the altar.\"",
+     "text": "All the righteous blood shed on earth will come upon them.",
      "indices": [
       0,
       1,
@@ -2249,13 +1514,23 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "It starts from the blood of righteous Abel.",
+     "indices": [
       13,
       14,
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "It goes to the blood of Zechariah son of Berechiah.",
+     "indices": [
       19,
       20,
       21,
@@ -2263,7 +1538,12 @@
       23,
       24,
       25,
-      26,
+      26
+     ]
+    },
+    {
+     "text": "They murdered Zechariah between the temple and the altar.",
+     "indices": [
       27,
       28,
       29,
@@ -2273,37 +1553,6 @@
       33,
       34,
       35
-     ]
-    },
-    {
-     "text": "Manuscripts differ here. One early copy does not have \"son of Berechiah\".",
-     "indices": [
-      24,
-      25,
-      26
-     ]
-    },
-    {
-     "text": "Readers differ on which Zechariah. Some say he is Zechariah son of Jehoiada, stoned in the temple court for speaking God's word. Others say he is the prophet Zechariah son of Berechiah, who wrote the book of Zechariah. What is plain: from the first to the last, innocent blood was shed.",
-     "indices": [
-      23,
-      24,
-      25,
-      26
-     ]
-    },
-    {
-     "text": "\"Sanctuary\" and \"altar\" are the words Jesus used for swearing by the sanctuary and by the altar.",
-     "indices": [
-      32,
-      35
-     ]
-    },
-    {
-     "text": "\"Murdered\" is the word in \"the sons of those who murdered the prophets.\" Jesus says \"you murdered\". The sons are counted with their fathers.",
-     "indices": [
-      28,
-      29
      ]
     }
    ]
@@ -2315,51 +1564,23 @@
    "scripture": "Truly I tell you, all these things will come upon this generation.",
    "lines": [
     {
-     "text": "A generation is the people living at one time.",
-     "indices": [
-      11
-     ]
-    },
-    {
-     "text": "Jesus said to the scribes and the Pharisees:",
-     "indices": []
-    },
-    {
-     "text": "\"Truly I tell you, all these things will come on this generation.\"",
+     "text": "Jesus said, \"Truly I tell you.\"",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "All these things will come upon this generation.",
+     "indices": [
       4,
       5,
       6,
       7,
       8,
       9,
-      10,
-      11
-     ]
-    },
-    {
-     "text": "\"This generation\" is the word in \"The men of Nineveh will rise up at the judgment with this generation and condemn it.\"",
-     "indices": [
-      10,
-      11
-     ]
-    },
-    {
-     "text": "\"Truly\" is a word of strong promise. What Jesus says will surely happen.",
-     "indices": [
-      0
-     ]
-    },
-    {
-     "text": "\"All these things\" are the woes and the judgment Jesus has spoken. The warning is for the people standing in front of Him.",
-     "indices": [
-      4,
-      5,
-      6,
       10,
       11
      ]
@@ -2373,40 +1594,50 @@
    "scripture": "O Jerusalem, Jerusalem, who kills the prophets and stones those sent to her, how often I have longed to gather your children together, as a hen gathers her chicks under her wings, but you were unwilling!",
    "lines": [
     {
-     "text": "Jerusalem was the holy city, where the temple stood. Here Jesus speaks to the city as to a person, and means its people.",
+     "text": "Jesus cried, \"O Jerusalem, Jerusalem!\"",
      "indices": [
+      0,
       1,
       2
      ]
     },
     {
-     "text": "A hen covers her chicks under her wings to keep them safe from danger.",
+     "text": "Jerusalem kills the prophets.",
      "indices": [
-      25,
-      28,
-      31
-     ]
-    },
-    {
-     "text": "Jesus said:",
-     "indices": []
-    },
-    {
-     "text": "\"Jerusalem, Jerusalem, who kills the prophets and stones those sent to her! How many times I was willing to gather your children together, the way a hen gathers her chicks under her wings, and you were not willing!\"",
-     "indices": [
-      0,
-      1,
-      2,
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Jerusalem stones those sent to her.",
+     "indices": [
       7,
       8,
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "A hen gathers her chicks under her wings.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "text": "Jesus often longed to gather her children together like that.",
+     "indices": [
       13,
       14,
       15,
@@ -2416,56 +1647,16 @@
       19,
       20,
       21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30,
-      31,
+      22
+     ]
+    },
+    {
+     "text": "But they were not willing!",
+     "indices": [
       32,
       33,
       34,
       35
-     ]
-    },
-    {
-     "text": "\"Stones\" is the word in the tenant farmers: \"One they beat, one they killed, one they stoned.\"",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "\"Sent\" is from the same family as \"I am sending to you prophets and wise men and scribes.\"",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "\"Willing\" is the word Jesus said to the leper: \"I am willing. Be clean!\"",
-     "indices": [
-      17,
-      35
-     ]
-    },
-    {
-     "text": "Jesus was willing. They were not. The same word marks both.",
-     "indices": [
-      15,
-      17,
-      33,
-      35
-     ]
-    },
-    {
-     "text": "After all the woes, Jesus speaks with longing, like a mother hen. His warning comes from love.",
-     "indices": [
-      25,
-      26,
-      28
      ]
     }
    ]
@@ -2477,17 +1668,13 @@
    "scripture": "Look, your house is left to you desolate.",
    "lines": [
     {
-     "text": "Desolate means empty and abandoned, with no one living there.",
+     "text": "Desolate means empty and ruined.",
      "indices": [
       7
      ]
     },
     {
-     "text": "Jesus said to Jerusalem:",
-     "indices": []
-    },
-    {
-     "text": "\"Look, your house is left to you desolate.\"",
+     "text": "Look, your house is left to you desolate.",
      "indices": [
       0,
       1,
@@ -2497,31 +1684,6 @@
       5,
       6,
       7
-     ]
-    },
-    {
-     "text": "Manuscripts differ here. Some early copies do not have \"desolate\". Then it reads: \"your house is left to you.\"",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "\"Desolate\" is the word for the wilderness where John the Baptist preached: dry, empty land.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "\"Left\" is the word in \"you have left the heavier things of the law.\" They left God's ways. Now their house is left to them.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "Readers differ on \"your house\". Some say it is the temple: Jesus called it \"My house\", and now He says \"your house\". Others say it is the city, or the people of Israel. What is plain: what they would not let Him gather is left empty.",
-     "indices": [
-      1,
-      2
      ]
     }
    ]
@@ -2533,11 +1695,7 @@
    "scripture": "For I tell you that you will not see Me again until you say, ‘Blessed is He who comes in the name of the Lord.’”",
    "lines": [
     {
-     "text": "Jesus said to Jerusalem:",
-     "indices": []
-    },
-    {
-     "text": "\"For I tell you, you will not see Me from now on until you say, 'Blessed is He who comes in the name of the Lord.'\"",
+     "text": "They will not see Jesus again until they say these words.",
      "indices": [
       0,
       1,
@@ -2552,57 +1710,23 @@
       10,
       11,
       12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24
-     ]
-    },
-    {
-     "text": "\"Blessed is He who comes in the name of the Lord\" is from a psalm pilgrims sang going up to the temple, Psalm 118. The crowds shouted it when Jesus rode into Jerusalem.",
-     "indices": [
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24
-     ]
-    },
-    {
-     "text": "\"Blessed\" here means spoken well of, praised before God. It is a different word from \"Blessed are the meek.\"",
-     "indices": [
-      14
-     ]
-    },
-    {
-     "text": "Jesus is the One who comes in the name of the Lord.",
-     "indices": [
-      9,
-      16,
-      17,
-      18
-     ]
-    },
-    {
-     "text": "Readers differ on this promise. Some say it means they will see Him again only when they welcome Him with praise. Others say it means that when He comes again, all will have to say it. What is plain: Jesus leaves the door open. He waits to be welcomed.",
-     "indices": [
-      8,
-      11,
       13
+     ]
+    },
+    {
+     "text": "They will say, \"Blessed is He who comes in the name of the Lord.\"",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
      ]
     }
    ]

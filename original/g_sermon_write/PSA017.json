@@ -8,7 +8,7 @@
    "scripture": "A prayer of David.",
    "lines": [
     {
-     "text": "The psalm’s title says, “A prayer of David.” — in Hebrew, “tepillāh ledāwid,” a prayer, by or for David. “Tepillāh” is the same word as “the LORD accepts my prayer” (6:9). This whole song is a prayer spoken to God.",
+     "text": "This is a prayer of David.",
      "indices": [
       0,
       1,
@@ -25,7 +25,7 @@
    "scripture": "Hear, O LORD, my righteous plea; listen to my cry. Give ear to my prayer— it comes from lips free of deceit.",
    "lines": [
     {
-     "text": "The psalm says, “Hear, O LORD, my righteous plea” — in Hebrew, “shimʿāh YHWH tsedeq,” hear, LORD, what is right. He brings God a just case, not a made-up one, as in “show me grace and hear my prayer” (4:1).",
+     "text": "David asks the LORD to hear his righteous plea.",
      "indices": [
       0,
       1,
@@ -36,7 +36,7 @@
      ]
     },
     {
-     "text": "The psalm says, “listen to my cry.” — in Hebrew, “haqshîbāh rinnātî,” bend Your ear to my loud cry. “Haqshîbāh” is the same verb as “Attend to the sound of my cry” (5:2). A “rinnāh” is a ringing cry, loud enough to be heard far off.",
+     "text": "David asks the LORD to listen to his cry.",
      "indices": [
       6,
       7,
@@ -45,13 +45,18 @@
      ]
     },
     {
-     "text": "The psalm says, “Give ear to my prayer — it comes from lips free of deceit.” — in Hebrew, “haʾăzînāh tepillātî belōʾ śiptê mirmāh,” turn Your ear to my prayer, not from lips of fraud. “Haʾăzînāh” is the same verb as “Give ear to my words, O LORD” (5:1), and “mirmāh” the same word as “the LORD abhors the man of bloodshed and deceit” (5:6). Not like “flattering lips and a double heart” (12:2): David means every word he prays.",
+     "text": "David asks the LORD to give ear to his prayer.",
      "indices": [
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "David's prayer comes from lips free of deceit.",
+     "indices": [
       15,
       16,
       17,
@@ -70,7 +75,7 @@
    "scripture": "May my vindication come from Your presence; may Your eyes see what is right.",
    "lines": [
     {
-     "text": "The psalm says, “May my vindication come from Your presence” — in Hebrew, “millepānêkā mishpāṭî yētsēʾ,” from before Your face may my verdict go out. “Mishpāṭî” is the same word as “For You have upheld my just cause” (9:4). David wants no verdict from men; he waits for the one God gives.",
+     "text": "David asks that his vindication come from the LORD's presence.",
      "indices": [
       0,
       1,
@@ -82,7 +87,7 @@
      ]
     },
     {
-     "text": "The psalm says, “may Your eyes see what is right.” — in Hebrew, “ʿênêkā teḥĕzênāh mêshārîm,” may Your eyes gaze on what is level and straight. “Ḥāzāh” is the same verb as “His eyes are watching closely” (11:4), and “mêshārîm” the same word as “He governs the people with equity” (9:8). The God who judges evenly can see the truth of David’s case.",
+     "text": "David asks that the LORD's eyes see what is right.",
      "indices": [
       7,
       8,
@@ -102,13 +107,18 @@
    "scripture": "You have tried my heart; You have visited me in the night. You have tested me and found no evil; I have resolved not to sin with my mouth.",
    "lines": [
     {
-     "text": "The psalm says, “You have tried my heart; You have visited me in the night.” — in Hebrew, “bāḥantā libbî pāqadtā laylāh,” You have tested my heart, You have come to inspect me by night. “Bāḥan” is the same verb as “The LORD tests the righteous and the wicked” (11:5), and “pāqad” the same verb as “or the son of man that You care for him?” (8:4). God has already come in the dark hours and looked David over.",
+     "text": "The LORD has tried, tested, David's heart.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "The LORD has visited David in the night.",
+     "indices": [
       5,
       6,
       7,
@@ -119,7 +129,7 @@
      ]
     },
     {
-     "text": "The psalm says, “You have tested me and found no evil” — in Hebrew, “tseraptanî bal-timtsāʾ,” You have refined me, You find nothing. “Tsārap” is the same verb as “like silver refined in a furnace” (12:6), and “bal-timtsāʾ” the very same words as “until none is left to be found” (10:15). God melts David down like metal and finds no dross. This is not a claim never to have sinned, but that his case is honest.",
+     "text": "The LORD has tested David and found no evil.",
      "indices": [
       12,
       13,
@@ -132,11 +142,7 @@
      ]
     },
     {
-     "text": "Readers differ: the word “zammōtî” is read as “I have resolved,” starting a new sentence, as the English has it; others read it as “my scheming,” so that God “finds no scheming in me.” “Zāmam” is the root of “let them be caught in the schemes they devise” (10:2). What is plain: there is no hidden plot in David’s heart.",
-     "indices": []
-    },
-    {
-     "text": "The psalm says, “I have resolved not to sin with my mouth.” — in Hebrew, “zammōtî bal-yaʿăbor-pî,” I have purposed that my mouth will not cross over the line. His lips are “free of deceit” (17:1), and he means to keep them so.",
+     "text": "David has resolved not to sin with his mouth.",
      "indices": [
       20,
       21,
@@ -158,25 +164,14 @@
    "scripture": "As for the deeds of men— by the word of Your lips I have avoided the ways of the violent.",
    "lines": [
     {
-     "text": "The psalm says, “As for the deeds of men” — in Hebrew, “lipʿullôt ʾādām,” as for the doings of mankind. “Peʿullāh” is from the same root as “and practices righteousness” (15:2) and “all you workers of iniquity” (6:8). People all around him are busy at their deeds.",
+     "text": "As for the deeds of men, David has avoided the ways of the violent.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5
-     ]
-    },
-    {
-     "text": "The psalm says, “by the word of Your lips I have avoided the ways of the violent.” — in Hebrew, “bidbar śepātêkā ʾănî shāmartî ʾorḥôt pārîts,” by the word of Your lips, I have guarded myself from the paths of the violent man. “Shāmar” is the same verb as “Preserve me, O God” (16:1), and “ʾōraḥ” the same word as “the path of life” (16:11). God’s own word kept David off the robber’s road.",
-     "indices": [
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
+      5,
       12,
       13,
       14,
@@ -185,6 +180,17 @@
       17,
       18,
       19
+     ]
+    },
+    {
+     "text": "David did this by the word of the LORD's lips.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
      ]
     }
    ]
@@ -196,7 +202,7 @@
    "scripture": "My steps have held to Your paths; my feet have not slipped.",
    "lines": [
     {
-     "text": "The psalm says, “My steps have held to Your paths” — in Hebrew, “tāmōk ʾăshuray bemaʿgelôtêkā,” holding fast, my steps in Your tracks. “Tāmak” is the same verb as “You have made my lot secure” (16:5). A “maʿgāl” is a wheel-rut, a well-worn track: David has kept his feet in God’s ruts.",
+     "text": "David's steps have held to the LORD's paths.",
      "indices": [
       0,
       1,
@@ -208,11 +214,7 @@
      ]
     },
     {
-     "text": "Readers differ: the Hebrew “tāmōk” has no person or tense, so most take it as David saying his steps have held fast, as the English has it; others take it as a prayer, “Hold my steps in Your paths.” What is plain: David’s steady walk is God’s doing as well as his.",
-     "indices": []
-    },
-    {
-     "text": "The psalm says, “my feet have not slipped.” — in Hebrew, “bal-nāmôṭṭû peʿāmāy,” my footsteps have not tottered. “Mōṭ” is the same verb as “I will not be shaken” (16:8). Because the LORD is at his right hand, his feet have held.",
+     "text": "David's feet have not slipped.",
      "indices": [
       7,
       8,
@@ -230,14 +232,19 @@
    "scripture": "I call on You, O God, for You will answer me. Incline Your ear to me; hear my words.",
    "lines": [
     {
-     "text": "The psalm says, “I call on You, O God, for You will answer me.” — in Hebrew, “ʾănî-qerāʾtîkā kî-taʿănēnî ʾēl,” I — I have called You, for You will answer me, O Mighty One. The same two verbs as “Answer me when I call, O God of my righteousness!” (4:1). The wicked “refuse to call upon the LORD” (14:4); David calls, sure of an answer.",
+     "text": "David calls on God.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "God will answer David.",
+     "indices": [
       6,
       7,
       8,
@@ -246,13 +253,18 @@
      ]
     },
     {
-     "text": "The psalm says, “Incline Your ear to me; hear my words.” — in Hebrew, “haṭ-ʾoznekā lî shemaʿ ʾimrātî,” bend Your ear to me, hear what I say. “ʾOzen” is the same word as “You will incline Your ear” (10:17), and “ʾimrāh” the same word as “The words of the LORD are flawless” (12:6). David asks God to stoop down and listen to his words, as he listens to God’s.",
+     "text": "David asks God to incline His ear to him.",
      "indices": [
       11,
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "David asks God to hear his words.",
+     "indices": [
       16,
       17,
       18
@@ -267,7 +279,7 @@
    "scripture": "Show the wonders of Your loving devotion, You who save by Your right hand those who seek refuge from their foes.",
    "lines": [
     {
-     "text": "The psalm says, “Show the wonders of Your loving devotion” — in Hebrew, “haplēh ḥăsādêkā,” make Your kindnesses stand out. “Hiplāh” is the same verb as “Know that the LORD has set apart the godly for Himself” (4:3): God has already set David apart, and now David asks Him to set His love apart too, so all can see it. “Ḥesed” is the same word as “save me because of Your loving devotion” (6:4).",
+     "text": "David asks God to show the wonders of His loving devotion.",
      "indices": [
       0,
       1,
@@ -279,7 +291,7 @@
      ]
     },
     {
-     "text": "The psalm says, “You who save by Your right hand those who seek refuge from their foes.” — in Hebrew, “môshîaʿ ḥôsîm mimmitqômemîm bîmînekā,” Saver of those taking refuge, from those rising up, by Your right hand. “Môshîaʿ” is the same word as “who saves the upright in heart” (7:10), and “ḥôsîm” the same verb as “Blessed are all who take refuge in Him” (2:12). The foes rise up as in “How many rise up against me!” (3:1); God’s right hand is stronger than all of them.",
+     "text": "God saves by His right hand those who seek refuge from their foes.",
      "indices": [
       7,
       8,
@@ -296,10 +308,6 @@
       19,
       20
      ]
-    },
-    {
-     "text": "Readers differ: “by Your right hand” is mostly joined to “save,” as the English has it; some join it to “those who rise up,” so the foes are rising against God’s own right hand. What is plain: to rise against God’s refugees is to meet God’s right hand.",
-     "indices": []
     }
    ]
   },
@@ -311,7 +319,17 @@
    "scripture": "Keep me as the apple of Your eye; hide me in the shadow of Your wings from the wicked who assail me, from my mortal enemies who surround me.",
    "lines": [
     {
-     "text": "The psalm says, “Keep me as the apple of Your eye” — in Hebrew, “shomrēnî keʾîshôn bat-ʿāyin,” guard me like the little man, the daughter of the eye. The “little man” is the pupil, where you see yourself reflected small in someone’s eye: the part anyone shields first. “Shomrēnî” is the very same word as “Preserve me, O God” (16:1).",
+     "text": "The apple of the eye is the pupil, the part guarded most closely.",
+     "indices": [
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "David asks God to keep him as the apple of His eye.",
      "indices": [
       0,
       1,
@@ -324,7 +342,7 @@
      ]
     },
     {
-     "text": "The psalm says, “hide me in the shadow of Your wings” — in Hebrew, “betsēl kenāpêkā tastîrēnî,” in the shade of Your wings You will hide me. “Tastîr” is the same verb as “How long will You hide Your face from me?” (13:1). Then David feared God was hiding from him; now he asks God to hide him, like a bird covering its young.",
+     "text": "David asks God to hide him in the shadow of His wings.",
      "indices": [
       8,
       9,
@@ -337,7 +355,7 @@
      ]
     },
     {
-     "text": "The psalm says, “from the wicked who assail me” — in Hebrew, “mippenê reshāʿîm zû shaddûnî,” from the face of the wicked who have ravaged me. They have already done him violence; he asks to be hidden from their face.",
+     "text": "David asks to be hidden from the wicked who assail, attack, him.",
      "indices": [
       16,
       17,
@@ -348,7 +366,7 @@
      ]
     },
     {
-     "text": "The psalm says, “from my mortal enemies who surround me.” — in Hebrew, “ʾōyebay benepesh yaqqîpû ʿālāy,” my enemies, against my life, close in around me. “ʾŌyēb” is the same word as “How long will my enemy dominate me?” (13:2). They want his life, and they are on every side.",
+     "text": "David asks to be hidden from his mortal enemies who surround him.",
      "indices": [
       22,
       23,
@@ -368,7 +386,7 @@
    "scripture": "They have closed their callous hearts; their mouths speak with arrogance.",
    "lines": [
     {
-     "text": "The psalm says, “They have closed their callous hearts” — in Hebrew, “ḥelbāmô sāgerû,” their fat they have shut. The Hebrew says “fat”; the English adds “hearts” to show what is meant. A heart wrapped in fat feels nothing: they have sealed themselves off from pity.",
+     "text": "They have closed their callous, hard, hearts.",
      "indices": [
       0,
       1,
@@ -379,7 +397,7 @@
      ]
     },
     {
-     "text": "The psalm says, “their mouths speak with arrogance.” — in Hebrew, “pîmô dibberû bᵉgēʾût,” with their mouth they have spoken in pride. “Gēʾût” is from the same root as “In pride the wicked pursue the needy” (10:2), and “dibber” the same verb as “and every boastful tongue” (12:3). David resolved not to sin with his mouth (17:3); their mouths are full of pride.",
+     "text": "Their mouths speak with arrogance.",
      "indices": [
       6,
       7,
@@ -398,13 +416,18 @@
    "scripture": "They have tracked us down, and now surround us; their eyes are set to cast us to the ground, like a lion greedy for prey, like a young lion lurking in ambush.",
    "lines": [
     {
-     "text": "The psalm says, “They have tracked us down, and now surround us” — in Hebrew, “ʾashshurênû ʿattāh sebābûnû,” our steps — now they have circled us. “ʾAshshur” is the same word as “My steps have held to Your paths” (17:5): David’s steps keep to God’s tracks, and his enemies follow those steps to hunt him.",
+     "text": "David says they have tracked us down.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Now they surround us.",
+     "indices": [
       5,
       6,
       7,
@@ -412,11 +435,7 @@
      ]
     },
     {
-     "text": "Readers differ: the letters as written read “they surround me,” while the way it is read aloud has “they surround us.” What is plain: David is not alone in being hunted; those with him are hunted too.",
-     "indices": []
-    },
-    {
-     "text": "The psalm says, “their eyes are set to cast us to the ground” — in Hebrew, “ʿênêhem yāshîtû linṭôt bāʾārets,” their eyes they fix, to bend us down to the earth. “Nāṭāh” is the same verb as “Incline Your ear to me” (17:6): David asks God to bend down His ear to save; the enemies want to bend David down into the dirt. Like the wicked man whose “eyes watch in stealth for the helpless” (10:8).",
+     "text": "Their eyes are set to cast us to the ground.",
      "indices": [
       9,
       10,
@@ -431,7 +450,7 @@
      ]
     },
     {
-     "text": "The psalm says, “like a lion greedy for prey” — in Hebrew, “dimyōnô keʾaryēh yiksôp liṭrôp,” his likeness is a lion that longs to tear. The same lion and the same verb as “or they will shred my soul like a lion and tear me to pieces” (7:2).",
+     "text": "They are like a lion greedy for prey.",
      "indices": [
       19,
       20,
@@ -442,7 +461,7 @@
      ]
     },
     {
-     "text": "The psalm says, “like a young lion lurking in ambush.” — in Hebrew, “wekikpîr yōshēb bemistārîm,” like a young lion sitting in hiding places. “Yōshēb” and “mistārîm” are the same words as “He lies in wait near the villages” and “in ambush he slays the innocent” (10:8). David asked to be hidden under God’s wings (17:8); the lion hides too, to kill.",
+     "text": "They are like a young lion lurking in ambush.",
      "indices": [
       25,
       26,
@@ -463,13 +482,18 @@
    "scripture": "Arise, O LORD, confront them! Bring them to their knees; deliver me from the wicked by Your sword, from such men, O LORD, by Your hand— from men of the world whose portion is in this life. May You fill the bellies of Your treasured ones and satisfy their sons, so they leave their abundance to their children.",
    "lines": [
     {
-     "text": "The psalm says, “Arise, O LORD, confront them! Bring them to their knees” — in Hebrew, “qûmāh YHWH qaddemāh pānāyw hakrîʿēhû,” rise, LORD, go out to meet his face, make him kneel. “Qûmāh YHWH” is the same cry as “Arise, O LORD!” (3:7). The lion crouches to spring (17:12); David asks God to meet it head on and make it bow down.",
+     "text": "David asks the LORD to arise and confront them.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "David asks the LORD to bring them to their knees.",
+     "indices": [
       5,
       6,
       7,
@@ -478,7 +502,7 @@
      ]
     },
     {
-     "text": "The psalm says, “deliver me from the wicked by Your sword” — in Hebrew, “palleṭāh napshî mērāshāʿ ḥarbekā,” bring my life out safe from the wicked one — Your sword. “Ḥereb” is the same word as “God will sharpen His sword” (7:12). The sword David trusts is God’s, not his own.",
+     "text": "David asks the LORD to deliver him from the wicked by His sword.",
      "indices": [
       10,
       11,
@@ -491,7 +515,7 @@
      ]
     },
     {
-     "text": "The psalm says, “from such men, O LORD, by Your hand” — in Hebrew, “mimetîm yādekā YHWH,” from men, by Your hand, LORD. “Yād” is the same word as “Lift up Your hand, O God!” (10:12).",
+     "text": "David asks the LORD to deliver him by His hand from such men.",
      "indices": [
       18,
       19,
@@ -504,7 +528,7 @@
      ]
     },
     {
-     "text": "The psalm says, “from men of the world whose portion is in this life.” — in Hebrew, “mimetîm mēḥeled ḥelqām baḥayyîm,” from men of the passing world, their share is in life now. “Ḥēleq” is the same word as “The LORD is my chosen portion” (16:5). Their whole share is here and it is passing; David’s share is the LORD Himself.",
+     "text": "They are men of the world whose portion is in this life.",
      "indices": [
       26,
       27,
@@ -520,7 +544,7 @@
      ]
     },
     {
-     "text": "The psalm says, “May You fill the bellies of Your treasured ones” — in Hebrew, “ûtsepûnekā temallēʾ biṭnām,” and with what You have stored up You fill their belly. God has good things hidden away, and He fills people with them.",
+     "text": "David asks God to fill the bellies of His treasured ones.",
      "indices": [
       37,
       38,
@@ -534,16 +558,17 @@
      ]
     },
     {
-     "text": "Readers differ: the letters as written read “Your stored-up thing,” which some take as the judgment God has saved for the wicked, so they are filled with it; the way it is read aloud has “Your treasured ones,” God’s own people filled with His good, as the English has it. What is plain: God has something stored up, and what He stores He gives out in full.",
-     "indices": []
-    },
-    {
-     "text": "The psalm says, “and satisfy their sons, so they leave their abundance to their children.” — in Hebrew, “yiśbeʿû bānîm wehinnîḥû yitrām leʿôlelêhem,” sons will be full, and they will leave their extra to their little ones. “Śābaʿ” is from the same root as “You will fill me with joy in Your presence” (16:11). God’s filling runs over, from father to son to grandchild.",
+     "text": "David asks God to satisfy their sons.",
      "indices": [
       46,
       47,
       48,
-      49,
+      49
+     ]
+    },
+    {
+     "text": "Then they leave their abundance to their children.",
+     "indices": [
       50,
       51,
       52,
@@ -563,7 +588,7 @@
    "scripture": "As for me, I will behold Your face in righteousness; when I awake, I will be satisfied in Your presence.",
    "lines": [
     {
-     "text": "The psalm says, “As for me, I will behold Your face in righteousness” — in Hebrew, “ʾănî betsedeq ʾeḥĕzeh pānêkā,” I — in rightness I will gaze on Your face. The same verb and the same face as “The upright will see His face” (11:7). The men of this world have their share here (17:14); David’s share is to see God.",
+     "text": "David will behold God's face in righteousness.",
      "indices": [
       0,
       1,
@@ -578,7 +603,7 @@
      ]
     },
     {
-     "text": "The psalm says, “when I awake, I will be satisfied in Your presence.” — in Hebrew, “ʾeśbeʿāh behāqîts temûnātekā,” let me be filled, when I wake, with Your form. “Hāqîts” is the same verb as “I lie down and sleep; I wake again” (3:5), and “śābaʿ” the same verb as “and satisfy their sons” (17:14). They are filled with goods for their children; David will be filled with the sight of God Himself.",
+     "text": "When David awakes, he will be satisfied in God's presence.",
      "indices": [
       10,
       11,
@@ -591,10 +616,6 @@
       18,
       19
      ]
-    },
-    {
-     "text": "Readers differ: “when I awake” may mean waking from a night of danger to a new morning, or waking from the sleep of death, as David once feared “lest I sleep in death” (13:3). What is plain: when David wakes, God will be there, and seeing Him is enough.",
-     "indices": []
     }
    ]
   }

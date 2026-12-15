@@ -8,7 +8,7 @@
    "scripture": "Rejoice in the LORD, O righteous ones; it is fitting for the upright to praise Him.",
    "lines": [
     {
-     "text": "The psalm says, “Rejoice in the LORD, O righteous ones” — in Hebrew, “rannenû tsaddîqîm baYHWH,” shout for joy, righteous ones, in the LORD. This psalm has no title, and it begins where the last one ended: “shout for joy, all you upright in heart.” (32:11). The forgiven are now called to sing.",
+     "text": "Rejoice in the LORD, O righteous ones.",
      "indices": [
       0,
       1,
@@ -20,7 +20,7 @@
      ]
     },
     {
-     "text": "The psalm says, “it is fitting for the upright to praise Him.” — in Hebrew, “layshārîm nāʾwāh tehillāh,” for the upright, praise is lovely. “Nāʾweh” is fitting and beautiful, like clothing that suits the one who wears it. Praise suits those who are straight before God. The BSB adds “Him.”",
+     "text": "It is fitting, right, for the upright to praise the LORD.",
      "indices": [
       7,
       8,
@@ -42,7 +42,13 @@
    "scripture": "Praise the LORD with the harp; make music to Him with ten strings.",
    "lines": [
     {
-     "text": "The psalm says, “Praise the LORD with the harp” — in Hebrew, “hôdû laYHWH bekinnôr,” give thanks to the LORD with the lyre. “Kinnôr” is a small stringed instrument held in the hands. “Yādāh,” praise, is the same verb as “I will give thanks forever.” (30:12).",
+     "text": "A harp is a musical instrument with strings.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "Praise the LORD with the harp.",
      "indices": [
       0,
       1,
@@ -53,7 +59,7 @@
      ]
     },
     {
-     "text": "The psalm says, “make music to Him with ten strings.” — in Hebrew, “benēbel ʿāśôr zammerû-lô,” with a ten-stringed harp make music to Him. The BSB leaves out “nēbel,” a larger harp. “Zāmar,” make music, is the same verb as “Sing praises to the LORD, who dwells in Zion” (9:11). God is worth the best instruments and the best skill.",
+     "text": "Make music to the LORD with ten strings.",
      "indices": [
       6,
       7,
@@ -73,7 +79,7 @@
    "scripture": "Sing to Him a new song; play skillfully with a shout of joy.",
    "lines": [
     {
-     "text": "The psalm says, “Sing to Him a new song” — in Hebrew, “shîrû-lô shîr ḥādāsh,” sing to Him a song that is new. The first “new song” in the Psalms. New mercies call for new songs: the forgiveness of Psalm 32 is fresh, and old words are not enough to thank Him.",
+     "text": "Sing to the LORD a new song.",
      "indices": [
       0,
       1,
@@ -84,10 +90,15 @@
      ]
     },
     {
-     "text": "The psalm says, “play skillfully with a shout of joy.” — in Hebrew, “hêṭîbû naggēn bitrûʿāh,” play well, with a loud shout. Skill and joy together: worship is worth doing well. “Terûʿāh,” shout of joy, is the same word as “At His tabernacle I will offer sacrifices with shouts of joy” (27:6).",
+     "text": "Play skillfully, play well.",
      "indices": [
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Play with a shout of joy.",
+     "indices": [
       8,
       9,
       10,
@@ -104,7 +115,7 @@
    "scripture": "For the word of the LORD is upright, and all His work is trustworthy.",
    "lines": [
     {
-     "text": "The psalm says, “For the word of the LORD is upright” — in Hebrew, “kî-yāshār debar-YHWH,” for straight is the word of the LORD. Here is the reason to sing. The upright (33:1) praise a God whose word is upright. “Yāshār” is the same word as “The precepts of the LORD are right” (19:8). What He says is straight, with no twist in it.",
+     "text": "The word of the LORD is upright, right and true.",
      "indices": [
       0,
       1,
@@ -117,7 +128,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and all His work is trustworthy.” — in Hebrew, “wekol-maʿăśēhû beʾĕmûnāh,” and all His doing is in faithfulness. His word is true and His deeds match His word. “ʾĔmûnāh” is firmness, the same root as “The LORD preserves the faithful” (31:23).",
+     "text": "All the LORD's work is trustworthy.",
      "indices": [
       8,
       9,
@@ -136,18 +147,23 @@
    "scripture": "The LORD loves righteousness and justice; the earth is full of His loving devotion.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD loves righteousness and justice” — in Hebrew, “ʾōhēb tsedāqāh ûmishpāṭ,” a lover of right and justice. The BSB adds “The LORD.” He does not only do what is right; He loves it. The same verb and root as “For the LORD is righteous; He loves justice.” (11:7), where He loves “tsedāqôt,” right deeds.",
+     "text": "The LORD loves righteousness.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "The LORD loves justice.",
+     "indices": [
       4,
       5
      ]
     },
     {
-     "text": "The psalm says, “the earth is full of His loving devotion.” — in Hebrew, “ḥesed YHWH mālʾāh hāʾārets,” the steadfast love of the LORD fills the earth. Justice and loyal love are not enemies in God: He is right and He is kind. The love that surrounds one forgiven man (32:10) fills the whole earth.",
+     "text": "The earth is full of the LORD's loving devotion.",
      "indices": [
       6,
       7,
@@ -168,7 +184,7 @@
    "scripture": "By the word of the LORD the heavens were made, and all the stars by the breath of His mouth.",
    "lines": [
     {
-     "text": "The psalm says, “By the word of the LORD the heavens were made” — in Hebrew, “bidbar YHWH shāmayim naʿăśû,” by the LORD’s word the skies were made. The same word that is upright (33:4) is the word that made the sky. God spoke, and it was. “The heavens declare the glory of God” (19:1) because His word made them.",
+     "text": "The heavens were made by the word of the LORD.",
      "indices": [
       0,
       1,
@@ -183,7 +199,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and all the stars by the breath of His mouth.” — in Hebrew, “ûberûaḥ pîw kol-tsebāʾām,” and by the breath of His mouth all their host. “Tsābāʾ” is an army: the stars are like ranks of soldiers, and a breath from God set them all in place. The BSB says “stars” for “their host.” Compare “the moon and the stars, which You have set in place” (8:3).",
+     "text": "All the stars were made by the breath of the LORD's mouth.",
      "indices": [
       10,
       11,
@@ -206,7 +222,7 @@
    "scripture": "He piles up the waters of the sea; He puts the depths into storehouses.",
    "lines": [
     {
-     "text": "The psalm says, “He piles up the waters of the sea” — in Hebrew, “kōnēs kannēd mê hayyām,” gathering as a heap the waters of the sea. The sea, which frightens people, is gathered by God like grain into a pile. He sets its limits, as in “For He has founded it upon the seas” (24:2).",
+     "text": "The LORD piles up the waters of the sea.",
      "indices": [
       0,
       1,
@@ -219,11 +235,7 @@
      ]
     },
     {
-     "text": "Readers differ: The standard Hebrew text reads “kannēd,” as a heap or wall. Some old translations read “kannōd,” as in a wineskin, as if God pours the sea into a bottle. The BSB drops the picture. What is plain: the great sea is in God’s hand.",
-     "indices": []
-    },
-    {
-     "text": "The psalm says, “He puts the depths into storehouses.” — in Hebrew, “nōtēn beʾōtsārôt tehômôt,” placing the deeps in treasuries. “Tehôm” is the great deep, the waters under everything. God stores it away like a farmer stores grain. Nothing is too wild for Him to keep.",
+     "text": "The LORD puts the depths of the sea into storehouses.",
      "indices": [
       8,
       9,
@@ -242,7 +254,7 @@
    "scripture": "Let all the earth fear the LORD; let all the people of the world revere Him.",
    "lines": [
     {
-     "text": "The psalm says, “Let all the earth fear the LORD” — in Hebrew, “yîrʾû mēYHWH kol-hāʾārets,” let all the earth fear before the LORD. The One who made the sky with a word deserves awe from everyone, not only from Israel. As in “You who fear the LORD, praise Him!” (22:23), this fear is reverence that leads to praise.",
+     "text": "Let all the earth fear the LORD.",
      "indices": [
       0,
       1,
@@ -254,7 +266,7 @@
      ]
     },
     {
-     "text": "The psalm says, “let all the people of the world revere Him.” — in Hebrew, “mimmennû yāgûrû kol-yōshbê tēbēl,” of Him let all who live in the world stand in awe. “Gûr” here means to be in awe. “Tēbēl” is the lived-in world. Every person who lives on God’s earth owes Him honor.",
+     "text": "Let all the people of the world revere, honor, the LORD.",
      "indices": [
       7,
       8,
@@ -276,7 +288,7 @@
    "scripture": "For He spoke, and it came to be; He commanded, and it stood firm.",
    "lines": [
     {
-     "text": "The psalm says, “For He spoke, and it came to be” — in Hebrew, “kî hûʾ ʾāmar wayyehî,” for He, He said, and it was. Here is why the world should fear Him. “Hûʾ,” He, is stressed: He and no one else. No tools, no struggle, only a word, just as “By the word of the LORD the heavens were made” (33:6).",
+     "text": "The LORD spoke, and it came to be.",
      "indices": [
       0,
       1,
@@ -289,7 +301,7 @@
      ]
     },
     {
-     "text": "The psalm says, “He commanded, and it stood firm.” — in Hebrew, “hûʾ-tsiwwāh wayyaʿămōd,” He, He commanded, and it stood. What God commands does not fall. “ʿĀmad,” stand, comes back in 33:11: His counsel stands forever. What He made stands, and what He plans stands.",
+     "text": "The LORD commanded, and it stood firm.",
      "indices": [
       8,
       9,
@@ -308,7 +320,7 @@
    "scripture": "The LORD frustrates the plans of the nations; He thwarts the devices of the peoples.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD frustrates the plans of the nations” — in Hebrew, “YHWH hēpîr ʿătsat-gôyim,” the LORD breaks the counsel of the nations. “Pārar” is to break or bring to nothing. The same noun, “ʿētsāh,” plan, as “You sinners frustrate the plans of the oppressed” (14:6). Sinners spoil the plans of the poor, but the LORD undoes the plans of whole nations.",
+     "text": "The LORD frustrates, blocks, the plans of the nations.",
      "indices": [
       0,
       1,
@@ -321,7 +333,7 @@
      ]
     },
     {
-     "text": "The psalm says, “He thwarts the devices of the peoples.” — in Hebrew, “hēnîʾ maḥshebôt ʿammîm,” He makes void the thoughts of the peoples. “Maḥăshābāh” is a thought or scheme. Powerful people make plans as if no one is above them. The Creator only has to say no.",
+     "text": "The LORD thwarts, stops, the devices, the schemes, of the peoples.",
      "indices": [
       8,
       9,
@@ -341,7 +353,7 @@
    "scripture": "The counsel of the LORD stands forever, the purposes of His heart to all generations.",
    "lines": [
     {
-     "text": "The psalm says, “The counsel of the LORD stands forever” — in Hebrew, “ʿătsat YHWH leʿôlām taʿămōd,” the LORD’s plan stands for all time. The nations’ “ʿētsāh” breaks (33:10); His “ʿētsāh” stands. “ʿĀmad,” stand, is the same verb as “He commanded, and it stood firm.” (33:9). Compare “I will bless the LORD who counsels me” (16:7): the One whose plans never fail gives counsel to His people.",
+     "text": "The counsel, the plan, of the LORD stands forever.",
      "indices": [
       0,
       1,
@@ -353,7 +365,7 @@
      ]
     },
     {
-     "text": "The psalm says, “the purposes of His heart to all generations.” — in Hebrew, “maḥshebôt libbô ledōr wādōr,” the thoughts of His heart from generation to generation. The same word as the peoples’ “devices” (33:10). Their thoughts are made void; His thoughts last through every generation. God’s plans come from His heart, not only His mind.",
+     "text": "The purposes of the LORD's heart stand to all generations.",
      "indices": [
       7,
       8,
@@ -374,7 +386,7 @@
    "scripture": "Blessed is the nation whose God is the LORD, the people He has chosen as His inheritance!",
    "lines": [
     {
-     "text": "The psalm says, “Blessed is the nation whose God is the LORD” — in Hebrew, “ʾashrê haggôy ʾăsher-YHWH ʾĕlōhāyw,” how happy the nation whose God is the LORD. The plans of the nations come to nothing (33:10), but one nation is happy: the one that belongs to Him. “ʾAshrê” opens Psalm 32 too: “Blessed is he whose transgressions are forgiven” (32:1).",
+     "text": "Blessed is the nation whose God is the LORD.",
      "indices": [
       0,
       1,
@@ -388,7 +400,13 @@
      ]
     },
     {
-     "text": "The psalm says, “the people He has chosen as His inheritance!” — in Hebrew, “hāʿām bāḥar lenaḥălāh lô,” the people He chose as an inheritance for Himself. The happiness starts with God’s choice, not theirs. “Naḥălāh,” inheritance, is the same word as “Save Your people and bless Your inheritance” (28:9). God counts His people as His own treasured portion.",
+     "text": "An inheritance is what belongs to someone as their own.",
+     "indices": [
+      16
+     ]
+    },
+    {
+     "text": "Blessed are the people the LORD has chosen as His inheritance.",
      "indices": [
       9,
       10,
@@ -409,7 +427,7 @@
    "scripture": "The LORD looks down from heaven; He sees all the sons of men.",
    "lines": [
     {
-     "text": "The psalm says, “The LORD looks down from heaven” — in Hebrew, “mishshāmayim hibbîṭ YHWH,” from the heavens the LORD looks closely. “Nābaṭ” is to look with attention. He made the heavens (33:6), and from them He watches the earth. Compare “The LORD looks down from heaven upon the sons of men” (14:2).",
+     "text": "The LORD looks down from heaven.",
      "indices": [
       0,
       1,
@@ -420,7 +438,7 @@
      ]
     },
     {
-     "text": "The psalm says, “He sees all the sons of men.” — in Hebrew, “rāʾāh ʾet-kol-benê hāʾādām,” He sees all the children of Adam. Not one person is hidden from Him. As in “His eyes are watching closely; they examine the sons of men.” (11:4). This is a comfort to the righteous and a warning to the proud.",
+     "text": "The LORD sees all the sons of men, all people.",
      "indices": [
       6,
       7,
@@ -440,19 +458,14 @@
    "scripture": "From His dwelling place He gazes on all who inhabit the earth.",
    "lines": [
     {
-     "text": "The psalm says, “From His dwelling place He gazes” — in Hebrew, “mimmekôn-shibtô hishgîaḥ,” from the fixed place where He sits, He gazes. “Mākôn” is a firm, set place. He is seated, like a king on a throne: “the LORD is on His heavenly throne.” (11:4).",
+     "text": "From His dwelling place the LORD gazes on all who live on the earth.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5
-     ]
-    },
-    {
-     "text": "The psalm says, “on all who inhabit the earth.” — in Hebrew, “ʾel kol-yōshbê hāʾārets,” upon all who sit on the earth. The same verb, “yāshab,” sit or dwell, is used for God and for people. He sits above; they sit below, and He watches every one.",
-     "indices": [
+      5,
       6,
       7,
       8,
@@ -470,7 +483,7 @@
    "scripture": "He shapes the hearts of each; He considers all their works.",
    "lines": [
     {
-     "text": "The psalm says, “He shapes the hearts of each” — in Hebrew, “hayyōtsēr yaḥad libbām,” He who forms their hearts, all together. “Yātsar” is the potter’s verb, shaping clay with the hands. The One who made the heart knows the heart. Nothing in it is a mystery to its Maker.",
+     "text": "The LORD shapes the hearts of each person.",
      "indices": [
       0,
       1,
@@ -481,11 +494,7 @@
      ]
     },
     {
-     "text": "Readers differ: “yaḥad” usually means “together.” Some read “He shapes their hearts, all of them alike.” Others read “He who alone shapes their hearts.” The BSB has “of each.” What is plain: God made every human heart.",
-     "indices": []
-    },
-    {
-     "text": "The psalm says, “He considers all their works.” — in Hebrew, “hammēbîn ʾel-kol-maʿăśêhem,” He who understands all their deeds. “Bîn” is to discern, to see through. God knows not only what people do but why. Their works are weighed by the One who formed their hearts.",
+     "text": "The LORD considers all their works.",
      "indices": [
       6,
       7,
@@ -503,7 +512,7 @@
    "scripture": "No king is saved by his vast army; no warrior is delivered by his great strength.",
    "lines": [
     {
-     "text": "The psalm says, “No king is saved by his vast army” — in Hebrew, “ʾên-hammelek nôshāʿ berob-ḥāyil,” there is no king saved by much army. God watches every king (33:13–14), and every king needs saving. “Rōb,” abundance, is the word kings trust: more soldiers, more power. Numbers do not save.",
+     "text": "No king is saved by his vast army.",
      "indices": [
       0,
       1,
@@ -516,7 +525,7 @@
      ]
     },
     {
-     "text": "The psalm says, “no warrior is delivered by his great strength.” — in Hebrew, “gibbôr lōʾ-yinnātsēl berob-kōaḥ,” a mighty man is not snatched away by much strength. The only true “gibbôr” is “the LORD mighty in battle.” (24:8). A strong man still needs Someone stronger to rescue him.",
+     "text": "No warrior is delivered by his great strength.",
      "indices": [
       8,
       9,
@@ -537,7 +546,7 @@
    "scripture": "A horse is a vain hope for salvation; even its great strength cannot save.",
    "lines": [
     {
-     "text": "The psalm says, “A horse is a vain hope for salvation” — in Hebrew, “sheqer hassûs litshûʿāh,” a lie is the horse for victory. “Sheqer” is a lie or a sham. The war horse was the strongest weapon of its day, yet trusting it is trusting a lie. As in “Some trust in chariots and others in horses” (20:7).",
+     "text": "A horse is a vain, empty, hope for salvation.",
      "indices": [
       0,
       1,
@@ -550,7 +559,7 @@
      ]
     },
     {
-     "text": "The psalm says, “even its great strength cannot save.” — in Hebrew, “ûberōb ḥêlô lōʾ yemallēṭ,” and by its much strength it does not rescue. Three times “rōb,” abundance: the king’s army, the warrior’s strength, the horse’s power. None can save. Only the Lord can.",
+     "text": "Even a horse's great strength cannot save.",
      "indices": [
       8,
       9,
@@ -570,7 +579,21 @@
    "scripture": "Surely the eyes of the LORD are on those who fear Him, on those whose hope is in His loving devotion to deliver them from death and keep them alive in famine.",
    "lines": [
     {
-     "text": "The psalm says, “Surely the eyes of the LORD are on those who fear Him” — in Hebrew, “hinnēh ʿên YHWH ʾel-yerēʾāyw,” look, the eye of the LORD is toward those who fear Him. He sees all people (33:13), but His eye rests with care on those who fear Him. Army and horse cannot save (33:16–17); the watching eye of God can.",
+     "text": "Some people hope in the LORD's loving devotion.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "The eyes of the LORD are on those who fear Him.",
      "indices": [
       0,
       1,
@@ -587,7 +610,7 @@
      ]
     },
     {
-     "text": "The psalm says, “on those whose hope is in His loving devotion” — in Hebrew, “lamyaḥălîm leḥasdô,” toward those who wait for His steadfast love. “Yāḥal” is to wait with hope, the same verb as “all you who hope in the LORD.” (31:24). They do not hope in their own strength but in His “ḥesed,” the love that fills the earth (33:5).",
+     "text": "The LORD's eyes are on those who hope in His loving devotion.",
      "indices": [
       12,
       13,
@@ -601,7 +624,7 @@
      ]
     },
     {
-     "text": "The psalm says, “to deliver them from death” — in Hebrew, “lehatstsîl mimmāwet napshām,” to snatch their life from death. “Nātsal,” deliver, is the same verb as “no warrior is delivered by his great strength.” (33:16). Strength could not rescue the warrior, but God rescues those who wait for Him.",
+     "text": "The LORD delivers them from death.",
      "indices": [
       21,
       22,
@@ -611,7 +634,13 @@
      ]
     },
     {
-     "text": "The psalm says, “and keep them alive in famine.” — in Hebrew, “ûlḥayyôtām bārāʿāb,” and to keep them living in hunger. The psalm does not promise there will be no famine. It promises God’s eye in the famine. He can keep alive His own when food fails.",
+     "text": "A famine is a time with no food.",
+     "indices": [
+      31
+     ]
+    },
+    {
+     "text": "The LORD keeps them alive in famine.",
      "indices": [
       26,
       27,
@@ -630,7 +659,7 @@
    "scripture": "Our soul waits for the LORD; He is our help and our shield.",
    "lines": [
     {
-     "text": "The psalm says, “Our soul waits for the LORD” — in Hebrew, “napshēnû ḥikketāh laYHWH,” our soul has waited for the LORD. Now the people speak with one voice. “Ḥākāh” is to wait quietly and long. They do not wait for an army or a horse (33:16–17), but for Him.",
+     "text": "Our soul waits for the LORD.",
      "indices": [
       0,
       1,
@@ -641,12 +670,17 @@
      ]
     },
     {
-     "text": "The psalm says, “He is our help and our shield.” — in Hebrew, “ʿezrēnû ûmāginnēnû hûʾ,” our help and our shield is He. The word “He” stands at the end, stressed: He and no one else. One man said “The LORD is my strength and my shield” (28:7). Here the whole people says it together.",
+     "text": "The LORD is our help.",
      "indices": [
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "The LORD is our shield.",
+     "indices": [
       10,
       11,
       12
@@ -661,18 +695,7 @@
    "scripture": "For our hearts rejoice in Him, since we trust in His holy name.",
    "lines": [
     {
-     "text": "The psalm says, “For our hearts rejoice in Him” — in Hebrew, “kî-bô yiśmaḥ libbēnû,” for in Him our heart is glad. “Śāmaḥ,” rejoice, is the same verb as “I will be glad and rejoice in Your loving devotion” (31:7). The psalm began with a call to rejoice (33:1); now the people answer it.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5
-     ]
-    },
-    {
-     "text": "The psalm says, “since we trust in His holy name.” — in Hebrew, “kî beshēm qodshô bāṭāḥnû,” for in His holy name we have trusted. His name is who He is: the God who made the heavens with a word and keeps His people alive. Trust comes first, and gladness follows it.",
+     "text": "We trust in the LORD's holy name.",
      "indices": [
       6,
       7,
@@ -681,6 +704,17 @@
       10,
       11,
       12
+     ]
+    },
+    {
+     "text": "Our hearts rejoice in the LORD.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
      ]
     }
    ]
@@ -692,7 +726,19 @@
    "scripture": "May Your loving devotion rest on us, O LORD, as we put our hope in You.",
    "lines": [
     {
-     "text": "The psalm says, “May Your loving devotion rest on us, O LORD” — in Hebrew, “yehî-ḥasdekā YHWH ʿālênû,” let Your steadfast love be upon us, LORD. The psalm ends in prayer. The “ḥesed” that fills the earth (33:5) is asked to rest on these people.",
+     "text": "We put our hope in the LORD.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "May the LORD's loving devotion rest on us.",
      "indices": [
       0,
       1,
@@ -703,18 +749,6 @@
       6,
       7,
       8
-     ]
-    },
-    {
-     "text": "The psalm says, “as we put our hope in You.” — in Hebrew, “kaʾăsher yiḥalnû lāk,” just as we have waited for You. “Yāḥal” is the same verb as “on those whose hope is in His loving devotion” (33:18). The people now say of themselves what the psalm said of God’s faithful: we are those who wait for You.",
-     "indices": [
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15
      ]
     }
    ]

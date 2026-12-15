@@ -10,7 +10,7 @@
    "scripture": "Soon afterward, Jesus traveled from one town and village to another, preaching and proclaiming the good news of the kingdom of God. The Twelve were with Him, as well as some women who had been healed of evil spirits and infirmities: Mary called Magdalene, from whom seven demons had gone out, Joanna the wife of Herod’s household manager Chuza, Susanna, and many others. These women were ministering to them out of their own means.",
    "lines": [
     {
-     "text": "Soon afterward, Jesus kept traveling through one town and village after another.",
+     "text": "Soon after, Jesus traveled from one town and village to another.",
      "indices": [
       0,
       1,
@@ -26,7 +26,7 @@
      ]
     },
     {
-     "text": "Jesus kept preaching and telling the good news of the kingdom of God.",
+     "text": "Jesus was preaching the good news of the kingdom of God.",
      "indices": [
       11,
       12,
@@ -42,7 +42,7 @@
      ]
     },
     {
-     "text": "The twelve apostles were with Jesus.",
+     "text": "The Twelve were with Him.",
      "indices": [
       22,
       23,
@@ -52,7 +52,7 @@
      ]
     },
     {
-     "text": "Some women were also with Jesus.",
+     "text": "Some women were with Him too.",
      "indices": [
       27,
       28,
@@ -62,7 +62,7 @@
      ]
     },
     {
-     "text": "Jesus had healed these women of evil spirits and sicknesses.",
+     "text": "These women had been healed of evil spirits and sicknesses.",
      "indices": [
       32,
       33,
@@ -76,7 +76,7 @@
      ]
     },
     {
-     "text": "One woman was Mary, called Magdalene, which means she came from the town of Magdala.",
+     "text": "Mary called Magdalene was one.",
      "indices": [
       41,
       42,
@@ -96,25 +96,25 @@
      ]
     },
     {
-     "text": "Another woman was Joanna, the wife of a man named Chuza.",
+     "text": "Joanna was one.",
      "indices": [
-      51,
+      51
+     ]
+    },
+    {
+     "text": "Joanna was the wife of Chuza, the manager of Herod's household.",
+     "indices": [
       52,
       53,
       54,
+      55,
+      56,
+      57,
       58
      ]
     },
     {
-     "text": "Chuza was the manager of King Herod's household.",
-     "indices": [
-      55,
-      56,
-      57
-     ]
-    },
-    {
-     "text": "Another woman was Susanna, and there were many other women too.",
+     "text": "Susanna was one, and there were many others.",
      "indices": [
       59,
       60,
@@ -123,7 +123,7 @@
      ]
     },
     {
-     "text": "These women kept serving Jesus and the apostles with their own money and goods.",
+     "text": "These women were providing for them out of their own money.",
      "indices": [
       63,
       64,
@@ -148,7 +148,7 @@
    "scripture": "While a large crowd was gathering and people were coming to Jesus from town after town, He told them this parable: “A farmer went out to sow his seed. And as he was sowing, some seed fell along the path, where it was trampled, and the birds of the air devoured it.",
    "lines": [
     {
-     "text": "A large crowd was gathering around Jesus.",
+     "text": "A large crowd was gathering.",
      "indices": [
       0,
       1,
@@ -174,7 +174,13 @@
      ]
     },
     {
-     "text": "Jesus told the crowd a parable.",
+     "text": "A parable is a story that teaches a lesson.",
+     "indices": [
+      20
+     ]
+    },
+    {
+     "text": "Jesus told them a parable.",
      "indices": [
       16,
       17,
@@ -184,7 +190,13 @@
      ]
     },
     {
-     "text": "Jesus said to the crowd, “A farmer went out to sow his seed.”",
+     "text": "To sow is to scatter seed to grow.",
+     "indices": [
+      26
+     ]
+    },
+    {
+     "text": "A farmer went out to sow his seed.",
      "indices": [
       21,
       22,
@@ -197,7 +209,7 @@
      ]
     },
     {
-     "text": "Jesus said to the crowd, “As the farmer was sowing, some seed fell along the path.”",
+     "text": "As he was sowing, some seed fell along the path.",
      "indices": [
       29,
       30,
@@ -213,7 +225,7 @@
      ]
     },
     {
-     "text": "Jesus said to the crowd, “People walked on that seed and crushed it.”",
+     "text": "There it was trampled, stepped on.",
      "indices": [
       40,
       41,
@@ -222,7 +234,7 @@
      ]
     },
     {
-     "text": "Jesus said to the crowd, “And the birds of the sky ate that seed up.”",
+     "text": "The birds of the air ate it up.",
      "indices": [
       44,
       45,
@@ -243,7 +255,7 @@
    "scripture": "Some fell on rocky ground, and when it came up, the seedlings withered because they had no moisture.",
    "lines": [
     {
-     "text": "Jesus said to the crowd, “Other seed fell on rock.”",
+     "text": "Some seed fell on rocky ground.",
      "indices": [
       0,
       1,
@@ -253,31 +265,26 @@
      ]
     },
     {
-     "text": "Jesus said to the crowd, “That seed sprouted and came up.”",
+     "text": "When it came up, the young plants dried up.",
      "indices": [
       5,
       6,
       7,
       8,
-      9
+      9,
+      10,
+      11,
+      12
      ]
     },
     {
-     "text": "Jesus said to the crowd, “But the young plants had no moisture in the ground.”",
+     "text": "They had no water.",
      "indices": [
       13,
       14,
       15,
       16,
       17
-     ]
-    },
-    {
-     "text": "Jesus said to the crowd, “So the young plants withered.”",
-     "indices": [
-      10,
-      11,
-      12
      ]
     }
    ]
@@ -289,7 +296,7 @@
    "scripture": "Other seed fell among thorns, which grew up with it and choked the seedlings.",
    "lines": [
     {
-     "text": "Jesus said to the crowd, “Other seed fell among thorn bushes.”",
+     "text": "Other seed fell among thorns.",
      "indices": [
       0,
       1,
@@ -299,18 +306,13 @@
      ]
     },
     {
-     "text": "Jesus said to the crowd, “The thorn bushes grew up together with that seed.”",
+     "text": "The thorns grew up with it and choked the young plants.",
      "indices": [
       5,
       6,
       7,
       8,
-      9
-     ]
-    },
-    {
-     "text": "Jesus said to the crowd, “The thorn bushes choked the young plants.”",
-     "indices": [
+      9,
       10,
       11,
       12,
@@ -326,7 +328,7 @@
    "scripture": "Still other seed fell on good soil, where it sprang up and produced a crop—a hundredfold.” As Jesus said this, He called out, “He who has ears to hear, let him hear.”",
    "lines": [
     {
-     "text": "Jesus said to the crowd, “Still other seed fell on good soil.”",
+     "text": "Still other seed fell on good soil.",
      "indices": [
       0,
       1,
@@ -338,27 +340,27 @@
      ]
     },
     {
-     "text": "Jesus said to the crowd, “That seed sprang up and produced a crop.”",
+     "text": "There it sprang up.",
      "indices": [
       7,
       8,
       9,
-      10,
-      11,
-      12,
-      13,
-      14
+      10
      ]
     },
     {
-     "text": "Jesus said to the crowd, “The crop was a hundred times the seed that was sown.”",
+     "text": "It produced a crop a hundred times what was sown.",
      "indices": [
+      11,
+      12,
+      13,
+      14,
       15,
       16
      ]
     },
     {
-     "text": "As Jesus said this, Jesus called out loudly to the crowd, “Whoever has ears to hear, let that person hear.”",
+     "text": "As Jesus said this, He called out.",
      "indices": [
       17,
       18,
@@ -366,7 +368,12 @@
       20,
       21,
       22,
-      23,
+      23
+     ]
+    },
+    {
+     "text": "Jesus said, \"He who has ears to hear, let him hear.\"",
+     "indices": [
       24,
       25,
       26,
@@ -377,10 +384,6 @@
       31,
       32
      ]
-    },
-    {
-     "text": "Jesus meant that everyone who can hear should listen carefully to His words and take them to heart.",
-     "indices": []
     }
    ]
   },
@@ -391,7 +394,7 @@
    "scripture": "Then His disciples asked Him what this parable meant.",
    "lines": [
     {
-     "text": "Then the disciples of Jesus kept asking Jesus, “What does this parable mean?”",
+     "text": "Then His disciples asked Him what this parable meant.",
      "indices": [
       0,
       1,
@@ -413,7 +416,13 @@
    "scripture": "He replied, “The knowledge of the mysteries of the kingdom of God has been given to you, but to others I speak in parables, so that, ‘though seeing, they may not see; though hearing, they may not understand.’",
    "lines": [
     {
-     "text": "Jesus replied to His disciples, “God has given you to know the mysteries of the kingdom of God.”",
+     "text": "A mystery is a secret that God makes known.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "Jesus said the knowledge of the mysteries of the kingdom of God has been given to them.",
      "indices": [
       0,
       1,
@@ -435,11 +444,7 @@
      ]
     },
     {
-     "text": "A mystery here means a secret about God that people cannot find out unless God shows it to them.",
-     "indices": []
-    },
-    {
-     "text": "Jesus said to His disciples, “But to the others I speak in parables.”",
+     "text": "To others Jesus speaks in parables.",
      "indices": [
       17,
       18,
@@ -451,7 +456,7 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “It is so that, though they see, they may not see.”",
+     "text": "Though seeing, they may not see.",
      "indices": [
       24,
       25,
@@ -464,7 +469,7 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “And though they hear, they may not understand.”",
+     "text": "Though hearing, they may not understand.",
      "indices": [
       32,
       33,
@@ -473,10 +478,6 @@
       36,
       37
      ]
-    },
-    {
-     "text": "These words of Jesus echo words God spoke through the prophet Isaiah.",
-     "indices": []
     }
    ]
   },
@@ -487,7 +488,7 @@
    "scripture": "Now this is the meaning of the parable: The seed is the word of God.",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “Now this is what the parable means.”",
+     "text": "This is the meaning of the parable.",
      "indices": [
       0,
       1,
@@ -500,7 +501,7 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “The seed is the word of God.”",
+     "text": "The seed is the word of God.",
      "indices": [
       8,
       9,
@@ -520,7 +521,7 @@
    "scripture": "The seeds along the path are those who hear, but the devil comes and takes away the word from their hearts, so that they may not believe and be saved.",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “The seed along the path is like the people who hear the word of God.”",
+     "text": "The seeds along the path are those who hear.",
      "indices": [
       0,
       1,
@@ -534,7 +535,7 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “Then the devil comes and takes the word away from their hearts.”",
+     "text": "Then the devil comes and takes away the word from their hearts.",
      "indices": [
       9,
       10,
@@ -551,7 +552,7 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “The devil does this so that they will not believe and be saved.”",
+     "text": "He does this so they may not believe and be saved.",
      "indices": [
       21,
       22,
@@ -573,74 +574,7 @@
    "scripture": "The seeds on rocky ground are those who hear the word and receive it with joy, but they have no root. They believe for a season, but in the time of testing, they fall away.",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “The seed on the rock is like the people who hear the word of God and receive it with joy.”",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15
-     ]
-    },
-    {
-     "text": "Jesus said to His disciples, “But these people have no root.”",
-     "indices": [
-      16,
-      17,
-      18,
-      19,
-      20
-     ]
-    },
-    {
-     "text": "Jesus said to His disciples, “These people believe for a while.”",
-     "indices": [
-      21,
-      22,
-      23,
-      24,
-      25
-     ]
-    },
-    {
-     "text": "Jesus said to His disciples, “But in a time of testing, these people fall away.”",
-     "indices": [
-      26,
-      27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33,
-      34
-     ]
-    },
-    {
-     "text": "To fall away means to stop trusting God and turn away from Him.",
-     "indices": []
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "14"
-   ],
-   "scripture": "The seeds that fell among the thorns are those who hear, but as they go on their way, they are choked by the worries, riches, and pleasures of this life, and their fruit does not mature.",
-   "lines": [
-    {
-     "text": "Jesus said to His disciples, “The seed that fell among the thorn bushes is like the people who hear the word of God.”",
+     "text": "The seeds on rocky ground are those who hear the word.",
      "indices": [
       0,
       1,
@@ -656,7 +590,75 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “But as these people go on through life, worries, riches, and the pleasures of this life choke them.”",
+     "text": "They receive the word with joy.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "But they have no root.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "They believe for a while.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "In the time of testing, they fall away.",
+     "indices": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "The seeds that fell among the thorns are those who hear, but as they go on their way, they are choked by the worries, riches, and pleasures of this life, and their fruit does not mature.",
+   "lines": [
+    {
+     "text": "The seeds that fell among the thorns are those who hear.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "As they go on their way, they are choked by the worries of this life.",
      "indices": [
       11,
       12,
@@ -671,16 +673,21 @@
       21,
       22,
       23,
-      24,
-      25,
-      26,
       27,
       28,
       29
      ]
     },
     {
-     "text": "Jesus said to His disciples, “And these people do not bear fruit that ripens.”",
+     "text": "They are choked by the riches and pleasures of this life.",
+     "indices": [
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "Their fruit does not grow ripe.",
      "indices": [
       30,
       31,
@@ -699,7 +706,7 @@
    "scripture": "But the seeds on good soil are those with a noble and good heart, who hear the word, cling to it, and by persevering produce a crop.",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “But the seed on the good soil is like the people with a noble and good heart.”",
+     "text": "The seeds on good soil are those with a noble and good heart.",
      "indices": [
       0,
       1,
@@ -718,7 +725,7 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “These people hear the word of God and hold on to it tightly.”",
+     "text": "They hear the word and hold on to it.",
      "indices": [
       14,
       15,
@@ -730,7 +737,13 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “These people keep going with patient endurance, and so they bear fruit.”",
+     "text": "To persevere is to keep going and not give up.",
+     "indices": [
+      23
+     ]
+    },
+    {
+     "text": "By persevering they produce a crop.",
      "indices": [
       21,
       22,
@@ -749,11 +762,7 @@
    "scripture": "No one lights a lamp and covers it with a jar or puts it under a bed. Instead, he sets it on a stand, so those who enter can see the light.",
    "lines": [
     {
-     "text": "In that time, a lamp was a small clay bowl of oil with a burning wick.",
-     "indices": []
-    },
-    {
-     "text": "Jesus said to His disciples, “No one lights a lamp and then covers the lamp with a jar or puts the lamp under a bed.”",
+     "text": "No one lights a lamp and covers it with a jar.",
      "indices": [
       0,
       1,
@@ -765,7 +774,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "No one puts a lit lamp under a bed.",
+     "indices": [
       11,
       12,
       13,
@@ -775,7 +789,7 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “Instead, a person sets the lamp on a lampstand.”",
+     "text": "Instead, he sets it on a stand.",
      "indices": [
       17,
       18,
@@ -787,7 +801,7 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “A person does this so that those who come in can see the light.”",
+     "text": "Then those who come in can see the light.",
      "indices": [
       24,
       25,
@@ -808,7 +822,7 @@
    "scripture": "For there is nothing hidden that will not be disclosed, and nothing concealed that will not be made known and brought to light.",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “For nothing is hidden that will not be shown openly.”",
+     "text": "Nothing hidden will stay unseen.",
      "indices": [
       0,
       1,
@@ -823,7 +837,7 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “And nothing is kept secret that will not be made known and come out into the open.”",
+     "text": "Nothing secret will stay unknown and kept out of the light.",
      "indices": [
       10,
       11,
@@ -849,7 +863,19 @@
    "scripture": "Pay attention, therefore, to how you listen. Whoever has will be given more, but whoever does not have, even what he thinks he has will be taken away from him.”",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “Whoever has will be given more.”",
+     "text": "So pay attention to how you listen.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Whoever has will be given more.",
      "indices": [
       7,
       8,
@@ -860,7 +886,7 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples, “But whoever does not have will have taken away even what that person thinks they have.”",
+     "text": "Whoever does not have will lose even what he thinks he has.",
      "indices": [
       13,
       14,
@@ -880,18 +906,6 @@
       28,
       29
      ]
-    },
-    {
-     "text": "Jesus said to His disciples, “So pay attention to how you listen.”",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6
-     ]
     }
    ]
   },
@@ -902,7 +916,7 @@
    "scripture": "Then Jesus’ mother and brothers came to see Him, but they were unable to reach Him because of the crowd.",
    "lines": [
     {
-     "text": "Then the mother and brothers of Jesus came to Jesus.",
+     "text": "Then Jesus' mother and brothers came to see Him.",
      "indices": [
       0,
       1,
@@ -916,16 +930,7 @@
      ]
     },
     {
-     "text": "A big crowd was around Jesus.",
-     "indices": [
-      16,
-      17,
-      18,
-      19
-     ]
-    },
-    {
-     "text": "So the mother and brothers of Jesus could not get near to Jesus.",
+     "text": "They could not reach Him because of the crowd.",
      "indices": [
       9,
       10,
@@ -933,7 +938,11 @@
       12,
       13,
       14,
-      15
+      15,
+      16,
+      17,
+      18,
+      19
      ]
     }
    ]
@@ -945,7 +954,7 @@
    "scripture": "He was told, “Your mother and brothers are standing outside, wanting to see You.”",
    "lines": [
     {
-     "text": "Someone told Jesus, “Your mother and Your brothers are standing outside.”",
+     "text": "Someone told Jesus, \"Your mother and brothers are standing outside, wanting to see You.\"",
      "indices": [
       0,
       1,
@@ -956,12 +965,7 @@
       6,
       7,
       8,
-      9
-     ]
-    },
-    {
-     "text": "Someone told Jesus, “Your mother and Your brothers want to see You.”",
-     "indices": [
+      9,
       10,
       11,
       12,
@@ -977,7 +981,7 @@
    "scripture": "But He replied, “My mother and brothers are those who hear the word of God and carry it out.”",
    "lines": [
     {
-     "text": "But Jesus answered the people, “My mother and My brothers are those who hear the word of God and do it.”",
+     "text": "Jesus answered, \"My mother and brothers are those who hear the word of God and carry it out.\"",
      "indices": [
       0,
       1,
@@ -1009,22 +1013,10 @@
    "scripture": "One day Jesus said to His disciples, “Let us cross to the other side of the lake.” So He got into a boat with them and set out.",
    "lines": [
     {
-     "text": "One day, Jesus got into a boat with His disciples.",
+     "text": "One day Jesus said to His disciples, \"Let us cross to the other side of the lake.\"",
      "indices": [
       0,
       1,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24
-     ]
-    },
-    {
-     "text": "Jesus said to His disciples, “Let us go across to the other side of the lake.”",
-     "indices": [
       2,
       3,
       4,
@@ -1043,9 +1035,21 @@
      ]
     },
     {
-     "text": "So Jesus and His disciples set out across the lake in the boat.",
+     "text": "So Jesus got into a boat with them.",
      "indices": [
       17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "They set out.",
+     "indices": [
       25,
       26,
       27
@@ -1060,7 +1064,7 @@
    "scripture": "As they sailed, He fell asleep, and a windstorm came down on the lake, so that the boat was being swamped, and they were in great danger.",
    "lines": [
     {
-     "text": "As Jesus and His disciples were sailing, Jesus fell asleep.",
+     "text": "As they sailed, Jesus fell asleep.",
      "indices": [
       0,
       1,
@@ -1071,7 +1075,7 @@
      ]
     },
     {
-     "text": "Then a violent windstorm came down on the lake.",
+     "text": "A windstorm came down on the lake.",
      "indices": [
       6,
       7,
@@ -1084,7 +1088,7 @@
      ]
     },
     {
-     "text": "The boat kept filling up with water.",
+     "text": "The boat was filling with water.",
      "indices": [
       14,
       15,
@@ -1096,7 +1100,7 @@
      ]
     },
     {
-     "text": "Jesus and His disciples kept being in great danger.",
+     "text": "They were in great danger.",
      "indices": [
       21,
       22,
@@ -1115,7 +1119,7 @@
    "scripture": "The disciples went and woke Him, saying, “Master, Master, we are perishing!” Then Jesus got up and rebuked the wind and the raging waters, and they subsided, and all was calm.",
    "lines": [
     {
-     "text": "The disciples came to Jesus and woke Jesus up.",
+     "text": "The disciples went and woke Jesus.",
      "indices": [
       0,
       1,
@@ -1126,7 +1130,7 @@
      ]
     },
     {
-     "text": "The disciples said to Jesus, “Master, Master, we are dying!”",
+     "text": "They said, \"Master, Master, we are dying!\"",
      "indices": [
       6,
       7,
@@ -1137,12 +1141,23 @@
      ]
     },
     {
-     "text": "Then Jesus got up and rebuked the wind and the rough waves of the water.",
+     "text": "Then Jesus got up.",
      "indices": [
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "To rebuke is to give a sharp command against something.",
+     "indices": [
+      17
+     ]
+    },
+    {
+     "text": "Jesus rebuked the wind and the raging waters.",
+     "indices": [
       16,
       17,
       18,
@@ -1154,11 +1169,16 @@
      ]
     },
     {
-     "text": "The wind and the waves stopped, and the lake became calm.",
+     "text": "The wind and waters died down.",
      "indices": [
       24,
       25,
-      26,
+      26
+     ]
+    },
+    {
+     "text": "All was calm.",
+     "indices": [
       27,
       28,
       29,
@@ -1174,7 +1194,7 @@
    "scripture": "“Where is your faith?” He asked. Frightened and amazed, they asked one another, “Who is this? He commands even the winds and the water, and they obey Him!”",
    "lines": [
     {
-     "text": "Jesus said to His disciples, “Where is your faith?”",
+     "text": "Jesus asked, \"Where is your faith?\"",
      "indices": [
       0,
       1,
@@ -1185,7 +1205,7 @@
      ]
     },
     {
-     "text": "The disciples were afraid and amazed.",
+     "text": "The disciples were frightened and amazed.",
      "indices": [
       6,
       7,
@@ -1193,7 +1213,7 @@
      ]
     },
     {
-     "text": "The disciples said to one another, “Who then is this man Jesus?”",
+     "text": "They asked one another, \"Who is this?\"",
      "indices": [
       9,
       10,
@@ -1205,7 +1225,7 @@
      ]
     },
     {
-     "text": "The disciples said to one another, “Jesus gives orders even to the winds and the water, and the winds and the water obey Jesus!”",
+     "text": "They said, \"He commands even the winds and the water, and they obey Him!\"",
      "indices": [
       16,
       17,
@@ -1230,7 +1250,7 @@
    "scripture": "Then they sailed to the region of the Gerasenes, across the lake from Galilee.",
    "lines": [
     {
-     "text": "Then Jesus and His disciples sailed to the region of the Gerasenes.",
+     "text": "Then they sailed to the region of the Gerasenes.",
      "indices": [
       0,
       1,
@@ -1244,7 +1264,7 @@
      ]
     },
     {
-     "text": "The region of the Gerasenes is across the lake from Galilee.",
+     "text": "It is across the lake from Galilee.",
      "indices": [
       9,
       10,
@@ -1252,10 +1272,6 @@
       12,
       13
      ]
-    },
-    {
-     "text": "Many people who were not Jews lived in that region.",
-     "indices": []
     }
    ]
   },
@@ -1266,12 +1282,17 @@
    "scripture": "When Jesus stepped ashore, He was met by a demon-possessed man from the town. For a long time this man had not worn clothing or lived in a house, but he stayed in the tombs.",
    "lines": [
     {
-     "text": "When Jesus stepped out onto the land, a man from the town met Jesus.",
+     "text": "Jesus stepped ashore.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "A man from the town met Him.",
+     "indices": [
       4,
       5,
       6,
@@ -1284,14 +1305,14 @@
      ]
     },
     {
-     "text": "This man had demons in him.",
+     "text": "The man had a demon in him.",
      "indices": [
       9,
       10
      ]
     },
     {
-     "text": "For a long time, this man had not worn clothes.",
+     "text": "For a long time this man had not worn clothing.",
      "indices": [
       15,
       16,
@@ -1306,13 +1327,24 @@
      ]
     },
     {
-     "text": "This man kept living not in a house but among the tombs.",
+     "text": "He had not lived in a house.",
      "indices": [
       25,
       26,
       27,
       28,
-      29,
+      29
+     ]
+    },
+    {
+     "text": "Tombs are places where the dead are buried.",
+     "indices": [
+      35
+     ]
+    },
+    {
+     "text": "He stayed in the tombs.",
+     "indices": [
       30,
       31,
       32,
@@ -1320,10 +1352,6 @@
       34,
       35
      ]
-    },
-    {
-     "text": "The tombs there were caves cut in rock where dead people were buried.",
-     "indices": []
     }
    ]
   },
@@ -1334,13 +1362,18 @@
    "scripture": "When the man saw Jesus, he cried out and fell down before Him, shouting in a loud voice, “What do You want with me, Jesus, Son of the Most High God? I beg You not to torture me!”",
    "lines": [
     {
-     "text": "When the man saw Jesus, the man cried out and fell down in front of Jesus.",
+     "text": "The man saw Jesus.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "He cried out and fell down before Jesus.",
+     "indices": [
       5,
       6,
       7,
@@ -1352,13 +1385,18 @@
      ]
     },
     {
-     "text": "The man shouted to Jesus in a loud voice, “What do You want with me, Jesus, Son of the Most High God?”",
+     "text": "He shouted in a loud voice.",
      "indices": [
       13,
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "He said, \"What do You want with me, Jesus, Son of the Most High God?\"",
+     "indices": [
       18,
       19,
       20,
@@ -1375,7 +1413,7 @@
      ]
     },
     {
-     "text": "The man shouted to Jesus, “I beg You, do not torment me!”",
+     "text": "He said, \"I beg You not to torture me!\"",
      "indices": [
       31,
       32,
@@ -1395,7 +1433,7 @@
    "scripture": "For Jesus had commanded the unclean spirit to come out of the man. Many times it had seized him, and though he was bound with chains and shackles, he had broken the chains and been driven by the demon into solitary places.",
    "lines": [
     {
-     "text": "The man begged like this because Jesus had been commanding the unclean spirit to come out of the man.",
+     "text": "Jesus had commanded the unclean spirit to come out of the man.",
      "indices": [
       0,
       1,
@@ -1413,7 +1451,7 @@
      ]
     },
     {
-     "text": "Many times, the unclean spirit had seized the man.",
+     "text": "Many times the spirit had seized him.",
      "indices": [
       13,
       14,
@@ -1424,7 +1462,13 @@
      ]
     },
     {
-     "text": "People kept guarding the man and binding the man with chains on his hands and shackles on his feet.",
+     "text": "Shackles are iron rings that hold the feet.",
+     "indices": [
+      27
+     ]
+    },
+    {
+     "text": "He was bound with chains and shackles.",
      "indices": [
       19,
       20,
@@ -1438,7 +1482,7 @@
      ]
     },
     {
-     "text": "But the man kept breaking the chains apart.",
+     "text": "He had broken the chains.",
      "indices": [
       28,
       29,
@@ -1448,7 +1492,7 @@
      ]
     },
     {
-     "text": "And the demon kept driving the man out into the wilderness.",
+     "text": "The demon had driven him into lonely places.",
      "indices": [
       33,
       34,
@@ -1470,7 +1514,7 @@
    "scripture": "“What is your name?” Jesus asked. “Legion,” he replied, because many demons had gone into him.",
    "lines": [
     {
-     "text": "Jesus asked the man, “What is your name?”",
+     "text": "Jesus asked, \"What is your name?\"",
      "indices": [
       0,
       1,
@@ -1481,11 +1525,21 @@
      ]
     },
     {
-     "text": "A legion was a group of thousands of Roman soldiers.",
-     "indices": []
+     "text": "A legion was a large army unit.",
+     "indices": [
+      6
+     ]
     },
     {
-     "text": "Many demons had gone into the man.",
+     "text": "He answered, \"Legion.\"",
+     "indices": [
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Many demons had gone into him.",
      "indices": [
       9,
       10,
@@ -1494,14 +1548,6 @@
       13,
       14,
       15
-     ]
-    },
-    {
-     "text": "So the man replied to Jesus, “Legion.”",
-     "indices": [
-      6,
-      7,
-      8
      ]
     }
    ]
@@ -1513,7 +1559,13 @@
    "scripture": "And the demons kept begging Jesus not to order them to go into the Abyss.",
    "lines": [
     {
-     "text": "The demons kept begging Jesus not to give them orders to go away into the Abyss.",
+     "text": "The Abyss is a deep pit, a prison for demons.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "The demons kept begging Jesus not to order them into the Abyss.",
      "indices": [
       0,
       1,
@@ -1531,10 +1583,6 @@
       13,
       14
      ]
-    },
-    {
-     "text": "The Abyss is a deep pit where God locks up evil spirits.",
-     "indices": []
     }
    ]
   },
@@ -1545,7 +1593,7 @@
    "scripture": "There on the hillside a large herd of pigs was feeding. So the demons begged Jesus to let them enter the pigs, and He gave them permission.",
    "lines": [
     {
-     "text": "A large herd of pigs was feeding there on the hill.",
+     "text": "A large herd of pigs was feeding there on the hillside.",
      "indices": [
       0,
       1,
@@ -1561,11 +1609,7 @@
      ]
     },
     {
-     "text": "God's law called pigs unclean animals, so Jews did not keep pigs.",
-     "indices": []
-    },
-    {
-     "text": "The demons begged Jesus to let the demons go into the pigs.",
+     "text": "The demons begged Jesus to let them go into the pigs.",
      "indices": [
       11,
       12,
@@ -1581,7 +1625,7 @@
      ]
     },
     {
-     "text": "And Jesus let the demons go into the pigs.",
+     "text": "Jesus gave them permission.",
      "indices": [
       22,
       23,
@@ -1599,7 +1643,7 @@
    "scripture": "Then the demons came out of the man and went into the pigs, and the herd rushed down the steep bank into the lake and was drowned.",
    "lines": [
     {
-     "text": "Then the demons came out of the man and went into the pigs.",
+     "text": "Then the demons came out of the man.",
      "indices": [
       0,
       1,
@@ -1608,7 +1652,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "They went into the pigs.",
+     "indices": [
       8,
       9,
       10,
@@ -1617,7 +1666,7 @@
      ]
     },
     {
-     "text": "The herd of pigs rushed down the steep cliff into the lake.",
+     "text": "The herd rushed down the steep bank into the lake.",
      "indices": [
       13,
       14,
@@ -1633,7 +1682,7 @@
      ]
     },
     {
-     "text": "The pigs drowned in the lake.",
+     "text": "The herd drowned.",
      "indices": [
       24,
       25,
@@ -1649,7 +1698,7 @@
    "scripture": "When those tending the pigs saw what had happened, they ran off and reported this in the town and countryside.",
    "lines": [
     {
-     "text": "The men who were feeding the pigs saw what had happened.",
+     "text": "Those tending the pigs saw what had happened.",
      "indices": [
       0,
       1,
@@ -1663,11 +1712,16 @@
      ]
     },
     {
-     "text": "The men ran away and told about it in the town and in the farms around it.",
+     "text": "They ran off.",
      "indices": [
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "They told it in the town and countryside.",
+     "indices": [
       12,
       13,
       14,
@@ -1687,7 +1741,7 @@
    "scripture": "So the people went out to see what had happened. They came to Jesus and found the man whom the demons had left, sitting at Jesus’ feet, clothed and in his right mind; and they were afraid.",
    "lines": [
     {
-     "text": "So the people of the town went out to see what had happened.",
+     "text": "So the people went out to see what had happened.",
      "indices": [
       0,
       1,
@@ -1702,7 +1756,7 @@
      ]
     },
     {
-     "text": "The people came to Jesus.",
+     "text": "They came to Jesus.",
      "indices": [
       10,
       11,
@@ -1711,7 +1765,7 @@
      ]
     },
     {
-     "text": "The people found the man that the demons had left sitting at the feet of Jesus.",
+     "text": "They found the man the demons had left.",
      "indices": [
       14,
       15,
@@ -1721,7 +1775,12 @@
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "He was sitting at Jesus' feet.",
+     "indices": [
       23,
       24,
       25,
@@ -1729,11 +1788,7 @@
      ]
     },
     {
-     "text": "To sit at a teacher's feet was how a disciple listened and learned.",
-     "indices": []
-    },
-    {
-     "text": "The man was dressed in clothes and was thinking clearly.",
+     "text": "He was dressed and in his right mind.",
      "indices": [
       27,
       28,
@@ -1744,7 +1799,7 @@
      ]
     },
     {
-     "text": "And the people of the town were afraid.",
+     "text": "The people were afraid.",
      "indices": [
       33,
       34,
@@ -1761,53 +1816,7 @@
    "scripture": "Meanwhile, those who had seen it reported how the demon-possessed man had been healed.",
    "lines": [
     {
-     "text": "The people who had seen it told the people of the town about the man who had demons.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      8,
-      9,
-      10,
-      11
-     ]
-    },
-    {
-     "text": "They told how Jesus had saved the man and made him well.",
-     "indices": [
-      7,
-      12,
-      13,
-      14
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "37"
-   ],
-   "scripture": "Then all the people of the region of the Gerasenes asked Jesus to depart from them, because great fear had taken hold of them. So He got into the boat and started back.",
-   "lines": [
-    {
-     "text": "Great fear had taken hold of all the people of the Gerasene region.",
-     "indices": [
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23
-     ]
-    },
-    {
-     "text": "So all the people of the region asked Jesus to go away from them.",
+     "text": "Those who had seen it told how the man with demons had been healed.",
      "indices": [
       0,
       1,
@@ -1823,12 +1832,53 @@
       11,
       12,
       13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "37"
+   ],
+   "scripture": "Then all the people of the region of the Gerasenes asked Jesus to depart from them, because great fear had taken hold of them. So He got into the boat and started back.",
+   "lines": [
+    {
+     "text": "Great fear had taken hold of all the people of the region.",
+     "indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "They asked Jesus to leave them.",
+     "indices": [
+      0,
+      10,
+      11,
+      12,
+      13,
       14,
       15
      ]
     },
     {
-     "text": "So Jesus got into the boat and started back across the lake.",
+     "text": "So Jesus got into the boat and started back.",
      "indices": [
       24,
       25,
@@ -1851,7 +1901,7 @@
    "scripture": "The man whom the demons had left begged to go with Jesus. But He sent him away, saying, “Return home and describe how much God has done for you.” So the man went away and proclaimed all over the town how much Jesus had done for him.",
    "lines": [
     {
-     "text": "The man that the demons had left kept begging Jesus to let him go with Jesus.",
+     "text": "The man the demons had left begged to go with Jesus.",
      "indices": [
       0,
       1,
@@ -1868,7 +1918,7 @@
      ]
     },
     {
-     "text": "But Jesus sent the man away.",
+     "text": "But Jesus sent him away.",
      "indices": [
       12,
       13,
@@ -1878,7 +1928,7 @@
      ]
     },
     {
-     "text": "Jesus said to the man, “Go back to your home, and tell all that God has done for you.”",
+     "text": "Jesus said, \"Go home and tell how much God has done for you.\"",
      "indices": [
       17,
       18,
@@ -1905,7 +1955,7 @@
      ]
     },
     {
-     "text": "The man proclaimed all through the whole town all that Jesus had done for him.",
+     "text": "He told all over the town how much Jesus had done for him.",
      "indices": [
       34,
       35,
@@ -1931,7 +1981,7 @@
    "scripture": "When Jesus returned, the crowd welcomed Him, for they had all been waiting for Him.",
    "lines": [
     {
-     "text": "Jesus returned across the lake.",
+     "text": "Jesus came back.",
      "indices": [
       0,
       1,
@@ -1939,7 +1989,16 @@
      ]
     },
     {
-     "text": "All the people in the crowd had been waiting for Jesus.",
+     "text": "The crowd welcomed Him.",
+     "indices": [
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "They had all been waiting for Him.",
      "indices": [
       7,
       8,
@@ -1949,15 +2008,6 @@
       12,
       13,
       14
-     ]
-    },
-    {
-     "text": "So the crowd welcomed Jesus.",
-     "indices": [
-      3,
-      4,
-      5,
-      6
      ]
     }
    ]
@@ -1971,45 +2021,20 @@
    "scripture": "Just then a synagogue leader named Jairus came and fell at Jesus’ feet. He begged Him to come to his house, because his only daughter, who was about twelve, was dying. As Jesus went with him, the crowds pressed around Him, including a woman who had suffered from bleeding for twelve years. She had spent all her money on physicians, but no one was able to heal her.",
    "lines": [
     {
-     "text": "Then a man named Jairus came to Jesus.",
+     "text": "Then a synagogue leader named Jairus came.",
      "indices": [
       0,
       1,
       2,
+      3,
+      4,
       5,
       6,
       7
      ]
     },
     {
-     "text": "Jairus was a leader of the synagogue.",
-     "indices": [
-      3,
-      4
-     ]
-    },
-    {
-     "text": "Jairus had only one daughter, and she was about twelve years old.",
-     "indices": [
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28
-     ]
-    },
-    {
-     "text": "The daughter of Jairus was dying.",
-     "indices": [
-      21,
-      29,
-      30
-     ]
-    },
-    {
-     "text": "So Jairus fell down at the feet of Jesus.",
+     "text": "Jairus fell at Jesus' feet.",
      "indices": [
       8,
       9,
@@ -2019,7 +2044,7 @@
      ]
     },
     {
-     "text": "Jairus kept begging Jesus to come into the house of Jairus.",
+     "text": "He begged Jesus to come to his house.",
      "indices": [
       13,
       14,
@@ -2032,7 +2057,22 @@
      ]
     },
     {
-     "text": "As Jesus went with Jairus, the crowds kept pressing hard around Jesus.",
+     "text": "His only daughter, about twelve years old, was dying.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "As Jesus went with him, the crowds pressed around Jesus.",
      "indices": [
       31,
       32,
@@ -2055,7 +2095,7 @@
      ]
     },
     {
-     "text": "For twelve years, the woman had been bleeding.",
+     "text": "She had suffered from bleeding for twelve years.",
      "indices": [
       44,
       45,
@@ -2068,11 +2108,13 @@
      ]
     },
     {
-     "text": "Under God's law, bleeding like this made a woman unclean, so she had to stay apart from others.",
-     "indices": []
+     "text": "Physicians are doctors.",
+     "indices": [
+      59
+     ]
     },
     {
-     "text": "The woman had spent all that she had on doctors.",
+     "text": "She had spent all her money on physicians.",
      "indices": [
       52,
       53,
@@ -2085,7 +2127,7 @@
      ]
     },
     {
-     "text": "But no one was able to heal the woman.",
+     "text": "No one was able to heal her.",
      "indices": [
       60,
       61,
@@ -2106,7 +2148,7 @@
    "scripture": "She came up behind Jesus and touched the fringe of His cloak, and immediately her bleeding stopped.",
    "lines": [
     {
-     "text": "The woman came up behind Jesus.",
+     "text": "She came up behind Jesus.",
      "indices": [
       0,
       1,
@@ -2116,7 +2158,7 @@
      ]
     },
     {
-     "text": "The woman touched the tassel on the edge of the cloak of Jesus.",
+     "text": "She touched the edge of His cloak.",
      "indices": [
       5,
       6,
@@ -2128,11 +2170,7 @@
      ]
     },
     {
-     "text": "God's law told Jewish men to wear tassels on the corners of their cloaks to remember God's commands.",
-     "indices": []
-    },
-    {
-     "text": "At once, the bleeding of the woman stopped.",
+     "text": "At once her bleeding stopped.",
      "indices": [
       12,
       13,
@@ -2150,7 +2188,7 @@
    "scripture": "“Who touched Me?” Jesus asked. But they all denied it. “Master,” said Peter, “the people are crowding and pressing against You.”",
    "lines": [
     {
-     "text": "Jesus said to the people around Him, “Who touched Me?”",
+     "text": "Jesus asked, \"Who touched Me?\"",
      "indices": [
       0,
       1,
@@ -2160,7 +2198,7 @@
      ]
     },
     {
-     "text": "All the people said that they had not touched Jesus.",
+     "text": "They all denied it.",
      "indices": [
       5,
       6,
@@ -2170,7 +2208,7 @@
      ]
     },
     {
-     "text": "Then Peter said to Jesus, “Master, the crowds are crowding You and pressing against You.”",
+     "text": "Peter said, \"Master, the people are crowding and pressing against You.\"",
      "indices": [
       10,
       11,
@@ -2194,11 +2232,19 @@
    "scripture": "But Jesus declared, “Someone touched Me, for I know that power has gone out from Me.”",
    "lines": [
     {
-     "text": "But Jesus said to Peter and the people, “I know that power has gone out from Me.”",
+     "text": "But Jesus said, \"Someone touched Me.\"",
      "indices": [
       0,
       1,
       2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Jesus knew that power had gone out from Him.",
+     "indices": [
       6,
       7,
       8,
@@ -2209,14 +2255,6 @@
       13,
       14,
       15
-     ]
-    },
-    {
-     "text": "Jesus said, “Someone touched Me.”",
-     "indices": [
-      3,
-      4,
-      5
      ]
     }
    ]
@@ -2243,14 +2281,14 @@
      ]
     },
     {
-     "text": "So the woman came to Jesus, shaking with fear.",
+     "text": "She came trembling.",
      "indices": [
       10,
       11
      ]
     },
     {
-     "text": "The woman fell down in front of Jesus.",
+     "text": "She fell down before Jesus.",
      "indices": [
       12,
       13,
@@ -2260,7 +2298,7 @@
      ]
     },
     {
-     "text": "In front of all the people, the woman told why she had touched Jesus.",
+     "text": "In front of all the people, she told why she had touched Him.",
      "indices": [
       17,
       18,
@@ -2279,7 +2317,7 @@
      ]
     },
     {
-     "text": "The woman also told how she had been healed at once.",
+     "text": "She told how she had been healed at once.",
      "indices": [
       31,
       32,
@@ -2299,7 +2337,7 @@
    "scripture": "“Daughter,” said Jesus, “your faith has healed you. Go in peace.”",
    "lines": [
     {
-     "text": "Jesus said to the woman, “Daughter, your faith has saved you.”",
+     "text": "Jesus said, \"Daughter, your faith has healed you.\"",
      "indices": [
       0,
       1,
@@ -2312,7 +2350,7 @@
      ]
     },
     {
-     "text": "Jesus said to the woman, “Go in peace.”",
+     "text": "Jesus said, \"Go in peace.\"",
      "indices": [
       8,
       9,
@@ -2328,7 +2366,7 @@
    "scripture": "While He was still speaking, someone arrived from the house of the synagogue leader. “Your daughter is dead,” he told Jairus. “Do not bother the Teacher anymore.”",
    "lines": [
     {
-     "text": "Jesus was still speaking to the woman.",
+     "text": "Jesus was still speaking.",
      "indices": [
       0,
       1,
@@ -2338,7 +2376,7 @@
      ]
     },
     {
-     "text": "Then someone came from the house of Jairus, the synagogue leader.",
+     "text": "Someone came from the house of the synagogue leader.",
      "indices": [
       5,
       6,
@@ -2352,7 +2390,7 @@
      ]
     },
     {
-     "text": "The person said to Jairus, “Your daughter has died.”",
+     "text": "He told Jairus, \"Your daughter is dead.\"",
      "indices": [
       14,
       15,
@@ -2364,7 +2402,7 @@
      ]
     },
     {
-     "text": "The person said to Jairus, “Do not trouble the Teacher anymore.”",
+     "text": "He said, \"Do not bother the Teacher anymore.\"",
      "indices": [
       21,
       22,
@@ -2383,7 +2421,7 @@
    "scripture": "But Jesus overheard them and said to Jairus, “Do not be afraid; just believe, and she will be healed.”",
    "lines": [
     {
-     "text": "But Jesus heard what the person said.",
+     "text": "But Jesus heard them.",
      "indices": [
       0,
       1,
@@ -2392,7 +2430,7 @@
      ]
     },
     {
-     "text": "Jesus said to Jairus, “Do not be afraid.”",
+     "text": "Jesus said to Jairus, \"Do not be afraid; just believe.\"",
      "indices": [
       4,
       5,
@@ -2401,14 +2439,14 @@
       8,
       9,
       10,
-      11
+      11,
+      12,
+      13
      ]
     },
     {
-     "text": "Jesus said to Jairus, “Only believe, and your daughter will be saved.”",
+     "text": "Jesus said she will be healed.",
      "indices": [
-      12,
-      13,
       14,
       15,
       16,
@@ -2425,7 +2463,7 @@
    "scripture": "When He entered the house, He did not allow anyone to go in with Him except Peter, John, James, and the child’s father and mother.",
    "lines": [
     {
-     "text": "Jesus came to the house of Jairus.",
+     "text": "Jesus went into the house.",
      "indices": [
       0,
       1,
@@ -2435,22 +2473,7 @@
      ]
     },
     {
-     "text": "Jesus let only Peter, John, and James go in with Jesus, along with the father and the mother of the girl.",
-     "indices": [
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24
-     ]
-    },
-    {
-     "text": "Jesus did not let anyone else go in with Jesus.",
+     "text": "He let no one go in with Him except Peter, John, and James.",
      "indices": [
       5,
       6,
@@ -2461,7 +2484,22 @@
       11,
       12,
       13,
-      14
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "The child's father and mother went in too.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24
      ]
     }
    ]
@@ -2473,7 +2511,7 @@
    "scripture": "Meanwhile, everyone was weeping and mourning for her. But Jesus said, “Stop weeping; she is not dead but asleep.”",
    "lines": [
     {
-     "text": "All the people at the house kept weeping and kept beating their chests in grief for the girl.",
+     "text": "Everyone was weeping and mourning for her.",
      "indices": [
       0,
       1,
@@ -2486,7 +2524,7 @@
      ]
     },
     {
-     "text": "But Jesus said to the people, “Do not weep.”",
+     "text": "But Jesus said, \"Stop weeping.\"",
      "indices": [
       8,
       9,
@@ -2496,7 +2534,7 @@
      ]
     },
     {
-     "text": "Jesus said, “The girl has not died, but she is sleeping.”",
+     "text": "Jesus said, \"She is not dead but asleep.\"",
      "indices": [
       13,
       14,
@@ -2515,23 +2553,23 @@
    "scripture": "And they laughed at Him, knowing that she was dead.",
    "lines": [
     {
-     "text": "The people knew that the girl had died.",
-     "indices": [
-      5,
-      6,
-      7,
-      8,
-      9
-     ]
-    },
-    {
-     "text": "So the people kept laughing at Jesus.",
+     "text": "They laughed at Jesus.",
      "indices": [
       0,
       1,
       2,
       3,
       4
+     ]
+    },
+    {
+     "text": "They knew that she was dead.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9
      ]
     }
    ]
@@ -2543,7 +2581,7 @@
    "scripture": "But Jesus took her by the hand and called out, “Child, get up!”",
    "lines": [
     {
-     "text": "But Jesus took hold of the hand of the girl.",
+     "text": "But Jesus took her by the hand.",
      "indices": [
       0,
       1,
@@ -2555,7 +2593,7 @@
      ]
     },
     {
-     "text": "Jesus called out to the girl, “Child, get up!”",
+     "text": "Jesus called out, \"Child, get up!\"",
      "indices": [
       7,
       8,
@@ -2574,7 +2612,7 @@
    "scripture": "Her spirit returned, and at once she got up. And He directed that she be given something to eat.",
    "lines": [
     {
-     "text": "The spirit of the girl came back into her.",
+     "text": "Her spirit came back.",
      "indices": [
       0,
       1,
@@ -2582,7 +2620,7 @@
      ]
     },
     {
-     "text": "At once, the girl stood up.",
+     "text": "At once she got up.",
      "indices": [
       3,
       4,
@@ -2593,7 +2631,7 @@
      ]
     },
     {
-     "text": "Then Jesus told the parents of the girl to give her something to eat.",
+     "text": "Jesus told them to give her something to eat.",
      "indices": [
       9,
       10,
@@ -2616,7 +2654,7 @@
    "scripture": "Her parents were astounded, but Jesus ordered them not to tell anyone what had happened.",
    "lines": [
     {
-     "text": "The parents of the girl were amazed.",
+     "text": "Her parents were amazed.",
      "indices": [
       0,
       1,
@@ -2625,7 +2663,7 @@
      ]
     },
     {
-     "text": "But Jesus commanded the parents not to tell anyone what had happened.",
+     "text": "Jesus ordered them not to tell anyone what had happened.",
      "indices": [
       4,
       5,

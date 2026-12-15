@@ -9,7 +9,7 @@
    "scripture": "On one occasion, while Jesus was standing by the Lake of Gennesaret with the crowd pressing in on Him to hear the word of God, He saw two boats at the edge of the lake. The fishermen had left them and were washing their nets.",
    "lines": [
     {
-     "text": "One day Jesus was standing by the Lake of Gennesaret.",
+     "text": "One time Jesus was standing by the Lake of Gennesaret.",
      "indices": [
       0,
       1,
@@ -26,15 +26,7 @@
      ]
     },
     {
-     "text": "The Lake of Gennesaret is another name for the Sea of Galilee.",
-     "indices": [
-      9,
-      10,
-      11
-     ]
-    },
-    {
-     "text": "The crowd was pressing in on Jesus to hear the word of God.",
+     "text": "The crowd was pressing in on Jesus.",
      "indices": [
       12,
       13,
@@ -42,7 +34,12 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "The crowd wanted to hear the word of God.",
+     "indices": [
       19,
       20,
       21,
@@ -52,7 +49,7 @@
      ]
     },
     {
-     "text": "Jesus saw two boats standing at the edge of the lake.",
+     "text": "Jesus saw two boats at the edge of the lake.",
      "indices": [
       25,
       26,
@@ -67,7 +64,7 @@
      ]
     },
     {
-     "text": "The fishermen had gotten out of the boats.",
+     "text": "The fishermen had left the boats.",
      "indices": [
       35,
       36,
@@ -95,7 +92,7 @@
    "scripture": "Jesus got into the boat belonging to Simon and asked him to put out a little from shore. And sitting down, He taught the people from the boat.",
    "lines": [
     {
-     "text": "Jesus got into one of the boats, the boat that belonged to Simon.",
+     "text": "Jesus got into Simon's boat.",
      "indices": [
       0,
       1,
@@ -108,7 +105,7 @@
      ]
     },
     {
-     "text": "Jesus asked Simon to put out a little way from the shore.",
+     "text": "Jesus asked Simon to put out a little from shore.",
      "indices": [
       8,
       9,
@@ -123,11 +120,16 @@
      ]
     },
     {
-     "text": "Jesus sat down and kept teaching the crowds from the boat.",
+     "text": "Jesus sat down.",
      "indices": [
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "Jesus taught the people from the boat.",
+     "indices": [
       21,
       22,
       23,
@@ -146,7 +148,7 @@
    "scripture": "When Jesus had finished speaking, He said to Simon, “Put out into deep water and let down your nets for a catch.”",
    "lines": [
     {
-     "text": "Jesus stopped speaking to the crowds.",
+     "text": "Jesus finished speaking.",
      "indices": [
       0,
       1,
@@ -156,7 +158,7 @@
      ]
     },
     {
-     "text": "Jesus said to Simon, “Put out into the deep water.”",
+     "text": "Jesus said to Simon, \"Put out into deep water.\"",
      "indices": [
       5,
       6,
@@ -170,7 +172,7 @@
      ]
     },
     {
-     "text": "Jesus said to Simon and the fishermen, “Let down your nets for a catch of fish.”",
+     "text": "Jesus said, \"Let down your nets for a catch.\"",
      "indices": [
       14,
       15,
@@ -191,11 +193,16 @@
    "scripture": "“Master,” Simon replied, “we have worked hard all night without catching anything. But because You say so, I will let down the nets.”",
    "lines": [
     {
-     "text": "Simon answered Jesus, “Master, we worked hard all night and caught nothing.”",
+     "text": "Simon called Jesus \"Master.\"",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "Simon said they had worked hard all night and caught nothing.",
+     "indices": [
       3,
       4,
       5,
@@ -208,7 +215,7 @@
      ]
     },
     {
-     "text": "Simon said to Jesus, “But at Your word, I will let down the nets.”",
+     "text": "Simon said, \"Because You say so, I will let down the nets.\"",
      "indices": [
       12,
       13,
@@ -232,7 +239,7 @@
    "scripture": "When they had done so, they caught such a large number of fish that their nets began to tear.",
    "lines": [
     {
-     "text": "Simon and the fishermen did what Jesus said.",
+     "text": "They let down the nets.",
      "indices": [
       0,
       1,
@@ -242,7 +249,7 @@
      ]
     },
     {
-     "text": "Simon and the fishermen enclosed a great number of fish in the nets.",
+     "text": "They caught a great number of fish.",
      "indices": [
       5,
       6,
@@ -255,7 +262,7 @@
      ]
     },
     {
-     "text": "The nets of the fishermen began tearing.",
+     "text": "Their nets began to tear.",
      "indices": [
       13,
       14,
@@ -274,18 +281,23 @@
    "scripture": "So they signaled to their partners in the other boat to come and help them, and they came and filled both boats so full that they began to sink.",
    "lines": [
     {
-     "text": "Simon and the fishermen signaled to their partners in the other boat to come and help them.",
+     "text": "They had partners in the other boat.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
       4,
       5,
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "They signaled their partners to come and help them.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
       10,
       11,
       12,
@@ -302,7 +314,7 @@
      ]
     },
     {
-     "text": "The fishermen filled both boats with fish.",
+     "text": "They filled both boats.",
      "indices": [
       18,
       19,
@@ -311,7 +323,7 @@
      ]
     },
     {
-     "text": "Both boats were so full that both boats began to sink.",
+     "text": "The boats were so full they began to sink.",
      "indices": [
       22,
       23,
@@ -331,7 +343,7 @@
    "scripture": "When Simon Peter saw this, he fell at Jesus’ knees. “Go away from me, Lord,” he said, “for I am a sinful man.”",
    "lines": [
     {
-     "text": "Simon Peter saw the great catch of fish.",
+     "text": "Simon Peter saw this.",
      "indices": [
       0,
       1,
@@ -341,14 +353,7 @@
      ]
     },
     {
-     "text": "Simon Peter is the same Simon; the name Peter means “rock.”",
-     "indices": [
-      1,
-      2
-     ]
-    },
-    {
-     "text": "Simon Peter fell down at the knees of Jesus.",
+     "text": "Peter fell at Jesus' knees.",
      "indices": [
       5,
       6,
@@ -358,7 +363,7 @@
      ]
     },
     {
-     "text": "Simon Peter said to Jesus, “Go away from me, Lord, because I am a sinful man.”",
+     "text": "Peter said, \"Go away from me, Lord.\"",
      "indices": [
       10,
       11,
@@ -366,7 +371,12 @@
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "Peter said, \"I am a sinful man.\"",
+     "indices": [
       17,
       18,
       19,
@@ -385,7 +395,7 @@
    "scripture": "For he and his companions were astonished at the catch of fish they had taken, and so were his partners James and John, the sons of Zebedee. “Do not be afraid,” Jesus said to Simon. “From now on you will catch men.”",
    "lines": [
     {
-     "text": "Amazement seized Simon and all the men with Simon at the catch of fish they had taken.",
+     "text": "Peter and his companions were astonished at the catch of fish.",
      "indices": [
       0,
       1,
@@ -405,11 +415,18 @@
      ]
     },
     {
-     "text": "James and John, the sons of Zebedee, were amazed too.",
+     "text": "James and John were Simon's partners.",
      "indices": [
-      15,
-      16,
-      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "James and John were the sons of Zebedee.",
+     "indices": [
       20,
       21,
       22,
@@ -420,14 +437,15 @@
      ]
     },
     {
-     "text": "James and John were partners with Simon.",
+     "text": "James and John were astonished too.",
      "indices": [
-      18,
-      19
+      15,
+      16,
+      17
      ]
     },
     {
-     "text": "Jesus said to Simon, “Do not be afraid.”",
+     "text": "Jesus said to Simon, \"Do not be afraid.\"",
      "indices": [
       27,
       28,
@@ -440,20 +458,13 @@
      ]
     },
     {
-     "text": "Jesus said to Simon, “From now on you will be catching people alive.”",
+     "text": "Jesus said, \"From now on you will catch men.\"",
      "indices": [
       35,
       36,
       37,
       38,
       39,
-      40,
-      41
-     ]
-    },
-    {
-     "text": "Jesus meant that Simon would bring people to Jesus.",
-     "indices": [
       40,
       41
      ]
@@ -467,7 +478,7 @@
    "scripture": "And when they had brought their boats ashore, they left everything and followed Him.",
    "lines": [
     {
-     "text": "Simon, James, and John brought the boats to land.",
+     "text": "They brought their boats to shore.",
      "indices": [
       0,
       1,
@@ -480,19 +491,17 @@
      ]
     },
     {
-     "text": "Simon, James, and John left everything and followed Jesus.",
+     "text": "They left everything.",
      "indices": [
       8,
       9,
-      10,
-      11,
-      12,
-      13
+      10
      ]
     },
     {
-     "text": "To follow Jesus means to go with Jesus as His student.",
+     "text": "They followed Jesus.",
      "indices": [
+      11,
       12,
       13
      ]
@@ -505,6 +514,12 @@
    ],
    "scripture": "While Jesus was in one of the towns, a man came along who was covered with leprosy. When he saw Jesus, he fell facedown and begged Him, “Lord, if You are willing, You can make me clean.”",
    "lines": [
+    {
+     "text": "Leprosy is a skin disease.",
+     "indices": [
+      16
+     ]
+    },
     {
      "text": "Jesus was in one of the towns.",
      "indices": [
@@ -519,7 +534,7 @@
      ]
     },
     {
-     "text": "Look, a man full of leprosy was there.",
+     "text": "A man came who was covered with leprosy.",
      "indices": [
       8,
       9,
@@ -533,19 +548,24 @@
      ]
     },
     {
-     "text": "The man saw Jesus and fell on his face.",
+     "text": "The man saw Jesus.",
      "indices": [
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "The man fell facedown.",
+     "indices": [
       21,
       22,
       23
      ]
     },
     {
-     "text": "The man begged Jesus, “Lord, if You are willing, You are able to make me clean.”",
+     "text": "The man begged Jesus, \"Lord, if You are willing, You can make me clean.\"",
      "indices": [
       24,
       25,
@@ -571,13 +591,18 @@
    "scripture": "Jesus reached out His hand and touched the man. “I am willing,” He said. “Be clean!” And immediately the leprosy left him.",
    "lines": [
     {
-     "text": "Jesus stretched out His hand and touched the man with leprosy.",
+     "text": "Jesus reached out His hand.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Jesus touched the man.",
+     "indices": [
       5,
       6,
       7,
@@ -585,11 +610,18 @@
      ]
     },
     {
-     "text": "Jesus said to the man, “I am willing. Be clean!”",
+     "text": "Jesus said, \"I am willing.\"",
      "indices": [
       9,
       10,
       11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Jesus said, \"Be clean!\"",
+     "indices": [
       12,
       13,
       14,
@@ -616,7 +648,7 @@
    "scripture": "“Do not tell anyone,” Jesus instructed him. “But go, show yourself to the priest and present the offering Moses prescribed for your cleansing, as a testimony to them.”",
    "lines": [
     {
-     "text": "Jesus ordered the man, “Tell no one.”",
+     "text": "Jesus told the man, \"Do not tell anyone.\"",
      "indices": [
       0,
       1,
@@ -628,7 +660,7 @@
      ]
     },
     {
-     "text": "Jesus said to the man, “But go and show yourself to the priest.”",
+     "text": "Jesus told him to go and show himself to the priest.",
      "indices": [
       7,
       8,
@@ -640,10 +672,8 @@
      ]
     },
     {
-     "text": "Jesus said to the man, “Offer for your cleansing what Moses commanded.”",
+     "text": "Moses had commanded an offering for cleansing.",
      "indices": [
-      14,
-      15,
       16,
       17,
       18,
@@ -654,19 +684,22 @@
      ]
     },
     {
-     "text": "Jesus said, “This will be a testimony to the priests and the people.”",
+     "text": "Jesus told him to bring that offering.",
+     "indices": [
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "It would be a testimony, a proof, to the priests.",
      "indices": [
       23,
       24,
       25,
       26,
       27
-     ]
-    },
-    {
-     "text": "A testimony is proof that something is true.",
-     "indices": [
-      25
      ]
     }
    ]
@@ -678,7 +711,7 @@
    "scripture": "But the news about Jesus spread all the more, and great crowds came to hear Him and to be healed of their sicknesses.",
    "lines": [
     {
-     "text": "But the word about Jesus kept spreading even more.",
+     "text": "The news about Jesus spread all the more.",
      "indices": [
       0,
       1,
@@ -692,7 +725,7 @@
      ]
     },
     {
-     "text": "Great crowds kept gathering to hear Jesus and to be healed of their sicknesses.",
+     "text": "Great crowds came to hear Jesus.",
      "indices": [
       9,
       10,
@@ -700,7 +733,15 @@
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "Great crowds came to be healed of their sicknesses.",
+     "indices": [
+      10,
+      11,
+      12,
       16,
       17,
       18,
@@ -719,7 +760,7 @@
    "scripture": "Yet He frequently withdrew to the wilderness to pray.",
    "lines": [
     {
-     "text": "But Jesus kept withdrawing to lonely places in the wilderness and praying.",
+     "text": "Jesus often went away to the wilderness to pray.",
      "indices": [
       0,
       1,
@@ -751,7 +792,13 @@
      ]
     },
     {
-     "text": "Pharisees and teachers of the Law were sitting there.",
+     "text": "The Pharisees were a strict group of Jews who kept the law closely.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "The Pharisees and teachers of the law were sitting there.",
      "indices": [
       5,
       6,
@@ -767,19 +814,18 @@
      ]
     },
     {
-     "text": "The Pharisees were a group of Jews who kept the Law very strictly.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "The Pharisees and teachers of the Law had come from every village of Galilee and Judea, and from Jerusalem.",
+     "text": "People had come from Jerusalem.",
      "indices": [
       16,
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "People had come from every village of Galilee and Judea.",
+     "indices": [
       21,
       22,
       23,
@@ -791,7 +837,7 @@
      ]
     },
     {
-     "text": "The power of the Lord God was with Jesus to heal.",
+     "text": "The power of the Lord was present for Jesus to heal the sick.",
      "indices": [
       29,
       30,
@@ -819,7 +865,13 @@
    "scripture": "Just then some men came carrying a paralyzed man on a mat. They tried to bring him inside to set him before Jesus, but they could not find a way through the crowd. So they went up on the roof and lowered him on his mat through the tiles into the middle of the crowd, right in front of Jesus.",
    "lines": [
     {
-     "text": "Look, some men came carrying a man on a bed.",
+     "text": "Paralyzed means not able to move.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "Some men came carrying a paralyzed man on a mat.",
      "indices": [
       0,
       1,
@@ -828,6 +880,7 @@
       4,
       5,
       6,
+      7,
       8,
       9,
       10,
@@ -835,13 +888,7 @@
      ]
     },
     {
-     "text": "The man on the bed was paralyzed; he could not move his body.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "The men kept trying to carry the paralyzed man inside and lay him before Jesus.",
+     "text": "They tried to bring him inside to set him before Jesus.",
      "indices": [
       12,
       13,
@@ -857,7 +904,7 @@
      ]
     },
     {
-     "text": "The men found no way to carry the paralyzed man in, because of the crowd.",
+     "text": "They could not find a way through the crowd.",
      "indices": [
       23,
       24,
@@ -872,7 +919,7 @@
      ]
     },
     {
-     "text": "So the men went up on the roof.",
+     "text": "So they went up on the roof.",
      "indices": [
       33,
       34,
@@ -884,7 +931,7 @@
      ]
     },
     {
-     "text": "The men let the paralyzed man down on his bed through the roof tiles.",
+     "text": "They lowered him on his mat through the tiles.",
      "indices": [
       40,
       41,
@@ -898,7 +945,7 @@
      ]
     },
     {
-     "text": "The men let the paralyzed man down into the middle, right in front of Jesus.",
+     "text": "He came down into the middle of the crowd, right in front of Jesus.",
      "indices": [
       49,
       50,
@@ -922,7 +969,7 @@
    "scripture": "When Jesus saw their faith, He said, “Friend, your sins are forgiven.”",
    "lines": [
     {
-     "text": "Jesus saw the faith of these men.",
+     "text": "Jesus saw their faith.",
      "indices": [
       0,
       1,
@@ -932,13 +979,7 @@
      ]
     },
     {
-     "text": "Faith means trusting God and what God says.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "Jesus said to the paralyzed man, “Man, your sins have been forgiven you.”",
+     "text": "Jesus said, \"Friend, your sins are forgiven.\"",
      "indices": [
       5,
       6,
@@ -958,7 +999,13 @@
    "scripture": "But the scribes and Pharisees began thinking to themselves, “Who is this man who speaks blasphemy? Who can forgive sins but God alone?”",
    "lines": [
     {
-     "text": "The scribes and the Pharisees began to reason among themselves.",
+     "text": "Scribes were men who studied and taught the law.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "The scribes and Pharisees began thinking to themselves.",
      "indices": [
       0,
       1,
@@ -972,13 +1019,13 @@
      ]
     },
     {
-     "text": "The scribes were men who copied and taught the Law.",
+     "text": "Blasphemy is speaking against God.",
      "indices": [
-      2
+      15
      ]
     },
     {
-     "text": "The scribes and the Pharisees said, “Who is this man who speaks blasphemies?”",
+     "text": "They thought, \"Who is this man who speaks blasphemy?\"",
      "indices": [
       9,
       10,
@@ -990,13 +1037,7 @@
      ]
     },
     {
-     "text": "Blasphemy means speaking against God.",
-     "indices": [
-      15
-     ]
-    },
-    {
-     "text": "The scribes and the Pharisees said, “Who can forgive sins except God alone?”",
+     "text": "They thought, \"Who can forgive sins but God alone?\"",
      "indices": [
       16,
       17,
@@ -1016,7 +1057,7 @@
    "scripture": "Knowing what they were thinking, Jesus replied, “Why are you thinking these things in your hearts?",
    "lines": [
     {
-     "text": "Jesus knew the reasonings of the scribes and the Pharisees.",
+     "text": "Jesus knew what they were thinking.",
      "indices": [
       0,
       1,
@@ -1027,7 +1068,7 @@
      ]
     },
     {
-     "text": "Jesus answered the scribes and the Pharisees, “Why are you reasoning in your hearts?”",
+     "text": "Jesus asked, \"Why are you thinking these things in your hearts?\"",
      "indices": [
       6,
       7,
@@ -1050,17 +1091,20 @@
    "scripture": "Which is easier: to say, ‘Your sins are forgiven,’ or to say, ‘Get up and walk?’",
    "lines": [
     {
-     "text": "Jesus asked the scribes and the Pharisees, “Which is easier to say to the paralyzed man?”",
+     "text": "Jesus asked which is easier to say.",
      "indices": [
       0,
       1,
       2,
       3,
-      4
+      4,
+      9,
+      10,
+      11
      ]
     },
     {
-     "text": "Jesus asked, “Is it easier to say, ‘Your sins have been forgiven you’?”",
+     "text": "One is, \"Your sins are forgiven.\"",
      "indices": [
       5,
       6,
@@ -1069,11 +1113,8 @@
      ]
     },
     {
-     "text": "Jesus asked, “Or is it easier to say, ‘Get up and walk’?”",
+     "text": "The other is, \"Get up and walk.\"",
      "indices": [
-      9,
-      10,
-      11,
       12,
       13,
       14,
@@ -1089,9 +1130,17 @@
    "scripture": "But so that you may know that the Son of Man has authority on the earth to forgive sins...” He said to the paralytic, “I tell you, get up, pick up your mat, and go home.”",
    "lines": [
     {
-     "text": "Jesus said to the scribes and the Pharisees, “The Son of Man has authority on earth to forgive sins.”",
+     "text": "Jesus is the Son of Man.",
      "indices": [
-      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "The Son of Man has authority on earth to forgive sins.",
+     "indices": [
       7,
       8,
       9,
@@ -1107,42 +1156,35 @@
      ]
     },
     {
-     "text": "The Son of Man is a name Jesus used for Himself.",
-     "indices": [
-      8,
-      9,
-      10
-     ]
-    },
-    {
-     "text": "Jesus said to the scribes and the Pharisees, “I will show you, so that you may know this.”",
+     "text": "Jesus wanted them to know it.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5
+      5,
+      6
      ]
     },
     {
-     "text": "Jesus said to the paralyzed man, “I say to you, get up.”",
+     "text": "Jesus spoke to the paralyzed man.",
      "indices": [
       19,
       20,
       21,
       22,
-      23,
+      23
+     ]
+    },
+    {
+     "text": "Jesus said, \"Get up, pick up your mat, and go home.\"",
+     "indices": [
       24,
       25,
       26,
       27,
-      28
-     ]
-    },
-    {
-     "text": "Jesus said to the paralyzed man, “Pick up your bed and go to your house.”",
-     "indices": [
+      28,
       29,
       30,
       31,
@@ -1161,7 +1203,7 @@
    "scripture": "And immediately the man stood up before them, took what he had been lying on, and went home glorifying God.",
    "lines": [
     {
-     "text": "At once the paralyzed man stood up in front of everyone there.",
+     "text": "At once the man stood up in front of them.",
      "indices": [
       0,
       1,
@@ -1174,7 +1216,7 @@
      ]
     },
     {
-     "text": "The man picked up the bed he had been lying on.",
+     "text": "The man picked up what he had been lying on.",
      "indices": [
       8,
       9,
@@ -1186,7 +1228,7 @@
      ]
     },
     {
-     "text": "The man went to his house, glorifying God.",
+     "text": "The man went home praising God.",
      "indices": [
       15,
       16,
@@ -1204,7 +1246,7 @@
    "scripture": "Everyone was taken with amazement and glorified God. They were filled with awe and said, “We have seen remarkable things today.”",
    "lines": [
     {
-     "text": "Amazement seized everyone there.",
+     "text": "Everyone was amazed.",
      "indices": [
       0,
       1,
@@ -1214,7 +1256,7 @@
      ]
     },
     {
-     "text": "Everyone there kept glorifying God.",
+     "text": "Everyone praised God.",
      "indices": [
       5,
       6,
@@ -1222,7 +1264,7 @@
      ]
     },
     {
-     "text": "Everyone there was filled with fear before God.",
+     "text": "They were filled with awe.",
      "indices": [
       8,
       9,
@@ -1232,7 +1274,7 @@
      ]
     },
     {
-     "text": "Everyone there said, “We have seen amazing things today.”",
+     "text": "They said, \"We have seen amazing things today.\"",
      "indices": [
       13,
       14,
@@ -1254,19 +1296,26 @@
    "scripture": "After this, Jesus went out and saw a tax collector named Levi sitting at the tax booth. “Follow Me,” He told him, and Levi got up, left everything, and followed Him.",
    "lines": [
     {
+     "text": "A tax collector took taxes from the people.",
+     "indices": [
+      8,
+      9
+     ]
+    },
+    {
      "text": "After this, Jesus went out.",
      "indices": [
       0,
       1,
       2,
       3,
-      4
+      4,
+      5
      ]
     },
     {
      "text": "Jesus saw a tax collector named Levi sitting at the tax booth.",
      "indices": [
-      5,
       6,
       7,
       8,
@@ -1281,7 +1330,7 @@
      ]
     },
     {
-     "text": "Jesus said to Levi, “Follow Me.”",
+     "text": "Jesus told Levi, \"Follow Me.\"",
      "indices": [
       17,
       18,
@@ -1291,18 +1340,23 @@
      ]
     },
     {
-     "text": "Levi left everything behind and got up.",
+     "text": "Levi got up.",
      "indices": [
       22,
       23,
       24,
-      25,
+      25
+     ]
+    },
+    {
+     "text": "Levi left everything.",
+     "indices": [
       26,
       27
      ]
     },
     {
-     "text": "Levi kept following Jesus.",
+     "text": "Levi followed Jesus.",
      "indices": [
       28,
       29,
@@ -1318,7 +1372,7 @@
    "scripture": "Then Levi hosted a great banquet for Jesus at his house. A large crowd of tax collectors was there, along with others who were eating with them.",
    "lines": [
     {
-     "text": "Levi made a great feast for Jesus in the house of Levi.",
+     "text": "Levi held a great banquet, a feast, for Jesus at his house.",
      "indices": [
       0,
       1,
@@ -1334,7 +1388,7 @@
      ]
     },
     {
-     "text": "A large crowd of tax collectors and other people was there.",
+     "text": "A large crowd of tax collectors was there.",
      "indices": [
       11,
       12,
@@ -1343,26 +1397,20 @@
       15,
       16,
       17,
-      18,
-      19,
-      20,
-      21
+      18
      ]
     },
     {
-     "text": "The tax collectors and other people were reclining at the table with Jesus and His followers.",
+     "text": "Others were eating with them too.",
      "indices": [
+      19,
+      20,
+      21,
       22,
       23,
       24,
       25,
       26
-     ]
-    },
-    {
-     "text": "In that time people lay on their side at a meal.",
-     "indices": [
-      24
      ]
     }
    ]
@@ -1374,7 +1422,13 @@
    "scripture": "But the Pharisees and their scribes complained to Jesus’ disciples, “Why do you eat and drink with tax collectors and sinners?”",
    "lines": [
     {
-     "text": "The Pharisees and their scribes kept grumbling to the disciples of Jesus.",
+     "text": "A disciple is a follower who learns from a teacher.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "The Pharisees and their scribes complained to Jesus' disciples.",
      "indices": [
       0,
       1,
@@ -1389,13 +1443,7 @@
      ]
     },
     {
-     "text": "A disciple is a student who follows a teacher.",
-     "indices": [
-      9
-     ]
-    },
-    {
-     "text": "The Pharisees and their scribes said to the disciples, “Why do you eat and drink with tax collectors and sinners?”",
+     "text": "They asked, \"Why do you eat and drink with tax collectors and sinners?\"",
      "indices": [
       10,
       11,
@@ -1419,7 +1467,7 @@
    "scripture": "Jesus answered, “It is not the healthy who need a doctor, but the sick.",
    "lines": [
     {
-     "text": "Jesus answered the Pharisees and their scribes, “Healthy people do not need a physician.”",
+     "text": "Jesus answered that the healthy do not need a doctor.",
      "indices": [
       0,
       1,
@@ -1435,7 +1483,7 @@
      ]
     },
     {
-     "text": "Jesus said, “But sick people need a physician.”",
+     "text": "The sick need a doctor.",
      "indices": [
       11,
       12,
@@ -1451,7 +1499,7 @@
    "scripture": "I have not come to call the righteous, but sinners, to repentance.”",
    "lines": [
     {
-     "text": "Jesus said to the Pharisees and their scribes, “I have not come to call righteous people to repentance.”",
+     "text": "Jesus has not come to call the righteous.",
      "indices": [
       0,
       1,
@@ -1464,7 +1512,7 @@
      ]
     },
     {
-     "text": "Jesus said, “I have come to call sinners to repentance.”",
+     "text": "Jesus has come to call sinners to repentance, to turn from sin.",
      "indices": [
       8,
       9,
@@ -1481,7 +1529,13 @@
    "scripture": "Then they said to Him, “John’s disciples and those of the Pharisees frequently fast and pray, but Yours keep on eating and drinking.”",
    "lines": [
     {
-     "text": "The Pharisees and their scribes said to Jesus, “The disciples of John the Baptist often fast and pray.”",
+     "text": "To fast is to go without food for a time.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "They said John's disciples often fast and pray.",
      "indices": [
       0,
       1,
@@ -1497,17 +1551,21 @@
      ]
     },
     {
-     "text": "The Pharisees and their scribes said, “The disciples of the Pharisees do the same.”",
+     "text": "They said the Pharisees' disciples often fast and pray.",
      "indices": [
       7,
       8,
       9,
       10,
-      11
+      11,
+      12,
+      13,
+      14,
+      15
      ]
     },
     {
-     "text": "The Pharisees and their scribes said, “But Your disciples eat and drink.”",
+     "text": "They said Jesus' disciples keep on eating and drinking.",
      "indices": [
       16,
       17,
@@ -1527,7 +1585,13 @@
    "scripture": "Jesus replied, “Can you make the guests of the bridegroom fast while He is with them?",
    "lines": [
     {
-     "text": "Jesus asked the Pharisees and their scribes, “Can you make the wedding guests fast while the bridegroom is with them?”",
+     "text": "A bridegroom is a man on his wedding day.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "Jesus asked if they can make the bridegroom's guests fast while He is with them.",
      "indices": [
       0,
       1,
@@ -1546,12 +1610,6 @@
       14,
       15
      ]
-    },
-    {
-     "text": "A bridegroom is a man at his own wedding.",
-     "indices": [
-      9
-     ]
     }
    ]
   },
@@ -1562,7 +1620,7 @@
    "scripture": "But the time will come when the bridegroom will be taken from them; then they will fast.”",
    "lines": [
     {
-     "text": "Jesus said, “But days will come when the bridegroom will be taken away from the wedding guests.”",
+     "text": "The time will come when the bridegroom will be taken from them.",
      "indices": [
       0,
       1,
@@ -1580,7 +1638,7 @@
      ]
     },
     {
-     "text": "Jesus said, “In those days the wedding guests will fast.”",
+     "text": "Then they will fast.",
      "indices": [
       13,
       14,
@@ -1597,7 +1655,13 @@
    "scripture": "He also told them a parable: “No one tears a piece of cloth from a new garment and sews it on an old one. If he does, he will tear the new garment as well, and the patch from the new will not match the old.",
    "lines": [
     {
-     "text": "Jesus was also telling the Pharisees and their scribes a parable.",
+     "text": "A parable is a story that teaches a lesson.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "Jesus also told them a parable.",
      "indices": [
       0,
       1,
@@ -1608,13 +1672,7 @@
      ]
     },
     {
-     "text": "A parable is a short story about everyday life that teaches a lesson.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "Jesus said, “No one tears a patch from a new garment and puts the patch on an old garment.”",
+     "text": "No one tears a piece from a new garment to patch an old one.",
      "indices": [
       6,
       7,
@@ -1637,7 +1695,7 @@
      ]
     },
     {
-     "text": "Jesus said, “If someone does that, he will tear the new garment.”",
+     "text": "If he does, he will tear the new garment.",
      "indices": [
       24,
       25,
@@ -1653,7 +1711,7 @@
      ]
     },
     {
-     "text": "Jesus said, “And the patch from the new garment will not match the old garment.”",
+     "text": "The patch from the new will not match the old.",
      "indices": [
       35,
       36,
@@ -1677,7 +1735,13 @@
    "scripture": "And no one pours new wine into old wineskins. If he does, the new wine will burst the skins, the wine will spill, and the wineskins will be ruined.",
    "lines": [
     {
-     "text": "Jesus said, “And no one puts new wine into old wineskins.”",
+     "text": "Wineskins are bags made of animal skin to hold wine.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "No one pours new wine into old wineskins.",
      "indices": [
       0,
       1,
@@ -1691,13 +1755,7 @@
      ]
     },
     {
-     "text": "A wineskin is a bag made of animal skin that holds wine.",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "Jesus said, “If someone does that, the new wine will burst the old wineskins.”",
+     "text": "If he does, the new wine will burst the skins.",
      "indices": [
       9,
       10,
@@ -1712,12 +1770,17 @@
      ]
     },
     {
-     "text": "Jesus said, “Then the wine will pour out, and the wineskins will be ruined.”",
+     "text": "The wine will spill.",
      "indices": [
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "The wineskins will be ruined.",
+     "indices": [
       23,
       24,
       25,
@@ -1735,7 +1798,7 @@
    "scripture": "Instead, new wine is poured into new wineskins.",
    "lines": [
     {
-     "text": "Jesus said, “Instead, new wine must be put into new wineskins.”",
+     "text": "New wine is poured into new wineskins.",
      "indices": [
       0,
       1,
@@ -1756,7 +1819,7 @@
    "scripture": "And no one after drinking old wine wants new, for he says, ‘The old is better.’ ”",
    "lines": [
     {
-     "text": "Jesus said, “And no one who has drunk old wine wants new wine.”",
+     "text": "No one who drinks old wine wants new.",
      "indices": [
       0,
       1,
@@ -1770,7 +1833,7 @@
      ]
     },
     {
-     "text": "Jesus said, “That person says, ‘The old wine is good.’”",
+     "text": "He says, \"The old is better.\"",
      "indices": [
       9,
       10,

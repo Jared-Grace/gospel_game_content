@@ -8,12 +8,17 @@
    "scripture": "A song of ascents. Of David.",
    "lines": [
     {
-     "text": "The psalm’s title says, “A song of ascents. Of David.” — in Hebrew, “shîr hammaʿălôt ledāwid,” a song of the goings-up, of David. This fifth song of the road looks back at a time when the whole people nearly died. They sang it together on the way up, to remember who saved them.",
+     "text": "This is a song of ascents, a song sung going up to Jerusalem.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "This song is by David.",
+     "indices": [
       4,
       5
      ]
@@ -31,7 +36,16 @@
    "scripture": "If the LORD had not been on our side— let Israel now declare— if the LORD had not been on our side when men attacked us, when their anger flared against us, then they would have swallowed us alive, then the floods would have engulfed us, then the torrent would have overwhelmed us, then the raging waters would have swept us away.",
    "lines": [
     {
-     "text": "The psalm says, “If the LORD had not been on our side let Israel now declare” — in Hebrew, “lûlê yhwh shehāyāh lānû yōʾmar-nāʾ yiśrāʾēl,” if not the LORD who was for us, let Israel say now. A leader starts the line, and then calls on everyone to say it with him. The whole people confesses it together.",
+     "text": "Let Israel now say this.",
+     "indices": [
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "The LORD was on our side.",
      "indices": [
       0,
       1,
@@ -42,15 +56,6 @@
       6,
       7,
       8,
-      9,
-      10,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "The psalm says, “if the LORD had not been on our side when men attacked us, when their anger flared against us,” — in Hebrew, “lûlê yhwh shehāyāh lānû beqûm ʿālênû ʾādām bachărôt ʾappām bānû,” if not the LORD who was for us, when men rose up against us, when their anger burned against us. The people repeat the first words. Their enemies were only men. But they were angry and strong, and Israel was weak.",
-     "indices": [
       13,
       14,
       15,
@@ -59,7 +64,12 @@
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "Men attacked us, and their anger flared against us.",
+     "indices": [
       22,
       23,
       24,
@@ -73,7 +83,7 @@
      ]
     },
     {
-     "text": "The psalm says, “then they would have swallowed us alive,” — in Hebrew, “ʾăzay ḥayyîm belāʿûnû,” then alive they would have swallowed us. The enemy is pictured like a monster or the grave, opening its mouth. Without God, Israel would have been gulped down whole.",
+     "text": "Without the LORD, they would have swallowed us alive.",
      "indices": [
       32,
       33,
@@ -85,7 +95,7 @@
      ]
     },
     {
-     "text": "The psalm says, “then the floods would have engulfed us, then the torrent would have overwhelmed us,” — in Hebrew, “ʾăzay hammayim sheṭāpûnû naḥlāh ʿābar ʿal-napshēnû,” then the waters would have washed us away; a stream would have passed over our soul. In that land, a dry streambed could fill with a sudden flood after a storm. That was how fast the danger came.",
+     "text": "The floods would have engulfed, covered, us.",
      "indices": [
       39,
       40,
@@ -93,7 +103,12 @@
       42,
       43,
       44,
-      45,
+      45
+     ]
+    },
+    {
+     "text": "The torrent, a rushing stream, would have overwhelmed us.",
+     "indices": [
       46,
       47,
       48,
@@ -104,7 +119,7 @@
      ]
     },
     {
-     "text": "The psalm says, “then the raging waters would have swept us away.” — in Hebrew, “ʾăzay ʿābar ʿal-napshēnû hammayim hazzêdônîm,” then would have passed over our soul the proud, swelling waters. “Then” comes three times, like waves hitting again and again. Each wave would have been the end, if the LORD had not been there.",
+     "text": "The raging waters would have swept us away.",
      "indices": [
       53,
       54,
@@ -126,12 +141,17 @@
    "scripture": "Blessed be the LORD, who has not given us as prey to their teeth.",
    "lines": [
     {
-     "text": "The psalm says, “Blessed be the LORD, who has not given us as prey to their teeth.” — in Hebrew, “bārûk yhwh shellōʾ netānānû ṭerep leshinnêhem,” blessed is the LORD, who did not give us as torn prey to their teeth. Now the enemy is a wild beast. God did not hand His people over. So the fear turns into praise.",
+     "text": "Blessed be the LORD.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "He has not given us as prey to their teeth.",
+     "indices": [
       4,
       5,
       6,
@@ -153,7 +173,13 @@
    "scripture": "We have escaped like a bird from the snare of the fowler; the net is torn, and we have slipped away.",
    "lines": [
     {
-     "text": "The psalm says, “We have escaped like a bird from the snare of the fowler; the net is torn, and we have slipped away.” — in Hebrew, “napshēnû ketsippôr nimleṭāh mippaḥ yôqeshîm happaḥ nishbār waʾănaḥnû nimlāṭnû,” our soul like a bird escaped from the trap of the trappers; the trap is broken and we escaped. A small bird cannot break a trap. Someone else broke it. Israel did not save itself. God broke the trap.",
+     "text": "A fowler is a man who catches birds.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "We have escaped like a bird from the snare, the trap, of the fowler.",
      "indices": [
       0,
       1,
@@ -166,7 +192,12 @@
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "The net is torn, and we have slipped away.",
+     "indices": [
       12,
       13,
       14,
@@ -187,7 +218,7 @@
    "scripture": "Our help is in the name of the LORD, the Maker of heaven and earth.",
    "lines": [
     {
-     "text": "The psalm says, “Our help is in the name of the LORD, the Maker of heaven and earth.” — in Hebrew, “ʿezrēnû beshēm yhwh ʿōśēh shāmayim wāʾārets,” our help is in the name of the LORD, maker of heavens and earth. Compare “My help comes from the LORD, the Maker of heaven and earth.” (121:2). One traveler said it there. Here the whole people says it together.",
+     "text": "Our help is in the name of the LORD.",
      "indices": [
       0,
       1,
@@ -197,7 +228,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "The LORD is the Maker of heaven and earth.",
+     "indices": [
       9,
       10,
       11,

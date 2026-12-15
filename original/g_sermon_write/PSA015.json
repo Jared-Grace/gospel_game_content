@@ -8,7 +8,7 @@
    "scripture": "A Psalm of David.",
    "lines": [
     {
-     "text": "The psalm’s title says, “A Psalm of David.” — in Hebrew, “mizmôr ledāwid,” the same words as “A Psalm of David” (3:0). A song set to music, by or for David.",
+     "text": "This is a psalm of David.",
      "indices": [
       0,
       1,
@@ -25,7 +25,7 @@
    "scripture": "O LORD, who may abide in Your tent? Who may dwell on Your holy mountain?",
    "lines": [
     {
-     "text": "The psalm says, “O LORD, who may abide in Your tent?” — in Hebrew, “YHWH mî-yāgûr beʾohŏlekā,” LORD, who will stay as a guest in Your tent? “Yāgûr” is from the same verb as “no evil can dwell with You” (5:4). Evil may not be God’s guest; so who may?",
+     "text": "David asks the LORD who may abide in His tent.",
      "indices": [
       0,
       1,
@@ -38,7 +38,7 @@
      ]
     },
     {
-     "text": "The psalm says, “Who may dwell on Your holy mountain?” — in Hebrew, “mî yishkōn behar qodshekā,” who will settle down on the mountain of Your holiness? “Your holy mountain” is the hill of “upon My holy mountain” (2:6) and “He answers me from His holy mountain” (3:4). First a guest, then one who stays for good — the question asks who may live near God.",
+     "text": "David asks who may dwell on His holy mountain.",
      "indices": [
       8,
       9,
@@ -61,20 +61,25 @@
    "scripture": "He who walks with integrity and practices righteousness, who speaks the truth from his heart, who has no slander on his tongue, who does no harm to his neighbor, who casts no scorn on his friend, who despises the vile but honors those who fear the LORD, who does not revise a costly oath, who lends his money without interest and refuses a bribe against the innocent. He who does these things will never be shaken.",
    "lines": [
     {
-     "text": "The psalm says, “He who walks with integrity and practices righteousness” — in Hebrew, “hôlēk tāmîm ûpōʿēl tsedeq,” walking whole, and working right. “Tāmîm” is from the same root as “according to my righteousness and integrity” (7:8). “Pōʿēl,” working, is the same verb as “all you workers of iniquity” (6:8): two kinds of workers, and only one may come into God’s tent.",
+     "text": "He walks with integrity.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "He practices righteousness.",
+     "indices": [
       5,
       6,
       7
      ]
     },
     {
-     "text": "The psalm says, “who speaks the truth from his heart” — in Hebrew, “wedōbēr ʾĕmet bilbābô,” speaking truth in his heart. Not like those who “speak with flattering lips and a double heart” (12:2): what he says out loud is what he says inside.",
+     "text": "He speaks the truth from his heart.",
      "indices": [
       8,
       9,
@@ -86,7 +91,7 @@
      ]
     },
     {
-     "text": "The psalm says, “who has no slander on his tongue” — in Hebrew, “lōʾ-rāgal ʿal-leshōnô,” he has not gone walking about on his tongue. “Rāgal” comes from the word for foot: a slanderer carries stories from house to house. Not like those whose “tongues practice deceit” (5:9); this man’s tongue has done no such walking.",
+     "text": "He has no slander, no lies about others, on his tongue.",
      "indices": [
       15,
       16,
@@ -98,7 +103,7 @@
      ]
     },
     {
-     "text": "The psalm says, “who does no harm to his neighbor” — in Hebrew, “lōʾ-ʿāśāh lerēʿēhû rāʿāh,” he has not done evil to his neighbor. The words “rēaʿ,” neighbor, and “rāʿāh,” evil, sound alike: the one near him has had no harm from him.",
+     "text": "He does no harm to his neighbor.",
      "indices": [
       22,
       23,
@@ -110,7 +115,7 @@
      ]
     },
     {
-     "text": "The psalm says, “who casts no scorn on his friend” — in Hebrew, “weḥerpāh lōʾ-nāśāʾ ʿal-qerōbô,” and shame he has not lifted onto the one near him. He has not picked up a disgrace and laid it on someone close to him.",
+     "text": "He casts no scorn on his friend.",
      "indices": [
       29,
       30,
@@ -122,7 +127,7 @@
      ]
     },
     {
-     "text": "The psalm says, “who despises the vile” — in Hebrew, “nibzeh beʿênāyw nimʾās,” despised in his eyes is the rejected one. The man God has rejected does not impress him, however rich or strong.",
+     "text": "He despises the vile.",
      "indices": [
       36,
       37,
@@ -131,11 +136,7 @@
      ]
     },
     {
-     "text": "Readers differ: most take “despised in his eyes” as the godly man looking down on the vile, as the English has it; others take it as the godly man being lowly in his own eyes. What is plain: he does not measure people as the world does.",
-     "indices": []
-    },
-    {
-     "text": "The psalm says, “but honors those who fear the LORD” — in Hebrew, “weʾet-yirʾê YHWH yekabbēd,” but the ones fearing the LORD he gives weight to. “Yirʾê” is from the same root as “Serve the LORD with fear” (2:11), and “yekabbēd” from the same root as “my honor” (4:2). He gives honor where God would give it.",
+     "text": "He honors those who fear the LORD.",
      "indices": [
       40,
       41,
@@ -147,7 +148,7 @@
      ]
     },
     {
-     "text": "The psalm says, “who does not revise a costly oath” — in Hebrew, “nishbaʿ lehāraʿ welōʾ yāmir,” he has sworn to his own hurt and will not change it. Once he has given his word, he keeps it, even when keeping it costs him.",
+     "text": "He does not revise a costly oath; he keeps his promise even when it costs him.",
      "indices": [
       47,
       48,
@@ -159,11 +160,7 @@
      ]
     },
     {
-     "text": "Readers differ: the Hebrew “lehāraʿ” is read as “to his own hurt,” as the English has it; the old Greek read the same letters as “to his neighbor.” What is plain: he does not break his sworn word.",
-     "indices": []
-    },
-    {
-     "text": "The psalm says, “who lends his money without interest” — in Hebrew, “kaspô lōʾ-nātan beneshek,” his silver he has not given at interest. “Neshek” comes from the word for a bite: he does not make a profit by biting into a poor man’s need.",
+     "text": "He lends his money without interest.",
      "indices": [
       54,
       55,
@@ -174,7 +171,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and refuses a bribe against the innocent.” — in Hebrew, “weshōḥad ʿal-nāqî lōʾ lāqāḥ,” and a gift against the innocent he has not taken. “Nāqî” is the same word as “in ambush he slays the innocent” (10:8). The wicked man kills the innocent; this man will not be paid to hurt one.",
+     "text": "He refuses a bribe against the innocent.",
      "indices": [
       60,
       61,
@@ -186,7 +183,7 @@
      ]
     },
     {
-     "text": "The psalm says, “He who does these things will never be shaken.” — in Hebrew, “ʿōśēh-ʾēlleh lōʾ yimmôṭ leʿôlām,” the one doing these will not totter, forever. “Yimmôṭ” is the same verb as the wicked man’s “I will not be moved” (10:6). The wicked man said it of himself and was wrong; God says it of the man who walks this way. That is the answer to “who may dwell on Your holy mountain?” (15:1).",
+     "text": "He who does these things will never be shaken.",
      "indices": [
       67,
       68,

@@ -9,13 +9,29 @@
    "scripture": "Paul, a servant of God and an apostle of Jesus Christ for the faith of God’s elect and their knowledge of the truth that leads to godliness, in the hope of eternal life, which God, who cannot lie, promised before time began.",
    "lines": [
     {
-     "text": "Paul wrote this letter as a servant of God and an apostle of Jesus Christ.",
+     "text": "Paul wrote this letter.",
      "indices": [
-      0,
+      0
+     ]
+    },
+    {
+     "text": "Paul is a servant of God.",
+     "indices": [
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "An apostle is someone sent out by Christ.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "Paul is an apostle of Jesus Christ.",
+     "indices": [
       5,
       6,
       7,
@@ -25,7 +41,30 @@
      ]
     },
     {
-     "text": "Paul was sent for the faith of God's chosen people.",
+     "text": "The elect are the people God has chosen.",
+     "indices": [
+      16
+     ]
+    },
+    {
+     "text": "Godliness is living in a way that honors God.",
+     "indices": [
+      26
+     ]
+    },
+    {
+     "text": "The truth leads to godliness.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "Paul serves the faith of God's elect.",
      "indices": [
       11,
       12,
@@ -36,39 +75,31 @@
      ]
     },
     {
-     "text": "Paul was sent so they would know the truth that leads to godliness.",
+     "text": "Paul serves their knowledge of the truth.",
      "indices": [
       17,
       18,
       19,
       20,
       21,
-      22,
-      23,
-      24,
-      25,
-      26
+      22
      ]
     },
     {
-     "text": "All of this rests on the hope of eternal life.",
+     "text": "God cannot lie.",
      "indices": [
-      27,
-      28,
-      29,
-      30,
-      31,
-      32
-     ]
-    },
-    {
-     "text": "God, who never lies, promised that eternal life before the ages began.",
-     "indices": [
-      33,
       34,
       35,
       36,
-      37,
+      37
+     ]
+    },
+    {
+     "text": "God promised eternal life before time began.",
+     "indices": [
+      31,
+      32,
+      33,
       38,
       39,
       40,
@@ -76,23 +107,14 @@
      ]
     },
     {
-     "text": "Servant = doulos — a slave who belongs wholly to a master.",
+     "text": "Paul serves in the hope of eternal life.",
      "indices": [
-      2
-     ]
-    },
-    {
-     "text": "Godliness = eusebeia — a life of reverence toward God; true knowledge changes how we live.",
-     "indices": [
-      26
-     ]
-    },
-    {
-     "text": "God cannot lie, so God's promise of eternal life is certain.",
-     "indices": [
-      36,
-      37,
-      38
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
      ]
     }
    ]
@@ -104,7 +126,15 @@
    "scripture": "In His own time He has made His word evident in the proclamation entrusted to me by the command of God our Savior.",
    "lines": [
     {
-     "text": "At the right time, God made God's word known through preaching.",
+     "text": "God is our Savior.",
+     "indices": [
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "In His own time God has made His word clear.",
      "indices": [
       0,
       1,
@@ -115,14 +145,19 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "He made it clear in the preaching.",
+     "indices": [
       10,
       11,
       12
      ]
     },
     {
-     "text": "Paul wrote, “That preaching was entrusted to me by the command of God our Savior.”",
+     "text": "God commanded that this preaching be trusted to Paul.",
      "indices": [
       13,
       14,
@@ -130,17 +165,7 @@
       16,
       17,
       18,
-      19,
-      20,
-      21,
-      22
-     ]
-    },
-    {
-     "text": "Paul calls God “Savior” here, and in verse 4 calls Jesus “Savior” too: the Son is God.",
-     "indices": [
-      20,
-      22
+      19
      ]
     }
    ]
@@ -152,10 +177,15 @@
    "scripture": "To Titus, my true child in our common faith: Grace and peace from God the Father and Christ Jesus our Savior.",
    "lines": [
     {
-     "text": "Paul wrote to Titus, Paul's true child in the faith they share.",
+     "text": "Paul writes to Titus.",
      "indices": [
       0,
-      1,
+      1
+     ]
+    },
+    {
+     "text": "Titus is Paul's true child in the faith they share.",
+     "indices": [
       2,
       3,
       4,
@@ -166,7 +196,22 @@
      ]
     },
     {
-     "text": "Paul wrote, “Grace and peace from God the Father and Christ Jesus our Savior.”",
+     "text": "Grace is God's kindness we do not earn.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "Christ Jesus is our Savior.",
+     "indices": [
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "Paul wishes Titus grace and peace from God the Father and Christ Jesus.",
      "indices": [
       9,
       10,
@@ -177,23 +222,7 @@
       15,
       16,
       17,
-      18,
-      19,
-      20
-     ]
-    },
-    {
-     "text": "Grace and peace come from the Father and the Son together, because the Son is God.",
-     "indices": [
-      12,
-      15,
-      17
-     ]
-    },
-    {
-     "text": "Titus was a Greek believer, a coworker Paul left on the island of Crete to lead the churches.",
-     "indices": [
-      1
+      18
      ]
     }
    ]
@@ -205,7 +234,7 @@
    "scripture": "The reason I left you in Crete was that you would set in order what was unfinished and appoint elders in every town, as I directed you.",
    "lines": [
     {
-     "text": "Paul wrote, “I left you in Crete for this reason.”",
+     "text": "Paul left Titus in Crete.",
      "indices": [
       0,
       1,
@@ -213,13 +242,13 @@
       3,
       4,
       5,
-      6
+      6,
+      7
      ]
     },
     {
-     "text": "Titus was to put in order what was still lacking.",
+     "text": "Titus was to set in order what was unfinished.",
      "indices": [
-      7,
       8,
       9,
       10,
@@ -232,24 +261,29 @@
      ]
     },
     {
-     "text": "Titus was to appoint elders in every town, as Paul directed.",
+     "text": "Elders are leaders of the church.",
+     "indices": [
+      19
+     ]
+    },
+    {
+     "text": "Titus was to appoint elders in every town.",
      "indices": [
       17,
       18,
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "Paul told Titus to do this.",
+     "indices": [
       23,
       24,
       25,
       26
-     ]
-    },
-    {
-     "text": "Elders = presbyteroi — mature leaders who shepherd a local church.",
-     "indices": [
-      19
      ]
     }
    ]
@@ -261,7 +295,7 @@
    "scripture": "An elder must be blameless, the husband of but one wife, having children who are believers and who are not open to accusation of indiscretion or insubordination.",
    "lines": [
     {
-     "text": "An elder must be beyond reproach.",
+     "text": "An elder must be blameless.",
      "indices": [
       0,
       1,
@@ -271,7 +305,7 @@
      ]
     },
     {
-     "text": "An elder must be the husband of one wife.",
+     "text": "He must be the husband of only one wife.",
      "indices": [
       5,
       6,
@@ -282,13 +316,30 @@
      ]
     },
     {
-     "text": "An elder's children should be faithful, not accused of wild living or rebellion.",
+     "text": "His children must be believers.",
      "indices": [
       11,
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "Indiscretion is wild living.",
+     "indices": [
+      24
+     ]
+    },
+    {
+     "text": "Insubordination is refusing to obey.",
+     "indices": [
+      26
+     ]
+    },
+    {
+     "text": "No one should be able to accuse his children of indiscretion or insubordination.",
+     "indices": [
       16,
       17,
       18,
@@ -301,26 +352,6 @@
       25,
       26
      ]
-    },
-    {
-     "text": "Blameless = anenklētos — no charge can rightly be held against the elder; not sinless, but trustworthy.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "Many read “husband of one wife” as faithful to one wife; some read it as married only once.",
-     "indices": [
-      6,
-      9,
-      10
-     ]
-    },
-    {
-     "text": "Believers = pista — some read this as “faithful” or “trustworthy” children, not necessarily converted.",
-     "indices": [
-      15
-     ]
     }
    ]
   },
@@ -331,13 +362,37 @@
    "scripture": "As God’s steward, an overseer must be above reproach—not self-absorbed, not quick-tempered, not given to drunkenness, not violent, not greedy for money.",
    "lines": [
     {
-     "text": "An overseer must be beyond reproach, as God's household manager.",
+     "text": "An overseer is a leader who watches over the church.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "A steward is someone trusted to manage what belongs to another.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "An overseer is God's steward.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Above reproach means no one can rightly blame him.",
+     "indices": [
+      7,
+      8
+     ]
+    },
+    {
+     "text": "He must be above reproach.",
+     "indices": [
       5,
       6,
       7,
@@ -345,46 +400,44 @@
      ]
     },
     {
-     "text": "An overseer must not be arrogant or quick-tempered.",
+     "text": "He must not be self-absorbed.",
      "indices": [
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "He must not be quick-tempered.",
+     "indices": [
       12,
       13,
       14
      ]
     },
     {
-     "text": "An overseer must not be a drunkard or violent.",
+     "text": "He must not be a drunkard.",
      "indices": [
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "He must not be violent.",
+     "indices": [
       19,
       20
      ]
     },
     {
-     "text": "An overseer must not be greedy for dishonest gain.",
+     "text": "He must not be greedy for money.",
      "indices": [
       21,
       22,
       23,
       24
-     ]
-    },
-    {
-     "text": "Overseer = episkopos — one who watches over the church; here the same leader Paul just called an elder.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "Steward = oikonomos — a manager of a house that belongs to God; the church is God's, not the leader's.",
-     "indices": [
-      2
      ]
     }
    ]
@@ -396,13 +449,24 @@
    "scripture": "Instead, he must be hospitable, a lover of good, self-controlled, upright, holy, and disciplined.",
    "lines": [
     {
-     "text": "Instead, an overseer must welcome strangers and love what is good.",
+     "text": "Hospitable means welcoming to guests.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "Instead, he must be hospitable.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "He must love what is good.",
+     "indices": [
       5,
       6,
       7,
@@ -410,27 +474,29 @@
      ]
     },
     {
-     "text": "An overseer must be sensible, just, holy and self-controlled.",
-     "indices": [
-      9,
-      10,
-      11,
-      12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "Hospitable = philoxenos — literally a lover of strangers.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "Self-controlled = sōphrōn — clear-minded and sober in judgment; this word returns again and again in Titus.",
+     "text": "He must be self-controlled.",
      "indices": [
       9,
       10
+     ]
+    },
+    {
+     "text": "He must be upright, honest.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "He must be holy.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "He must be disciplined.",
+     "indices": [
+      13,
+      14
      ]
     }
    ]
@@ -442,7 +508,7 @@
    "scripture": "He must hold firmly to the faithful word as it was taught, so that he can encourage others by sound teaching and refute those who contradict it.",
    "lines": [
     {
-     "text": "An overseer must hold firmly to the trustworthy word, as it was taught.",
+     "text": "He must hold firmly to the faithful word as it was taught.",
      "indices": [
       0,
       1,
@@ -459,7 +525,7 @@
      ]
     },
     {
-     "text": "Then the overseer can encourage others with healthy teaching.",
+     "text": "Then he can encourage others by sound, healthy, teaching.",
      "indices": [
       12,
       13,
@@ -473,7 +539,13 @@
      ]
     },
     {
-     "text": "The overseer can also correct those who speak against it.",
+     "text": "To refute is to prove wrong.",
+     "indices": [
+      22
+     ]
+    },
+    {
+     "text": "He can refute those who speak against it.",
      "indices": [
       21,
       22,
@@ -481,18 +553,6 @@
       24,
       25,
       26
-     ]
-    },
-    {
-     "text": "Sound = hygiainō — healthy, the root of our word “hygiene”: true teaching gives life.",
-     "indices": [
-      19
-     ]
-    },
-    {
-     "text": "Refute = elenchō — to expose and convince, aiming to bring the hearer back, not to win.",
-     "indices": [
-      22
      ]
     }
    ]
@@ -505,23 +565,39 @@
    "scripture": "For many are rebellious and full of empty talk and deception, especially those of the circumcision, who must be silenced. For the sake of dishonorable gain, they undermine entire households and teach things they should not.",
    "lines": [
     {
-     "text": "Many people in Crete were rebellious, empty talkers and deceivers.",
+     "text": "Many are rebellious.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Many are full of empty talk.",
+     "indices": [
       4,
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Many are full of deception, lies.",
+     "indices": [
       9,
       10
      ]
     },
     {
-     "text": "This was especially true of the circumcision group.",
+     "text": "Circumcision was a mark on the body that set the Jews apart.",
+     "indices": [
+      15
+     ]
+    },
+    {
+     "text": "This is true especially of those of the circumcision.",
      "indices": [
       11,
       12,
@@ -531,7 +607,7 @@
      ]
     },
     {
-     "text": "Their talk had to be stopped.",
+     "text": "They must be silenced.",
      "indices": [
       16,
       17,
@@ -540,18 +616,8 @@
      ]
     },
     {
-     "text": "They were upsetting whole households, teaching what they should not, for shameful profit.",
+     "text": "They teach things they should not.",
      "indices": [
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
       30,
       31,
       32,
@@ -561,23 +627,23 @@
      ]
     },
     {
-     "text": "The circumcision group were teachers in the church who said non-Jewish believers must be circumcised to be saved.",
+     "text": "They upset whole households.",
      "indices": [
-      15
+      26,
+      27,
+      28,
+      29
      ]
     },
     {
-     "text": "This is not about Jewish people as such: Paul himself was Jewish; the problem was a false gospel of works.",
+     "text": "They do it for shameful gain.",
      "indices": [
-      13,
-      14,
-      15
-     ]
-    },
-    {
-     "text": "Silenced = epistomizō — literally to stop the mouth, like putting a bit in a horse's mouth.",
-     "indices": [
-      19
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
      ]
     }
    ]
@@ -589,7 +655,13 @@
    "scripture": "As one of their own prophets has said, “Cretans are always liars, evil beasts, lazy gluttons.”",
    "lines": [
     {
-     "text": "One of the Cretans' own prophets said, “Cretans are always liars, evil beasts, lazy gluttons.”",
+     "text": "A Cretan is someone from Crete.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "One of their own prophets said this.",
      "indices": [
       0,
       1,
@@ -598,29 +670,30 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "\"Cretans are always liars.\"",
+     "indices": [
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "\"Cretans are evil beasts.\"",
+     "indices": [
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "\"Cretans are lazy gluttons, people who eat too much.\"",
+     "indices": [
       14,
       15
-     ]
-    },
-    {
-     "text": "Many read this as a line from Epimenides, a Cretan poet of about 600 BC.",
-     "indices": [
-      1,
-      5
-     ]
-    },
-    {
-     "text": "Paul quotes the Cretans' own saying about the false teachers' conduct, not to condemn every Cretan; Titus himself was serving Cretan believers.",
-     "indices": [
-      8,
-      11
      ]
     }
    ]
@@ -633,7 +706,7 @@
    "scripture": "This testimony is true. Therefore rebuke them sternly, so that they will be sound in the faith and will pay no attention to Jewish myths or to the commands of men who have rejected the truth.",
    "lines": [
     {
-     "text": "Paul wrote, “This testimony is true.”",
+     "text": "This testimony is true.",
      "indices": [
       0,
       1,
@@ -642,7 +715,7 @@
      ]
     },
     {
-     "text": "So Titus was to correct the false teachers sharply.",
+     "text": "So rebuke them sternly.",
      "indices": [
       4,
       5,
@@ -651,7 +724,7 @@
      ]
     },
     {
-     "text": "The goal was that they would be healthy in the faith.",
+     "text": "Then they will be sound in the faith.",
      "indices": [
       8,
       9,
@@ -665,7 +738,13 @@
      ]
     },
     {
-     "text": "They were to stop paying attention to Jewish myths and to commands of people who turn away from the truth.",
+     "text": "Myths are made-up stories.",
+     "indices": [
+      24
+     ]
+    },
+    {
+     "text": "They will pay no attention to Jewish myths.",
      "indices": [
       17,
       18,
@@ -674,12 +753,12 @@
       21,
       22,
       23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
+      24
+     ]
+    },
+    {
+     "text": "Some men have rejected the truth.",
+     "indices": [
       30,
       31,
       32,
@@ -689,17 +768,13 @@
      ]
     },
     {
-     "text": "Even a sharp rebuke aims at healing: “so that they will be sound.”",
+     "text": "They will pay no attention to the commands of such men.",
      "indices": [
-      5,
-      13
-     ]
-    },
-    {
-     "text": "“Jewish myths” were made-up stories added to Scripture, not the Hebrew Scriptures themselves.",
-     "indices": [
-      23,
-      24
+      25,
+      26,
+      27,
+      28,
+      29
      ]
     }
    ]
@@ -723,6 +798,12 @@
      ]
     },
     {
+     "text": "Defiled means made dirty.",
+     "indices": [
+      10
+     ]
+    },
+    {
      "text": "To the defiled and unbelieving, nothing is pure.",
      "indices": [
       7,
@@ -737,7 +818,13 @@
      ]
     },
     {
-     "text": "Both their minds and their consciences are stained.",
+     "text": "Conscience is the inner sense of right and wrong.",
+     "indices": [
+      22
+     ]
+    },
+    {
+     "text": "Indeed, both their minds and their consciences are defiled.",
      "indices": [
       16,
       17,
@@ -747,21 +834,6 @@
       21,
       22,
       23,
-      24
-     ]
-    },
-    {
-     "text": "The false teachers made rules about clean and unclean foods; Paul says purity starts in the heart, not on the plate.",
-     "indices": [
-      2,
-      4,
-      6
-     ]
-    },
-    {
-     "text": "Jesus said, “Nothing outside a person can defile them by going in; what comes out of a person defiles them.”",
-     "indices": [
-      10,
       24
      ]
     }
@@ -774,7 +846,7 @@
    "scripture": "They profess to know God, but by their actions they deny Him. They are detestable, disobedient, and unfit for any good deed.",
    "lines": [
     {
-     "text": "The false teachers claimed to know God.",
+     "text": "They claim to know God.",
      "indices": [
       0,
       1,
@@ -784,7 +856,7 @@
      ]
     },
     {
-     "text": "But by their works they denied Him.",
+     "text": "But by their actions they deny Him.",
      "indices": [
       5,
       6,
@@ -796,25 +868,32 @@
      ]
     },
     {
-     "text": "They were detestable and disobedient, unfit for any good work.",
+     "text": "Detestable means hateful.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "They are detestable.",
      "indices": [
       12,
       13,
-      14,
-      15,
+      14
+     ]
+    },
+    {
+     "text": "They are disobedient.",
+     "indices": [
+      15
+     ]
+    },
+    {
+     "text": "They are unfit for any good deed.",
+     "indices": [
       16,
       17,
       18,
       19,
-      20,
-      21
-     ]
-    },
-    {
-     "text": "Faith that is real shows itself in deeds; this warning is love, calling each of us to check our own life.",
-     "indices": [
-      8,
-      10,
       20,
       21
      ]

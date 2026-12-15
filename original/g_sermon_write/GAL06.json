@@ -8,7 +8,13 @@
    "scripture": "Brothers, if someone is caught in a trespass, you who are spiritual should restore him with a spirit of gentleness. But watch yourself, or you also may be tempted.",
    "lines": [
     {
-     "text": "Brothers and sisters, suppose someone is caught in a wrongdoing.",
+     "text": "A trespass is a sin, a wrong step.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "Suppose someone is caught in a trespass, brothers.",
      "indices": [
       0,
       1,
@@ -21,13 +27,7 @@
      ]
     },
     {
-     "text": "Trespass = paraptōma — a false step, a fall to the side.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "Those who are spiritual should restore that person.",
+     "text": "You who are spiritual should restore him, help him back.",
      "indices": [
       8,
       9,
@@ -39,13 +39,7 @@
      ]
     },
     {
-     "text": "Restore = katartizō — to mend, as a net is mended or a bone is set.",
-     "indices": [
-      13
-     ]
-    },
-    {
-     "text": "They should do it in a spirit of gentleness (5:23).",
+     "text": "Restore him with a spirit of gentleness.",
      "indices": [
       15,
       16,
@@ -55,11 +49,16 @@
      ]
     },
     {
-     "text": "But each one must watch himself, so that he is not tempted too.",
+     "text": "But watch yourself.",
      "indices": [
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "Otherwise you also may be tempted.",
+     "indices": [
       23,
       24,
       25,
@@ -77,6 +76,12 @@
    "scripture": "Carry one another’s burdens, and in this way you will fulfill the law of Christ.",
    "lines": [
     {
+     "text": "A burden is a heavy thing to carry.",
+     "indices": [
+      3
+     ]
+    },
+    {
      "text": "Carry one another's burdens.",
      "indices": [
       0,
@@ -86,13 +91,7 @@
      ]
     },
     {
-     "text": "Burdens = barē — heavy weights, loads too much for one person alone.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "In this way they will fulfill the law of Christ.",
+     "text": "This way you will fulfill the law of Christ.",
      "indices": [
       4,
       5,
@@ -101,15 +100,6 @@
       8,
       9,
       10,
-      11,
-      12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "Many read the law of Christ as His command to love one another (John 13:34; Galatians 5:14).",
-     "indices": [
       11,
       12,
       13,
@@ -125,7 +115,7 @@
    "scripture": "If anyone thinks he is something when he is nothing, he deceives himself.",
    "lines": [
     {
-     "text": "If anyone thinks he is something when he is nothing,",
+     "text": "Suppose someone thinks he is something when he is nothing.",
      "indices": [
       0,
       1,
@@ -140,24 +130,11 @@
      ]
     },
     {
-     "text": "that person deceives himself.",
+     "text": "Then he deceives, fools, himself.",
      "indices": [
       10,
       11,
       12
-     ]
-    },
-    {
-     "text": "Deceives = phrenapataō — to fool one's own mind.",
-     "indices": [
-      11
-     ]
-    },
-    {
-     "text": "Pride makes a person too big to stoop and carry another's burden (6:2).",
-     "indices": [
-      2,
-      5
      ]
     }
    ]
@@ -169,7 +146,7 @@
    "scripture": "Each one should test his own work. Then he will have reason to boast in himself alone, and not in someone else.",
    "lines": [
     {
-     "text": "Each person should test his own work.",
+     "text": "Each one should test his own work.",
      "indices": [
       0,
       1,
@@ -181,13 +158,7 @@
      ]
     },
     {
-     "text": "Test = dokimazō — to examine, as metal is tested to prove it genuine.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "Then any reason for boasting will be about his own work alone,",
+     "text": "Then he can boast in himself alone.",
      "indices": [
       7,
       8,
@@ -202,7 +173,7 @@
      ]
     },
     {
-     "text": "and not from comparing himself with someone else.",
+     "text": "He will not boast in someone else.",
      "indices": [
       17,
       18,
@@ -220,7 +191,7 @@
    "scripture": "For each one should carry his own load.",
    "lines": [
     {
-     "text": "For each person will carry his own load.",
+     "text": "Each one should carry his own load.",
      "indices": [
       0,
       1,
@@ -229,20 +200,6 @@
       4,
       5,
       6,
-      7
-     ]
-    },
-    {
-     "text": "Load = phortion — a pack a person carries, a different word from the heavy “burdens” (barē) of 6:2.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "Many read this as each person answering to God for his own work, while still helping others with weights too heavy to bear alone.",
-     "indices": [
-      1,
-      4,
       7
      ]
     }
@@ -255,7 +212,13 @@
    "scripture": "Nevertheless, the one who receives instruction in the word must share in all good things with his instructor.",
    "lines": [
     {
-     "text": "The one who is taught the word must share all good things with the one who teaches.",
+     "text": "An instructor is a teacher.",
+     "indices": [
+      17
+     ]
+    },
+    {
+     "text": "Some receive instruction in the word.",
      "indices": [
       0,
       1,
@@ -265,7 +228,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "They must share all good things with their instructor.",
+     "indices": [
       9,
       10,
       11,
@@ -273,29 +241,7 @@
       13,
       14,
       15,
-      16,
-      17
-     ]
-    },
-    {
-     "text": "Receives instruction = katēcheō — to be taught by word of mouth; the root of “catechism.”",
-     "indices": [
-      4,
-      5
-     ]
-    },
-    {
-     "text": "Share = koinōneō — to hold in common, to be partners.",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "Many read this as supporting teachers with material goods (1 Corinthians 9:11).",
-     "indices": [
-      12,
-      13,
-      14
+      16
      ]
     }
    ]
@@ -316,7 +262,7 @@
      ]
     },
     {
-     "text": "God is not mocked.",
+     "text": "God is not to be mocked.",
      "indices": [
       4,
       5,
@@ -327,13 +273,19 @@
      ]
     },
     {
-     "text": "Mocked = myktērizō — literally to turn up the nose at; no one can sneer at God and escape His justice.",
+     "text": "To sow is to plant seed.",
      "indices": [
-      9
+      13
      ]
     },
     {
-     "text": "Whatever a person sows, that is what he will reap.",
+     "text": "To reap is to gather a crop.",
+     "indices": [
+      16
+     ]
+    },
+    {
+     "text": "Whatever a man sows, he will reap.",
      "indices": [
       10,
       11,
@@ -355,7 +307,7 @@
    "scripture": "The one who sows to please his flesh, from the flesh will reap destruction; but the one who sows to please the Spirit, from the Spirit will reap eternal life.",
    "lines": [
     {
-     "text": "The one who sows into his own flesh will reap ruin from the flesh.",
+     "text": "Some sow to please their flesh, their sinful self.",
      "indices": [
       0,
       1,
@@ -364,7 +316,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "From the flesh they will reap destruction.",
+     "indices": [
       8,
       9,
       10,
@@ -374,13 +331,7 @@
      ]
     },
     {
-     "text": "Destruction = phthora — decay, rotting away.",
-     "indices": [
-      13
-     ]
-    },
-    {
-     "text": "But the one who sows into the Spirit will reap eternal life from the Spirit.",
+     "text": "Some sow to please the Spirit.",
      "indices": [
       14,
       15,
@@ -390,22 +341,17 @@
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "From the Spirit they will reap eternal life.",
+     "indices": [
       23,
       24,
       25,
       26,
       27,
-      28,
-      29
-     ]
-    },
-    {
-     "text": "Eternal life comes from the Spirit, as a gift He grows, not as wages earned (5:22).",
-     "indices": [
-      23,
-      24,
-      25,
       28,
       29
      ]
@@ -419,7 +365,7 @@
    "scripture": "Let us not grow weary in well-doing, for in due time we will reap a harvest if we do not give up.",
    "lines": [
     {
-     "text": "Let believers not grow weary of doing good.",
+     "text": "Let us not grow weary, tired, of doing good.",
      "indices": [
       0,
       1,
@@ -432,14 +378,7 @@
      ]
     },
     {
-     "text": "Grow weary = enkakeō — to lose heart, to slack off.",
-     "indices": [
-      3,
-      4
-     ]
-    },
-    {
-     "text": "For at the right time they will reap, if they do not give up.",
+     "text": "In due time we will reap a harvest.",
      "indices": [
       8,
       9,
@@ -449,25 +388,16 @@
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "We will reap if we do not give up.",
+     "indices": [
       17,
       18,
       19,
       20,
-      21,
-      22
-     ]
-    },
-    {
-     "text": "Due time = kairos idios — God's own appointed season.",
-     "indices": [
-      10,
-      11
-     ]
-    },
-    {
-     "text": "Give up = ekluō — to go slack, to faint, like a runner whose strength drains out.",
-     "indices": [
       21,
       22
      ]
@@ -481,9 +411,8 @@
    "scripture": "Therefore, as we have opportunity, let us do good to everyone, and especially to the family of faith.",
    "lines": [
     {
-     "text": "So then, while believers have the opportunity,",
+     "text": "We have opportunity, a chance.",
      "indices": [
-      0,
       1,
       2,
       3,
@@ -491,14 +420,9 @@
      ]
     },
     {
-     "text": "Opportunity = kairos — the same word as “due time” in 6:9: now is the season to sow.",
+     "text": "So let us do good to everyone.",
      "indices": [
-      4
-     ]
-    },
-    {
-     "text": "let them do good to everyone,",
-     "indices": [
+      0,
       5,
       6,
       7,
@@ -508,21 +432,20 @@
      ]
     },
     {
-     "text": "and especially to the household of faith.",
+     "text": "There is a family of faith.",
      "indices": [
-      11,
-      12,
-      13,
-      14,
       15,
       16,
       17
      ]
     },
     {
-     "text": "Family = oikeioi — members of one household; in Christ, believers are God's family.",
+     "text": "Let us do good especially to the family of faith.",
      "indices": [
-      15
+      11,
+      12,
+      13,
+      14
      ]
     }
    ]
@@ -534,12 +457,8 @@
    "scripture": "See what large letters I am using to write to you with my own hand!",
    "lines": [
     {
-     "text": "Paul says: see what large letters he writes to them with his own hand.",
+     "text": "Paul writes to them with his own hand.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
       4,
       5,
       6,
@@ -554,17 +473,10 @@
      ]
     },
     {
-     "text": "Paul usually dictated letters to a scribe; here he takes up the pen himself (2 Thessalonians 3:17).",
+     "text": "Paul tells them to see what large letters he is using.",
      "indices": [
-      11,
-      12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "Readers differ on why the letters are large: for emphasis, or because of poor eyesight (4:15).",
-     "indices": [
+      0,
+      1,
       2,
       3
      ]
@@ -578,7 +490,7 @@
    "scripture": "Those who want to make a good impression outwardly are trying to compel you to be circumcised. They only do this to avoid persecution for the cross of Christ.",
    "lines": [
     {
-     "text": "Those who want to look good in the flesh are pressing the Galatians to be circumcised.",
+     "text": "Some want to make a good impression outwardly, on the outside.",
      "indices": [
       0,
       1,
@@ -588,7 +500,18 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Circumcision is cutting off a boy's foreskin, a sign God gave to Abraham's family.",
+     "indices": [
+      16
+     ]
+    },
+    {
+     "text": "They are trying to compel, force, the Galatians to be circumcised.",
+     "indices": [
       9,
       10,
       11,
@@ -600,22 +523,13 @@
      ]
     },
     {
-     "text": "Make a good impression = euprosōpeō — to put on a fair face, to look good to others.",
+     "text": "Persecution is hurting people for what they believe.",
      "indices": [
-      4,
-      5,
-      6,
-      7
+      23
      ]
     },
     {
-     "text": "Compel = anankazō — the same word used of Titus in 2:3 and of Peter in 2:14.",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "Paul says they do it only so they will not be persecuted for the cross of Christ.",
+     "text": "They do this only to avoid persecution for the cross of Christ.",
      "indices": [
       17,
       18,
@@ -640,7 +554,7 @@
    "scripture": "For the circumcised do not even keep the law themselves, yet they want you to be circumcised that they may boast in your flesh.",
    "lines": [
     {
-     "text": "Even those who are circumcised do not keep the law themselves.",
+     "text": "The circumcised do not even keep the law themselves.",
      "indices": [
       0,
       1,
@@ -655,13 +569,7 @@
      ]
     },
     {
-     "text": "Keep = phylassō — to guard, to observe carefully.",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "Yet they want the Galatians circumcised so they can boast about the Galatians' flesh.",
+     "text": "Yet they want the Galatians to be circumcised.",
      "indices": [
       10,
       11,
@@ -669,19 +577,15 @@
       13,
       14,
       15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23
+      16
      ]
     },
     {
-     "text": "Many read this as boasting in a count of converts marked by circumcision.",
+     "text": "They want to boast in the Galatians' flesh.",
      "indices": [
+      17,
+      18,
+      19,
       20,
       21,
       22,
@@ -697,7 +601,7 @@
    "scripture": "But as for me, may I never boast, except in the cross of our Lord Jesus Christ, through which the world has been crucified to me, and I to the world.",
    "lines": [
     {
-     "text": "But as for Paul, may it never be that he boasts in anything",
+     "text": "May Paul never boast except in the cross of our Lord Jesus Christ.",
      "indices": [
       0,
       1,
@@ -706,12 +610,7 @@
       4,
       5,
       6,
-      7
-     ]
-    },
-    {
-     "text": "except in the cross of our Lord Jesus Christ.",
-     "indices": [
+      7,
       8,
       9,
       10,
@@ -724,13 +623,7 @@
      ]
     },
     {
-     "text": "Boast = kauchaomai — to glory in, to take pride in; Paul's only pride is what Jesus did.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "Through the cross, the world has been crucified to Paul, and Paul to the world.",
+     "text": "Through the cross the world has been crucified to Paul.",
      "indices": [
       17,
       18,
@@ -740,18 +633,17 @@
       22,
       23,
       24,
-      25,
+      25
+     ]
+    },
+    {
+     "text": "Through the cross Paul has been crucified to the world.",
+     "indices": [
       26,
       27,
       28,
       29,
       30
-     ]
-    },
-    {
-     "text": "World = kosmos — here, the old order of status and religious credit that once ruled him.",
-     "indices": [
-      20
      ]
     }
    ]
@@ -763,31 +655,29 @@
    "scripture": "For neither circumcision nor uncircumcision means anything. What counts is a new creation.",
    "lines": [
     {
-     "text": "For neither circumcision nor uncircumcision is anything.",
+     "text": "Circumcision means nothing.",
      "indices": [
       0,
       1,
       2,
-      3,
-      4,
       5,
       6
      ]
     },
     {
-     "text": "What matters is a new creation.",
+     "text": "Uncircumcision means nothing.",
+     "indices": [
+      3,
+      4
+     ]
+    },
+    {
+     "text": "What counts is a new creation.",
      "indices": [
       7,
       8,
       9,
       10,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "New creation = kainē ktisis — something freshly made by God (2 Corinthians 5:17); compare 5:6, faith working through love.",
-     "indices": [
       11,
       12
      ]
@@ -801,13 +691,8 @@
    "scripture": "Peace and mercy to all who walk by this rule, even to the Israel of God.",
    "lines": [
     {
-     "text": "Peace and mercy be on all who walk by this rule.",
+     "text": "Some walk by this rule.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
       5,
       6,
       7,
@@ -816,31 +701,26 @@
      ]
     },
     {
-     "text": "Rule = kanōn — a measuring rod, a standard; here, the new creation of 6:15.",
+     "text": "Peace to all who walk by this rule.",
      "indices": [
-      9
+      0,
+      3,
+      4
      ]
     },
     {
-     "text": "Walk = stoicheō, the same as 5:25: keeping in line.",
+     "text": "Mercy to all who walk by this rule.",
      "indices": [
-      6
+      1,
+      2
      ]
     },
     {
-     "text": "And peace and mercy be on the Israel of God.",
+     "text": "Peace and mercy even to the Israel of God.",
      "indices": [
       10,
       11,
       12,
-      13,
-      14,
-      15
-     ]
-    },
-    {
-     "text": "Readers differ: the Israel of God may be the whole church of Jews and Gentiles, or Jewish believers within it.",
-     "indices": [
       13,
       14,
       15
@@ -855,21 +735,7 @@
    "scripture": "From now on let no one cause me trouble, for I bear on my body the marks of Jesus.",
    "lines": [
     {
-     "text": "From now on, let no one make trouble for Paul.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8
-     ]
-    },
-    {
-     "text": "For Paul carries the marks of Jesus on his body.",
+     "text": "Paul bears on his body the marks of Jesus.",
      "indices": [
       9,
       10,
@@ -884,18 +750,17 @@
      ]
     },
     {
-     "text": "Marks = stigmata — brands, like those burned onto a slave to show his owner.",
+     "text": "From now on let no one cause Paul trouble.",
      "indices": [
-      16
-     ]
-    },
-    {
-     "text": "Many read these as the scars of beatings and stoning Paul suffered for Jesus (2 Corinthians 11:24–25), set against the mark of circumcision.",
-     "indices": [
-      15,
-      16,
-      17,
-      18
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
      ]
     }
    ]
@@ -907,7 +772,7 @@
    "scripture": "The grace of our Lord Jesus Christ be with your spirit, brothers. Amen.",
    "lines": [
     {
-     "text": "The grace of our Lord Jesus Christ be with your spirit, brothers and sisters.",
+     "text": "May the grace of our Lord Jesus Christ be with your spirit, brothers.",
      "indices": [
       0,
       1,
@@ -924,13 +789,7 @@
      ]
     },
     {
-     "text": "Paul ends as he began (1:3): with grace, God's free gift in Christ, not law.",
-     "indices": [
-      1
-     ]
-    },
-    {
-     "text": "Amen — so be it, truly.",
+     "text": "Amen means so be it.",
      "indices": [
       12
      ]

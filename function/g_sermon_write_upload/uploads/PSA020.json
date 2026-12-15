@@ -8,7 +8,7 @@
    "scripture": "For the choirmaster. A Psalm of David.",
    "lines": [
     {
-     "text": "The psalm’s title says, “For the choirmaster.” — in Hebrew, “lamnatstsēaḥ,” the same word as “For the choirmaster” (19:0). A song handed to the leader, for the people to sing together.",
+     "text": "This psalm is for the choirmaster, the leader of the singers.",
      "indices": [
       0,
       1,
@@ -16,7 +16,7 @@
      ]
     },
     {
-     "text": "The psalm’s title says, “A Psalm of David.” — in Hebrew, “mizmôr ledāwid,” the same words as “A Psalm of David” (19:0). This time the people pray for their king before a battle.",
+     "text": "It is a psalm of David.",
      "indices": [
       3,
       4,
@@ -33,7 +33,7 @@
    "scripture": "May the LORD answer you in the day of trouble; may the name of the God of Jacob protect you.",
    "lines": [
     {
-     "text": "The psalm says, “May the LORD answer you in the day of trouble” — in Hebrew, “yaʿankā YHWH beyôm tsārāh,” may the LORD answer you in the day of tight places. The people pray for their king. “ʿĀnāh” is the same verb as “Answer me when I call, O God of my righteousness!” (4:1). What David once prayed for himself, the people now pray over him.",
+     "text": "May the LORD answer you in the day of trouble.",
      "indices": [
       0,
       1,
@@ -48,7 +48,7 @@
      ]
     },
     {
-     "text": "The psalm says, “may the name of the God of Jacob protect you.” — in Hebrew, “yeśaggebkā shēm ʾĕlōhê yaʿăqōb,” may the name of Jacob’s God set you up high, out of reach. Two words here are the same as “a stronghold in times of trouble” (9:9): “misgāb,” the high safe place, and “tsārāh,” trouble. In trouble, God lifts His people where enemies cannot reach.",
+     "text": "May the name of the God of Jacob protect you.",
      "indices": [
       10,
       11,
@@ -61,10 +61,6 @@
       18,
       19
      ]
-    },
-    {
-     "text": "“The God of Jacob” names God by the forefather of the people, the one in “let Jacob rejoice, let Israel be glad!” (14:7). God’s “name” is God Himself as He has made Himself known: as in “Those who know Your name trust in You” (9:10), it is God who protects, not a word said over the king.",
-     "indices": []
     }
    ]
   },
@@ -75,7 +71,7 @@
    "scripture": "May He send you help from the sanctuary and sustain you from Zion.",
    "lines": [
     {
-     "text": "The psalm says, “May He send you help from the sanctuary” — in Hebrew, “yishlaḥ-ʿezrekā miqqōdesh,” may He send your help from the holy place. “Shālaḥ” is the same verb as “He reached down from on high” (18:16), where the Hebrew says He sent. Help for the battle does not come from the armory but from the holy place where God is worshiped — as in “and He answers me from His holy mountain” (3:4).",
+     "text": "May He send you help from the sanctuary, God's holy place.",
      "indices": [
       0,
       1,
@@ -88,7 +84,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and sustain you from Zion.” — in Hebrew, “ûmitstsiyyôn yisʿādekkā,” and from Zion may He prop you up. “Sāʿad” is the same verb as “Your right hand upholds me” (18:35). The king will be held up not by his own strength but by the God “who dwells in Zion” (9:11).",
+     "text": "May He sustain you from Zion.",
      "indices": [
       8,
       9,
@@ -107,7 +103,7 @@
    "scripture": "May He remember all your gifts and look favorably on your burnt offerings. Selah May He give you the desires of your heart and make all your plans succeed.",
    "lines": [
     {
-     "text": "The psalm says, “May He remember all your gifts” — in Hebrew, “yizkōr kol-minḥōtekā,” may He remember all your offerings. “Minḥāh” is a gift brought to God, often of grain. “Zākar” is the same verb as “what is man that You are mindful of him” (8:4). The people ask God to keep in mind the king’s worship before the battle begins.",
+     "text": "May He remember all your gifts.",
      "indices": [
       0,
       1,
@@ -118,7 +114,14 @@
      ]
     },
     {
-     "text": "The psalm says, “and look favorably on your burnt offerings.” — in Hebrew, “weʿôlātekā yedashshneh,” and your burnt offering may He count as rich. “ʿŌlāh” is the offering that goes up whole in smoke to God; “dishshēn” is to treat as fat, the best part, gladly accepted. The king does not go to war trusting his army; he goes having given himself to God first.",
+     "text": "Burnt offerings are animals burned whole as a gift to God.",
+     "indices": [
+      11,
+      12
+     ]
+    },
+    {
+     "text": "May He look favorably on your burnt offerings.",
      "indices": [
       6,
       7,
@@ -130,13 +133,13 @@
      ]
     },
     {
-     "text": "The psalm says, “Selah” — in Hebrew, “selāh,” a word whose meaning is not known for sure, often taken as a pause. Here it sits between the offering and the prayer that follows.",
+     "text": "Selah marks a pause in the song.",
      "indices": [
       13
      ]
     },
     {
-     "text": "The psalm says, “May He give you the desires of your heart” — in Hebrew, “yitten-lekā kilbābekā,” may He give you as your heart is. The BSB supplies “desires”; the Hebrew says “according to your heart.” The prayer is for a king whose heart has just been offered to God.",
+     "text": "May He give you the desires of your heart.",
      "indices": [
       14,
       15,
@@ -150,7 +153,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and make all your plans succeed.” — in Hebrew, “wekol-ʿătsātekā yemallēʾ,” and fill out all your counsel. “ʿĒtsāh” is the same word as “who does not walk in the counsel of the wicked” (1:1). The blessed man refuses the counsel of the wicked; this king’s own counsel, made before God, the people ask God to carry through.",
+     "text": "May He make all your plans succeed.",
      "indices": [
       23,
       24,
@@ -169,7 +172,7 @@
    "scripture": "May we shout for joy at your victory and raise a banner in the name of our God. May the LORD grant all your petitions.",
    "lines": [
     {
-     "text": "The psalm says, “May we shout for joy at your victory” — in Hebrew, “nerannenāh bîshûʿātekā,” let us shout for joy in your salvation. The BSB’s “victory” is “yeshûʿāh,” salvation, rescue — the same word as “Salvation belongs to the LORD” (3:8). The king’s victory is God’s rescue given to him. “Rinnēn” is the same verb as “let them ever shout for joy” (5:11).",
+     "text": "May we shout for joy at your victory.",
      "indices": [
       0,
       1,
@@ -182,7 +185,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and raise a banner in the name of our God.” — in Hebrew, “ûbeshēm-ʾĕlōhênû nidgōl,” and in the name of our God we will lift the flag. An army lifts its flag over a battle won. This people lifts its flag not in the king’s name, but in God’s.",
+     "text": "May we raise a banner in the name of our God.",
      "indices": [
       8,
       9,
@@ -197,7 +200,7 @@
      ]
     },
     {
-     "text": "The psalm says, “May the LORD grant all your petitions.” — in Hebrew, “yemallēʾ YHWH kol-mishʾălôtêkā,” may the LORD fill all your requests. “Millēʾ” is the same verb as “and make all your plans succeed” (20:4), where the Hebrew says “fill.” The people end their prayer by asking God to fill to the brim what the king has asked.",
+     "text": "May the LORD grant all your petitions, your requests.",
      "indices": [
       18,
       19,
@@ -217,7 +220,7 @@
    "scripture": "Now I know that the LORD saves His anointed; He answers him from His holy heaven with the saving power of His right hand.",
    "lines": [
     {
-     "text": "The psalm says, “Now I know that the LORD saves His anointed” — in Hebrew, “ʿattāh yādaʿtî kî hôshîaʿ YHWH meshîḥô,” now I know that the LORD has saved His anointed. One voice now speaks, and the verb is already done: the battle is still ahead, but the answer is sure. “Māshîaḥ” is the same word as “He shows loving devotion to His anointed” (18:50) — the king God has set apart with oil.",
+     "text": "David now knows that the LORD saves His anointed.",
      "indices": [
       0,
       1,
@@ -231,7 +234,7 @@
      ]
     },
     {
-     "text": "The psalm says, “He answers him from His holy heaven” — in Hebrew, “yaʿănēhû mishshmê qodshô,” He answers him from the heavens of His holiness. “ʿĀnāh” is the same verb as “May the LORD answer you in the day of trouble” (20:1): the people asked, and the answer is given. Help was asked “from the sanctuary” (20:2); it comes from the true holy place above — as in “the LORD is on His heavenly throne” (11:4).",
+     "text": "The LORD answers him from His holy heaven.",
      "indices": [
       9,
       10,
@@ -243,7 +246,7 @@
      ]
     },
     {
-     "text": "The psalm says, “with the saving power of His right hand.” — in Hebrew, “bigbûrôt yēshaʿ yemînô,” with the mighty acts of the rescue of His right hand. “Gebûrāh” is might, the strength of a warrior; but the strength here is God’s, not the king’s. “Yāmîn,” right hand, is the same word as “Your right hand upholds me” (18:35).",
+     "text": "He answers with the saving power of His right hand.",
      "indices": [
       16,
       17,
@@ -264,12 +267,17 @@
    "scripture": "Some trust in chariots and others in horses, but we trust in the name of the LORD our God.",
    "lines": [
     {
-     "text": "The psalm says, “Some trust in chariots and others in horses” — in Hebrew, “ʾēlleh bārekeb weʾēlleh bassûsîm,” these in the chariot, and these in the horses. The Hebrew has no verb here; the BSB supplies “trust” from the second half. Chariots and horses were the strongest weapons a king could own. Some peoples lean their whole weight on them.",
+     "text": "Some trust in chariots.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Others trust in horses.",
+     "indices": [
       4,
       5,
       6,
@@ -277,7 +285,7 @@
      ]
     },
     {
-     "text": "The psalm says, “but we trust in the name of the LORD our God.” — in Hebrew, “waʾănaḥnû beshēm-YHWH ʾĕlōhênû nazkîr,” but we, the name of the LORD our God, we call to mind. The BSB’s “trust” is “hizkîr,” to call to mind, to name aloud — from the same root as “May He remember all your gifts” (20:3). God was asked to remember the king; now the people remember God. They boast of His name, not of their weapons.",
+     "text": "We trust in the name of the LORD our God.",
      "indices": [
       8,
       9,
@@ -291,10 +299,6 @@
       17,
       18
      ]
-    },
-    {
-     "text": "This is the heart of the psalm. “The name” has come back again and again: “may the name of the God of Jacob protect you” (20:1), “and raise a banner in the name of our God” (20:5). To lean on God’s name is what “Those who know Your name trust in You” (9:10) already said. The king still goes out with his army, but his hope is not in it.",
-     "indices": []
     }
    ]
   },
@@ -305,7 +309,7 @@
    "scripture": "They collapse and fall, but we rise up and stand firm.",
    "lines": [
     {
-     "text": "The psalm says, “They collapse and fall” — in Hebrew, “hēmmāh kāreʿû wenāpālû,” they bow down and fall. “Kāraʿ” is to bend the knee and sink; the same root as “You have subdued my foes beneath me” (18:39), where the Hebrew says You made them bow. “Nāpal” is the same verb as “they have fallen under my feet” (18:38). Those who leaned on chariots go down with them.",
+     "text": "They collapse and fall.",
      "indices": [
       0,
       1,
@@ -314,7 +318,7 @@
      ]
     },
     {
-     "text": "The psalm says, “but we rise up and stand firm.” — in Hebrew, “waʾănaḥnû qamnû wanniteʿôdād,” but we have risen and been kept upright. “Qûm” is the same verb as “I crushed them so they could not rise” (18:38): the enemy cannot rise, but those who call on the LORD do. The verbs are already done, as in 20:6 — the people speak of the outcome as sure because of whom they trust.",
+     "text": "We rise up and stand firm.",
      "indices": [
       4,
       5,
@@ -334,7 +338,7 @@
    "scripture": "O LORD, save the king. Answer us on the day we call.",
    "lines": [
     {
-     "text": "The psalm says, “O LORD, save the king.” — in Hebrew, “YHWH hôshîʿāh hammelek,” O LORD, save; the king… “Hôshîaʿ,” save, is the same verb as “Now I know that the LORD saves His anointed” (20:6). The people end where they began: everything rests on God saving.",
+     "text": "David asks the LORD to save the king.",
      "indices": [
       0,
       1,
@@ -344,11 +348,7 @@
      ]
     },
     {
-     "text": "Readers differ: the Hebrew marks can be read “O LORD, save! May the King answer us on the day we call” — the King then being God Himself, as in “my King and my God” (5:2). The BSB, with the old Greek, reads “save the king,” the earthly king. What is plain: the earthly king needs saving, and the One who answers is the LORD.",
-     "indices": []
-    },
-    {
-     "text": "The psalm says, “Answer us on the day we call.” — in Hebrew, “yaʿănēnû beyôm-qorʾēnû,” may He answer us on the day we call. The Hebrew is “may He answer”; the BSB turns it into a direct request. The psalm closes on the word it opened with: “May the LORD answer you in the day of trouble” (20:1). Now the people pray for themselves too: their day of calling is the king’s day of trouble — as in “In my distress I called upon the LORD” (18:6).",
+     "text": "David asks the LORD to answer us on the day we call.",
      "indices": [
       5,
       6,

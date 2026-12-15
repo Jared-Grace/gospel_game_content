@@ -8,7 +8,16 @@
    "scripture": "Now in those days a decree went out from Caesar Augustus that a census should be taken of the whole empire.",
    "lines": [
     {
-     "text": "Now in those days a decree went out from Caesar Augustus.",
+     "text": "Caesar Augustus was the emperor, the ruler of the whole empire.",
+     "indices": [
+      9,
+      10,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "In those days Caesar Augustus sent out a decree, an order.",
      "indices": [
       0,
       1,
@@ -24,32 +33,23 @@
      ]
     },
     {
-     "text": "Caesar Augustus was the emperor, the ruler of the Roman Empire, and a decree is an order from a ruler.",
-     "indices": [
-      5,
-      9,
-      10
-     ]
-    },
-    {
-     "text": "The decree said that a census should be taken of the whole empire.",
+     "text": "The order said a census, a count of the people, must be taken.",
      "indices": [
       11,
       12,
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "The census was of the whole empire.",
+     "indices": [
       17,
       18,
       19,
       20
-     ]
-    },
-    {
-     "text": "A census is a count of the people, writing each name on a list.",
-     "indices": [
-      13
      ]
     }
    ]
@@ -61,17 +61,8 @@
    "scripture": "This was the first census to take place while Quirinius was governor of Syria.",
    "lines": [
     {
-     "text": "This was the first census to take place while Quirinius was governor of Syria.",
+     "text": "Quirinius was governor of Syria.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
       9,
       10,
       11,
@@ -80,23 +71,7 @@
      ]
     },
     {
-     "text": "Syria was a Roman land to the north of Israel, and Quirinius ruled it for Rome.",
-     "indices": [
-      9,
-      11,
-      13
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "3"
-   ],
-   "scripture": "And everyone went to his own town to register.",
-   "lines": [
-    {
-     "text": "Everyone went to his own town to register for the census.",
+     "text": "This was the first census while Quirinius was governor.",
      "indices": [
       0,
       1,
@@ -108,10 +83,26 @@
       7,
       8
      ]
-    },
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "And everyone went to his own town to register.",
+   "lines": [
     {
-     "text": "To register is to have your name written on the list.",
+     "text": "Everyone went to his own town to register, to write down his name.",
      "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
       8
      ]
     }
@@ -124,9 +115,8 @@
    "scripture": "So Joseph also went up from Nazareth in Galilee to Judea, to the city of David called Bethlehem, since he was from the house and line of David.",
    "lines": [
     {
-     "text": "Joseph was from the house and line of David — David’s family.",
+     "text": "Joseph was from the house and line, the family, of David.",
      "indices": [
-      1,
       18,
       19,
       20,
@@ -140,27 +130,8 @@
      ]
     },
     {
-     "text": "So Joseph also went up from Nazareth in Galilee to Judea.",
+     "text": "Bethlehem was called the city of David.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10
-     ]
-    },
-    {
-     "text": "Joseph went to the city of David called Bethlehem.",
-     "indices": [
-      1,
-      3,
-      11,
       12,
       13,
       14,
@@ -170,8 +141,25 @@
      ]
     },
     {
-     "text": "Bethlehem was a small town near Jerusalem, where King David was born; its name means “house of bread.”",
+     "text": "So Joseph also went up from Nazareth in Galilee.",
      "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Joseph went to Bethlehem in Judea.",
+     "indices": [
+      9,
+      10,
+      11,
       17
      ]
     }
@@ -183,18 +171,6 @@
    ],
    "scripture": "He went there to register with Mary, who was pledged to him in marriage and was expecting a child.",
    "lines": [
-    {
-     "text": "Joseph went to Bethlehem to register with Mary.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6
-     ]
-    },
     {
      "text": "Mary was pledged to Joseph in marriage.",
      "indices": [
@@ -217,6 +193,18 @@
       17,
       18
      ]
+    },
+    {
+     "text": "Joseph went there to register with Mary.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
     }
    ]
   },
@@ -227,16 +215,7 @@
    "scripture": "While they were there, the time came for her Child to be born.",
    "lines": [
     {
-     "text": "Joseph and Mary were in Bethlehem.",
-     "indices": [
-      0,
-      1,
-      2,
-      3
-     ]
-    },
-    {
-     "text": "While Joseph and Mary were there, the time came for Mary’s Child to be born.",
+     "text": "While they were there, the time came for Mary's Child to be born.",
      "indices": [
       0,
       1,
@@ -276,13 +255,7 @@
      ]
     },
     {
-     "text": "Firstborn means Mary’s first child.",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "Mary wrapped Him in swaddling cloths — long strips of cloth wrapped snugly around a newborn baby.",
+     "text": "Mary wrapped Him in swaddling cloths, strips of cloth for a baby.",
      "indices": [
       9,
       10,
@@ -293,7 +266,24 @@
      ]
     },
     {
-     "text": "There was no room for Joseph and Mary in the inn.",
+     "text": "A manger is a box that holds food for animals.",
+     "indices": [
+      20
+     ]
+    },
+    {
+     "text": "Mary laid Him in a manger.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "There was no room for them in the inn.",
      "indices": [
       21,
       22,
@@ -306,24 +296,6 @@
       29,
       30
      ]
-    },
-    {
-     "text": "The word for inn means a place to stay the night — it can mean an inn or a guest room in a house.",
-     "indices": [
-      30
-     ]
-    },
-    {
-     "text": "So Mary laid Him in a manger — a box that animals eat their food from.",
-     "indices": [
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21
-     ]
     }
    ]
   },
@@ -334,7 +306,13 @@
    "scripture": "And there were shepherds residing in the fields nearby, keeping watch over their flocks by night.",
    "lines": [
     {
-     "text": "There were shepherds living out in the fields near Bethlehem.",
+     "text": "Shepherds take care of sheep.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "There were shepherds living in the fields nearby.",
      "indices": [
       0,
       1,
@@ -348,13 +326,7 @@
      ]
     },
     {
-     "text": "Shepherds are people who take care of sheep.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "The shepherds were keeping watch over their flocks by night.",
+     "text": "They were keeping watch over their flocks by night.",
      "indices": [
       9,
       10,
@@ -389,7 +361,7 @@
      ]
     },
     {
-     "text": "The glory of the Lord shone around the shepherds.",
+     "text": "The glory of the Lord, His shining brightness, shone around them.",
      "indices": [
       10,
       11,
@@ -403,13 +375,7 @@
      ]
     },
     {
-     "text": "The glory of the Lord is the bright shining of God’s greatness.",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "The shepherds were terrified — they feared with a great fear.",
+     "text": "The shepherds were terrified.",
      "indices": [
       19,
       20,
@@ -427,7 +393,7 @@
    "scripture": "But the angel said to them, “Do not be afraid! For behold, I bring you good news of great joy that will be for all the people: Today in the city of David a Savior has been born to you. He is Christ the Lord!",
    "lines": [
     {
-     "text": "But the angel said to the shepherds, “Do not be afraid!”",
+     "text": "The angel said to them, \"Do not be afraid!\"",
      "indices": [
       0,
       1,
@@ -442,7 +408,7 @@
      ]
     },
     {
-     "text": "The angel said, “For behold, I bring you good news of great joy.”",
+     "text": "The angel brought them good news of great joy.",
      "indices": [
       10,
       11,
@@ -457,7 +423,7 @@
      ]
     },
     {
-     "text": "The angel said, “This joy will be for all the people.”",
+     "text": "The good news will be for all the people.",
      "indices": [
       20,
       21,
@@ -469,14 +435,9 @@
      ]
     },
     {
-     "text": "The angel said, “Today in the city of David a Savior has been born to you.”",
+     "text": "Today a Savior, one who saves, has been born.",
      "indices": [
       27,
-      28,
-      29,
-      30,
-      31,
-      32,
       33,
       34,
       35,
@@ -487,19 +448,29 @@
      ]
     },
     {
-     "text": "The angel said, “The Savior is Christ the Lord!”",
+     "text": "He was born in the city of David.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "The Christ is the King God promised to send.",
+     "indices": [
+      42
+     ]
+    },
+    {
+     "text": "He is Christ the Lord!",
      "indices": [
       40,
       41,
       42,
       43,
       44
-     ]
-    },
-    {
-     "text": "Christ means the Anointed One — the King whom God chose and set apart.",
-     "indices": [
-      42
      ]
     }
    ]
@@ -511,7 +482,7 @@
    "scripture": "And this will be a sign to you: You will find a baby wrapped in swaddling cloths and lying in a manger.”",
    "lines": [
     {
-     "text": "The angel said to the shepherds, “And this will be a sign to you.”",
+     "text": "The angel gave the shepherds a sign.",
      "indices": [
       0,
       1,
@@ -524,13 +495,7 @@
      ]
     },
     {
-     "text": "A sign is something you can see that shows a message is true.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "The angel said, “You will find a baby wrapped in swaddling cloths and lying in a manger.”",
+     "text": "They will find a baby wrapped in swaddling cloths.",
      "indices": [
       8,
       9,
@@ -540,7 +505,12 @@
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "The baby will be lying in a manger.",
+     "indices": [
       17,
       18,
       19,
@@ -558,7 +528,13 @@
    "scripture": "And suddenly there appeared with the angel a great multitude of the heavenly host, praising God and saying: “Glory to God in the highest, and on earth peace to men on whom His favor rests!”",
    "lines": [
     {
-     "text": "Suddenly there appeared with the angel a great multitude of the heavenly host.",
+     "text": "A host is a great army.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "Suddenly a great crowd of heaven's army appeared with the angel.",
      "indices": [
       0,
       1,
@@ -577,21 +553,14 @@
      ]
     },
     {
-     "text": "The heavenly host is the army of angels in heaven.",
-     "indices": [
-      12,
-      13
-     ]
-    },
-    {
-     "text": "The heavenly host kept praising God.",
+     "text": "They were praising God.",
      "indices": [
       14,
       15
      ]
     },
     {
-     "text": "The heavenly host said, “Glory to God in the highest!”",
+     "text": "They said, \"Glory to God in the highest!\"",
      "indices": [
       16,
       17,
@@ -604,7 +573,7 @@
      ]
     },
     {
-     "text": "The heavenly host said, “And on earth peace to men on whom God’s favor rests!”",
+     "text": "They said, \"On earth peace to men on whom His favor rests!\"",
      "indices": [
       24,
       25,
@@ -617,12 +586,6 @@
       32,
       33,
       34
-     ]
-    },
-    {
-     "text": "The word for favor here means God’s good pleasure — the people God is pleased with.",
-     "indices": [
-      33
      ]
     }
    ]
@@ -649,7 +612,20 @@
      ]
     },
     {
-     "text": "Then the shepherds kept saying to one another, “Let us go to Bethlehem and see this thing that has happened.”",
+     "text": "The Lord had made this thing known to the shepherds.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    },
+    {
+     "text": "The shepherds said to one another, \"Let us go to Bethlehem.\"",
      "indices": [
       10,
       11,
@@ -661,7 +637,12 @@
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "They wanted to see this thing that had happened.",
+     "indices": [
       21,
       22,
       23,
@@ -669,19 +650,6 @@
       25,
       26,
       27
-     ]
-    },
-    {
-     "text": "The shepherds said, “The Lord has made this thing known to us.”",
-     "indices": [
-      28,
-      29,
-      30,
-      31,
-      32,
-      33,
-      34,
-      35
      ]
     }
    ]
@@ -693,7 +661,7 @@
    "scripture": "So they hurried off and found Mary and Joseph and the Baby, who was lying in the manger.",
    "lines": [
     {
-     "text": "So the shepherds hurried off to Bethlehem.",
+     "text": "So the shepherds hurried off.",
      "indices": [
       0,
       1,
@@ -702,21 +670,21 @@
      ]
     },
     {
-     "text": "The shepherds found Mary and Joseph and the Baby.",
+     "text": "They found Mary and Joseph.",
      "indices": [
       4,
       5,
       6,
       7,
-      8,
-      9,
-      10,
-      11
+      8
      ]
     },
     {
-     "text": "The Baby was lying in the manger.",
+     "text": "They found the Baby lying in the manger.",
      "indices": [
+      9,
+      10,
+      11,
       12,
       13,
       14,
@@ -745,7 +713,7 @@
      ]
     },
     {
-     "text": "The angel had told the shepherds a message about this Child.",
+     "text": "The shepherds had received a message about Him.",
      "indices": [
       8,
       9,
@@ -757,17 +725,12 @@
      ]
     },
     {
-     "text": "So the shepherds made known the message they had been told about the Child.",
+     "text": "They spread the message.",
      "indices": [
       6,
       7,
       8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14
+      9
      ]
     }
    ]
@@ -779,7 +742,7 @@
    "scripture": "And all who heard it were amazed at what the shepherds said to them.",
    "lines": [
     {
-     "text": "All who heard the shepherds were amazed at what the shepherds said to them.",
+     "text": "All who heard it were amazed at what the shepherds said.",
      "indices": [
       0,
       1,
@@ -806,7 +769,7 @@
    "scripture": "But Mary treasured up all these things and pondered them in her heart.",
    "lines": [
     {
-     "text": "But Mary kept treasuring up all these things.",
+     "text": "Mary treasured up all these things.",
      "indices": [
       0,
       1,
@@ -818,7 +781,7 @@
      ]
     },
     {
-     "text": "Mary pondered these things in her heart — she kept thinking them over and putting them together.",
+     "text": "Mary pondered them, thought them over, in her heart.",
      "indices": [
       7,
       8,
@@ -837,30 +800,16 @@
    "scripture": "The shepherds returned, glorifying and praising God for all they had heard and seen, which was just as the angel had told them.",
    "lines": [
     {
-     "text": "The shepherds had heard and seen everything just as the angel had told them.",
-     "indices": [
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22
-     ]
-    },
-    {
-     "text": "The shepherds returned, glorifying and praising God for all they had heard and seen.",
+     "text": "The shepherds went back.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "They glorified and praised God for all they had heard and seen.",
+     "indices": [
       3,
       4,
       5,
@@ -875,9 +824,17 @@
      ]
     },
     {
-     "text": "To glorify God is to tell how great God is.",
+     "text": "It was just as the angel had told them.",
      "indices": [
-      3
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
      ]
     }
    ]
@@ -889,7 +846,30 @@
    "scripture": "When the eight days until His circumcision had passed, He was named Jesus, the name the angel had given Him before He had been conceived.",
    "lines": [
     {
-     "text": "Before the Baby had been conceived in Mary’s womb, the angel had given Him a name.",
+     "text": "Eight days passed until His circumcision.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "He was named Jesus.",
+     "indices": [
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "The angel had given Him this name before He was conceived.",
      "indices": [
       13,
       14,
@@ -904,36 +884,6 @@
       23,
       24
      ]
-    },
-    {
-     "text": "The eight days until the Baby’s circumcision passed.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8
-     ]
-    },
-    {
-     "text": "Then the Baby was named Jesus, the name the angel had given Him.",
-     "indices": [
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19
-     ]
     }
    ]
   },
@@ -946,11 +896,8 @@
    "scripture": "And when the time of purification according to the Law of Moses was complete, His parents brought Him to Jerusalem to present Him to the Lord (as it is written in the Law of the Lord: “Every firstborn male shall be consecrated to the Lord”), and to offer the sacrifice specified in the Law of the Lord: “A pair of turtledoves or two young pigeons.”",
    "lines": [
     {
-     "text": "The time of purification according to the Law of Moses was complete.",
+     "text": "The Law of Moses had a time of purification, of being made clean.",
      "indices": [
-      0,
-      1,
-      2,
       3,
       4,
       5,
@@ -959,27 +906,44 @@
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "The time of purification was complete.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
       12,
       13
      ]
     },
     {
-     "text": "The Law of Moses is the commands God gave Israel through Moses.",
+     "text": "Jesus' parents brought Him to Jerusalem.",
      "indices": [
-      9,
-      10,
-      11
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
      ]
     },
     {
-     "text": "Purification means being made clean before God.",
+     "text": "They came to present Him to the Lord.",
      "indices": [
-      5
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
      ]
     },
     {
-     "text": "It is written in the Law of the Lord, “Every firstborn male shall be consecrated to the Lord.”",
+     "text": "The Law of the Lord says every firstborn male shall be consecrated, set apart, to the Lord.",
      "indices": [
       26,
       27,
@@ -1003,14 +967,11 @@
      ]
     },
     {
-     "text": "Consecrated means called holy — set apart to belong to the Lord.",
+     "text": "They came to offer the sacrifice the Law of the Lord names.",
      "indices": [
-      41
-     ]
-    },
-    {
-     "text": "The Law of the Lord specified a sacrifice: “A pair of turtledoves or two young pigeons.”",
-     "indices": [
+      45,
+      46,
+      47,
       48,
       49,
       50,
@@ -1019,7 +980,12 @@
       53,
       54,
       55,
-      56,
+      56
+     ]
+    },
+    {
+     "text": "The sacrifice was a pair of turtledoves or two young pigeons.",
+     "indices": [
       57,
       58,
       59,
@@ -1028,46 +994,6 @@
       62,
       63,
       64
-     ]
-    },
-    {
-     "text": "A sacrifice is something given up and offered to God.",
-     "indices": [
-      49
-     ]
-    },
-    {
-     "text": "So Jesus’ parents brought Jesus to Jerusalem to present Him to the Lord.",
-     "indices": [
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25
-     ]
-    },
-    {
-     "text": "Jerusalem was the city where God’s temple stood.",
-     "indices": [
-      19
-     ]
-    },
-    {
-     "text": "Jesus’ parents also came to offer the sacrifice specified in the Law.",
-     "indices": [
-      45,
-      46,
-      47,
-      48,
-      49,
-      50
      ]
     }
    ]
@@ -1079,7 +1005,7 @@
    "scripture": "Now there was a man in Jerusalem named Simeon, who was righteous and devout. He was waiting for the consolation of Israel, and the Holy Spirit was upon him.",
    "lines": [
     {
-     "text": "Now there was a man in Jerusalem named Simeon.",
+     "text": "There was a man in Jerusalem named Simeon.",
      "indices": [
       0,
       1,
@@ -1093,23 +1019,22 @@
      ]
     },
     {
-     "text": "Simeon was righteous and devout.",
+     "text": "Simeon was righteous.",
      "indices": [
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Simeon was devout, faithful to God.",
+     "indices": [
       12,
       13
      ]
     },
     {
-     "text": "Devout means careful to honor God.",
-     "indices": [
-      13
-     ]
-    },
-    {
-     "text": "Simeon was waiting for the consolation of Israel.",
+     "text": "Simeon was waiting for the consolation, the comfort, of Israel.",
      "indices": [
       14,
       15,
@@ -1119,12 +1044,6 @@
       19,
       20,
       21
-     ]
-    },
-    {
-     "text": "Consolation means comfort — the comfort God promised to bring to Israel.",
-     "indices": [
-      19
      ]
     },
     {
@@ -1148,7 +1067,7 @@
    "scripture": "The Holy Spirit had revealed to him that he would not see death before he had seen the Lord’s Christ.",
    "lines": [
     {
-     "text": "The Holy Spirit had revealed something to Simeon.",
+     "text": "The Holy Spirit had shown Simeon something.",
      "indices": [
       0,
       1,
@@ -1160,7 +1079,7 @@
      ]
     },
     {
-     "text": "Simeon would not see death before Simeon had seen the Lord’s Christ.",
+     "text": "Simeon would not see death before he had seen the Lord's Christ.",
      "indices": [
       7,
       8,
@@ -1203,7 +1122,7 @@
      ]
     },
     {
-     "text": "Jesus’ parents brought in the child Jesus to do for Him what was customary under the Law.",
+     "text": "Jesus' parents brought Him in.",
      "indices": [
       10,
       11,
@@ -1213,7 +1132,12 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "They came to do for Him what the Law required.",
+     "indices": [
       19,
       20,
       21,
@@ -1227,29 +1151,44 @@
      ]
     },
     {
-     "text": "Simeon took Jesus in his arms and blessed God.",
+     "text": "Simeon took Jesus in his arms.",
      "indices": [
       29,
       30,
       31,
       32,
       33,
-      34,
+      34
+     ]
+    },
+    {
+     "text": "Simeon blessed God.",
+     "indices": [
       35,
       36,
       37
      ]
     },
     {
-     "text": "Simeon said to God, “Sovereign Lord, You now dismiss Your servant in peace, as You have promised.”",
+     "text": "Simeon called God \"Sovereign Lord,\" the Lord who rules over all.",
      "indices": [
       38,
       39,
-      40,
+      40
+     ]
+    },
+    {
+     "text": "God had promised Simeon this.",
+     "indices": [
       41,
       42,
       43,
-      44,
+      44
+     ]
+    },
+    {
+     "text": "Simeon said God now lets His servant go in peace.",
+     "indices": [
       45,
       46,
       47,
@@ -1257,19 +1196,6 @@
       49,
       50,
       51
-     ]
-    },
-    {
-     "text": "Sovereign Lord means the Master who rules over all.",
-     "indices": [
-      39,
-      40
-     ]
-    },
-    {
-     "text": "To dismiss a servant is to let him go free — Simeon could now die in peace.",
-     "indices": [
-      47
      ]
     }
    ]
@@ -1283,7 +1209,7 @@
    "scripture": "For my eyes have seen Your salvation, which You have prepared in the sight of all people, a light for revelation to the Gentiles, and for glory to Your people Israel.”",
    "lines": [
     {
-     "text": "Simeon said to God, “For my eyes have seen Your salvation.”",
+     "text": "Simeon's eyes have seen God's salvation.",
      "indices": [
       0,
       1,
@@ -1295,7 +1221,7 @@
      ]
     },
     {
-     "text": "Simeon said, “You have prepared Your salvation in the sight of all people.”",
+     "text": "God prepared His salvation in the sight of all people.",
      "indices": [
       7,
       8,
@@ -1310,7 +1236,13 @@
      ]
     },
     {
-     "text": "Simeon said, “Your salvation is a light for revelation to the Gentiles.”",
+     "text": "Gentiles are people who are not Jews.",
+     "indices": [
+      23
+     ]
+    },
+    {
+     "text": "God's salvation is a light for revelation to the Gentiles, a light that shows them God.",
      "indices": [
       17,
       18,
@@ -1322,14 +1254,7 @@
      ]
     },
     {
-     "text": "Revelation means showing what was hidden; the Gentiles are the nations who are not Israel.",
-     "indices": [
-      20,
-      23
-     ]
-    },
-    {
-     "text": "Simeon said, “And Your salvation is for glory to Your people Israel.”",
+     "text": "God's salvation is glory to His people Israel.",
      "indices": [
       24,
       25,
@@ -1349,7 +1274,7 @@
    "scripture": "The Child’s father and mother were amazed at what was spoken about Him.",
    "lines": [
     {
-     "text": "The Child’s father and mother kept being amazed at what was spoken about Him.",
+     "text": "The Child's father and mother were amazed at what was said about Him.",
      "indices": [
       0,
       1,
@@ -1376,7 +1301,7 @@
    "scripture": "Then Simeon blessed them and said to His mother Mary: “Behold, this Child is appointed to cause the rise and fall of many in Israel, and to be a sign that will be spoken against, so that the thoughts of many hearts will be revealed— and a sword will pierce your soul as well.”",
    "lines": [
     {
-     "text": "Then Simeon blessed Joseph and Mary.",
+     "text": "Then Simeon blessed them.",
      "indices": [
       0,
       1,
@@ -1385,15 +1310,37 @@
      ]
     },
     {
-     "text": "Simeon said to Jesus’ mother Mary, “Behold, this Child is appointed for the fall and rise of many in Israel.”",
+     "text": "Simeon spoke to Jesus' mother Mary.",
      "indices": [
       4,
       5,
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "This Child is appointed to cause the fall of many in Israel.",
+     "indices": [
       10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "This Child is appointed to cause the rise of many in Israel.",
+     "indices": [
       11,
       12,
       13,
@@ -1403,7 +1350,6 @@
       17,
       18,
       19,
-      20,
       21,
       22,
       23,
@@ -1411,7 +1357,7 @@
      ]
     },
     {
-     "text": "Simeon said, “This Child is appointed to be a sign that will be spoken against.”",
+     "text": "This Child is appointed to be a sign that will be spoken against.",
      "indices": [
       25,
       26,
@@ -1426,7 +1372,7 @@
      ]
     },
     {
-     "text": "Simeon said, “So the thoughts of many hearts will be revealed.”",
+     "text": "So the thoughts of many hearts will be revealed, shown.",
      "indices": [
       35,
       36,
@@ -1441,7 +1387,7 @@
      ]
     },
     {
-     "text": "Simeon said, “And a sword will pierce your own soul as well.”",
+     "text": "A sword will pierce Mary's soul too.",
      "indices": [
       45,
       46,
@@ -1464,6 +1410,12 @@
    "scripture": "There was also a prophetess named Anna, the daughter of Phanuel, of the tribe of Asher, who was well along in years. She had been married for seven years, and then was a widow to the age of eighty-four. She never left the temple, but worshiped night and day, fasting and praying.",
    "lines": [
     {
+     "text": "A prophetess is a woman who speaks for God.",
+     "indices": [
+      4
+     ]
+    },
+    {
      "text": "There was also a prophetess named Anna.",
      "indices": [
       0,
@@ -1476,13 +1428,17 @@
      ]
     },
     {
-     "text": "Anna was the daughter of Phanuel, of the tribe of Asher.",
+     "text": "Anna was the daughter of Phanuel.",
      "indices": [
-      6,
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Anna was of the tribe of Asher.",
+     "indices": [
       11,
       12,
       13,
@@ -1491,13 +1447,7 @@
      ]
     },
     {
-     "text": "Asher was one of the twelve tribes of Israel.",
-     "indices": [
-      15
-     ]
-    },
-    {
-     "text": "Anna was well along in years.",
+     "text": "Anna was very old.",
      "indices": [
       16,
       17,
@@ -1520,13 +1470,18 @@
      ]
     },
     {
-     "text": "Then Anna was a widow up to eighty-four years.",
+     "text": "Then Anna was a widow, a woman whose husband has died.",
      "indices": [
       29,
       30,
       31,
       32,
-      33,
+      33
+     ]
+    },
+    {
+     "text": "She lived as a widow to the age of eighty-four.",
+     "indices": [
       34,
       35,
       36,
@@ -1536,7 +1491,7 @@
      ]
     },
     {
-     "text": "Anna never kept away from the temple.",
+     "text": "Anna never left the temple.",
      "indices": [
       40,
       41,
@@ -1546,22 +1501,26 @@
      ]
     },
     {
-     "text": "Anna kept serving God night and day, with fasting and praying.",
+     "text": "Anna worshiped night and day.",
      "indices": [
       45,
       46,
       47,
       48,
-      49,
-      50,
-      51,
-      52
+      49
      ]
     },
     {
-     "text": "Fasting means going without food to seek God.",
+     "text": "Anna fasted, went without food.",
      "indices": [
       50
+     ]
+    },
+    {
+     "text": "Anna prayed.",
+     "indices": [
+      51,
+      52
      ]
     }
    ]
@@ -1573,19 +1532,19 @@
    "scripture": "Coming forward at that moment, she gave thanks to God and spoke about the Child to all who were waiting for the redemption of Jerusalem.",
    "lines": [
     {
-     "text": "At that moment Anna came forward.",
+     "text": "Anna came forward at that moment.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
-      5
+      4
      ]
     },
     {
-     "text": "Anna kept giving thanks to God.",
+     "text": "Anna gave thanks to God.",
      "indices": [
+      5,
       6,
       7,
       8,
@@ -1593,14 +1552,8 @@
      ]
     },
     {
-     "text": "Anna kept speaking about the Child to all who were waiting for the redemption of Jerusalem.",
+     "text": "Some people were waiting for the redemption, the setting free, of Jerusalem.",
      "indices": [
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
       16,
       17,
       18,
@@ -1610,6 +1563,18 @@
       22,
       23,
       24
+     ]
+    },
+    {
+     "text": "Anna spoke about the Child to all of them.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
      ]
     }
    ]
@@ -1621,7 +1586,7 @@
    "scripture": "When Jesus’ parents had done everything required by the Law of the Lord, they returned to Galilee, to their own town of Nazareth.",
    "lines": [
     {
-     "text": "Jesus’ parents had done everything required by the Law of the Lord.",
+     "text": "Jesus' parents did everything the Law of the Lord required.",
      "indices": [
       0,
       1,
@@ -1639,7 +1604,7 @@
      ]
     },
     {
-     "text": "Then Jesus’ parents returned to Galilee, to their own town of Nazareth.",
+     "text": "Then they went back to Galilee, to their own town of Nazareth.",
      "indices": [
       13,
       14,
@@ -1662,19 +1627,24 @@
    "scripture": "And the Child grew and became strong. He was filled with wisdom, and the grace of God was upon Him.",
    "lines": [
     {
-     "text": "The Child Jesus kept growing and becoming strong.",
+     "text": "The Child grew.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "The Child became strong.",
+     "indices": [
       4,
       5,
       6
      ]
     },
     {
-     "text": "Jesus was being filled with wisdom.",
+     "text": "The Child was filled with wisdom.",
      "indices": [
       7,
       8,
@@ -1684,7 +1654,7 @@
      ]
     },
     {
-     "text": "The grace of God was upon Jesus.",
+     "text": "The grace of God, His kindness, was upon Him.",
      "indices": [
       12,
       13,
@@ -1705,7 +1675,16 @@
    "scripture": "Every year His parents went to Jerusalem for the Feast of the Passover.",
    "lines": [
     {
-     "text": "Every year Jesus’ parents went to Jerusalem for the Feast of the Passover.",
+     "text": "Passover was a yearly feast.",
+     "indices": [
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Every year Jesus' parents went to Jerusalem for the Feast of the Passover.",
      "indices": [
       0,
       1,
@@ -1721,12 +1700,6 @@
       11,
       12
      ]
-    },
-    {
-     "text": "The Passover is the feast that remembers how God brought Israel out of Egypt.",
-     "indices": [
-      12
-     ]
     }
    ]
   },
@@ -1739,7 +1712,6 @@
     {
      "text": "Jesus was twelve years old.",
      "indices": [
-      0,
       1,
       2,
       3,
@@ -1749,8 +1721,9 @@
      ]
     },
     {
-     "text": "Jesus and His parents went up to Jerusalem according to the custom of the Feast.",
+     "text": "They went up to the Feast as was the custom.",
      "indices": [
+      0,
       7,
       8,
       9,
@@ -1772,13 +1745,18 @@
    "scripture": "When those days were over and they were returning home, the boy Jesus remained behind in Jerusalem, but His parents were unaware He had stayed.",
    "lines": [
     {
-     "text": "The days of the Feast were over, and Jesus’ parents were returning home.",
+     "text": "The days of the feast were over.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Jesus' parents were going home.",
+     "indices": [
       5,
       6,
       7,
@@ -1787,7 +1765,7 @@
      ]
     },
     {
-     "text": "The boy Jesus remained behind in Jerusalem.",
+     "text": "The boy Jesus stayed behind in Jerusalem.",
      "indices": [
       10,
       11,
@@ -1799,7 +1777,7 @@
      ]
     },
     {
-     "text": "But Jesus’ parents did not know that Jesus had stayed.",
+     "text": "His parents did not know He had stayed.",
      "indices": [
       17,
       18,
@@ -1820,7 +1798,7 @@
    "scripture": "Assuming He was in their company, they traveled on for a day before they began to look for Him among their relatives and friends.",
    "lines": [
     {
-     "text": "Jesus’ parents assumed Jesus was in their company of travelers.",
+     "text": "They thought Jesus was in their group.",
      "indices": [
       0,
       1,
@@ -1831,7 +1809,7 @@
      ]
     },
     {
-     "text": "So Jesus’ parents traveled on for a day.",
+     "text": "They traveled on for a day.",
      "indices": [
       6,
       7,
@@ -1842,7 +1820,7 @@
      ]
     },
     {
-     "text": "Then Jesus’ parents kept looking for Jesus among their relatives and friends.",
+     "text": "Then they began to look for Him among their relatives and friends.",
      "indices": [
       12,
       13,
@@ -1867,7 +1845,7 @@
    "scripture": "When they could not find Him, they returned to Jerusalem to search for Him.",
    "lines": [
     {
-     "text": "Jesus’ parents could not find Jesus.",
+     "text": "They could not find Jesus.",
      "indices": [
       0,
       1,
@@ -1878,7 +1856,7 @@
      ]
     },
     {
-     "text": "So Jesus’ parents returned to Jerusalem, searching for Jesus.",
+     "text": "They went back to Jerusalem to search for Him.",
      "indices": [
       6,
       7,
@@ -1899,7 +1877,7 @@
    "scripture": "Finally, after three days they found Him in the temple courts, sitting among the teachers, listening to them and asking them questions.",
    "lines": [
     {
-     "text": "Finally, after three days Jesus’ parents found Jesus in the temple courts.",
+     "text": "After three days they found Jesus in the temple courts.",
      "indices": [
       0,
       1,
@@ -1924,11 +1902,16 @@
      ]
     },
     {
-     "text": "Jesus was listening to the teachers and asking them questions.",
+     "text": "Jesus was listening to the teachers.",
      "indices": [
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "Jesus was asking them questions.",
+     "indices": [
       18,
       19,
       20,
@@ -1944,7 +1927,7 @@
    "scripture": "And all who heard Him were astounded at His understanding and His answers.",
    "lines": [
     {
-     "text": "All who heard Jesus kept being astounded at Jesus’ understanding and Jesus’ answers.",
+     "text": "All who heard Jesus were amazed at His understanding.",
      "indices": [
       0,
       1,
@@ -1955,7 +1938,20 @@
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "All who heard Jesus were amazed at His answers.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
       10,
       11,
       12
@@ -1970,20 +1966,25 @@
    "scripture": "When His parents saw Him, they were astonished. “Child, why have You done this to us?” His mother asked. “Your father and I have been anxiously searching for You.”",
    "lines": [
     {
-     "text": "Jesus’ parents saw Jesus and were astonished.",
+     "text": "Jesus' parents saw Him.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "They were astonished.",
+     "indices": [
       5,
       6,
       7
      ]
     },
     {
-     "text": "Jesus’ mother asked Jesus, “Child, why have You done this to us?”",
+     "text": "His mother asked, \"Child, why have You done this to us?\"",
      "indices": [
       8,
       9,
@@ -1999,7 +2000,7 @@
      ]
     },
     {
-     "text": "Jesus’ mother said, “Your father and I have kept searching for You in anguish.”",
+     "text": "Mary said, \"Your father and I have been anxiously searching for You.\"",
      "indices": [
       19,
       20,
@@ -2022,7 +2023,7 @@
    "scripture": "“Why were you looking for Me?” He asked. “Did you not know that I had to be in My Father’s house ?”",
    "lines": [
     {
-     "text": "Jesus asked His parents, “Why were you looking for Me?”",
+     "text": "Jesus asked, \"Why were you looking for Me?\"",
      "indices": [
       0,
       1,
@@ -2035,8 +2036,10 @@
      ]
     },
     {
-     "text": "Jesus asked, “Did you not know that I had to be in My Father’s house?”",
+     "text": "Jesus asked, \"Did you not know that I had to be in My Father's house?\"",
      "indices": [
+      6,
+      7,
       8,
       9,
       10,
@@ -2052,15 +2055,6 @@
       20,
       21
      ]
-    },
-    {
-     "text": "The words “in My Father’s house” are literally “in the things of My Father.”",
-     "indices": [
-      17,
-      18,
-      19,
-      20
-     ]
     }
    ]
   },
@@ -2071,7 +2065,7 @@
    "scripture": "But they did not understand the statement He was making to them.",
    "lines": [
     {
-     "text": "But Jesus’ parents did not understand the statement Jesus made to them.",
+     "text": "They did not understand what He said to them.",
      "indices": [
       0,
       1,
@@ -2096,7 +2090,7 @@
    "scripture": "Then He went down to Nazareth with them and was obedient to them. But His mother treasured up all these things in her heart.",
    "lines": [
     {
-     "text": "Then Jesus went down to Nazareth with His parents.",
+     "text": "Then Jesus went down to Nazareth with them.",
      "indices": [
       0,
       1,
@@ -2109,7 +2103,7 @@
      ]
     },
     {
-     "text": "Jesus kept being obedient to His parents.",
+     "text": "Jesus obeyed them.",
      "indices": [
       8,
       9,
@@ -2119,7 +2113,7 @@
      ]
     },
     {
-     "text": "Jesus’ mother kept treasuring up all these things in her heart.",
+     "text": "His mother treasured up all these things in her heart.",
      "indices": [
       13,
       14,
@@ -2143,25 +2137,45 @@
    "scripture": "And Jesus grew in wisdom and stature, and in favor with God and man.",
    "lines": [
     {
-     "text": "Jesus kept growing in wisdom and stature.",
+     "text": "Jesus grew in wisdom.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Jesus grew in stature, in height.",
+     "indices": [
+      1,
+      2,
+      3,
       5,
       6
      ]
     },
     {
-     "text": "Jesus kept growing in favor with God and with people.",
+     "text": "Jesus grew in favor with God.",
      "indices": [
+      1,
+      2,
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Jesus grew in favor with man.",
+     "indices": [
+      1,
+      2,
+      8,
+      9,
+      10,
       12,
       13
      ]

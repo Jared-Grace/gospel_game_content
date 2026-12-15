@@ -8,7 +8,7 @@
    "scripture": "It was now just before the Passover Feast, and Jesus knew that His hour had come to leave this world and return to the Father. Having loved His own who were in the world, He loved them to the very end.",
    "lines": [
     {
-     "text": "It was before the feast of the Passover.",
+     "text": "It was just before the Passover Feast.",
      "indices": [
       0,
       1,
@@ -21,7 +21,7 @@
      ]
     },
     {
-     "text": "Jesus knew that His hour had come to pass from this world to the Father.",
+     "text": "Jesus knew His hour had come.",
      "indices": [
       8,
       9,
@@ -30,11 +30,21 @@
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "It was the hour for Jesus to leave this world.",
+     "indices": [
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "Jesus would return to the Father.",
+     "indices": [
       20,
       21,
       22,
@@ -43,7 +53,7 @@
      ]
     },
     {
-     "text": "Jesus had loved His own people who were in the world.",
+     "text": "Jesus had loved His own who were in the world.",
      "indices": [
       25,
       26,
@@ -57,7 +67,7 @@
      ]
     },
     {
-     "text": "Jesus loved His own to the end.",
+     "text": "Jesus loved them to the very end.",
      "indices": [
       34,
       35,
@@ -65,13 +75,6 @@
       37,
       38,
       39,
-      40
-     ]
-    },
-    {
-     "text": "“To the end” in Greek means both to the last moment and to the fullest.",
-     "indices": [
-      37,
       40
      ]
     }
@@ -84,19 +87,30 @@
    "scripture": "The evening meal was underway, and the devil had already put into the heart of Judas, the son of Simon Iscariot, to betray Jesus.",
    "lines": [
     {
-     "text": "The evening meal was taking place.",
+     "text": "The evening meal was underway.",
      "indices": [
       0,
       1,
       2,
       3,
-      4
+      4,
+      5
      ]
     },
     {
-     "text": "The devil had already put it into the heart of Judas, son of Simon Iscariot, to betray Jesus.",
+     "text": "Judas was the son of Simon Iscariot.",
      "indices": [
-      5,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "The devil had already put it into the heart of Judas to betray Jesus.",
+     "indices": [
       6,
       7,
       8,
@@ -106,12 +120,6 @@
       12,
       13,
       14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
       21,
       22,
       23
@@ -126,7 +134,7 @@
    "scripture": "Jesus knew that the Father had delivered all things into His hands, and that He had come from God and was returning to God.",
    "lines": [
     {
-     "text": "Jesus knew that the Father had given all things into the hands of Jesus.",
+     "text": "Jesus knew the Father had delivered all things into His hands.",
      "indices": [
       0,
       1,
@@ -143,56 +151,7 @@
      ]
     },
     {
-     "text": "Jesus knew that He had come from God and was going back to God.",
-     "indices": [
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23
-     ]
-    },
-    {
-     "text": "Knowing all power was His, Jesus chose to serve.",
-     "indices": [
-      1,
-      7
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "4"
-   ],
-   "scripture": "So He got up from the supper, laid aside His outer garments, and wrapped a towel around His waist.",
-   "lines": [
-    {
-     "text": "Jesus got up from the supper and laid aside His outer clothes.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11
-     ]
-    },
-    {
-     "text": "Jesus took a towel and tied it around Himself.",
+     "text": "Jesus knew He had come from God.",
      "indices": [
       12,
       13,
@@ -204,16 +163,55 @@
      ]
     },
     {
-     "text": "John uses the same word for laying aside the clothes as for the good shepherd laying down His life.",
+     "text": "Jesus knew He was returning to God.",
      "indices": [
-      7,
-      8
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "So He got up from the supper, laid aside His outer garments, and wrapped a towel around His waist.",
+   "lines": [
+    {
+     "text": "So Jesus got up from the supper.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
      ]
     },
     {
-     "text": "Jesus dressed as a servant.",
+     "text": "Jesus laid aside His outer garments, His outer clothes.",
      "indices": [
-      15
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Jesus wrapped a towel around His waist.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
      ]
     }
    ]
@@ -225,7 +223,7 @@
    "scripture": "After that, He poured water into a basin and began to wash the disciples’ feet and dry them with the towel that was around Him.",
    "lines": [
     {
-     "text": "Then Jesus poured water into a basin.",
+     "text": "Jesus poured water into a basin, a bowl.",
      "indices": [
       0,
       1,
@@ -238,7 +236,7 @@
      ]
     },
     {
-     "text": "Jesus began to wash the feet of the disciples and to dry them with the towel tied around Him.",
+     "text": "Jesus began to wash the feet of the disciples.",
      "indices": [
       8,
       9,
@@ -246,7 +244,12 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "Jesus dried their feet with the towel around Him.",
+     "indices": [
       15,
       16,
       17,
@@ -258,20 +261,6 @@
       23,
       24
      ]
-    },
-    {
-     "text": "People walked dusty roads in sandals, and washing feet was the work of the lowest servant.",
-     "indices": [
-      11,
-      14
-     ]
-    },
-    {
-     "text": "The Lord into whose hands the Father gave all things used those hands to wash feet.",
-     "indices": [
-      11,
-      14
-     ]
     }
    ]
   },
@@ -282,7 +271,7 @@
    "scripture": "He came to Simon Peter, who asked Him, “Lord, are You going to wash my feet?”",
    "lines": [
     {
-     "text": "So Jesus came to Simon Peter.",
+     "text": "Jesus came to Simon Peter.",
      "indices": [
       0,
       1,
@@ -292,7 +281,7 @@
      ]
     },
     {
-     "text": "Peter said to Jesus, “Lord, You wash my feet?”",
+     "text": "Peter asked, \"Lord, are You going to wash my feet?\"",
      "indices": [
       5,
       6,
@@ -305,13 +294,6 @@
       13,
       14,
       15
-     ]
-    },
-    {
-     "text": "In the Greek, “You” and “my” stand side by side: the Lord washing the feet of Peter.",
-     "indices": [
-      10,
-      14
      ]
     }
    ]
@@ -323,7 +305,7 @@
    "scripture": "Jesus replied, “You do not realize now what I am doing, but later you will understand.”",
    "lines": [
     {
-     "text": "Jesus answered Peter, “What I am doing you do not know now, but you will understand after these things.”",
+     "text": "Jesus said Peter did not realize now what Jesus was doing.",
      "indices": [
       0,
       1,
@@ -335,18 +317,16 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Jesus said Peter would understand later.",
+     "indices": [
       11,
       12,
       13,
       14,
-      15
-     ]
-    },
-    {
-     "text": "Jesus asks for trust even before understanding comes.",
-     "indices": [
-      5,
       15
      ]
     }
@@ -359,7 +339,7 @@
    "scripture": "“Never shall You wash my feet!” Peter told Him. Jesus answered, “Unless I wash you, you have no part with Me.”",
    "lines": [
     {
-     "text": "Peter said to Jesus, “You will never ever wash my feet!”",
+     "text": "Peter said, \"Never shall You wash my feet!\"",
      "indices": [
       0,
       1,
@@ -373,7 +353,7 @@
      ]
     },
     {
-     "text": "Jesus answered Peter, “If I do not wash you, you have no part with Me.”",
+     "text": "Jesus answered, \"Unless I wash you, you have no part with Me.\"",
      "indices": [
       9,
       10,
@@ -388,13 +368,6 @@
       19,
       20
      ]
-    },
-    {
-     "text": "To belong to Jesus, a person must first let Jesus make that person clean.",
-     "indices": [
-      13,
-      18
-     ]
     }
    ]
   },
@@ -405,7 +378,7 @@
    "scripture": "“Then, Lord,” Simon Peter replied, “not only my feet, but my hands and my head as well!”",
    "lines": [
     {
-     "text": "Simon Peter said to Jesus, “Lord, not only my feet, but also my hands and my head!”",
+     "text": "Simon Peter said, \"Then, Lord, not only my feet.\"",
      "indices": [
       0,
       1,
@@ -415,7 +388,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Peter asked Jesus to wash his hands and his head as well.",
+     "indices": [
       9,
       10,
       11,
@@ -424,13 +402,6 @@
       14,
       15,
       16
-     ]
-    },
-    {
-     "text": "Peter went from refusing all to asking for everything, wanting a part with Jesus.",
-     "indices": [
-      5,
-      14
      ]
     }
    ]
@@ -442,7 +413,7 @@
    "scripture": "Jesus told him, “Whoever has already bathed needs only to wash his feet, and he will be completely clean. And you are clean, though not all of you.”",
    "lines": [
     {
-     "text": "Jesus said to Peter, “The one who has bathed does not need to wash, except the feet, but is completely clean.”",
+     "text": "Jesus said whoever has already bathed needs only to wash his feet.",
      "indices": [
       0,
       1,
@@ -456,7 +427,12 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "Then he will be completely clean.",
+     "indices": [
       13,
       14,
       15,
@@ -466,38 +442,22 @@
      ]
     },
     {
-     "text": "Jesus said, “And you are clean, but not all of you.”",
+     "text": "Jesus told the disciples, \"You are clean.\"",
      "indices": [
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "Jesus said not all of them were clean.",
+     "indices": [
       23,
       24,
       25,
       26,
       27
-     ]
-    },
-    {
-     "text": "Some old copies leave out the words “except the feet.”",
-     "indices": [
-      8,
-      12
-     ]
-    },
-    {
-     "text": "A guest who bathed at home only needed the dust of the road washed from the feet.",
-     "indices": [
-      6,
-      12
-     ]
-    },
-    {
-     "text": "Some read the bath as the once-for-all cleansing Jesus gives, and the foot washing as the daily cleansing from sin.",
-     "indices": [
-      6,
-      10
      ]
     }
    ]
@@ -509,7 +469,7 @@
    "scripture": "For He knew who would betray Him. That is why He said, “Not all of you are clean.”",
    "lines": [
     {
-     "text": "For Jesus knew who was going to betray Him.",
+     "text": "Jesus knew who would betray Him.",
      "indices": [
       0,
       1,
@@ -521,7 +481,7 @@
      ]
     },
     {
-     "text": "That is why Jesus said, “Not all of you are clean.”",
+     "text": "That is why Jesus said, \"Not all of you are clean.\"",
      "indices": [
       7,
       8,
@@ -535,13 +495,6 @@
       16,
       17
      ]
-    },
-    {
-     "text": "Jesus knew about Judas, and Judas was still at the table while Jesus washed the feet of the disciples.",
-     "indices": [
-      2,
-      5
-     ]
     }
    ]
   },
@@ -552,20 +505,30 @@
    "scripture": "When Jesus had washed their feet and put on His outer garments, He reclined with them again and asked, “Do you know what I have done for you?",
    "lines": [
     {
-     "text": "When Jesus had washed the feet of the disciples, Jesus took His outer clothes and lay down at the table again.",
+     "text": "Jesus washed their feet.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Jesus put on His outer garments.",
+     "indices": [
       6,
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Jesus reclined, lay down to eat, with them again.",
+     "indices": [
       12,
       13,
       14,
@@ -574,7 +537,7 @@
      ]
     },
     {
-     "text": "Jesus said to the disciples, “Do you know what I have done to you?”",
+     "text": "Jesus asked, \"Do you know what I have done for you?\"",
      "indices": [
       17,
       18,
@@ -588,13 +551,6 @@
       26,
       27
      ]
-    },
-    {
-     "text": "John uses the same word for taking up the clothes again as for the good shepherd taking up His life again.",
-     "indices": [
-      7,
-      8
-     ]
     }
    ]
   },
@@ -605,7 +561,7 @@
    "scripture": "You call Me Teacher and Lord, and rightly so, because I am.",
    "lines": [
     {
-     "text": "Jesus said, “You call Me the Teacher and the Lord.”",
+     "text": "The disciples called Jesus Teacher and Lord.",
      "indices": [
       0,
       1,
@@ -616,7 +572,7 @@
      ]
     },
     {
-     "text": "Jesus said, “And you say it well, for I am.”",
+     "text": "Jesus said they were right, because He is.",
      "indices": [
       6,
       7,
@@ -635,39 +591,35 @@
    "scripture": "So if I, your Lord and Teacher, have washed your feet, you also should wash one another’s feet.",
    "lines": [
     {
-     "text": "Jesus said, “So if I, the Lord and the Teacher, washed your feet, you also ought to wash the feet of one another.”",
+     "text": "Jesus is their Lord and Teacher.",
      "indices": [
-      0,
-      1,
       2,
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Jesus washed their feet.",
+     "indices": [
+      0,
+      1,
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "So they also should wash one another's feet.",
+     "indices": [
       11,
       12,
       13,
       14,
       15,
       16,
-      17
-     ]
-    },
-    {
-     "text": "If the Lord serves, no one who follows the Lord is too great to serve.",
-     "indices": [
-      4,
-      14
-     ]
-    },
-    {
-     "text": "Some churches keep foot washing as a practice; others read the command as humble service of every kind.",
-     "indices": [
-      14,
       17
      ]
     }
@@ -680,14 +632,19 @@
    "scripture": "I have set you an example so that you should do as I have done for you.",
    "lines": [
     {
-     "text": "Jesus said, “For I gave you an example, so that you also may do just as I did to you.”",
+     "text": "Jesus has set them an example.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "They should do as Jesus has done for them.",
+     "indices": [
       6,
       7,
       8,
@@ -710,13 +667,18 @@
    "scripture": "Truly, truly, I tell you, no servant is greater than his master, nor is a messenger greater than the one who sent him.",
    "lines": [
     {
-     "text": "Jesus said, “Truly, truly, I tell you, a servant is not greater than the master of that servant.”",
+     "text": "Jesus said, \"Truly, truly, I tell you.\"",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "No servant is greater than his master.",
+     "indices": [
       5,
       6,
       7,
@@ -727,7 +689,7 @@
      ]
     },
     {
-     "text": "Jesus said, “Nor is one who is sent greater than the one who sent that person.”",
+     "text": "No messenger is greater than the one who sent him.",
      "indices": [
       12,
       13,
@@ -741,12 +703,6 @@
       21,
       22
      ]
-    },
-    {
-     "text": "The Greek word for one who is sent is apostolos, the word that gives us “apostle.”",
-     "indices": [
-      15
-     ]
     }
    ]
   },
@@ -757,17 +713,18 @@
    "scripture": "If you know these things, you will be blessed if you do them.",
    "lines": [
     {
-     "text": "Jesus said, “If you know these things, you are blessed if you do them.”",
+     "text": "Let us know these things.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
-      5,
-      6,
-      7,
-      8,
+      4
+     ]
+    },
+    {
+     "text": "Let us do them.",
+     "indices": [
       9,
       10,
       11,
@@ -775,11 +732,12 @@
      ]
     },
     {
-     "text": "The blessing comes not from knowing alone, but from doing.",
+     "text": "Then we will be blessed.",
      "indices": [
-      2,
-      8,
-      11
+      5,
+      6,
+      7,
+      8
      ]
     }
    ]
@@ -791,7 +749,7 @@
    "scripture": "I am not speaking about all of you; I know whom I have chosen. But this is to fulfill the Scripture: ‘The one who shares My bread has lifted up his heel against Me.’",
    "lines": [
     {
-     "text": "Jesus said, “I am not speaking about all of you.”",
+     "text": "Jesus was not speaking about all of them.",
      "indices": [
       0,
       1,
@@ -804,7 +762,7 @@
      ]
     },
     {
-     "text": "Jesus said, “I know whom I have chosen.”",
+     "text": "Jesus knows whom He has chosen.",
      "indices": [
       8,
       9,
@@ -815,7 +773,7 @@
      ]
     },
     {
-     "text": "Jesus said, “But this is so that the Scripture may be fulfilled: ‘The one who eats My bread has lifted up his heel against Me.’”",
+     "text": "This is to fulfill the Scripture.",
      "indices": [
       14,
       15,
@@ -823,7 +781,22 @@
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "To lift up the heel against someone is to turn against him.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "Scripture says, \"The one who shares My bread has lifted up his heel against Me.\"",
+     "indices": [
       21,
       22,
       23,
@@ -838,20 +811,6 @@
       32,
       33
      ]
-    },
-    {
-     "text": "To lift up the heel against someone was a picture of turning on a friend.",
-     "indices": [
-      28,
-      31
-     ]
-    },
-    {
-     "text": "Eating bread together meant close friendship, which made the betrayal deeper.",
-     "indices": [
-      24,
-      26
-     ]
     }
    ]
   },
@@ -862,7 +821,7 @@
    "scripture": "I am telling you now before it happens, so that when it comes to pass, you will believe that I am He.",
    "lines": [
     {
-     "text": "Jesus said, “From now on I am telling you before it happens.”",
+     "text": "Jesus is telling them now, before it happens.",
      "indices": [
       0,
       1,
@@ -875,7 +834,7 @@
      ]
     },
     {
-     "text": "Jesus said, “So that when it happens, you may believe that I am.”",
+     "text": "Jesus said, \"When it comes to pass, you will believe that I am He.\"",
      "indices": [
       8,
       9,
@@ -891,20 +850,6 @@
       19,
       20,
       21
-     ]
-    },
-    {
-     "text": "Here again Jesus used the words “I am,” the name God gave Himself.",
-     "indices": [
-      19,
-      20
-     ]
-    },
-    {
-     "text": "Only God tells what will happen before it happens.",
-     "indices": [
-      5,
-      7
      ]
     }
    ]
@@ -916,13 +861,18 @@
    "scripture": "Truly, truly, I tell you, whoever receives the one I send receives Me, and whoever receives Me receives the One who sent Me.”",
    "lines": [
     {
-     "text": "Jesus said, “Truly, truly, I tell you, the one who receives anyone I send receives Me.”",
+     "text": "Jesus said, \"Truly, truly, I tell you.\"",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Whoever receives the one Jesus sends receives Jesus.",
+     "indices": [
       5,
       6,
       7,
@@ -934,7 +884,7 @@
      ]
     },
     {
-     "text": "Jesus said, “And the one who receives Me receives the One who sent Me.”",
+     "text": "Whoever receives Jesus receives the One who sent Him.",
      "indices": [
       13,
       14,
@@ -946,13 +896,6 @@
       20,
       21,
       22
-     ]
-    },
-    {
-     "text": "Even after one would betray Jesus, Jesus still promised to send the disciples with His own authority.",
-     "indices": [
-      9,
-      10
      ]
     }
    ]
@@ -964,7 +907,7 @@
    "scripture": "After Jesus had said this, He became troubled in spirit and testified, “Truly, truly, I tell you, one of you will betray Me.”",
    "lines": [
     {
-     "text": "After saying these things, Jesus was troubled in spirit.",
+     "text": "After saying this, Jesus became troubled in spirit.",
      "indices": [
       0,
       1,
@@ -979,7 +922,7 @@
      ]
     },
     {
-     "text": "Jesus declared, “Truly, truly, I tell you, one of you will betray Me.”",
+     "text": "Jesus testified, \"Truly, truly, I tell you.\"",
      "indices": [
       10,
       11,
@@ -987,20 +930,18 @@
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "Jesus said, \"One of you will betray Me.\"",
+     "indices": [
       17,
       18,
       19,
       20,
       21,
       22
-     ]
-    },
-    {
-     "text": "Jesus was troubled as He spoke of being betrayed by one of His own.",
-     "indices": [
-      7,
-      21
      ]
     }
    ]
@@ -1012,14 +953,19 @@
    "scripture": "The disciples looked at one another, perplexed as to which of them He meant.",
    "lines": [
     {
-     "text": "The disciples kept looking at one another, unsure which of them Jesus was speaking about.",
+     "text": "The disciples looked at one another.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "They were perplexed, puzzled, about which of them He meant.",
+     "indices": [
       6,
       7,
       8,
@@ -1028,13 +974,6 @@
       11,
       12,
       13
-     ]
-    },
-    {
-     "text": "The disciples could not tell from the outside which one it was.",
-     "indices": [
-      6,
-      9
      ]
     }
    ]
@@ -1046,7 +985,7 @@
    "scripture": "One of His disciples, the one whom Jesus loved, was reclining at His side.",
    "lines": [
     {
-     "text": "One of the disciples of Jesus, the disciple whom Jesus loved, was lying at the table close beside Jesus.",
+     "text": "One of the disciples was the one whom Jesus loved.",
      "indices": [
       0,
       1,
@@ -1056,27 +995,17 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "That disciple was reclining at the side of Jesus.",
+     "indices": [
       9,
       10,
       11,
       12,
       13
-     ]
-    },
-    {
-     "text": "The Greek says this disciple lay at the bosom of Jesus, the same word used for the Son at the side of the Father.",
-     "indices": [
-      11,
-      13
-     ]
-    },
-    {
-     "text": "From early times the church has named this disciple as John, son of Zebedee, who wrote this book.",
-     "indices": [
-      4,
-      5,
-      8
      ]
     }
    ]
@@ -1088,14 +1017,19 @@
    "scripture": "So Simon Peter motioned to him to ask Jesus which one He was talking about.",
    "lines": [
     {
-     "text": "So Simon Peter nodded to the disciple whom Jesus loved, to ask Jesus who it was Jesus was speaking about.",
+     "text": "Simon Peter motioned to that disciple.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Peter wanted him to ask Jesus which one He was talking about.",
+     "indices": [
       6,
       7,
       8,
@@ -1116,7 +1050,7 @@
    "scripture": "Leaning back against Jesus, he asked, “Lord, who is it?”",
    "lines": [
     {
-     "text": "So the disciple whom Jesus loved leaned back against the chest of Jesus.",
+     "text": "The disciple leaned back against Jesus.",
      "indices": [
       0,
       1,
@@ -1125,7 +1059,7 @@
      ]
     },
     {
-     "text": "The disciple whom Jesus loved asked Jesus, “Lord, who is it?”",
+     "text": "He asked, \"Lord, who is it?\"",
      "indices": [
       4,
       5,
@@ -1144,7 +1078,13 @@
    "scripture": "Jesus answered, “It is the one to whom I give this morsel after I have dipped it.” Then He dipped the morsel and gave it to Judas son of Simon Iscariot.",
    "lines": [
     {
-     "text": "Jesus answered, “It is the one for whom I will dip the piece of bread and give it to him.”",
+     "text": "A morsel is a small piece of bread.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "Jesus said it is the one He gives this morsel to after dipping it.",
      "indices": [
       0,
       1,
@@ -1166,13 +1106,18 @@
      ]
     },
     {
-     "text": "So Jesus dipped the piece of bread, took it, and gave it to Judas, son of Simon Iscariot.",
+     "text": "Then Jesus dipped the morsel.",
      "indices": [
       17,
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "Jesus gave it to Judas, son of Simon Iscariot.",
+     "indices": [
       22,
       23,
       24,
@@ -1182,21 +1127,6 @@
       28,
       29,
       30
-     ]
-    },
-    {
-     "text": "A host giving a dipped piece of bread to a guest was a mark of honor.",
-     "indices": [
-      19,
-      21,
-      23
-     ]
-    },
-    {
-     "text": "Some read this as Jesus offering friendship to Judas to the very last.",
-     "indices": [
-      23,
-      26
      ]
     }
    ]
@@ -1208,7 +1138,7 @@
    "scripture": "And when Judas had taken the morsel, Satan entered into him. Then Jesus said to Judas, “What you are about to do, do quickly.”",
    "lines": [
     {
-     "text": "After the piece of bread, Satan then entered into Judas.",
+     "text": "Judas took the morsel.",
      "indices": [
       0,
       1,
@@ -1216,7 +1146,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Then Satan entered into Judas.",
+     "indices": [
       7,
       8,
       9,
@@ -1224,7 +1159,7 @@
      ]
     },
     {
-     "text": "So Jesus said to Judas, “What you are doing, do more quickly.”",
+     "text": "Jesus said to Judas, \"What you are about to do, do quickly.\"",
      "indices": [
       11,
       12,
@@ -1240,13 +1175,6 @@
       22,
       23
      ]
-    },
-    {
-     "text": "Even at the betrayal, Jesus stayed in control of His hour.",
-     "indices": [
-      12,
-      23
-     ]
     }
    ]
   },
@@ -1257,7 +1185,7 @@
    "scripture": "But no one at the table knew why Jesus had said this to him.",
    "lines": [
     {
-     "text": "But no one lying at the table knew why Jesus said this to Judas.",
+     "text": "No one at the table knew why Jesus said this to Judas.",
      "indices": [
       0,
       1,
@@ -1295,7 +1223,7 @@
      ]
     },
     {
-     "text": "So some of the disciples thought Jesus was telling Judas, “Buy what we need for the feast.”",
+     "text": "Some thought Jesus told Judas to buy what was needed for the feast.",
      "indices": [
       6,
       7,
@@ -1315,7 +1243,7 @@
      ]
     },
     {
-     "text": "Or the disciples thought Jesus was telling Judas to give something to the poor.",
+     "text": "Or they thought Jesus told Judas to give something to the poor.",
      "indices": [
       21,
       22,
@@ -1323,13 +1251,6 @@
       24,
       25,
       26,
-      27
-     ]
-    },
-    {
-     "text": "The disciples found it natural to think Jesus would send a gift to the poor.",
-     "indices": [
-      23,
       27
      ]
     }
@@ -1342,7 +1263,7 @@
    "scripture": "As soon as he had received the morsel, Judas went out into the night.",
    "lines": [
     {
-     "text": "So after taking the piece of bread, Judas went out at once.",
+     "text": "As soon as Judas received the morsel, he went out into the night.",
      "indices": [
       0,
       1,
@@ -1354,21 +1275,9 @@
       7,
       8,
       9,
-      10
-     ]
-    },
-    {
-     "text": "And it was night.",
-     "indices": [
+      10,
       11,
       12,
-      13
-     ]
-    },
-    {
-     "text": "Judas left the Light of the world and went out into the darkness.",
-     "indices": [
-      9,
       13
      ]
     }
@@ -1381,13 +1290,18 @@
    "scripture": "When Judas had gone out, Jesus said, “Now the Son of Man is glorified, and God is glorified in Him.",
    "lines": [
     {
-     "text": "When Judas had gone out, Jesus said, “Now the Son of Man has been glorified.”",
+     "text": "Judas had gone out.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Jesus said, \"Now the Son of Man is glorified.\"",
+     "indices": [
       5,
       6,
       7,
@@ -1400,7 +1314,7 @@
      ]
     },
     {
-     "text": "Jesus said, “And God has been glorified in the Son of Man.”",
+     "text": "Jesus said, \"God is glorified in Him.\"",
      "indices": [
       14,
       15,
@@ -1408,21 +1322,6 @@
       17,
       18,
       19
-     ]
-    },
-    {
-     "text": "The Greek speaks of this glory as already done, though the cross was still ahead.",
-     "indices": [
-      7,
-      13,
-      17
-     ]
-    },
-    {
-     "text": "Jesus called the road to the cross glory, not defeat.",
-     "indices": [
-      13,
-      17
      ]
     }
    ]
@@ -1434,14 +1333,19 @@
    "scripture": "If God is glorified in Him, God will also glorify the Son in Himself—and will glorify Him at once.",
    "lines": [
     {
-     "text": "Jesus said, “If God has been glorified in the Son, God will also glorify the Son in Himself.”",
+     "text": "God is glorified in the Son.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "God will also glorify the Son in Himself.",
+     "indices": [
       6,
       7,
       8,
@@ -1453,7 +1357,7 @@
      ]
     },
     {
-     "text": "Jesus said, “And God will glorify the Son at once.”",
+     "text": "God will glorify the Son at once.",
      "indices": [
       14,
       15,
@@ -1461,24 +1365,6 @@
       17,
       18,
       19
-     ]
-    },
-    {
-     "text": "Some old copies leave out the opening words, “If God has been glorified in the Son.”",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5
-     ]
-    },
-    {
-     "text": "The Father and the Son share one glory.",
-     "indices": [
-      9,
-      13
      ]
     }
    ]
@@ -1490,10 +1376,15 @@
    "scripture": "Little children, I am with you only a little while longer. You will look for Me, and as I said to the Jews, so now I say to you: ‘Where I am going, you cannot come.’",
    "lines": [
     {
-     "text": "Jesus said, “Little children, I am with you only a little while longer.”",
+     "text": "Jesus called the disciples little children.",
      "indices": [
       0,
-      1,
+      1
+     ]
+    },
+    {
+     "text": "Jesus is with them only a little while longer.",
+     "indices": [
       2,
       3,
       4,
@@ -1506,7 +1397,7 @@
      ]
     },
     {
-     "text": "Jesus said, “You will look for Me.”",
+     "text": "They will look for Jesus.",
      "indices": [
       11,
       12,
@@ -1516,7 +1407,7 @@
      ]
     },
     {
-     "text": "Jesus said, “As I told the Jewish leaders, so I tell you now: where I am going, you cannot come.”",
+     "text": "Jesus had said to the Jews, \"Where I am going, you cannot come.\"",
      "indices": [
       16,
       17,
@@ -1525,12 +1416,6 @@
       20,
       21,
       22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
       29,
       30,
       31,
@@ -1541,10 +1426,14 @@
      ]
     },
     {
-     "text": "Only here in this book does Jesus call the disciples “little children,” a word of tender love.",
+     "text": "Now Jesus says the same to the disciples.",
      "indices": [
-      0,
-      1
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
      ]
     }
    ]
@@ -1556,27 +1445,37 @@
    "scripture": "A new commandment I give you: Love one another. As I have loved you, so you also must love one another.",
    "lines": [
     {
-     "text": "Jesus said, “A new commandment I give you: that you love one another.”",
+     "text": "Jesus gives them a new commandment.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Love one another.",
+     "indices": [
       6,
       7,
       8
      ]
     },
     {
-     "text": "Jesus said, “Just as I have loved you, you also are to love one another.”",
+     "text": "Jesus has loved them.",
      "indices": [
       9,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "They must love one another as Jesus has loved them.",
+     "indices": [
       14,
       15,
       16,
@@ -1584,21 +1483,6 @@
       18,
       19,
       20
-     ]
-    },
-    {
-     "text": "The commandment was new in its measure: love as Jesus loved.",
-     "indices": [
-      1,
-      9,
-      12
-     ]
-    },
-    {
-     "text": "Jesus had just shown that love by washing the feet of the disciples.",
-     "indices": [
-      9,
-      12
      ]
     }
    ]
@@ -1610,7 +1494,7 @@
    "scripture": "By this everyone will know that you are My disciples, if you love one another.”",
    "lines": [
     {
-     "text": "Jesus said, “By this everyone will know that you are My disciples: if you have love for one another.”",
+     "text": "If they love one another, everyone will know they are disciples of Jesus.",
      "indices": [
       0,
       1,
@@ -1628,14 +1512,6 @@
       13,
       14
      ]
-    },
-    {
-     "text": "Love among believers is the mark the world can see.",
-     "indices": [
-      2,
-      4,
-      12
-     ]
     }
    ]
   },
@@ -1646,7 +1522,7 @@
    "scripture": "“Lord, where are You going?” Simon Peter asked. Jesus answered, “Where I am going, you cannot follow Me now, but you will follow later.”",
    "lines": [
     {
-     "text": "Simon Peter asked Jesus, “Lord, where are You going?”",
+     "text": "Simon Peter asked, \"Lord, where are You going?\"",
      "indices": [
       0,
       1,
@@ -1659,7 +1535,7 @@
      ]
     },
     {
-     "text": "Jesus answered Peter, “Where I am going, you cannot follow Me now.”",
+     "text": "Jesus said Peter cannot follow Him now where He is going.",
      "indices": [
       8,
       9,
@@ -1675,18 +1551,10 @@
      ]
     },
     {
-     "text": "Jesus said, “But you will follow later.”",
+     "text": "Jesus said Peter will follow later.",
      "indices": [
       19,
       20,
-      21,
-      22,
-      23
-     ]
-    },
-    {
-     "text": "Jesus promised Peter a place with Him, even before Peter failed.",
-     "indices": [
       21,
       22,
       23
@@ -1701,7 +1569,7 @@
    "scripture": "“Lord,” said Peter, “why can’t I follow You now? I will lay down my life for You.”",
    "lines": [
     {
-     "text": "Peter said to Jesus, “Lord, why can I not follow You right now?”",
+     "text": "Peter asked, \"Lord, why can't I follow You now?\"",
      "indices": [
       0,
       1,
@@ -1715,7 +1583,7 @@
      ]
     },
     {
-     "text": "Peter said, “I will lay down my life for You.”",
+     "text": "Peter said, \"I will lay down my life for You.\"",
      "indices": [
       9,
       10,
@@ -1725,14 +1593,6 @@
       14,
       15,
       16
-     ]
-    },
-    {
-     "text": "Peter used the same words Jesus used of the Good Shepherd laying down His life for the sheep.",
-     "indices": [
-      11,
-      12,
-      14
      ]
     }
    ]
@@ -1744,7 +1604,7 @@
    "scripture": "“Will you lay down your life for Me?” Jesus replied. “Truly, truly, I tell you, before the rooster crows, you will deny Me three times.",
    "lines": [
     {
-     "text": "Jesus answered Peter, “Will you lay down your life for Me?”",
+     "text": "Jesus asked, \"Will you lay down your life for Me?\"",
      "indices": [
       0,
       1,
@@ -1759,13 +1619,25 @@
      ]
     },
     {
-     "text": "Jesus said, “Truly, truly, I tell you, the rooster will not crow until you have denied Me three times.”",
+     "text": "Jesus said, \"Truly, truly, I tell you.\"",
      "indices": [
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "A rooster is a male chicken that crows in the morning.",
+     "indices": [
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Jesus said Peter will deny Him, say he does not know Him, three times before the rooster crows.",
+     "indices": [
       15,
       16,
       17,
@@ -1776,21 +1648,6 @@
       22,
       23,
       24
-     ]
-    },
-    {
-     "text": "Jesus, not Peter, would be the One to lay down a life for the other.",
-     "indices": [
-      2,
-      3,
-      5
-     ]
-    },
-    {
-     "text": "Jesus knew the failure of Peter ahead of time and still loved Peter.",
-     "indices": [
-      21,
-      23
      ]
     }
    ]

@@ -8,7 +8,7 @@
    "scripture": "I do not want you to be unaware, brothers, that our forefathers were all under the cloud, and that they all passed through the sea.",
    "lines": [
     {
-     "text": "Paul writes, “I do not want you to be unaware, brothers, that our forefathers were all under the cloud” — in Greek, forefathers is “fathers,” Israel who came out of Egypt; the cloud is the one the LORD went before them in (Exodus 13:21).",
+     "text": "Paul does not want you to be unaware, brothers.",
      "indices": [
       0,
       1,
@@ -18,7 +18,18 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Forefathers are the people who lived long before us.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "Our forefathers were all under the cloud.",
+     "indices": [
       9,
       10,
       11,
@@ -30,7 +41,7 @@
      ]
     },
     {
-     "text": "Paul writes, “and that they all passed through the sea” — the sea is the one Israel crossed on dry ground (Exodus 14:22). Paul writes “all” twice: every one of them had these gifts.",
+     "text": "They all passed through the sea.",
      "indices": [
       17,
       18,
@@ -51,7 +62,7 @@
    "scripture": "They were all baptized into Moses in the cloud and in the sea.",
    "lines": [
     {
-     "text": "Paul writes, “They were all baptized into Moses in the cloud and in the sea” — in Greek, baptized into is the same words as “Were you baptized into the name of Paul?” (1:13): under the cloud and through the sea, Israel was joined to Moses, who led them. Manuscripts differ here: some read “had themselves baptized,” others “were baptized.”",
+     "text": "They were all baptized into Moses in the cloud and in the sea.",
      "indices": [
       0,
       1,
@@ -78,7 +89,7 @@
    "scripture": "They all ate the same spiritual food and drank the same spiritual drink; for they drank from the spiritual rock that accompanied them, and that rock was Christ.",
    "lines": [
     {
-     "text": "Paul writes, “They all ate the same spiritual food” — the food God gave Israel from heaven in the wilderness (Exodus 16:4); food is the same word as in 8:8, and spiritual is the same word as in 9:11.",
+     "text": "They all ate the same spiritual food.",
      "indices": [
       0,
       1,
@@ -90,7 +101,7 @@
      ]
     },
     {
-     "text": "Paul writes, “and drank the same spiritual drink” — the water God gave from the rock (Exodus 17:6).",
+     "text": "They all drank the same spiritual drink.",
      "indices": [
       7,
       8,
@@ -101,7 +112,7 @@
      ]
     },
     {
-     "text": "Paul writes, “for they drank from the spiritual rock that accompanied them” — in Greek, accompanied is “following,” and drank is “were drinking,” again and again.",
+     "text": "They drank from the spiritual rock that went with them.",
      "indices": [
       13,
       14,
@@ -116,7 +127,7 @@
      ]
     },
     {
-     "text": "Paul writes, “and that rock was Christ” — Readers differ: some say Christ Himself was with Israel and gave the water; others say the rock stood for Christ. What is plain: what Israel drank came from Christ.",
+     "text": "That rock was Christ.",
      "indices": [
       23,
       24,
@@ -134,7 +145,7 @@
    "scripture": "Nevertheless, God was not pleased with most of them, for they were struck down in the wilderness.",
    "lines": [
     {
-     "text": "Paul writes, “Nevertheless, God was not pleased with most of them” — in Greek, pleased is the same word as “God was pleased through the foolishness of what was preached” (1:21). All had the gifts (10:1–4), yet with most of them God was not pleased.",
+     "text": "God was not pleased with most of them.",
      "indices": [
       0,
       1,
@@ -148,7 +159,13 @@
      ]
     },
     {
-     "text": "Paul writes, “for they were struck down in the wilderness” — in Greek, struck down is “laid out flat, strewn”: their bodies fell in the wilderness, as the LORD had said they would (Numbers 14:29).",
+     "text": "The wilderness is a dry land where few people live.",
+     "indices": [
+      16
+     ]
+    },
+    {
+     "text": "They were struck down in the wilderness.",
      "indices": [
       9,
       10,
@@ -169,20 +186,28 @@
    "scripture": "These things took place as examples to keep us from craving evil things as they did.",
    "lines": [
     {
-     "text": "Paul writes, “These things took place as examples” — in Greek, “these things became patterns for us”: examples is “types,” the mark a blow leaves, a model to learn from.",
+     "text": "These things took place as examples for us.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5
+      5,
+      6,
+      7,
+      8
      ]
     },
     {
-     "text": "Paul writes, “to keep us from craving evil things as they did” — in Greek, “so that we would not be cravers of evil things, just as they also craved”: craving is strong desire, as when Israel craved meat in the wilderness (Numbers 11:4).",
+     "text": "Craving means wanting something very strongly.",
      "indices": [
-      6,
+      10
+     ]
+    },
+    {
+     "text": "These examples keep us from craving evil things as they did.",
+     "indices": [
       7,
       8,
       9,
@@ -203,7 +228,7 @@
    "scripture": "Do not be idolaters, as some of them were. As it is written: “The people sat down to eat and to drink, and got up to indulge in revelry.”",
    "lines": [
     {
-     "text": "Paul writes, “Do not be idolaters, as some of them were” — idolaters is the same word as “Neither the sexually immoral, nor idolaters, nor adulterers” (6:9): those who worship idols.",
+     "text": "Do not be idolaters, as some of them were.",
      "indices": [
       0,
       1,
@@ -217,7 +242,7 @@
      ]
     },
     {
-     "text": "Paul writes, “As it is written: ‘The people sat down to eat and to drink, and got up to indulge in revelry’” — these are the words of Exodus 32:6, when Israel made the golden calf; indulge in revelry is “play,” the feasting and dancing before the idol. Eat and drink are the same words as “a right to food and to drink” (9:4).",
+     "text": "It is written, \"The people sat down to eat and to drink.\"",
      "indices": [
       9,
       10,
@@ -231,7 +256,18 @@
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "Revelry is wild partying.",
+     "indices": [
+      28
+     ]
+    },
+    {
+     "text": "Then they got up to indulge in revelry.",
+     "indices": [
       22,
       23,
       24,
@@ -250,7 +286,7 @@
    "scripture": "We should not commit sexual immorality, as some of them did, and in one day twenty-three thousand of them died.",
    "lines": [
     {
-     "text": "Paul writes, “We should not commit sexual immorality, as some of them did” — in Greek, commit sexual immorality is one word, from the same root as “Flee from sexual immorality” (6:18). This is what Israel did with the women of Moab, joined to the worship of Baal of Peor (Numbers 25:1–3).",
+     "text": "We should not commit sexual immorality, as some of them did.",
      "indices": [
       0,
       1,
@@ -266,7 +302,7 @@
      ]
     },
     {
-     "text": "Paul writes, “and in one day twenty-three thousand of them died” — in Greek, died is “fell.” Readers differ: Numbers 25:9 counts twenty-four thousand who died in the plague; some say Paul counts those who fell in one day, others give other reasons. What is plain: a great many fell for this sin.",
+     "text": "In one day twenty three thousand of them died.",
      "indices": [
       11,
       12,
@@ -289,7 +325,7 @@
    "scripture": "We should not test Christ, as some of them did, and were killed by snakes.",
    "lines": [
     {
-     "text": "Paul writes, “We should not test Christ, as some of them did” — in Greek, test is “put to the test, try out,” from the same root as “so that Satan will not tempt you” (7:5): to push God to see what He will bear. Manuscripts differ here: some read “the Lord,” others “God,” in place of “Christ.”",
+     "text": "We should not test Christ, as some of them did.",
      "indices": [
       0,
       1,
@@ -304,7 +340,7 @@
      ]
     },
     {
-     "text": "Paul writes, “and were killed by snakes” — in Greek, “were being destroyed by the snakes,” the same word as “is destroyed by your knowledge” (8:11). Israel spoke against God and Moses, and the LORD sent snakes among them (Numbers 21:5–6).",
+     "text": "They were killed by snakes.",
      "indices": [
       10,
       11,
@@ -322,7 +358,7 @@
    "scripture": "And do not complain, as some of them did, and were killed by the destroying angel.",
    "lines": [
     {
-     "text": "Paul writes, “And do not complain, as some of them did” — in Greek, complain is “grumble, mutter,” a word that sounds like the low noise it names; Israel grumbled against Moses and Aaron again and again (Numbers 14:2; 16:41).",
+     "text": "Do not complain, as some of them did.",
      "indices": [
       0,
       1,
@@ -336,7 +372,7 @@
      ]
     },
     {
-     "text": "Paul writes, “and were killed by the destroying angel” — in Greek, “were destroyed by the destroyer”: angel is added by the translation, and killed is the same word as in 10:9.",
+     "text": "They were killed by the destroying angel.",
      "indices": [
       9,
       10,
@@ -356,7 +392,7 @@
    "scripture": "Now these things happened to them as examples and were written down as warnings for us, on whom the fulfillment of the ages has come.",
    "lines": [
     {
-     "text": "Paul writes, “Now these things happened to them as examples” — in Greek, as examples is “as patterns,” from the same word as “These things took place as examples” (10:6).",
+     "text": "These things happened to them as examples.",
      "indices": [
       0,
       1,
@@ -369,7 +405,7 @@
      ]
     },
     {
-     "text": "Paul writes, “and were written down as warnings for us” — in Greek, warnings is from the same root as “but to warn you as my beloved children” (4:14), and written is as in “this was written for us” (9:10).",
+     "text": "They were written down as warnings for us.",
      "indices": [
       8,
       9,
@@ -382,7 +418,7 @@
      ]
     },
     {
-     "text": "Paul writes, “on whom the fulfillment of the ages has come” — in Greek, “to whom the ends of the ages have arrived”: fulfillment is “ends,” and the church lives where the ages reach their end.",
+     "text": "The fulfillment, the end, of the ages has come on us.",
      "indices": [
       16,
       17,
@@ -404,28 +440,9 @@
    "scripture": "So the one who thinks he is standing firm should be careful not to fall.",
    "lines": [
     {
-     "text": "Paul writes, “So the one who thinks he is standing firm should be careful not to fall” — in Greek, thinks is the same word as “If anyone thinks he knows something” (8:2), careful is “watch,” as in “Be careful” (8:9), and fall is the same word as the “fell” of 10:8.",
+     "text": "The one who thinks he is standing firm should be careful not to fall.",
      "indices": [
       0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "A warning in love: Israel had the cloud, the sea, the food and the drink, and still fell. Whoever feels sure he stands should watch himself.",
-     "indices": [
       1,
       2,
       3,
@@ -451,11 +468,13 @@
    "scripture": "No temptation has seized you except what is common to man. And God is faithful; He will not let you be tempted beyond what you can bear. But when you are tempted, He will also provide an escape, so that you can stand up under it.",
    "lines": [
     {
-     "text": "A temptation is a test: a pull toward sin, or a hard thing that tries whether a person will stay faithful.",
-     "indices": []
+     "text": "Temptation is a pull toward sin.",
+     "indices": [
+      1
+     ]
     },
     {
-     "text": "Paul writes, “No temptation has seized you except what is common to man” — in Greek, temptation is from the same root as “We should not test Christ” (10:9), seized is “taken hold of,” and common to man is “human,” the same word as “not in words taught us by human wisdom” (2:13).",
+     "text": "No temptation has seized you except what is common to man.",
      "indices": [
       0,
       1,
@@ -471,12 +490,17 @@
      ]
     },
     {
-     "text": "Paul writes, “And God is faithful; He will not let you be tempted beyond what you can bear” — God is faithful are the same words as in 1:9, “God, who has called you into fellowship with His Son Jesus Christ our Lord, is faithful.”",
+     "text": "God is faithful.",
      "indices": [
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "God will not let you be tempted beyond what you can bear.",
+     "indices": [
       15,
       16,
       17,
@@ -492,7 +516,7 @@
      ]
     },
     {
-     "text": "Paul writes, “But when you are tempted, He will also provide an escape, so that you can stand up under it” — in Greek, “He will make with the temptation also the way out”: escape is “way out,” and stand up under is “bear up under.” With every test comes a way out that God makes.",
+     "text": "When you are tempted, God will also provide an escape, a way out.",
      "indices": [
       27,
       28,
@@ -504,7 +528,12 @@
       34,
       35,
       36,
-      37,
+      37
+     ]
+    },
+    {
+     "text": "Then you can stand up under it.",
+     "indices": [
       38,
       39,
       40,
@@ -524,7 +553,13 @@
    "scripture": "Therefore, my beloved, flee from idolatry.",
    "lines": [
     {
-     "text": "Paul writes, “Therefore, my beloved, flee from idolatry” — in Greek, flee is the same word as “Flee from sexual immorality” (6:18), and beloved is as in “to warn you as my beloved children” (4:14). God gives a way out (10:13), and Paul tells them to take it and run.",
+     "text": "Idolatry is worshiping idols, false gods.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "My beloved, flee from idolatry.",
      "indices": [
       0,
       1,
@@ -543,13 +578,18 @@
    "scripture": "I speak to reasonable people; judge for yourselves what I say.",
    "lines": [
     {
-     "text": "Paul writes, “I speak to reasonable people; judge for yourselves what I say” — in Greek, “as to sensible people I speak”: reasonable is the same word as “but you are wise in Christ” (4:10), and judge is “weigh, decide.” Paul asks them to think it through.",
+     "text": "Paul speaks to reasonable people.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Judge for yourselves what Paul says.",
+     "indices": [
       5,
       6,
       7,
@@ -567,7 +607,13 @@
    "scripture": "Is not the cup of blessing that we bless a participation in the blood of Christ? And is not the bread that we break a participation in the body of Christ?",
    "lines": [
     {
-     "text": "Paul asks, “Is not the cup of blessing that we bless a participation in the blood of Christ?” — in Greek, bless is the same word as “When we are vilified, we bless” (4:12), and participation is “fellowship, sharing,” the same word as “called you into fellowship with His Son” (1:9).",
+     "text": "Participation means a sharing.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "The cup of blessing that we bless is a participation in the blood of Christ.",
      "indices": [
       0,
       1,
@@ -588,7 +634,7 @@
      ]
     },
     {
-     "text": "Paul asks, “And is not the bread that we break a participation in the body of Christ?” — the cup and the bread are the Lord’s meal the church shares; participation is again “fellowship.”",
+     "text": "The bread that we break is a participation in the body of Christ.",
      "indices": [
       16,
       17,
@@ -606,10 +652,6 @@
       29,
       30
      ]
-    },
-    {
-     "text": "Readers differ on how the cup and the bread share in Christ’s blood and body: some say Christ is truly present in them; others say the sharing is spiritual, by faith. What is plain: those who drink and eat have fellowship with Christ Himself.",
-     "indices": []
     }
    ]
   },
@@ -620,13 +662,18 @@
    "scripture": "Because there is one loaf, we who are many are one body; for we all partake of the one loaf.",
    "lines": [
     {
-     "text": "Paul writes, “Because there is one loaf, we who are many are one body” — in Greek, loaf is the same word as “the bread that we break” (10:16): one bread, so the many are one body.",
+     "text": "There is one loaf.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "We who are many are one body.",
+     "indices": [
       5,
       6,
       7,
@@ -637,7 +684,7 @@
      ]
     },
     {
-     "text": "Paul writes, “for we all partake of the one loaf” — in Greek, partake is “share in,” the same word as “share in the harvest” (9:10). Sharing the one bread makes the church one.",
+     "text": "We all partake, take a share, of the one loaf.",
      "indices": [
       12,
       13,
@@ -658,7 +705,7 @@
    "scripture": "Consider the people of Israel: Are not those who eat the sacrifices fellow partakers in the altar?",
    "lines": [
     {
-     "text": "Paul writes, “Consider the people of Israel” — in Greek, “look at Israel according to the flesh,” Israel by birth; the people of is added by the translation.",
+     "text": "Consider the people of Israel.",
      "indices": [
       0,
       1,
@@ -668,7 +715,7 @@
      ]
     },
     {
-     "text": "Paul asks, “Are not those who eat the sacrifices fellow partakers in the altar?” — in Greek, fellow partakers is “sharers,” from the same root as “participation” (10:16), and altar is the same word as “those who serve at the altar” (9:13). To eat from the altar is to share in it.",
+     "text": "Those who eat the sacrifices are fellow partakers in the altar.",
      "indices": [
       5,
       6,
@@ -693,7 +740,7 @@
    "scripture": "Am I suggesting, then, that food sacrificed to an idol is anything, or that an idol is anything?",
    "lines": [
     {
-     "text": "Paul asks, “Am I suggesting, then, that food sacrificed to an idol is anything, or that an idol is anything?” — in Greek, “what then do I say?”: suggesting is “say,” and food sacrificed to an idol is the same word as in 8:1. Paul has already written, “We know that an idol is nothing at all in the world” (8:4), and he does not take it back.",
+     "text": "Is Paul suggesting that food sacrificed to an idol is anything?",
      "indices": [
       0,
       1,
@@ -706,7 +753,12 @@
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Is Paul suggesting that an idol is anything?",
+     "indices": [
       12,
       13,
       14,
@@ -724,11 +776,13 @@
    "scripture": "No, but the sacrifices of pagans are offered to demons, not to God. And I do not want you to be participants with demons.",
    "lines": [
     {
-     "text": "Demons are evil spirits, who stand against God.",
-     "indices": []
+     "text": "Pagans are people who worship false gods.",
+     "indices": [
+      5
+     ]
     },
     {
-     "text": "Paul writes, “No, but the sacrifices of pagans are offered to demons, not to God” — in Greek, “but that what the Gentiles sacrifice, to demons and not to God they sacrifice”: sacrifice is the same word as “Christ, our Passover lamb, has been sacrificed” (5:7). The words echo Deuteronomy 32:17, said of Israel. Manuscripts differ here: some lack “the Gentiles.”",
+     "text": "No, the sacrifices of pagans are offered to demons, not to God.",
      "indices": [
       0,
       1,
@@ -746,7 +800,7 @@
      ]
     },
     {
-     "text": "Paul writes, “And I do not want you to be participants with demons” — in Greek, participants is “sharers,” the same word as “fellow partakers in the altar” (10:18). The idol is nothing, but what is offered to it is offered to demons.",
+     "text": "Paul does not want you to be participants with demons.",
      "indices": [
       13,
       14,
@@ -770,7 +824,7 @@
    "scripture": "You cannot drink the cup of the Lord and the cup of demons too; you cannot partake in the table of the Lord and the table of demons too.",
    "lines": [
     {
-     "text": "Paul writes, “You cannot drink the cup of the Lord and the cup of demons too” — cup is the same word as “the cup of blessing” (10:16).",
+     "text": "You cannot drink the cup of the Lord and the cup of demons too.",
      "indices": [
       0,
       1,
@@ -789,7 +843,7 @@
      ]
     },
     {
-     "text": "Paul writes, “you cannot partake in the table of the Lord and the table of demons too” — in Greek, partake is the same word as “we all partake of the one loaf” (10:17), and too is added by the translation. One person cannot share both tables.",
+     "text": "You cannot partake in the table of the Lord and the table of demons too.",
      "indices": [
       14,
       15,
@@ -817,7 +871,13 @@
    "scripture": "Are we trying to provoke the Lord to jealousy? Are we stronger than He?",
    "lines": [
     {
-     "text": "Paul asks, “Are we trying to provoke the Lord to jealousy?” — in Greek, “or do we provoke the Lord to jealousy?”: trying is added by the translation. The words echo Deuteronomy 32:21, where the LORD says Israel made Him jealous with what is no god.",
+     "text": "Provoke means to stir up.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "Are we trying to provoke the Lord to jealousy?",
      "indices": [
       0,
       1,
@@ -831,7 +891,7 @@
      ]
     },
     {
-     "text": "Paul asks, “Are we stronger than He?” — in Greek, stronger is the same word as “and the weakness of God is stronger than man’s strength” (1:25). The answer is no.",
+     "text": "Are we stronger than He?",
      "indices": [
       9,
       10,
@@ -849,7 +909,7 @@
    "scripture": "“Everything is permissible,” but not everything is beneficial. “Everything is permissible,” but not everything is edifying.",
    "lines": [
     {
-     "text": "Paul writes, “Everything is permissible,” but not everything is beneficial — the same saying as “Everything is permissible for me” (6:12), and beneficial is the same word there, what helps. Manuscripts differ here: some add “for me,” as in 6:12.",
+     "text": "\"Everything is permissible,\" but not everything is beneficial, helpful.",
      "indices": [
       0,
       1,
@@ -862,7 +922,13 @@
      ]
     },
     {
-     "text": "Paul writes, “Everything is permissible,” but not everything is edifying — in Greek, edifying is “builds up,” the same word as “Knowledge puffs up, but love builds up” (8:1).",
+     "text": "Edifying means building others up.",
+     "indices": [
+      15
+     ]
+    },
+    {
+     "text": "\"Everything is permissible,\" but not everything is edifying.",
      "indices": [
       8,
       9,
@@ -883,7 +949,7 @@
    "scripture": "No one should seek his own good, but the good of others.",
    "lines": [
     {
-     "text": "Paul writes, “No one should seek his own good, but the good of others” — in Greek, “let no one seek the thing of himself, but the thing of the other”: good is added by the translation both times, and others is “the other,” one person, the one beside you. Manuscripts differ here: some add “each one” to the second half.",
+     "text": "No one should seek his own good.",
      "indices": [
       0,
       1,
@@ -891,7 +957,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Each should seek the good of others.",
+     "indices": [
       7,
       8,
       9,
@@ -909,7 +980,7 @@
    "scripture": "Eat anything sold in the meat market without raising questions of conscience, for, “The earth is the Lord’s, and the fullness thereof.”",
    "lines": [
     {
-     "text": "Paul writes, “Eat anything sold in the meat market without raising questions of conscience” — in Greek, meat market is the market where food was sold, and raising questions is “examining,” the same word as “those who scrutinize me” (9:3): buy it and eat it, and do not ask where it came from for conscience’s sake.",
+     "text": "Eat anything sold in the meat market without raising questions of conscience.",
      "indices": [
       0,
       1,
@@ -926,7 +997,7 @@
      ]
     },
     {
-     "text": "Paul writes, “for, ‘The earth is the Lord’s, and the fullness thereof’” — these are the words of Psalm 24:1; fullness is “all that fills it.” All food belongs to the Lord.",
+     "text": "The earth is the Lord's, and all that fills it.",
      "indices": [
       12,
       13,
@@ -949,7 +1020,7 @@
    "scripture": "If an unbeliever invites you to a meal and you want to go, eat anything set before you without raising questions of conscience.",
    "lines": [
     {
-     "text": "Paul writes, “If an unbeliever invites you to a meal and you want to go” — in Greek, “if one of the unbelievers calls you”: to a meal is added by the translation, and unbeliever is the same word as “in front of unbelievers” (6:6). Paul leaves it to them whether to go.",
+     "text": "An unbeliever may invite you to a meal, and you may want to go.",
      "indices": [
       0,
       1,
@@ -967,7 +1038,7 @@
      ]
     },
     {
-     "text": "Paul writes, “eat anything set before you without raising questions of conscience” — the same words as in 10:25: eat what is served, and do not ask.",
+     "text": "Eat anything set before you without raising questions of conscience.",
      "indices": [
       13,
       14,
@@ -991,7 +1062,7 @@
    "scripture": "But if someone tells you, “This food was offered to idols,” then do not eat it, for the sake of the one who told you and for the sake of conscience— the other one’s conscience, I mean, not your own. For why should my freedom be determined by someone else’s conscience?",
    "lines": [
     {
-     "text": "Paul writes, “But if someone tells you, ‘This food was offered to idols,’ then do not eat it” — in Greek, offered to idols is “sacrificed as holy,” a different word from “food sacrificed to idols” (8:1), and food is added by the translation.",
+     "text": "Someone may tell you, \"This food was offered to idols.\"",
      "indices": [
       0,
       1,
@@ -1003,17 +1074,17 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Then do not eat it, for the sake of the one who told you.",
+     "indices": [
       11,
       12,
       13,
       14,
-      15
-     ]
-    },
-    {
-     "text": "Paul writes, “for the sake of the one who told you and for the sake of conscience” — in Greek, told is “made known, pointed out.” Manuscripts differ here: some add again, “for the earth is the Lord’s, and the fullness thereof.”",
-     "indices": [
+      15,
       16,
       17,
       18,
@@ -1022,7 +1093,12 @@
       21,
       22,
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "Do not eat it for the sake of conscience.",
+     "indices": [
       25,
       26,
       27,
@@ -1032,7 +1108,7 @@
      ]
     },
     {
-     "text": "Paul writes, “the other one’s conscience, I mean, not your own” — in Greek, the other is the same word as “the good of others” (10:24): you hold back for his sake.",
+     "text": "Paul means the other one's conscience, not your own.",
      "indices": [
       31,
       32,
@@ -1046,7 +1122,7 @@
      ]
     },
     {
-     "text": "Paul asks, “For why should my freedom be determined by someone else’s conscience?” — in Greek, freedom is the noun of “Am I not free?” (9:1), and determined is “judged.” Readers differ: some say Paul voices an objection from the strong; others say Paul gives his reason, so that his freedom is not condemned by another. What is plain: Paul still tells them not to eat.",
+     "text": "Why should Paul's freedom be determined by someone else's conscience?",
      "indices": [
       40,
       41,
@@ -1070,7 +1146,7 @@
    "scripture": "If I partake in the meal with thankfulness, why am I denounced because of that for which I give thanks?",
    "lines": [
     {
-     "text": "Paul asks, “If I partake in the meal with thankfulness” — in Greek, “if I share with thanks”: in the meal is added by the translation, partake is the same word as in 10:17, and thankfulness is “grace,” the word of “the grace He has given you in Christ Jesus” (1:4).",
+     "text": "Paul may partake in the meal with thankfulness.",
      "indices": [
       0,
       1,
@@ -1083,7 +1159,13 @@
      ]
     },
     {
-     "text": "Paul asks, “why am I denounced because of that for which I give thanks?” — in Greek, denounced is “spoken evil of,” the same word as “when we are slandered, we answer gently” (4:13), and give thanks is the same word as “I always thank my God” (1:4).",
+     "text": "Denounced means spoken against.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "Why is Paul denounced because of that for which he gives thanks?",
      "indices": [
       8,
       9,
@@ -1108,11 +1190,7 @@
    "scripture": "So whether you eat or drink or whatever you do, do it all to the glory of God.",
    "lines": [
     {
-     "text": "Glory is the honor and praise that belong to God, His greatness seen and made known.",
-     "indices": []
-    },
-    {
-     "text": "Paul writes, “So whether you eat or drink or whatever you do, do it all to the glory of God” — in Greek, “all things do into God’s glory”: glory is from the same root as “Therefore glorify God with your body” (6:20). Eating and drinking too are done for God’s honor.",
+     "text": "Whether you eat or drink or whatever you do, do it all to the glory of God.",
      "indices": [
       0,
       1,
@@ -1144,7 +1222,7 @@
    "scripture": "Do not become a stumbling block, whether to Jews or Greeks or the church of God— as I also try to please everyone in all I do. For I am not seeking my own good, but the good of many, that they may be saved.",
    "lines": [
     {
-     "text": "Paul writes, “Do not become a stumbling block, whether to Jews or Greeks or the church of God” — in Greek, “become without-stumbling,” from the same root as “a stumbling block to the weak” (8:9): give no one a cause to trip, inside the church or outside it.",
+     "text": "Do not become a stumbling block to Jews or Greeks or the church of God.",
      "indices": [
       0,
       1,
@@ -1165,7 +1243,7 @@
      ]
     },
     {
-     "text": "Paul writes, “as I also try to please everyone in all I do” — in Greek, “just as I also please all in all things”: try is added by the translation, and please is the same word as “how he can please the Lord” (7:32).",
+     "text": "Paul also tries to please everyone in all he does.",
      "indices": [
       16,
       17,
@@ -1181,7 +1259,7 @@
      ]
     },
     {
-     "text": "Paul writes, “For I am not seeking my own good, but the good of many, that they may be saved” — in Greek, seeking is the same word as “No one should seek his own good” (10:24), good is from the root of “beneficial” (10:23), and saved is as in “I might save some” (9:22). Paul does what he tells them to do.",
+     "text": "Paul is not seeking his own good.",
      "indices": [
       27,
       28,
@@ -1190,7 +1268,12 @@
       31,
       32,
       33,
-      34,
+      34
+     ]
+    },
+    {
+     "text": "Paul seeks the good of many, that they may be saved.",
+     "indices": [
       35,
       36,
       37,

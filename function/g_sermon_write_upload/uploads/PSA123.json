@@ -8,7 +8,7 @@
    "scripture": "A song of ascents.",
    "lines": [
     {
-     "text": "The psalm’s title says, “A song of ascents.” — in Hebrew, “shîr hammaʿălôt,” a song of the goings-up. This fourth song of the road is short. It is a prayer for people who have been looked down on.",
+     "text": "This is a song of ascents, a song sung going up to Jerusalem.",
      "indices": [
       0,
       1,
@@ -25,7 +25,37 @@
    "scripture": "I lift up my eyes to You, the One enthroned in heaven.",
    "lines": [
     {
-     "text": "The psalm says, “I lift up my eyes to You, the One enthroned in heaven.” — in Hebrew, “ʾēleykā nāśāʾtî ʾet-ʿênay hayyōshebî bashshāmāyim,” to You I lifted up my eyes, You who sit in the heavens. Psalm 121 lifted its eyes to the hills. This one looks higher, to God on His throne. People scorn him on earth, but God rules from above.",
+     "text": "The LORD is enthroned in heaven.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "The psalmist lifts up his eyes to Him.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2"
+   ],
+   "scripture": "As the eyes of servants look to the hand of their master, as the eyes of a maidservant look to the hand of her mistress, so our eyes are on the LORD our God until He shows us mercy.",
+   "lines": [
+    {
+     "text": "Servants look to the hand of their master.",
      "indices": [
       0,
       1,
@@ -40,30 +70,10 @@
       10,
       11
      ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "2"
-   ],
-   "scripture": "As the eyes of servants look to the hand of their master, as the eyes of a maidservant look to the hand of her mistress, so our eyes are on the LORD our God until He shows us mercy.",
-   "lines": [
+    },
     {
-     "text": "The psalm says, “As the eyes of servants look to the hand of their master, as the eyes of a maidservant look to the hand of her mistress,” — in Hebrew, “hinnēh keʿênê ʿăbādîm ʾel-yad ʾădônêhem keʿênê shipḥāh ʾel-yad gebirtāh,” look, like the eyes of slaves to the hand of their masters, like the eyes of a maid to the hand of her lady. A servant watched the master’s hand for a sign: what to do, and whether there would be food or kindness.",
+     "text": "A maidservant, a female servant, looks to the hand of her mistress.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
       12,
       13,
       14,
@@ -80,7 +90,7 @@
      ]
     },
     {
-     "text": "The psalm says, “so our eyes are on the LORD our God until He shows us mercy.” — in Hebrew, “kēn ʿênênû ʾel-yhwh ʾĕlōhênû ʿad sheyyeḥānnēnû,” so our eyes are toward the LORD our God, until He is gracious to us. They keep watching God, and they do not stop watching. They wait until He shows grace.",
+     "text": "So our eyes are on the LORD our God.",
      "indices": [
       25,
       26,
@@ -90,7 +100,12 @@
       30,
       31,
       32,
-      33,
+      33
+     ]
+    },
+    {
+     "text": "We look to Him until He shows us mercy.",
+     "indices": [
       34,
       35,
       36,
@@ -107,7 +122,7 @@
    "scripture": "Have mercy on us, O LORD, have mercy, for we have endured much contempt.",
    "lines": [
     {
-     "text": "The psalm says, “Have mercy on us, O LORD, have mercy, for we have endured much contempt.” — in Hebrew, “ḥonnēnû yhwh ḥonnēnû kî-rab śābaʿnû bûz,” be gracious to us, LORD, be gracious to us, for we are more than full of contempt. “Śābaʿ” means to be full, as after a meal. They have had their fill of being despised. So they ask for grace twice.",
+     "text": "We ask the LORD to have mercy on us.",
      "indices": [
       0,
       1,
@@ -116,7 +131,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "We have endured much contempt.",
+     "indices": [
       8,
       9,
       10,
@@ -134,7 +154,7 @@
    "scripture": "We have endured much scorn from the arrogant, much contempt from the proud.",
    "lines": [
     {
-     "text": "The psalm says, “We have endured much scorn from the arrogant, much contempt from the proud.” — in Hebrew, “rabbat śābeʿāh-llāh napshēnû hallaʿag hashshaʾănannîm habbûz liggeʾê yônîm,” long has our soul been full of the mocking of those at ease, the contempt of the proud. Comfortable people mocked the humble. The psalm ends there, still waiting. It does not strike back. It leaves the scorners with God.",
+     "text": "We have endured much scorn from the arrogant.",
      "indices": [
       0,
       1,
@@ -143,7 +163,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "We have endured much contempt from the proud.",
+     "indices": [
       8,
       9,
       10,

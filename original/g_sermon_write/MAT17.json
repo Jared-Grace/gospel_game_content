@@ -8,7 +8,7 @@
    "scripture": "After six days Jesus took with Him Peter, James, and John the brother of James, and led them up a high mountain by themselves.",
    "lines": [
     {
-     "text": "Six days after Jesus spoke of His cross and of those who would see the Son of Man coming in His kingdom:",
+     "text": "Six days passed.",
      "indices": [
       0,
       1,
@@ -16,7 +16,7 @@
      ]
     },
     {
-     "text": "Jesus took with Him three of His disciples: Peter, James, and John the brother of James.",
+     "text": "Jesus took Peter, James, and John with Him.",
      "indices": [
       3,
       4,
@@ -25,7 +25,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "John was the brother of James.",
+     "indices": [
       11,
       12,
       13,
@@ -33,30 +38,13 @@
      ]
     },
     {
-     "text": "\"Took with Him\" is the same word used when the devil took Jesus to the holy city and to a high mountain. Here Jesus takes His own friends with Him.",
-     "indices": [
-      4,
-      5,
-      6
-     ]
-    },
-    {
-     "text": "Jesus led them up a high mountain by themselves, away from the crowds and the other disciples.",
+     "text": "Jesus led them up a high mountain by themselves.",
      "indices": [
       15,
       16,
       17,
       18,
       19,
-      20,
-      21,
-      22,
-      23
-     ]
-    },
-    {
-     "text": "Jesus had gone up a mountain by Himself to pray before. This time He brings these three with Him.",
-     "indices": [
       20,
       21,
       22,
@@ -72,13 +60,13 @@
    "scripture": "There He was transfigured before them. His face shone like the sun, and His clothes became as white as the light.",
    "lines": [
     {
-     "text": "To be \"transfigured\" means to be changed in form, so that what you look like is changed.",
+     "text": "Transfigured means changed in how one looks.",
      "indices": [
       3
      ]
     },
     {
-     "text": "On the mountain Jesus was transfigured before Peter, James, and John.",
+     "text": "There Jesus was transfigured before them.",
      "indices": [
       0,
       1,
@@ -100,15 +88,6 @@
      ]
     },
     {
-     "text": "Jesus said before, \"Then the righteous will shine out like the sun in the kingdom of their Father.\" Here the King Himself shines like the sun.",
-     "indices": [
-      8,
-      9,
-      10,
-      11
-     ]
-    },
-    {
      "text": "His clothes became as white as the light.",
      "indices": [
       12,
@@ -121,13 +100,6 @@
       19,
       20
      ]
-    },
-    {
-     "text": "Six days before, Jesus said He must suffer and be killed. Now three disciples see His glory with their own eyes.",
-     "indices": [
-      3,
-      8
-     ]
     }
    ]
   },
@@ -138,39 +110,26 @@
    "scripture": "Suddenly Moses and Elijah appeared before them, talking with Jesus.",
    "lines": [
     {
-     "text": "Moses was the one through whom God gave the Law. Elijah was a great prophet of long ago.",
+     "text": "Suddenly Moses appeared before them.",
      "indices": [
+      0,
       1,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Elijah appeared too.",
+     "indices": [
+      2,
       3
      ]
     },
     {
-     "text": "Suddenly Moses and Elijah appeared before Peter, James, and John, talking with Jesus.",
+     "text": "Moses and Elijah were talking with Jesus.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
       7,
-      8,
-      9
-     ]
-    },
-    {
-     "text": "Both men had lived long before. Yet here they are, alive, speaking with Jesus.",
-     "indices": [
-      4,
-      7
-     ]
-    },
-    {
-     "text": "Jesus said He came not to abolish the Law or the Prophets but to fulfill them. Many readers see Moses standing for the Law and Elijah for the Prophets, here beside the One who fulfills them.",
-     "indices": [
-      1,
-      3,
       8,
       9
      ]
@@ -184,23 +143,12 @@
    "scripture": "Peter said to Jesus, “Lord, it is good for us to be here. If You wish, I will put up three shelters —one for You, one for Moses, and one for Elijah.”",
    "lines": [
     {
-     "text": "A shelter here is a tent or a booth, a simple place to stay.",
-     "indices": [
-      21
-     ]
-    },
-    {
-     "text": "Peter said to Jesus:",
+     "text": "Peter said, \"Lord, it is good for us to be here.\"",
      "indices": [
       0,
       1,
       2,
-      3
-     ]
-    },
-    {
-     "text": "\"Lord, it is good for us to be here. If You are willing, I will put up three shelters: one for You, one for Moses, and one for Elijah.\"",
-     "indices": [
+      3,
       4,
       5,
       6,
@@ -209,39 +157,15 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "Peter offered to put up three shelters, three small tents.",
+     "indices": [
       13,
       14,
       15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30,
-      31
-     ]
-    },
-    {
-     "text": "\"If You are willing\" is the same word the leper used. Peter asks, and leaves the choice to Jesus.",
-     "indices": [
-      13,
-      14,
-      15
-     ]
-    },
-    {
-     "text": "Readers differ on why Peter said this. Some say he wanted this glory to stay, and not go down to the suffering Jesus spoke of. Others say he wanted to honor all three. Others say he meant well but did not yet understand.",
-     "indices": [
       16,
       17,
       18,
@@ -251,14 +175,24 @@
      ]
     },
     {
-     "text": "What is plain: Peter made one shelter each, as if Jesus stood on the same level as Moses and Elijah.",
+     "text": "One shelter would be for Jesus.",
      "indices": [
       22,
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "One shelter would be for Moses.",
+     "indices": [
       25,
       26,
-      27,
+      27
+     ]
+    },
+    {
+     "text": "One shelter would be for Elijah.",
+     "indices": [
       28,
       29,
       30,
@@ -274,13 +208,18 @@
    "scripture": "While Peter was still speaking, a bright cloud enveloped them, and a voice from the cloud said, “This is My beloved Son, in whom I am well pleased. Listen to Him!”",
    "lines": [
     {
-     "text": "While Peter was still speaking, a bright cloud covered them over.",
+     "text": "Peter was still speaking.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "A bright cloud covered them.",
+     "indices": [
       5,
       6,
       7,
@@ -289,14 +228,7 @@
      ]
     },
     {
-     "text": "In the days of Moses, God led His people by a cloud, and His glory filled the tent where He met them.",
-     "indices": [
-      6,
-      7
-     ]
-    },
-    {
-     "text": "A voice came from the cloud. It was the voice of God the Father.",
+     "text": "A voice spoke from the cloud.",
      "indices": [
       10,
       11,
@@ -308,53 +240,31 @@
      ]
     },
     {
-     "text": "The voice of God the Father said:",
-     "indices": [
-      12,
-      16
-     ]
-    },
-    {
-     "text": "\"This is My Son, the One I love. I am well pleased with Him. Listen to Him!\"",
+     "text": "This is My beloved Son.",
      "indices": [
       17,
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "I am well pleased with Him.",
+     "indices": [
       22,
       23,
       24,
       25,
       26,
-      27,
-      28,
-      29,
-      30
+      27
      ]
     },
     {
-     "text": "At Jesus' baptism the Father said the same words. Now He adds one more: \"Listen to Him!\"",
-     "indices": [
-      17,
-      27,
-      28
-     ]
-    },
-    {
-     "text": "\"Listen\" is the same word as \"hear\" in \"Whoever has ears, let them hear.\" It means take His words in and act on them.",
+     "text": "Listen to Him!",
      "indices": [
       28,
       29,
-      30
-     ]
-    },
-    {
-     "text": "Peter wanted three shelters. The Father points to only one: His Son. Moses and Elijah are great, but Jesus is the Son.",
-     "indices": [
-      19,
-      20,
-      21,
       30
      ]
     }
@@ -367,30 +277,22 @@
    "scripture": "When the disciples heard this, they fell facedown in terror.",
    "lines": [
     {
-     "text": "When the disciples heard the Father's voice, they fell with their faces to the ground.",
+     "text": "The disciples heard this.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "They fell face down in terror.",
+     "indices": [
       5,
       6,
-      7
-     ]
-    },
-    {
-     "text": "They were very much afraid.",
-     "indices": [
-      8,
-      9
-     ]
-    },
-    {
-     "text": "Peter, James, and John were sinful men who heard the voice of the holy God. Falling on their faces was fear and worship together.",
-     "indices": [
-      6,
       7,
+      8,
       9
      ]
     }
@@ -403,7 +305,7 @@
    "scripture": "Then Jesus came over and touched them. “Get up,” He said. “Do not be afraid.”",
    "lines": [
     {
-     "text": "Then Jesus came to the three disciples and touched them.",
+     "text": "Jesus came over and touched them.",
      "indices": [
       0,
       1,
@@ -415,40 +317,17 @@
      ]
     },
     {
-     "text": "Jesus touched the leper to make him clean. Now He touches His frightened friends.",
+     "text": "Jesus said, \"Get up.\"",
      "indices": [
-      5
-     ]
-    },
-    {
-     "text": "Jesus said to Peter, James, and John:",
-     "indices": [
+      7,
+      8,
       9,
       10
      ]
     },
     {
-     "text": "\"Get up. Do not be afraid.\"",
+     "text": "Jesus said, \"Do not be afraid.\"",
      "indices": [
-      7,
-      8,
-      11,
-      12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "\"Get up\" is the same word Jesus used when He said He would be raised on the third day.",
-     "indices": [
-      7,
-      8
-     ]
-    },
-    {
-     "text": "Jesus said the same on the sea: \"Do not be afraid.\" The voice of God made them fall. The touch of the Son lifts them up.",
-     "indices": [
-      5,
       11,
       12,
       13,
@@ -464,33 +343,22 @@
    "scripture": "And when they looked up, they saw no one except Jesus.",
    "lines": [
     {
-     "text": "When the three disciples looked up, they saw no one except Jesus Himself, alone.",
+     "text": "They looked up.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "They saw no one except Jesus.",
+     "indices": [
       5,
       6,
       7,
       8,
-      9,
-      10
-     ]
-    },
-    {
-     "text": "Moses and Elijah were gone. The cloud was gone. Jesus remained.",
-     "indices": [
-      7,
-      8,
-      9,
-      10
-     ]
-    },
-    {
-     "text": "The Father had said, \"Listen to Him.\" Now Jesus is the only One left to listen to.",
-     "indices": [
       9,
       10
      ]
@@ -504,13 +372,7 @@
    "scripture": "As they were coming down the mountain, Jesus commanded them, “Do not tell anyone about this vision until the Son of Man has been raised from the dead.”",
    "lines": [
     {
-     "text": "A vision here means a sight that God showed them.",
-     "indices": [
-      16
-     ]
-    },
-    {
-     "text": "As Jesus and the three disciples were coming down the mountain, Jesus commanded them:",
+     "text": "They were coming down the mountain.",
      "indices": [
       0,
       1,
@@ -518,22 +380,33 @@
       3,
       4,
       5,
-      6,
-      7,
-      8,
-      9
+      6
      ]
     },
     {
-     "text": "\"Do not tell anyone about this vision until the Son of Man has been raised from the dead.\"",
+     "text": "A vision is something God lets a person see.",
      "indices": [
+      16
+     ]
+    },
+    {
+     "text": "Jesus told them not to tell anyone about this vision.",
+     "indices": [
+      7,
+      8,
+      9,
       10,
       11,
       12,
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "They should wait until the Son of Man was raised from the dead.",
+     "indices": [
       17,
       18,
       19,
@@ -546,32 +419,6 @@
       26,
       27
      ]
-    },
-    {
-     "text": "Jesus had already ordered the disciples to tell no one that He is the Christ. Now He gives these three the same kind of order.",
-     "indices": [
-      10,
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "The silence has an end: \"until the Son of Man has been raised from the dead.\" Jesus speaks again of being raised, as surely as of the cross.",
-     "indices": [
-      17,
-      24,
-      25,
-      26,
-      27
-     ]
-    },
-    {
-     "text": "After He is raised, the glory they saw can be told rightly: the Christ who suffers is also the Son in glory.",
-     "indices": [
-      16,
-      24
-     ]
     }
    ]
   },
@@ -582,26 +429,8 @@
    "scripture": "The disciples asked Him, “Why then do the scribes say that Elijah must come first?”",
    "lines": [
     {
-     "text": "The scribes were the teachers of the law of Moses.",
+     "text": "The scribes said Elijah must come first.",
      "indices": [
-      8
-     ]
-    },
-    {
-     "text": "The disciples asked Jesus:",
-     "indices": [
-      0,
-      1,
-      2,
-      3
-     ]
-    },
-    {
-     "text": "\"Why then do the scribes say that Elijah must come first?\"",
-     "indices": [
-      4,
-      5,
-      6,
       7,
       8,
       9,
@@ -613,21 +442,15 @@
      ]
     },
     {
-     "text": "The prophet Malachi wrote that God would send Elijah before the great day of the Lord. The scribes taught this.",
+     "text": "The disciples asked Jesus why the scribes said this.",
      "indices": [
-      11,
-      12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "The disciples had just seen Elijah on the mountain, and then he was gone. So they ask: how does Elijah come first, before the Christ?",
-     "indices": [
+      0,
+      1,
+      2,
+      3,
       4,
       5,
-      11,
-      14
+      6
      ]
     }
    ]
@@ -639,36 +462,10 @@
    "scripture": "Jesus replied, “Elijah does indeed come, and he will restore all things.",
    "lines": [
     {
-     "text": "To restore is to make whole again, as it was before. Jesus restored a man's withered hand, and it became healthy like the other.",
-     "indices": [
-      9
-     ]
-    },
-    {
-     "text": "Jesus answered the disciples:",
+     "text": "Jesus said Elijah does come.",
      "indices": [
       0,
-      1
-     ]
-    },
-    {
-     "text": "\"Elijah does indeed come, and he will restore all things.\"",
-     "indices": [
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11
-     ]
-    },
-    {
-     "text": "Jesus agrees with the scribes on this point: the Scriptures promise that Elijah comes, and he comes to restore.",
-     "indices": [
+      1,
       2,
       3,
       4,
@@ -676,8 +473,11 @@
      ]
     },
     {
-     "text": "Malachi wrote that Elijah would turn the hearts of fathers to their children, and children to their fathers.",
+     "text": "Elijah will restore all things, set them right again.",
      "indices": [
+      6,
+      7,
+      8,
       9,
       10,
       11
@@ -692,15 +492,7 @@
    "scripture": "But I tell you that Elijah has already come, and they did not recognize him, but have done to him whatever they wished. In the same way, the Son of Man will suffer at their hands.”",
    "lines": [
     {
-     "text": "Jesus said to Peter, James, and John:",
-     "indices": [
-      1,
-      2,
-      3
-     ]
-    },
-    {
-     "text": "\"But I tell you that Elijah has already come, and they did not recognize him. Instead they did to him whatever they wanted.\"",
+     "text": "Jesus said Elijah has already come.",
      "indices": [
       0,
       1,
@@ -710,13 +502,23 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "People did not recognize him.",
+     "indices": [
       9,
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "They did to him whatever they wanted.",
+     "indices": [
       15,
       16,
       17,
@@ -728,23 +530,7 @@
      ]
     },
     {
-     "text": "\"Recognize\" is the word in \"by their fruit you will recognize them.\" The promised Elijah came, and the people did not know him for who he was.",
-     "indices": [
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "Jesus said to Peter, James, and John:",
-     "indices": [
-      1,
-      2,
-      3
-     ]
-    },
-    {
-     "text": "\"In the same way, the Son of Man is going to suffer at their hands.\"",
+     "text": "In the same way, the Son of Man will suffer at their hands.",
      "indices": [
       23,
       24,
@@ -760,25 +546,6 @@
       34,
       35
      ]
-    },
-    {
-     "text": "Those who did not recognize Elijah will not recognize the Christ either. What they did to Elijah, they will do to the Son of Man.",
-     "indices": [
-      23,
-      24,
-      25,
-      26,
-      32
-     ]
-    },
-    {
-     "text": "The disciples asked why Elijah must come first. Jesus answers: he came first, and he suffered first.",
-     "indices": [
-      5,
-      6,
-      7,
-      8
-     ]
     }
    ]
   },
@@ -789,12 +556,17 @@
    "scripture": "Then the disciples understood that He was speaking to them about John the Baptist.",
    "lines": [
     {
-     "text": "Then the disciples understood that Jesus was speaking to them about John the Baptist.",
+     "text": "Then the disciples understood.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Jesus was speaking to them about John the Baptist.",
+     "indices": [
       4,
       5,
       6,
@@ -805,28 +577,6 @@
       11,
       12,
       13
-     ]
-    },
-    {
-     "text": "Jesus said before of John, \"He himself is Elijah who is to come.\" John even dressed like Elijah.",
-     "indices": [
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "Herod put John in prison and had him beheaded. That is what Jesus meant by \"they did to him whatever they wanted.\"",
-     "indices": [
-      11,
-      13
-     ]
-    },
-    {
-     "text": "Once, the disciples did not understand about the bread. Then they understood. Here again, Jesus explains and they understand.",
-     "indices": [
-      0,
-      3
      ]
     }
    ]
@@ -838,7 +588,7 @@
    "scripture": "When they came to the crowd, a man came up to Jesus and knelt before Him.",
    "lines": [
     {
-     "text": "Jesus and the three disciples came down from the mountain to the crowd.",
+     "text": "They came to the crowd.",
      "indices": [
       0,
       1,
@@ -849,26 +599,23 @@
      ]
     },
     {
-     "text": "A man came up to Jesus and knelt down before Him.",
+     "text": "A man came up to Jesus.",
      "indices": [
       6,
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "He knelt before Jesus.",
+     "indices": [
       12,
       13,
       14,
       15
-     ]
-    },
-    {
-     "text": "On the mountain was glory. At the bottom were the crowd and a man in need. Jesus does not stay on the mountain; He comes down to help.",
-     "indices": [
-      2,
-      5,
-      13
      ]
     }
    ]
@@ -880,20 +627,7 @@
    "scripture": "“Lord, have mercy on my son,” he said. “He has seizures and is suffering terribly. He often falls into the fire or into the water.",
    "lines": [
     {
-     "text": "The Greek word for seizures comes from the word \"moon\", because people then thought the moon caused them.",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "The man who knelt before Jesus said:",
-     "indices": [
-      6,
-      7
-     ]
-    },
-    {
-     "text": "\"Lord, have mercy on my son. He has seizures and suffers terribly. He often falls into the fire, and often into the water.\"",
+     "text": "The man said, \"Lord, have mercy on my son.\"",
      "indices": [
       0,
       1,
@@ -901,48 +635,50 @@
       3,
       4,
       5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "A seizure is a sudden fit that shakes the body.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "His son had seizures.",
+     "indices": [
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "His son was suffering terribly.",
+     "indices": [
       11,
       12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24
-     ]
-    },
-    {
-     "text": "\"Have mercy\" is what the Gentile mother cried for her daughter. Now a father cries it for his son.",
-     "indices": [
-      1,
-      2,
-      3,
-      4,
-      5
-     ]
-    },
-    {
-     "text": "\"Suffers\" is the word Jesus just used: \"the Son of Man is going to suffer.\" The One who will suffer comes to the one who suffers.",
-     "indices": [
       13,
       14
      ]
     },
     {
-     "text": "Fire and water could kill the boy. His father lived in fear for his son's life.",
+     "text": "He often fell into the fire.",
      "indices": [
+      15,
       16,
       17,
-      20,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "He often fell into the water.",
+     "indices": [
+      21,
+      22,
+      23,
       24
      ]
     }
@@ -955,43 +691,25 @@
    "scripture": "I brought him to Your disciples, but they could not heal him.”",
    "lines": [
     {
-     "text": "The father said to Jesus:",
-     "indices": [
-      0
-     ]
-    },
-    {
-     "text": "\"I brought him to Your disciples, but they could not heal him.\"",
+     "text": "The man brought his son to Jesus' disciples.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "The disciples could not heal him.",
+     "indices": [
       6,
       7,
       8,
       9,
       10,
       11
-     ]
-    },
-    {
-     "text": "While Jesus was on the mountain, the other disciples had tried and failed.",
-     "indices": [
-      5,
-      8,
-      9
-     ]
-    },
-    {
-     "text": "Jesus had given the twelve authority over unclean spirits, to drive them out and to heal every disease. Yet here they could not.",
-     "indices": [
-      5,
-      8,
-      9,
-      10
      ]
     }
    ]
@@ -1003,39 +721,38 @@
    "scripture": "“O unbelieving and perverse generation!” Jesus replied. “How long must I remain with you? How long must I put up with you? Bring the boy here to Me.”",
    "lines": [
     {
-     "text": "\"Unbelieving\" means without faith, not trusting God. It is from the same word as the unbelief in Jesus' hometown.",
-     "indices": [
-      1
-     ]
-    },
-    {
-     "text": "\"Twisted\" means bent out of the right way, turned away from what is straight.",
+     "text": "Perverse means twisted, turned from what is right.",
      "indices": [
       3
      ]
     },
     {
-     "text": "Jesus answered:",
-     "indices": [
-      5,
-      6
-     ]
-    },
-    {
-     "text": "\"O unbelieving and twisted generation! How long must I be with you? How long must I put up with you? Bring the boy here to Me.\"",
+     "text": "Jesus said, \"O unbelieving and perverse generation!\"",
      "indices": [
       0,
       1,
       2,
       3,
       4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Jesus asked how long He must stay with them.",
+     "indices": [
       7,
       8,
       9,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Jesus asked how long He must put up with them.",
+     "indices": [
       14,
       15,
       16,
@@ -1043,36 +760,11 @@
       18,
       19,
       20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27
+      21
      ]
     },
     {
-     "text": "Readers differ on whom Jesus spoke to. Some say the disciples who could not heal. Others say the crowd and the father. Others say the whole generation of that day, with the disciples in it.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4
-     ]
-    },
-    {
-     "text": "Jesus has called this generation evil and adulterous before. His sorrow is real: He has been with them, and still they do not trust.",
-     "indices": [
-      4,
-      7,
-      8,
-      11
-     ]
-    },
-    {
-     "text": "Yet even in sorrow, Jesus does not turn the boy away: \"Bring the boy here to Me.\"",
+     "text": "Jesus said, \"Bring the boy here to Me.\"",
      "indices": [
       22,
       23,
@@ -1091,13 +783,18 @@
    "scripture": "Then Jesus rebuked the demon, and it came out of the boy, and he was healed from that moment.",
    "lines": [
     {
-     "text": "Then Jesus rebuked the demon, and it came out of the boy.",
+     "text": "Jesus rebuked the demon, told it sharply to stop.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "The demon came out of the boy.",
+     "indices": [
       5,
       6,
       7,
@@ -1108,33 +805,11 @@
      ]
     },
     {
-     "text": "Jesus rebuked the wind and the sea, and they became calm. Here He rebukes a demon, and it must leave.",
-     "indices": [
-      2
-     ]
-    },
-    {
-     "text": "So the demon was behind the boy's seizures.",
-     "indices": [
-      4,
-      11
-     ]
-    },
-    {
-     "text": "The boy was healed from that very hour.",
+     "text": "The boy was healed from that moment.",
      "indices": [
       12,
       13,
       14,
-      15,
-      16,
-      17,
-      18
-     ]
-    },
-    {
-     "text": "The Gentile woman's daughter was healed from that hour too. What the disciples could not do, Jesus did with a word.",
-     "indices": [
       15,
       16,
       17,
@@ -1150,7 +825,7 @@
    "scripture": "Afterward the disciples came to Jesus privately and asked, “Why couldn’t we drive it out?”",
    "lines": [
     {
-     "text": "Afterward the disciples came to Jesus by themselves, away from the crowd.",
+     "text": "Later the disciples came to Jesus alone.",
      "indices": [
       0,
       1,
@@ -1162,43 +837,16 @@
      ]
     },
     {
-     "text": "\"By themselves\" is the same phrase as when Jesus led the three up the mountain by themselves.",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "The disciples asked Jesus:",
+     "text": "They asked why they could not drive the demon out.",
      "indices": [
       7,
-      8
-     ]
-    },
-    {
-     "text": "\"Why could we not drive it out?\"",
-     "indices": [
+      8,
       9,
       10,
       11,
       12,
       13,
       14
-     ]
-    },
-    {
-     "text": "\"Drive out\" is the word in Jesus' command to the twelve: \"drive out demons.\" They had been sent to do this, and here they failed.",
-     "indices": [
-      12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "They do not hide their failure. They bring it to Jesus and ask Him why. That is a good thing to do.",
-     "indices": [
-      9,
-      10,
-      11
      ]
     }
    ]
@@ -1210,54 +858,38 @@
    "scripture": "“Because you have so little faith,” He answered. “For truly I tell you, if you have faith the size of a mustard seed, you can say to this mountain, ‘Move from here to there,’ and it will move. Nothing will be impossible for you.”",
    "lines": [
     {
-     "text": "Jesus said to the disciples:",
-     "indices": [
-      6,
-      7
-     ]
-    },
-    {
-     "text": "\"Because of your little faith.\"",
+     "text": "Jesus said it was because they had so little faith.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5
-     ]
-    },
-    {
-     "text": "\"Little faith\" is what Jesus called Peter when he sank in the sea, and the disciples when they worried about bread.",
-     "indices": [
-      3,
-      4,
-      5
-     ]
-    },
-    {
-     "text": "Some old copies of Matthew read \"because of your unbelief\" here. Most read \"little faith.\"",
-     "indices": [
-      3,
-      4,
-      5
-     ]
-    },
-    {
-     "text": "Jesus said to the disciples:",
-     "indices": [
+      5,
       6,
       7
      ]
     },
     {
-     "text": "\"For truly I tell you, if you have faith like a mustard seed, you will say to this mountain, 'Move from here to there,' and it will move. Nothing will be impossible for you.\"",
+     "text": "A mustard seed is a very small seed.",
+     "indices": [
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Jesus said, \"Truly I tell you.\"",
      "indices": [
       8,
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "With faith the size of a mustard seed, you can tell this mountain to move.",
+     "indices": [
       13,
       14,
       15,
@@ -1278,52 +910,27 @@
       30,
       31,
       32,
-      33,
+      33
+     ]
+    },
+    {
+     "text": "The mountain will move.",
+     "indices": [
       34,
       35,
       36,
-      37,
+      37
+     ]
+    },
+    {
+     "text": "Nothing will be impossible for you.",
+     "indices": [
       38,
       39,
       40,
       41,
       42,
       43
-     ]
-    },
-    {
-     "text": "Jesus said the mustard seed is the smallest of all the seeds, yet it grows into a tree.",
-     "indices": [
-      21,
-      22
-     ]
-    },
-    {
-     "text": "Readers differ on how this fits with \"little faith.\" Some say their faith had turned from God to their own power. Others say a seed's faith is small but alive, and theirs had stopped trusting. Others say Jesus means any true faith at all is enough.",
-     "indices": [
-      3,
-      4,
-      5,
-      16,
-      21,
-      22
-     ]
-    },
-    {
-     "text": "What is plain: the power is not in the size of the faith, but in the God it trusts.",
-     "indices": [
-      16,
-      38,
-      39,
-      40,
-      41
-     ]
-    },
-    {
-     "text": "\"This mountain\" may be the very mountain they had just come down from.",
-     "indices": [
-      27,
-      28
      ]
     }
    ]
@@ -1335,7 +942,7 @@
    "scripture": "When they gathered together in Galilee, Jesus told them, “The Son of Man is about to be delivered into the hands of men.",
    "lines": [
     {
-     "text": "Jesus and His disciples were gathering together in Galilee.",
+     "text": "They gathered in Galilee.",
      "indices": [
       0,
       1,
@@ -1346,16 +953,11 @@
      ]
     },
     {
-     "text": "Jesus said to His disciples:",
+     "text": "Jesus said the Son of Man would soon be handed over to men.",
      "indices": [
       6,
       7,
-      8
-     ]
-    },
-    {
-     "text": "\"The Son of Man is about to be handed over into the hands of men.\"",
-     "indices": [
+      8,
       9,
       10,
       11,
@@ -1371,31 +973,6 @@
       21,
       22
      ]
-    },
-    {
-     "text": "\"Handed over\" is the word used when John was handed over to prison, and when Jesus warned that His followers would be handed over to courts.",
-     "indices": [
-      17
-     ]
-    },
-    {
-     "text": "\"The Son of Man\" into \"the hands of men\": the One from heaven is given into human hands.",
-     "indices": [
-      10,
-      11,
-      12,
-      20,
-      21,
-      22
-     ]
-    },
-    {
-     "text": "This is the second time Jesus tells them plainly of His suffering.",
-     "indices": [
-      13,
-      14,
-      17
-     ]
     }
    ]
   },
@@ -1406,16 +983,17 @@
    "scripture": "They will kill Him, and on the third day He will be raised to life.” And the disciples were deeply grieved.",
    "lines": [
     {
-     "text": "Jesus said to His disciples:",
-     "indices": []
-    },
-    {
-     "text": "\"They will kill Him, and on the third day He will be raised.\"",
+     "text": "They will kill Him.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "On the third day He will be raised to life.",
+     "indices": [
       4,
       5,
       6,
@@ -1430,35 +1008,12 @@
      ]
     },
     {
-     "text": "Jesus speaks of Himself as \"the Son of Man\", so He says \"Him\" and \"He.\"",
-     "indices": [
-      3,
-      9
-     ]
-    },
-    {
-     "text": "Death is not the end of what Jesus says. \"On the third day He will be raised.\"",
-     "indices": [
-      7,
-      8,
-      12
-     ]
-    },
-    {
-     "text": "The disciples were very much grieved.",
+     "text": "The disciples were very sad.",
      "indices": [
       15,
       16,
       17,
       18,
-      19,
-      20
-     ]
-    },
-    {
-     "text": "This time Peter does not argue. Their grief shows they heard that He would die. Matthew does not say what they made of His being raised.",
-     "indices": [
-      12,
       19,
       20
      ]
@@ -1472,7 +1027,7 @@
    "scripture": "After they had arrived in Capernaum, the collectors of the two-drachma tax came to Peter and asked, “Does your Teacher pay the two drachmas?”",
    "lines": [
     {
-     "text": "Jesus and His disciples came to Capernaum, the town by the sea where Jesus had made His home.",
+     "text": "They came to Capernaum.",
      "indices": [
       0,
       1,
@@ -1483,244 +1038,26 @@
      ]
     },
     {
-     "text": "A drachma was a silver coin, about a day's pay. The \"two drachmas\" was most likely the yearly tax each Jewish man paid for the temple in Jerusalem.",
+     "text": "A drachma was a coin.",
      "indices": [
+      11
+     ]
+    },
+    {
+     "text": "Some men collected a tax of two drachmas.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
       10,
       11,
       12
      ]
     },
     {
-     "text": "The men who collected the two-drachma tax came to Peter and asked:",
+     "text": "They asked Peter if his Teacher pays the tax.",
      "indices": [
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17
-     ]
-    },
-    {
-     "text": "\"Does your Teacher not pay the two drachmas?\"",
-     "indices": [
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24
-     ]
-    },
-    {
-     "text": "The Pharisees once asked the disciples about \"your Teacher\" too, about why He ate with sinners. Questions about Jesus often came to His disciples.",
-     "indices": [
-      19,
-      20
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "25"
-   ],
-   "scripture": "“Yes,” he answered. When Peter entered the house, Jesus preempted him. “What do you think, Simon?” He asked. “From whom do the kings of the earth collect customs and taxes: from their own sons, or from others?”",
-   "lines": [
-    {
-     "text": "Peter answered the collectors:",
-     "indices": [
-      1,
-      2
-     ]
-    },
-    {
-     "text": "\"Yes.\"",
-     "indices": [
-      0
-     ]
-    },
-    {
-     "text": "When Peter came into the house, Jesus spoke to him first, before Peter could say anything.",
-     "indices": [
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10
-     ]
-    },
-    {
-     "text": "Jesus was not there when the collectors asked. Yet He already knew.",
-     "indices": [
-      8,
-      9,
-      10
-     ]
-    },
-    {
-     "text": "\"Customs\" were taxes paid on goods. Another tax was paid by each person.",
-     "indices": [
-      27,
-      29
-     ]
-    },
-    {
-     "text": "Jesus said to Peter:",
-     "indices": [
-      16,
-      17
-     ]
-    },
-    {
-     "text": "\"What do you think, Simon? From whom do the kings of the earth collect customs or taxes: from their own sons, or from others?\"",
-     "indices": [
-      11,
-      12,
-      13,
-      14,
-      15,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33,
-      34,
-      35,
-      36
-     ]
-    },
-    {
-     "text": "Jesus answers Peter's question with a question, so Peter can see the answer himself.",
-     "indices": [
-      11,
-      12,
-      13,
-      14
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "26"
-   ],
-   "scripture": "“From others,” Peter answered. “Then the sons are exempt,” Jesus declared.",
-   "lines": [
-    {
-     "text": "Peter answered Jesus:",
-     "indices": [
-      2,
-      3
-     ]
-    },
-    {
-     "text": "\"From others.\"",
-     "indices": [
-      0,
-      1
-     ]
-    },
-    {
-     "text": "Jesus said to Peter:",
-     "indices": [
-      9,
-      10
-     ]
-    },
-    {
-     "text": "\"Then the sons are free.\"",
-     "indices": [
-      4,
-      5,
-      6,
-      7,
-      8
-     ]
-    },
-    {
-     "text": "A king does not tax his own children. The temple tax was paid to God, for God's house. And Jesus is the Son of God.",
-     "indices": [
-      5,
-      6,
-      8
-     ]
-    },
-    {
-     "text": "On the mountain the Father said, \"This is My Son.\" So the Son owes no tax to His own Father's house.",
-     "indices": [
-      5,
-      6,
-      7,
-      8
-     ]
-    },
-    {
-     "text": "Readers differ on why Jesus said \"sons\", not \"son.\" Some say He speaks of kings and their children in general. Others say He includes His disciples, who are children of the Father with Him.",
-     "indices": [
-      5,
-      6
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "27"
-   ],
-   "scripture": "“But so that we may not offend them, go to the sea, cast a hook, and take the first fish you catch. When you open its mouth, you will find a four-drachma coin. Take it and give it to them for My tax and yours.”",
-   "lines": [
-    {
-     "text": "A hook here is a fishing hook on a line. The coin was a stater, worth four drachmas: the tax for two men.",
-     "indices": [
-      14,
-      30,
-      31,
-      32,
-      33
-     ]
-    },
-    {
-     "text": "Jesus said to Peter:",
-     "indices": []
-    },
-    {
-     "text": "\"But so that we do not cause them to stumble, go to the sea and throw in a hook. Take the first fish that comes up. When you open its mouth, you will find a stater. Take it and give it to them for Me and for you.\"",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
       13,
       14,
       15,
@@ -1732,39 +1069,27 @@
       21,
       22,
       23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33,
-      34,
-      35,
-      36,
-      37,
-      38,
-      39,
-      40,
-      41,
-      42,
-      43,
-      44,
-      45
+      24
      ]
-    },
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "25"
+   ],
+   "scripture": "“Yes,” he answered. When Peter entered the house, Jesus preempted him. “What do you think, Simon?” He asked. “From whom do the kings of the earth collect customs and taxes: from their own sons, or from others?”",
+   "lines": [
     {
-     "text": "\"Stumble\" is the word for the Pharisees who stumbled at Jesus' teaching. Jesus did not take back the truth to keep them from stumbling.",
+     "text": "Peter said, \"Yes.\"",
      "indices": [
-      5,
-      6
+      0,
+      1,
+      2
      ]
     },
     {
-     "text": "But here it is only His own right to be free. That He gives up gladly, so no one trips over Him for nothing.",
+     "text": "Peter went into the house.",
      "indices": [
       3,
       4,
@@ -1774,19 +1099,161 @@
      ]
     },
     {
-     "text": "The Son who is free still pays. And He knows beforehand where the coin will be found.",
+     "text": "Jesus spoke to him first.",
      "indices": [
-      29,
-      30,
-      33,
-      37
+      8,
+      9,
+      10
      ]
     },
     {
-     "text": "Jesus pays for Peter too: \"for Me and for you.\" Peter is a fisherman, and Jesus meets his need through a fish.",
+     "text": "Jesus asked Simon what he thought.",
      "indices": [
+      11,
       12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Kings of the earth collect taxes.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Do they take them from their own sons or from others?",
+     "indices": [
+      18,
       19,
+      20,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "26"
+   ],
+   "scripture": "“From others,” Peter answered. “Then the sons are exempt,” Jesus declared.",
+   "lines": [
+    {
+     "text": "Peter said, \"From others.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Exempt means free from having to pay.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "Jesus said, \"Then the sons are exempt.\"",
+     "indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "27"
+   ],
+   "scripture": "“But so that we may not offend them, go to the sea, cast a hook, and take the first fish you catch. When you open its mouth, you will find a four-drachma coin. Take it and give it to them for My tax and yours.”",
+   "lines": [
+    {
+     "text": "Jesus did not want to offend the tax collectors.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "He told Peter to go to the sea and cast a hook.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Peter should take the first fish he caught.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "In its mouth he would find a four drachma coin.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "Peter should give it to them for Jesus' tax and his own.",
+     "indices": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
       41,
       42,
       43,

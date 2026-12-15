@@ -8,7 +8,13 @@
    "scripture": "A Psalm of Asaph.",
    "lines": [
     {
-     "text": "The psalm’s title says, “A Psalm of Asaph.” — in Hebrew, “mizmôr leʾāsāp,” a song of Asaph. This is a cry after Jerusalem was ruined by enemies. It grieves, asks forgiveness, and leaves justice in God’s hands.",
+     "text": "Asaph was a leader of music in the temple.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "This is a psalm of Asaph.",
      "indices": [
       0,
       1,
@@ -25,7 +31,14 @@
    "scripture": "The nations, O God, have invaded Your inheritance; they have defiled Your holy temple and reduced Jerusalem to rubble.",
    "lines": [
     {
-     "text": "The psalm says, “The nations, O God, have invaded Your inheritance; they have defiled Your holy temple and reduced Jerusalem to rubble.” — in Hebrew, “ʾĕlōhîm bāʾû gôyim benaḥălātekā ṭimmeʾû ʾet-hêkal qodshekā śāmû ʾet-yerûshālaim leʿiyyîm,” O God, nations have come into Your inheritance; they defiled Your holy temple; they made Jerusalem heaps of ruins. The singer does not say “our land.” He says “Your inheritance,” “Your temple.” He brings the loss to God as God’s own loss.",
+     "text": "God's inheritance is His own land and people.",
+     "indices": [
+      6,
+      7
+     ]
+    },
+    {
+     "text": "The nations have invaded God's inheritance.",
      "indices": [
       0,
       1,
@@ -34,13 +47,35 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "To defile is to make dirty and unholy.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "They have defiled God's holy temple.",
+     "indices": [
       8,
       9,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Rubble is broken pieces of stone.",
+     "indices": [
+      18
+     ]
+    },
+    {
+     "text": "They have reduced Jerusalem to rubble.",
+     "indices": [
       14,
       15,
       16,
@@ -57,7 +92,13 @@
    "scripture": "They have given the corpses of Your servants as food to the birds of the air, the flesh of Your saints to the beasts of the earth.",
    "lines": [
     {
-     "text": "The psalm says, “They have given the corpses of Your servants as food to the birds of the air, the flesh of Your saints to the beasts of the earth.” — in Hebrew, “nātenû ʾet-niblat ʿăbādêkā maʾăkāl leʿôp hashshāmāyim beśar ḥăsîdêkā leḥaytô-ʾārets,” they gave the dead bodies of Your servants as food for the birds of the sky, the flesh of Your faithful ones to the wild animals. “Ḥăsîdîm” are the faithful, the loyal ones. Even the faithful died in the disaster. Their bodies were left unburied.",
+     "text": "Corpses are dead bodies.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "They have given the corpses of God's servants as food to the birds of the air.",
      "indices": [
       0,
       1,
@@ -74,7 +115,18 @@
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "Saints are God's holy people.",
+     "indices": [
+      20
+     ]
+    },
+    {
+     "text": "They gave the flesh of God's saints to the beasts of the earth.",
+     "indices": [
       16,
       17,
       18,
@@ -97,7 +149,7 @@
    "scripture": "They have poured out their blood like water all around Jerusalem, and there is no one to bury the dead.",
    "lines": [
     {
-     "text": "The psalm says, “They have poured out their blood like water all around Jerusalem, and there is no one to bury the dead.” — in Hebrew, “shāpekû dāmām kammayim sebîbôt yerûshālāim weʾên qôbēr,” they poured out their blood like water around Jerusalem, and there was none burying. Blood spilled like water: cheaply, everywhere. In that world, no burial was the last shame. The singer tells God plainly how bad it is.",
+     "text": "They have poured out their blood like water all around Jerusalem.",
      "indices": [
       0,
       1,
@@ -109,7 +161,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "There is no one to bury the dead.",
+     "indices": [
       11,
       12,
       13,
@@ -130,7 +187,13 @@
    "scripture": "We have become a reproach to our neighbors, a scorn and derision to those around us.",
    "lines": [
     {
-     "text": "The psalm says, “We have become a reproach to our neighbors, a scorn and derision to those around us.” — in Hebrew, “hāyînû ḥerpāh lishkēnênû laʿag wāqeles lisbîbôtênû,” we became a disgrace to our neighbors, mockery and scorn to those around us. Loss is one pain. Being laughed at is another. The people of God became a joke to the nations.",
+     "text": "A reproach is a thing people blame and shame.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "We have become a reproach to our neighbors.",
      "indices": [
       0,
       1,
@@ -139,7 +202,18 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Derision is mocking laughter.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "We are a scorn and derision to those around us.",
+     "indices": [
       8,
       9,
       10,
@@ -159,17 +233,34 @@
    "scripture": "How long, O LORD? Will You be angry forever? Will Your jealousy burn like fire?",
    "lines": [
     {
-     "text": "The psalm says, “How long, O LORD? Will You be angry forever? Will Your jealousy burn like fire?” — in Hebrew, “ʿad-māh yhwh teʾĕnap lānetsaḥ tibʿar kemô-ʾēsh qinʾātekā,” until when, LORD, will You be angry forever, will Your jealousy burn like fire? The singer knows the disaster came from God’s anger at their sin. He does not ask “why” but “how long.” He hopes the anger has an end. Compare “Why have You rejected us forever, O God?” (74:1).",
+     "text": "Asaph asked the LORD how long.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Asaph asked, \"Will You be angry forever?\"",
+     "indices": [
       4,
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "God's jealousy is His burning care for what belongs to Him.",
+     "indices": [
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Asaph asked, \"Will Your jealousy burn like fire?\"",
+     "indices": [
       9,
       10,
       11,
@@ -188,7 +279,25 @@
    "scripture": "Pour out Your wrath on the nations that do not acknowledge You, on the kingdoms that refuse to call on Your name, for they have devoured Jacob and devastated his homeland.",
    "lines": [
     {
-     "text": "The psalm says, “Pour out Your wrath on the nations that do not acknowledge You, on the kingdoms that refuse to call on Your name” — in Hebrew, “shepōk ḥămātekā ʾel-haggôyim ʾăsher lōʾ-yedāʿûkā weʿal mamlākôt ʾăsher beshimkā lōʾ qārāʾû,” pour Your fury on the nations that do not know You, and on the kingdoms that do not call on Your name. The singer does not take revenge himself. He asks God to judge. He leaves the sword in God’s hand.",
+     "text": "Wrath is God's strong anger against sin.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "Some nations do not acknowledge God.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Asaph asked God to pour out His wrath on those nations.",
      "indices": [
       0,
       1,
@@ -196,14 +305,12 @@
       3,
       4,
       5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
+      6
+     ]
+    },
+    {
+     "text": "Some kingdoms refuse to call on God's name.",
+     "indices": [
       14,
       15,
       16,
@@ -215,13 +322,32 @@
      ]
     },
     {
-     "text": "The psalm says, “for they have devoured Jacob and devastated his homeland.” — in Hebrew, “kî ʾākal ʾet-yaʿăqōb weʾet-nāwēhû hēshammû,” for he devoured Jacob, and his pasture they laid waste. “Nāweh” is a pasture, a home ground. The enemy ate Jacob like a beast eats sheep. The psalm gives God the reason, and lets Him decide.",
+     "text": "Asaph asked God to pour out His wrath on those kingdoms.",
+     "indices": [
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Jacob here means the people of Israel.",
+     "indices": [
+      26
+     ]
+    },
+    {
+     "text": "They have devoured Jacob.",
      "indices": [
       22,
       23,
       24,
       25,
-      26,
+      26
+     ]
+    },
+    {
+     "text": "They have devastated his homeland.",
+     "indices": [
       27,
       28,
       29,
@@ -237,7 +363,7 @@
    "scripture": "Do not hold past sins against us; let Your compassion come quickly, for we are brought low.",
    "lines": [
     {
-     "text": "The psalm says, “Do not hold past sins against us; let Your compassion come quickly, for we are brought low.” — in Hebrew, “ʾal-tizkor-lānû ʿăwōnōt rīʾshōnîm mahēr yeqaddemûnû raḥămêkā kî dallônû meʾōd,” do not remember against us the sins of former ones; hurry, let Your mercies meet us, for we were brought very low. “Rīʾshōnîm” can mean our earlier sins or our ancestors’ sins. The people own their sin. They do not claim to be innocent. They ask for mercy.",
+     "text": "Asaph asked God not to hold past sins against us.",
      "indices": [
       0,
       1,
@@ -245,12 +371,28 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Compassion is kind care for those who suffer.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "Asaph asked that God's compassion come quickly.",
+     "indices": [
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "We are brought low.",
+     "indices": [
       12,
       13,
       14,
@@ -267,23 +409,44 @@
    "scripture": "Help us, O God of our salvation, for the glory of Your name; deliver us and atone for our sins, for the sake of Your name.",
    "lines": [
     {
-     "text": "The psalm says, “Help us, O God of our salvation, for the glory of Your name; deliver us and atone for our sins, for the sake of Your name.” — in Hebrew, “ʿozrēnû ʾĕlōhê yishʿēnû ʿal-debar kebôd-shemekā wehatstsîlēnû wekappēr ʿal-ḥaṭṭōʾtênû lemaʿan shemekā,” help us, God of our salvation, for the glory of Your name; rescue us and cover our sins for Your name’s sake. Twice: “Your name.” They do not plead their own goodness. They plead God’s character. That is the safest ground for any sinner.",
+     "text": "God is the God of our salvation.",
      "indices": [
-      0,
-      1,
       2,
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Asaph asked God to help us for the glory of His name.",
+     "indices": [
+      0,
+      1,
       7,
       8,
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "Asaph asked God to deliver us.",
+     "indices": [
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "To atone means to cover and remove sin.",
+     "indices": [
+      16
+     ]
+    },
+    {
+     "text": "Asaph asked God to atone for our sins for the sake of His name.",
+     "indices": [
       15,
       16,
       17,
@@ -306,7 +469,7 @@
    "scripture": "Why should the nations ask, “Where is their God?” Before our eyes, make known among the nations Your vengeance for the bloodshed of Your servants.",
    "lines": [
     {
-     "text": "The psalm says, “Why should the nations ask, “Where is their God?”” — in Hebrew, “lāmmāh yōʾmerû haggôyim ʾayyēh ʾĕlōhêhem,” why should the nations say, Where is their God? The mockery is not only at Israel. It is at God. The singer cares about God’s honor more than his own.",
+     "text": "Asaph asked why the nations should ask, \"Where is their God?\"",
      "indices": [
       0,
       1,
@@ -320,11 +483,23 @@
      ]
     },
     {
-     "text": "The psalm says, “Before our eyes, make known among the nations Your vengeance for the bloodshed of Your servants.” — in Hebrew, “yiwwādaʿ baggôyim leʿênênû niqmat dam-ʿăbādêkā hashshāpûk,” let it be known among the nations before our eyes, the avenging of the poured-out blood of Your servants. Vengeance here is God’s to give, not man’s to take. The blood of His servants matters to Him.",
+     "text": "Vengeance is paying back a wrong.",
      "indices": [
-      9,
-      10,
-      11,
+      18
+     ]
+    },
+    {
+     "text": "The nations shed the blood of God's servants.",
+     "indices": [
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Asaph asked God to make known among the nations His vengeance for that bloodshed.",
+     "indices": [
       12,
       13,
       14,
@@ -339,6 +514,14 @@
       23,
       24
      ]
+    },
+    {
+     "text": "Asaph asked God to do it before our eyes.",
+     "indices": [
+      9,
+      10,
+      11
+     ]
     }
    ]
   },
@@ -349,7 +532,13 @@
    "scripture": "May the groans of the captives reach You; by the strength of Your arm preserve those condemned to death.",
    "lines": [
     {
-     "text": "The psalm says, “May the groans of the captives reach You; by the strength of Your arm preserve those condemned to death.” — in Hebrew, “tābôʾ lepānêkā ʾenqat ʾāsîr kegōdel zerôʿăkā hôtēr benê temûtāh,” let the groaning of the prisoner come before You; by the greatness of Your arm, keep alive the sons of death. Prisoners cannot pray long prayers. Sometimes all they have is a groan. God hears groans.",
+     "text": "Captives are people taken as prisoners.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "Asaph asked that the groans of the captives reach God.",
      "indices": [
       0,
       1,
@@ -358,7 +547,21 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Some are condemned to death.",
+     "indices": [
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Asaph asked God to preserve them by the strength of His arm.",
+     "indices": [
       8,
       9,
       10,
@@ -366,9 +569,7 @@
       12,
       13,
       14,
-      15,
-      16,
-      17
+      15
      ]
     }
    ]
@@ -380,17 +581,10 @@
    "scripture": "Pay back into the laps of our neighbors sevenfold the reproach they hurled at You, O Lord.",
    "lines": [
     {
-     "text": "The psalm says, “Pay back into the laps of our neighbors sevenfold the reproach they hurled at You, O Lord.” — in Hebrew, “wehāshēb lishkēnênû shibʿātayim ʾel-ḥêqām ḥerpātām ʾăsher ḥērepûkā ʾădōnāy,” and return to our neighbors sevenfold into their bosom their taunting with which they taunted You, Lord. The insult was against God, so the singer asks God to answer it. Seven is the number of fullness. He leaves the full reckoning to God.",
+     "text": "Our neighbors hurled reproach at the Lord.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
       6,
       7,
-      8,
       9,
       10,
       11,
@@ -399,6 +593,24 @@
       14,
       15,
       16
+     ]
+    },
+    {
+     "text": "Sevenfold means seven times as much.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "Asaph asked the Lord to pay it back into their laps sevenfold.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      8
      ]
     }
    ]
@@ -410,17 +622,27 @@
    "scripture": "Then we Your people, the sheep of Your pasture, will thank You forever; from generation to generation we will declare Your praise.",
    "lines": [
     {
-     "text": "The psalm says, “Then we Your people, the sheep of Your pasture, will thank You forever” — in Hebrew, “waʾănaḥnû ʿammekā wetsōʾn marʿîtekā nôdeh lekā leʿôlām,” and we, Your people and the flock of Your pasture, will give thanks to You forever. Even ruined, they are still His sheep. Compare “Why does Your anger smolder against the sheep of Your pasture?” (74:1).",
+     "text": "We are God's people.",
      "indices": [
-      0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "We are the sheep of God's pasture.",
+     "indices": [
       4,
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Then we will thank God forever.",
+     "indices": [
+      0,
       9,
       10,
       11,
@@ -428,7 +650,7 @@
      ]
     },
     {
-     "text": "The psalm says, “from generation to generation we will declare Your praise.” — in Hebrew, “ledōr wādōr nesappēr tehillātekā,” to generation and generation we will tell Your praise. The psalm ends where Psalm 78 began: telling God’s praise to the next generation. Grief ends in a promise to praise.",
+     "text": "From generation to generation we will declare God's praise.",
      "indices": [
       13,
       14,

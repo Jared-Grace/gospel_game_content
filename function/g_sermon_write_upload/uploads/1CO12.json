@@ -8,7 +8,7 @@
    "scripture": "Now about spiritual gifts, brothers, I do not want you to be uninformed.",
    "lines": [
     {
-     "text": "Paul writes, “Now about spiritual gifts, brothers” — in Greek, “now about the spiritual things”: gifts is added by the translation, and spiritual is the same word as “I could not address you as spiritual” (3:1). Readers differ: some say spiritual gifts; others say spiritual people. Now about begins a new matter, as in 7:1 and 8:1.",
+     "text": "Paul now speaks about spiritual gifts, brothers.",
      "indices": [
       0,
       1,
@@ -18,7 +18,7 @@
      ]
     },
     {
-     "text": "Paul writes, “I do not want you to be uninformed” — in Greek, the same words as “I do not want you to be unaware” (10:1).",
+     "text": "Paul does not want you to be uninformed, without knowledge.",
      "indices": [
       5,
       6,
@@ -39,7 +39,7 @@
    "scripture": "You know that when you were pagans, you were influenced and led astray to mute idols.",
    "lines": [
     {
-     "text": "Paul writes, “You know that when you were pagans” — in Greek, pagans is “nations, Gentiles,” the same word as “even among pagans” (5:1). They were pagans; they are no longer.",
+     "text": "You know that you were once pagans.",
      "indices": [
       0,
       1,
@@ -51,7 +51,13 @@
      ]
     },
     {
-     "text": "Paul writes, “you were influenced and led astray to mute idols” — in Greek, “you were led, being carried off,” two forms of one verb, and mute is “without a voice.” The idols could not speak, yet the pagans were led to them.",
+     "text": "Mute means unable to speak.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "You were influenced and led astray to mute idols.",
      "indices": [
       7,
       8,
@@ -73,7 +79,7 @@
    "scripture": "Therefore I inform you that no one who is speaking by the Spirit of God says, “Jesus be cursed,” and no one can say, “Jesus is Lord,” except by the Holy Spirit.",
    "lines": [
     {
-     "text": "Paul writes, “Therefore I inform you that no one who is speaking by the Spirit of God says, ‘Jesus be cursed’” — in Greek, by is “in,” Spirit of God is the same words as “no one knows the thoughts of God except the Spirit of God” (2:11), and be cursed is one word, “anathema,” a thing given over to God’s curse.",
+     "text": "No one speaking by the Spirit of God says, \"Jesus be cursed.\"",
      "indices": [
       0,
       1,
@@ -97,7 +103,7 @@
      ]
     },
     {
-     "text": "Paul writes, “and no one can say, ‘Jesus is Lord,’ except by the Holy Spirit” — in Greek, “Lord Jesus,” two words with no verb, and by is again “in.” To confess Jesus as Lord is the Holy Spirit’s work.",
+     "text": "No one can say, \"Jesus is Lord,\" except by the Holy Spirit.",
      "indices": [
       19,
       20,
@@ -123,7 +129,7 @@
    "scripture": "There are different gifts, but the same Spirit.",
    "lines": [
     {
-     "text": "Paul writes, “There are different gifts, but the same Spirit” — in Greek, different is “distributions, portions given out,” and gifts is “grace-gifts,” the same word as “each man has his own gift from God” (7:7). Many gifts are handed out; one Spirit gives them.",
+     "text": "There are different gifts, but the same Spirit.",
      "indices": [
       0,
       1,
@@ -144,7 +150,13 @@
    "scripture": "There are different ministries, but the same Lord.",
    "lines": [
     {
-     "text": "Paul writes, “There are different ministries, but the same Lord” — in Greek, different is the same word as in 12:4, and ministries is “services,” from the root of “They are servants through whom you believed” (3:5). Many ways of serving; one Lord is served.",
+     "text": "Ministries are ways of serving.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "There are different ministries, but the same Lord.",
      "indices": [
       0,
       1,
@@ -165,7 +177,7 @@
    "scripture": "There are different ways of working, but the same God works all things in all people.",
    "lines": [
     {
-     "text": "Paul writes, “There are different ways of working” — in Greek, ways of working is one word, “workings, things worked,” and different is the same word as in 12:4–5.",
+     "text": "There are different ways of working.",
      "indices": [
       0,
       1,
@@ -176,7 +188,7 @@
      ]
     },
     {
-     "text": "Paul writes, “but the same God works all things in all people” — in Greek, works is the verb of “workings,” and people is added by the translation: “in all.” Readers differ: some say in all people; others say in all things. Spirit, Lord and God are named in turn in 12:4–6, each the same one giving to many.",
+     "text": "The same God works all things in all people.",
      "indices": [
       6,
       7,
@@ -199,7 +211,13 @@
    "scripture": "Now to each one the manifestation of the Spirit is given for the common good.",
    "lines": [
     {
-     "text": "Paul writes, “Now to each one the manifestation of the Spirit is given” — in Greek, manifestation is “a showing, a making plain,” from the root of “to show which of you are approved” (11:19). Each one is given some showing of the Spirit.",
+     "text": "A manifestation is a showing.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "To each one the manifestation of the Spirit is given for the common good.",
      "indices": [
       0,
       1,
@@ -211,12 +229,7 @@
       7,
       8,
       9,
-      10
-     ]
-    },
-    {
-     "text": "Paul writes, “for the common good” — in Greek, “toward what helps”: common is added by the translation, and good is the same word as “not everything is beneficial” (6:12). The Spirit is shown in each one for what helps.",
-     "indices": [
+      10,
       11,
       12,
       13,
@@ -234,7 +247,7 @@
    "scripture": "To one there is given through the Spirit the message of wisdom, to another the message of knowledge by the same Spirit, to another faith by the same Spirit, to another gifts of healing by that one Spirit, to another the working of miracles, to another prophecy, to another distinguishing between spirits, to another speaking in various tongues, and to still another the interpretation of tongues.",
    "lines": [
     {
-     "text": "Paul writes, “To one there is given through the Spirit the message of wisdom, to another the message of knowledge by the same Spirit” — in Greek, message is “word,” and knowledge is the same word as “in all speech and all knowledge” (1:5). Wisdom and knowledge here are given as words to speak.",
+     "text": "To one the Spirit gives the message of wisdom.",
      "indices": [
       0,
       1,
@@ -247,7 +260,12 @@
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "To another the same Spirit gives the message of knowledge.",
+     "indices": [
       12,
       13,
       14,
@@ -261,7 +279,7 @@
      ]
     },
     {
-     "text": "Paul writes, “to another faith by the same Spirit, to another gifts of healing by that one Spirit” — faith here is given “to another,” so it is a gift to some; in Greek, gifts of healing is “grace-gifts of healings,” the word of 12:4, both plural.",
+     "text": "To another the same Spirit gives faith.",
      "indices": [
       22,
       23,
@@ -269,7 +287,12 @@
       25,
       26,
       27,
-      28,
+      28
+     ]
+    },
+    {
+     "text": "To another that one Spirit gives gifts of healing.",
+     "indices": [
       29,
       30,
       31,
@@ -282,21 +305,26 @@
      ]
     },
     {
-     "text": "Paul writes, “to another the working of miracles, to another prophecy” — in Greek, working is the same word as “ways of working” (12:6), and miracles is “powers,” deeds of power. Prophecy is the noun of “prays or prophesies” (11:4).",
+     "text": "To another the Spirit gives the working of miracles.",
      "indices": [
       38,
       39,
       40,
       41,
       42,
-      43,
+      43
+     ]
+    },
+    {
+     "text": "To another the Spirit gives prophecy.",
+     "indices": [
       44,
       45,
       46
      ]
     },
     {
-     "text": "Paul writes, “to another distinguishing between spirits” — in Greek, distinguishing is “discernings,” from the same root as “without recognizing the body” (11:29): telling which spirit is at work.",
+     "text": "To another the Spirit gives the ability to tell apart spirits.",
      "indices": [
       47,
       48,
@@ -306,18 +334,25 @@
      ]
     },
     {
-     "text": "Speaking in tongues is speech given by the Spirit. Readers differ: some say known human languages; others say speech of another kind.",
-     "indices": []
-    },
-    {
-     "text": "Paul writes, “to another speaking in various tongues, and to still another the interpretation of tongues” — in Greek, “kinds of tongues,” where tongue is also the word for language, and interpretation is “translation, explaining.” One speaks; another gives the meaning.",
+     "text": "To another the Spirit gives speaking in various tongues.",
      "indices": [
       52,
       53,
       54,
       55,
       56,
-      57,
+      57
+     ]
+    },
+    {
+     "text": "Interpretation means explaining what was said.",
+     "indices": [
+      63
+     ]
+    },
+    {
+     "text": "To still another the Spirit gives the interpretation of tongues.",
+     "indices": [
       58,
       59,
       60,
@@ -337,7 +372,7 @@
    "scripture": "All these are the work of one and the same Spirit, who apportions them to each one as He determines.",
    "lines": [
     {
-     "text": "Paul writes, “All these are the work of one and the same Spirit” — in Greek, “one and the same Spirit works all these”: work is the same verb as “the same God works all things” (12:6).",
+     "text": "All these are the work of one and the same Spirit.",
      "indices": [
       0,
       1,
@@ -353,7 +388,7 @@
      ]
     },
     {
-     "text": "Paul writes, “who apportions them to each one as He determines” — in Greek, apportions is the verb of “different” (12:4), “distributing,” and determines is “wills, purposes.” The Spirit chooses which gift each one receives.",
+     "text": "The Spirit apportions, hands out, them to each one as He decides.",
      "indices": [
       11,
       12,
@@ -375,7 +410,13 @@
    "scripture": "The body is a unit, though it is composed of many parts. And although its parts are many, they all form one body. So it is with Christ.",
    "lines": [
     {
-     "text": "Paul writes, “The body is a unit, though it is composed of many parts” — in Greek, “just as the body is one and has many members”: parts is “limbs, members,” the same word as “your bodies are members of Christ” (6:15).",
+     "text": "A unit is one whole thing.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "The body is a unit, though it is made of many parts.",
      "indices": [
       0,
       1,
@@ -392,7 +433,7 @@
      ]
     },
     {
-     "text": "Paul writes, “And although its parts are many, they all form one body” — in Greek, “all the members of the body, being many, are one body.” Many do not undo the one.",
+     "text": "Its parts are many, but they all form one body.",
      "indices": [
       12,
       13,
@@ -408,7 +449,7 @@
      ]
     },
     {
-     "text": "Paul writes, “So it is with Christ” — in Greek, “so also the Christ.” Paul does not say “so it is with the church”; he names Christ.",
+     "text": "So it is with Christ.",
      "indices": [
       23,
       24,
@@ -426,7 +467,7 @@
    "scripture": "For in one Spirit we were all baptized into one body, whether Jews or Greeks, slave or free, and we were all given one Spirit to drink.",
    "lines": [
     {
-     "text": "Paul writes, “For in one Spirit we were all baptized into one body” — in Greek, baptized into is the same words as “They were all baptized into Moses” (10:2). Readers differ: some say in one Spirit means by the Spirit; others say the Spirit is what they were baptized in. What is plain: one Spirit, one body, and all of them.",
+     "text": "In one Spirit we were all baptized into one body.",
      "indices": [
       0,
       1,
@@ -442,19 +483,24 @@
      ]
     },
     {
-     "text": "Paul writes, “whether Jews or Greeks, slave or free” — in Greek, free is “a free person,” and slave is the word of “he who was a slave when he was called” (7:22). These differences do not make two bodies.",
+     "text": "This is true whether Jews or Greeks.",
      "indices": [
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "This is true whether slave or free.",
+     "indices": [
       15,
       16,
       17
      ]
     },
     {
-     "text": "Paul writes, “and we were all given one Spirit to drink” — in Greek, “all were made to drink one Spirit,” a word for watering, giving drink. Every one of them drank, and it was one Spirit.",
+     "text": "We were all given one Spirit to drink.",
      "indices": [
       18,
       19,
@@ -476,7 +522,7 @@
    "scripture": "For the body does not consist of one part, but of many.",
    "lines": [
     {
-     "text": "Paul writes, “For the body does not consist of one part, but of many” — in Greek, “the body is not one member but many”: part is the same word as “many parts” (12:12). A body needs many members to be a body.",
+     "text": "The body is not made of one part, but of many.",
      "indices": [
       0,
       1,
@@ -501,7 +547,7 @@
    "scripture": "If the foot should say, “Because I am not a hand, I do not belong to the body,” that would not make it any less a part of the body.",
    "lines": [
     {
-     "text": "Paul writes, “If the foot should say, ‘Because I am not a hand, I do not belong to the body’” — in Greek, belong to is “am out of,” of the body. The foot compares itself with the hand and counts itself out.",
+     "text": "The foot may say, \"I am not a hand, so I do not belong to the body.\"",
      "indices": [
       0,
       1,
@@ -524,7 +570,7 @@
      ]
     },
     {
-     "text": "Paul writes, “that would not make it any less a part of the body” — in Greek, “not for this is it not of the body”: two “nots.” Saying it does not make it so; the foot is still of the body.",
+     "text": "That would not make it any less a part of the body.",
      "indices": [
       18,
       19,
@@ -549,7 +595,7 @@
    "scripture": "And if the ear should say, “Because I am not an eye, I do not belong to the body,” that would not make it any less a part of the body.",
    "lines": [
     {
-     "text": "Paul writes, “And if the ear should say, ‘Because I am not an eye, I do not belong to the body,’ that would not make it any less a part of the body” — in Greek, the same words as in 12:15, with ear and eye in place of foot and hand. Paul says it twice: no member is out because it is not another member.",
+     "text": "The ear may say, \"I am not an eye, so I do not belong to the body.\"",
      "indices": [
       0,
       1,
@@ -569,7 +615,12 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "That would not make it any less a part of the body.",
+     "indices": [
       19,
       20,
       21,
@@ -593,7 +644,7 @@
    "scripture": "If the whole body were an eye, where would the sense of hearing be? If the whole body were an ear, where would the sense of smell be?",
    "lines": [
     {
-     "text": "Paul asks, “If the whole body were an eye, where would the sense of hearing be?” — in Greek, sense of hearing is one word, “hearing.” A body all eye would not hear.",
+     "text": "If the whole body were an eye, where would the sense of hearing be?",
      "indices": [
       0,
       1,
@@ -612,7 +663,7 @@
      ]
     },
     {
-     "text": "Paul asks, “If the whole body were an ear, where would the sense of smell be?” — in Greek, “if the whole were hearing”: body and ear are both put in by the translation, and sense of smell is one word, “smelling.” Each member is needed for what the others cannot do.",
+     "text": "If the whole body were an ear, where would the sense of smell be?",
      "indices": [
       14,
       15,
@@ -639,7 +690,7 @@
    "scripture": "But in fact, God has arranged the members of the body, every one of them, according to His design.",
    "lines": [
     {
-     "text": "Paul writes, “But in fact, God has arranged the members of the body, every one of them, according to His design” — in Greek, arranged is “placed, set,” and His design is “as He willed.” Each member is where God set it, by His will, as the Spirit gives “as He determines” (12:11).",
+     "text": "God has arranged the members, the parts, of the body.",
      "indices": [
       0,
       1,
@@ -651,7 +702,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "God placed every one of them according to His design.",
+     "indices": [
       11,
       12,
       13,
@@ -671,7 +727,7 @@
    "scripture": "If they were all one part, where would the body be?",
    "lines": [
     {
-     "text": "Paul asks, “If they were all one part, where would the body be?” — in Greek, part is “member,” as in 12:14. A single member is not a body at all.",
+     "text": "If they were all one part, where would the body be?",
      "indices": [
       0,
       1,
@@ -695,7 +751,7 @@
    "scripture": "As it is, there are many parts, but one body.",
    "lines": [
     {
-     "text": "Paul writes, “As it is, there are many parts, but one body” — in Greek, “but now many members, yet one body,” with no verb. This is how God made it (12:18): many, and one.",
+     "text": "As it is, there are many parts, but one body.",
      "indices": [
       0,
       1,
@@ -718,7 +774,7 @@
    "scripture": "The eye cannot say to the hand, “I do not need you.” Nor can the head say to the feet, “I do not need you.”",
    "lines": [
     {
-     "text": "Paul writes, “The eye cannot say to the hand, ‘I do not need you’” — in Greek, “I have no need of you.” In 12:15–16 the lesser counted itself out; here the greater counts the other out.",
+     "text": "The eye cannot say to the hand, \"I do not need you.\"",
      "indices": [
       0,
       1,
@@ -735,7 +791,7 @@
      ]
     },
     {
-     "text": "Paul writes, “Nor can the head say to the feet, ‘I do not need you’” — in Greek, head is the same word as in 11:3, and the same “I have no need” again. Even the head needs the feet.",
+     "text": "The head cannot say to the feet, \"I do not need you.\"",
      "indices": [
       12,
       13,
@@ -764,7 +820,13 @@
    "scripture": "On the contrary, the parts of the body that seem to be weaker are indispensable, and the parts we consider less honorable, we treat with greater honor. And our unpresentable parts are treated with special modesty, whereas our presentable parts have no such need. But God has composed the body and has given greater honor to the parts that lacked it, so that there should be no division in the body, but that its members should have mutual concern for one another.",
    "lines": [
     {
-     "text": "Paul writes, “On the contrary, the parts of the body that seem to be weaker are indispensable” — in Greek, “much more,” seem is “are thought,” and weaker is the word of “We are weak” (4:10). Indispensable is “necessary.” The ones thought weak are needed most.",
+     "text": "Indispensable means needed so much you cannot do without it.",
+     "indices": [
+      14
+     ]
+    },
+    {
+     "text": "The parts of the body that seem weaker are indispensable.",
      "indices": [
       0,
       1,
@@ -784,7 +846,7 @@
      ]
     },
     {
-     "text": "Paul writes, “and the parts we consider less honorable, we treat with greater honor” — in Greek, less honorable is the word of “but we are dishonored” (4:10), and treat with is “put around,” as clothing is put on.",
+     "text": "We treat the parts we think less honorable with greater honor.",
      "indices": [
       15,
       16,
@@ -801,7 +863,7 @@
      ]
     },
     {
-     "text": "Paul writes, “And our unpresentable parts are treated with special modesty, whereas our presentable parts have no such need” — in Greek, unpresentable is “out of shape,” from the root of “acting inappropriately” (7:36), and modesty and presentable are “good shape.” The parts kept covered are given more care.",
+     "text": "Our unpresentable parts are treated with special modesty, with care to keep them covered.",
      "indices": [
       27,
       28,
@@ -811,7 +873,12 @@
       32,
       33,
       34,
-      35,
+      35
+     ]
+    },
+    {
+     "text": "Our presentable parts have no such need.",
+     "indices": [
       36,
       37,
       38,
@@ -823,14 +890,19 @@
      ]
     },
     {
-     "text": "Paul writes, “But God has composed the body and has given greater honor to the parts that lacked it” — in Greek, composed is “blended together, mixed,” and lacked is the word of “you do not lack any spiritual gift” (1:7). God Himself gives honor where it is lacking.",
+     "text": "God has composed, put together, the body.",
      "indices": [
       44,
       45,
       46,
       47,
       48,
-      49,
+      49
+     ]
+    },
+    {
+     "text": "God has given greater honor to the parts that lacked it.",
+     "indices": [
       50,
       51,
       52,
@@ -845,7 +917,7 @@
      ]
     },
     {
-     "text": "Paul writes, “so that there should be no division in the body, but that its members should have mutual concern for one another” — in Greek, division is the same word as “so that there may be no divisions among you” (1:10), and have concern is the same word as “The unmarried man is concerned about the work of the Lord” (7:32). God’s aim is members caring the same for each other.",
+     "text": "So there should be no division in the body.",
      "indices": [
       61,
       62,
@@ -856,7 +928,12 @@
       67,
       68,
       69,
-      70,
+      70
+     ]
+    },
+    {
+     "text": "Its members should have mutual concern, care, for one another.",
+     "indices": [
       71,
       72,
       73,
@@ -879,7 +956,7 @@
    "scripture": "If one part suffers, every part suffers with it; if one part is honored, every part rejoices with it.",
    "lines": [
     {
-     "text": "Paul writes, “If one part suffers, every part suffers with it” — in Greek, suffers with is one word, “co-suffers.” One member’s pain is every member’s pain.",
+     "text": "If one part suffers, every part suffers with it.",
      "indices": [
       0,
       1,
@@ -893,7 +970,7 @@
      ]
     },
     {
-     "text": "Paul writes, “if one part is honored, every part rejoices with it” — in Greek, honored is “glorified,” the verb of “Therefore glorify God with your body” (6:20), and rejoices with is one word, “co-rejoices.” One member’s honor is every member’s joy.",
+     "text": "If one part is honored, every part rejoices with it.",
      "indices": [
       9,
       10,
@@ -916,7 +993,7 @@
    "scripture": "Now you are the body of Christ, and each of you is a member of it.",
    "lines": [
     {
-     "text": "Paul writes, “Now you are the body of Christ” — in Greek, “you are body of Christ,” with no “the.” What was said of a body in 12:12–26 is said now of them.",
+     "text": "You are the body of Christ.",
      "indices": [
       0,
       1,
@@ -928,7 +1005,7 @@
      ]
     },
     {
-     "text": "Paul writes, “and each of you is a member of it” — in Greek, “and members, each in part”: each of you is “from a part,” and member is the same word as in 12:12. Each one is a member, and none is the whole.",
+     "text": "Each of you is a member, a part, of it.",
      "indices": [
       7,
       8,
@@ -950,7 +1027,7 @@
    "scripture": "And in the church God has appointed first of all apostles, second prophets, third teachers, then workers of miracles, and those with gifts of healing, helping, administration, and various tongues.",
    "lines": [
     {
-     "text": "Paul writes, “And in the church God has appointed first of all apostles, second prophets, third teachers” — in Greek, appointed is the same word as “God has arranged the members” (12:18). Only the first three are numbered; then the list goes on with “then.”",
+     "text": "In the church God has appointed first of all apostles.",
      "indices": [
       0,
       1,
@@ -962,20 +1039,41 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Prophets are people who speak messages from God.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "God has appointed second prophets.",
+     "indices": [
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "God has appointed third teachers.",
+     "indices": [
       13,
       14
      ]
     },
     {
-     "text": "Paul writes, “then workers of miracles, and those with gifts of healing” — in Greek, “then powers, then grace-gifts of healings”: workers of and those with are added by the translation, and the words are those of 12:9–10.",
+     "text": "Then God has appointed workers of miracles.",
      "indices": [
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "God has appointed those with gifts of healing.",
+     "indices": [
       19,
       20,
       21,
@@ -985,10 +1083,21 @@
      ]
     },
     {
-     "text": "Paul writes, “helping, administration, and various tongues” — in Greek, helping is “helps, taking hold to aid,” and administration is “steerings,” the work of a ship’s pilot, giving direction. These two are named only here in the list.",
+     "text": "Administration means leading and organizing.",
+     "indices": [
+      26
+     ]
+    },
+    {
+     "text": "God has appointed those with gifts of helping and administration.",
      "indices": [
       25,
-      26,
+      26
+     ]
+    },
+    {
+     "text": "God has appointed those with various tongues.",
+     "indices": [
       27,
       28,
       29
@@ -1003,17 +1112,32 @@
    "scripture": "Are all apostles? Are all prophets? Are all teachers? Do all work miracles?",
    "lines": [
     {
-     "text": "Paul asks, “Are all apostles? Are all prophets? Are all teachers? Do all work miracles?” — in Greek, each question begins with a word that expects the answer “no,” and work is added by the translation: “not all powers?” No one gift belongs to all, as no one member is the whole body (12:19).",
+     "text": "Are all apostles?",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "Are all prophets?",
+     "indices": [
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Are all teachers?",
+     "indices": [
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "Do all work miracles?",
+     "indices": [
       9,
       10,
       11,
@@ -1029,19 +1153,29 @@
    "scripture": "Do all have gifts of healing? Do all speak in tongues? Do all interpret?",
    "lines": [
     {
-     "text": "Paul asks, “Do all have gifts of healing? Do all speak in tongues? Do all interpret?” — in Greek, each again expects “no,” and interpret is the verb of “the interpretation of tongues” (12:10). Not all speak in tongues; Paul asks it plainly.",
+     "text": "Do all have gifts of healing?",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Do all speak in tongues?",
+     "indices": [
       6,
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Do all interpret?",
+     "indices": [
       11,
       12,
       13
@@ -1056,7 +1190,7 @@
    "scripture": "But eagerly desire the greater gifts. And now I will show you the most excellent way.",
    "lines": [
     {
-     "text": "Paul writes, “But eagerly desire the greater gifts” — in Greek, eagerly desire is “be zealous for,” and gifts is the same word as in 12:4.",
+     "text": "Eagerly desire the greater gifts.",
      "indices": [
       0,
       1,
@@ -1067,11 +1201,7 @@
      ]
     },
     {
-     "text": "Readers differ: most read “eagerly desire” as a command; others read the same form as a statement, “you are eagerly desiring,” spoken about what they already seek. What is plain: Paul has just asked whether all have every gift (12:29–30), and the answer was no.",
-     "indices": []
-    },
-    {
-     "text": "Paul writes, “And now I will show you the most excellent way” — in Greek, “and still, according to excess, I show you a way”: most excellent is “beyond measure, surpassing.” The way Paul shows is beyond measure.",
+     "text": "Now Paul will show you the most excellent way.",
      "indices": [
       6,
       7,

@@ -8,11 +8,8 @@
    "scripture": "For the choirmaster. A Psalm of the sons of Korah.",
    "lines": [
     {
-     "text": "The psalm’s title says, “For the choirmaster. A Psalm of the sons of Korah.” — in Hebrew, “lamnatstsēaḥ libnê-qōraḥ mizmôr,” for the leader, of the sons of Korah, a psalm. This psalm is a teaching song, like the wise sayings of the old teachers. Its subject is money and death.",
+     "text": "This is a psalm of the sons of Korah, a family of temple singers.",
      "indices": [
-      0,
-      1,
-      2,
       3,
       4,
       5,
@@ -20,6 +17,14 @@
       7,
       8,
       9
+     ]
+    },
+    {
+     "text": "It was given to the choirmaster, the leader of the singers.",
+     "indices": [
+      0,
+      1,
+      2
      ]
     }
    ]
@@ -32,13 +37,24 @@
    "scripture": "Hear this, all you peoples; listen, all inhabitants of the world, both low and high, rich and poor alike.",
    "lines": [
     {
-     "text": "The psalm says, “Hear this, all you peoples; listen, all inhabitants of the world” — in Hebrew, “shimʿû-zōʾt kol-hāʿammîm haʾăzînû kol-yōshbê ḥāled,” hear this, all the peoples; give ear, all who live in the passing world. Not just Israel. Everyone is called. “Ḥeled” is the world as a short lifespan, a world that passes. That fits the lesson to come.",
+     "text": "Hear this, all you peoples.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Inhabitants are those who live in a place.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "Listen, all inhabitants of the world.",
+     "indices": [
       5,
       6,
       7,
@@ -48,12 +64,17 @@
      ]
     },
     {
-     "text": "The psalm says, “both low and high, rich and poor alike.” — in Hebrew, “gam-benê ʾādām gam-benê-ʾîsh yaḥad ʿāshîr weʾebyôn,” both sons of Adam and sons of man, together, rich and needy. The two phrases are a pair: the common people and the important ones. The lesson is the same for the rich and the poor, because death is the same for both.",
+     "text": "Listen, both low and high.",
      "indices": [
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "Listen, rich and poor alike.",
+     "indices": [
       15,
       16,
       17,
@@ -69,13 +90,24 @@
    "scripture": "My mouth will impart wisdom, and the meditation of my heart will bring understanding.",
    "lines": [
     {
-     "text": "The psalm says, “My mouth will impart wisdom, and the meditation of my heart will bring understanding.” — in Hebrew, “pî yedabbēr ḥokmôt wehāgût libbî tebûnôt,” my mouth will speak wisdom, and the musing of my heart, understanding. Both words are plural, as if to say “deep wisdom.” The teacher has thought this through before he speaks.",
+     "text": "The psalmist's mouth will impart, give, wisdom.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Meditation is deep thinking.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "The meditation of his heart will bring understanding.",
+     "indices": [
       5,
       6,
       7,
@@ -97,7 +129,13 @@
    "scripture": "I will incline my ear to a proverb; I will express my riddle with the harp: Why should I fear in times of trouble, when wicked usurpers surround me?",
    "lines": [
     {
-     "text": "The psalm says, “I will incline my ear to a proverb; I will express my riddle with the harp” — in Hebrew, “ʾaṭṭeh lemāshāl ʾoznî ʾeftaḥ bekinnôr ḥîdātî,” I will bend my ear to a saying; I will open my riddle on the lyre. The teacher first listens himself, then sings. A “riddle” is a hard question. Here it is: why do the wicked rich seem to win?",
+     "text": "A proverb is a short wise saying.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "The psalmist will incline his ear to a proverb.",
      "indices": [
       0,
       1,
@@ -106,7 +144,18 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "A riddle is a puzzling saying.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "He will express his riddle with the harp.",
+     "indices": [
       8,
       9,
       10,
@@ -118,7 +167,23 @@
      ]
     },
     {
-     "text": "The psalm says, “Why should I fear in times of trouble, when wicked usurpers surround me?” — in Hebrew, “lāmmāh ʾîrāʾ bîmê rāʿ ʿăwōn ʿăqēbay yesûbbēnî,” why should I fear in evil days, when the guilt of those at my heels surrounds me? “ʿĂqēb” is the heel. These are people who trip others up to get ahead. The question answers itself: there is no need to fear them.",
+     "text": "Usurpers are people who take what is not theirs.",
+     "indices": [
+      26
+     ]
+    },
+    {
+     "text": "Wicked usurpers surround the psalmist.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "He asks, \"Why should I fear in times of trouble?\"",
      "indices": [
       16,
       17,
@@ -127,12 +192,7 @@
       20,
       21,
       22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28
+      23
      ]
     }
    ]
@@ -144,13 +204,18 @@
    "scripture": "They trust in their wealth and boast in their great riches.",
    "lines": [
     {
-     "text": "The psalm says, “They trust in their wealth and boast in their great riches.” — in Hebrew, “habbōṭeḥîm ʿal-ḥêlām ûbrōb ʿoshrām yithallālû,” those trusting in their means, and in the greatness of their riches they boast. Trusting in money is putting it where God belongs. Compare “Some trust in chariots and others in horses” (20:7). “Hālal,” to boast, is the root of “hallelujah”: they praise their money instead of God.",
+     "text": "They trust in their wealth.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "They boast in their great riches.",
+     "indices": [
       5,
       6,
       7,
@@ -168,7 +233,13 @@
    "scripture": "No man can possibly redeem his brother or pay his ransom to God.",
    "lines": [
     {
-     "text": "The psalm says, “No man can possibly redeem his brother or pay his ransom to God.” — in Hebrew, “ʾāḥ lōʾ-pādōh yifdeh ʾîsh lōʾ-yittēn lēʾlōhîm koprô,” a brother — no one can ever redeem him; he cannot give God his ransom. “Pādāh” is to buy someone free. “Kōfer” is the price paid for a life. Money can buy almost anything. It cannot buy a life back from death, not even a brother’s.",
+     "text": "To redeem is to buy back.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "No man can possibly redeem his brother.",
      "indices": [
       0,
       1,
@@ -176,7 +247,18 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "A ransom is a price paid to set someone free.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "No man can pay his brother's ransom to God.",
+     "indices": [
       7,
       8,
       9,
@@ -195,7 +277,7 @@
    "scripture": "For the redemption of his soul is costly, and never can payment suffice, that he should live on forever and not see decay.",
    "lines": [
     {
-     "text": "The psalm says, “For the redemption of his soul is costly, and never can payment suffice” — in Hebrew, “weyēqar pidyôn nafshām weḥādal leʿôlām,” the ransom of their life is too dear, and it ceases forever. The price is too high for anyone. Whoever tries must give up. A life is worth more than all the world’s money.",
+     "text": "The redemption of a man's soul is costly.",
      "indices": [
       0,
       1,
@@ -204,7 +286,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "No payment can ever suffice, be enough.",
+     "indices": [
       8,
       9,
       10,
@@ -213,7 +300,7 @@
      ]
     },
     {
-     "text": "The psalm says, “that he should live on forever and not see decay.” — in Hebrew, “wîḥî-ʿôd lāneṣaḥ lōʾ yirʾeh hashshāḥat,” that he should still live always, not seeing the pit. “Shaḥat” is the pit, the grave and its rotting. No amount of money keeps a man out of it. Compare “nor will You let Your Holy One see decay.” (16:10): only God can do that.",
+     "text": "No payment can make him live on forever and not see decay.",
      "indices": [
       13,
       14,
@@ -236,7 +323,7 @@
    "scripture": "For it is clear that wise men die, and the foolish and the senseless both perish and leave their wealth to others.",
    "lines": [
     {
-     "text": "The psalm says, “For it is clear that wise men die, and the foolish and the senseless both perish” — in Hebrew, “kî yirʾeh ḥăkāmîm yāmûtû yaḥad kesîl wābaʿar yōʾbēdû,” for one sees: the wise die; the fool and the brutish together perish. Anyone can see it. Death takes the wise and the foolish alike.",
+     "text": "It is clear that wise men die.",
      "indices": [
       0,
       1,
@@ -245,7 +332,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "The foolish and the senseless both perish.",
+     "indices": [
       8,
       9,
       10,
@@ -257,7 +349,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and leave their wealth to others.” — in Hebrew, “weʿāzebû laʾăḥērîm ḥêlām,” and they abandon their means to others. Compare “he heaps up riches not knowing who will haul them away.” (39:6). What they trusted in (49:6) goes to someone else.",
+     "text": "They leave their wealth to others.",
      "indices": [
       16,
       17,
@@ -276,14 +368,19 @@
    "scripture": "Their graves are their eternal homes— their dwellings for endless generations— even though their lands were their namesakes.",
    "lines": [
     {
-     "text": "The psalm says, “Their graves are their eternal homes, their dwellings for endless generations” — in Hebrew, “qirbām bāttêmô leʿôlām mishkenōtām ledōr wādōr,” their grave is their house forever, their dwelling from generation to generation. They built great houses. Their lasting house is the tomb.",
+     "text": "Their graves are their eternal homes.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Their graves are their dwellings for endless generations.",
+     "indices": [
       6,
       7,
       8,
@@ -292,11 +389,13 @@
      ]
     },
     {
-     "text": "Readers differ on the first word. The Hebrew text reads “qirbām,” “their inward thought”: “they think their houses will last forever.” The old Greek and others read “qibrām,” “their grave,” with two letters swapped. The BSB follows “graves.” Both make the same point: they hoped to last, and they did not.",
-     "indices": []
+     "text": "A namesake is something named after a person.",
+     "indices": [
+      17
+     ]
     },
     {
-     "text": "The psalm says, “even though their lands were their namesakes.” — in Hebrew, “qārʾû bishmôtām ʿălê ʾădāmôt,” they called lands by their own names. They named estates after themselves, to be remembered. The land is still there. They are not.",
+     "text": "This is so even though their lands were their namesakes.",
      "indices": [
       11,
       12,
@@ -316,7 +415,7 @@
    "scripture": "But a man, despite his wealth, cannot endure; he is like the beasts that perish.",
    "lines": [
     {
-     "text": "The psalm says, “But a man, despite his wealth, cannot endure” — in Hebrew, “weʾādām bîqār bal-yālîn,” but man in his honor does not lodge for long. “Lîn” is to stay the night. Riches and honor are only a night’s stay, not a home.",
+     "text": "Despite his wealth, a man cannot endure, cannot last.",
      "indices": [
       0,
       1,
@@ -329,7 +428,7 @@
      ]
     },
     {
-     "text": "The psalm says, “he is like the beasts that perish.” — in Hebrew, “nimshal kabbehēmôt nidmû,” he is compared to the cattle; they are silenced. In death, the rich man is no different from an animal. This is the refrain of the psalm; it comes back at the end (49:20).",
+     "text": "He is like the beasts that perish.",
      "indices": [
       8,
       9,
@@ -350,16 +449,16 @@
    "scripture": "This is the fate of the self-confident and their followers who endorse their sayings. Selah Like sheep they are destined for Sheol. Death will be their shepherd. The upright will rule them in the morning, and their form will decay in Sheol, far from their lofty abode.",
    "lines": [
     {
-     "text": "The psalm says, “This is the fate of the self-confident, and their followers who endorse their sayings.” — in Hebrew, “zeh darkām kesel lāmô weʾaḥărêhem befîhem yirtsû,” this is the way of those who have false confidence, and of those after them who approve their words. “Kesel” can mean confidence or folly; here it is foolish confidence. Those who admire the rich and repeat their sayings share their end.",
+     "text": "Some people are self confident, trusting in themselves.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Their followers endorse, approve, their sayings.",
+     "indices": [
       8,
       9,
       10,
@@ -370,13 +469,29 @@
      ]
     },
     {
-     "text": "\"Selah\" — in Hebrew, \"selāh,\" a pause. A pause before a dark picture.",
+     "text": "This is the fate of the self confident and their followers.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Selah is a pause in the song.",
      "indices": [
       15
      ]
     },
     {
-     "text": "The psalm says, “Like sheep they are destined for Sheol. Death will be their shepherd.” — in Hebrew, “kaṣṣōʾn lishʾôl shattû māwet yirʿēm,” like a flock they are set for Sheol; death shepherds them. Sheol is the place of the dead. A bitter picture: they would not have the LORD as shepherd, so death herds them. Compare “The LORD is my shepherd” (23:1).",
+     "text": "Sheol is the place of the dead.",
+     "indices": [
+      22
+     ]
+    },
+    {
+     "text": "Like sheep they are destined for Sheol.",
      "indices": [
       16,
       17,
@@ -384,7 +499,12 @@
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "Death will be their shepherd.",
+     "indices": [
       23,
       24,
       25,
@@ -393,7 +513,7 @@
      ]
     },
     {
-     "text": "The psalm says, “The upright will rule them in the morning” — in Hebrew, “wayyirdû bām yeshārîm labbōqer,” the upright will have dominion over them at morning. After the night of death comes a morning when things are set right. Those who were trampled will be over those who trampled them. Compare “but joy comes in the morning.” (30:5).",
+     "text": "The upright will rule them in the morning.",
      "indices": [
       28,
       29,
@@ -406,7 +526,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and their form will decay in Sheol, far from their lofty abode.” — in Hebrew, “wetsîrām leballôt sheʾôl mizzebul lô,” their form is for Sheol to wear away, far from its mansion. Their body wastes in the grave, far from the grand house they built. This line is hard in Hebrew, and translations vary.",
+     "text": "Their form will decay in Sheol.",
      "indices": [
       36,
       37,
@@ -414,7 +534,18 @@
       39,
       40,
       41,
-      42,
+      42
+     ]
+    },
+    {
+     "text": "An abode is a home.",
+     "indices": [
+      47
+     ]
+    },
+    {
+     "text": "They will be far from their lofty, high, abode.",
+     "indices": [
       43,
       44,
       45,
@@ -432,7 +563,7 @@
    "scripture": "But God will redeem my life from Sheol, for He will surely take me to Himself. Selah Do not be amazed when a man grows rich, when the splendor of his house increases.",
    "lines": [
     {
-     "text": "The psalm says, “But God will redeem my life from Sheol” — in Hebrew, “ʾak-ʾĕlōhîm yifdeh nafshî miyyad-sheʾôl,” surely God will ransom my soul from the hand of Sheol. This is the answer to the riddle. No man can pay the ransom (49:7). God can, and He will. The same verb “pādāh” as “You have redeemed me, O LORD, God of truth.” (31:5).",
+     "text": "God will redeem the psalmist's life from Sheol.",
      "indices": [
       0,
       1,
@@ -445,7 +576,7 @@
      ]
     },
     {
-     "text": "The psalm says, “for He will surely take me to Himself.” — in Hebrew, “kî yiqqāḥēnî,” for He will take me. The BSB adds “surely” and “to Himself” to make the sense clear. “Lāqaḥ” is to take, to receive. The rich can take nothing with them (49:17). The faithful are themselves taken by God.",
+     "text": "God will surely take the psalmist to Himself.",
      "indices": [
       8,
       9,
@@ -458,13 +589,13 @@
      ]
     },
     {
-     "text": "\"Selah\" — in Hebrew, \"selāh,\" a pause. A pause to take in the hope.",
+     "text": "Selah is a pause in the song.",
      "indices": [
       16
      ]
     },
     {
-     "text": "The psalm says, “Do not be amazed when a man grows rich, when the splendor of his house increases.” — in Hebrew, “ʾal-tîrāʾ kî-yaʿăshir ʾîsh kî-yirbeh kebôd bêtô,” do not fear when a man becomes rich, when the glory of his house grows. “Tîrāʾ” is usually “fear”; the BSB reads “be amazed.” Either way: do not be overawed by a rich man. It answers the question of 49:5.",
+     "text": "Do not be amazed when a man grows rich.",
      "indices": [
       17,
       18,
@@ -474,7 +605,12 @@
       22,
       23,
       24,
-      25,
+      25
+     ]
+    },
+    {
+     "text": "Do not be amazed when the splendor, the glory, of his house increases.",
+     "indices": [
       26,
       27,
       28,
@@ -493,7 +629,7 @@
    "scripture": "For when he dies, he will carry nothing away; his abundance will not follow him down.",
    "lines": [
     {
-     "text": "The psalm says, “For when he dies, he will carry nothing away” — in Hebrew, “kî lōʾ bemôtô yiqqaḥ hakkōl,” for in his death he will not take anything at all. The same verb as 49:15. God takes the faithful; the rich man takes nothing.",
+     "text": "When the rich man dies, he will carry nothing away.",
      "indices": [
       0,
       1,
@@ -507,7 +643,7 @@
      ]
     },
     {
-     "text": "The psalm says, “his abundance will not follow him down.” — in Hebrew, “lōʾ-yērēd ʾaḥărāyw kebôdô,” his glory will not go down after him. “Kābôd” is weight, honor, wealth — the same word as “splendor” in 49:16. All that weight stays above ground.",
+     "text": "His abundance will not follow him down.",
      "indices": [
       9,
       10,
@@ -528,7 +664,7 @@
    "scripture": "Though in his lifetime he blesses his soul— and men praise you when you prosper— he will join the generation of his fathers, who will never see the light of day.",
    "lines": [
     {
-     "text": "The psalm says, “Though in his lifetime he blesses his soul” — in Hebrew, “kî-nafshô beḥayyāyw yebārēk,” though in his life he blesses himself. He congratulates himself: “I have done well.”",
+     "text": "In his lifetime he blesses his soul.",
      "indices": [
       0,
       1,
@@ -541,7 +677,7 @@
      ]
     },
     {
-     "text": "The psalm says, “and men praise you when you prosper” — in Hebrew, “wyôdukā kî-têṭîb lāk,” and they praise you when you do well for yourself. The singer turns to the rich man directly. The world applauds success. But its praise cannot follow him either.",
+     "text": "Men praise you when you prosper.",
      "indices": [
       8,
       9,
@@ -553,7 +689,7 @@
      ]
     },
     {
-     "text": "The psalm says, “he will join the generation of his fathers, who will never see the light of day.” — in Hebrew, “tābôʾ ʿad-dôr ʾăbôtāyw ʿad-nēṣaḥ lōʾ yirʾû-ʾôr,” it will go to the generation of his fathers; never will they see light. He goes where his fathers went: into darkness. Compare the morning that comes for the upright (49:14).",
+     "text": "He will join the generation of his fathers.",
      "indices": [
       15,
       16,
@@ -562,7 +698,12 @@
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "His fathers will never see the light of day.",
+     "indices": [
       23,
       24,
       25,
@@ -582,7 +723,7 @@
    "scripture": "A man who has riches without understanding is like the beasts that perish.",
    "lines": [
     {
-     "text": "The psalm says, “A man who has riches without understanding is like the beasts that perish.” — in Hebrew, “ʾādām bîqār welōʾ yābîn nimshal kabbehēmôt nidmû,” a man in honor who does not understand is compared to the cattle; they are silenced. The refrain of 49:12 comes back with one change. There it was “cannot endure” (yālîn). Here it is “without understanding” (yābîn). Riches are not the problem. Riches without understanding are.",
+     "text": "A man who has riches without understanding is like the beasts that perish.",
      "indices": [
       0,
       1,

@@ -8,21 +8,42 @@
    "scripture": "The LORD reigns; let the nations tremble! He is enthroned above the cherubim; let the earth quake!",
    "lines": [
     {
-     "text": "The psalm says, “The LORD reigns; let the nations tremble! He is enthroned above the cherubim; let the earth quake!” — in Hebrew, “yhwh mālāk yirgezû ʿammîm yōshēb kerûbîm tānûṭ hāʾārets,” the LORD is King; let peoples shake; He sits on the cherubim; let the earth totter. The cherubim were the golden figures over the ark. God’s throne was pictured there, above them. The King of heaven chose to be present among His people.",
+     "text": "The LORD reigns.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "Let the nations tremble!",
+     "indices": [
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Cherubim are mighty angels.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "He is enthroned above the cherubim.",
+     "indices": [
       7,
       8,
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "Let the earth quake!",
+     "indices": [
       13,
       14,
       15,
@@ -38,14 +59,19 @@
    "scripture": "Great is the LORD in Zion; He is exalted above all the peoples.",
    "lines": [
     {
-     "text": "The psalm says, “Great is the LORD in Zion; He is exalted above all the peoples.” — in Hebrew, “yhwh betsiyyôn gādôl werām hûʾ ʿal-kol-hāʿammîm,” the LORD in Zion is great, and high is He over all the peoples. He lived among one people on one hill. Yet He ruled over all nations.",
+     "text": "The LORD is great in Zion, the city of God.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "He is exalted above all the peoples.",
+     "indices": [
       6,
       7,
       8,
@@ -64,7 +90,7 @@
    "scripture": "Let them praise Your great and awesome name— He is holy!",
    "lines": [
     {
-     "text": "The psalm says, “Let them praise Your great and awesome name He is holy!” — in Hebrew, “yôdû shimkā gādôl wenôrāʾ qādôsh hûʾ,” let them thank Your name, great and fearsome; holy is He. “Qādôsh hûʾ,” holy is He, comes back like a refrain in verses 3, 5 and 9. Holy means set apart, unlike anything else.",
+     "text": "Let them praise His great and awesome name.",
      "indices": [
       0,
       1,
@@ -73,7 +99,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "He is holy!",
+     "indices": [
       8,
       9,
       10
@@ -88,17 +119,27 @@
    "scripture": "The mighty King loves justice. You have established equity; You have exercised justice and righteousness in Jacob.",
    "lines": [
     {
-     "text": "The psalm says, “The mighty King loves justice. You have established equity; You have exercised justice and righteousness in Jacob.” — in Hebrew, “weʿōz melek mishpāṭ ʾāhēb ʾattāh kônantā mêshārîm mishpāṭ ûtsedāqāh beyaʿăqōb ʿāśîtā,” and the strength of a King who loves justice; You set up fairness; justice and righteousness in Jacob You did. Readers differ on the opening: “the King’s strength loves justice,” or “the strong King.” Either way, His power serves what is right.",
+     "text": "The mighty King loves justice.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "He has established equity, fairness.",
+     "indices": [
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "He has done justice and righteousness in Jacob.",
+     "indices": [
       9,
       10,
       11,
@@ -118,18 +159,34 @@
    "scripture": "Exalt the LORD our God, and worship at His footstool; He is holy!",
    "lines": [
     {
-     "text": "The psalm says, “Exalt the LORD our God, and worship at His footstool; He is holy!” — in Hebrew, “rômemû yhwh ʾĕlōhênû wehishtaḥăwû lahădōm raglāyw qādôsh hûʾ,” lift high the LORD our God and bow down at the stool of His feet; holy is He. The footstool likely meant the ark. Even the place for His feet was holy ground.",
+     "text": "Exalt the LORD our God.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "A footstool is a stool for the feet before a throne.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "Worship at His footstool.",
+     "indices": [
       5,
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "He is holy!",
+     "indices": [
       10,
       11,
       12
@@ -144,7 +201,7 @@
    "scripture": "Moses and Aaron were among His priests; Samuel was among those who called on His name. They called to the LORD and He answered.",
    "lines": [
     {
-     "text": "The psalm says, “Moses and Aaron were among His priests; Samuel was among those who called on His name. They called to the LORD and He answered.” — in Hebrew, “mōsheh weʾahărōn bekōhănāyw ûshemûʾēl beqōreʾê shemô qōrʾîm ʾel-yhwh wehûʾ yaʿănēm,” Moses and Aaron among His priests, and Samuel among those calling His name; they called to the LORD, and He answered them. These were men who prayed for the people. The holy God listened to them.",
+     "text": "Moses and Aaron were among His priests.",
      "indices": [
       0,
       1,
@@ -152,7 +209,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Samuel was among those who called on His name.",
+     "indices": [
       7,
       8,
       9,
@@ -161,12 +223,22 @@
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "They called to the LORD.",
+     "indices": [
       16,
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "The LORD answered them.",
+     "indices": [
       21,
       22,
       23
@@ -181,7 +253,7 @@
    "scripture": "He spoke to them from the pillar of cloud; they kept His decrees and the statutes He gave them.",
    "lines": [
     {
-     "text": "The psalm says, “He spoke to them from the pillar of cloud; they kept His decrees and the statutes He gave them.” — in Hebrew, “beʿammûd ʿānān yedabbēr ʾălêhem shāmerû ʿēdōtāyw weḥōq nātan-lāmô,” in a pillar of cloud He spoke to them; they kept His testimonies and the statute He gave them. God spoke, and they listened. Hearing and keeping went together.",
+     "text": "He spoke to them from the pillar of cloud.",
      "indices": [
       0,
       1,
@@ -191,11 +263,21 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "They kept His decrees, His commands.",
+     "indices": [
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "They kept the statutes, the laws, He gave them.",
+     "indices": [
       13,
       14,
       15,
@@ -213,7 +295,7 @@
    "scripture": "O LORD our God, You answered them. You were a forgiving God to them, yet an avenger of their misdeeds.",
    "lines": [
     {
-     "text": "The psalm says, “O LORD our God, You answered them. You were a forgiving God to them, yet an avenger of their misdeeds.” — in Hebrew, “yhwh ʾĕlōhênû ʾattāh ʿănîtām ʾēl nōśēʾ hāyîtā lāhem wenōqēm ʿal-ʿălîlôtām,” LORD our God, You answered them; a God who carries away sin You were to them, yet punishing their deeds. Readers differ on whose deeds: the leaders’ own, or the people’s sins they prayed about. God forgave, and still did not treat sin as nothing.",
+     "text": "The LORD our God answered them.",
      "indices": [
       0,
       1,
@@ -221,14 +303,24 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "He was a forgiving God to them.",
+     "indices": [
       7,
       8,
       9,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Yet He punished their misdeeds, their wrong acts.",
+     "indices": [
       14,
       15,
       16,
@@ -246,19 +338,29 @@
    "scripture": "Exalt the LORD our God and worship at His holy mountain, for the LORD our God is holy.",
    "lines": [
     {
-     "text": "The psalm says, “Exalt the LORD our God and worship at His holy mountain, for the LORD our God is holy.” — in Hebrew, “rômemû yhwh ʾĕlōhênû wehishtaḥăwû lehar qodshô kî-qādôsh yhwh ʾĕlōhênû,” lift high the LORD our God and bow at His holy mountain, for holy is the LORD our God. The refrain grows fuller at the end. He is not only holy. He is “our God.”",
+     "text": "Exalt the LORD our God.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Worship at His holy mountain.",
+     "indices": [
       5,
       6,
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "The LORD our God is holy.",
+     "indices": [
       11,
       12,
       13,

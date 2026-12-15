@@ -9,7 +9,7 @@
    "scripture": "Later, by the Sea of Tiberias, Jesus again revealed Himself to the disciples. He made Himself known in this way: Simon Peter, Thomas called Didymus, Nathanael from Cana in Galilee, the sons of Zebedee, and two other disciples were together.",
    "lines": [
     {
-     "text": "After these things, Jesus showed Himself again to the disciples by the Sea of Tiberias.",
+     "text": "Later, Jesus again revealed Himself to the disciples by the Sea of Tiberias.",
      "indices": [
       0,
       1,
@@ -27,15 +27,7 @@
      ]
     },
     {
-     "text": "Sea of Tiberias — another name for the Sea of Galilee.",
-     "indices": [
-      3,
-      4,
-      5
-     ]
-    },
-    {
-     "text": "This is how Jesus showed Himself.",
+     "text": "This is how He made Himself known.",
      "indices": [
       13,
       14,
@@ -47,29 +39,49 @@
      ]
     },
     {
-     "text": "Simon Peter, Thomas called Didymus, and Nathanael from Cana in Galilee were together.",
+     "text": "Some disciples were together.",
      "indices": [
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
       38,
       39
      ]
     },
     {
-     "text": "The sons of Zebedee and two other disciples of Jesus were there too.",
+     "text": "Simon Peter was there.",
+     "indices": [
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Thomas called Didymus was there.",
+     "indices": [
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Nathanael from Cana in Galilee was there.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "The sons of Zebedee were there.",
      "indices": [
       30,
       31,
       32,
-      33,
+      33
+     ]
+    },
+    {
+     "text": "Two other disciples were there.",
+     "indices": [
       34,
       35,
       36,
@@ -85,7 +97,7 @@
    "scripture": "Simon Peter told them, “I am going fishing.” “We will go with you,” they said. So they went out and got into the boat, but caught nothing that night.",
    "lines": [
     {
-     "text": "Simon Peter said to the other disciples, “I am going fishing.”",
+     "text": "Simon Peter told them, \"I am going fishing.\"",
      "indices": [
       0,
       1,
@@ -98,7 +110,7 @@
      ]
     },
     {
-     "text": "The other disciples said to Simon Peter, “We are coming with you too.”",
+     "text": "They said, \"We will go with you.\"",
      "indices": [
       8,
       9,
@@ -110,7 +122,7 @@
      ]
     },
     {
-     "text": "The disciples went out and got into the boat.",
+     "text": "They went out and got into the boat.",
      "indices": [
       15,
       16,
@@ -124,7 +136,7 @@
      ]
     },
     {
-     "text": "That night the disciples caught nothing.",
+     "text": "They caught nothing that night.",
      "indices": [
       24,
       25,
@@ -142,7 +154,7 @@
    "scripture": "Early in the morning, Jesus stood on the shore, but the disciples did not recognize that it was Jesus.",
    "lines": [
     {
-     "text": "As morning was coming, Jesus stood on the shore.",
+     "text": "Early in the morning, Jesus stood on the shore.",
      "indices": [
       0,
       1,
@@ -156,7 +168,7 @@
      ]
     },
     {
-     "text": "But the disciples did not know that it was Jesus.",
+     "text": "The disciples did not recognize that it was Jesus.",
      "indices": [
       9,
       10,
@@ -179,7 +191,7 @@
    "scripture": "So He called out to them, “Children, do you have any fish?” “No,” they answered.",
    "lines": [
     {
-     "text": "Jesus said to the disciples, “Children, you do not have any fish to eat, do you?”",
+     "text": "Jesus called out to them, \"Children, do you have any fish?\"",
      "indices": [
       0,
       1,
@@ -196,18 +208,11 @@
      ]
     },
     {
-     "text": "The disciples answered Jesus, “No.”",
+     "text": "They answered, \"No.\"",
      "indices": [
       12,
       13,
       14
-     ]
-    },
-    {
-     "text": "The way Jesus asked in Greek expected the answer “No”.",
-     "indices": [
-      7,
-      10
      ]
     }
    ]
@@ -219,7 +224,7 @@
    "scripture": "He told them, “Cast the net on the right side of the boat, and you will find some.” So they cast it there, and they were unable to haul it in because of the great number of fish.",
    "lines": [
     {
-     "text": "Jesus said to the disciples, “Throw the net on the right side of the boat, and you will find some.”",
+     "text": "Jesus told them, \"Cast the net on the right side of the boat.\"",
      "indices": [
       0,
       1,
@@ -233,7 +238,12 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "Jesus said, \"You will find some.\"",
+     "indices": [
       13,
       14,
       15,
@@ -242,7 +252,7 @@
      ]
     },
     {
-     "text": "So the disciples threw the net.",
+     "text": "They cast the net there.",
      "indices": [
       18,
       19,
@@ -252,7 +262,7 @@
      ]
     },
     {
-     "text": "The disciples were no longer able to pull the net in, because of the great number of fish.",
+     "text": "They were unable to haul it in, to pull it in.",
      "indices": [
       23,
       24,
@@ -261,7 +271,12 @@
       27,
       28,
       29,
-      30,
+      30
+     ]
+    },
+    {
+     "text": "There was a great number of fish.",
+     "indices": [
       31,
       32,
       33,
@@ -269,13 +284,6 @@
       35,
       36,
       37
-     ]
-    },
-    {
-     "text": "All night without Jesus, the disciples caught nothing, and at one word from Jesus the net was full.",
-     "indices": [
-      16,
-      35
      ]
     }
    ]
@@ -287,7 +295,7 @@
    "scripture": "Then the disciple whom Jesus loved said to Peter, “It is the Lord!” As soon as Simon Peter heard that it was the Lord, he put on his outer garment (for he had removed it) and jumped into the sea.",
    "lines": [
     {
-     "text": "The disciple whom Jesus loved said to Peter, “It is the Lord!”",
+     "text": "The disciple whom Jesus loved said to Peter, \"It is the Lord!\"",
      "indices": [
       0,
       1,
@@ -321,14 +329,8 @@
      ]
     },
     {
-     "text": "Simon Peter had stripped down for work, so Simon Peter tied the outer garment around himself.",
+     "text": "Peter had taken off his outer garment, his coat.",
      "indices": [
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
       30,
       31,
       32,
@@ -337,20 +339,24 @@
      ]
     },
     {
-     "text": "Then Simon Peter threw himself into the sea.",
+     "text": "Peter put on his outer garment.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Peter jumped into the sea.",
      "indices": [
       35,
       36,
       37,
       38,
       39
-     ]
-    },
-    {
-     "text": "The disciple whom Jesus loved recognized Jesus first, and Simon Peter was the first to go to Jesus.",
-     "indices": [
-      2,
-      36
      ]
     }
    ]
@@ -362,7 +368,7 @@
    "scripture": "The other disciples came ashore in the boat. They dragged in the net full of fish, for they were not far from land, only about a hundred yards.",
    "lines": [
     {
-     "text": "The other disciples came in the small boat, dragging the net full of fish.",
+     "text": "The other disciples came ashore, to land, in the boat.",
      "indices": [
       0,
       1,
@@ -371,7 +377,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "They dragged in the net full of fish.",
+     "indices": [
       8,
       9,
       10,
@@ -383,7 +394,7 @@
      ]
     },
     {
-     "text": "The disciples were not far from land, only about two hundred cubits, around ninety meters.",
+     "text": "They were not far from land, only about a hundred yards.",
      "indices": [
       16,
       17,
@@ -398,12 +409,6 @@
       26,
       27
      ]
-    },
-    {
-     "text": "Cubit — a length from the elbow to the fingertip.",
-     "indices": [
-      27
-     ]
     }
    ]
   },
@@ -414,42 +419,33 @@
    "scripture": "When they landed, they saw a charcoal fire there with fish on it, and some bread.",
    "lines": [
     {
-     "text": "When the disciples got out onto the land, the disciples saw a charcoal fire laid there.",
+     "text": "They landed.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "They saw a charcoal fire there with fish on it.",
+     "indices": [
       3,
       4,
       5,
       6,
       7,
-      8
-     ]
-    },
-    {
-     "text": "Fish was lying on the fire, and there was bread.",
-     "indices": [
+      8,
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "They saw some bread.",
+     "indices": [
       13,
       14,
-      15
-     ]
-    },
-    {
-     "text": "Peter had denied Jesus beside a charcoal fire, and now Jesus met Peter beside a charcoal fire.",
-     "indices": [
-      6,
-      7
-     ]
-    },
-    {
-     "text": "Jesus had breakfast ready before the disciples brought anything.",
-     "indices": [
-      10,
       15
      ]
     }
@@ -462,7 +458,7 @@
    "scripture": "Jesus told them, “Bring some of the fish you have just caught.”",
    "lines": [
     {
-     "text": "Jesus said to the disciples, “Bring some of the fish you caught just now.”",
+     "text": "Jesus told them, \"Bring some of the fish you have just caught.\"",
      "indices": [
       0,
       1,
@@ -477,13 +473,6 @@
       10,
       11
      ]
-    },
-    {
-     "text": "Jesus gave the catch, and Jesus let the disciples bring part of it to the meal.",
-     "indices": [
-      3,
-      11
-     ]
     }
    ]
   },
@@ -494,13 +483,18 @@
    "scripture": "So Simon Peter went aboard and dragged the net ashore. It was full of large fish, 153, but even with so many, the net was not torn.",
    "lines": [
     {
-     "text": "So Simon Peter went up and dragged the net to land.",
+     "text": "Simon Peter went aboard the boat.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Peter dragged the net ashore.",
+     "indices": [
       5,
       6,
       7,
@@ -509,7 +503,7 @@
      ]
     },
     {
-     "text": "The net was full of large fish, one hundred fifty-three of them.",
+     "text": "The net was full of large fish, 153 of them.",
      "indices": [
       10,
       11,
@@ -521,7 +515,7 @@
      ]
     },
     {
-     "text": "Even with so many fish, the net was not torn.",
+     "text": "Even with so many, the net was not torn.",
      "indices": [
       17,
       18,
@@ -534,12 +528,6 @@
       25,
       26
      ]
-    },
-    {
-     "text": "Some read the number one hundred fifty-three as a picture of people from every nation gathered in.",
-     "indices": [
-      16
-     ]
     }
    ]
   },
@@ -550,7 +538,7 @@
    "scripture": "“Come, have breakfast,” Jesus said to them. None of the disciples dared to ask Him, “Who are You?” They knew it was the Lord.",
    "lines": [
     {
-     "text": "Jesus said to the disciples, “Come, have breakfast.”",
+     "text": "Jesus said to them, \"Come, have breakfast.\"",
      "indices": [
       0,
       1,
@@ -562,7 +550,7 @@
      ]
     },
     {
-     "text": "None of the disciples dared to ask Jesus, “Who are You?”",
+     "text": "None of the disciples dared to ask Him, \"Who are You?\"",
      "indices": [
       7,
       8,
@@ -578,7 +566,7 @@
      ]
     },
     {
-     "text": "The disciples knew that it was the Lord.",
+     "text": "They knew it was the Lord.",
      "indices": [
       18,
       19,
@@ -597,14 +585,19 @@
    "scripture": "Jesus came and took the bread and gave it to them, and He did the same with the fish.",
    "lines": [
     {
-     "text": "Jesus came, took the bread, and gave it to the disciples.",
+     "text": "Jesus came and took the bread.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Jesus gave the bread to them.",
+     "indices": [
       6,
       7,
       8,
@@ -613,7 +606,7 @@
      ]
     },
     {
-     "text": "Jesus gave the disciples the fish in the same way.",
+     "text": "Jesus did the same with the fish.",
      "indices": [
       11,
       12,
@@ -623,20 +616,6 @@
       16,
       17,
       18
-     ]
-    },
-    {
-     "text": "Jesus once fed a great crowd with bread and fish, and here the risen Jesus fed the disciples with bread and fish.",
-     "indices": [
-      5,
-      18
-     ]
-    },
-    {
-     "text": "The risen Lord served the disciples with His own hands.",
-     "indices": [
-      3,
-      7
      ]
     }
    ]
@@ -648,13 +627,55 @@
    "scripture": "This was now the third time that Jesus appeared to the disciples after He was raised from the dead.",
    "lines": [
     {
-     "text": "This was now the third time Jesus showed Himself to the disciples after being raised from the dead.",
+     "text": "Jesus was raised from the dead.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "This was now the third time Jesus appeared to the disciples after that.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "When they had finished eating, Jesus asked Simon Peter, “Simon son of John, do you love Me more than these?” “Yes, Lord,” he answered, “You know I love You.” Jesus replied, “Feed My lambs.”",
+   "lines": [
+    {
+     "text": "They had finished eating.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Jesus asked Simon Peter, \"Simon son of John, do you love Me more than these?\"",
+     "indices": [
       5,
       6,
       7,
@@ -668,57 +689,12 @@
       15,
       16,
       17,
-      18
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "15"
-   ],
-   "scripture": "When they had finished eating, Jesus asked Simon Peter, “Simon son of John, do you love Me more than these?” “Yes, Lord,” he answered, “You know I love You.” Jesus replied, “Feed My lambs.”",
-   "lines": [
-    {
-     "text": "When the disciples had eaten breakfast, Jesus spoke to Simon Peter.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8
-     ]
-    },
-    {
-     "text": "Jesus said, “Simon, son of John, do you love Me more than these?”",
-     "indices": [
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
       18,
       19
      ]
     },
     {
-     "text": "Some read “more than these” as more than the other disciples love Jesus, and some read it as more than the boat and the nets.",
-     "indices": [
-      17,
-      18,
-      19
-     ]
-    },
-    {
-     "text": "Simon Peter said, “Yes, Lord, You know that I love You.”",
+     "text": "Peter answered, \"Yes, Lord, You know I love You.\"",
      "indices": [
       20,
       21,
@@ -732,21 +708,7 @@
      ]
     },
     {
-     "text": "Jesus used one Greek word for love, and Simon Peter answered with another.",
-     "indices": [
-      15,
-      27
-     ]
-    },
-    {
-     "text": "Some read a difference between the two words, and some read them as meaning the same.",
-     "indices": [
-      15,
-      27
-     ]
-    },
-    {
-     "text": "Jesus said to Simon Peter, “Feed My lambs.”",
+     "text": "Jesus replied, \"Feed My lambs.\"",
      "indices": [
       29,
       30,
@@ -764,7 +726,7 @@
    "scripture": "Jesus asked a second time, “Simon son of John, do you love Me?” “Yes, Lord,” he answered, “You know I love You.” Jesus told him, “Shepherd My sheep.”",
    "lines": [
     {
-     "text": "Jesus said to Simon Peter again, a second time, “Simon, son of John, do you love Me?”",
+     "text": "Jesus asked a second time, \"Simon son of John, do you love Me?\"",
      "indices": [
       0,
       1,
@@ -782,7 +744,7 @@
      ]
     },
     {
-     "text": "Simon Peter said, “Yes, Lord, You know that I love You.”",
+     "text": "Peter answered, \"Yes, Lord, You know I love You.\"",
      "indices": [
       13,
       14,
@@ -796,19 +758,12 @@
      ]
     },
     {
-     "text": "Jesus said to Simon Peter, “Shepherd My sheep.”",
+     "text": "Jesus told him, \"Shepherd My sheep,\" care for My sheep.",
      "indices": [
       22,
       23,
       24,
       25,
-      26,
-      27
-     ]
-    },
-    {
-     "text": "The sheep still belong to Jesus, and Simon Peter was given the care of the sheep.",
-     "indices": [
       26,
       27
      ]
@@ -822,7 +777,7 @@
    "scripture": "Jesus asked a third time, “Simon son of John, do you love Me?” Peter was deeply hurt that Jesus had asked him a third time, “Do you love Me?” “Lord, You know all things,” he replied. “You know I love You.” Jesus said to him, “Feed My sheep.",
    "lines": [
     {
-     "text": "Jesus said to Simon Peter the third time, “Simon, son of John, do you love Me?”",
+     "text": "Jesus asked a third time, \"Simon son of John, do you love Me?\"",
      "indices": [
       0,
       1,
@@ -840,13 +795,7 @@
      ]
     },
     {
-     "text": "This third time, Jesus used the same word for love that Simon Peter had used.",
-     "indices": [
-      11
-     ]
-    },
-    {
-     "text": "Peter was grieved because Jesus asked Peter the third time, “Do you love Me?”",
+     "text": "Peter was deeply hurt that Jesus had asked him a third time.",
      "indices": [
       13,
       14,
@@ -867,7 +816,7 @@
      ]
     },
     {
-     "text": "Peter said to Jesus, “Lord, You know all things; You know that I love You.”",
+     "text": "Peter replied, \"Lord, You know all things.\"",
      "indices": [
       29,
       30,
@@ -875,7 +824,12 @@
       32,
       33,
       34,
-      35,
+      35
+     ]
+    },
+    {
+     "text": "Peter said, \"You know I love You.\"",
+     "indices": [
       36,
       37,
       38,
@@ -884,27 +838,12 @@
      ]
     },
     {
-     "text": "Jesus said to Peter, “Feed My sheep.”",
+     "text": "Jesus said to him, \"Feed My sheep.\"",
      "indices": [
       41,
       42,
       43,
       44,
-      45,
-      46,
-      47
-     ]
-    },
-    {
-     "text": "Peter had denied Jesus three times, and Jesus let Peter say “I love You” three times.",
-     "indices": [
-      3,
-      39
-     ]
-    },
-    {
-     "text": "Jesus did not cast Peter off, but restored Peter and gave Peter work to do.",
-     "indices": [
       45,
       46,
       47
@@ -919,20 +858,30 @@
    "scripture": "Truly, truly, I tell you, when you were young, you dressed yourself and walked where you wanted; but when you are old, you will stretch out your hands, and someone else will dress you and lead you where you do not want to go.”",
    "lines": [
     {
-     "text": "Jesus said to Peter, “Truly, truly, I tell you: when you were younger, you used to tie your own belt and walk wherever you wanted.”",
+     "text": "Jesus said, \"Truly, truly, I tell you.\"",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "When Peter was young, he dressed himself.",
+     "indices": [
       5,
       6,
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "When Peter was young, he walked where he wanted.",
+     "indices": [
       12,
       13,
       14,
@@ -941,7 +890,7 @@
      ]
     },
     {
-     "text": "Jesus said, “When you grow old, you will stretch out your hands.”",
+     "text": "When Peter is old, he will stretch out his hands.",
      "indices": [
       17,
       18,
@@ -957,14 +906,19 @@
      ]
     },
     {
-     "text": "Jesus said, “Someone else will tie you and carry you where you do not want to go.”",
+     "text": "Someone else will dress him.",
      "indices": [
       28,
       29,
       30,
       31,
       32,
-      33,
+      33
+     ]
+    },
+    {
+     "text": "Someone else will lead him where he does not want to go.",
+     "indices": [
       34,
       35,
       36,
@@ -976,15 +930,6 @@
       42,
       43
      ]
-    },
-    {
-     "text": "Some read “stretch out your hands” as a picture of crucifixion.",
-     "indices": [
-      24,
-      25,
-      26,
-      27
-     ]
     }
    ]
   },
@@ -995,7 +940,7 @@
    "scripture": "Jesus said this to indicate the kind of death by which Peter would glorify God. And after He had said this, He told him, “Follow Me.”",
    "lines": [
     {
-     "text": "Jesus said this to show by what kind of death Peter would glorify God.",
+     "text": "Jesus said this to show the kind of death by which Peter would glorify God.",
      "indices": [
       0,
       1,
@@ -1015,7 +960,7 @@
      ]
     },
     {
-     "text": "After saying this, Jesus said to Peter, “Keep following Me.”",
+     "text": "Then Jesus told Peter, \"Follow Me.\"",
      "indices": [
       15,
       16,
@@ -1029,20 +974,6 @@
       24,
       25
      ]
-    },
-    {
-     "text": "“Follow” is present tense: keep on following.",
-     "indices": [
-      24
-     ]
-    },
-    {
-     "text": "Even the death of a faithful servant can bring glory to God.",
-     "indices": [
-      8,
-      13,
-      14
-     ]
     }
    ]
   },
@@ -1053,10 +984,15 @@
    "scripture": "Peter turned and saw the disciple whom Jesus loved following them. He was the one who had leaned back against Jesus at the supper to ask, “Lord, who is going to betray You?”",
    "lines": [
     {
-     "text": "Peter turned and saw the disciple whom Jesus loved following.",
+     "text": "Peter turned.",
      "indices": [
       0,
-      1,
+      1
+     ]
+    },
+    {
+     "text": "Peter saw the disciple whom Jesus loved following them.",
+     "indices": [
       2,
       3,
       4,
@@ -1069,7 +1005,7 @@
      ]
     },
     {
-     "text": "This was the disciple who had leaned back on the chest of Jesus at the supper.",
+     "text": "At the supper, that disciple had leaned back against Jesus.",
      "indices": [
       11,
       12,
@@ -1087,7 +1023,7 @@
      ]
     },
     {
-     "text": "At the supper, this disciple had asked Jesus, “Lord, who is the one handing You over?”",
+     "text": "He had asked, \"Lord, who is going to betray You?\"",
      "indices": [
       24,
       25,
@@ -1109,7 +1045,7 @@
    "scripture": "When Peter saw him, he asked, “Lord, what about him?”",
    "lines": [
     {
-     "text": "Peter saw the disciple whom Jesus loved.",
+     "text": "Peter saw him.",
      "indices": [
       0,
       1,
@@ -1118,7 +1054,7 @@
      ]
     },
     {
-     "text": "Peter said to Jesus, “Lord, what about this disciple?”",
+     "text": "Peter asked, \"Lord, what about him?\"",
      "indices": [
       4,
       5,
@@ -1137,7 +1073,7 @@
    "scripture": "Jesus answered, “If I want him to remain until I return, what is that to you? You follow Me!”",
    "lines": [
     {
-     "text": "Jesus said to Peter, “If I want this disciple to stay until I come, what is that to you?”",
+     "text": "Jesus answered, \"If I want him to remain until I return, what is that to you?\"",
      "indices": [
       0,
       1,
@@ -1158,19 +1094,11 @@
      ]
     },
     {
-     "text": "Jesus said to Peter, “You keep following Me.”",
+     "text": "Jesus said, \"You follow Me!\"",
      "indices": [
       16,
       17,
       18
-     ]
-    },
-    {
-     "text": "Each disciple is called to follow Jesus, not to compare one path with another.",
-     "indices": [
-      11,
-      16,
-      17
      ]
     }
    ]
@@ -1182,7 +1110,7 @@
    "scripture": "Because of this, the rumor spread among the brothers that this disciple would not die. However, Jesus did not say that he would not die, but only, “If I want him to remain until I return, what is that to you?”",
    "lines": [
     {
-     "text": "So the saying went out among the brothers and sisters that this disciple would not die.",
+     "text": "A rumor, a story passed around, spread among the brothers.",
      "indices": [
       0,
       1,
@@ -1192,7 +1120,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "The rumor said this disciple would not die.",
+     "indices": [
       9,
       10,
       11,
@@ -1202,7 +1135,7 @@
      ]
     },
     {
-     "text": "But Jesus did not say to Peter that this disciple would not die.",
+     "text": "But Jesus did not say that he would not die.",
      "indices": [
       15,
       16,
@@ -1217,7 +1150,7 @@
      ]
     },
     {
-     "text": "Jesus only said, “If I want this disciple to stay until I come, what is that to you?”",
+     "text": "Jesus only said, \"If I want him to remain until I return, what is that to you?\"",
      "indices": [
       25,
       26,
@@ -1236,14 +1169,6 @@
       39,
       40
      ]
-    },
-    {
-     "text": "A rumor grew from words of Jesus that were not read carefully.",
-     "indices": [
-      4,
-      5,
-      19
-     ]
     }
    ]
   },
@@ -1254,7 +1179,7 @@
    "scripture": "This is the disciple who testifies to these things and who has written them down. And we know that his testimony is true.",
    "lines": [
     {
-     "text": "This is the disciple who testifies about these things and who wrote these things.",
+     "text": "This is the disciple who testifies to these things.",
      "indices": [
       0,
       1,
@@ -1264,7 +1189,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "This disciple has written them down.",
+     "indices": [
       9,
       10,
       11,
@@ -1274,7 +1204,7 @@
      ]
     },
     {
-     "text": "The writers said, “We know that the testimony of this disciple is true.”",
+     "text": "The book says, \"We know that his testimony is true.\"",
      "indices": [
       15,
       16,
@@ -1284,12 +1214,6 @@
       20,
       21,
       22
-     ]
-    },
-    {
-     "text": "Some read “we” as the church that knew this disciple, standing behind the witness.",
-     "indices": [
-      16
      ]
     }
    ]
@@ -1301,7 +1225,7 @@
    "scripture": "There are many more things that Jesus did. If all of them were written down, I suppose that not even the world itself would have space for the books that would be written.",
    "lines": [
     {
-     "text": "Jesus also did many other things.",
+     "text": "Jesus did many more things.",
      "indices": [
       0,
       1,
@@ -1314,7 +1238,7 @@
      ]
     },
     {
-     "text": "The writer said, “If every one of those things were written down, I suppose not even the world itself could hold the books that would be written.”",
+     "text": "The writer supposes the world could not hold the books if all of them were written down.",
      "indices": [
       8,
       9,
@@ -1341,13 +1265,6 @@
       30,
       31,
       32
-     ]
-    },
-    {
-     "text": "No book can hold all that Jesus is and all that Jesus did.",
-     "indices": [
-      6,
-      28
      ]
     }
    ]

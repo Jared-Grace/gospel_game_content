@@ -8,7 +8,7 @@
    "scripture": "In the beginning was the Word, and the Word was with God, and the Word was God.",
    "lines": [
     {
-     "text": "In the beginning was the Word — before anything was made, the Word already existed.",
+     "text": "In the beginning was the Word.",
      "indices": [
       0,
       1,
@@ -19,23 +19,7 @@
      ]
     },
     {
-     "text": "In the beginning God created the heavens and the earth, and the Word was already there.",
-     "indices": [
-      0,
-      1,
-      2,
-      3
-     ]
-    },
-    {
-     "text": "The Word is Jesus — a person shows what is in their mind by their words, and God shows Himself to us by Jesus.",
-     "indices": [
-      4,
-      5
-     ]
-    },
-    {
-     "text": "And the Word was with God.",
+     "text": "The Word was with God.",
      "indices": [
       6,
       7,
@@ -46,28 +30,9 @@
      ]
     },
     {
-     "text": "The Word was with God — Jesus was face to face with God the Father.",
-     "indices": [
-      7,
-      8,
-      9,
-      10,
-      11
-     ]
-    },
-    {
-     "text": "And the Word was God.",
+     "text": "The Word was God.",
      "indices": [
       12,
-      13,
-      14,
-      15,
-      16
-     ]
-    },
-    {
-     "text": "Jesus, the Word, is truly God, and yet He is not the Father.",
-     "indices": [
       13,
       14,
       15,
@@ -83,20 +48,9 @@
    "scripture": "He was with God in the beginning.",
    "lines": [
     {
-     "text": "The Word, Jesus, was with God in the beginning.",
+     "text": "The Word was with God in the beginning.",
      "indices": [
       0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6
-     ]
-    },
-    {
-     "text": "In the beginning the Word was already with God, so there was never a time when Jesus was not with God.",
-     "indices": [
       1,
       2,
       3,
@@ -114,7 +68,7 @@
    "scripture": "Through Him all things were made, and without Him nothing was made that has been made.",
    "lines": [
     {
-     "text": "All things were made through the Word, Jesus.",
+     "text": "All things were made through the Word.",
      "indices": [
       0,
       1,
@@ -125,29 +79,9 @@
      ]
     },
     {
-     "text": "God made all things, and God made them through Jesus.",
-     "indices": [
-      0,
-      2,
-      3,
-      4,
-      5
-     ]
-    },
-    {
-     "text": "And without Jesus, nothing was made.",
+     "text": "Nothing that has been made was made without the Word.",
      "indices": [
       6,
-      7,
-      8,
-      9,
-      10,
-      11
-     ]
-    },
-    {
-     "text": "Nothing that has been made was made without Jesus, so Jesus Himself was never made.",
-     "indices": [
       7,
       8,
       9,
@@ -168,7 +102,7 @@
    "scripture": "In Him was life, and that life was the light of men.",
    "lines": [
     {
-     "text": "In Jesus was life — every living thing has its life from Jesus.",
+     "text": "Life was in the Word.",
      "indices": [
       0,
       1,
@@ -177,21 +111,10 @@
      ]
     },
     {
-     "text": "And that life was the light of people.",
+     "text": "That life was the light of people.",
      "indices": [
       4,
       5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11
-     ]
-    },
-    {
-     "text": "The life of Jesus is light for people — light lets us see, and Jesus lets us see God and the right way to live.",
-     "indices": [
       6,
       7,
       8,
@@ -220,30 +143,9 @@
      ]
     },
     {
-     "text": "The light keeps shining in the darkness — the darkness is the evil of a world that does not know God.",
-     "indices": [
-      1,
-      2,
-      3,
-      4,
-      5
-     ]
-    },
-    {
-     "text": "And the darkness has not overcome the light.",
+     "text": "The darkness has not overcome the light, has not beaten it.",
      "indices": [
       6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "The darkness has not overcome the light — the word used here can also mean the darkness has not understood the light.",
-     "indices": [
       7,
       8,
       9,
@@ -261,12 +163,17 @@
    "scripture": "There came a man who was sent from God. His name was John.",
    "lines": [
     {
-     "text": "There came a man who was sent from God.",
+     "text": "A man came.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "The man was sent from God.",
+     "indices": [
       4,
       5,
       6,
@@ -275,26 +182,7 @@
      ]
     },
     {
-     "text": "God sent this man with a message, so the man came from God.",
-     "indices": [
-      3,
-      5,
-      6,
-      7,
-      8
-     ]
-    },
-    {
      "text": "The man's name was John.",
-     "indices": [
-      9,
-      10,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "This man named John is John the Baptist — John baptized people, putting them under water as a sign that God washes their sins away.",
      "indices": [
       9,
       10,
@@ -311,7 +199,7 @@
    "scripture": "He came as a witness to testify about the Light, so that through him everyone might believe.",
    "lines": [
     {
-     "text": "John came as a witness — a witness tells others what he knows is true.",
+     "text": "John came as a witness, someone who tells what is true.",
      "indices": [
       0,
       1,
@@ -321,7 +209,7 @@
      ]
     },
     {
-     "text": "John came to testify about the light.",
+     "text": "John came to testify about the Light.",
      "indices": [
       0,
       1,
@@ -333,29 +221,12 @@
      ]
     },
     {
-     "text": "The light that John testified about is Jesus.",
-     "indices": [
-      6,
-      7,
-      8,
-      9
-     ]
-    },
-    {
-     "text": "John came so that through John everyone might believe.",
+     "text": "John came so that everyone might believe through him.",
      "indices": [
       10,
       11,
       12,
       13,
-      14,
-      15,
-      16
-     ]
-    },
-    {
-     "text": "God wanted everyone to believe — to believe here is to trust in Jesus.",
-     "indices": [
       14,
       15,
       16
@@ -370,7 +241,7 @@
    "scripture": "He himself was not the Light, but he came to testify about the Light.",
    "lines": [
     {
-     "text": "John himself was not the light.",
+     "text": "John himself was not the Light.",
      "indices": [
       0,
       1,
@@ -381,21 +252,12 @@
      ]
     },
     {
-     "text": "But John came to testify about the light.",
+     "text": "John came to testify about the Light.",
      "indices": [
       6,
       7,
       8,
       9,
-      10,
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "John only pointed to the light, and Jesus is the light.",
-     "indices": [
       10,
       11,
       12,
@@ -411,7 +273,7 @@
    "scripture": "The true Light who gives light to every man was coming into the world.",
    "lines": [
     {
-     "text": "The true light was coming into the world.",
+     "text": "The true Light was coming into the world.",
      "indices": [
       0,
       1,
@@ -424,15 +286,7 @@
      ]
     },
     {
-     "text": "Jesus is the true light, and every other light only points to Him.",
-     "indices": [
-      0,
-      1,
-      2
-     ]
-    },
-    {
-     "text": "The true light gives light to every person.",
+     "text": "The true Light gives light to every person.",
      "indices": [
       0,
       1,
@@ -444,15 +298,6 @@
       7,
       8
      ]
-    },
-    {
-     "text": "Jesus came into the world — the world here is all the people God made.",
-     "indices": [
-      10,
-      11,
-      12,
-      13
-     ]
     }
    ]
   },
@@ -463,7 +308,7 @@
    "scripture": "He was in the world, and though the world was made through Him, the world did not recognize Him.",
    "lines": [
     {
-     "text": "Jesus was in the world.",
+     "text": "The Light was in the world.",
      "indices": [
       0,
       1,
@@ -473,7 +318,7 @@
      ]
     },
     {
-     "text": "The world was made through Jesus.",
+     "text": "The world was made through the Light.",
      "indices": [
       7,
       8,
@@ -484,27 +329,10 @@
      ]
     },
     {
-     "text": "And though the world was made through Jesus, the world did not recognize Him.",
+     "text": "The world did not recognize the Light, did not know who He was.",
      "indices": [
       5,
       6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18
-     ]
-    },
-    {
-     "text": "The people Jesus made did not know Jesus when He came to them.",
-     "indices": [
       13,
       14,
       15,
@@ -522,7 +350,7 @@
    "scripture": "He came to His own, and His own did not receive Him.",
    "lines": [
     {
-     "text": "Jesus came to His own home.",
+     "text": "The Light came to what was His own.",
      "indices": [
       0,
       1,
@@ -532,20 +360,9 @@
      ]
     },
     {
-     "text": "And His own people did not receive Jesus.",
+     "text": "His own people did not receive Him, did not welcome Him.",
      "indices": [
       5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11
-     ]
-    },
-    {
-     "text": "His own people are the people of Israel, and most of them did not welcome Jesus.",
-     "indices": [
       6,
       7,
       8,
@@ -564,7 +381,7 @@
    "scripture": "But to all who did receive Him, to those who believed in His name, He gave the right to become children of God— children born not of blood, nor of the desire or will of man, but born of God.",
    "lines": [
     {
-     "text": "But to all who did receive Jesus, Jesus gave the right to become children of God.",
+     "text": "But some did receive the Light.",
      "indices": [
       0,
       1,
@@ -572,7 +389,24 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "They believed in His name.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "He gave them the right to become children of God.",
+     "indices": [
       14,
       15,
       16,
@@ -585,42 +419,7 @@
      ]
     },
     {
-     "text": "Jesus gave this right to those who believe in His name.",
-     "indices": [
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17
-     ]
-    },
-    {
-     "text": "To believe in His name is to trust Jesus for who He truly is.",
-     "indices": [
-      9,
-      10,
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "Those who receive Jesus become children of God.",
-     "indices": [
-      19,
-      20,
-      21,
-      22
-     ]
-    },
-    {
-     "text": "These children of God were born not of blood.",
+     "text": "These children were not born of blood.",
      "indices": [
       23,
       24,
@@ -630,17 +429,7 @@
      ]
     },
     {
-     "text": "A person does not become a child of God by being born into a certain family or people.",
-     "indices": [
-      23,
-      24,
-      25,
-      26,
-      27
-     ]
-    },
-    {
-     "text": "These children were born not of the desire of the body, nor of the will of a man.",
+     "text": "They were not born of what a person desires.",
      "indices": [
       24,
       25,
@@ -648,16 +437,16 @@
       29,
       30,
       31,
-      32,
-      33,
       34,
       35
      ]
     },
     {
-     "text": "No one can make themselves or anyone else a child of God.",
+     "text": "They were not born of what a man chooses.",
      "indices": [
-      31,
+      24,
+      25,
+      28,
       32,
       33,
       34,
@@ -665,17 +454,9 @@
      ]
     },
     {
-     "text": "But these children were born of God.",
+     "text": "They were born of God.",
      "indices": [
       36,
-      37,
-      38,
-      39
-     ]
-    },
-    {
-     "text": "God Himself gives them new life as His children.",
-     "indices": [
       37,
       38,
       39
@@ -690,7 +471,7 @@
    "scripture": "The Word became flesh and made His dwelling among us. We have seen His glory, the glory of the one and only Son from the Father, full of grace and truth.",
    "lines": [
     {
-     "text": "The Word became flesh — Jesus, who is God, became a real human being.",
+     "text": "The Word became flesh, a real human being.",
      "indices": [
       0,
       1,
@@ -699,10 +480,8 @@
      ]
     },
     {
-     "text": "And the Word made His dwelling among us.",
+     "text": "The Word made His home among us.",
      "indices": [
-      0,
-      1,
       4,
       5,
       6,
@@ -712,17 +491,7 @@
      ]
     },
     {
-     "text": "Jesus made His dwelling among us — the word means He pitched His tent with us, as God once lived in a tent among Israel.",
-     "indices": [
-      5,
-      6,
-      7,
-      8,
-      9
-     ]
-    },
-    {
-     "text": "We have seen the glory of Jesus — glory is the shining greatness of God.",
+     "text": "We have seen His glory, His shining greatness.",
      "indices": [
       10,
       11,
@@ -732,10 +501,8 @@
      ]
     },
     {
-     "text": "The glory of Jesus is the glory of the one and only Son from the Father.",
+     "text": "It was the glory of the one and only Son from the Father.",
      "indices": [
-      13,
-      14,
       15,
       16,
       17,
@@ -750,20 +517,7 @@
      ]
     },
     {
-     "text": "Jesus is the one and only Son of God the Father, and no one else is God's Son the way Jesus is.",
-     "indices": [
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25
-     ]
-    },
-    {
-     "text": "Jesus is full of grace — grace is God's kindness that we have not earned.",
+     "text": "He is full of grace, kindness no one has earned.",
      "indices": [
       26,
       27,
@@ -771,11 +525,10 @@
      ]
     },
     {
-     "text": "Jesus is full of grace and truth.",
+     "text": "He is full of truth.",
      "indices": [
       26,
       27,
-      28,
       29,
       30
      ]
@@ -789,7 +542,7 @@
    "scripture": "John testified concerning Him. He cried out, saying, “This is He of whom I said, ‘He who comes after me has surpassed me because He was before me.’ ”",
    "lines": [
     {
-     "text": "John testified concerning Jesus.",
+     "text": "John testified about Him.",
      "indices": [
       0,
       1,
@@ -798,11 +551,16 @@
      ]
     },
     {
-     "text": "John cried out, saying, “This is the One of whom I said.”",
+     "text": "John cried out.",
      "indices": [
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "John said, “This is He of whom I spoke.”",
+     "indices": [
       7,
       8,
       9,
@@ -814,22 +572,25 @@
      ]
     },
     {
-     "text": "John said, “He who comes after me has surpassed me.”",
+     "text": "John said, “He comes after me.”",
      "indices": [
-      13,
-      14,
       15,
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "John said, “He has surpassed me, gone ahead of me.”",
+     "indices": [
       20,
       21,
       22
      ]
     },
     {
-     "text": "John said, “He surpassed me because He was before me.”",
+     "text": "John said, “He was before me.”",
      "indices": [
       23,
       24,
@@ -837,15 +598,6 @@
       26,
       27,
       28
-     ]
-    },
-    {
-     "text": "John was born before Jesus, yet Jesus was before John, because Jesus lived with God before He was born.",
-     "indices": [
-      24,
-      25,
-      26,
-      27
      ]
     }
    ]
@@ -857,7 +609,7 @@
    "scripture": "From His fullness we have all received grace upon grace.",
    "lines": [
     {
-     "text": "From the fullness of Jesus we have all received.",
+     "text": "We have all received from His fullness.",
      "indices": [
       0,
       1,
@@ -869,28 +621,11 @@
      ]
     },
     {
-     "text": "Jesus is full of grace, and He never runs out.",
-     "indices": [
-      0,
-      1,
-      2
-     ]
-    },
-    {
-     "text": "We have all received grace upon grace.",
+     "text": "We have received grace upon grace, one gift after another.",
      "indices": [
       3,
       4,
-      5,
       6,
-      7,
-      8,
-      9
-     ]
-    },
-    {
-     "text": "Grace upon grace means one gift of God's kindness after another, without end.",
-     "indices": [
       7,
       8,
       9
@@ -905,7 +640,7 @@
    "scripture": "For the law was given through Moses; grace and truth came through Jesus Christ.",
    "lines": [
     {
-     "text": "The law was given through Moses — the law is the commands God gave Israel.",
+     "text": "The law was given through Moses.",
      "indices": [
       0,
       1,
@@ -917,11 +652,15 @@
      ]
     },
     {
-     "text": "Grace and truth came through Jesus Christ.",
+     "text": "Christ means the Anointed One, the King God promised.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "Grace came through Jesus Christ.",
      "indices": [
       7,
-      8,
-      9,
       10,
       11,
       12,
@@ -929,8 +668,12 @@
      ]
     },
     {
-     "text": "Christ means the King God promised to send, and Jesus is that King.",
+     "text": "Truth came through Jesus Christ.",
      "indices": [
+      8,
+      9,
+      10,
+      11,
       12,
       13
      ]
@@ -955,7 +698,7 @@
      ]
     },
     {
-     "text": "But the one and only Son is Himself God.",
+     "text": "The one and only Son is Himself God.",
      "indices": [
       6,
       7,
@@ -970,13 +713,8 @@
      ]
     },
     {
-     "text": "The one and only Son is at the Father's side.",
+     "text": "The Son is at the Father's side.",
      "indices": [
-      7,
-      8,
-      9,
-      10,
-      11,
       16,
       17,
       18,
@@ -986,31 +724,7 @@
      ]
     },
     {
-     "text": "Jesus is at the Father's side — no one is closer to God the Father than Jesus.",
-     "indices": [
-      17,
-      18,
-      19,
-      20,
-      21
-     ]
-    },
-    {
-     "text": "Jesus, the one and only Son, has made God known.",
-     "indices": [
-      7,
-      8,
-      9,
-      10,
-      11,
-      22,
-      23,
-      24,
-      25
-     ]
-    },
-    {
-     "text": "We cannot see God, but when we see Jesus, we see who God is.",
+     "text": "The Son has made God known.",
      "indices": [
       22,
       23,
@@ -1027,7 +741,7 @@
    "scripture": "And this was John’s testimony when the Jews of Jerusalem sent priests and Levites to ask him, “Who are you?”",
    "lines": [
     {
-     "text": "This was John's testimony — what John said was true about Jesus.",
+     "text": "This is John's testimony.",
      "indices": [
       0,
       1,
@@ -1037,7 +751,15 @@
      ]
     },
     {
-     "text": "The Jewish leaders of Jerusalem sent priests and Levites to John.",
+     "text": "Priests and Levites were men who served at God's temple.",
+     "indices": [
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "The Jews of Jerusalem sent priests and Levites to John.",
      "indices": [
       5,
       6,
@@ -1051,15 +773,7 @@
      ]
     },
     {
-     "text": "Priests and Levites served God at the temple in Jerusalem — the temple was the house of God.",
-     "indices": [
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "The priests and Levites were sent to ask John, “Who are you?”",
+     "text": "They asked John, “Who are you?”",
      "indices": [
       14,
       15,
@@ -1078,7 +792,7 @@
    "scripture": "He did not refuse to confess, but openly declared, “I am not the Christ.”",
    "lines": [
     {
-     "text": "John did not refuse to confess the truth.",
+     "text": "John did not refuse to confess, to say it openly.",
      "indices": [
       0,
       1,
@@ -1100,16 +814,6 @@
       12,
       13
      ]
-    },
-    {
-     "text": "John would not let people think he was the promised King, because Jesus is the Christ.",
-     "indices": [
-      9,
-      10,
-      11,
-      12,
-      13
-     ]
     }
    ]
   },
@@ -1120,7 +824,7 @@
    "scripture": "“Then who are you?” they inquired. “Are you Elijah?” He said, “I am not.” “Are you the Prophet?” He answered, “No.”",
    "lines": [
     {
-     "text": "The priests and Levites inquired, “Then who are you?”",
+     "text": "They asked, “Then who are you?”",
      "indices": [
       0,
       1,
@@ -1131,16 +835,16 @@
      ]
     },
     {
-     "text": "The priests and Levites asked John, “Are you Elijah?”",
+     "text": "Elijah was a prophet, a man who spoke for God, long ago.",
      "indices": [
-      6,
-      7,
       8
      ]
     },
     {
-     "text": "Elijah was a prophet of long ago, and God promised to send Elijah again before the great day of the Lord.",
+     "text": "They asked, “Are you Elijah?”",
      "indices": [
+      6,
+      7,
       8
      ]
     },
@@ -1155,17 +859,10 @@
      ]
     },
     {
-     "text": "The priests and Levites asked John, “Are you the Prophet?”",
+     "text": "They asked, “Are you the Prophet?”",
      "indices": [
       14,
       15,
-      16,
-      17
-     ]
-    },
-    {
-     "text": "The Prophet was the One God promised to raise up, a prophet like Moses.",
-     "indices": [
       16,
       17
      ]
@@ -1187,7 +884,7 @@
    "scripture": "So they said to him, “Who are you? We need an answer for those who sent us. What do you say about yourself?”",
    "lines": [
     {
-     "text": "So the priests and Levites said to John, “Who are you?”",
+     "text": "They said to John, “Who are you?”",
      "indices": [
       0,
       1,
@@ -1200,7 +897,7 @@
      ]
     },
     {
-     "text": "The priests and Levites said, “We need an answer for those who sent us.”",
+     "text": "They said, “We need an answer for those who sent us.”",
      "indices": [
       8,
       9,
@@ -1214,7 +911,7 @@
      ]
     },
     {
-     "text": "The priests and Levites asked John, “What do you say about yourself?”",
+     "text": "They asked, “What do you say about yourself?”",
      "indices": [
       17,
       18,
@@ -1233,7 +930,7 @@
    "scripture": "John replied in the words of Isaiah the prophet: “I am a voice of one calling in the wilderness, ‘Make straight the way for the Lord.’ ”",
    "lines": [
     {
-     "text": "John replied in the words of Isaiah the prophet.",
+     "text": "John answered with the words of Isaiah the prophet.",
      "indices": [
       0,
       1,
@@ -1244,6 +941,13 @@
       6,
       7,
       8
+     ]
+    },
+    {
+     "text": "The wilderness is wild, empty land.",
+     "indices": [
+      17,
+      18
      ]
     },
     {
@@ -1262,15 +966,7 @@
      ]
     },
     {
-     "text": "The wilderness is a wild, empty land, and John preached there.",
-     "indices": [
-      16,
-      17,
-      18
-     ]
-    },
-    {
-     "text": "John called out, “Make straight the way for the Lord.”",
+     "text": "The voice calls, “Make straight the way for the Lord.”",
      "indices": [
       19,
       20,
@@ -1280,18 +976,6 @@
       24,
       25,
       26
-     ]
-    },
-    {
-     "text": "To make straight the way for the Lord is to make our hearts ready for the Lord's coming.",
-     "indices": [
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25
      ]
     }
    ]
@@ -1304,7 +988,13 @@
    "scripture": "Then the Pharisees who had been sent asked him, “Why then do you baptize, if you are not the Christ, nor Elijah, nor the Prophet?”",
    "lines": [
     {
-     "text": "These messengers had been sent from the Pharisees.",
+     "text": "Pharisees were strict keepers of God's law.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "Some Pharisees had been sent to John.",
      "indices": [
       0,
       1,
@@ -1316,14 +1006,13 @@
      ]
     },
     {
-     "text": "The Pharisees were Jewish teachers who were very strict about keeping the law.",
+     "text": "To baptize is to wash a person with water.",
      "indices": [
-      1,
-      2
+      13
      ]
     },
     {
-     "text": "The messengers asked John, “Why then do you baptize?”",
+     "text": "They asked John, “Why then do you baptize?”",
      "indices": [
       7,
       8,
@@ -1335,17 +1024,26 @@
      ]
     },
     {
-     "text": "The messengers asked John, “Why baptize, if you are not the Christ, nor Elijah, nor the Prophet?”",
+     "text": "They asked, “Why, if you are not the Christ?”",
      "indices": [
-      13,
       14,
       15,
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "They asked, “Why, if you are not Elijah?”",
+     "indices": [
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "They asked, “Why, if you are not the Prophet?”",
+     "indices": [
       22,
       23,
       24
@@ -1371,26 +1069,18 @@
      ]
     },
     {
-     "text": "John said, “But among you stands One you do not know.”",
+     "text": "John said, “One stands among you.”",
      "indices": [
       6,
       7,
       8,
       9,
-      10,
-      11,
-      12,
-      13,
-      14
+      10
      ]
     },
     {
-     "text": "Jesus was already standing among the people, but they did not know who He was.",
+     "text": "John said, “You do not know Him.”",
      "indices": [
-      7,
-      8,
-      9,
-      10,
       11,
       12,
       13,
@@ -1419,7 +1109,7 @@
      ]
     },
     {
-     "text": "John said, “I am not worthy to untie the straps of His sandals.”",
+     "text": "John said, “I am not worthy, not good enough, to untie the straps of His sandals.”",
      "indices": [
       8,
       9,
@@ -1428,17 +1118,6 @@
       12,
       13,
       14,
-      15,
-      16,
-      17,
-      18
-     ]
-    },
-    {
-     "text": "Untying sandals was the work of the lowest servant, and John said he was not even worthy to be Jesus' servant.",
-     "indices": [
-      9,
-      12,
       15,
       16,
       17,
@@ -1467,12 +1146,8 @@
      ]
     },
     {
-     "text": "This Bethany was on the far side of the Jordan River, where John was baptizing.",
+     "text": "John was baptizing there.",
      "indices": [
-      4,
-      5,
-      6,
-      7,
       8,
       9,
       10,
@@ -1488,7 +1163,7 @@
    "scripture": "The next day John saw Jesus coming toward him and said, “Look, the Lamb of God, who takes away the sin of the world!",
    "lines": [
     {
-     "text": "The next day John saw Jesus coming toward John.",
+     "text": "The next day John saw Jesus coming toward him.",
      "indices": [
       0,
       1,
@@ -1499,6 +1174,12 @@
       6,
       7,
       8
+     ]
+    },
+    {
+     "text": "A lamb is a young sheep.",
+     "indices": [
+      13
      ]
     },
     {
@@ -1514,30 +1195,9 @@
      ]
     },
     {
-     "text": "Jesus is the Lamb of God — in Israel a lamb was killed as an offering for sin, and Jesus would die for our sin.",
-     "indices": [
-      12,
-      13,
-      14,
-      15
-     ]
-    },
-    {
-     "text": "John said, “The Lamb of God takes away the sin of the world!”",
+     "text": "John said, “He takes away the sin of the world!”",
      "indices": [
       16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23
-     ]
-    },
-    {
-     "text": "Jesus takes away sin, not only for one people, but for the whole world.",
-     "indices": [
       17,
       18,
       19,
@@ -1556,7 +1216,7 @@
    "scripture": "This is He of whom I said, ‘A man who comes after me has surpassed me because He was before me.’",
    "lines": [
     {
-     "text": "John said, “This is the One of whom I said.”",
+     "text": "John said, “This is He of whom I spoke.”",
      "indices": [
       0,
       1,
@@ -1568,21 +1228,26 @@
      ]
     },
     {
-     "text": "John said, “A man who comes after me has surpassed me.”",
+     "text": "John said, “A man comes after me.”",
      "indices": [
       7,
       8,
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "John said, “He has surpassed me, gone ahead of me.”",
+     "indices": [
       13,
       14,
       15
      ]
     },
     {
-     "text": "John said, “He surpassed me because He was before me.”",
+     "text": "John said, “He was before me.”",
      "indices": [
       16,
       17,
@@ -1611,16 +1276,7 @@
      ]
     },
     {
-     "text": "John did not yet know that Jesus was the One God had sent.",
-     "indices": [
-      2,
-      3,
-      4,
-      5
-     ]
-    },
-    {
-     "text": "John said, “I came baptizing with water so that He might be revealed to Israel.”",
+     "text": "John said, “I came baptizing with water.”",
      "indices": [
       6,
       7,
@@ -1629,20 +1285,14 @@
       10,
       11,
       12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21
+      13
      ]
     },
     {
-     "text": "John baptized so that Israel would come to see who Jesus is.",
+     "text": "John came so that He might be revealed, shown, to Israel.",
      "indices": [
+      14,
+      15,
       16,
       17,
       18,
@@ -1660,11 +1310,16 @@
    "scripture": "Then John testified, “I saw the Spirit descending from heaven like a dove and resting on Him.",
    "lines": [
     {
-     "text": "Then John testified, “I saw the Spirit descending from heaven like a dove.”",
+     "text": "Then John testified.",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "John said, “I saw the Spirit coming down from heaven like a dove.”",
+     "indices": [
       3,
       4,
       5,
@@ -1678,24 +1333,9 @@
      ]
     },
     {
-     "text": "The Spirit is the Holy Spirit, who is God.",
-     "indices": [
-      5,
-      6
-     ]
-    },
-    {
-     "text": "John said, “The Spirit stayed on Him.”",
+     "text": "John said, “The Spirit rested on Him.”",
      "indices": [
       13,
-      14,
-      15,
-      16
-     ]
-    },
-    {
-     "text": "The Holy Spirit did not just touch Jesus and leave — the Spirit stayed on Jesus.",
-     "indices": [
       14,
       15,
       16
@@ -1721,24 +1361,7 @@
      ]
     },
     {
-     "text": "John said, “But the One who sent me to baptize with water told me.”",
-     "indices": [
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17
-     ]
-    },
-    {
-     "text": "God is the One who sent John to baptize with water.",
+     "text": "Someone sent John to baptize with water.",
      "indices": [
       7,
       8,
@@ -1752,7 +1375,20 @@
      ]
     },
     {
-     "text": "God told John, “You will see the Spirit descend and stay on a man.”",
+     "text": "The One who sent John told him something.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "He said John would see the Spirit come down on a man.",
      "indices": [
       18,
       19,
@@ -1762,30 +1398,20 @@
       23,
       24,
       25,
-      26,
+      26
+     ]
+    },
+    {
+     "text": "He said the Spirit would rest on that man.",
+     "indices": [
       27,
       28
      ]
     },
     {
-     "text": "God told John, “That man is the One who baptizes with the Holy Spirit.”",
+     "text": "He said that man will baptize with the Holy Spirit.",
      "indices": [
-      18,
-      19,
       29,
-      30,
-      31,
-      32,
-      33,
-      34,
-      35,
-      36,
-      37
-     ]
-    },
-    {
-     "text": "John baptized with water, but Jesus baptizes with the Holy Spirit, putting God's own Spirit into people.",
-     "indices": [
       30,
       31,
       32,
@@ -1805,30 +1431,19 @@
    "scripture": "I have seen and testified that this is the Son of God.”",
    "lines": [
     {
-     "text": "John said, “I have seen, and I have testified.”",
+     "text": "John said, “I have seen.”",
      "indices": [
       0,
       1,
-      2,
+      2
+     ]
+    },
+    {
+     "text": "John said, “I have testified that this is the Son of God.”",
+     "indices": [
       3,
-      4
-     ]
-    },
-    {
-     "text": "John said, “This is the Son of God.”",
-     "indices": [
+      4,
       5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11
-     ]
-    },
-    {
-     "text": "Jesus is the Son of God, and John saw it with his own eyes.",
-     "indices": [
       6,
       7,
       8,
@@ -1846,7 +1461,7 @@
    "scripture": "The next day John was there again with two of his disciples.",
    "lines": [
     {
-     "text": "The next day John was standing there again.",
+     "text": "The next day John was there again.",
      "indices": [
       0,
       1,
@@ -1858,7 +1473,13 @@
      ]
     },
     {
-     "text": "Two of John's disciples were with John — a disciple is a follower who learns from a teacher.",
+     "text": "A disciple is a follower who learns from a teacher.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "Two of John's disciples were with him.",
      "indices": [
       7,
       8,
@@ -1876,7 +1497,7 @@
    "scripture": "When he saw Jesus walking by, he said, “Look, the Lamb of God!”",
    "lines": [
     {
-     "text": "John looked at Jesus walking by.",
+     "text": "John saw Jesus walking by.",
      "indices": [
       0,
       1,
@@ -1921,15 +1542,7 @@
      ]
     },
     {
-     "text": "And the two disciples followed Jesus.",
-     "indices": [
-      9,
-      10,
-      11
-     ]
-    },
-    {
-     "text": "John pointed to Jesus, and John's own disciples left John to follow Jesus.",
+     "text": "They followed Jesus.",
      "indices": [
       9,
       10,
@@ -1945,10 +1558,15 @@
    "scripture": "Jesus turned and saw them following. “What do you want?” He asked. They said to Him, “Rabbi” (which means Teacher), “where are You staying?”",
    "lines": [
     {
-     "text": "Jesus turned and saw the two disciples following Him.",
+     "text": "Jesus turned.",
      "indices": [
       0,
-      1,
+      1
+     ]
+    },
+    {
+     "text": "Jesus saw them following.",
+     "indices": [
       2,
       3,
       4,
@@ -1956,7 +1574,7 @@
      ]
     },
     {
-     "text": "Jesus asked the two disciples, “What do you want?”",
+     "text": "Jesus asked, “What do you want?”",
      "indices": [
       6,
       7,
@@ -1967,7 +1585,16 @@
      ]
     },
     {
-     "text": "The two disciples said to Jesus, “Rabbi, where are You staying?”",
+     "text": "Rabbi means Teacher.",
+     "indices": [
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "They said to Him, “Rabbi, where are You staying?”",
      "indices": [
       12,
       13,
@@ -1978,15 +1605,6 @@
       21,
       22,
       23
-     ]
-    },
-    {
-     "text": "Rabbi means Teacher.",
-     "indices": [
-      16,
-      17,
-      18,
-      19
      ]
     }
    ]
@@ -2008,11 +1626,16 @@
      ]
     },
     {
-     "text": "So the two disciples went and saw where Jesus was staying.",
+     "text": "They went.",
      "indices": [
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "They saw where Jesus was staying.",
+     "indices": [
       8,
       9,
       10,
@@ -2022,7 +1645,7 @@
      ]
     },
     {
-     "text": "The two disciples stayed with Jesus that day.",
+     "text": "They spent that day with Jesus.",
      "indices": [
       14,
       15,
@@ -2033,7 +1656,7 @@
      ]
     },
     {
-     "text": "It was about the tenth hour — counting from sunrise, that is about four in the afternoon.",
+     "text": "It was about the tenth hour of the day.",
      "indices": [
       20,
       21,
@@ -2061,7 +1684,7 @@
      ]
     },
     {
-     "text": "Andrew was one of the two who heard John and followed Jesus.",
+     "text": "Andrew was one of the two who heard what John said.",
      "indices": [
       0,
       4,
@@ -2072,7 +1695,13 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "Andrew followed Jesus.",
+     "indices": [
+      0,
       13,
       14,
       15
@@ -2087,7 +1716,7 @@
    "scripture": "He first found his brother Simon and told him, “We have found the Messiah” (which is translated as Christ).",
    "lines": [
     {
-     "text": "Andrew first found his own brother Simon.",
+     "text": "Andrew first found his brother Simon.",
      "indices": [
       0,
       1,
@@ -2098,7 +1727,7 @@
      ]
     },
     {
-     "text": "Andrew told Simon, “We have found the Messiah.”",
+     "text": "Andrew told him, “We have found the Messiah.”",
      "indices": [
       6,
       7,
@@ -2111,25 +1740,14 @@
      ]
     },
     {
-     "text": "Messiah is the Hebrew word, and Christ is the Greek word, for the King God promised to send.",
+     "text": "The word Messiah is translated Christ.",
      "indices": [
-      12,
       13,
       14,
       15,
       16,
       17,
       18
-     ]
-    },
-    {
-     "text": "When Andrew found Jesus, the first thing Andrew did was bring his brother.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4
      ]
     }
    ]
@@ -2173,15 +1791,7 @@
      ]
     },
     {
-     "text": "This John was Simon's father, not John the Baptist.",
-     "indices": [
-      14,
-      15,
-      16
-     ]
-    },
-    {
-     "text": "Jesus said to Simon, “You will be called Cephas.”",
+     "text": "Jesus said, “You will be called Cephas.”",
      "indices": [
       17,
       18,
@@ -2191,7 +1801,7 @@
      ]
     },
     {
-     "text": "Cephas and Peter both mean rock.",
+     "text": "The name Cephas is translated Peter.",
      "indices": [
       21,
       22,
@@ -2210,7 +1820,7 @@
    "scripture": "The next day Jesus decided to set out for Galilee. Finding Philip, He told him, “Follow Me.”",
    "lines": [
     {
-     "text": "The next day Jesus decided to set out for Galilee — Galilee was the northern part of Israel.",
+     "text": "The next day Jesus decided to set out for Galilee, a land in the north.",
      "indices": [
       0,
       1,
@@ -2232,7 +1842,7 @@
      ]
     },
     {
-     "text": "Jesus told Philip, “Follow Me.”",
+     "text": "Jesus told him, “Follow Me.”",
      "indices": [
       12,
       13,
@@ -2250,7 +1860,7 @@
    "scripture": "Now Philip was from Bethsaida, the same town as Andrew and Peter.",
    "lines": [
     {
-     "text": "Now Philip was from Bethsaida.",
+     "text": "Philip was from the town of Bethsaida.",
      "indices": [
       0,
       1,
@@ -2260,9 +1870,8 @@
      ]
     },
     {
-     "text": "Bethsaida was the same town Andrew and Peter came from.",
+     "text": "Andrew and Peter were from the same town.",
      "indices": [
-      4,
       5,
       6,
       7,
@@ -2289,7 +1898,7 @@
      ]
     },
     {
-     "text": "Philip told Nathanael, “We have found the One Moses wrote about in the law.”",
+     "text": "Philip told him, “We have found the One Moses wrote about in the Law.”",
      "indices": [
       3,
       4,
@@ -2308,11 +1917,8 @@
      ]
     },
     {
-     "text": "Philip said, “We have found the One the prophets wrote about.”",
+     "text": "Philip said the prophets foretold Him, told about Him ahead of time.",
      "indices": [
-      6,
-      7,
-      8,
       17,
       18,
       19,
@@ -2321,27 +1927,15 @@
      ]
     },
     {
-     "text": "The prophets were people who spoke God's words to Israel, and they wrote that the Christ would come.",
-     "indices": [
-      19,
-      20,
-      21
-     ]
-    },
-    {
-     "text": "Philip said, “He is Jesus of Nazareth, the son of Joseph.”",
+     "text": "Philip said, “He is Jesus of Nazareth.”",
      "indices": [
       22,
       23,
-      24,
-      25,
-      26,
-      27,
-      28
+      24
      ]
     },
     {
-     "text": "People knew Jesus as the son of Joseph, but Jesus is truly the Son of God.",
+     "text": "Philip said, “He is the son of Joseph.”",
      "indices": [
       25,
       26,
@@ -2371,24 +1965,7 @@
      ]
     },
     {
-     "text": "Nazareth was a small, unimportant town, so Nathanael doubted.",
-     "indices": [
-      4,
-      5
-     ]
-    },
-    {
      "text": "Philip said, “Come and see.”",
-     "indices": [
-      8,
-      9,
-      10,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "Philip did not argue with Nathanael — Philip invited Nathanael to meet Jesus.",
      "indices": [
       8,
       9,
@@ -2406,7 +1983,7 @@
    "scripture": "When Jesus saw Nathanael approaching, He said of him, “Here is a true Israelite, in whom there is no deceit.”",
    "lines": [
     {
-     "text": "Jesus saw Nathanael coming toward Him.",
+     "text": "Jesus saw Nathanael coming.",
      "indices": [
       0,
       1,
@@ -2416,7 +1993,7 @@
      ]
     },
     {
-     "text": "Jesus said of Nathanael, “Here is truly an Israelite.”",
+     "text": "Jesus said, “Here is a true Israelite.”",
      "indices": [
       5,
       6,
@@ -2430,19 +2007,10 @@
      ]
     },
     {
-     "text": "Jesus said of Nathanael, “In him there is no deceit.”",
+     "text": "Jesus said, “There is no deceit, no trickery, in him.”",
      "indices": [
       14,
       15,
-      16,
-      17,
-      18,
-      19
-     ]
-    },
-    {
-     "text": "Nathanael was honest — he said what he truly thought, even his doubts.",
-     "indices": [
       16,
       17,
       18,
@@ -2458,7 +2026,7 @@
    "scripture": "“How do You know me?” Nathanael asked. Jesus replied, “Before Philip called you, I saw you under the fig tree.”",
    "lines": [
     {
-     "text": "Nathanael asked Jesus, “How do You know me?”",
+     "text": "Nathanael asked, “How do You know me?”",
      "indices": [
       0,
       1,
@@ -2484,7 +2052,7 @@
      ]
     },
     {
-     "text": "Jesus said, “I saw you before Philip called you.”",
+     "text": "Jesus saw him before Philip called him.",
      "indices": [
       9,
       10,
@@ -2493,18 +2061,6 @@
       13,
       14,
       15
-     ]
-    },
-    {
-     "text": "Jesus saw Nathanael when no one else could see him, because Jesus knows everything about us.",
-     "indices": [
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19
      ]
     }
    ]
@@ -2530,7 +2086,7 @@
      ]
     },
     {
-     "text": "Nathanael said to Jesus, “You are the King of Israel!”",
+     "text": "Nathanael said, “You are the King of Israel!”",
      "indices": [
       9,
       10,
@@ -2538,17 +2094,6 @@
       12,
       13,
       14
-     ]
-    },
-    {
-     "text": "Nathanael doubted at first, but when Nathanael met Jesus, Nathanael believed.",
-     "indices": [
-      3,
-      4,
-      5,
-      6,
-      7,
-      8
      ]
     }
    ]
@@ -2560,7 +2105,7 @@
    "scripture": "Jesus said to him, “Do you believe just because I told you I saw you under the fig tree? You will see greater things than these.”",
    "lines": [
     {
-     "text": "Jesus said to Nathanael, “Do you believe because I told you I saw you under the fig tree?”",
+     "text": "Jesus asked, “Do you believe just because I told you I saw you under the fig tree?”",
      "indices": [
       0,
       1,
@@ -2584,7 +2129,7 @@
      ]
     },
     {
-     "text": "Jesus said to Nathanael, “You will see greater things than these.”",
+     "text": "Jesus said, “You will see greater things than these.”",
      "indices": [
       19,
       20,
@@ -2604,7 +2149,7 @@
    "scripture": "Then He declared, “Truly, truly, I tell you, you will all see heaven open and the angels of God ascending and descending on the Son of Man.”",
    "lines": [
     {
-     "text": "Then Jesus declared, “Truly, truly, I tell you.”",
+     "text": "Jesus declared, “Truly, truly, I tell you.”",
      "indices": [
       0,
       1,
@@ -2614,13 +2159,6 @@
       5,
       6,
       7
-     ]
-    },
-    {
-     "text": "Jesus said “truly, truly” to show that what He said next is surely true.",
-     "indices": [
-      3,
-      4
      ]
     },
     {
@@ -2635,19 +2173,30 @@
      ]
     },
     {
-     "text": "Jesus said, “You will see the angels of God ascending and descending on the Son of Man.”",
+     "text": "Angels are God's messengers from heaven.",
      "indices": [
-      8,
-      9,
-      11,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Jesus called Himself the Son of Man.",
+     "indices": [
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "Jesus said, “You will see the angels of God going up on the Son of Man.”",
+     "indices": [
       14,
       15,
       16,
       17,
       18,
       19,
-      20,
-      21,
       22,
       23,
       24,
@@ -2656,30 +2205,12 @@
      ]
     },
     {
-     "text": "Angels are God's servants from heaven, and they go up and down on Jesus.",
+     "text": "Jesus said, “You will see the angels of God coming down on the Son of Man.”",
      "indices": [
       15,
       16,
       17,
       18,
-      19,
-      20,
-      21
-     ]
-    },
-    {
-     "text": "Jesus called Himself the Son of Man — Mary gave birth to Jesus and Mary is ultimately from the man Adam.",
-     "indices": [
-      23,
-      24,
-      25,
-      26
-     ]
-    },
-    {
-     "text": "Jesus is the way between heaven and earth, joining God and people.",
-     "indices": [
-      19,
       20,
       21,
       22,

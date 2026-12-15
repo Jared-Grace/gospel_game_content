@@ -8,11 +8,8 @@
    "scripture": "For the choirmaster. A Psalm of the sons of Korah.",
    "lines": [
     {
-     "text": "The psalm’s title says, “For the choirmaster. A Psalm of the sons of Korah.” — in Hebrew, “lamnatstsēaḥ libnê-qōraḥ mizmôr,” for the leader, of the sons of Korah, a psalm. Psalm 46 ended with “Be still and know that I am God” (46:10), and God would be exalted among the nations. Psalm 47 is that exalting: the nations are called to praise.",
+     "text": "This is a psalm of the sons of Korah, a family of temple singers.",
      "indices": [
-      0,
-      1,
-      2,
       3,
       4,
       5,
@@ -20,6 +17,14 @@
       7,
       8,
       9
+     ]
+    },
+    {
+     "text": "It was given to the choirmaster, the leader of the singers.",
+     "indices": [
+      0,
+      1,
+      2
      ]
     }
    ]
@@ -31,7 +36,7 @@
    "scripture": "Clap your hands, all you peoples; shout unto God with a voice of triumph.",
    "lines": [
     {
-     "text": "The psalm says, “Clap your hands, all you peoples” — in Hebrew, “kol-hāʿammîm tiqʿû-kāf,” all you peoples, strike the palm. Not only Israel. Every people is invited. People clapped when a new king was crowned.",
+     "text": "Clap your hands, all you peoples.",
      "indices": [
       0,
       1,
@@ -42,7 +47,7 @@
      ]
     },
     {
-     "text": "The psalm says, “shout unto God with a voice of triumph.” — in Hebrew, “hārîʿû lēʾlōhîm beqôl rinnāh,” raise a shout to God with a ringing cry. “Hērîaʿ” is the war shout, or the shout for a king. Here it is a shout of joy.",
+     "text": "Shout to God with a voice of triumph, of victory.",
      "indices": [
       6,
       7,
@@ -63,7 +68,7 @@
    "scripture": "How awesome is the LORD Most High, the great King over all the earth!",
    "lines": [
     {
-     "text": "The psalm says, “How awesome is the LORD Most High” — in Hebrew, “kî-YHWH ʿelyôn nôrāʾ,” for the LORD Most High is to be feared. “Kî” means “for”: this is why the peoples should clap. “Nôrāʾ” is awe, the fear that bows before greatness.",
+     "text": "The LORD Most High is awesome.",
      "indices": [
       0,
       1,
@@ -75,7 +80,7 @@
      ]
     },
     {
-     "text": "The psalm says, “the great King over all the earth!” — in Hebrew, “melek gādôl ʿal-kol-hāʾārets,” a great king over all the land. “Great king” was the title the emperors of Assyria gave themselves. The psalm gives the title to the LORD alone.",
+     "text": "The LORD is the great King over all the earth.",
      "indices": [
       7,
       8,
@@ -95,13 +100,24 @@
    "scripture": "He subdues nations beneath us, and peoples under our feet.",
    "lines": [
     {
-     "text": "The psalm says, “He subdues nations beneath us, and peoples under our feet.” — in Hebrew, “yadbēr ʿammîm taḥtênû ûleʾummîm taḥat raglênû,” He brings peoples under us and nations under our feet. The same verb as “and subdues nations beneath me” (18:47). Israel did not win by its own power. God put the nations under them, as He gave them the land (44:3).",
+     "text": "To subdue is to bring under control.",
+     "indices": [
+      1
+     ]
+    },
+    {
+     "text": "The LORD subdues nations beneath us.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "The LORD puts peoples under our feet.",
+     "indices": [
       5,
       6,
       7,
@@ -119,7 +135,13 @@
    "scripture": "He chooses our inheritance for us, the pride of Jacob, whom He loves. Selah God has ascended amid shouts of joy, the LORD with the sound of the horn.",
    "lines": [
     {
-     "text": "The psalm says, “He chooses our inheritance for us” — in Hebrew, “yibḥar-lānû ʾet-naḥălātēnû,” He chose for us our inheritance. The land was not grabbed. It was given, chosen by God. Compare “the people He has chosen as His inheritance!” (33:12). He chose the land for the people, and the people for Himself.",
+     "text": "An inheritance is what is given to someone as their own.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "God chooses our inheritance for us.",
      "indices": [
       0,
       1,
@@ -130,25 +152,36 @@
      ]
     },
     {
-     "text": "The psalm says, “the pride of Jacob, whom He loves.” — in Hebrew, “ʾet geʾôn yaʿăqōb ʾăsher-ʾāhēb,” the pride of Jacob, which He loved. “The pride of Jacob” here is the good land Jacob could be proud of. Behind it all is one reason: He loves.",
+     "text": "Jacob is another name for Israel.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "Our inheritance is the pride of Jacob.",
      "indices": [
       6,
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "God loves Jacob.",
+     "indices": [
       10,
       11,
       12
      ]
     },
     {
-     "text": "\"Selah\" — in Hebrew, \"selāh,\" a pause. A pause on God’s love. Then the King goes up.",
+     "text": "Selah is a pause in the song.",
      "indices": [
       13
      ]
     },
     {
-     "text": "The psalm says, “God has ascended amid shouts of joy” — in Hebrew, “ʿālāh ʾĕlōhîm bitrûʿāh,” God has gone up with a shout. This likely pictures the ark being carried up to Zion, with God going up to His throne. Compare “Who may ascend the hill of the LORD?” (24:3), the same verb. The shout of 47:1 now rings out.",
+     "text": "God has ascended, gone up, amid shouts of joy.",
      "indices": [
       14,
       15,
@@ -160,7 +193,7 @@
      ]
     },
     {
-     "text": "The psalm says, “the LORD with the sound of the horn.” — in Hebrew, “YHWH beqôl shôfār,” the LORD with the voice of the ram’s horn. The shofar was blown when a king was crowned. The trumpet announces: the King has taken His throne.",
+     "text": "The LORD has gone up with the sound of the horn.",
      "indices": [
       21,
       22,
@@ -181,14 +214,19 @@
    "scripture": "Sing praises to God, sing praises; sing praises to our King, sing praises!",
    "lines": [
     {
-     "text": "The psalm says, “Sing praises to God, sing praises; sing praises to our King, sing praises!” — in Hebrew, “zammerû ʾĕlōhîm zammērû zammerû lemalkēnû zammērû,” make music to God, make music; make music to our King, make music! The verb comes four times in one verse. When words run out, you repeat the one that matters. “Our King” — the King over all the earth (47:2) is also ours.",
+     "text": "Sing praises to God, sing praises.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Sing praises to our King, sing praises!",
+     "indices": [
       6,
       7,
       8,
@@ -207,7 +245,7 @@
    "scripture": "For God is King of all the earth; sing profound praises to Him.",
    "lines": [
     {
-     "text": "The psalm says, “For God is King of all the earth” — in Hebrew, “kî melek kol-hāʾārets ʾĕlōhîm,” for King of all the earth is God. Not a god of one tribe or one land. This is why praise belongs to everyone.",
+     "text": "God is King of all the earth.",
      "indices": [
       0,
       1,
@@ -220,7 +258,7 @@
      ]
     },
     {
-     "text": "The psalm says, “sing profound praises to Him.” — in Hebrew, “zammerû maśkîl,” make music with a Maskil. “Maśkîl” is the word used in many titles: a skillful, teaching song. Praise should be glad, and also thoughtful. Sing with understanding.",
+     "text": "Sing profound, deep, praises to God.",
      "indices": [
       8,
       9,
@@ -238,7 +276,7 @@
    "scripture": "God reigns over the nations; God is seated on His holy throne.",
    "lines": [
     {
-     "text": "The psalm says, “God reigns over the nations” — in Hebrew, “mālak ʾĕlōhîm ʿal-gôyim,” God has become King over the nations. The verb can mean He has begun to reign, as when a new king is crowned. The nations raged (46:6); now He reigns over them.",
+     "text": "God reigns over the nations.",
      "indices": [
       0,
       1,
@@ -248,7 +286,7 @@
      ]
     },
     {
-     "text": "The psalm says, “God is seated on His holy throne.” — in Hebrew, “ʾĕlōhîm yāshab ʿal-kissēʾ qodshô,” God sits on the throne of His holiness. He went up (47:5), and now He sits. Compare “You sit on Your throne judging righteously.” (9:4).",
+     "text": "God is seated on His holy throne.",
      "indices": [
       5,
       6,
@@ -268,7 +306,13 @@
    "scripture": "The nobles of the nations have assembled as the people of the God of Abraham; for the shields of the earth belong to God; He is highly exalted.",
    "lines": [
     {
-     "text": "The psalm says, “The nobles of the nations have assembled as the people of the God of Abraham” — in Hebrew, “nedîbê ʿammîm neʾĕsāpû ʿam ʾĕlōhê ʾabrāhām,” the princes of the peoples are gathered, a people of the God of Abraham. An amazing picture. The rulers of other nations come, not as enemies, but as part of God’s people. Abraham was the father of Israel; now the nations stand with his family.",
+     "text": "Nobles are leaders of high rank.",
+     "indices": [
+      1
+     ]
+    },
+    {
+     "text": "The nobles of the nations have assembled as the people of the God of Abraham.",
      "indices": [
       0,
       1,
@@ -288,7 +332,7 @@
      ]
     },
     {
-     "text": "The psalm says, “for the shields of the earth belong to God” — in Hebrew, “kî lēʾlōhîm māginnê-ʾerets,” for to God belong the shields of the earth. “Shields” here means rulers, the ones who protect their people. All the earth’s rulers are His. In 46:9 He broke weapons; here even the protectors are His.",
+     "text": "The shields of the earth belong to God.",
      "indices": [
       15,
       16,
@@ -302,7 +346,7 @@
      ]
     },
     {
-     "text": "The psalm says, “He is highly exalted.” — in Hebrew, “meʾōd naʿălāh,” He is greatly lifted up. The same verb as “God has ascended” (47:5). He went up, and He stays high above all.",
+     "text": "God is highly exalted.",
      "indices": [
       24,
       25,

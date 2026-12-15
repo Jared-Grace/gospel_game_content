@@ -10,7 +10,7 @@
    "scripture": "As a prisoner in the Lord, then, I urge you to walk in a manner worthy of the calling you have received: with all humility and gentleness, with patience, bearing with one another in love, and with diligence to preserve the unity of the Spirit through the bond of peace.",
    "lines": [
     {
-     "text": "Paul, a prisoner in the Lord, urges them to walk worthy of the calling they received.",
+     "text": "Paul is a prisoner in the Lord.",
      "indices": [
       0,
       1,
@@ -18,7 +18,21 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "You have received a calling from God.",
+     "indices": [
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Paul urges you to walk worthy of that calling.",
+     "indices": [
       7,
       8,
       9,
@@ -29,46 +43,34 @@
       14,
       15,
       16,
-      17,
-      18,
-      19,
-      20,
-      21
+      17
      ]
     },
     {
-     "text": "Chapters 1–3 tell what God has done; from here Paul shows how to live because of it.",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "Worthy = axios — of equal weight, like a scale in balance: a life that matches the calling.",
-     "indices": [
-      15
-     ]
-    },
-    {
-     "text": "Walk with all humility and gentleness.",
+     "text": "Walk with all humility, not thinking too much of yourself.",
      "indices": [
       22,
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "Walk with all gentleness.",
+     "indices": [
       25,
       26
      ]
     },
     {
-     "text": "Gentleness = prautēs — strength under control, not weakness.",
+     "text": "Walk with patience.",
      "indices": [
-      26
+      27,
+      28
      ]
     },
     {
-     "text": "Walk with patience, bearing with one another in love.",
+     "text": "Bear with one another in love.",
      "indices": [
-      27,
-      28,
       29,
       30,
       31,
@@ -78,37 +80,33 @@
      ]
     },
     {
-     "text": "Patience = makrothymia — long-tempered, slow to anger.",
+     "text": "The Spirit gives unity, oneness.",
      "indices": [
-      28
+      41,
+      42,
+      43,
+      44
      ]
     },
     {
-     "text": "Be eager to keep the unity of the Spirit in the bond of peace.",
+     "text": "Work hard to keep the unity of the Spirit.",
      "indices": [
       35,
       36,
       37,
       38,
       39,
-      40,
-      41,
-      42,
-      43,
-      44,
+      40
+     ]
+    },
+    {
+     "text": "Peace is the bond that holds that unity.",
+     "indices": [
       45,
       46,
       47,
       48,
       49
-     ]
-    },
-    {
-     "text": "The Spirit creates the unity; believers are told to keep it, not make it.",
-     "indices": [
-      39,
-      41,
-      44
      ]
     }
    ]
@@ -122,19 +120,24 @@
    "scripture": "There is one body and one Spirit, just as you were called to one hope when you were called; one Lord, one faith, one baptism; one God and Father of all, who is over all and through all and in all.",
    "lines": [
     {
-     "text": "There is one body and one Spirit.",
+     "text": "There is one body.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "There is one Spirit.",
+     "indices": [
       4,
       5,
       6
      ]
     },
     {
-     "text": "You were called to one hope when you were called.",
+     "text": "You were called to one hope.",
      "indices": [
       7,
       8,
@@ -151,21 +154,24 @@
      ]
     },
     {
-     "text": "There is one Lord, one faith, one baptism.",
-     "indices": [
-      19,
-      20,
-      21,
-      22,
-      23,
-      24
-     ]
-    },
-    {
-     "text": "The one Lord is Jesus; Paul gives Him the name Lord that the Shema gives to God (Deuteronomy 6:4).",
+     "text": "There is one Lord.",
      "indices": [
       19,
       20
+     ]
+    },
+    {
+     "text": "There is one faith.",
+     "indices": [
+      21,
+      22
+     ]
+    },
+    {
+     "text": "There is one baptism.",
+     "indices": [
+      23,
+      24
      ]
     },
     {
@@ -180,26 +186,28 @@
      ]
     },
     {
-     "text": "The Father is over all, through all and in all.",
+     "text": "God is over all.",
      "indices": [
       31,
       32,
       33,
-      34,
-      35,
-      36,
-      37,
-      38,
-      39,
-      40
+      34
      ]
     },
     {
-     "text": "One Spirit, one Lord, one God and Father: the unity of the church rests on the unity of God.",
+     "text": "God is through all.",
      "indices": [
-      6,
-      20,
-      26
+      35,
+      36,
+      37
+     ]
+    },
+    {
+     "text": "God is in all.",
+     "indices": [
+      38,
+      39,
+      40
      ]
     }
    ]
@@ -211,7 +219,16 @@
    "scripture": "Now to each one of us grace has been given according to the measure of the gift of Christ.",
    "lines": [
     {
-     "text": "To each one of us grace was given.",
+     "text": "Christ gives a gift.",
+     "indices": [
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Grace has been given to each one of us.",
      "indices": [
       0,
       1,
@@ -226,25 +243,13 @@
      ]
     },
     {
-     "text": "Grace was given by the measure of Christ's gift.",
+     "text": "It is given by the measure of Christ's gift.",
      "indices": [
       10,
       11,
       12,
       13,
-      14,
-      15,
-      16,
-      17,
-      18
-     ]
-    },
-    {
-     "text": "One body (verse 4), yet each member is given a gift: unity is not sameness.",
-     "indices": [
-      2,
-      3,
-      16
+      14
      ]
     }
    ]
@@ -256,7 +261,19 @@
    "scripture": "This is why it says: “When He ascended on high, He led captives away, and gave gifts to men.”",
    "lines": [
     {
-     "text": "So Scripture says, “When He ascended on high, He led captivity captive.”",
+     "text": "To ascend is to go up.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "Captives are prisoners.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "It says, \"When He ascended on high, He led captives away.\"",
      "indices": [
       0,
       1,
@@ -275,35 +292,13 @@
      ]
     },
     {
-     "text": "Scripture says, “He gave gifts to people.”",
+     "text": "It says, \"He gave gifts to men.\"",
      "indices": [
       14,
       15,
       16,
       17,
       18
-     ]
-    },
-    {
-     "text": "Paul quotes Psalm 68:18, where God goes up in victory like a king after battle.",
-     "indices": [
-      7,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "The Psalm says God “received” gifts; Paul says “gave,” and many note an old Jewish reading that also says “gave.”",
-     "indices": [
-      15,
-      16
-     ]
-    },
-    {
-     "text": "What the Psalm says of God, Paul says of Christ: Jesus is God.",
-     "indices": [
-      6,
-      7
      ]
     }
    ]
@@ -315,7 +310,13 @@
    "scripture": "What does “He ascended” mean, except that He also descended to the lower parts of the earth?",
    "lines": [
     {
-     "text": "Paul asks what “He ascended” means.",
+     "text": "To descend is to go down.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "Paul asks what \"He ascended\" means.",
      "indices": [
       0,
       1,
@@ -325,7 +326,7 @@
      ]
     },
     {
-     "text": "Paul says it means that Christ also first came down to the lower parts of the earth.",
+     "text": "It means He also descended to the lower parts of the earth.",
      "indices": [
       5,
       6,
@@ -338,14 +339,6 @@
       13,
       14,
       15,
-      16
-     ]
-    },
-    {
-     "text": "Readers differ on “the lower parts of the earth”: many read it as Christ coming down to earth as a man, some as His burial, some as His going to the dead.",
-     "indices": [
-      12,
-      13,
       16
      ]
     }
@@ -358,7 +351,7 @@
    "scripture": "He who descended is the very One who ascended above all the heavens, in order to fill all things.",
    "lines": [
     {
-     "text": "The One who came down is the same One who went up far above all the heavens.",
+     "text": "The One who descended is the very One who ascended.",
      "indices": [
       0,
       1,
@@ -368,7 +361,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "He ascended above all the heavens.",
+     "indices": [
       9,
       10,
       11,
@@ -376,19 +374,11 @@
      ]
     },
     {
-     "text": "Christ went up so that He might fill all things.",
+     "text": "He did this to fill all things.",
      "indices": [
       13,
       14,
       15,
-      16,
-      17,
-      18
-     ]
-    },
-    {
-     "text": "Only God fills heaven and earth (Jeremiah 23:24); Christ fills all things, because Jesus is God.",
-     "indices": [
       16,
       17,
       18
@@ -405,588 +395,7 @@
    "scripture": "And it was He who gave some to be apostles, some to be prophets, some to be evangelists, and some to be pastors and teachers, to equip the saints for works of ministry and to build up the body of Christ, until we all reach unity in the faith and in the knowledge of the Son of God, as we mature to the full measure of the stature of Christ.",
    "lines": [
     {
-     "text": "Christ Himself gave some to be apostles and some to be prophets.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "Christ gave some to be evangelists, and some to be pastors and teachers.",
-     "indices": [
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24
-     ]
-    },
-    {
-     "text": "The gifts of verse 8 are people, given to the church.",
-     "indices": [
-      5,
-      6
-     ]
-    },
-    {
-     "text": "Pastors = poimenas — shepherds, who feed and guard the flock.",
-     "indices": [
-      22
-     ]
-    },
-    {
-     "text": "In the Greek one article covers “pastors and teachers”; many read it as one role, or two roles closely joined.",
-     "indices": [
-      22,
-      23,
-      24
-     ]
-    },
-    {
-     "text": "These leaders equip the saints for the work of service.",
-     "indices": [
-      25,
-      26,
-      27,
-      28,
-      29,
-      30,
-      31,
-      32
-     ]
-    },
-    {
-     "text": "Equip = katartismos — to set right, like setting a bone or mending a net.",
-     "indices": [
-      26
-     ]
-    },
-    {
-     "text": "The saints serve, and so the body of Christ is built up.",
-     "indices": [
-      33,
-      34,
-      35,
-      36,
-      37,
-      38,
-      39,
-      40
-     ]
-    },
-    {
-     "text": "Leaders do not do all the work; they ready every believer to serve.",
-     "indices": [
-      28,
-      32
-     ]
-    },
-    {
-     "text": "This goes on until we all reach the unity of the faith and of the knowledge of the Son of God.",
-     "indices": [
-      41,
-      42,
-      43,
-      44,
-      45,
-      46,
-      47,
-      48,
-      49,
-      50,
-      51,
-      52,
-      53,
-      54,
-      55,
-      56,
-      57
-     ]
-    },
-    {
-     "text": "Knowledge = epignōsis — full, personal knowing, not just facts.",
-     "indices": [
-      52
-     ]
-    },
-    {
-     "text": "The goal is a mature person, measured by the full stature of Christ.",
-     "indices": [
-      58,
-      59,
-      60,
-      61,
-      62,
-      63,
-      64,
-      65,
-      66,
-      67,
-      68,
-      69
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "14"
-   ],
-   "scripture": "Then we will no longer be infants, tossed about by the waves and carried around by every wind of teaching and by the clever cunning of men in their deceitful scheming.",
-   "lines": [
-    {
-     "text": "Then we will no longer be infants.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6
-     ]
-    },
-    {
-     "text": "Infants are tossed by waves and carried around by every wind of teaching.",
-     "indices": [
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19
-     ]
-    },
-    {
-     "text": "Infants are carried along by people's trickery and their craft in deceiving schemes.",
-     "indices": [
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30
-     ]
-    },
-    {
-     "text": "Trickery = kybeia — dice-playing, cheating with loaded dice.",
-     "indices": [
-      23
-     ]
-    },
-    {
-     "text": "Brothers and sisters, a believer with no roots in the truth is blown wherever the newest teaching goes.",
-     "indices": [
-      17,
-      19
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "15"
-   ],
-   "scripture": "Instead, speaking the truth in love, we will in all things grow up into Christ Himself, who is the head.",
-   "lines": [
-    {
-     "text": "Instead, speaking the truth in love, we are to grow up in every way into Christ.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15
-     ]
-    },
-    {
-     "text": "Speaking the truth = alētheuontes — one verb: to be truthful, in speech and in life.",
-     "indices": [
-      1,
-      2,
-      3
-     ]
-    },
-    {
-     "text": "Truth without love wounds; love without truth leaves people lost; Paul holds them together.",
-     "indices": [
-      3,
-      5
-     ]
-    },
-    {
-     "text": "Christ is the head.",
-     "indices": [
-      16,
-      17,
-      18,
-      19
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "16"
-   ],
-   "scripture": "From Him the whole body, fitted and held together by every supporting ligament, grows and builds itself up in love through the work of each individual part.",
-   "lines": [
-    {
-     "text": "From Christ the whole body is fitted and held together by every joint that supplies it.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "Fitted together = synarmologeō — the same word as the temple joined together in 2:21.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "As each part does its work, the body grows and builds itself up in love.",
-     "indices": [
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26
-     ]
-    },
-    {
-     "text": "Every member counts; no part of the body is too small to matter.",
-     "indices": [
-      24,
-      25,
-      26
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "17"
-   ],
-   "scripture": "So I tell you this, and insist on it in the Lord, that you must no longer walk as the Gentiles do, in the futility of their thinking.",
-   "lines": [
-    {
-     "text": "So Paul says this and testifies in the Lord.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11
-     ]
-    },
-    {
-     "text": "Paul says, you must no longer walk as the Gentiles walk.",
-     "indices": [
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21
-     ]
-    },
-    {
-     "text": "Here “Gentiles” means those who do not know God; these believers were Gentiles by birth.",
-     "indices": [
-      20
-     ]
-    },
-    {
-     "text": "Those who do not know God walk in the emptiness of their minds.",
-     "indices": [
-      22,
-      23,
-      24,
-      25,
-      26,
-      27
-     ]
-    },
-    {
-     "text": "Futility = mataiotēs — emptiness, aiming at what never satisfies.",
-     "indices": [
-      24
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "18"
-   ],
-   "scripture": "They are darkened in their understanding and alienated from the life of God because of the ignorance that is in them due to the hardness of their hearts.",
-   "lines": [
-    {
-     "text": "Those who do not know God are darkened in their understanding.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5
-     ]
-    },
-    {
-     "text": "They are cut off from the life of God.",
-     "indices": [
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "Alienated = apallotrioō — made a stranger, the same word as 2:12.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "They are cut off because of the ignorance in them.",
-     "indices": [
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20
-     ]
-    },
-    {
-     "text": "The ignorance comes from the hardness of their hearts.",
-     "indices": [
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27
-     ]
-    },
-    {
-     "text": "Hardness = pōrōsis — hardening, like skin growing callused.",
-     "indices": [
-      24
-     ]
-    },
-    {
-     "text": "Paul traces their ignorance back to the heart, not to a lack of information.",
-     "indices": [
-      2,
-      24,
-      27
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "19"
-   ],
-   "scripture": "Having lost all sense of shame, they have given themselves over to sensuality for the practice of every kind of impurity, with a craving for more.",
-   "lines": [
-    {
-     "text": "They had stopped feeling.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5
-     ]
-    },
-    {
-     "text": "Lost all feeling = apalgeō — to grow numb, past feeling pain.",
-     "indices": [
-      1
-     ]
-    },
-    {
-     "text": "They gave themselves over to sensuality.",
-     "indices": [
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12
-     ]
-    },
-    {
-     "text": "Sensuality = aselgeia — open, shameless indulgence that throws off restraint.",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "They practiced every kind of impurity.",
-     "indices": [
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20
-     ]
-    },
-    {
-     "text": "They did it with a craving for more.",
-     "indices": [
-      21,
-      22,
-      23,
-      24,
-      25
-     ]
-    },
-    {
-     "text": "Craving = pleonexia — greed, always wanting more.",
-     "indices": [
-      23
-     ]
-    },
-    {
-     "text": "Sin promises fulfilment, but it left them always wanting more.",
-     "indices": [
-      23,
-      24,
-      25
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "20"
-   ],
-   "scripture": "But this is not the way you came to know Christ.",
-   "lines": [
-    {
-     "text": "But that is not the way you learned Christ.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10
-     ]
-    },
-    {
-     "text": "Paul says they learned Christ Himself, not only facts about Him.",
-     "indices": [
-      7,
-      9,
-      10
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "21",
-    "22",
-    "23",
-    "24"
-   ],
-   "scripture": "Surely you heard of Him and were taught in Him—in keeping with the truth that is in Jesus— to put off your former way of life, your old self, which is being corrupted by its deceitful desires; to be renewed in the spirit of your minds; and to put on the new self, created to be like God in true righteousness and holiness.",
-   "lines": [
-    {
-     "text": "Surely they heard Christ and were taught in Him.",
+     "text": "Christ gave some to be apostles.",
      "indices": [
       0,
       1,
@@ -1001,19 +410,539 @@
      ]
     },
     {
-     "text": "The Greek says they heard Christ Himself, not merely heard about Him.",
+     "text": "Christ gave some to be prophets.",
      "indices": [
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "An evangelist is someone who tells the good news.",
+     "indices": [
+      17
+     ]
+    },
+    {
+     "text": "Christ gave some to be evangelists.",
+     "indices": [
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "A pastor is a shepherd of God's people.",
+     "indices": [
+      22
+     ]
+    },
+    {
+     "text": "Christ gave some to be pastors and teachers.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "The saints are God's people.",
+     "indices": [
+      28
+     ]
+    },
+    {
+     "text": "They equip, make ready, the saints for works of ministry, of serving.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "They build up the body of Christ.",
+     "indices": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+     ]
+    },
+    {
+     "text": "This goes on until we all reach unity in the faith.",
+     "indices": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+     ]
+    },
+    {
+     "text": "This goes on until we all reach unity in the knowledge of the Son of God.",
+     "indices": [
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+     ]
+    },
+    {
+     "text": "Christ's stature, His full size, has a full measure.",
+     "indices": [
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69
+     ]
+    },
+    {
+     "text": "We mature, grow up, to that full measure.",
+     "indices": [
+      58,
+      59,
+      60,
+      61
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "Then we will no longer be infants, tossed about by the waves and carried around by every wind of teaching and by the clever cunning of men in their deceitful scheming.",
+   "lines": [
+    {
+     "text": "Infants are babies.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "Then we will no longer be infants.",
+     "indices": [
+      0,
+      1,
       2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "We will not be tossed about by the waves.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "We will not be carried around by every wind of teaching.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Men use clever cunning, sly tricks.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "Their scheming is deceitful.",
+     "indices": [
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "We will not be carried around by their tricks.",
+     "indices": [
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "Instead, speaking the truth in love, we will in all things grow up into Christ Himself, who is the head.",
+   "lines": [
+    {
+     "text": "Instead, let us speak the truth in love.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Christ Himself is the head.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "In all things we will grow up into Christ.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "From Him the whole body, fitted and held together by every supporting ligament, grows and builds itself up in love through the work of each individual part.",
+   "lines": [
+    {
+     "text": "A ligament holds bones together.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "Every supporting ligament holds the body together.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "From Christ the whole body grows.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      13
+     ]
+    },
+    {
+     "text": "The body builds itself up in love.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "It grows through the work of each part.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17"
+   ],
+   "scripture": "So I tell you this, and insist on it in the Lord, that you must no longer walk as the Gentiles do, in the futility of their thinking.",
+   "lines": [
+    {
+     "text": "Paul tells you this.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
       4
+     ]
+    },
+    {
+     "text": "Paul insists on it in the Lord.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "The Gentiles' thinking is futile, empty.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "You must no longer walk as the Gentiles do.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "18"
+   ],
+   "scripture": "They are darkened in their understanding and alienated from the life of God because of the ignorance that is in them due to the hardness of their hearts.",
+   "lines": [
+    {
+     "text": "Their understanding is darkened.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Their hearts are hard.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "That hardness causes ignorance in them.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Because of that ignorance they are alienated, shut out, from the life of God.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19"
+   ],
+   "scripture": "Having lost all sense of shame, they have given themselves over to sensuality for the practice of every kind of impurity, with a craving for more.",
+   "lines": [
+    {
+     "text": "They have lost all sense of shame.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Sensuality is living for bodily pleasures.",
+     "indices": [
+      12
+     ]
+    },
+    {
+     "text": "They have given themselves over to sensuality.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "They practice every kind of impurity.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "They crave more.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "20"
+   ],
+   "scripture": "But this is not the way you came to know Christ.",
+   "lines": [
+    {
+     "text": "You came to know Christ.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "This is not the way you came to know Christ.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "21",
+    "22",
+    "23",
+    "24"
+   ],
+   "scripture": "Surely you heard of Him and were taught in Him—in keeping with the truth that is in Jesus— to put off your former way of life, your old self, which is being corrupted by its deceitful desires; to be renewed in the spirit of your minds; and to put on the new self, created to be like God in true righteousness and holiness.",
+   "lines": [
+    {
+     "text": "Surely you heard of Christ.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "You were taught in Christ.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9
      ]
     },
     {
      "text": "The truth is in Jesus.",
      "indices": [
-      10,
-      11,
-      12,
-      13,
       14,
       15,
       16,
@@ -1022,11 +951,17 @@
      ]
     },
     {
-     "text": "They were taught to put off the old self, which belonged to their former way of life.",
+     "text": "You were taught in keeping with the truth.",
      "indices": [
-      19,
-      20,
-      21,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "You had an old self, your former way of life.",
+     "indices": [
       22,
       23,
       24,
@@ -1038,37 +973,33 @@
      ]
     },
     {
-     "text": "Put off and put on are words for taking off and putting on clothes.",
+     "text": "You were taught to put off your old self.",
      "indices": [
+      19,
       20,
-      21,
-      49,
-      50
+      21
      ]
     },
     {
-     "text": "The old self is being ruined by deceitful desires.",
+     "text": "The old self has deceitful desires.",
      "indices": [
-      30,
-      31,
-      32,
-      33,
-      34,
       35,
       36,
       37
      ]
     },
     {
-     "text": "Sinful desires lie: they promise life and bring decay.",
+     "text": "Those desires are corrupting, spoiling, the old self.",
      "indices": [
+      30,
+      31,
+      32,
       33,
-      36,
-      37
+      34
      ]
     },
     {
-     "text": "They were taught to be made new in the spirit of their minds.",
+     "text": "You were taught to be renewed in the spirit of your minds.",
      "indices": [
       38,
       39,
@@ -1082,36 +1013,45 @@
      ]
     },
     {
-     "text": "They were taught to put on the new self.",
+     "text": "There is a new self.",
      "indices": [
-      47,
-      48,
-      49,
-      50,
       51,
       52,
       53
      ]
     },
     {
-     "text": "The new self is created after the likeness of God, in the righteousness and holiness of the truth.",
+     "text": "You were taught to put on the new self.",
+     "indices": [
+      47,
+      48,
+      49,
+      50
+     ]
+    },
+    {
+     "text": "The new self was created to be like God.",
      "indices": [
       54,
       55,
       56,
       57,
-      58,
-      59,
-      60,
-      61,
-      62,
-      63
+      58
      ]
     },
     {
-     "text": "Created = ktizō — the new self is God's new creation, not self-improvement (2:10).",
+     "text": "It is like God in true righteousness.",
      "indices": [
-      54
+      59,
+      60,
+      61
+     ]
+    },
+    {
+     "text": "It is like God in true holiness.",
+     "indices": [
+      62,
+      63
      ]
     }
    ]
@@ -1123,34 +1063,7 @@
    "scripture": "Therefore each of you must put off falsehood and speak truthfully to his neighbor, for we are all members of one another.",
    "lines": [
     {
-     "text": "So, having put off the lie, each one must speak truth with their neighbor.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "Paul echoes Zechariah 8:16, “Speak truth each one with his neighbor.”",
-     "indices": [
-      9,
-      10,
-      13
-     ]
-    },
-    {
-     "text": "We are members of one another.",
+     "text": "We are all members of one another.",
      "indices": [
       14,
       15,
@@ -1163,10 +1076,27 @@
      ]
     },
     {
-     "text": "A lie to a brother or sister is like one part of a body deceiving another part.",
+     "text": "So each of you must put off falsehood, lying.",
      "indices": [
-      7,
-      18
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Speak truthfully to your neighbor.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
      ]
     }
    ]
@@ -1179,20 +1109,13 @@
    "scripture": "“Be angry, yet do not sin.” Do not let the sun set upon your anger, and do not give the devil a foothold.",
    "lines": [
     {
-     "text": "Paul quotes Psalm 4:4, “Be angry, and do not sin.”",
+     "text": "Be angry, yet do not sin.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5
-     ]
-    },
-    {
-     "text": "Anger is not always sin; Jesus was angry at wrong (Mark 3:5), yet He never sinned.",
-     "indices": [
-      1,
       5
      ]
     },
@@ -1211,15 +1134,13 @@
      ]
     },
     {
-     "text": "Settle it the same day, before it hardens into bitterness.",
+     "text": "A foothold is a place to stand and climb.",
      "indices": [
-      10,
-      11,
-      14
+      22
      ]
     },
     {
-     "text": "Do not give the devil a place.",
+     "text": "Do not give the devil a foothold.",
      "indices": [
       15,
       16,
@@ -1227,14 +1148,7 @@
       18,
       19,
       20,
-      21,
-      22
-     ]
-    },
-    {
-     "text": "Foothold = topos — a place, room to stand and work.",
-     "indices": [
-      22
+      21
      ]
     }
    ]
@@ -1246,13 +1160,18 @@
    "scripture": "He who has been stealing must steal no longer, but must work, doing good with his own hands, that he may have something to share with the one in need.",
    "lines": [
     {
-     "text": "The one who stole must steal no more.",
+     "text": "Someone has been stealing.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "He must steal no longer.",
+     "indices": [
       5,
       6,
       7,
@@ -1260,11 +1179,16 @@
      ]
     },
     {
-     "text": "Instead, let that person labor, doing good work with their own hands.",
+     "text": "He must work.",
      "indices": [
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "He must do good with his own hands.",
+     "indices": [
       12,
       13,
       14,
@@ -1274,13 +1198,7 @@
      ]
     },
     {
-     "text": "Work = kopiaō — to toil until tired, hard labor.",
-     "indices": [
-      11
-     ]
-    },
-    {
-     "text": "Work so that you have something to share with anyone in need.",
+     "text": "Then he will have something to share with the one in need.",
      "indices": [
       18,
       19,
@@ -1295,13 +1213,6 @@
       28,
       29
      ]
-    },
-    {
-     "text": "Grace turns a taker into a giver: not only stop stealing, but start giving.",
-     "indices": [
-      6,
-      24
-     ]
     }
    ]
   },
@@ -1312,12 +1223,17 @@
    "scripture": "Let no unwholesome talk come out of your mouths, but only what is helpful for building up the one in need and bringing grace to those who listen.",
    "lines": [
     {
-     "text": "Let no rotten word come out of your mouth.",
+     "text": "Unwholesome talk is rotten, harmful talk.",
+     "indices": [
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Let no unwholesome talk come out of your mouths.",
      "indices": [
       0,
       1,
-      2,
-      3,
       4,
       5,
       6,
@@ -1326,13 +1242,7 @@
      ]
     },
     {
-     "text": "Unwholesome = sapros — rotten, like spoiled fruit or fish.",
-     "indices": [
-      2
-     ]
-    },
-    {
-     "text": "Speak only what is good for building up, as the need calls for.",
+     "text": "Say only what helps build up the one in need.",
      "indices": [
       9,
       10,
@@ -1349,7 +1259,7 @@
      ]
     },
     {
-     "text": "Then your words give grace to those who hear.",
+     "text": "Say what brings grace to those who listen.",
      "indices": [
       21,
       22,
@@ -1357,14 +1267,6 @@
       24,
       25,
       26,
-      27
-     ]
-    },
-    {
-     "text": "Before speaking, ask: will this build up the one who hears it?",
-     "indices": [
-      15,
-      16,
       27
      ]
     }
@@ -1376,6 +1278,12 @@
    ],
    "scripture": "And do not grieve the Holy Spirit of God, in whom you were sealed for the day of redemption.",
    "lines": [
+    {
+     "text": "To grieve is to make sad.",
+     "indices": [
+      3
+     ]
+    },
     {
      "text": "Do not grieve the Holy Spirit of God.",
      "indices": [
@@ -1391,20 +1299,8 @@
      ]
     },
     {
-     "text": "Grieve = lypeō — to cause sorrow; only a Person can be grieved, so the Spirit is a Person, not a force.",
+     "text": "There will be a day of redemption, of being set free.",
      "indices": [
-      3
-     ]
-    },
-    {
-     "text": "In the Holy Spirit you were sealed for the day of redemption.",
-     "indices": [
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
       15,
       16,
       17,
@@ -1412,17 +1308,14 @@
      ]
     },
     {
-     "text": "The seal of 1:13 marks you as God's own until He brings you fully home.",
+     "text": "You were sealed, marked as God's, in the Spirit for that day.",
      "indices": [
+      9,
+      10,
+      11,
+      12,
       13,
-      16,
-      18
-     ]
-    },
-    {
-     "text": "Paul sets this warning between rotten words (verse 29) and bitterness (verse 31); many read it to mean that how we treat each other grieves the Spirit.",
-     "indices": [
-      3
+      14
      ]
     }
    ]
@@ -1434,59 +1327,49 @@
    "scripture": "Get rid of all bitterness, rage and anger, outcry and slander, along with every form of malice.",
    "lines": [
     {
-     "text": "Put away all bitterness, rage and anger.",
+     "text": "Get rid of all bitterness.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
-      5,
+      4
+     ]
+    },
+    {
+     "text": "Get rid of rage.",
+     "indices": [
+      5
+     ]
+    },
+    {
+     "text": "Get rid of anger.",
+     "indices": [
       6,
       7
      ]
     },
     {
-     "text": "Bitterness = pikria — a sour, resentful spirit that holds on to hurt.",
+     "text": "Get rid of outcry, angry shouting.",
      "indices": [
-      4
+      8
      ]
     },
     {
-     "text": "Rage = thymos — a sudden outburst; anger = orgē — a settled, lasting anger.",
+     "text": "Get rid of slander, lies that hurt someone's name.",
      "indices": [
-      5,
-      7
-     ]
-    },
-    {
-     "text": "Put away shouting and slander.",
-     "indices": [
-      8,
       9,
       10
      ]
     },
     {
-     "text": "Slander = blasphēmia — speech that injures someone's name.",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "Put these away along with every kind of malice.",
+     "text": "Get rid of every form of malice, wanting to hurt others.",
      "indices": [
       11,
       12,
       13,
       14,
       15,
-      16
-     ]
-    },
-    {
-     "text": "Malice = kakia — ill will, wanting harm for another.",
-     "indices": [
       16
      ]
     }
@@ -1499,31 +1382,25 @@
    "scripture": "Be kind and tenderhearted to one another, forgiving each other just as in Christ God forgave you.",
    "lines": [
     {
-     "text": "Be kind and tenderhearted to one another.",
+     "text": "Be kind to one another.",
      "indices": [
       0,
       1,
-      2,
-      3,
       4,
       5,
       6
      ]
     },
     {
-     "text": "Tenderhearted = eusplanchnos — moved deep inside with compassion.",
+     "text": "Be tenderhearted, gentle and caring, to one another.",
      "indices": [
+      2,
       3
      ]
     },
     {
-     "text": "Forgive one another, just as God in Christ forgave you.",
+     "text": "In Christ God forgave you.",
      "indices": [
-      7,
-      8,
-      9,
-      10,
-      11,
       12,
       13,
       14,
@@ -1532,18 +1409,13 @@
      ]
     },
     {
-     "text": "Forgive = charizomai — to give freely, from charis, grace.",
+     "text": "Forgive each other just as God forgave you.",
      "indices": [
       7,
-      15
-     ]
-    },
-    {
-     "text": "The measure of our forgiving is how God forgave us: fully and freely.",
-     "indices": [
+      8,
+      9,
       10,
-      11,
-      15
+      11
      ]
     }
    ]

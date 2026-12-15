@@ -8,7 +8,7 @@
    "scripture": "So when we could bear it no longer, we were willing to be left on our own in Athens.",
    "lines": [
     {
-     "text": "So when Paul's team could stand it no longer, they decided to be left behind alone in Athens.",
+     "text": "Paul could not bear it any longer.",
      "indices": [
       0,
       1,
@@ -17,7 +17,18 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Athens is a city.",
+     "indices": [
+      18
+     ]
+    },
+    {
+     "text": "So Paul was willing to be left alone in Athens.",
+     "indices": [
       8,
       9,
       10,
@@ -30,13 +41,6 @@
       17,
       18
      ]
-    },
-    {
-     "text": "Paul gave up his helper's company for the Thessalonians' good: love counts the cost and pays it.",
-     "indices": [
-      13,
-      16
-     ]
     }
    ]
   },
@@ -48,13 +52,16 @@
    "scripture": "We sent Timothy, our brother and fellow worker for God in the gospel of Christ, to strengthen and encourage you in your faith, so that none of you would be shaken by these trials. For you know that we are destined for this.",
    "lines": [
     {
-     "text": "Paul's team sent Timothy, their brother and God's co-worker in the gospel of Christ.",
+     "text": "Timothy is Paul's brother.",
      "indices": [
-      0,
-      1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Timothy is a fellow worker for God in the gospel of Christ.",
+     "indices": [
       5,
       6,
       7,
@@ -68,10 +75,27 @@
      ]
     },
     {
-     "text": "Timothy went to strengthen the Thessalonians and encourage them in their faith.",
+     "text": "Paul sent Timothy to the Thessalonians.",
+     "indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Timothy came to strengthen them in their faith.",
      "indices": [
       15,
       16,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Timothy came to encourage them in their faith.",
+     "indices": [
       17,
       18,
       19,
@@ -81,7 +105,14 @@
      ]
     },
     {
-     "text": "Paul did not want any of them to be shaken by these troubles.",
+     "text": "The Thessalonians were having trials, hard troubles.",
+     "indices": [
+      32,
+      33
+     ]
+    },
+    {
+     "text": "Paul did not want any of them shaken by these trials.",
      "indices": [
       23,
       24,
@@ -97,7 +128,7 @@
      ]
     },
     {
-     "text": "Paul wrote, “You yourselves know that we are appointed for this.”",
+     "text": "They know that we are destined, set, for trials.",
      "indices": [
       34,
       35,
@@ -109,19 +140,6 @@
       41,
       42
      ]
-    },
-    {
-     "text": "Shaken = sainō — a word also used of a dog wagging its tail; some read it as being shaken, some as being charmed away.",
-     "indices": [
-      30
-     ]
-    },
-    {
-     "text": "Trouble is not a sign that God has left: Jesus said His followers would have trouble (John 16:33).",
-     "indices": [
-      33,
-      40
-     ]
     }
    ]
   },
@@ -132,14 +150,19 @@
    "scripture": "Indeed, when we were with you, we kept warning you that we would suffer persecution; and as you know, it has come to pass.",
    "lines": [
     {
-     "text": "When Paul's team was with the Thessalonians, they kept telling them ahead of time that believers would suffer trouble.",
+     "text": "Paul was with them.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Paul kept warning them that we would suffer persecution, being hurt for our faith.",
+     "indices": [
       6,
       7,
       8,
@@ -152,7 +175,7 @@
      ]
     },
     {
-     "text": "And it happened, just as the Thessalonians knew.",
+     "text": "As they know, it has happened.",
      "indices": [
       15,
       16,
@@ -164,12 +187,6 @@
       22,
       23
      ]
-    },
-    {
-     "text": "Honest teaching warns of the cost up front; trouble that was foretold confirms the word rather than shaking it.",
-     "indices": [
-      8
-     ]
     }
    ]
   },
@@ -180,218 +197,7 @@
    "scripture": "For this reason, when I could bear it no longer, I sent to find out about your faith, for fear that the tempter had somehow tempted you and caused our labor to be in vain.",
    "lines": [
     {
-     "text": "Paul wrote, “That is why, when I could stand it no longer, I sent to learn about your faith.”",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17
-     ]
-    },
-    {
-     "text": "Paul feared that the tempter had somehow tempted them, and that his team's labor would turn out empty.",
-     "indices": [
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33,
-      34
-     ]
-    },
-    {
-     "text": "The tempter is Satan (2:18); Paul named the real enemy, and did not blame the Thessalonians before he knew.",
-     "indices": [
-      22
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "6"
-   ],
-   "scripture": "But just now, Timothy has returned from his visit with the good news about your faith, your love, and the fond memories you have preserved, longing to see us just as we long to see you.",
-   "lines": [
-    {
-     "text": "But Timothy has just come back to Paul from the Thessalonians.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8
-     ]
-    },
-    {
-     "text": "Timothy brought good news of their faith and their love.",
-     "indices": [
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17
-     ]
-    },
-    {
-     "text": "Timothy told Paul that the Thessalonians always remember his team kindly.",
-     "indices": [
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24
-     ]
-    },
-    {
-     "text": "They long to see Paul's team, just as Paul's team longs to see them.",
-     "indices": [
-      25,
-      26,
-      27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33,
-      34,
-      35
-     ]
-    },
-    {
-     "text": "Good news = euangelizomai — the same word used for preaching the gospel; news of a church's faith is gospel news too.",
-     "indices": [
-      11,
-      12
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "7"
-   ],
-   "scripture": "For this reason, brothers, in all our distress and persecution, we have been reassured about you, because of your faith.",
-   "lines": [
-    {
-     "text": "So, brothers and sisters, in all their own distress and trouble, Paul's team was comforted about the Thessalonians.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15
-     ]
-    },
-    {
-     "text": "Paul's team was comforted because of the Thessalonians' faith.",
-     "indices": [
-      16,
-      17,
-      18,
-      19
-     ]
-    },
-    {
-     "text": "The comfort flows both ways: Paul strengthened their faith (verse 2), and their faith strengthened Paul.",
-     "indices": [
-      13,
-      19
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "8"
-   ],
-   "scripture": "For now we can go on living, as long as you are standing firm in the Lord.",
-   "lines": [
-    {
-     "text": "Paul wrote, “For now we really live, since you are standing firm in the Lord.”",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16
-     ]
-    },
-    {
-     "text": "Paul's life was bound up with his people: their faithfulness was like breath to him.",
-     "indices": [
-      6
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "9"
-   ],
-   "scripture": "How can we adequately thank God for you in return for our great joy over you in His presence?",
-   "lines": [
-    {
-     "text": "Paul asked, “What thanks can we give back to God for you?”",
+     "text": "Paul could not bear it any longer.",
      "indices": [
       0,
       1,
@@ -406,7 +212,214 @@
      ]
     },
     {
-     "text": "Paul's team rejoiced over the Thessalonians with all joy before our God.",
+     "text": "Paul sent to find out about their faith.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "The tempter is Satan.",
+     "indices": [
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Paul feared the tempter had tempted them.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "Paul feared his labor would be in vain, wasted.",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "But just now, Timothy has returned from his visit with the good news about your faith, your love, and the fond memories you have preserved, longing to see us just as we long to see you.",
+   "lines": [
+    {
+     "text": "Timothy has just returned from his visit.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Timothy brought good news about their faith.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Timothy brought good news about their love.",
+     "indices": [
+      16,
+      17
+     ]
+    },
+    {
+     "text": "They keep fond memories of Paul.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "They long to see Paul.",
+     "indices": [
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "Paul longs to see them.",
+     "indices": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "For this reason, brothers, in all our distress and persecution, we have been reassured about you, because of your faith.",
+   "lines": [
+    {
+     "text": "Paul was in distress and persecution.",
+     "indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Paul was reassured, comforted, about the brothers.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Their faith reassured him.",
+     "indices": [
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "For now we can go on living, as long as you are standing firm in the Lord.",
+   "lines": [
+    {
+     "text": "The Thessalonians are standing firm in the Lord.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "So now Paul can go on living.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "How can we adequately thank God for you in return for our great joy over you in His presence?",
+   "lines": [
+    {
+     "text": "Paul has great joy over them before God.",
      "indices": [
       10,
       11,
@@ -420,10 +433,18 @@
      ]
     },
     {
-     "text": "Paul gives thanks to God for the Thessalonians' faith, because faith is God's gift.",
+     "text": "Paul cannot thank God enough for them.",
      "indices": [
+      0,
+      1,
+      2,
+      3,
       4,
-      5
+      5,
+      6,
+      7,
+      8,
+      9
      ]
     }
    ]
@@ -435,15 +456,26 @@
    "scripture": "Night and day we pray most earnestly that we may see you face to face and supply what is lacking from your faith.",
    "lines": [
     {
-     "text": "Night and day Paul's team prayed with all their strength to see the Thessalonians face to face.",
+     "text": "Paul prays night and day.",
      "indices": [
       0,
       1,
       2,
       3,
+      4
+     ]
+    },
+    {
+     "text": "Paul prays very earnestly, with all his heart.",
+     "indices": [
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Paul prays to see them face to face.",
+     "indices": [
       7,
       8,
       9,
@@ -455,10 +487,8 @@
      ]
     },
     {
-     "text": "They prayed to complete what was still lacking in the Thessalonians' faith.",
+     "text": "Something was still lacking in their faith.",
      "indices": [
-      15,
-      16,
       17,
       18,
       19,
@@ -468,9 +498,16 @@
      ]
     },
     {
-     "text": "Supply = katartizō — to mend, as nets are mended; a young faith that is real can still be growing.",
+     "text": "Paul prays to supply what is lacking in their faith.",
      "indices": [
-      16
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
      ]
     }
    ]
@@ -482,7 +519,7 @@
    "scripture": "Now may our God and Father Himself, and our Lord Jesus, direct our way to you.",
    "lines": [
     {
-     "text": "Paul prayed that our God and Father Himself and our Lord Jesus would make a straight road for his team to the Thessalonians.",
+     "text": "Paul prays that our God and Father Himself will direct Paul's way to them.",
      "indices": [
       0,
       1,
@@ -491,6 +528,16 @@
       4,
       5,
       6,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Paul prays that our Lord Jesus will direct Paul's way to them.",
+     "indices": [
       7,
       8,
       9,
@@ -500,20 +547,6 @@
       13,
       14,
       15
-     ]
-    },
-    {
-     "text": "In Greek the verb “direct” is singular with two subjects: many read the Father and Jesus as acting as one God.",
-     "indices": [
-      5,
-      10,
-      11
-     ]
-    },
-    {
-     "text": "Satan blocked the road (2:18); Paul asked the Father and Jesus to open it.",
-     "indices": [
-      13
      ]
     }
    ]
@@ -526,31 +559,7 @@
    "scripture": "And may the Lord cause you to increase and overflow with love for one another and for everyone else, just as our love for you overflows, so that He may establish your hearts in blamelessness and holiness before our God and Father at the coming of our Lord Jesus with all His saints. Amen.",
    "lines": [
     {
-     "text": "Paul prayed that the Lord would make the Thessalonians grow and overflow in love for one another and for everyone.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18
-     ]
-    },
-    {
-     "text": "Paul asked for that love to be like the love his team has for them.",
+     "text": "Paul's love for them overflows.",
      "indices": [
       19,
       20,
@@ -562,28 +571,38 @@
      ]
     },
     {
-     "text": "Paul prayed that the Lord would make their hearts strong, blameless in holiness before our God and Father.",
+     "text": "Paul prays that the Lord makes them grow in love for one another.",
      "indices": [
-      26,
-      27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33,
-      34,
-      35,
-      36,
-      37,
-      38,
-      39,
-      40,
-      41
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      10,
+      11,
+      12,
+      13,
+      14
      ]
     },
     {
-     "text": "This is for the coming of our Lord Jesus with all His holy ones. Amen.",
+     "text": "Paul prays that the Lord makes them overflow with love for everyone else.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Our Lord Jesus will come with all His saints.",
      "indices": [
       42,
       43,
@@ -595,27 +614,55 @@
       49,
       50,
       51,
-      52,
+      52
+     ]
+    },
+    {
+     "text": "Saints are God's holy people.",
+     "indices": [
+      52
+     ]
+    },
+    {
+     "text": "Paul prays that the Lord will make their hearts firm.",
+     "indices": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "Their hearts will be blameless before our God and Father.",
+     "indices": [
+      33,
+      34,
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    },
+    {
+     "text": "Their hearts will be holy before our God and Father.",
+     "indices": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    },
+    {
+     "text": "Amen means so be it.",
+     "indices": [
       53
-     ]
-    },
-    {
-     "text": "Love reaches past the church to “everyone”: neighbors, strangers, and enemies too.",
-     "indices": [
-      17
-     ]
-    },
-    {
-     "text": "Zechariah 14:5 says the LORD God will come with all His holy ones; Paul says this of Jesus, because Jesus is God.",
-     "indices": [
-      48,
-      52
-     ]
-    },
-    {
-     "text": "Some read “holy ones” as angels, some as believers, some as both.",
-     "indices": [
-      52
      ]
     }
    ]

@@ -8,7 +8,13 @@
    "scripture": "Then I saw a beast with ten horns and seven heads rising out of the sea. There were ten royal crowns on its horns and blasphemous names on its heads.",
    "lines": [
     {
-     "text": "John saw a beast coming up out of the sea.",
+     "text": "A beast is a wild animal.",
+     "indices": [
+      4
+     ]
+    },
+    {
+     "text": "John saw a beast rising out of the sea.",
      "indices": [
       0,
       1,
@@ -23,18 +29,23 @@
      ]
     },
     {
-     "text": "The beast from the sea had ten horns and seven heads.",
+     "text": "The beast had ten horns.",
      "indices": [
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "The beast had seven heads.",
+     "indices": [
       8,
       9,
       10
      ]
     },
     {
-     "text": "On the beast's horns were ten royal crowns.",
+     "text": "There were ten royal crowns on its horns.",
      "indices": [
       16,
       17,
@@ -47,7 +58,13 @@
      ]
     },
     {
-     "text": "On the beast's heads were names of blasphemy.",
+     "text": "To blaspheme is to speak evil against God.",
+     "indices": [
+      25
+     ]
+    },
+    {
+     "text": "There were blasphemous names on its heads.",
      "indices": [
       24,
       25,
@@ -55,26 +72,6 @@
       27,
       28,
       29
-     ]
-    },
-    {
-     "text": "Blasphemy — speech that insults God or claims for a creature the honor that belongs only to God.",
-     "indices": [
-      25
-     ]
-    },
-    {
-     "text": "The beast has the same seven heads and ten horns as the dragon, so the beast is the dragon's image on earth.",
-     "indices": [
-      7,
-      10
-     ]
-    },
-    {
-     "text": "Daniel saw four beasts rise out of the sea, and the angel told Daniel the beasts were kingdoms.",
-     "indices": [
-      4,
-      15
      ]
     }
    ]
@@ -99,14 +96,19 @@
      ]
     },
     {
-     "text": "The beast's feet were like a bear's feet, and the beast's mouth was like a lion's mouth.",
+     "text": "It had the feet of a bear.",
      "indices": [
       8,
       9,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "It had the mouth of a lion.",
+     "indices": [
       14,
       15,
       16,
@@ -116,15 +118,7 @@
      ]
     },
     {
-     "text": "Daniel's first three beasts were a lion, a bear and a leopard, so this beast gathers all the evil kingdoms into one.",
-     "indices": [
-      7,
-      13,
-      19
-     ]
-    },
-    {
-     "text": "The dragon gave the beast the dragon's power, the dragon's throne and great authority.",
+     "text": "The dragon gave the beast his power.",
      "indices": [
       20,
       21,
@@ -133,20 +127,23 @@
       24,
       25,
       26,
-      27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33
+      27
      ]
     },
     {
-     "text": "Satan offered Jesus the kingdoms of the world, and Jesus refused; the beast accepts.",
+     "text": "The dragon gave the beast his throne.",
      "indices": [
-      23,
+      28,
+      29,
       30
+     ]
+    },
+    {
+     "text": "The dragon gave the beast great authority.",
+     "indices": [
+      31,
+      32,
+      33
      ]
     }
    ]
@@ -158,7 +155,7 @@
    "scripture": "One of the heads of the beast appeared to be mortally wounded. But the mortal wound was healed, and the whole world marveled and followed the beast.",
    "lines": [
     {
-     "text": "One of the beast's heads looked as if it had been slain to death.",
+     "text": "One of the beast's heads seemed to be mortally wounded, hurt to death.",
      "indices": [
       0,
       1,
@@ -175,7 +172,7 @@
      ]
     },
     {
-     "text": "The beast's death wound was healed.",
+     "text": "But the mortal wound was healed.",
      "indices": [
       12,
       13,
@@ -186,31 +183,22 @@
      ]
     },
     {
-     "text": "The whole earth was amazed and followed after the beast.",
+     "text": "The whole world marveled.",
      "indices": [
       18,
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "The whole world followed the beast.",
+     "indices": [
       23,
       24,
       25,
       26
-     ]
-    },
-    {
-     "text": "“Slain” is the same word used for the Lamb who was slain, so the beast is a false copy of Christ's death and rising.",
-     "indices": [
-      10,
-      11
-     ]
-    },
-    {
-     "text": "Some read the healed wound as an empire that seemed dead coming back, such as Nero's rule returning in another emperor.",
-     "indices": [
-      15,
-      17
      ]
     }
    ]
@@ -222,12 +210,8 @@
    "scripture": "They worshiped the dragon who had given authority to the beast, and they worshiped the beast, saying, “Who is like the beast, and who can wage war against it?”",
    "lines": [
     {
-     "text": "The people of the earth worshiped the dragon, because the dragon gave the beast authority.",
+     "text": "The dragon had given authority to the beast.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
       4,
       5,
       6,
@@ -238,7 +222,16 @@
      ]
     },
     {
-     "text": "The people of the earth worshiped the beast.",
+     "text": "People worshiped the dragon.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "People worshiped the beast.",
      "indices": [
       11,
       12,
@@ -248,14 +241,19 @@
      ]
     },
     {
-     "text": "The people said, “Who is like the beast, and who can make war against the beast?”",
+     "text": "They said, “Who is like the beast?”",
      "indices": [
       16,
       17,
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "They said, “Who can wage war against the beast?”",
+     "indices": [
       22,
       23,
       24,
@@ -263,20 +261,6 @@
       26,
       27,
       28
-     ]
-    },
-    {
-     "text": "Israel sang of the Lord, “Who is like You, O Lord, among the gods?”; the people steal God's praise for the beast.",
-     "indices": [
-      17,
-      19
-     ]
-    },
-    {
-     "text": "Michael's name means “Who is like God?”, and Michael has already thrown the dragon down.",
-     "indices": [
-      17,
-      19
      ]
     }
    ]
@@ -288,7 +272,13 @@
    "scripture": "The beast was given a mouth to speak arrogant and blasphemous words, and authority to act for 42 months.",
    "lines": [
     {
-     "text": "The beast was given a mouth speaking great boasts and blasphemies.",
+     "text": "Arrogant means proud and boastful.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "The beast was given a mouth to speak arrogant words.",
      "indices": [
       0,
       1,
@@ -299,33 +289,24 @@
       6,
       7,
       8,
-      9,
-      10,
       11
      ]
     },
     {
-     "text": "The beast was given authority to act for forty-two months.",
+     "text": "The beast was given a mouth to speak blasphemous words.",
+     "indices": [
+      9,
+      10
+     ]
+    },
+    {
+     "text": "The beast was given authority to act for 42 months.",
      "indices": [
       12,
       13,
       14,
       15,
       16,
-      17,
-      18
-     ]
-    },
-    {
-     "text": "“Was given” comes again and again: even the beast acts only as long as God allows.",
-     "indices": [
-      2,
-      3
-     ]
-    },
-    {
-     "text": "Forty-two months is the same limited time as the trampling and the witnesses' testimony.",
-     "indices": [
       17,
       18
      ]
@@ -339,7 +320,7 @@
    "scripture": "And the beast opened its mouth to speak blasphemies against God and to slander His name and His tabernacle—those who dwell in heaven.",
    "lines": [
     {
-     "text": "The beast opened the beast's mouth in blasphemies against God.",
+     "text": "The beast opened its mouth to speak blasphemies against God.",
      "indices": [
       0,
       1,
@@ -355,28 +336,43 @@
      ]
     },
     {
-     "text": "The beast blasphemed God's name and God's tent, the ones who dwell in heaven.",
+     "text": "To slander is to tell lies that hurt someone's name.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "The beast slandered God's name.",
      "indices": [
       11,
       12,
       13,
       14,
-      15,
+      15
+     ]
+    },
+    {
+     "text": "A tabernacle is a tent where God lives with his people.",
+     "indices": [
+      18
+     ]
+    },
+    {
+     "text": "The beast slandered God's tabernacle.",
+     "indices": [
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "God's tabernacle is those who dwell in heaven.",
+     "indices": [
       19,
       20,
       21,
       22,
       23
-     ]
-    },
-    {
-     "text": "God's people are God's dwelling, so the insult against God's people is an insult against God.",
-     "indices": [
-      18,
-      21
      ]
     }
    ]
@@ -388,7 +384,13 @@
    "scripture": "Then the beast was permitted to wage war against the saints and to conquer them, and it was given authority over every tribe and people and tongue and nation.",
    "lines": [
     {
-     "text": "The beast was allowed to make war on the saints and to conquer the saints.",
+     "text": "Saints are God's holy people.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "The beast was permitted to wage war against the saints.",
      "indices": [
       0,
       1,
@@ -400,7 +402,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "The beast was permitted to conquer them.",
+     "indices": [
       11,
       12,
       13,
@@ -408,7 +415,7 @@
      ]
     },
     {
-     "text": "The beast was given authority over every tribe, people, language and nation.",
+     "text": "The beast was given authority over every tribe.",
      "indices": [
       15,
       16,
@@ -417,25 +424,27 @@
       19,
       20,
       21,
-      22,
+      22
+     ]
+    },
+    {
+     "text": "The beast was given authority over every people.",
+     "indices": [
       23,
-      24,
+      24
+     ]
+    },
+    {
+     "text": "The beast was given authority over every tongue, every language.",
+     "indices": [
       25,
-      26,
+      26
+     ]
+    },
+    {
+     "text": "The beast was given authority over every nation.",
+     "indices": [
       27,
-      28
-     ]
-    },
-    {
-     "text": "The beast's “conquest” is killing the body; the saints conquer by the blood of the Lamb and faithful testimony.",
-     "indices": [
-      13
-     ]
-    },
-    {
-     "text": "The Lamb bought people from every tribe, language, people and nation, and the beast tries to rule the same people.",
-     "indices": [
-      22,
       28
      ]
     }
@@ -448,39 +457,8 @@
    "scripture": "And all who dwell on the earth will worship the beast—all whose names have not been written from the foundation of the world in the Book of Life belonging to the Lamb who was slain.",
    "lines": [
     {
-     "text": "All the people living on the earth will worship the beast.",
+     "text": "The Lamb was slain, killed.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10
-     ]
-    },
-    {
-     "text": "The beast's worshipers are everyone whose name has not been written in the book of life of the Lamb who was slain.",
-     "indices": [
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30,
-      31,
       32,
       33,
       34,
@@ -488,221 +466,19 @@
      ]
     },
     {
-     "text": "The Greek adds “from the foundation of the world.”",
+     "text": "The Book of Life belongs to the Lamb.",
      "indices": [
-      18,
-      19,
-      20,
-      21,
-      22,
-      23
-     ]
-    },
-    {
-     "text": "Some read “from the foundation of the world” with “written”, and some read the phrase with “slain”: the Lamb's death was God's plan before creation.",
-     "indices": [
-      17,
-      20,
-      35
-     ]
-    },
-    {
-     "text": "The book of life belongs to the Lamb, so the way to have one's name there is to trust the Lamb.",
-     "indices": [
-      26,
-      28,
-      32
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "9",
-    "10"
-   ],
-   "scripture": "He who has an ear, let him hear: “If anyone is destined for captivity, into captivity he will go; if anyone is to die by the sword, by the sword he must be killed.” Here is a call for the perseverance and faith of the saints.",
-   "lines": [
-    {
-     "text": "Anyone who has an ear, let that person hear.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7
-     ]
-    },
-    {
-     "text": "John wrote, “If anyone is for captivity, into captivity that person goes.”",
-     "indices": [
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18
-     ]
-    },
-    {
-     "text": "John wrote, “If anyone is to be killed with the sword, with the sword that person must be killed.”",
-     "indices": [
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
       26,
       27,
       28,
       29,
       30,
-      31,
-      32,
-      33
+      31
      ]
     },
     {
-     "text": "Jeremiah spoke the same words: some to the sword, some to captivity.",
+     "text": "Some names have not been written in the Book of Life from the foundation, the beginning, of the world.",
      "indices": [
-      15,
-      29
-     ]
-    },
-    {
-     "text": "Here is the endurance and the faith of the saints.",
-     "indices": [
-      34,
-      35,
-      36,
-      37,
-      38,
-      39,
-      40,
-      41,
-      42,
-      43,
-      44,
-      45
-     ]
-    },
-    {
-     "text": "The saints do not fight the beast with the sword; the saints endure and keep trusting God.",
-     "indices": [
-      40,
-      42
-     ]
-    },
-    {
-     "text": "Some ancient copies read “if anyone kills with the sword”, which recalls Jesus' words, “All who draw the sword will die by the sword.”",
-     "indices": [
-      26,
-      29
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "11"
-   ],
-   "scripture": "Then I saw another beast rising out of the earth. This beast had two horns like a lamb, but spoke like a dragon.",
-   "lines": [
-    {
-     "text": "John saw another beast coming up out of the earth.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9
-     ]
-    },
-    {
-     "text": "The beast from the earth had two horns like a lamb.",
-     "indices": [
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17
-     ]
-    },
-    {
-     "text": "The beast from the earth spoke like a dragon.",
-     "indices": [
-      18,
-      19,
-      20,
-      21,
-      22
-     ]
-    },
-    {
-     "text": "Later John calls this beast the false prophet.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "Jesus warned of false prophets who come in sheep's clothing but inwardly are wolves.",
-     "indices": [
-      17,
-      22
-     ]
-    },
-    {
-     "text": "Test what a voice says, not only how gentle it looks.",
-     "indices": [
-      19
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "12"
-   ],
-   "scripture": "And this beast exercised all the authority of the first beast and caused the earth and those who dwell in it to worship the first beast, whose mortal wound had been healed.",
-   "lines": [
-    {
-     "text": "The beast from the earth exercises all the authority of the first beast, in the first beast's presence.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10
-     ]
-    },
-    {
-     "text": "The beast from the earth makes the earth and the people living on the earth worship the first beast.",
-     "indices": [
-      11,
       12,
       13,
       14,
@@ -720,7 +496,186 @@
      ]
     },
     {
-     "text": "The first beast is the one whose death wound was healed.",
+     "text": "All who dwell on the earth whose names are not written there will worship the beast.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9",
+    "10"
+   ],
+   "scripture": "He who has an ear, let him hear: “If anyone is destined for captivity, into captivity he will go; if anyone is to die by the sword, by the sword he must be killed.” Here is a call for the perseverance and faith of the saints.",
+   "lines": [
+    {
+     "text": "Whoever has an ear, let him hear.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Captivity means being taken away as a prisoner.",
+     "indices": [
+      13
+     ]
+    },
+    {
+     "text": "If anyone is destined for captivity, into captivity he will go.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "If anyone is to die by the sword, by the sword he must be killed.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "Perseverance means keeping on and not giving up.",
+     "indices": [
+      40
+     ]
+    },
+    {
+     "text": "Here is a call for the saints to persevere.",
+     "indices": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      43,
+      44,
+      45
+     ]
+    },
+    {
+     "text": "Here is a call for the saints to have faith.",
+     "indices": [
+      41,
+      42
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "Then I saw another beast rising out of the earth. This beast had two horns like a lamb, but spoke like a dragon.",
+   "lines": [
+    {
+     "text": "John saw another beast rising out of the earth.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "This beast had two horns like a lamb.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "But this beast spoke like a dragon.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "And this beast exercised all the authority of the first beast and caused the earth and those who dwell in it to worship the first beast, whose mortal wound had been healed.",
+   "lines": [
+    {
+     "text": "This beast used all the authority of the first beast.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "The first beast's mortal wound had been healed.",
      "indices": [
       26,
       27,
@@ -731,10 +686,28 @@
      ]
     },
     {
-     "text": "The Holy Spirit points people to Jesus; the false prophet points people to the beast, a false copy of the Holy Spirit's work.",
+     "text": "This beast made the earth worship the first beast.",
      "indices": [
+      11,
       12,
-      22
+      13,
+      14,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "This beast made those who dwell on the earth worship the first beast.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
      ]
     }
    ]
@@ -746,7 +719,7 @@
    "scripture": "And the second beast performed great signs to cause even fire from heaven to come down to earth in the presence of the people.",
    "lines": [
     {
-     "text": "The second beast does great signs.",
+     "text": "The second beast performed great signs.",
      "indices": [
       0,
       1,
@@ -758,7 +731,7 @@
      ]
     },
     {
-     "text": "The second beast even makes fire come down from heaven to earth in front of people.",
+     "text": "It even made fire come down from heaven to earth.",
      "indices": [
       7,
       8,
@@ -770,27 +743,18 @@
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "It did this in front of the people.",
+     "indices": [
       18,
       19,
       20,
       21,
       22,
       23
-     ]
-    },
-    {
-     "text": "Elijah called fire down from heaven to prove the Lord is God; the false prophet copies the sign to lead people away from God.",
-     "indices": [
-      10,
-      12
-     ]
-    },
-    {
-     "text": "Jesus warned that false prophets will do great signs to lead people astray, so a miracle alone does not prove a message is from God.",
-     "indices": [
-      5,
-      6
      ]
     }
    ]
@@ -802,8 +766,28 @@
    "scripture": "Because of the signs it was given to perform on behalf of the first beast, it deceived those who dwell on the earth, telling them to make an image to the beast that had been wounded by the sword and yet had lived.",
    "lines": [
     {
-     "text": "The second beast deceives the people living on the earth.",
+     "text": "The second beast was given signs to perform for the first beast.",
      "indices": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Because of the signs, it deceived those who dwell on the earth.",
+     "indices": [
+      0,
+      1,
       15,
       16,
       17,
@@ -815,33 +799,13 @@
      ]
     },
     {
-     "text": "Deceive = planao — to lead someone off the true road, so the person wanders.",
+     "text": "An image is a statue or picture made to be worshiped.",
      "indices": [
-      16
+      28
      ]
     },
     {
-     "text": "The second beast deceives through the signs the second beast was allowed to do in front of the first beast.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "The second beast tells the people living on the earth to make an image for the first beast.",
+     "text": "It told them to make an image to the first beast.",
      "indices": [
       23,
       24,
@@ -855,13 +819,7 @@
      ]
     },
     {
-     "text": "Image = eikon — a statue or likeness set up to be honored.",
-     "indices": [
-      28
-     ]
-    },
-    {
-     "text": "The first beast had the wound of the sword and yet lived.",
+     "text": "The first beast had been wounded by the sword.",
      "indices": [
       32,
       33,
@@ -869,17 +827,16 @@
       35,
       36,
       37,
-      38,
+      38
+     ]
+    },
+    {
+     "text": "Yet the first beast had lived.",
+     "indices": [
       39,
       40,
       41,
       42
-     ]
-    },
-    {
-     "text": "Nebuchadnezzar set up a golden image and commanded everyone to worship the image.",
-     "indices": [
-      28
      ]
     }
    ]
@@ -891,7 +848,7 @@
    "scripture": "The second beast was permitted to give breath to the image of the first beast, so that the image could speak and cause all who refused to worship it to be killed.",
    "lines": [
     {
-     "text": "The second beast was allowed to give breath to the image of the first beast.",
+     "text": "The second beast was permitted to give breath to the image of the first beast.",
      "indices": [
       0,
       1,
@@ -911,7 +868,7 @@
      ]
     },
     {
-     "text": "The image of the beast could even speak.",
+     "text": "So the image could speak.",
      "indices": [
       15,
       16,
@@ -922,32 +879,23 @@
      ]
     },
     {
-     "text": "The image had everyone who would not worship the image of the beast killed.",
+     "text": "Some refused to worship the image.",
      "indices": [
-      21,
-      22,
-      23,
       24,
       25,
       26,
       27,
-      28,
+      28
+     ]
+    },
+    {
+     "text": "The image could cause all who refused to be killed.",
+     "indices": [
+      21,
+      22,
+      23,
       29,
       30,
-      31
-     ]
-    },
-    {
-     "text": "Breath = pneuma — the same word as spirit; only God truly gives life, and the beast's breath is a counterfeit.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "Shadrach, Meshach and Abednego refused to bow to Nebuchadnezzar's image even under threat of death, and God was with the three in the fire.",
-     "indices": [
-      25,
-      27,
       31
      ]
     }
@@ -961,7 +909,13 @@
    "scripture": "And the second beast required all people small and great, rich and poor, free and slave, to receive a mark on their right hand or on their forehead, so that no one could buy or sell unless he had the mark—the name of the beast or the number of its name.",
    "lines": [
     {
-     "text": "The second beast makes everyone, small and great, rich and poor, free and slave, receive a mark.",
+     "text": "A mark is a sign put on the body.",
+     "indices": [
+      19
+     ]
+    },
+    {
+     "text": "The second beast required all people to receive a mark.",
      "indices": [
       0,
       1,
@@ -970,15 +924,6 @@
       4,
       5,
       6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
       16,
       17,
       18,
@@ -986,13 +931,31 @@
      ]
     },
     {
-     "text": "Mark = charagma — a stamp or brand, like the stamp of an emperor on a coin or a document.",
+     "text": "It required small and great to receive the mark.",
      "indices": [
-      19
+      7,
+      8,
+      9
      ]
     },
     {
-     "text": "The mark goes on the right hand or on the forehead.",
+     "text": "It required rich and poor to receive the mark.",
+     "indices": [
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "It required free and slave to receive the mark.",
+     "indices": [
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "The mark was on their right hand or on their forehead.",
      "indices": [
       20,
       21,
@@ -1005,7 +968,7 @@
      ]
     },
     {
-     "text": "No one can buy or sell without the mark.",
+     "text": "No one could buy or sell without the mark.",
      "indices": [
       28,
       29,
@@ -1023,40 +986,24 @@
      ]
     },
     {
-     "text": "The mark is the name of the beast or the number of the beast's name.",
+     "text": "The mark was the name of the beast.",
      "indices": [
       41,
       42,
       43,
       44,
-      45,
+      45
+     ]
+    },
+    {
+     "text": "Or the mark was the number of its name.",
+     "indices": [
       46,
       47,
       48,
       49,
       50,
       51
-     ]
-    },
-    {
-     "text": "God sealed God's servants on the forehead first, so every person carries one name or the other: God's or the beast's.",
-     "indices": [
-      19,
-      27
-     ]
-    },
-    {
-     "text": "Moses told Israel to bind God's words on the hand and between the eyes; the beast copies God's claim on what people think and do.",
-     "indices": [
-      23,
-      27
-     ]
-    },
-    {
-     "text": "Faithfulness may cost a living, and Jesus promised the Father knows what God's children need.",
-     "indices": [
-      33,
-      35
      ]
     }
    ]
@@ -1068,7 +1015,7 @@
    "scripture": "Here is a call for wisdom: Let the one who has insight calculate the number of the beast, for it is the number of a man, and that number is 666.",
    "lines": [
     {
-     "text": "Here is wisdom.",
+     "text": "Here is a call for wisdom.",
      "indices": [
       0,
       1,
@@ -1079,7 +1026,13 @@
      ]
     },
     {
-     "text": "Let the one who has understanding count the number of the beast.",
+     "text": "Insight means seeing what is hidden.",
+     "indices": [
+      11
+     ]
+    },
+    {
+     "text": "Let the one who has insight calculate the number of the beast.",
      "indices": [
       6,
       7,
@@ -1096,7 +1049,7 @@
      ]
     },
     {
-     "text": "The number of the beast is the number of a human being.",
+     "text": "It is the number of a man.",
      "indices": [
       18,
       19,
@@ -1109,33 +1062,13 @@
      ]
     },
     {
-     "text": "The number of the beast is six hundred sixty-six.",
+     "text": "That number is 666.",
      "indices": [
       26,
       27,
       28,
       29,
       30
-     ]
-    },
-    {
-     "text": "Many read the number as the letters of “Nero Caesar” in Hebrew, which add up to 666.",
-     "indices": [
-      12,
-      30
-     ]
-    },
-    {
-     "text": "Some read 666 as six falling short of seven again and again: a human power that claims to be God but is never complete.",
-     "indices": [
-      25,
-      30
-     ]
-    },
-    {
-     "text": "The beast's number is only human, and the Lamb is God; the beast will not win.",
-     "indices": [
-      25
      ]
     }
    ]

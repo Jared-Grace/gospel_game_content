@@ -9,101 +9,7 @@
    "scripture": "On the third day a wedding took place at Cana in Galilee. Jesus’ mother was there, and Jesus and His disciples had also been invited to the wedding.",
    "lines": [
     {
-     "text": "On the third day a wedding took place at Cana in Galilee.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11
-     ]
-    },
-    {
-     "text": "The mother of Jesus was there at the wedding.",
-     "indices": [
-      12,
-      13,
-      14,
-      15
-     ]
-    },
-    {
-     "text": "Jesus and His disciples had also been invited to the wedding.",
-     "indices": [
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "3"
-   ],
-   "scripture": "When the wine ran out, Jesus’ mother said to Him, “They have no more wine.”",
-   "lines": [
-    {
-     "text": "The wine at the wedding ran out.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4
-     ]
-    },
-    {
-     "text": "The mother of Jesus said to Jesus, “They have no more wine.”",
-     "indices": [
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "Running out of wine would bring shame on the family holding the wedding.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
-    "4"
-   ],
-   "scripture": "“Woman, why does this concern us?” Jesus replied. “My hour has not yet come.”",
-   "lines": [
-    {
-     "text": "Jesus replied to His mother, “Woman, why does this concern us?”",
+     "text": "On the third day there was a wedding.",
      "indices": [
       0,
       1,
@@ -116,9 +22,101 @@
      ]
     },
     {
-     "text": "Calling her “woman” was polite then, not rude.",
+     "text": "The wedding was at Cana in Galilee.",
      "indices": [
-      0
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Jesus' mother was there.",
+     "indices": [
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Jesus had been invited to the wedding.",
+     "indices": [
+      16,
+      17,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "His disciples had been invited too.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "When the wine ran out, Jesus’ mother said to Him, “They have no more wine.”",
+   "lines": [
+    {
+     "text": "The wine ran out.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Jesus' mother said to Him, “They have no more wine.”",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "“Woman, why does this concern us?” Jesus replied. “My hour has not yet come.”",
+   "lines": [
+    {
+     "text": "Jesus replied, “Woman, why does this concern us?”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
      ]
     },
     {
@@ -131,13 +129,6 @@
       12,
       13
      ]
-    },
-    {
-     "text": "The hour of Jesus is the time God set for Jesus to die and be shown in His glory.",
-     "indices": [
-      8,
-      9
-     ]
     }
    ]
   },
@@ -148,7 +139,7 @@
    "scripture": "His mother said to the servants, “Do whatever He tells you.”",
    "lines": [
     {
-     "text": "The mother of Jesus said to the servants, “Do whatever He tells you.”",
+     "text": "His mother said to the servants, “Do whatever He tells you.”",
      "indices": [
       0,
       1,
@@ -156,16 +147,6 @@
       3,
       4,
       5,
-      6,
-      7,
-      8,
-      9,
-      10
-     ]
-    },
-    {
-     "text": "The mother of Jesus trusted Jesus to help, so she told the servants to obey Him.",
-     "indices": [
       6,
       7,
       8,
@@ -182,7 +163,7 @@
    "scripture": "Now six stone water jars had been set there for the Jewish rites of purification. Each could hold from twenty to thirty gallons.",
    "lines": [
     {
-     "text": "Now six stone water jars had been set there.",
+     "text": "Six stone water jars stood there.",
      "indices": [
       0,
       1,
@@ -196,7 +177,7 @@
      ]
     },
     {
-     "text": "The jars were for the Jewish rites of purification — washing with water to be clean before God.",
+     "text": "The jars were for the Jewish washings that made people clean for God.",
      "indices": [
       9,
       10,
@@ -207,7 +188,7 @@
      ]
     },
     {
-     "text": "Each jar could hold from twenty to thirty gallons.",
+     "text": "Each jar could hold twenty to thirty gallons.",
      "indices": [
       15,
       16,
@@ -242,20 +223,9 @@
      ]
     },
     {
-     "text": "So the servants filled the jars to the brim.",
+     "text": "They filled the jars to the brim, to the very top.",
      "indices": [
       9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15
-     ]
-    },
-    {
-     "text": "The servants obeyed Jesus fully, filling the jars to the very top.",
-     "indices": [
       10,
       11,
       12,
@@ -275,7 +245,7 @@
    "scripture": "“Now draw some out,” He said, “and take it to the master of the banquet.” They did so, and the master of the banquet tasted the water that had been turned into wine. He did not know where it was from, but the servants who had drawn the water knew. Then he called the bridegroom aside and said, “Everyone serves the fine wine first, and then the cheap wine after the guests are drunk. But you have saved the fine wine until now!”",
    "lines": [
     {
-     "text": "Jesus said to the servants, “Now draw some out.”",
+     "text": "Jesus said, “Now draw some out.”",
      "indices": [
       0,
       1,
@@ -286,10 +256,18 @@
      ]
     },
     {
+     "text": "The master of the banquet was the man in charge of the feast.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
      "text": "Jesus said, “Take it to the master of the banquet.”",
      "indices": [
-      4,
-      5,
       6,
       7,
       8,
@@ -302,17 +280,7 @@
      ]
     },
     {
-     "text": "The master of the banquet was the man in charge of the wedding feast.",
-     "indices": [
-      10,
-      11,
-      12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "The servants did so.",
+     "text": "They did so.",
      "indices": [
       15,
       16,
@@ -320,15 +288,8 @@
      ]
     },
     {
-     "text": "The master of the banquet tasted the water that had been turned into wine.",
+     "text": "The water had been turned into wine.",
      "indices": [
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
       25,
       26,
       27,
@@ -340,17 +301,21 @@
      ]
     },
     {
-     "text": "Jesus turned the water into wine.",
+     "text": "The master of the banquet tasted it.",
      "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
       25,
-      26,
-      30,
-      31,
-      32
+      26
      ]
     },
     {
-     "text": "The master of the banquet did not know where the wine was from.",
+     "text": "He did not know where it was from.",
      "indices": [
       33,
       34,
@@ -363,7 +328,7 @@
      ]
     },
     {
-     "text": "But the servants who had drawn the water knew.",
+     "text": "The servants who had drawn the water knew.",
      "indices": [
       41,
       42,
@@ -377,7 +342,13 @@
      ]
     },
     {
-     "text": "Then the master of the banquet called the bridegroom aside — the bridegroom is the man getting married.",
+     "text": "The bridegroom is the man getting married.",
+     "indices": [
+      54
+     ]
+    },
+    {
+     "text": "The master called the bridegroom aside.",
      "indices": [
       50,
       51,
@@ -388,7 +359,7 @@
      ]
     },
     {
-     "text": "The master of the banquet said to the bridegroom, “Everyone serves the fine wine first.”",
+     "text": "He said, “Everyone serves the fine wine first.”",
      "indices": [
       56,
       57,
@@ -401,7 +372,7 @@
      ]
     },
     {
-     "text": "The master of the banquet said, “Then people serve the cheap wine after the guests are drunk.”",
+     "text": "He said, “Then they serve the cheap wine after the guests are drunk.”",
      "indices": [
       64,
       65,
@@ -416,7 +387,7 @@
      ]
     },
     {
-     "text": "The master of the banquet said, “But you have saved the fine wine until now!”",
+     "text": "He said, “But you have saved the fine wine until now!”",
      "indices": [
       74,
       75,
@@ -428,14 +399,6 @@
       81,
       82
      ]
-    },
-    {
-     "text": "The wine Jesus made was better than the first wine.",
-     "indices": [
-      78,
-      79,
-      80
-     ]
     }
    ]
   },
@@ -446,7 +409,13 @@
    "scripture": "Jesus performed this, the first of His signs, at Cana in Galilee. He thus revealed His glory, and His disciples believed in Him.",
    "lines": [
     {
-     "text": "Jesus did this, the first of His signs, at Cana in Galilee.",
+     "text": "A sign is a miracle that points to who Jesus is.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "This was the first of Jesus' signs.",
      "indices": [
       0,
       1,
@@ -455,7 +424,12 @@
       4,
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Jesus did it at Cana in Galilee.",
+     "indices": [
       8,
       9,
       10,
@@ -463,14 +437,7 @@
      ]
     },
     {
-     "text": "A sign is a miracle that points to who Jesus is.",
-     "indices": [
-      6,
-      7
-     ]
-    },
-    {
-     "text": "By this sign Jesus revealed His glory.",
+     "text": "Jesus revealed His glory, showed His greatness.",
      "indices": [
       12,
       13,
@@ -480,7 +447,7 @@
      ]
     },
     {
-     "text": "And the disciples of Jesus believed in Him.",
+     "text": "His disciples believed in Him.",
      "indices": [
       17,
       18,
@@ -499,7 +466,7 @@
    "scripture": "After this, He went down to Capernaum with His mother and brothers and His disciples, and they stayed there a few days.",
    "lines": [
     {
-     "text": "After this, Jesus went down to Capernaum, a town by the Sea of Galilee.",
+     "text": "After this, Jesus went down to Capernaum.",
      "indices": [
       0,
       1,
@@ -511,13 +478,25 @@
      ]
     },
     {
-     "text": "The mother of Jesus, His brothers and His disciples went with Jesus.",
+     "text": "His mother went with Him.",
      "indices": [
       7,
       8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "His brothers went with Him.",
+     "indices": [
+      7,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "His disciples went with Him.",
+     "indices": [
+      7,
       12,
       13,
       14
@@ -544,7 +523,14 @@
    "scripture": "When the Jewish Passover was near, Jesus went up to Jerusalem.",
    "lines": [
     {
-     "text": "The Jewish Passover was near — the Passover is the feast remembering how God freed Israel from slavery in Egypt.",
+     "text": "Passover is a Jewish feast that remembers how God freed Israel from Egypt.",
+     "indices": [
+      2,
+      3
+     ]
+    },
+    {
+     "text": "The Jewish Passover was near.",
      "indices": [
       0,
       1,
@@ -573,7 +559,13 @@
    "scripture": "In the temple courts He found men selling cattle, sheep, and doves, and money changers seated at their tables.",
    "lines": [
     {
-     "text": "In the temple courts Jesus found people selling cattle, sheep and doves.",
+     "text": "The temple was God's house in Jerusalem.",
+     "indices": [
+      2
+     ]
+    },
+    {
+     "text": "In the temple courts Jesus found men selling cattle.",
      "indices": [
       0,
       1,
@@ -583,27 +575,36 @@
       5,
       6,
       7,
-      8,
-      9,
-      10,
-      11
+      8
      ]
     },
     {
-     "text": "People bought these animals to offer to God at the temple.",
+     "text": "Men were selling sheep there.",
      "indices": [
+      6,
       7,
-      8,
-      9,
+      9
+     ]
+    },
+    {
+     "text": "Men were selling doves there.",
+     "indices": [
+      6,
+      7,
       10,
       11
      ]
     },
     {
-     "text": "Jesus also found money changers seated at their tables.",
+     "text": "Money changers swapped one kind of money for another.",
      "indices": [
-      4,
-      5,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Money changers sat there at their tables.",
+     "indices": [
       12,
       13,
       14,
@@ -611,13 +612,6 @@
       16,
       17,
       18
-     ]
-    },
-    {
-     "text": "Money changers swapped people's money for the coins the temple took.",
-     "indices": [
-      13,
-      14
      ]
     }
    ]
@@ -629,7 +623,7 @@
    "scripture": "So He made a whip out of cords and drove all from the temple courts, both sheep and cattle. He poured out the coins of the money changers and overturned their tables.",
    "lines": [
     {
-     "text": "So Jesus made a whip out of cords.",
+     "text": "Jesus made a whip out of cords, out of ropes.",
      "indices": [
       0,
       1,
@@ -642,7 +636,7 @@
      ]
     },
     {
-     "text": "Jesus drove them all out of the temple courts, with the sheep and the cattle.",
+     "text": "Jesus drove them all out of the temple courts.",
      "indices": [
       8,
       9,
@@ -650,9 +644,19 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "Jesus drove out the sheep.",
+     "indices": [
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "Jesus drove out the cattle.",
+     "indices": [
       17,
       18
      ]
@@ -672,7 +676,7 @@
      ]
     },
     {
-     "text": "Jesus overturned the tables of the money changers.",
+     "text": "Jesus overturned their tables.",
      "indices": [
       28,
       29,
@@ -689,14 +693,19 @@
    "scripture": "To those selling doves He said, “Get these out of here! How dare you turn My Father’s house into a marketplace!”",
    "lines": [
     {
-     "text": "Jesus said to those selling doves, “Get these out of here!”",
+     "text": "Jesus spoke to those selling doves.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "Jesus said, “Get these out of here!”",
+     "indices": [
       6,
       7,
       8,
@@ -705,7 +714,7 @@
      ]
     },
     {
-     "text": "Jesus said, “Stop turning My Father's house into a marketplace!”",
+     "text": "Jesus said, “How dare you turn My Father's house into a marketplace!”",
      "indices": [
       11,
       12,
@@ -718,14 +727,6 @@
       19,
       20
      ]
-    },
-    {
-     "text": "Jesus called the temple His Father's house, because God is the Father of Jesus.",
-     "indices": [
-      15,
-      16,
-      17
-     ]
     }
    ]
   },
@@ -736,7 +737,7 @@
    "scripture": "His disciples remembered that it is written: “Zeal for Your house will consume Me.”",
    "lines": [
     {
-     "text": "The disciples of Jesus remembered that it is written in Scripture.",
+     "text": "His disciples remembered words that are written.",
      "indices": [
       0,
       1,
@@ -748,28 +749,13 @@
      ]
     },
     {
-     "text": "It is written, “Zeal for Your house will consume Me.”",
-     "indices": [
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "Zeal is a burning love that cannot stay quiet.",
+     "text": "Zeal is a burning love.",
      "indices": [
       7
      ]
     },
     {
-     "text": "The love of Jesus for God's house burned in Him like a fire.",
+     "text": "It is written, “Zeal for Your house will consume Me, eat Me up.”",
      "indices": [
       7,
       8,
@@ -789,7 +775,13 @@
    "scripture": "On account of this, the Jews demanded, “What sign can You show us to prove Your authority to do these things?”",
    "lines": [
     {
-     "text": "So the Jewish leaders answered Jesus.",
+     "text": "Authority is the right to do something.",
+     "indices": [
+      16
+     ]
+    },
+    {
+     "text": "The Jews demanded a sign from Jesus.",
      "indices": [
       0,
       1,
@@ -797,26 +789,20 @@
       3,
       4,
       5,
-      6
+      6,
+      7,
+      8
      ]
     },
     {
-     "text": "The Jewish leaders demanded, “What sign can You show us?”",
+     "text": "They asked, “What sign can You show us to prove Your authority to do these things?”",
      "indices": [
-      4,
-      5,
-      6,
       7,
       8,
       9,
       10,
       11,
-      12
-     ]
-    },
-    {
-     "text": "The Jewish leaders wanted a sign to prove Jesus had the right to do these things.",
-     "indices": [
+      12,
       13,
       14,
       15,
@@ -836,7 +822,7 @@
    "scripture": "Jesus answered, “Destroy this temple, and in three days I will raise it up again.”",
    "lines": [
     {
-     "text": "Jesus answered the Jewish leaders, “Destroy this temple.”",
+     "text": "Jesus answered, “Destroy this temple.”",
      "indices": [
       0,
       1,
@@ -846,7 +832,7 @@
      ]
     },
     {
-     "text": "Jesus said, “In three days I will raise this temple up again.”",
+     "text": "Jesus said, “In three days I will raise it up again.”",
      "indices": [
       5,
       6,
@@ -869,7 +855,7 @@
    "scripture": "“This temple took forty-six years to build,” the Jews replied, “and You are going to raise it up in three days?”",
    "lines": [
     {
-     "text": "The Jewish leaders replied, “This temple took forty-six years to build.”",
+     "text": "The Jews replied, “This temple took forty-six years to build.”",
      "indices": [
       0,
       1,
@@ -885,7 +871,7 @@
      ]
     },
     {
-     "text": "The Jewish leaders asked, “And You will raise it up in three days?”",
+     "text": "They asked, “You are going to raise it up in three days?”",
      "indices": [
       11,
       12,
@@ -899,15 +885,6 @@
       20,
       21
      ]
-    },
-    {
-     "text": "The Jewish leaders thought Jesus was talking about the temple building.",
-     "indices": [
-      0,
-      1,
-      8,
-      9
-     ]
     }
    ]
   },
@@ -918,7 +895,7 @@
    "scripture": "But Jesus was speaking about the temple of His body.",
    "lines": [
     {
-     "text": "But Jesus was speaking about the temple of His body.",
+     "text": "Jesus was speaking about the temple of His body.",
      "indices": [
       0,
       1,
@@ -928,23 +905,6 @@
       5,
       6,
       7,
-      8,
-      9
-     ]
-    },
-    {
-     "text": "The body of Jesus is the true temple, the place where God lives among people.",
-     "indices": [
-      5,
-      6,
-      7,
-      8,
-      9
-     ]
-    },
-    {
-     "text": "People would kill the body of Jesus, and on the third day Jesus would be raised from the dead.",
-     "indices": [
       8,
       9
      ]
@@ -970,12 +930,8 @@
      ]
     },
     {
-     "text": "After Jesus was raised, His disciples remembered that Jesus had said this.",
+     "text": "Then His disciples remembered that He had said this.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
       7,
       8,
       9,
@@ -987,7 +943,7 @@
      ]
     },
     {
-     "text": "Then the disciples believed the Scripture.",
+     "text": "They believed the Scripture, the written word of God.",
      "indices": [
       15,
       16,
@@ -997,8 +953,9 @@
      ]
     },
     {
-     "text": "The disciples believed the word that Jesus had spoken.",
+     "text": "They believed the word that Jesus had spoken.",
      "indices": [
+      15,
       16,
       17,
       20,
@@ -1019,7 +976,7 @@
    "scripture": "While He was in Jerusalem at the Passover Feast, many people saw the signs He was doing and believed in His name.",
    "lines": [
     {
-     "text": "Jesus was in Jerusalem at the Passover feast.",
+     "text": "Jesus was in Jerusalem at the Passover Feast.",
      "indices": [
       0,
       1,
@@ -1033,7 +990,7 @@
      ]
     },
     {
-     "text": "Many people saw the signs Jesus was doing.",
+     "text": "Many people saw the signs He was doing.",
      "indices": [
       9,
       10,
@@ -1046,10 +1003,8 @@
      ]
     },
     {
-     "text": "Many people believed in the name of Jesus.",
+     "text": "They believed in His name.",
      "indices": [
-      9,
-      10,
       17,
       18,
       19,
@@ -1066,7 +1021,7 @@
    "scripture": "But Jesus did not entrust Himself to them, for He knew them all.",
    "lines": [
     {
-     "text": "But Jesus did not entrust Himself to these people.",
+     "text": "But Jesus did not entrust Himself to them, did not trust Himself to them.",
      "indices": [
       0,
       1,
@@ -1079,20 +1034,7 @@
      ]
     },
     {
-     "text": "Many believed in Jesus, but Jesus did not put His trust in them.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7
-     ]
-    },
-    {
-     "text": "Jesus knew all people.",
+     "text": "Jesus knew them all.",
      "indices": [
       8,
       9,
@@ -1110,7 +1052,7 @@
    "scripture": "He did not need any testimony about man, for He knew what was in a man.",
    "lines": [
     {
-     "text": "Jesus did not need anyone to testify about people.",
+     "text": "Jesus did not need anyone to tell Him about people.",
      "indices": [
       0,
       1,
@@ -1123,21 +1065,10 @@
      ]
     },
     {
-     "text": "Jesus Himself knew what was in each person.",
+     "text": "Jesus knew what was in a person.",
      "indices": [
       8,
       9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15
-     ]
-    },
-    {
-     "text": "Jesus sees the heart, so no one can hide from Jesus what is inside them.",
-     "indices": [
       10,
       11,
       12,
