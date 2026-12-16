@@ -8,10 +8,15 @@
    "scripture": "A Psalm of Asaph.",
    "lines": [
     {
-     "text": "This is a psalm of Asaph.",
+     "text": "This is a psalm.",
      "indices": [
       0,
-      1,
+      1
+     ]
+    },
+    {
+     "text": "It is of Asaph, a leader of David's temple singers.",
+     "indices": [
       2,
       3
      ]
@@ -121,13 +126,7 @@
      ]
     },
     {
-     "text": "A tempest is a violent storm.",
-     "indices": [
-      14
-     ]
-    },
-    {
-     "text": "A tempest rages around Him.",
+     "text": "A tempest, a violent storm, rages around Him.",
      "indices": [
       12,
       13,
@@ -171,12 +170,6 @@
      ]
     },
     {
-     "text": "Saints are God's holy people.",
-     "indices": [
-      18
-     ]
-    },
-    {
      "text": "God says, \"Gather to Me My saints.\"",
      "indices": [
       14,
@@ -184,12 +177,6 @@
       16,
       17,
       18
-     ]
-    },
-    {
-     "text": "A covenant is a binding promise.",
-     "indices": [
-      22
      ]
     },
     {
@@ -236,14 +223,9 @@
      ]
     },
     {
-     "text": "Selah is a pause in the song.",
+     "text": "After a Selah, God says, \"Hear, O My people, and I will speak.\"",
      "indices": [
-      11
-     ]
-    },
-    {
-     "text": "God says, \"Hear, O My people, and I will speak.\"",
-     "indices": [
+      11,
       12,
       13,
       14,
@@ -255,13 +237,7 @@
      ]
     },
     {
-     "text": "To testify against is to speak as a witness against.",
-     "indices": [
-      25
-     ]
-    },
-    {
-     "text": "God says, \"O Israel, I will testify against you.\"",
+     "text": "God says, \"O Israel, I will testify against you.\" He speaks as a witness against them.",
      "indices": [
       20,
       21,
@@ -291,12 +267,6 @@
    ],
    "scripture": "I do not rebuke you for your sacrifices, and your burnt offerings are ever before Me.",
    "lines": [
-    {
-     "text": "To rebuke is to scold sharply.",
-     "indices": [
-      3
-     ]
-    },
     {
      "text": "God does not rebuke Israel for their sacrifices.",
      "indices": [
@@ -506,12 +476,6 @@
      ]
     },
     {
-     "text": "Vows are solemn promises.",
-     "indices": [
-      9
-     ]
-    },
-    {
      "text": "Fulfill your vows to the Most High.",
      "indices": [
       6,
@@ -572,12 +536,6 @@
    ],
    "scripture": "To the wicked, however, God says, “What right have you to recite My statutes and to bear My covenant on your lips?",
    "lines": [
-    {
-     "text": "Statutes are laws.",
-     "indices": [
-      13
-     ]
-    },
     {
      "text": "God asks the wicked, \"What right have you to recite My statutes?\"",
      "indices": [
@@ -661,13 +619,7 @@
      ]
     },
     {
-     "text": "Adulterers are people who are unfaithful in marriage.",
-     "indices": [
-      14
-     ]
-    },
-    {
-     "text": "The wicked throw in their lot, join, with adulterers.",
+     "text": "The wicked throw in their lot, join, with adulterers, people unfaithful in marriage.",
      "indices": [
       8,
       9,
@@ -698,12 +650,6 @@
      ]
     },
     {
-     "text": "Deceit means lying and tricking.",
-     "indices": [
-      11
-     ]
-    },
-    {
      "text": "The wicked unharness, let loose, their tongue for deceit.",
      "indices": [
       6,
@@ -722,12 +668,6 @@
    ],
    "scripture": "You sit and malign your brother; you slander your own mother’s son.",
    "lines": [
-    {
-     "text": "To malign is to speak evil of someone.",
-     "indices": [
-      3
-     ]
-    },
     {
      "text": "The wicked sit and malign their brother.",
      "indices": [

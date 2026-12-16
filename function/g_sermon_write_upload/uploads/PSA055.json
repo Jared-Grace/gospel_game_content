@@ -8,7 +8,7 @@
    "scripture": "For the choirmaster. With stringed instruments. A Maskil of David.",
    "lines": [
     {
-     "text": "This psalm is a Maskil of David, a song that teaches.",
+     "text": "This psalm is a Maskil of David.",
      "indices": [
       6,
       7,
@@ -17,7 +17,7 @@
      ]
     },
     {
-     "text": "It was given to the choirmaster, the leader of the singers.",
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
@@ -94,13 +94,7 @@
      ]
     },
     {
-     "text": "Distraught means deeply upset.",
-     "indices": [
-      13
-     ]
-    },
-    {
-     "text": "David is distraught at the voice of the enemy.",
+     "text": "David is distraught, deeply upset, at the voice of the enemy.",
      "indices": [
       12,
       13,
@@ -135,12 +129,6 @@
      ]
     },
     {
-     "text": "To revile is to insult.",
-     "indices": [
-      33
-     ]
-    },
-    {
      "text": "They revile David in their anger.",
      "indices": [
       32,
@@ -167,12 +155,6 @@
       2,
       3,
       4
-     ]
-    },
-    {
-     "text": "To assail is to attack.",
-     "indices": [
-      10
      ]
     },
     {
@@ -271,12 +253,6 @@
      ]
     },
     {
-     "text": "The wilderness is wild, empty land.",
-     "indices": [
-      8
-     ]
-    },
-    {
      "text": "David would remain in the wilderness.",
      "indices": [
       6,
@@ -288,26 +264,15 @@
      ]
     },
     {
-     "text": "Selah is a pause in the song.",
+     "text": "After a Selah, David says he would hurry to his shelter.",
      "indices": [
-      12
-     ]
-    },
-    {
-     "text": "David would hurry to his shelter.",
-     "indices": [
+      12,
       13,
       14,
       15,
       16,
       17,
       18
-     ]
-    },
-    {
-     "text": "A tempest is a violent storm.",
-     "indices": [
-      23
      ]
     },
     {
@@ -341,12 +306,6 @@
      ]
     },
     {
-     "text": "Strife is bitter fighting.",
-     "indices": [
-      12
-     ]
-    },
-    {
      "text": "David sees violence and strife in the city.",
      "indices": [
       7,
@@ -369,7 +328,7 @@
    "scripture": "Day and night they encircle the walls, while malice and trouble lie within.",
    "lines": [
     {
-     "text": "Day and night they encircle, go around, the walls.",
+     "text": "Day and night they encircle the walls.",
      "indices": [
       0,
       1,
@@ -378,12 +337,6 @@
       4,
       5,
       6
-     ]
-    },
-    {
-     "text": "Malice is the wish to hurt someone.",
-     "indices": [
-      8
      ]
     },
     {
@@ -411,12 +364,6 @@
       0,
       1,
       2
-     ]
-    },
-    {
-     "text": "Oppression is cruel and unjust treatment.",
-     "indices": [
-      3
      ]
     },
     {
@@ -526,13 +473,7 @@
    "scripture": "We shared sweet fellowship together; we walked with the crowd into the house of God.",
    "lines": [
     {
-     "text": "Fellowship is close friendship.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "David and his friend shared sweet fellowship together.",
+     "text": "David and his friend shared sweet fellowship, close friendship, together.",
      "indices": [
       0,
       1,
@@ -573,12 +514,6 @@
       3,
       4,
       5
-     ]
-    },
-    {
-     "text": "Sheol is the place of the dead.",
-     "indices": [
-      11
      ]
     },
     {
@@ -715,7 +650,7 @@
    "scripture": "God will hear and humiliate them— the One enthroned for the ages— Selah because they do not change and they have no fear of God.",
    "lines": [
     {
-     "text": "God is the One enthroned, seated as King, for the ages.",
+     "text": "God is the One enthroned for the ages.",
      "indices": [
       6,
       7,
@@ -726,14 +661,9 @@
      ]
     },
     {
-     "text": "Selah is a pause in the song.",
+     "text": "After a Selah, David says they do not change.",
      "indices": [
-      12
-     ]
-    },
-    {
-     "text": "They do not change.",
-     "indices": [
+      12,
       13,
       14,
       15,
@@ -780,12 +710,6 @@
       2,
       3,
       4
-     ]
-    },
-    {
-     "text": "A covenant is a binding promise.",
-     "indices": [
-      8
      ]
     },
     {
@@ -839,13 +763,7 @@
      ]
     },
     {
-     "text": "Unsheathed means drawn out, ready to strike.",
-     "indices": [
-      22
-     ]
-    },
-    {
-     "text": "Yet his words are swords unsheathed.",
+     "text": "Yet his words are swords unsheathed, drawn out and ready to strike.",
      "indices": [
       18,
       19,
@@ -874,7 +792,7 @@
      ]
     },
     {
-     "text": "Then He will sustain, hold up, us.",
+     "text": "Then He will sustain us.",
      "indices": [
       6,
       7,

@@ -1,0 +1,930 @@
+{
+ "chapter_code": "HOS04",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1"
+   ],
+   "scripture": "Hear the word of the LORD, O children of Israel, for the LORD has a case against the people of the land: “There is no truth, no loving devotion, and no knowledge of God in the land!",
+   "lines": [
+    {
+     "text": "Hear the word of the LORD, O children of Israel.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "The LORD has a case against the people of the land.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "The LORD said, \"There is no truth in the land!\"",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "text": "There is no loving devotion in the land.",
+     "indices": [
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "There is no knowledge of God in the land.",
+     "indices": [
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2"
+   ],
+   "scripture": "Cursing and lying, murder and stealing, and adultery are rampant; one act of bloodshed follows another.",
+   "lines": [
+    {
+     "text": "Cursing and lying are rampant, they are everywhere.",
+     "indices": [
+      0,
+      1,
+      2,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Murder and stealing are rampant.",
+     "indices": [
+      3,
+      4,
+      5,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Adultery is rampant.",
+     "indices": [
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "One act of bloodshed follows another.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "Therefore the land mourns, and all who dwell in it will waste away with the beasts of the field and the birds of the air; even the fish of the sea disappear.",
+   "lines": [
+    {
+     "text": "So the land mourns.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "All who dwell in it will waste away.",
+     "indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "The beasts of the field will waste away.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "The birds of the air will waste away.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Even the fish of the sea disappear.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "But let no man contend; let no man offer reproof; for your people are like those who contend with a priest.",
+   "lines": [
+    {
+     "text": "But let no man contend, let no one argue.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Let no man offer reproof, a correction.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "This is because your people are like those who contend with a priest.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5",
+    "6"
+   ],
+   "scripture": "You will stumble by day, and the prophet will stumble with you by night; so I will destroy your mother— My people are destroyed for lack of knowledge. Because you have rejected knowledge, I will also reject you as My priests. Since you have forgotten the law of your God, I will also forget your children.",
+   "lines": [
+    {
+     "text": "The LORD said, \"You will stumble by day.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "The prophet will stumble with you by night.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "So the LORD will destroy your mother.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "The LORD's people are destroyed for lack of knowledge.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "You have rejected knowledge.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "So the LORD will also reject you as His priests.",
+     "indices": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+     ]
+    },
+    {
+     "text": "You have forgotten the law of your God.",
+     "indices": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+     ]
+    },
+    {
+     "text": "So the LORD will also forget your children.",
+     "indices": [
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "The more they multiplied, the more they sinned against Me; they exchanged their Glory for a thing of disgrace.",
+   "lines": [
+    {
+     "text": "The more they multiplied, grew in number, the more they sinned against the LORD.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "They exchanged their Glory for a thing of disgrace.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "They feed on the sins of My people and set their hearts on iniquity.",
+   "lines": [
+    {
+     "text": "They feed on the sins of the LORD's people.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "They set their hearts on iniquity, on wrongdoing.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "And it shall be like people, like priest. I will punish both of them for their ways and repay them for their deeds.",
+   "lines": [
+    {
+     "text": "It shall be the same for people and for priest.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "The LORD will punish both of them for their ways.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "The LORD will repay them for their deeds.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "They will eat but not be satisfied; they will be promiscuous but not multiply. For they have stopped obeying the LORD.",
+   "lines": [
+    {
+     "text": "They will eat but not be satisfied.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "They will be promiscuous but not multiply.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "This is because they have stopped obeying the LORD.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "Promiscuity, wine, and new wine take away understanding.",
+   "lines": [
+    {
+     "text": "Promiscuity takes away understanding.",
+     "indices": [
+      0,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Wine and new wine take away understanding.",
+     "indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "My people consult their wooden idols, and their divining rods inform them. For a spirit of prostitution leads them astray and they have played the harlot against their God.",
+   "lines": [
+    {
+     "text": "The LORD's people consult their wooden idols.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Their divining rods inform them, sticks used to try to learn secrets.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "A spirit of prostitution leads them astray.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "They have played the harlot against their God, they were unfaithful.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "They sacrifice on the mountaintops and burn offerings on the hills, under oak, poplar, and terebinth, because their shade is pleasant. And so your daughters turn to prostitution and your daughters-in-law to adultery.",
+   "lines": [
+    {
+     "text": "They sacrifice on the mountaintops.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "They burn offerings on the hills.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "They burn offerings under oak, poplar, and terebinth, kinds of trees.",
+     "indices": [
+      6,
+      7,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "They do it because the shade is pleasant.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "So your daughters turn to prostitution.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "Your daughters-in-law turn to adultery.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "I will not punish your daughters when they prostitute themselves, nor your daughters-in-law when they commit adultery. For the men themselves go off with prostitutes and offer sacrifices with shrine prostitutes. So a people without understanding will come to ruin.",
+   "lines": [
+    {
+     "text": "The LORD will not punish your daughters when they prostitute themselves.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "The LORD will not punish your daughters-in-law when they commit adultery.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "For the men themselves go off with prostitutes.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "The men offer sacrifices with shrine prostitutes, who served at places of false worship.",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "A people without understanding will come to ruin.",
+     "indices": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "Though you prostitute yourself, O Israel, may Judah avoid such guilt! Do not journey to Gilgal, do not go up to Beth-aven, and do not swear on oath, ‘As surely as the LORD lives!’",
+   "lines": [
+    {
+     "text": "Israel prostitutes herself, she is unfaithful.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "May Judah avoid such guilt!",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Do not journey to Gilgal, a place in Israel.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Do not go up to Beth-aven, another place in Israel.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Do not swear on oath, a serious promise, saying, \"As surely as the LORD lives!\"",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "For Israel is as obstinate as a stubborn heifer. Can the LORD now shepherd them like lambs in an open meadow?",
+   "lines": [
+    {
+     "text": "Israel is as obstinate, as stubborn, as a stubborn heifer, a young cow.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Can the LORD now shepherd them like lambs in an open meadow?",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17"
+   ],
+   "scripture": "Ephraim is joined to idols; leave him alone!",
+   "lines": [
+    {
+     "text": "Ephraim, a tribe of Israel, is joined to idols.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Leave him alone!",
+     "indices": [
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "18"
+   ],
+   "scripture": "When their liquor is gone, they turn to prostitution; their rulers dearly love disgrace.",
+   "lines": [
+    {
+     "text": "When their liquor is gone, they turn to prostitution.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Their rulers dearly love disgrace.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19"
+   ],
+   "scripture": "The whirlwind has wrapped them in its wings, and their sacrifices will bring them shame.",
+   "lines": [
+    {
+     "text": "The whirlwind, a strong spinning wind, has wrapped them in its wings.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Their sacrifices will bring them shame.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  }
+ ]
+}

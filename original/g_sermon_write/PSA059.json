@@ -8,7 +8,7 @@
    "scripture": "For the choirmaster. To the tune of “Do Not Destroy.” A Miktam of David, when Saul sent men to watch David’s house in order to kill him.",
    "lines": [
     {
-     "text": "This psalm is a Miktam of David, a kind of psalm.",
+     "text": "This psalm is a Miktam of David.",
      "indices": [
       10,
       11,
@@ -17,7 +17,7 @@
      ]
     },
     {
-     "text": "It was given to the choirmaster, the leader of the singers.",
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
@@ -37,15 +37,10 @@
      ]
     },
     {
-     "text": "Saul was the king.",
-     "indices": [
-      15
-     ]
-    },
-    {
-     "text": "David wrote it when Saul sent men to watch David's house.",
+     "text": "David wrote it when King Saul sent men to watch David's house.",
      "indices": [
       14,
+      15,
       16,
       17,
       18,
@@ -107,14 +102,6 @@
    "scripture": "Deliver me from workers of iniquity, and save me from men of bloodshed.",
    "lines": [
     {
-     "text": "Workers of iniquity are those who do evil.",
-     "indices": [
-      3,
-      4,
-      5
-     ]
-    },
-    {
      "text": "David asks God to deliver him from workers of iniquity.",
      "indices": [
       0,
@@ -123,12 +110,6 @@
       3,
       4,
       5
-     ]
-    },
-    {
-     "text": "Bloodshed is killing.",
-     "indices": [
-      12
      ]
     },
     {
@@ -162,12 +143,6 @@
       5,
       6,
       7
-     ]
-    },
-    {
-     "text": "To conspire is to plan evil together.",
-     "indices": [
-      10
      ]
     },
     {
@@ -247,12 +222,6 @@
    "scripture": "O LORD God of Hosts, the God of Israel, rouse Yourself to punish all the nations; show no mercy to the wicked traitors. Selah They return in the evening, snarling like dogs and prowling around the city.",
    "lines": [
     {
-     "text": "Hosts are armies, here the armies of heaven.",
-     "indices": [
-      4
-     ]
-    },
-    {
      "text": "The LORD God of Hosts is the God of Israel.",
      "indices": [
       0,
@@ -279,12 +248,6 @@
      ]
     },
     {
-     "text": "Traitors are those who betray.",
-     "indices": [
-      22
-     ]
-    },
-    {
      "text": "David asks Him to show no mercy to the wicked traitors.",
      "indices": [
       16,
@@ -297,14 +260,9 @@
      ]
     },
     {
-     "text": "Selah is a pause in the song.",
+     "text": "After a Selah, David says they return in the evening, snarling like dogs.",
      "indices": [
-      23
-     ]
-    },
-    {
-     "text": "They return in the evening, snarling like dogs.",
-     "indices": [
+      23,
       24,
       25,
       26,
@@ -381,13 +339,7 @@
      ]
     },
     {
-     "text": "To scoff is to mock.",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "The LORD scoffs at all the nations.",
+     "text": "The LORD scoffs at, mocks, all the nations.",
      "indices": [
       7,
       8,
@@ -422,12 +374,6 @@
       3,
       4,
       5
-     ]
-    },
-    {
-     "text": "A fortress is a strong, safe place.",
-     "indices": [
-      15
      ]
     },
     {
@@ -468,12 +414,6 @@
       7,
       8,
       9
-     ]
-    },
-    {
-     "text": "Foes are enemies.",
-     "indices": [
-      17
      ]
     },
     {
@@ -577,7 +517,7 @@
      ]
     },
     {
-     "text": "They utter, speak, curses and lies.",
+     "text": "They utter curses and lies.",
      "indices": [
       19,
       20,
@@ -598,12 +538,6 @@
    "scripture": "Consume them in wrath; consume them till they are no more, so it may be known to the ends of the earth that God rules over Jacob. Selah They return in the evening, snarling like dogs and prowling around the city.",
    "lines": [
     {
-     "text": "Wrath is strong anger.",
-     "indices": [
-      3
-     ]
-    },
-    {
      "text": "David asks God to consume them in wrath till they are no more.",
      "indices": [
       0,
@@ -617,12 +551,6 @@
       8,
       9,
       10
-     ]
-    },
-    {
-     "text": "Jacob is another name for Israel.",
-     "indices": [
-      26
      ]
     },
     {
@@ -647,14 +575,9 @@
      ]
     },
     {
-     "text": "Selah is a pause in the song.",
+     "text": "After a Selah, David says they return in the evening, snarling like dogs.",
      "indices": [
-      27
-     ]
-    },
-    {
-     "text": "They return in the evening, snarling like dogs.",
-     "indices": [
+      27,
       28,
       29,
       30,
@@ -684,13 +607,7 @@
    "scripture": "They scavenge for food, and growl if they are not satisfied.",
    "lines": [
     {
-     "text": "To scavenge is to search for scraps.",
-     "indices": [
-      1
-     ]
-    },
-    {
-     "text": "They scavenge for food.",
+     "text": "They scavenge, search for scraps, for food.",
      "indices": [
       0,
       1,

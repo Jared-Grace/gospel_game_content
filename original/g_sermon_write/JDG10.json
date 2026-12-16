@@ -1,0 +1,801 @@
+{
+ "chapter_code": "JDG10",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1"
+   ],
+   "scripture": "After the time of Abimelech, a man of Issachar, Tola son of Puah, the son of Dodo, rose up to save Israel. He lived in Shamir, in the hill country of Ephraim.",
+   "lines": [
+    {
+     "text": "After the time of Abimelech, Tola rose up to save Israel.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      9,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Tola was a man of Issachar.",
+     "indices": [
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Tola was the son of Puah, the son of Dodo.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Tola lived in the town of Shamir, in the hill country of Ephraim.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2"
+   ],
+   "scripture": "Tola judged Israel twenty-three years, and when he died, he was buried in Shamir.",
+   "lines": [
+    {
+     "text": "Tola judged Israel for twenty-three years.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Then Tola died.",
+     "indices": [
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Tola was buried in Shamir.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "Tola was followed by Jair the Gileadite, who judged Israel twenty-two years.",
+   "lines": [
+    {
+     "text": "After Tola came Jair the Gileadite, a man from Gilead.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Jair judged Israel for twenty-two years.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "He had thirty sons who rode on thirty donkeys. And they had thirty towns in the land of Gilead, which to this day are called Havvoth-jair.",
+   "lines": [
+    {
+     "text": "Jair had thirty sons.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "His thirty sons rode on thirty donkeys.",
+     "indices": [
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "They had thirty towns in the land of Gilead.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "To this day those towns are called Havvoth-jair.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "When Jair died, he was buried in Kamon.",
+   "lines": [
+    {
+     "text": "Jair died.",
+     "indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Jair was buried in Kamon.",
+     "indices": [
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "And again the Israelites did evil in the sight of the LORD. They served the Baals, the Ashtoreths, the gods of Aram, Sidon, and Moab, and the gods of the Ammonites and Philistines. Thus they forsook the LORD and did not serve Him.",
+   "lines": [
+    {
+     "text": "Again the Israelites did evil in the sight of the LORD.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "The Israelites served the Baals and the Ashtoreths.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "They served the gods of Aram, Sidon and Moab.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "They served the gods of the Ammonites and the Philistines.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "So the Israelites forsook the LORD.",
+     "indices": [
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    },
+    {
+     "text": "They did not serve the LORD.",
+     "indices": [
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7",
+    "8"
+   ],
+   "scripture": "So the anger of the LORD burned against Israel, and He sold them into the hands of the Philistines and Ammonites, who that very year harassed and oppressed the Israelites, and did so for eighteen years to all the Israelites on the other side of the Jordan in Gilead, the land of the Amorites.",
+   "lines": [
+    {
+     "text": "So the LORD became very angry with Israel.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "The LORD sold Israel into the hands of the Philistines and the Ammonites.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "That very year, the Philistines and Ammonites harassed and oppressed the Israelites.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Some Israelites lived on the other side of the Jordan, in Gilead.",
+     "indices": [
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+     ]
+    },
+    {
+     "text": "Gilead was the land of the Amorites.",
+     "indices": [
+      49,
+      50,
+      51,
+      52,
+      53
+     ]
+    },
+    {
+     "text": "Those Israelites were oppressed for eighteen years.",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "The Ammonites also crossed the Jordan to fight against Judah, Benjamin, and the house of Ephraim, and Israel was in deep distress.",
+   "lines": [
+    {
+     "text": "The Ammonites also crossed the Jordan.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "They came to fight against Judah, Benjamin and the house of Ephraim.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Israel was in deep distress, in great trouble.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "Then the Israelites cried out to the LORD, saying, “We have sinned against You, for we have indeed forsaken our God and served the Baals.”",
+   "lines": [
+    {
+     "text": "Then the Israelites cried out to the LORD.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "They said, \"We have sinned against You.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "They said, \"We have forsaken our God and served the Baals.\"",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11",
+    "12"
+   ],
+   "scripture": "The LORD replied, “When the Egyptians, Amorites, Ammonites, Philistines, Sidonians, Amalekites, and Maonites oppressed you and you cried out to Me, did I not save you from their hands?",
+   "lines": [
+    {
+     "text": "The LORD replied to the Israelites.",
+     "indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "text": "The Egyptians, Amorites, Ammonites and Philistines had oppressed Israel.",
+     "indices": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "The Sidonians, Amalekites and Maonites had oppressed Israel too.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Each time, Israel cried out to the LORD.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "The LORD said, \"Did I not save you from their hands?\"",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "But you have forsaken Me and served other gods, so I will no longer save you.",
+   "lines": [
+    {
+     "text": "The LORD said, \"But you have forsaken Me.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "The LORD said, \"You have served other gods.\"",
+     "indices": [
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "The LORD said, \"So I will no longer save you.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "Go and cry out to the gods you have chosen. Let them save you in your time of trouble.”",
+   "lines": [
+    {
+     "text": "The LORD said, \"Go and cry out to the gods you have chosen.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "The LORD said, \"Let them save you in your time of trouble.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "“We have sinned,” the Israelites said to the LORD. “Deal with us as You see fit; but please deliver us today!”",
+   "lines": [
+    {
+     "text": "The Israelites said to the LORD, \"We have sinned.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "They said, \"Deal with us as You see fit.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "They said, \"But please deliver us today!\"",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "So they put away the foreign gods from among them and served the LORD, and He could no longer bear the misery of Israel.",
+   "lines": [
+    {
+     "text": "So the Israelites put away the foreign gods from among them.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "They served the LORD.",
+     "indices": [
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "The LORD could no longer bear the misery of Israel.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17"
+   ],
+   "scripture": "Then the Ammonites were called to arms and camped in Gilead, and the Israelites assembled and camped at Mizpah.",
+   "lines": [
+    {
+     "text": "Then the Ammonites were called to arms, to get ready for war.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "The Ammonites camped in Gilead.",
+     "indices": [
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "The Israelites gathered together and camped at the town of Mizpah.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "18"
+   ],
+   "scripture": "And the rulers of Gilead said to one another, “Whoever will launch the attack against the Ammonites will be the head of all who live in Gilead.”",
+   "lines": [
+    {
+     "text": "The rulers of Gilead talked with one another.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "They said, \"Whoever will launch the attack against the Ammonites will be the head of all who live in Gilead.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    }
+   ]
+  }
+ ]
+}

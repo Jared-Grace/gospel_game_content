@@ -1,0 +1,686 @@
+{
+ "chapter_code": "AMO03",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1",
+    "2"
+   ],
+   "scripture": "Hear this word that the LORD has spoken against you, O children of Israel, against the whole family that I brought up out of the land of Egypt: “Only you have I known from all the families of the earth; therefore I will punish you for all your iniquities.”",
+   "lines": [
+    {
+     "text": "Hear this word, O children of Israel.",
+     "indices": [
+      0,
+      1,
+      2,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "The LORD has spoken it against you.",
+     "indices": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "It is against the whole family the LORD brought up out of the land of Egypt.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "The LORD said, \"Only you have I known from all the families of the earth.\"",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+     ]
+    },
+    {
+     "text": "So the LORD will punish you for all your iniquities, your sins.",
+     "indices": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "Can two walk together without agreeing where to go?",
+   "lines": [
+    {
+     "text": "Can two walk together without agreeing where to go?",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "Does a lion roar in the forest when he has no prey? Does a young lion growl in his den if he has caught nothing?",
+   "lines": [
+    {
+     "text": "Does a lion roar in the forest when he has no prey?",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Does a young lion growl in his den if he has caught nothing?",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "Does a bird land in a snare where no bait has been set? Does a trap spring from the ground when it has nothing to catch?",
+   "lines": [
+    {
+     "text": "Does a bird land in a snare, a trap, where no bait has been set?",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Does a trap spring from the ground when it has nothing to catch?",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "If a ram’s horn sounds in a city, do the people not tremble? If calamity comes to a city, has not the LORD caused it?",
+   "lines": [
+    {
+     "text": "If a ram's horn sounds in a city, do the people not tremble?",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "If calamity comes to a city, has not the LORD caused it?",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "Surely the Lord GOD does nothing without revealing His plan to His servants the prophets.",
+   "lines": [
+    {
+     "text": "Surely the Lord GOD does nothing without revealing His plan to His servants the prophets.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "The lion has roared— who will not fear? The Lord GOD has spoken— who will not prophesy?",
+   "lines": [
+    {
+     "text": "The lion has roared.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Who will not fear?",
+     "indices": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "The Lord GOD has spoken.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Who will not prophesy?",
+     "indices": [
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "Proclaim to the citadels of Ashdod and to the citadels of Egypt: “Assemble on the mountains of Samaria; see the great unrest in the city and the acts of oppression in her midst.”",
+   "lines": [
+    {
+     "text": "Proclaim to the citadels of Ashdod and of Egypt.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Tell them to assemble on the mountains of Samaria, the capital city of Israel.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "See the great unrest in the city.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "See the acts of oppression, cruel and unfair treatment, in her midst.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "“For they know not how to do right,” declares the LORD. “They store up violence and destruction in their citadels.”",
+   "lines": [
+    {
+     "text": "The LORD declares, \"They do not know how to do right.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "They store up violence and destruction in their citadels.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "Therefore this is what the Lord GOD says: “An enemy will surround the land; he will pull down your strongholds and plunder your citadels.”",
+   "lines": [
+    {
+     "text": "So this is what the Lord GOD says.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "An enemy will surround the land.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "The enemy will pull down your strongholds.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "The enemy will plunder, rob, your citadels.",
+     "indices": [
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "This is what the LORD says: “As the shepherd snatches from the mouth of the lion two legs or a piece of an ear, so the Israelites dwelling in Samaria will be rescued having just the corner of a bed or the cushion of a couch.",
+   "lines": [
+    {
+     "text": "This is what the LORD says.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "As a shepherd snatches two legs or a piece of ear from a lion, so the Israelites in Samaria will be rescued.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "They will have just the corner of a bed or the cushion of a couch.",
+     "indices": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "Hear and testify against the house of Jacob, declares the Lord GOD, the God of Hosts.",
+   "lines": [
+    {
+     "text": "The Lord GOD, the God of Hosts, the God of armies, declares this.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Hear and testify against the house of Jacob, the people of Israel.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "On the day I punish Israel for their transgressions, I will visit destruction on the altars of Bethel; the horns of the altar will be cut off, and they will fall to the ground.",
+   "lines": [
+    {
+     "text": "The LORD will punish Israel for their transgressions.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "On that day, the LORD will bring destruction on the altars of Bethel, where Israel worshiped a golden calf.",
+     "indices": [
+      0,
+      1,
+      2,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "The horns of the altar, its corner points, will be cut off.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "They will fall to the ground.",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "I will tear down the winter house along with the summer house; the houses of ivory will also perish, and the great houses will come to an end,” declares the LORD.",
+   "lines": [
+    {
+     "text": "The LORD will tear down the winter house along with the summer house.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "The houses of ivory will also perish.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "The LORD declares the great houses will come to an end.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    }
+   ]
+  }
+ ]
+}

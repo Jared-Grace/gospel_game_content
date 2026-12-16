@@ -1,0 +1,1865 @@
+{
+ "chapter_code": "EXO32",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1"
+   ],
+   "scripture": "Now when the people saw that Moses was delayed in coming down from the mountain, they gathered around Aaron and said, “Come, make us gods who will go before us. As for this Moses who brought us up out of the land of Egypt, we do not know what has happened to him!”",
+   "lines": [
+    {
+     "text": "Moses was up on the mountain.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "The people saw that Moses was slow to come down.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "The people gathered around Aaron.",
+     "indices": [
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "They said, Come, make us gods who will go before us.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Moses had brought them up out of the land of Egypt.",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+     ]
+    },
+    {
+     "text": "The people said they did not know what had happened to Moses.",
+     "indices": [
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2"
+   ],
+   "scripture": "So Aaron told them, “Take off the gold earrings that are on your wives and sons and daughters, and bring them to me.”",
+   "lines": [
+    {
+     "text": "Aaron told them to take off the gold earrings of their wives, sons, and daughters.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Aaron told them to bring the earrings to him.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "Then all the people took off their gold earrings and brought them to Aaron.",
+   "lines": [
+    {
+     "text": "All the people took off their gold earrings.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "They brought them to Aaron.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "He took the gold from their hands, and with an engraving tool he fashioned it into a molten calf. And they said, “These, O Israel, are your gods, who brought you up out of the land of Egypt!”",
+   "lines": [
+    {
+     "text": "Aaron took the gold from their hands.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "With a carving tool, Aaron made the gold into a molten, or melted, calf.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "The people said, These are your gods, O Israel.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "They said these gods brought Israel up out of the land of Egypt.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "When Aaron saw this, he built an altar before the calf and proclaimed: “Tomorrow shall be a feast to the LORD.”",
+   "lines": [
+    {
+     "text": "Aaron saw this.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Aaron built an altar before the calf.",
+     "indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Aaron announced, Tomorrow will be a feast to the LORD.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "So the next day they arose, offered burnt offerings, and presented peace offerings. And the people sat down to eat and drink, and got up to indulge in revelry.",
+   "lines": [
+    {
+     "text": "The next day the people got up.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "They offered burnt offerings.",
+     "indices": [
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "They gave peace offerings.",
+     "indices": [
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "The people sat down to eat and drink.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Then they got up to give themselves to revelry, wild partying.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "Then the LORD said to Moses, “Go down at once, for your people, whom you brought up out of the land of Egypt, have corrupted themselves.",
+   "lines": [
+    {
+     "text": "Then the LORD spoke to Moses.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "He told Moses to go down at once.",
+     "indices": [
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "The LORD said Moses had brought this people up out of Egypt.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "The people had corrupted themselves, making themselves bad.",
+     "indices": [
+      23,
+      24,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "How quickly they have turned aside from the way that I commanded them! They have made for themselves a molten calf and have bowed down to it. They have sacrificed to it and said, ‘These, O Israel, are your gods, who brought you up out of the land of Egypt.’ ”",
+   "lines": [
+    {
+     "text": "The people had quickly turned away from the way the LORD commanded them.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "They had made a molten calf for themselves.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "They had bowed down to it.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "They had sacrificed to it.",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "text": "They had said the calf was Israel's gods who brought them out of Egypt.",
+     "indices": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "The LORD also said to Moses, “I have seen this people, and they are indeed a stiff-necked people.",
+   "lines": [
+    {
+     "text": "The LORD said to Moses that He had seen this people.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "They were a stiff-necked people, stubborn and not willing to turn.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "Now leave Me alone, so that My anger may burn against them and consume them. Then I will make you into a great nation.”",
+   "lines": [
+    {
+     "text": "The LORD told Moses to leave Him alone.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "The LORD said His anger would burn against the people.",
+     "indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "His anger would consume them, destroying them.",
+     "indices": [
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Then the LORD would make Moses into a great nation.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "But Moses sought the favor of the LORD his God, saying, “O LORD, why does Your anger burn against Your people, whom You brought out of the land of Egypt with great power and a mighty hand?",
+   "lines": [
+    {
+     "text": "But Moses begged the LORD his God for kindness.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Moses asked why the LORD's anger burned against His own people.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "The LORD had brought them out of Egypt with great power.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "He had brought them out with a mighty hand.",
+     "indices": [
+      33,
+      34,
+      35,
+      36
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "Why should the Egyptians declare, ‘He brought them out with evil intent, to kill them in the mountains and wipe them from the face of the earth’? Turn from Your fierce anger and relent from doing harm to Your people.",
+   "lines": [
+    {
+     "text": "Moses did not want the Egyptians to speak against the LORD.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "They might say the LORD brought the people out to harm them.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "They might say He brought them out to kill them in the mountains.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "They might say He wanted to wipe them off the earth.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "Moses asked the LORD to turn from His fierce anger.",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "text": "Moses asked the LORD to relent, to change His mind and hold back, from harming His people.",
+     "indices": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "Remember Your servants Abraham, Isaac, and Israel, to whom You swore by Your very self when You declared, ‘I will make your descendants as numerous as the stars in the sky, and I will give your descendants all this land that I have promised, and it shall be their inheritance forever.’ ”",
+   "lines": [
+    {
+     "text": "Moses asked the LORD to remember His servants Abraham, Isaac, and Israel.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "The LORD had sworn to them by His own self.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "He promised to make their descendants as many as the stars in the sky.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "He promised to give their descendants all this land.",
+     "indices": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+     ]
+    },
+    {
+     "text": "The land would be their inheritance forever.",
+     "indices": [
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "So the LORD relented from the calamity He had threatened to bring on His people.",
+   "lines": [
+    {
+     "text": "So the LORD relented from the calamity, the terrible disaster, He had warned He would bring on His people.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "Then Moses turned and went down the mountain with the two tablets of the Testimony in his hands. They were inscribed on both sides, front and back.",
+   "lines": [
+    {
+     "text": "Then Moses turned and went down the mountain.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Moses had the two tablets of the Testimony in his hands.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "The tablets were written on both sides, front and back.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "The tablets were the work of God, and the writing was the writing of God, engraved on the tablets.",
+   "lines": [
+    {
+     "text": "The tablets were the work of God.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "The writing was God's writing, cut into the tablets.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17"
+   ],
+   "scripture": "When Joshua heard the sound of the people shouting, he said to Moses, “The sound of war is in the camp.”",
+   "lines": [
+    {
+     "text": "Joshua heard the sound of the people shouting.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Joshua said to Moses, There is a sound of war in the camp.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "18"
+   ],
+   "scripture": "But Moses replied: “It is neither the cry of victory nor the cry of defeat; I hear the sound of singing!”",
+   "lines": [
+    {
+     "text": "Moses said it was not the shout of winning.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "It was not the cry of losing.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Moses said, I hear the sound of singing.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19"
+   ],
+   "scripture": "As Moses approached the camp and saw the calf and the dancing, he burned with anger and threw the tablets out of his hands, shattering them at the base of the mountain.",
+   "lines": [
+    {
+     "text": "Moses came near the camp.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "He saw the calf and the dancing.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Moses burned with anger.",
+     "indices": [
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "He threw the tablets out of his hands.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "The tablets broke into pieces at the bottom of the mountain.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "20"
+   ],
+   "scripture": "Then he took the calf they had made, burned it in the fire, ground it to powder, and scattered the powder over the face of the water. Then he forced the Israelites to drink it.",
+   "lines": [
+    {
+     "text": "Moses took the calf they had made.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "He burned it in the fire.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "He ground it to powder.",
+     "indices": [
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "He scattered the powder on the water.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "He made the Israelites drink it.",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "21"
+   ],
+   "scripture": "“What did this people do to you,” Moses asked Aaron, “that you have led them into so great a sin?”",
+   "lines": [
+    {
+     "text": "Moses asked Aaron, \"What did this people do to you?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Aaron had led them into a very great sin.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "22"
+   ],
+   "scripture": "“Do not be enraged, my lord,” Aaron replied. “You yourself know that the people are intent on evil.",
+   "lines": [
+    {
+     "text": "Aaron told Moses not to be angry.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Aaron said Moses knew the people were set on doing evil.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "23"
+   ],
+   "scripture": "They told me, ‘Make us gods who will go before us. As for this Moses who brought us up out of the land of Egypt, we do not know what has happened to him!’",
+   "lines": [
+    {
+     "text": "Aaron said the people asked him to make gods to go before them.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "They had said they did not know what happened to Moses.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "24"
+   ],
+   "scripture": "So I said to them, ‘Whoever has gold, let him take it off,’ and they gave it to me. And when I threw it into the fire, out came this calf!”",
+   "lines": [
+    {
+     "text": "Aaron said he told anyone with gold to take it off.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Aaron said they gave it to him.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Aaron said he threw it into the fire, and out came this calf.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "25"
+   ],
+   "scripture": "Moses saw that the people were out of control, for Aaron had let them run wild and become a laughingstock to their enemies.",
+   "lines": [
+    {
+     "text": "Moses saw that the people were out of control.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Aaron had let them run wild.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "They had become a laughingstock, someone others laugh at, to their enemies.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "26"
+   ],
+   "scripture": "So Moses stood at the entrance to the camp and said, “Whoever is for the LORD, come to me.” And all the Levites gathered around him.",
+   "lines": [
+    {
+     "text": "Moses stood at the entrance to the camp.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Moses said, Whoever is for the LORD, come to me.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "All the Levites gathered around Moses.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "27"
+   ],
+   "scripture": "He told them, “This is what the LORD, the God of Israel, says: ‘Each of you men is to fasten his sword to his side, go back and forth through the camp from gate to gate, and slay his brother, his friend, and his neighbor.’ ”",
+   "lines": [
+    {
+     "text": "Moses told the Levites what the LORD, the God of Israel, said.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Each man was to put his sword at his side.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "They were to go back and forth through the camp from gate to gate.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    },
+    {
+     "text": "Each was to kill his brother, his friend, and his neighbor.",
+     "indices": [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "28"
+   ],
+   "scripture": "The Levites did as Moses commanded, and that day about three thousand of the people fell dead.",
+   "lines": [
+    {
+     "text": "The Levites did as Moses commanded.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "That day about three thousand of the people fell dead.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "29"
+   ],
+   "scripture": "Afterward, Moses said, “Today you have been ordained for service to the LORD, since each man went against his son and his brother; so the LORD has bestowed a blessing on you this day.”",
+   "lines": [
+    {
+     "text": "Afterward Moses told the Levites they had been ordained to serve the LORD that day.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Each man had gone against his son and his brother.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "So the LORD had given them a blessing that day.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "30"
+   ],
+   "scripture": "The next day Moses said to the people, “You have committed a great sin. Now I will go up to the LORD; perhaps I can make atonement for your sin.”",
+   "lines": [
+    {
+     "text": "The next day Moses spoke to the people.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Moses said, You have done a great sin.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Moses said he would go up to the LORD.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Moses said that maybe he could make atonement for their sin.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "31"
+   ],
+   "scripture": "So Moses returned to the LORD and said, “Oh, what a great sin these people have committed! They have made gods of gold for themselves.",
+   "lines": [
+    {
+     "text": "So Moses went back to the LORD.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Moses said, Oh, what a great sin these people have done!",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "They have made gods of gold for themselves.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "32"
+   ],
+   "scripture": "Yet now, if You would only forgive their sin.... But if not, please blot me out of the book that You have written.”",
+   "lines": [
+    {
+     "text": "Moses asked the LORD to forgive their sin.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "If not, Moses asked to be blotted out, wiped away, from the book the LORD had written.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "33"
+   ],
+   "scripture": "The LORD replied to Moses, “Whoever has sinned against Me, I will blot out of My book.",
+   "lines": [
+    {
+     "text": "The LORD answered Moses.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "The LORD said He would blot out of His book whoever sinned against Him.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "34"
+   ],
+   "scripture": "Now go, lead the people to the place I described. Behold, My angel shall go before you. But on the day I settle accounts, I will punish them for their sin.”",
+   "lines": [
+    {
+     "text": "The LORD told Moses to go now.",
+     "indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "text": "Moses was to lead the people to the place the LORD had told about.",
+     "indices": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "The LORD's angel would go before Moses.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "But the LORD would settle accounts one day.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "Then He would punish the people for their sin.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "35"
+   ],
+   "scripture": "And the LORD sent a plague on the people because of what they had done with the calf that Aaron had made.",
+   "lines": [
+    {
+     "text": "The LORD sent a plague on the people.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "It was because of what they did with the calf.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Aaron had made the calf.",
+     "indices": [
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  }
+ ]
+}

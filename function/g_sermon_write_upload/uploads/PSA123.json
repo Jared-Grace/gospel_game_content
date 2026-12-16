@@ -8,7 +8,7 @@
    "scripture": "A song of ascents.",
    "lines": [
     {
-     "text": "This is a song of ascents, a song sung going up to Jerusalem.",
+     "text": "This is a song of ascents.",
      "indices": [
       0,
       1,
@@ -55,7 +55,7 @@
    "scripture": "As the eyes of servants look to the hand of their master, as the eyes of a maidservant look to the hand of her mistress, so our eyes are on the LORD our God until He shows us mercy.",
    "lines": [
     {
-     "text": "Servants look to the hand of their master.",
+     "text": "As servants look to the hand of their master, so our eyes are on the LORD our God.",
      "indices": [
       0,
       1,
@@ -68,11 +68,20 @@
       8,
       9,
       10,
-      11
+      11,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
      ]
     },
     {
-     "text": "A maidservant, a female servant, looks to the hand of her mistress.",
+     "text": "As a maidservant looks to the hand of her mistress, so we look to the LORD until He shows us mercy.",
      "indices": [
       12,
       13,
@@ -86,26 +95,7 @@
       21,
       22,
       23,
-      24
-     ]
-    },
-    {
-     "text": "So our eyes are on the LORD our God.",
-     "indices": [
-      25,
-      26,
-      27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33
-     ]
-    },
-    {
-     "text": "We look to Him until He shows us mercy.",
-     "indices": [
+      24,
       34,
       35,
       36,

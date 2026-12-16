@@ -30,12 +30,6 @@
    "scripture": "Blessed is he whose transgressions are forgiven, whose sins are covered.",
    "lines": [
     {
-     "text": "Transgressions are sins, breaking God's law.",
-     "indices": [
-      4
-     ]
-    },
-    {
      "text": "Blessed is he whose transgressions are forgiven.",
      "indices": [
       0,
@@ -83,7 +77,7 @@
      ]
     },
     {
-     "text": "In that man's spirit there is no deceit, no lying.",
+     "text": "In that man's spirit there is no deceit.",
      "indices": [
       13,
       14,
@@ -166,15 +160,9 @@
      ]
     },
     {
-     "text": "Selah is a pause in the song.",
+     "text": "After a Selah, David acknowledged, admitted, his sin to the LORD.",
      "indices": [
       19,
-      51
-     ]
-    },
-    {
-     "text": "Then David acknowledged, admitted, his sin to the LORD.",
-     "indices": [
       20,
       21,
       22,
@@ -224,8 +212,9 @@
      ]
     },
     {
-     "text": "Therefore let all the godly pray to the LORD while He may be found.",
+     "text": "Therefore, after another Selah, let all the godly pray to the LORD while He may be found.",
      "indices": [
+      51,
       52,
       53,
       54,
@@ -286,7 +275,7 @@
      ]
     },
     {
-     "text": "The LORD surrounds David with songs of deliverance, of rescue.",
+     "text": "The LORD surrounds David with songs of deliverance.",
      "indices": [
       10,
       11,
@@ -294,13 +283,13 @@
       13,
       14,
       15,
-      16,
-      17
+      16
      ]
     },
     {
-     "text": "The LORD says, \"I will instruct you and teach you the way you should go.\"",
+     "text": "After a Selah, the LORD says, \"I will instruct you and teach you the way you should go.\"",
      "indices": [
+      17,
       18,
       19,
       20,
@@ -316,7 +305,7 @@
      ]
     },
     {
-     "text": "The LORD says, \"I will give you counsel, advice.\"",
+     "text": "The LORD says, \"I will give you counsel.\"",
      "indices": [
       30,
       31,
@@ -343,14 +332,12 @@
    "scripture": "Do not be like the horse or mule, which have no understanding; they must be controlled with bit and bridle to make them come to you.",
    "lines": [
     {
-     "text": "A mule is an animal like a horse.",
-     "indices": [
-      7
-     ]
-    },
-    {
      "text": "The horse and the mule have no understanding.",
      "indices": [
+      4,
+      5,
+      6,
+      7,
       8,
       9,
       10,
@@ -358,7 +345,7 @@
      ]
     },
     {
-     "text": "Do not be like the horse or mule.",
+     "text": "Do not be like the horse or mule, a cross between a horse and a donkey.",
      "indices": [
       0,
       1,
@@ -371,15 +358,7 @@
      ]
     },
     {
-     "text": "A bit and bridle are straps and metal in a horse's mouth to steer it.",
-     "indices": [
-      17,
-      18,
-      19
-     ]
-    },
-    {
-     "text": "They must be controlled with bit and bridle to make them come to you.",
+     "text": "They must be controlled with bit and bridle, straps and metal in the mouth to steer them.",
      "indices": [
       12,
       13,
@@ -388,7 +367,12 @@
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "Only that way can they be made to come to you.",
+     "indices": [
       20,
       21,
       22,

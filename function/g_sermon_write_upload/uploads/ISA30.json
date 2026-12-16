@@ -1,0 +1,1725 @@
+{
+ "chapter_code": "ISA30",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1"
+   ],
+   "scripture": "“Woe to the rebellious children,” declares the LORD, “to those who carry out a plan that is not Mine, who form an alliance, but against My will, heaping up sin upon sin.",
+   "lines": [
+    {
+     "text": "\"Woe to the rebellious children,\" declares the LORD.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "The LORD says, \"Woe to those who carry out a plan that is not Mine.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "The LORD says, \"They form an alliance, but against My will.\"",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "The LORD says, \"They are heaping up sin upon sin.\"",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2"
+   ],
+   "scripture": "They set out to go down to Egypt without asking My advice, to seek shelter under Pharaoh’s protection and take refuge in Egypt’s shade.",
+   "lines": [
+    {
+     "text": "The LORD says, \"They set out to go down to Egypt without asking My advice.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "The LORD says, \"They seek shelter under Pharaoh's protection.\"",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "The LORD says, \"They take refuge in Egypt's shade.\"",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "But Pharaoh’s protection will become your shame, and the refuge of Egypt’s shade your disgrace.",
+   "lines": [
+    {
+     "text": "The LORD says, \"But Pharaoh's protection will become your shame.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "The LORD says, \"The refuge of Egypt's shade will become your disgrace.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4",
+    "5"
+   ],
+   "scripture": "For though their princes are at Zoan and their envoys have arrived in Hanes, everyone will be put to shame because of a people useless to them. They cannot be of help; they are good for nothing but shame and reproach.”",
+   "lines": [
+    {
+     "text": "The LORD says, \"Their princes are at Zoan and their envoys have arrived in Hanes.\" Hanes was a city in Egypt.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "The LORD says, \"Everyone will be put to shame because of a people useless to them.\"",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "The LORD says, \"They cannot be of help.\"",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "text": "The LORD says, \"They are good for nothing but shame and reproach.\" Reproach is blame and disgrace.",
+     "indices": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "This is the burden against the beasts of the Negev: Through a land of hardship and distress, of lioness and lion, of viper and flying serpent, they carry their wealth on the backs of donkeys and their treasures on the humps of camels, to a people of no profit to them.",
+   "lines": [
+    {
+     "text": "This is the burden against the beasts of the Negev.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "They travel through a land of hardship and distress, of lioness and lion, of viper and flying serpent.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "They carry their wealth on the backs of donkeys.",
+     "indices": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    },
+    {
+     "text": "They carry their treasures on the humps of camels.",
+     "indices": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    },
+    {
+     "text": "They carry them to a people of no profit to them.",
+     "indices": [
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "Egypt’s help is futile and empty; therefore I have called her Rahab Who Sits Still.",
+   "lines": [
+    {
+     "text": "Egypt's help is futile, useless, and empty.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The LORD says, \"Therefore I have called her Rahab Who Sits Still.\" Rahab is a name for a great sea monster.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "Go now, write it on a tablet in their presence and inscribe it on a scroll; it will be for the days to come, a witness forever and ever.",
+   "lines": [
+    {
+     "text": "Go now, write it on a tablet in their presence. A tablet is a flat piece for writing on.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Inscribe it, write it carefully, on a scroll.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "It will be for the days to come, a witness forever and ever.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "These are rebellious people, deceitful children, children unwilling to obey the LORD’s instruction.",
+   "lines": [
+    {
+     "text": "These are rebellious people.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "They are deceitful children, full of lies.",
+     "indices": [
+      4,
+      5
+     ]
+    },
+    {
+     "text": "They are children unwilling to obey the LORD's instruction.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "They say to the seers, “Stop seeing visions!” and to the prophets, “Do not prophesy to us the truth! Speak to us pleasant words; prophesy illusions.",
+   "lines": [
+    {
+     "text": "They say to the seers, \"Stop seeing visions!\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "They say to the prophets, \"Do not prophesy to us the truth!\" To prophesy is to speak a message from God.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "They say, \"Speak to us pleasant words.\"",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "They say, \"Prophesy illusions.\" Illusions are things that seem real but are not.",
+     "indices": [
+      24,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "Get out of the way; turn off the road. Rid us of the Holy One of Israel!”",
+   "lines": [
+    {
+     "text": "They say, \"Get out of the way.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "They say, \"Turn off the road.\"",
+     "indices": [
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "They say, \"Rid us of the Holy One of Israel!\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12",
+    "13"
+   ],
+   "scripture": "Therefore this is what the Holy One of Israel says: “Because you have rejected this message, trusting in oppression and relying on deceit, this iniquity of yours is like a breach about to fail, a bulge in a high wall, whose collapse will come suddenly— in an instant!",
+   "lines": [
+    {
+     "text": "Therefore this is what the Holy One of Israel says.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "He says, \"You have rejected this message.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "He says, \"You are trusting in oppression and relying on deceit.\" Oppression is cruel and unjust treatment.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "He says, \"Because of this, this iniquity of yours is like a breach about to fail.\"",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "He says, \"It is like a bulge in a high wall.\"",
+     "indices": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+     ]
+    },
+    {
+     "text": "He says, \"Its collapse will come suddenly in an instant!\"",
+     "indices": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "It will break in pieces like a potter’s jar, shattered so that no fragment can be found. Not a shard will be found in the dust large enough to scoop the coals from a hearth or to skim the water from a cistern.”",
+   "lines": [
+    {
+     "text": "He says, \"It will break in pieces like a potter's jar.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "He says, \"It will be shattered so that no fragment can be found.\" A fragment or shard is a broken piece.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "He says, \"Not a shard will be found in the dust large enough to scoop the coals from a hearth.\"",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    },
+    {
+     "text": "No shard will be large enough to skim the water from a cistern, a pit that holds water.",
+     "indices": [
+      19,
+      26,
+      27,
+      28,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "For the Lord GOD, the Holy One of Israel, has said: “By repentance and rest you would be saved; your strength would lie in quiet confidence— but you were not willing.”",
+   "lines": [
+    {
+     "text": "For the Lord GOD, the Holy One of Israel, has said this.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "He said, \"By repentance and rest you would be saved.\"",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "He said, \"Your strength would lie in quiet confidence.\"",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "He said, \"But you were not willing.\"",
+     "indices": [
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "“No,” you say, “we will flee on horses.” Therefore you will flee! “We will ride swift horses,” but your pursuers will be faster.",
+   "lines": [
+    {
+     "text": "\"No,\" you say, \"we will flee on horses.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Therefore you will flee!",
+     "indices": [
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "You say, \"We will ride swift horses.\"",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "But your pursuers will be faster.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17"
+   ],
+   "scripture": "A thousand will flee at the threat of one; at the threat of five you will all flee, until you are left alone like a pole on a mountaintop, like a banner on a hill.",
+   "lines": [
+    {
+     "text": "A thousand will flee at the threat of one.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "At the threat of five you will all flee.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "You will flee until you are left alone like a pole on a mountaintop.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "You will be like a banner on a hill.",
+     "indices": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "18"
+   ],
+   "scripture": "Therefore the LORD longs to be gracious to you; therefore He rises to show you compassion, for the LORD is a just God. Blessed are all who wait for Him.",
+   "lines": [
+    {
+     "text": "Therefore the LORD longs to be gracious, kind and giving favor, to you.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Therefore He rises to show you compassion.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "For the LORD is a just God.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Blessed are all who wait for Him.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19"
+   ],
+   "scripture": "O people in Zion who dwell in Jerusalem, you will weep no more. He will surely be gracious when you cry for help; when He hears, He will answer you.",
+   "lines": [
+    {
+     "text": "O people in Zion who dwell in Jerusalem, you will weep no more.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "He will surely be gracious when you cry for help.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "When He hears, He will answer you.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "20"
+   ],
+   "scripture": "The Lord will give you the bread of adversity and the water of affliction, but your Teacher will no longer hide Himself—with your own eyes you will see Him.",
+   "lines": [
+    {
+     "text": "The Lord will give you the bread of adversity and the water of affliction, that is, trouble and suffering.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "But your Teacher will no longer hide Himself.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "With your own eyes you will see Him.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "21"
+   ],
+   "scripture": "And whether you turn to the right or to the left, your ears will hear this command behind you: “This is the way. Walk in it.”",
+   "lines": [
+    {
+     "text": "You may turn to the right or to the left.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Your ears will hear this command behind you.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "The command says, \"This is the way. Walk in it.\"",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "22"
+   ],
+   "scripture": "So you will desecrate your silver-plated idols and your gold-plated images. You will throw them away like menstrual cloths, saying to them, “Be gone!”",
+   "lines": [
+    {
+     "text": "So you will desecrate, treating as unclean, your silver plated idols and your gold plated images.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "You will throw them away like a woman's unclean cloths.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "You will say to them, \"Be gone!\"",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "23"
+   ],
+   "scripture": "Then He will send rain for the seed that you have sown in the ground, and the food that comes from your land will be rich and plentiful. On that day your cattle will graze in open pastures.",
+   "lines": [
+    {
+     "text": "Then He will send rain for the seed that you have sown in the ground.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "The food that comes from your land will be rich and plentiful.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "On that day your cattle will graze in open pastures.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "24"
+   ],
+   "scripture": "The oxen and donkeys that work the ground will eat salted fodder, winnowed with shovel and pitchfork.",
+   "lines": [
+    {
+     "text": "The oxen and donkeys that work the ground will eat salted fodder, food for animals.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "It is winnowed with shovel and pitchfork, tossed so the wind blows the husks away.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "25"
+   ],
+   "scripture": "And from every high mountain and every raised hill, streams of water will flow in the day of great slaughter, when the towers fall.",
+   "lines": [
+    {
+     "text": "From every high mountain and every raised hill, streams of water will flow.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "This will be in the day of great slaughter, when the towers fall.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "26"
+   ],
+   "scripture": "The light of the moon will be as bright as the sun, and the light of the sun will be seven times brighter—like the light of seven days—on the day that the LORD binds up the brokenness of His people and heals the wounds He has inflicted.",
+   "lines": [
+    {
+     "text": "The light of the moon will be as bright as the sun.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "The light of the sun will be seven times brighter, like the light of seven days.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "This will be on the day that the LORD binds up the brokenness of His people.",
+     "indices": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    },
+    {
+     "text": "On that day He heals the wounds He has inflicted, or given.",
+     "indices": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "27"
+   ],
+   "scripture": "Behold, the Name of the LORD comes from afar, with burning anger and dense smoke. His lips are full of fury, and His tongue is like a consuming fire.",
+   "lines": [
+    {
+     "text": "Behold, the Name of the LORD comes from afar, from far away.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "He comes with burning anger and dense smoke.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "His lips are full of fury.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "His tongue is like a consuming fire.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "28"
+   ],
+   "scripture": "His breath is like a rushing torrent that rises to the neck. He comes to sift the nations in a sieve of destruction; He bridles the jaws of the peoples to lead them astray.",
+   "lines": [
+    {
+     "text": "His breath is like a rushing torrent, a fast flood, that rises to the neck.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "He comes to sift the nations in a sieve of destruction, a sieve being a tool with holes.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "He bridles the jaws of the peoples, as a horse is led by straps, to lead them astray.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "29"
+   ],
+   "scripture": "You will sing as on the night of a holy festival, and your heart will rejoice like one who walks to the music of a flute, going up to the mountain of the LORD, to the Rock of Israel.",
+   "lines": [
+    {
+     "text": "You will sing as on the night of a holy festival.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Your heart will rejoice like one who walks to the music of a flute.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "That person is going up to the mountain of the LORD, to the Rock of Israel.",
+     "indices": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "30"
+   ],
+   "scripture": "And the LORD will cause His majestic voice to be heard and His mighty arm to be revealed, striking in angry wrath with a flame of consuming fire, and with cloudburst, storm, and hailstones.",
+   "lines": [
+    {
+     "text": "The LORD will cause His majestic voice to be heard.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "He will cause His mighty arm to be revealed.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "His arm will be striking in angry wrath with a flame of consuming fire.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "It will strike with cloudburst, storm, and hailstones.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "31"
+   ],
+   "scripture": "For Assyria will be shattered at the voice of the LORD; He will strike them with His scepter.",
+   "lines": [
+    {
+     "text": "For Assyria will be shattered at the voice of the LORD.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "He will strike them with His scepter.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "32"
+   ],
+   "scripture": "And with every stroke of the rod of punishment that the LORD brings down on them, the tambourines and lyres will sound as He battles with weapons brandished.",
+   "lines": [
+    {
+     "text": "The LORD brings down on them the rod of punishment.",
+     "indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "With every stroke, the tambourines and lyres will sound.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "They will sound as He battles with weapons brandished.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "33"
+   ],
+   "scripture": "For Topheth has long been prepared; it has been made ready for the king. Its funeral pyre is deep and wide, with plenty of fire and wood. The breath of the LORD, like a torrent of burning sulfur, sets it ablaze.",
+   "lines": [
+    {
+     "text": "For Topheth, a place of burning, has long been prepared.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "It has been made ready for the king.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Its funeral pyre, a pile of wood for burning the dead, is deep and wide.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "It has plenty of fire and wood.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "The breath of the LORD, like a torrent of burning sulfur, a yellow rock, sets it ablaze.",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+     ]
+    }
+   ]
+  }
+ ]
+}

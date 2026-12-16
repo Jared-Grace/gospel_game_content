@@ -8,7 +8,7 @@
    "scripture": "For the choirmaster. To the tune of “The Lily of the Covenant.” A Miktam of David for instruction. When he fought Aram-naharaim and Aram-zobah, and Joab returned and struck down 12,000 Edomites in the Valley of Salt.",
    "lines": [
     {
-     "text": "This psalm is a Miktam of David, a kind of psalm.",
+     "text": "This psalm is a Miktam of David.",
      "indices": [
       12,
       13,
@@ -17,14 +17,14 @@
      ]
     },
     {
-     "text": "It is for instruction, for teaching.",
+     "text": "It is for instruction.",
      "indices": [
       16,
       17
      ]
     },
     {
-     "text": "It was given to the choirmaster, the leader of the singers.",
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
@@ -46,44 +46,34 @@
      ]
     },
     {
-     "text": "Aram-naharaim and Aram-zobah were enemy lands.",
+     "text": "David wrote it when he fought Aram-naharaim and Aram-zobah, two enemy lands.",
      "indices": [
+      18,
+      19,
+      20,
       21,
       22,
+      23,
       24,
       25
      ]
     },
     {
-     "text": "David wrote it when he fought Aram-naharaim and Aram-zobah.",
-     "indices": [
-      18,
-      19,
-      20,
-      23
-     ]
-    },
-    {
-     "text": "Joab was the commander of David's army.",
-     "indices": [
-      27
-     ]
-    },
-    {
-     "text": "The Edomites were people from Edom.",
-     "indices": [
-      33
-     ]
-    },
-    {
-     "text": "Joab returned and struck down 12,000 Edomites in the Valley of Salt.",
+     "text": "Joab, the commander of David's army, returned.",
      "indices": [
       26,
-      28,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "Joab struck down 12,000 Edomites in the Valley of Salt.",
+     "indices": [
       29,
       30,
       31,
       32,
+      33,
       34,
       35,
       36,
@@ -158,13 +148,7 @@
      ]
     },
     {
-     "text": "Fractures are cracks.",
-     "indices": [
-      11
-     ]
-    },
-    {
-     "text": "His people ask God to heal its fractures, for it is quaking.",
+     "text": "His people ask God to heal its fractures, its cracks, for it is quaking.",
      "indices": [
       9,
       10,
@@ -206,13 +190,7 @@
      ]
     },
     {
-     "text": "Staggered means made to stumble.",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "They are staggered from the wine.",
+     "text": "They are staggered from the wine, made to stumble.",
      "indices": [
       6,
       7,
@@ -229,12 +207,6 @@
    ],
    "scripture": "You have raised a banner for those who fear You, that they may flee the bow. Selah Respond and save us with Your right hand, that Your beloved may be delivered.",
    "lines": [
-    {
-     "text": "A banner is a flag for gathering people.",
-     "indices": [
-      4
-     ]
-    },
     {
      "text": "God has raised a banner for those who fear Him.",
      "indices": [
@@ -262,14 +234,9 @@
      ]
     },
     {
-     "text": "Selah is a pause in the song.",
+     "text": "After a Selah, His people ask God to respond and save them with His right hand.",
      "indices": [
-      16
-     ]
-    },
-    {
-     "text": "His people ask God to respond and save them with His right hand.",
-     "indices": [
+      16,
       17,
       18,
       19,
@@ -300,12 +267,6 @@
    "scripture": "God has spoken from His sanctuary: “I will triumph! I will parcel out Shechem and apportion the Valley of Succoth.",
    "lines": [
     {
-     "text": "A sanctuary is a holy place.",
-     "indices": [
-      5
-     ]
-    },
-    {
      "text": "God has spoken from His sanctuary.",
      "indices": [
       0,
@@ -325,21 +286,13 @@
      ]
     },
     {
-     "text": "Shechem and the Valley of Succoth are places in the land.",
-     "indices": [
-      13,
-      17,
-      18,
-      19
-     ]
-    },
-    {
-     "text": "God will parcel out, divide up, Shechem.",
+     "text": "God will parcel out, divide up, Shechem, a town in the land.",
      "indices": [
       9,
       10,
       11,
-      12
+      12,
+      13
      ]
     },
     {
@@ -347,7 +300,10 @@
      "indices": [
       14,
       15,
-      16
+      16,
+      17,
+      18,
+      19
      ]
     }
    ]
@@ -359,7 +315,7 @@
    "scripture": "Gilead is Mine, and Manasseh is Mine; Ephraim is My helmet, Judah is My scepter.",
    "lines": [
     {
-     "text": "God said, \"Gilead is Mine, and Manasseh is Mine.\"",
+     "text": "God said, \"Gilead is Mine, and Manasseh is Mine.\" These are lands of Israel.",
      "indices": [
       0,
       1,
@@ -380,12 +336,6 @@
      ]
     },
     {
-     "text": "A scepter is a king's staff.",
-     "indices": [
-      14
-     ]
-    },
-    {
      "text": "God said, \"Judah is My scepter.\"",
      "indices": [
       11,
@@ -403,16 +353,9 @@
    "scripture": "Moab is My washbasin; upon Edom I toss My sandal; over Philistia I shout in triumph.”",
    "lines": [
     {
-     "text": "Moab, Edom, and Philistia were enemy nations.",
+     "text": "God said, \"Moab is My washbasin.\" Moab was an enemy nation.",
      "indices": [
       0,
-      5,
-      11
-     ]
-    },
-    {
-     "text": "God said, \"Moab is My washbasin.\"",
-     "indices": [
       1,
       2,
       3
@@ -422,6 +365,7 @@
      "text": "God said, \"Upon Edom I toss My sandal.\"",
      "indices": [
       4,
+      5,
       6,
       7,
       8,
@@ -429,9 +373,10 @@
      ]
     },
     {
-     "text": "God said, \"Over Philistia I shout in triumph.\"",
+     "text": "God said, \"Over Philistia I shout in triumph.\" Philistia was the land of the Philistines.",
      "indices": [
       10,
+      11,
       12,
       13,
       14,
@@ -447,21 +392,16 @@
    "scripture": "Who will bring me to the fortified city? Who will lead me to Edom?",
    "lines": [
     {
-     "text": "A fortified city is a city with strong walls.",
-     "indices": [
-      6,
-      7
-     ]
-    },
-    {
-     "text": "David asks, \"Who will bring me to the fortified city?\"",
+     "text": "David asks, \"Who will bring me to the fortified city?\" It is a city with strong walls.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5
+      5,
+      6,
+      7
      ]
     },
     {
@@ -531,12 +471,6 @@
      ]
     },
     {
-     "text": "Worthless means of no use.",
-     "indices": [
-      12
-     ]
-    },
-    {
      "text": "The help of man is worthless.",
      "indices": [
       6,
@@ -557,13 +491,7 @@
    "scripture": "With God we will perform with valor, and He will trample our enemies.",
    "lines": [
     {
-     "text": "Valor is courage in battle.",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "With God we will perform with valor.",
+     "text": "With God we will perform with valor, courage in battle.",
      "indices": [
       0,
       1,

@@ -1,0 +1,1462 @@
+{
+ "chapter_code": "JOS21",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1",
+    "2"
+   ],
+   "scripture": "Now the family heads of the Levites approached Eleazar the priest, Joshua son of Nun, and the heads of the other tribes of Israel at Shiloh in the land of Canaan and said to them, “The LORD commanded through Moses that we be given cities in which to live, together with pasturelands for our livestock.”",
+   "lines": [
+    {
+     "text": "The family heads of the Levites came to Eleazar the priest.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "They also came to Joshua son of Nun and to the heads of the other tribes of Israel.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "They came to them at Shiloh in the land of Canaan.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "The Levite heads said, \"The LORD commanded through Moses that we be given cities to live in.\"",
+     "indices": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+     ]
+    },
+    {
+     "text": "The Levite heads said, \"We need pasturelands for our livestock too.\"",
+     "indices": [
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3",
+    "4"
+   ],
+   "scripture": "So by the command of the LORD, the Israelites gave the Levites these cities and their pasturelands out of their own inheritance: The first lot came out for the Kohathite clans. The Levites who were descendants of Aaron the priest received thirteen cities by lot from the tribes of Judah, Simeon, and Benjamin.",
+   "lines": [
+    {
+     "text": "So the LORD commanded it, and the Israelites obeyed.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "The Israelites gave the Levites cities and pasturelands out of their own inheritance.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "The first lot came out for the Kohathite clans, the people from Kohath.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "Some Levites came from Aaron the priest.",
+     "indices": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+     ]
+    },
+    {
+     "text": "They received thirteen cities by lot.",
+     "indices": [
+      40,
+      41,
+      42,
+      43,
+      44
+     ]
+    },
+    {
+     "text": "Those cities came from the tribes of Judah, Simeon and Benjamin.",
+     "indices": [
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "The remaining descendants of Kohath received ten cities by lot from the tribes of Ephraim, Dan, and the half-tribe of Manasseh.",
+   "lines": [
+    {
+     "text": "The rest of Kohath's people received ten cities by lot.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Those cities came from Ephraim, Dan and the half tribe of Manasseh.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "The descendants of Gershon received thirteen cities by lot from the tribes of Issachar, Asher, Naphtali, and the half-tribe of Manasseh in Bashan.",
+   "lines": [
+    {
+     "text": "Gershon's people received thirteen cities by lot.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Those cities came from Issachar, Asher and Naphtali.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Some came from the half tribe of Manasseh in Bashan.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "And the descendants of Merari received twelve cities from the tribes of Reuben, Gad, and Zebulun.",
+   "lines": [
+    {
+     "text": "Merari's people received twelve cities.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Those cities came from Reuben, Gad and Zebulun.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "So the Israelites allotted to the Levites these cities, together with their pasturelands, as the LORD had commanded through Moses.",
+   "lines": [
+    {
+     "text": "So the Israelites gave these cities to the Levites, with their pasturelands.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "They did it as the LORD had commanded through Moses.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9",
+    "10",
+    "11"
+   ],
+   "scripture": "From the tribes of Judah and Simeon, they designated these cities by name to the descendants of Aaron from the Kohathite clans of the Levites, because the first lot fell to them: They gave them Kiriath-arba (that is, Hebron), with its surrounding pasturelands, in the hill country of Judah. (Arba was the father of Anak.)",
+   "lines": [
+    {
+     "text": "From Judah and Simeon, they named these cities for Aaron's people.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Aaron's people were from the Kohathite clans of the Levites.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "The first lot fell to them.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "text": "They gave them Kiriath-arba, also called Hebron, with its pasturelands, in the hill country of Judah.",
+     "indices": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+     ]
+    },
+    {
+     "text": "Arba was the father of Anak.",
+     "indices": [
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "But they had given the fields and villages around the city to Caleb son of Jephunneh as his possession.",
+   "lines": [
+    {
+     "text": "But they had given the fields and villages around Hebron to Caleb son of Jephunneh.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Those were Caleb's own to keep.",
+     "indices": [
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13",
+    "14",
+    "15",
+    "16"
+   ],
+   "scripture": "So to the descendants of Aaron the priest they gave these cities, together with their pasturelands: Hebron, a city of refuge for the manslayer, Libnah, Jattir, Eshtemoa, Holon, Debir, Ain, Juttah, and Beth-shemesh—nine cities from these two tribes, together with their pasturelands.",
+   "lines": [
+    {
+     "text": "They gave these cities and pasturelands to the people of Aaron the priest.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "They gave Hebron, a city of refuge for the manslayer.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "They gave Libnah, Jattir and Eshtemoa.",
+     "indices": [
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "They gave Holon, Debir and Ain.",
+     "indices": [
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "They gave Juttah and Beth-shemesh.",
+     "indices": [
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "Those were nine cities from these two tribes, with their pasturelands.",
+     "indices": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17",
+    "18"
+   ],
+   "scripture": "And from the tribe of Benjamin they gave them Gibeon, Geba, Anathoth, and Almon—four cities, together with their pasturelands.",
+   "lines": [
+    {
+     "text": "From Benjamin they gave Gibeon, Geba, Anathoth and Almon.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Those were four cities, with their pasturelands.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19"
+   ],
+   "scripture": "In all, thirteen cities, together with their pasturelands, were given to the priests, the descendants of Aaron.",
+   "lines": [
+    {
+     "text": "In all, thirteen cities with pasturelands were given to the priests.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "The priests were Aaron's people.",
+     "indices": [
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "20",
+    "21",
+    "22"
+   ],
+   "scripture": "The remaining Kohathite clans of the Levites were allotted these cities: From the tribe of Ephraim they were given Shechem in the hill country of Ephraim (a city of refuge for the manslayer), Gezer, Kibzaim, and Beth-horon—four cities, together with their pasturelands.",
+   "lines": [
+    {
+     "text": "The other Kohathite clans of the Levites were given these cities.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "From Ephraim they were given Shechem in the hill country of Ephraim.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "Shechem was a city of refuge for the manslayer.",
+     "indices": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "They were also given Gezer, Kibzaim and Beth-horon.",
+     "indices": [
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    },
+    {
+     "text": "Those were four cities, with their pasturelands.",
+     "indices": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "23",
+    "24"
+   ],
+   "scripture": "From the tribe of Dan they were given Elteke, Gibbethon, Aijalon, and Gath-rimmon—four cities, together with their pasturelands.",
+   "lines": [
+    {
+     "text": "From Dan they were given Elteke, Gibbethon, Aijalon and Gath-rimmon.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Those were four cities, with their pasturelands.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "25"
+   ],
+   "scripture": "And from the half-tribe of Manasseh they were given Taanach and Gath-rimmon—two cities, together with their pasturelands.",
+   "lines": [
+    {
+     "text": "From the half tribe of Manasseh they were given Taanach and Gath-rimmon.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Those were two cities, with their pasturelands.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "26"
+   ],
+   "scripture": "In all, ten cities, together with their pasturelands, were given to the rest of the Kohathite clans.",
+   "lines": [
+    {
+     "text": "In all, ten cities with pasturelands were given to the other Kohathite clans.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "27"
+   ],
+   "scripture": "This is what the Levite clans of the Gershonites were given: From the half-tribe of Manasseh they were given Golan in Bashan, a city of refuge for the manslayer, and Beeshterah—two cities, together with their pasturelands.",
+   "lines": [
+    {
+     "text": "This is what the Levite clans of the Gershonites were given.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "From the half tribe of Manasseh they were given Golan in Bashan.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Golan was a city of refuge for the manslayer.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "They were also given Beeshterah.",
+     "indices": [
+      30,
+      31
+     ]
+    },
+    {
+     "text": "Those were two cities, with their pasturelands.",
+     "indices": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "28",
+    "29"
+   ],
+   "scripture": "From the tribe of Issachar they were given Kishion, Daberath, Jarmuth, and En-gannim—four cities, together with their pasturelands.",
+   "lines": [
+    {
+     "text": "From Issachar they were given Kishion, Daberath, Jarmuth and En-gannim.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Those were four cities, with their pasturelands.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "30",
+    "31"
+   ],
+   "scripture": "From the tribe of Asher they were given Mishal, Abdon, Helkath, and Rehob—four cities, together with their pasturelands.",
+   "lines": [
+    {
+     "text": "From Asher they were given Mishal, Abdon, Helkath and Rehob.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Those were four cities, with their pasturelands.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "32"
+   ],
+   "scripture": "And from the tribe of Naphtali they were given Kedesh in Galilee (a city of refuge for the manslayer), Hammoth-dor, and Kartan—three cities, together with their pasturelands.",
+   "lines": [
+    {
+     "text": "From Naphtali they were given Kedesh in Galilee.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Kedesh was a city of refuge for the manslayer.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "They were also given Hammoth-dor and Kartan.",
+     "indices": [
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Those were three cities, with their pasturelands.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "33"
+   ],
+   "scripture": "In all, thirteen cities, together with their pasturelands, were given to the Gershonite clans.",
+   "lines": [
+    {
+     "text": "In all, thirteen cities with pasturelands were given to the Gershonite clans.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "34",
+    "35"
+   ],
+   "scripture": "This is what the Merarite clan (the rest of the Levites) were given: From the tribe of Zebulun they were given Jokneam, Kartah, Dimnah, and Nahalal—four cities, together with their pasturelands.",
+   "lines": [
+    {
+     "text": "This is what the Merarite clan, the rest of the Levites, was given.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "From Zebulun they were given Jokneam, Kartah, Dimnah and Nahalal.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "Those were four cities, with their pasturelands.",
+     "indices": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "36",
+    "37"
+   ],
+   "scripture": "From the tribe of Reuben they were given Bezer, Jahaz, Kedemoth, and Mephaath—four cities, together with their pasturelands.",
+   "lines": [
+    {
+     "text": "From Reuben they were given Bezer, Jahaz, Kedemoth and Mephaath.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Those were four cities, with their pasturelands.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "38",
+    "39"
+   ],
+   "scripture": "And from the tribe of Gad they were given Ramoth in Gilead, a city of refuge for the manslayer, Mahanaim, Heshbon, and Jazer—four cities in all, together with their pasturelands.",
+   "lines": [
+    {
+     "text": "From Gad they were given Ramoth in Gilead.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Ramoth was a city of refuge for the manslayer.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "They were also given Mahanaim, Heshbon and Jazer.",
+     "indices": [
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Those were four cities in all, with their pasturelands.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "40"
+   ],
+   "scripture": "In all, twelve cities were allotted to the clans of Merari, the remaining Levite clans.",
+   "lines": [
+    {
+     "text": "In all, twelve cities were given to the clans of Merari.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "They were the rest of the Levite clans.",
+     "indices": [
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "41"
+   ],
+   "scripture": "For the Levites, then, there were forty-eight cities in all, together with their pasturelands, within the territory of the Israelites.",
+   "lines": [
+    {
+     "text": "So the Levites had forty-eight cities in all, with their pasturelands.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Those cities were inside the land of the Israelites.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "42"
+   ],
+   "scripture": "Each of these cities had its own surrounding pasturelands; this was true for all the cities.",
+   "lines": [
+    {
+     "text": "Each of these cities had its own pasturelands around it.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "This was true for all the cities.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "43"
+   ],
+   "scripture": "Thus the LORD gave Israel all the land He had sworn to give their fathers, and they took possession of it and settled in it.",
+   "lines": [
+    {
+     "text": "The LORD had sworn to give the land to Israel's fathers.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "So the LORD gave Israel all that land.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "The Israelites took the land and settled in it.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "44"
+   ],
+   "scripture": "And the LORD gave them rest on every side, just as He had sworn to their fathers. None of their enemies could stand against them, for the LORD delivered all their enemies into their hand.",
+   "lines": [
+    {
+     "text": "The LORD gave Israel rest on every side.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "This was just as He had sworn to their fathers.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "None of their enemies could stand against them.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "The LORD gave all their enemies into their hand.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "45"
+   ],
+   "scripture": "Not one of all the LORD’s good promises to the house of Israel had failed; everything was fulfilled.",
+   "lines": [
+    {
+     "text": "The LORD made good promises to the house of Israel.",
+     "indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Not one of them failed.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Everything came true.",
+     "indices": [
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  }
+ ]
+}

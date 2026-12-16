@@ -17,12 +17,6 @@
      ]
     },
     {
-     "text": "A wilderness is a dry, empty land.",
-     "indices": [
-      9
-     ]
-    },
-    {
      "text": "David wrote it when he was in the Wilderness of Judah.",
      "indices": [
       4,
@@ -105,12 +99,6 @@
    "scripture": "So I have seen You in the sanctuary and beheld Your power and glory.",
    "lines": [
     {
-     "text": "A sanctuary is a holy place where God is worshiped.",
-     "indices": [
-      7
-     ]
-    },
-    {
      "text": "David has seen God in the sanctuary.",
      "indices": [
       0,
@@ -150,7 +138,7 @@
    "scripture": "Because Your loving devotion is better than life, my lips will glorify You.",
    "lines": [
     {
-     "text": "God's loving devotion, His loyal love, is better than life.",
+     "text": "God's loving devotion is better than life.",
      "indices": [
       0,
       1,
@@ -265,16 +253,7 @@
      ]
     },
     {
-     "text": "The watches of the night are the parts of the night.",
-     "indices": [
-      13,
-      14,
-      15,
-      16
-     ]
-    },
-    {
-     "text": "David thinks of God through the watches of the night.",
+     "text": "David thinks of God through the watches of the night, the parts of the night.",
      "indices": [
       7,
       8,
@@ -440,7 +419,7 @@
      ]
     },
     {
-     "text": "All who swear by God will exult, rejoicing greatly.",
+     "text": "All who swear by God will exult.",
      "indices": [
       7,
       8,

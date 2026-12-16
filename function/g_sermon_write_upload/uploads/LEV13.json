@@ -1,0 +1,2809 @@
+{
+ "chapter_code": "LEV13",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1",
+    "2"
+   ],
+   "scripture": "Then the LORD said to Moses and Aaron, “When someone has a swelling or rash or bright spot on his skin that could become an infectious skin disease, he must be brought to Aaron the priest or to one of his sons who is a priest.",
+   "lines": [
+    {
+     "text": "Then the LORD spoke to Moses and Aaron.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Someone may have a swelling or rash or bright spot on his skin.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "It could become an infectious skin disease, one that spreads to others.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "Then the person must be brought to Aaron the priest.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    },
+    {
+     "text": "Or the person must be brought to one of Aaron's sons who is a priest.",
+     "indices": [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "The priest is to examine the infection on his skin, and if the hair in the infection has turned white and the sore appears to be deeper than the skin, it is a skin disease. After the priest examines him, he must pronounce him unclean.",
+   "lines": [
+    {
+     "text": "The priest is to examine the infection on the person's skin.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "The hair in the infection may have turned white.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "The sore may appear to be deeper than the skin.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Then it is a skin disease.",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    },
+    {
+     "text": "After the priest examines him, the priest must pronounce, or declare, him unclean.",
+     "indices": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "If, however, the spot on his skin is white and does not appear to be deeper than the skin, and the hair in it has not turned white, the priest shall isolate the infected person for seven days.",
+   "lines": [
+    {
+     "text": "However, the spot on his skin may be white.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "It may not appear to be deeper than the skin.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "The hair in it may not have turned white.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "Then the priest shall isolate the infected person, keeping him apart from others for seven days.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "On the seventh day the priest is to reexamine him, and if he sees that the infection is unchanged and has not spread on the skin, the priest must isolate him for another seven days.",
+   "lines": [
+    {
+     "text": "On the seventh day the priest is to reexamine him.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "The priest may see that the infection is unchanged and has not spread on the skin.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "Then the priest must isolate him for another seven days.",
+     "indices": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "The priest will examine him again on the seventh day, and if the sore has faded and has not spread on the skin, the priest shall pronounce him clean; it is a rash. The person must wash his clothes and be clean.",
+   "lines": [
+    {
+     "text": "The priest will examine him again on the seventh day.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "The sore may have faded and not spread on the skin.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Then the priest shall pronounce him clean.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "It is only a rash.",
+     "indices": [
+      29,
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "The person must wash his clothes and be clean.",
+     "indices": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "But if the rash spreads further on his skin after he has shown himself to the priest for his cleansing, he must present himself again to the priest.",
+   "lines": [
+    {
+     "text": "But the rash may spread further on his skin.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "This may happen after he has shown himself to the priest for his cleansing.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Then he must present himself again to the priest.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "The priest will reexamine him, and if the rash has spread on the skin, the priest must pronounce him unclean; he has a skin disease.",
+   "lines": [
+    {
+     "text": "The priest will reexamine him.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "The rash may have spread on the skin.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Then the priest must pronounce him unclean.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "He has a skin disease.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "When anyone develops a skin disease, he must be brought to the priest.",
+   "lines": [
+    {
+     "text": "When anyone develops a skin disease, he must be brought to the priest.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10",
+    "11"
+   ],
+   "scripture": "The priest will examine him, and if there is a white swelling on the skin that has turned the hair white, and there is raw flesh in the swelling, it is a chronic skin disease and the priest must pronounce him unclean. He need not isolate him, for he is unclean.",
+   "lines": [
+    {
+     "text": "The priest will examine him.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "There may be a white swelling on the skin that has turned the hair white.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "There may be raw flesh, open red skin, in the swelling.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "Then it is a chronic skin disease, one that lasts a long time.",
+     "indices": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    },
+    {
+     "text": "The priest must pronounce him unclean.",
+     "indices": [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    },
+    {
+     "text": "The priest need not isolate him, for he is unclean.",
+     "indices": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12",
+    "13"
+   ],
+   "scripture": "But if the skin disease breaks out all over his skin so that it covers all the skin of the infected person from head to foot, as far as the priest can see, the priest shall examine him, and if the disease has covered his entire body, he is to pronounce the infected person clean. Since it has all turned white, he is clean.",
+   "lines": [
+    {
+     "text": "But the skin disease may break out all over his skin.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "It may cover all the skin of the infected person from head to foot, as far as the priest can see.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "Then the priest shall examine him.",
+     "indices": [
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    },
+    {
+     "text": "The disease may have covered his entire body.",
+     "indices": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+     ]
+    },
+    {
+     "text": "Then the priest is to pronounce the infected person clean.",
+     "indices": [
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+     ]
+    },
+    {
+     "text": "Since it has all turned white, he is clean.",
+     "indices": [
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "But whenever raw flesh appears on someone, he will be unclean.",
+   "lines": [
+    {
+     "text": "But whenever raw flesh appears on someone, he will be unclean.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "When the priest sees the raw flesh, he must pronounce him unclean. The raw flesh is unclean; it is a skin disease.",
+   "lines": [
+    {
+     "text": "When the priest sees the raw flesh, the priest must pronounce him unclean.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "The raw flesh is unclean.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "It is a skin disease.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "But if the raw flesh changes and turns white, he must go to the priest.",
+   "lines": [
+    {
+     "text": "But the raw flesh may change and turn white.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Then he must go to the priest.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17"
+   ],
+   "scripture": "The priest will reexamine him, and if the infection has turned white, the priest is to pronounce the infected person clean; then he is clean.",
+   "lines": [
+    {
+     "text": "The priest will reexamine him.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "The infection may have turned white.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Then the priest is to pronounce the infected person clean.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "Then he is clean.",
+     "indices": [
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "18",
+    "19"
+   ],
+   "scripture": "When a boil appears on someone’s skin and it heals, and a white swelling or a reddish-white spot develops where the boil was, he must present himself to the priest.",
+   "lines": [
+    {
+     "text": "A boil, a painful swollen lump, may appear on someone's skin and heal.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Then a white swelling or a reddish-white spot may develop where the boil was.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "Then he must present himself to the priest.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "20"
+   ],
+   "scripture": "The priest shall examine it, and if it appears to be beneath the skin and the hair in it has turned white, the priest shall pronounce him unclean; it is a diseased infection that has broken out in the boil.",
+   "lines": [
+    {
+     "text": "The priest shall examine it.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "It may appear to be beneath the skin.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "The hair in it may have turned white.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Then the priest shall pronounce him unclean.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "It is a diseased infection that has broken out in the boil.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "21"
+   ],
+   "scripture": "But when the priest examines it, if there is no white hair in it, and it is not beneath the skin and has faded, the priest shall isolate him for seven days.",
+   "lines": [
+    {
+     "text": "But the priest may examine it and find no white hair in it.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "It may not be beneath the skin, and it may have faded.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "Then the priest shall isolate him for seven days.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "22"
+   ],
+   "scripture": "If it spreads any further on the skin, the priest must pronounce him unclean; it is an infection.",
+   "lines": [
+    {
+     "text": "If it spreads any further on the skin, the priest must pronounce him unclean.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "It is an infection.",
+     "indices": [
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "23"
+   ],
+   "scripture": "But if the spot remains unchanged and does not spread, it is only the scar from the boil, and the priest shall pronounce him clean.",
+   "lines": [
+    {
+     "text": "But the spot may remain unchanged and not spread.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Then it is only the scar from the boil.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "The priest shall pronounce him clean.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "24",
+    "25"
+   ],
+   "scripture": "When there is a burn on someone’s skin and the raw area of the burn becomes reddish-white or white, the priest must examine it. If the hair in the spot has turned white and the spot appears to be deeper than the skin, it is a disease that has broken out in the burn. The priest must pronounce him unclean; it is a diseased infection.",
+   "lines": [
+    {
+     "text": "There may be a burn on someone's skin.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "The raw area of the burn may become reddish white or white.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Then the priest must examine it.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "The hair in the spot may have turned white.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "The spot may appear to be deeper than the skin.",
+     "indices": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+     ]
+    },
+    {
+     "text": "Then it is a disease that has broken out in the burn.",
+     "indices": [
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+     ]
+    },
+    {
+     "text": "The priest must pronounce him unclean.",
+     "indices": [
+      55,
+      56,
+      57,
+      58,
+      59,
+      60
+     ]
+    },
+    {
+     "text": "It is a diseased infection.",
+     "indices": [
+      61,
+      62,
+      63,
+      64,
+      65
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "26"
+   ],
+   "scripture": "But if the priest examines it and there is no white hair in the spot, and it is not beneath the skin but has faded, the priest shall isolate him for seven days.",
+   "lines": [
+    {
+     "text": "But the priest may examine it and find no white hair in the spot.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "It may not be beneath the skin, but it may have faded.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Then the priest shall isolate him for seven days.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "27"
+   ],
+   "scripture": "On the seventh day the priest is to reexamine him, and if it has spread further on the skin, the priest must pronounce him unclean; it is a diseased infection.",
+   "lines": [
+    {
+     "text": "On the seventh day the priest is to reexamine him.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "It may have spread further on the skin.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Then the priest must pronounce him unclean.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "It is a diseased infection.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "28"
+   ],
+   "scripture": "But if the spot is unchanged and has not spread on the skin but has faded, it is a swelling from the burn, and the priest is to pronounce him clean; for it is only the scar from the burn.",
+   "lines": [
+    {
+     "text": "But the spot may be unchanged and not spread on the skin, but faded.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Then it is a swelling from the burn.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "The priest is to pronounce him clean.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "For it is only the scar from the burn.",
+     "indices": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "29",
+    "30"
+   ],
+   "scripture": "If a man or woman has an infection on the head or chin, the priest shall examine the infection, and if it appears to be deeper than the skin and the hair in it is yellow and thin, the priest must pronounce him unclean; it is a scaly outbreak, an infectious disease of the head or chin.",
+   "lines": [
+    {
+     "text": "A man or woman may have an infection on the head or chin.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "The priest shall examine the infection.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "It may appear to be deeper than the skin.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "The hair in it may be yellow and thin.",
+     "indices": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    },
+    {
+     "text": "Then the priest must pronounce the person unclean.",
+     "indices": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+     ]
+    },
+    {
+     "text": "It is a scaly outbreak, rough and flaking, an infectious disease of the head or chin.",
+     "indices": [
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "31"
+   ],
+   "scripture": "But if the priest examines the scaly infection and it does not appear to be deeper than the skin, and there is no black hair in it, the priest shall isolate the infected person for seven days.",
+   "lines": [
+    {
+     "text": "But the priest may examine the scaly infection.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "It may not appear to be deeper than the skin.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "There may be no black hair in it.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "Then the priest shall isolate the infected person for seven days.",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "32",
+    "33"
+   ],
+   "scripture": "On the seventh day the priest is to reexamine the infection, and if the scaly outbreak has not spread and there is no yellow hair in it, and it does not appear to be deeper than the skin, then the person must shave himself except for the scaly area. Then the priest shall isolate him for another seven days.",
+   "lines": [
+    {
+     "text": "On the seventh day the priest is to reexamine the infection.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "The scaly outbreak may not have spread.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "There may be no yellow hair in it.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "It may not appear to be deeper than the skin.",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    },
+    {
+     "text": "Then the person must shave himself, except for the scaly area.",
+     "indices": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+     ]
+    },
+    {
+     "text": "Then the priest shall isolate him for another seven days.",
+     "indices": [
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "34"
+   ],
+   "scripture": "On the seventh day the priest shall examine the scaly outbreak, and if it has not spread on the skin and does not appear to be deeper than the skin, the priest is to pronounce him clean. He must wash his clothes, and he will be clean.",
+   "lines": [
+    {
+     "text": "On the seventh day the priest shall examine the scaly outbreak.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "It may not have spread on the skin.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "It may not appear to be deeper than the skin.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Then the priest is to pronounce him clean.",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "text": "He must wash his clothes, and he will be clean.",
+     "indices": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "35",
+    "36"
+   ],
+   "scripture": "If, however, the scaly outbreak spreads further on the skin after his cleansing, the priest is to examine him, and if the scaly outbreak has spread on the skin, the priest need not look for yellow hair; the person is unclean.",
+   "lines": [
+    {
+     "text": "However, the scaly outbreak may spread further on the skin after his cleansing.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Then the priest is to examine him.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "The scaly outbreak may have spread on the skin.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "Then the priest need not look for yellow hair.",
+     "indices": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "text": "The person is unclean.",
+     "indices": [
+      37,
+      38,
+      39,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "37"
+   ],
+   "scripture": "If, however, in his sight the scaly outbreak is unchanged and black hair has grown in it, then it has healed. He is clean, and the priest is to pronounce him clean.",
+   "lines": [
+    {
+     "text": "However, in the priest's sight the scaly outbreak may be unchanged.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Black hair may have grown in it.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Then it has healed.",
+     "indices": [
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "He is clean, and the priest is to pronounce him clean.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "38",
+    "39"
+   ],
+   "scripture": "When a man or a woman has white spots on the skin, the priest shall examine them, and if the spots are dull white, it is a harmless rash that has broken out on the skin; the person is clean.",
+   "lines": [
+    {
+     "text": "A man or a woman may have white spots on the skin.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "The priest shall examine them.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "The spots may be dull white.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "Then it is a harmless rash that has broken out on the skin.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    },
+    {
+     "text": "The person is clean.",
+     "indices": [
+      36,
+      37,
+      38,
+      39
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "40"
+   ],
+   "scripture": "Now if a man loses his hair and is bald, he is still clean.",
+   "lines": [
+    {
+     "text": "Now a man may lose his hair and be bald.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "He is still clean.",
+     "indices": [
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "41"
+   ],
+   "scripture": "Or if his hairline recedes and he is bald on his forehead, he is still clean.",
+   "lines": [
+    {
+     "text": "A man's hairline may recede, or move back, and he may be bald on his forehead.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "He is still clean.",
+     "indices": [
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "42"
+   ],
+   "scripture": "But if there is a reddish-white sore on the bald head or forehead, it is an infectious disease breaking out on it.",
+   "lines": [
+    {
+     "text": "But there may be a reddish-white sore on the bald head or forehead.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Then it is an infectious disease breaking out on it.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "43",
+    "44"
+   ],
+   "scripture": "The priest is to examine him, and if the swelling of the infection on his bald head or forehead is reddish-white like a skin disease, the man is diseased; he is unclean. The priest must pronounce him unclean because of the infection on his head.",
+   "lines": [
+    {
+     "text": "The priest is to examine him.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The swelling of the infection on his bald head or forehead may be reddish white like a skin disease.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "Then the man is diseased.",
+     "indices": [
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "He is unclean.",
+     "indices": [
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "The priest must pronounce him unclean because of the infection on his head.",
+     "indices": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "45"
+   ],
+   "scripture": "A diseased person must wear torn clothes and let his hair hang loose, and he must cover his mouth and cry out, ‘Unclean, unclean!’",
+   "lines": [
+    {
+     "text": "A diseased person must wear torn clothes.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "He must let his hair hang loose.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "He must cover his mouth.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "He must cry out, \"Unclean, unclean!\"",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "46"
+   ],
+   "scripture": "As long as he has the infection, he remains unclean. He must live alone in a place outside the camp.",
+   "lines": [
+    {
+     "text": "As long as he has the infection, he remains unclean.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "He must live alone in a place outside the camp.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "47",
+    "48",
+    "49"
+   ],
+   "scripture": "If any fabric is contaminated with mildew —any wool or linen garment, any weave or knit of linen or wool, or any article of leather— and if the mark in the fabric, leather, weave, knit, or leather article is green or red, then it is contaminated with mildew and must be shown to the priest.",
+   "lines": [
+    {
+     "text": "Any fabric may be contaminated, spoiled, with mildew, a mold that grows on damp things.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "It may be any wool or linen garment.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "It may be any weave or knit of linen or wool.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "It may be any article of leather.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "The mark in the fabric, leather, weave, knit, or leather article may be green or red.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    },
+    {
+     "text": "Then it is contaminated with mildew.",
+     "indices": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+     ]
+    },
+    {
+     "text": "It must be shown to the priest.",
+     "indices": [
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "50"
+   ],
+   "scripture": "And the priest is to examine the mildew and isolate the contaminated fabric for seven days.",
+   "lines": [
+    {
+     "text": "The priest is to examine the mildew.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "The priest is to isolate the contaminated fabric for seven days.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "51"
+   ],
+   "scripture": "On the seventh day the priest shall reexamine it, and if the mildew has spread in the fabric, weave, knit, or leather, then regardless of how it is used, it is a harmful mildew; the article is unclean.",
+   "lines": [
+    {
+     "text": "On the seventh day the priest shall reexamine it.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "The mildew may have spread in the fabric, weave, knit, or leather.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Then, no matter how it is used, it is a harmful mildew.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "The article is unclean.",
+     "indices": [
+      34,
+      35,
+      36,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "52"
+   ],
+   "scripture": "He is to burn the fabric, weave, or knit, whether the contaminated item is wool or linen or leather. Since the mildew is harmful, the article must be burned up.",
+   "lines": [
+    {
+     "text": "The priest is to burn the fabric, weave, or knit.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "This is so whether the contaminated item is wool or linen or leather.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Since the mildew is harmful, the article must be burned up.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "53",
+    "54"
+   ],
+   "scripture": "But when the priest reexamines it, if the mildew has not spread in the fabric, weave, knit, or leather article, the priest is to order the contaminated article to be washed and isolated for another seven days.",
+   "lines": [
+    {
+     "text": "But the priest may reexamine it.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The mildew may not have spread in the fabric, weave, knit, or leather article.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Then the priest is to order the contaminated article to be washed.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "It is to be isolated for another seven days.",
+     "indices": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "55"
+   ],
+   "scripture": "After it has been washed, the priest is to reexamine it, and if the mildewed article has not changed in appearance, it is unclean. Even though the mildew has not spread, you must burn it, whether the rot is on the front or back.",
+   "lines": [
+    {
+     "text": "After it has been washed, the priest is to reexamine it.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "The mildewed article may not have changed in appearance.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "Then it is unclean.",
+     "indices": [
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "Even though the mildew has not spread, you must burn it.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    },
+    {
+     "text": "You must burn it whether the rot is on the front or back.",
+     "indices": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "56"
+   ],
+   "scripture": "If the priest examines it and the mildew has faded after it has been washed, he must cut the contaminated section out of the fabric, leather, weave, or knit.",
+   "lines": [
+    {
+     "text": "The priest may examine it, and the mildew may have faded after it has been washed.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Then the priest must cut the contaminated section out of the fabric, leather, weave, or knit.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "57"
+   ],
+   "scripture": "But if it reappears in the fabric, weave, or knit, or on any leather article, it is spreading. You must burn the contaminated article.",
+   "lines": [
+    {
+     "text": "But it may reappear in the fabric, weave, or knit, or on any leather article.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Then it is spreading.",
+     "indices": [
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "You must burn the contaminated article.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "58"
+   ],
+   "scripture": "If the mildew disappears from the fabric, weave, or knit, or any leather article after washing, then it is to be washed again, and it will be clean.",
+   "lines": [
+    {
+     "text": "The mildew may disappear from the fabric, weave, or knit, or any leather article after washing.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Then it is to be washed again, and it will be clean.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "59"
+   ],
+   "scripture": "This is the law concerning a mildew contamination in wool or linen fabric, weave, or knit, or any leather article, for pronouncing it clean or unclean.”",
+   "lines": [
+    {
+     "text": "This is the law about mildew in wool or linen fabric, weave, or knit, or any leather article.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "The law is for pronouncing it clean or unclean.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ]
+  }
+ ]
+}

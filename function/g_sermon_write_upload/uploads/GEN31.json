@@ -1,0 +1,2523 @@
+{
+ "chapter_code": "GEN31",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1"
+   ],
+   "scripture": "Now Jacob heard that Laban’s sons were saying, “Jacob has taken away all that belonged to our father and built all this wealth at our father’s expense.”",
+   "lines": [
+    {
+     "text": "Jacob heard what Laban's sons were saying.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "They said, \"Jacob has taken away all that belonged to our father.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "They said Jacob had built all this wealth from what was their father's.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2"
+   ],
+   "scripture": "And Jacob saw from the countenance of Laban that his attitude toward him had changed.",
+   "lines": [
+    {
+     "text": "Jacob saw Laban's countenance.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "From it Jacob saw that Laban felt differently toward him now.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "Then the LORD said to Jacob, “Go back to the land of your fathers and to your kindred, and I will be with you.”",
+   "lines": [
+    {
+     "text": "The LORD said to Jacob, \"Go back to the land of your fathers.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "The LORD told Jacob to go back to his kindred.",
+     "indices": [
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "The LORD said, \"I will be with you.\"",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4",
+    "5"
+   ],
+   "scripture": "So Jacob sent word and called Rachel and Leah to the field where his flocks were, and he told them, “I can see from your father’s countenance that his attitude toward me has changed; but the God of my father has been with me.",
+   "lines": [
+    {
+     "text": "Jacob called Rachel and Leah to the field where his flocks were.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Jacob told them he could see from their father's face that Laban felt differently toward him.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "Jacob said, \"But the God of my father has been with me.\"",
+     "indices": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "You know that I have served your father with all my strength.",
+   "lines": [
+    {
+     "text": "Jacob said, \"You know that I have served your father.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Jacob said he had served Laban with all his strength.",
+     "indices": [
+      5,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "And although he has cheated me and changed my wages ten times, God has not allowed him to harm me.",
+   "lines": [
+    {
+     "text": "Jacob said Laban had cheated him and changed his wages ten times.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Jacob said God had not let Laban harm him.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "If he said, ‘The speckled will be your wages,’ then the whole flock bore speckled offspring. If he said, ‘The streaked will be your wages,’ then the whole flock bore streaked offspring.",
+   "lines": [
+    {
+     "text": "Laban would say, \"The speckled will be your wages.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Then the whole flock had speckled young.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Laban would say, \"The streaked will be your wages.\"",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Then the whole flock had streaked young.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "Thus God has taken away your father’s livestock and given them to me.",
+   "lines": [
+    {
+     "text": "Jacob said God had taken away Laban's livestock.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Jacob said God had given them to Jacob.",
+     "indices": [
+      1,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "When the flocks were breeding, I saw in a dream that the streaked, spotted, and speckled males were mating with the females.",
+   "lines": [
+    {
+     "text": "Jacob said he had a dream when the flocks were having young.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "In the dream the streaked, spotted, and speckled males were mating with the females.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "In that dream the angel of God said to me, ‘Jacob!’ And I replied, ‘Here I am.’",
+   "lines": [
+    {
+     "text": "In that dream the angel of God said to Jacob, \"Jacob!\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Jacob replied, \"Here I am.\"",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "‘Look up,’ he said, ‘and see that all the males that are mating with the flock are streaked, spotted, or speckled; for I have seen all that Laban has done to you.",
+   "lines": [
+    {
+     "text": "The angel said, \"Look up.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "The angel showed Jacob that all the males mating with the flock were streaked, spotted, or speckled.",
+     "indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "The angel said, \"I have seen all that Laban has done to you.\"",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "I am the God of Bethel, where you anointed the pillar and made a solemn vow to Me. Now get up and leave this land at once, and return to your native land.’ ”",
+   "lines": [
+    {
+     "text": "The angel said, \"I am the God of Bethel.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "At Bethel Jacob had anointed the stone pillar, pouring oil on it to set it apart for God.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "At Bethel Jacob had made a very serious vow to God.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "The angel told Jacob to get up and leave this land at once.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "The angel told Jacob to go back to the land where he was born.",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "And Rachel and Leah replied, “Do we have any portion or inheritance left in our father’s house?",
+   "lines": [
+    {
+     "text": "Rachel and Leah asked, \"Do we have any share left in our father's house?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "They asked, \"Do we have any inheritance left there?\"",
+     "indices": [
+      5,
+      6,
+      7,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "Are we not regarded by him as outsiders? Not only has he sold us, but he has certainly squandered what was paid for us.",
+   "lines": [
+    {
+     "text": "Rachel and Leah said their father treated them like outsiders.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "They said, \"He has sold us.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "They said he had squandered, or wasted, what was paid for them.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "Surely all the wealth that God has taken away from our father belongs to us and to our children. So do whatever God has told you.”",
+   "lines": [
+    {
+     "text": "They said all the wealth God took from their father belonged to them and their children.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "They said, \"So do whatever God has told you.\"",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17",
+    "18"
+   ],
+   "scripture": "Then Jacob got up and put his children and his wives on camels, and he drove all his livestock before him, along with all the possessions he had acquired in Paddan-aram, to go to his father Isaac in the land in Canaan.",
+   "lines": [
+    {
+     "text": "Then Jacob got up.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Jacob put his children and his wives on camels.",
+     "indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Jacob drove all his livestock ahead of him.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "Jacob took all the things he had gotten in Paddan-aram.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "text": "Jacob was going to his father Isaac in the land of Canaan.",
+     "indices": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19"
+   ],
+   "scripture": "Now while Laban was out shearing his sheep, Rachel stole her father’s household idols.",
+   "lines": [
+    {
+     "text": "Laban was out shearing his sheep, cutting off their wool.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Rachel stole her father's household idols, statues that people worship as gods.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "20"
+   ],
+   "scripture": "Moreover, Jacob deceived Laban the Aramean by not telling him that he was running away.",
+   "lines": [
+    {
+     "text": "Jacob tricked Laban the Aramean.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Jacob did not tell Laban that he was running away.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "21"
+   ],
+   "scripture": "So he fled with all his possessions, crossed the Euphrates, and headed for the hill country of Gilead.",
+   "lines": [
+    {
+     "text": "Jacob fled with all he owned.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Jacob crossed the Euphrates.",
+     "indices": [
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Jacob headed for the hill country of Gilead, a land east of the Jordan River.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "22"
+   ],
+   "scripture": "On the third day Laban was informed that Jacob had fled.",
+   "lines": [
+    {
+     "text": "On the third day news came to Laban.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Laban learned that Jacob had fled.",
+     "indices": [
+      4,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "23"
+   ],
+   "scripture": "So he took his relatives with him, pursued Jacob for seven days, and overtook him in the hill country of Gilead.",
+   "lines": [
+    {
+     "text": "Laban took his relatives with him.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Laban chased Jacob for seven days.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Laban caught up with Jacob in the hill country of Gilead.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "24"
+   ],
+   "scripture": "But that night God came to Laban the Aramean in a dream and warned him, “Be careful not to say anything to Jacob, either good or bad.”",
+   "lines": [
+    {
+     "text": "That night God came to Laban the Aramean in a dream.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "God warned Laban, \"Be careful not to say anything to Jacob, either good or bad.\"",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "25"
+   ],
+   "scripture": "Now Jacob had pitched his tent in the hill country of Gilead when Laban overtook him, and Laban and his relatives camped there as well.",
+   "lines": [
+    {
+     "text": "Jacob had set up his tent in the hill country of Gilead.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Then Laban caught up with him.",
+     "indices": [
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Laban and his relatives camped there too.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "26"
+   ],
+   "scripture": "Then Laban said to Jacob, “What have you done? You have deceived me and carried off my daughters like captives of war!",
+   "lines": [
+    {
+     "text": "Laban asked Jacob, \"What have you done?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Laban said, \"You have deceived me.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Laban said Jacob had carried off his daughters like captives of war.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "27"
+   ],
+   "scripture": "Why did you run away secretly and deceive me, without even telling me? I would have sent you away with joy and singing, with tambourines and harps.",
+   "lines": [
+    {
+     "text": "Laban asked, \"Why did you run away secretly and deceive me, without even telling me?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Laban said he would have sent Jacob away with joy and singing.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Laban said there would have been tambourines, small hand drums with jingles, and harps.",
+     "indices": [
+      23,
+      24,
+      25,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "28"
+   ],
+   "scripture": "But you did not even let me kiss my grandchildren and my daughters goodbye. Now you have done a foolish thing.",
+   "lines": [
+    {
+     "text": "Laban said Jacob did not even let him kiss his grandchildren and daughters goodbye.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Laban said, \"Now you have done a foolish thing.\"",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "29"
+   ],
+   "scripture": "I have power to do you great harm, but last night the God of your father said to me, ‘Be careful not to say anything to Jacob, either good or bad.’",
+   "lines": [
+    {
+     "text": "Laban said, \"I have power to do you great harm.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Laban said the God of Jacob's father spoke to him last night.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "God had said, \"Be careful not to say anything to Jacob, either good or bad.\"",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "30"
+   ],
+   "scripture": "Now you have gone off because you long for your father’s house. But why have you stolen my gods?”",
+   "lines": [
+    {
+     "text": "Laban said Jacob had gone off because he longed for his father's house.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Laban asked, \"But why have you stolen my gods?\"",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "31"
+   ],
+   "scripture": "“I was afraid,” Jacob answered, “for I thought you would take your daughters from me by force.",
+   "lines": [
+    {
+     "text": "Jacob answered, \"I was afraid.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Jacob thought Laban would take his daughters from him by force.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "32"
+   ],
+   "scripture": "If you find your gods with anyone here, he shall not live! In the presence of our relatives, see for yourself if anything is yours, and take it back.” For Jacob did not know that Rachel had stolen the idols.",
+   "lines": [
+    {
+     "text": "Jacob said whoever had Laban's gods would not live.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Jacob told Laban to look in front of their relatives for anything of his and take it back.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "Jacob did not know that Rachel had stolen the idols.",
+     "indices": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "33"
+   ],
+   "scripture": "So Laban went into Jacob’s tent, then Leah’s tent, and then the tents of the two maidservants, but he found nothing. Then he left Leah’s tent and entered Rachel’s tent.",
+   "lines": [
+    {
+     "text": "Laban went into Jacob's tent.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Then Laban went into Leah's tent.",
+     "indices": [
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Then Laban went into the tents of the two maidservants.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Laban found nothing.",
+     "indices": [
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "Then Laban left Leah's tent and went into Rachel's tent.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "34"
+   ],
+   "scripture": "Now Rachel had taken Laban’s household idols, put them in the saddlebag of her camel, and was sitting on them. And Laban searched everything in the tent but found nothing.",
+   "lines": [
+    {
+     "text": "Rachel had put Laban's household idols in her camel's saddlebag.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Rachel was sitting on them.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Laban searched everything in the tent but found nothing.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "35"
+   ],
+   "scripture": "Rachel said to her father, “Sir, do not be angry that I cannot stand up before you; for I am having my period.” So Laban searched, but could not find the household idols.",
+   "lines": [
+    {
+     "text": "Rachel said to her father, \"Sir, do not be angry that I cannot stand up before you.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Rachel said it was her monthly time as a woman.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "So Laban searched but could not find the household idols.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "36"
+   ],
+   "scripture": "Then Jacob became incensed and challenged Laban. “What is my crime?” he said. “For what sin of mine have you so hotly pursued me?",
+   "lines": [
+    {
+     "text": "Then Jacob became very angry.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Jacob stood up to Laban.",
+     "indices": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Jacob asked, \"What is my crime?\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Jacob asked, \"For what sin of mine have you chased me so hard?\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "37"
+   ],
+   "scripture": "You have searched all my goods! Have you found anything that belongs to you? Put it here before my brothers and yours, that they may judge between the two of us.",
+   "lines": [
+    {
+     "text": "Jacob said, \"You have searched all my goods!\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Jacob asked, \"Have you found anything that belongs to you?\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Jacob told Laban to put it here before their relatives.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Then their relatives could judge between the two of them.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "38"
+   ],
+   "scripture": "I have been with you for twenty years now. Your sheep and goats have not miscarried, nor have I eaten the rams of your flock.",
+   "lines": [
+    {
+     "text": "Jacob said, \"I have been with you for twenty years now.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Jacob said Laban's sheep and goats had not miscarried, losing their young before birth.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Jacob said he had not eaten the rams of Laban's flock.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "39"
+   ],
+   "scripture": "I did not bring you anything torn by wild beasts; I bore the loss myself. And you demanded payment from me for what was stolen by day or night.",
+   "lines": [
+    {
+     "text": "Jacob did not bring Laban any animal torn by wild beasts.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Jacob paid for that loss himself.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Laban made Jacob pay for whatever was stolen by day or night.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "40"
+   ],
+   "scripture": "As it was, the heat consumed me by day and the frost by night, and sleep fled from my eyes.",
+   "lines": [
+    {
+     "text": "Jacob said the heat wore him out by day.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Jacob said the frost wore him out by night.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Jacob said he could not sleep.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "41"
+   ],
+   "scripture": "Thus for twenty years I have served in your household—fourteen years for your two daughters and six years for your flocks—and you have changed my wages ten times!",
+   "lines": [
+    {
+     "text": "Jacob said he had served in Laban's household for twenty years.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Jacob served fourteen years for Laban's two daughters.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Jacob served six years for Laban's flocks.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Jacob said, \"You have changed my wages ten times!\"",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "42"
+   ],
+   "scripture": "If the God of my father, the God of Abraham and the Fear of Isaac, had not been with me, surely by now you would have sent me away empty-handed. But God has seen my affliction and the toil of my hands, and last night He rendered judgment.”",
+   "lines": [
+    {
+     "text": "Jacob spoke of the God of his father, the God of Abraham.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Jacob called God the Fear of Isaac, the One Isaac feared.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Jacob said that if God had not been with him, Laban would have sent him away with nothing.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "Jacob said God had seen his affliction and the hard work of his hands.",
+     "indices": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    },
+    {
+     "text": "Jacob said God had judged between them last night.",
+     "indices": [
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "43"
+   ],
+   "scripture": "But Laban answered Jacob, “These daughters are my daughters, these sons are my sons, and these flocks are my flocks! Everything you see is mine! Yet what can I do today about these daughters of mine or the children they have borne?",
+   "lines": [
+    {
+     "text": "Laban answered Jacob, \"These daughters are my daughters.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Laban said, \"These sons are my sons.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Laban said, \"These flocks are my flocks!\"",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Laban said, \"Everything you see is mine!\"",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Laban asked what he could do today about his daughters and their children.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "44"
+   ],
+   "scripture": "Come now, let us make a covenant, you and I, and let it serve as a witness between you and me.”",
+   "lines": [
+    {
+     "text": "Laban said, \"Come now, let us make a covenant, you and I.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Laban said the covenant would be a witness between them.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "45",
+    "46"
+   ],
+   "scripture": "So Jacob picked out a stone and set it up as a pillar, and he said to his relatives, “Gather some stones.” So they took stones and made a mound, and there by the mound they ate.",
+   "lines": [
+    {
+     "text": "Jacob picked out a stone and set it up as a pillar.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Jacob said to his relatives, \"Gather some stones.\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "They took stones and made a mound.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "They ate there by the mound.",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "47"
+   ],
+   "scripture": "Laban called it Jegar-sahadutha, and Jacob called it Galeed.",
+   "lines": [
+    {
+     "text": "Laban called it Jegar-sahadutha.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Jacob called it Galeed, and both names mean mound of witness.",
+     "indices": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "48"
+   ],
+   "scripture": "Then Laban declared, “This mound is a witness between you and me this day.” Therefore the place was called Galeed.",
+   "lines": [
+    {
+     "text": "Laban said, \"This mound is a witness between you and me today.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "That is why the place was called Galeed.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "49"
+   ],
+   "scripture": "It was also called Mizpah, because Laban said, “May the LORD keep watch between you and me when we are absent from each other.",
+   "lines": [
+    {
+     "text": "The place was also called Mizpah, which means watchtower.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Laban said, \"May the LORD keep watch between you and me when we are apart.\"",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "50"
+   ],
+   "scripture": "If you mistreat my daughters or take other wives, although no one is with us, remember that God is a witness between you and me.”",
+   "lines": [
+    {
+     "text": "Laban told Jacob not to treat his daughters badly.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Laban told Jacob not to take other wives.",
+     "indices": [
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Laban said no one else was with them.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Laban said, \"Remember that God is a witness between you and me.\"",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "51"
+   ],
+   "scripture": "Laban also said to Jacob, “Here is the mound, and here is the pillar I have set up between you and me.",
+   "lines": [
+    {
+     "text": "Laban said to Jacob, \"Here is the mound.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Laban said, \"Here is the pillar I have set up between you and me.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "52"
+   ],
+   "scripture": "This mound is a witness, and this pillar is a witness, that I will not go past this mound to harm you, and you will not go past this mound and pillar to harm me.",
+   "lines": [
+    {
+     "text": "Laban said the mound and the pillar were witnesses.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Laban would not go past this mound to harm Jacob.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Jacob would not go past this mound and pillar to harm Laban.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "53"
+   ],
+   "scripture": "May the God of Abraham and the God of Nahor, the God of their father, judge between us.” So Jacob swore by the Fear of his father Isaac.",
+   "lines": [
+    {
+     "text": "Laban said, \"May the God of Abraham and the God of Nahor judge between us.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Laban called Him the God of their father.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Jacob made his promise by the Fear of his father Isaac.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "54"
+   ],
+   "scripture": "Then Jacob offered a sacrifice on the mountain and invited his relatives to eat a meal. And after they had eaten, they spent the night on the mountain.",
+   "lines": [
+    {
+     "text": "Jacob offered a sacrifice, an offering given to God, on the mountain.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Jacob invited his relatives to eat a meal.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "After they had eaten, they spent the night on the mountain.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "55"
+   ],
+   "scripture": "Early the next morning, Laban got up and kissed his grandchildren and daughters and blessed them. Then he left to return home.",
+   "lines": [
+    {
+     "text": "Early the next morning, Laban got up.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Laban kissed his grandchildren and daughters.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Laban blessed them.",
+     "indices": [
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Then Laban left to go back home.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  }
+ ]
+}

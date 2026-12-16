@@ -1,0 +1,993 @@
+{
+ "chapter_code": "PRO28",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1"
+   ],
+   "scripture": "The wicked flee when no one pursues, but the righteous are as bold as a lion.",
+   "lines": [
+    {
+     "text": "The wicked flee when no one pursues.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "The righteous are as bold as a lion.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2"
+   ],
+   "scripture": "A land in rebellion has many rulers, but a man of understanding and knowledge maintains order.",
+   "lines": [
+    {
+     "text": "A land in rebellion has many rulers.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "A man of understanding and knowledge maintains order.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "A destitute leader who oppresses the poor is like a driving rain that leaves no food.",
+   "lines": [
+    {
+     "text": "A destitute, very poor, leader who oppresses the poor is like a driving rain that leaves no food.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "He takes even the little the poor have left.",
+     "indices": [
+      4,
+      5,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "Those who forsake the law praise the wicked, but those who keep the law resist them.",
+   "lines": [
+    {
+     "text": "Those who forsake the law praise the wicked.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Those who keep the law resist them.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "Evil men do not understand justice, but those who seek the LORD comprehend fully.",
+   "lines": [
+    {
+     "text": "Evil men do not understand justice.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "But those who seek the LORD comprehend fully.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "Better a poor man who walks with integrity than a rich man whose ways are perverse.",
+   "lines": [
+    {
+     "text": "It is better to be a poor man who walks with integrity.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "That is better than a rich man whose ways are perverse.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "A discerning son keeps the law, but a companion of gluttons disgraces his father.",
+   "lines": [
+    {
+     "text": "A discerning son keeps the law.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "A companion of gluttons disgraces his father.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "He who increases his wealth by interest and usury lays it up for one who is kind to the poor.",
+   "lines": [
+    {
+     "text": "A person may increase his wealth by interest and usury, charging too much for loans.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "He lays it up for one who is kind to the poor.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "Whoever turns his ear away from hearing the law, even his prayer is detestable.",
+   "lines": [
+    {
+     "text": "A person may turn his ear away from hearing the law.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Even his prayer is detestable.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "He who leads the upright along the path of evil will fall into his own pit, but the blameless will inherit what is good.",
+   "lines": [
+    {
+     "text": "A person who leads the upright along the path of evil will fall into his own pit.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "The blameless will inherit what is good.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "A rich man is wise in his own eyes, but a poor man with discernment sees through him.",
+   "lines": [
+    {
+     "text": "A rich man is wise in his own eyes.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "A poor man with discernment sees through him.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "When the righteous triumph, there is great glory, but when the wicked rise, men hide themselves.",
+   "lines": [
+    {
+     "text": "When the righteous triumph, there is great glory.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "When the wicked rise, men hide themselves.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "He who conceals his sins will not prosper, but whoever confesses and renounces them will find mercy.",
+   "lines": [
+    {
+     "text": "A person who conceals his sins will not prosper.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "But whoever confesses and renounces them, turning away from them, will find mercy.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "Blessed is the man who is always reverent, but he who hardens his heart falls into trouble.",
+   "lines": [
+    {
+     "text": "Blessed is the man who is always reverent, full of deep respect for God.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "A person who hardens his heart falls into trouble.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "Like a roaring lion or a charging bear is a wicked ruler over a helpless people.",
+   "lines": [
+    {
+     "text": "Like a roaring lion or a charging bear is a wicked ruler over a helpless people.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "The helpless live in fear under him.",
+     "indices": [
+      11,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "A leader who lacks judgment is also a great oppressor, but he who hates dishonest profit will prolong his days.",
+   "lines": [
+    {
+     "text": "A leader who lacks judgment is also a great oppressor.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "But he who hates dishonest profit will prolong his days.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17"
+   ],
+   "scripture": "A man burdened by bloodguilt will flee into the Pit; let no one support him.",
+   "lines": [
+    {
+     "text": "A man burdened by bloodguilt, the guilt of killing someone, will flee into the Pit.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Let no one support him.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "18"
+   ],
+   "scripture": "He who walks with integrity will be kept safe, but whoever is perverse in his ways will suddenly fall.",
+   "lines": [
+    {
+     "text": "He who walks with integrity will be kept safe.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "A person who is perverse in his ways will suddenly fall.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19"
+   ],
+   "scripture": "The one who works his land will have plenty of food, but whoever chases fantasies will have his fill of poverty.",
+   "lines": [
+    {
+     "text": "The one who works his land will have plenty of food.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "A person who chases fantasies will have his fill of poverty.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "20"
+   ],
+   "scripture": "A faithful man will abound with blessings, but one eager to be rich will not go unpunished.",
+   "lines": [
+    {
+     "text": "A faithful man will abound with blessings.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "One eager to be rich will not go unpunished.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "21"
+   ],
+   "scripture": "To show partiality is not good, yet a man will do wrong for a piece of bread.",
+   "lines": [
+    {
+     "text": "To show partiality is not good.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Yet a man will do wrong for a piece of bread.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "22"
+   ],
+   "scripture": "A stingy man hastens after wealth and does not know that poverty awaits him.",
+   "lines": [
+    {
+     "text": "A stingy man hastens after wealth.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "He does not know that poverty awaits him.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "23"
+   ],
+   "scripture": "He who rebukes a man will later find more favor than one who flatters with his tongue.",
+   "lines": [
+    {
+     "text": "A person may rebuke a man.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "He will later find more favor than one who flatters with his tongue.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "24"
+   ],
+   "scripture": "He who robs his father or mother, saying, “It is not wrong,” is a companion to the man who destroys.",
+   "lines": [
+    {
+     "text": "A person may rob his father or mother, saying, \"It is not wrong.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "He is a companion to the man who destroys.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "25"
+   ],
+   "scripture": "A greedy man stirs up strife, but he who trusts in the LORD will prosper.",
+   "lines": [
+    {
+     "text": "A greedy man stirs up strife.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "But he who trusts in the LORD will prosper.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "26"
+   ],
+   "scripture": "He who trusts in himself is a fool, but one who walks in wisdom will be safe.",
+   "lines": [
+    {
+     "text": "He who trusts in himself is a fool.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "But one who walks in wisdom will be safe.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "27"
+   ],
+   "scripture": "Whoever gives to the poor will not be in need, but he who hides his eyes will receive many curses.",
+   "lines": [
+    {
+     "text": "Whoever gives to the poor will not be in need.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "A person who hides his eyes from them will receive many curses.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "28"
+   ],
+   "scripture": "When the wicked come to power, people hide themselves; but when they perish, the righteous flourish.",
+   "lines": [
+    {
+     "text": "When the wicked come to power, people hide themselves.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "When they perish, the righteous flourish.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  }
+ ]
+}

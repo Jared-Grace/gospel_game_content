@@ -8,7 +8,7 @@
    "scripture": "For the choirmaster. To the tune of “The Death of the Son.” A Psalm of David.",
    "lines": [
     {
-     "text": "This psalm is for the choirmaster, the leader of the singers.",
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
@@ -297,7 +297,7 @@
    "scripture": "He judges the world with justice; He governs the people with equity.",
    "lines": [
     {
-     "text": "He judges the world with justice.",
+     "text": "The LORD judges the world with justice.",
      "indices": [
       0,
       1,
@@ -434,7 +434,7 @@
    "scripture": "For the Avenger of bloodshed remembers; He does not ignore the cry of the afflicted.",
    "lines": [
     {
-     "text": "The Avenger of bloodshed remembers.",
+     "text": "The LORD, the Avenger of bloodshed, remembers.",
      "indices": [
       0,
       1,
@@ -515,14 +515,7 @@
      ]
     },
     {
-     "text": "Daughter Zion means the people of Zion.",
-     "indices": [
-      32,
-      33
-     ]
-    },
-    {
-     "text": "Then within the gates of Daughter Zion David may rejoice in the LORD's salvation.",
+     "text": "Then within the gates of Daughter Zion, the people of Zion, David may rejoice in the LORD's salvation.",
      "indices": [
       27,
       28,
@@ -616,21 +609,10 @@
      ]
     },
     {
-     "text": "Higgaion and Selah are words about the music.",
+     "text": "After Higgaion, a word about the music, and a Selah, the wicked will return to Sheol.",
      "indices": [
       19,
-      20
-     ]
-    },
-    {
-     "text": "Sheol is the place of the dead.",
-     "indices": [
-      26
-     ]
-    },
-    {
-     "text": "The wicked will return to Sheol.",
-     "indices": [
+      20,
       21,
       22,
       23,
@@ -733,7 +715,7 @@
    "scripture": "Lay terror upon them, O LORD; let the nations know they are but men. Selah",
    "lines": [
     {
-     "text": "David asks the LORD to lay terror upon them.",
+     "text": "David asks the LORD to lay terror upon the nations.",
      "indices": [
       0,
       1,

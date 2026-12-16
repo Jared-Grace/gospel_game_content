@@ -1,0 +1,566 @@
+{
+ "chapter_code": "JOB23",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1",
+    "2"
+   ],
+   "scripture": "Then Job answered: “Even today my complaint is bitter. His hand is heavy despite my groaning.",
+   "lines": [
+    {
+     "text": "Then Job answered his friends.",
+     "indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Job said, \"Even today my complaint is bitter.\"",
+     "indices": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Job said, \"His hand is heavy on me.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Job said, \"It is heavy despite my groaning.\"",
+     "indices": [
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "If only I knew where to find Him, so that I could go to His seat.",
+   "lines": [
+    {
+     "text": "Job said, \"If only I knew where to find Him!\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Job said, \"Then I could go to His seat.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "I would plead my case before Him and fill my mouth with arguments.",
+   "lines": [
+    {
+     "text": "Job said, \"I would plead my case before Him.\" To plead a case is to argue for yourself before a judge.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"I would fill my mouth with arguments.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "I would learn how He would answer, and consider what He would say.",
+   "lines": [
+    {
+     "text": "Job said, \"I would learn how He would answer.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"I would consider what He would say.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "Would He contend with me in His great power? No, He would certainly take note of me.",
+   "lines": [
+    {
+     "text": "Job asked, \"Would He contend with me in His great power?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Job said, \"No, He would certainly take note of me.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "Then an upright man could reason with Him, and I would be delivered forever from my Judge.",
+   "lines": [
+    {
+     "text": "Job said, \"Then an upright man could reason with Him.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Job said, \"I would be delivered forever from my Judge.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "If I go east, He is not there, and if I go west, I cannot find Him.",
+   "lines": [
+    {
+     "text": "Job said, \"If I go east, He is not there.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Job said, \"If I go west, I cannot find Him.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "When He is at work in the north, I cannot behold Him; when He turns to the south, I cannot see Him.",
+   "lines": [
+    {
+     "text": "Job said, \"When He is at work in the north, I cannot behold Him.\" To behold is to see.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Job said, \"When He turns to the south, I cannot see Him.\"",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "Yet He knows the way I have taken; when He has tested me, I will come forth as gold.",
+   "lines": [
+    {
+     "text": "Job said, \"Yet He knows the way I have taken.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Job said, \"When He has tested me, I will come forth as gold.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "My feet have followed in His tracks; I have kept His way without turning aside.",
+   "lines": [
+    {
+     "text": "Job said, \"My feet have followed in His tracks.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"I have kept His way without turning aside.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "I have not departed from the command of His lips; I have treasured the words of His mouth more than my daily bread.",
+   "lines": [
+    {
+     "text": "Job said, \"I have not departed from the command of His lips.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Job said, \"I have treasured the words of His mouth more than my daily bread.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "But He is unchangeable, and who can oppose Him? He does what He desires.",
+   "lines": [
+    {
+     "text": "Job said, \"But He is unchangeable.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Job asked, \"Who can oppose Him?\"",
+     "indices": [
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Job said, \"He does what He desires.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "For He carries out His decree against me, and He has many such plans.",
+   "lines": [
+    {
+     "text": "Job said, \"He carries out His decree against me.\" A decree is an order from a ruler.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Job said, \"He has many such plans.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "Therefore I am terrified in His presence; when I consider this, I fear Him.",
+   "lines": [
+    {
+     "text": "Job said, \"Therefore I am terrified in His presence.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"When I consider this, I fear Him.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "God has made my heart faint; the Almighty has terrified me.",
+   "lines": [
+    {
+     "text": "Job said, \"God has made my heart faint.\" Faint here means weak, ready to give way.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Job said, \"The Almighty has terrified me.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17"
+   ],
+   "scripture": "Yet I am not silenced by the darkness, by the thick darkness that covers my face.",
+   "lines": [
+    {
+     "text": "Job said, \"Thick darkness covers my face.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Job said, \"Yet I am not silenced by the darkness.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   ]
+  }
+ ]
+}

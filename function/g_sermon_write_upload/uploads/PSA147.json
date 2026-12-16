@@ -8,7 +8,7 @@
    "scripture": "Hallelujah! How good it is to sing praises to our God, how pleasant and lovely to praise Him!",
    "lines": [
     {
-     "text": "Hallelujah means \"Praise the LORD!\"",
+     "text": "The psalmist says, \"Hallelujah!\"",
      "indices": [
       0
      ]
@@ -354,7 +354,7 @@
      ]
     },
     {
-     "text": "They hope in His loving devotion, His faithful, loyal love.",
+     "text": "They hope in His loving devotion.",
      "indices": [
       9,
       10,
@@ -373,12 +373,6 @@
    "scripture": "Exalt the LORD, O Jerusalem; praise your God, O Zion!",
    "lines": [
     {
-     "text": "Zion is another name for Jerusalem.",
-     "indices": [
-      9
-     ]
-    },
-    {
      "text": "Jerusalem, exalt the LORD!",
      "indices": [
       0,
@@ -394,7 +388,8 @@
       5,
       6,
       7,
-      8
+      8,
+      9
      ]
     }
    ]
@@ -603,7 +598,7 @@
      ]
     },
     {
-     "text": "He declares His statutes, His fixed laws, and His judgments to Israel.",
+     "text": "He declares His statutes and His judgments to Israel.",
      "indices": [
       6,
       7,
@@ -646,7 +641,7 @@
      ]
     },
     {
-     "text": "Praise the LORD!",
+     "text": "The psalmist says, \"Hallelujah!\"",
      "indices": [
       14
      ]

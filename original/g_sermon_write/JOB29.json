@@ -1,0 +1,783 @@
+{
+ "chapter_code": "JOB29",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "scripture": "And Job continued his discourse: “How I long for the months gone by, for the days when God watched over me, when His lamp shone above my head, and by His light I walked through the darkness, when I was in my prime, when the friendship of God rested on my tent, when the Almighty was still with me and my children were around me, when my steps were bathed in cream and the rock poured out for me streams of oil!",
+   "lines": [
+    {
+     "text": "Job continued his discourse.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Job said, \"How I long for the months gone by!\"",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Job said, \"I long for the days when God watched over me.\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "Job said, \"Then His lamp shone above my head.\"",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "Job said, \"By His light I walked through the darkness.\"",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "text": "Job said, \"Then I was in my prime.\" Your prime is the best and strongest time of your life.",
+     "indices": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    },
+    {
+     "text": "Job said, \"Then the friendship of God rested on my tent.\"",
+     "indices": [
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+     ]
+    },
+    {
+     "text": "Job said, \"Then the Almighty was still with me.\"",
+     "indices": [
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58
+     ]
+    },
+    {
+     "text": "Job said, \"Then my children were around me.\"",
+     "indices": [
+      59,
+      60,
+      61,
+      62,
+      63,
+      64
+     ]
+    },
+    {
+     "text": "Job said, \"Then my steps were bathed in cream.\"",
+     "indices": [
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71
+     ]
+    },
+    {
+     "text": "Job said, \"The rock poured out streams of oil for me!\"",
+     "indices": [
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7",
+    "8"
+   ],
+   "scripture": "When I went out to the city gate and took my seat in the public square, the young men saw me and withdrew, and the old men rose to their feet.",
+   "lines": [
+    {
+     "text": "Job said, \"I went out to the city gate.\" The city gate was where leaders met and judged.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Job said, \"I took my seat in the public square.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Job said, \"The young men saw me and withdrew.\"",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Job said, \"The old men rose to their feet.\"",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "The princes refrained from speaking and covered their mouths with their hands.",
+   "lines": [
+    {
+     "text": "Job said, \"The princes refrained from speaking.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Job said, \"They covered their mouths with their hands.\"",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "The voices of the nobles were hushed, and their tongues stuck to the roofs of their mouths.",
+   "lines": [
+    {
+     "text": "Job said, \"The voices of the nobles were hushed.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"Their tongues stuck to the roofs of their mouths.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11",
+    "12"
+   ],
+   "scripture": "For those who heard me called me blessed, and those who saw me commended me, because I rescued the poor who cried out and the fatherless who had no helper.",
+   "lines": [
+    {
+     "text": "Job said, \"Those who heard me called me blessed.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Job said, \"Those who saw me commended me.\" To commend is to praise.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Job said, \"I rescued the poor who cried out.\"",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Job said, \"I rescued the fatherless who had no helper.\"",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "The dying man blessed me, and I made the widow’s heart sing for joy.",
+   "lines": [
+    {
+     "text": "Job said, \"The dying man blessed me.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Job said, \"I made the widow's heart sing for joy.\"",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "I put on righteousness, and it clothed me; justice was my robe and my turban.",
+   "lines": [
+    {
+     "text": "Job said, \"I put on righteousness, and it clothed me.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Job said, \"Justice was my robe and my turban.\" A turban is a long cloth wound around the head.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "I served as eyes to the blind and as feet to the lame.",
+   "lines": [
+    {
+     "text": "Job said, \"I served as eyes to the blind.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"I served as feet to the lame.\" The lame cannot walk well.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "I was a father to the needy, and I took up the case of the stranger.",
+   "lines": [
+    {
+     "text": "Job said, \"I was a father to the needy.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"I took up the case of the stranger.\" He spoke up for the stranger.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17"
+   ],
+   "scripture": "I shattered the fangs of the unjust and snatched the prey from his teeth.",
+   "lines": [
+    {
+     "text": "Job said, \"I shattered the fangs of the unjust.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"I snatched the prey from his teeth.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "18"
+   ],
+   "scripture": "So I thought: ‘I will die in my nest and multiply my days as the sand.",
+   "lines": [
+    {
+     "text": "Job said, \"So I thought, 'I will die in my nest.'\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Job said, \"I thought, 'I will multiply my days as the sand.'\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19"
+   ],
+   "scripture": "My roots will spread out to the waters, and the dew will rest nightly on my branches.",
+   "lines": [
+    {
+     "text": "Job said, \"I thought, 'My roots will spread out to the waters.'\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Job said, \"I thought, 'The dew will rest nightly on my branches.'\" Dew is the water drops that form at night.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "20"
+   ],
+   "scripture": "My glory is ever new within me, and my bow is renewed in my hand.’",
+   "lines": [
+    {
+     "text": "Job said, \"I thought, 'My glory is ever new within me.'\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"I thought, 'My bow is renewed in my hand.'\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "21"
+   ],
+   "scripture": "Men listened to me with expectation, waiting silently for my counsel.",
+   "lines": [
+    {
+     "text": "Job said, \"Men listened to me with expectation.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Job said, \"They waited silently for my counsel.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "22"
+   ],
+   "scripture": "After my words, they spoke no more; my speech settled on them like dew.",
+   "lines": [
+    {
+     "text": "Job said, \"After my words, they spoke no more.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"My speech settled on them like dew.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "23"
+   ],
+   "scripture": "They waited for me as for rain and drank in my words like spring showers.",
+   "lines": [
+    {
+     "text": "Job said, \"They waited for me as for rain.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"They drank in my words like spring showers.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "24"
+   ],
+   "scripture": "If I smiled at them, they did not believe it; the light of my countenance was precious.",
+   "lines": [
+    {
+     "text": "Job said, \"If I smiled at them, they did not believe it.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Job said, \"The light of my countenance was precious.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "25"
+   ],
+   "scripture": "I chose their course and presided as chief. So I dwelt as a king among his troops, as a comforter of the mourners.",
+   "lines": [
+    {
+     "text": "Job said, \"I chose their course.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Job said, \"I presided as chief.\"",
+     "indices": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Job said, \"So I dwelt as a king among his troops.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Job said, \"I was like a comforter of the mourners.\"",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  }
+ ]
+}

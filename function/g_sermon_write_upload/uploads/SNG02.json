@@ -1,0 +1,728 @@
+{
+ "chapter_code": "SNG02",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1"
+   ],
+   "scripture": "I am a rose of Sharon, a lily of the valley.",
+   "lines": [
+    {
+     "text": "The woman says she is a rose of Sharon, a wide, flat land.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "She says, \"I am a lily of the valley.\"",
+     "indices": [
+      0,
+      1,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2"
+   ],
+   "scripture": "Like a lily among the thorns is my darling among the maidens.",
+   "lines": [
+    {
+     "text": "The man says, \"Like a lily among the thorns is my darling among the maidens.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "He means she stands out from the other young women as a lily stands out from thorns.",
+     "indices": [
+      8,
+      9,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "Like an apricot tree among the trees of the forest is my beloved among the young men. I delight to sit in his shade, and his fruit is sweet to my taste.",
+   "lines": [
+    {
+     "text": "The woman says, \"Like an apricot tree among the trees of the forest is my beloved among the young men.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "She says, \"I delight to sit in his shade.\"",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "She says, \"His fruit is sweet to my taste.\"",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "He has brought me to the house of wine, and his banner over me is love.",
+   "lines": [
+    {
+     "text": "The woman says, \"He has brought me to the house of wine.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "She says his banner, a flag held up high, over her is love.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "Sustain me with raisins; refresh me with apples, for I am faint with love.",
+   "lines": [
+    {
+     "text": "The woman asks him to sustain her, to give her strength, with raisins.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "She says, \"Refresh me with apples.\"",
+     "indices": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "She says she is faint, or weak, with love.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "His left hand is under my head, and his right arm embraces me.",
+   "lines": [
+    {
+     "text": "The woman says, \"His left hand is under my head.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "She says his right arm embraces her; it holds her close.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "O daughters of Jerusalem, I adjure you by the gazelles and does of the field: Do not arouse or awaken love until the time is right.",
+   "lines": [
+    {
+     "text": "The woman adjures, or solemnly charges, the daughters of Jerusalem by the gazelles and does, the deer of the field.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "She says, \"Do not arouse or awaken love until the time is right.\"",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "Listen! My beloved approaches. Look! Here he comes, leaping across the mountains, bounding over the hills.",
+   "lines": [
+    {
+     "text": "The woman says, \"Listen! My beloved approaches.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "She says, \"Look! Here he comes.\"",
+     "indices": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Her beloved comes leaping across the mountains.",
+     "indices": [
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "He comes bounding over the hills.",
+     "indices": [
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "My beloved is like a gazelle or a young stag. Look, he stands behind our wall, gazing through the windows, peering through the lattice.",
+   "lines": [
+    {
+     "text": "The woman says her beloved is like a gazelle or a young stag, a male deer.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "She says, \"Look, he stands behind our wall.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Her beloved is gazing through the windows.",
+     "indices": [
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "He is peering through the lattice, a window screen of crossed strips.",
+     "indices": [
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "My beloved calls to me, “Arise, my darling. Come away with me, my beautiful one.",
+   "lines": [
+    {
+     "text": "The woman says, \"My beloved calls to me.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "He calls, \"Arise, my darling.\"",
+     "indices": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "He calls, \"Come away with me, my beautiful one.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "For now the winter is past; the rain is over and gone.",
+   "lines": [
+    {
+     "text": "The man says, \"Now the winter is past.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "He says, \"The rain is over and gone.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "The flowers have appeared in the countryside; the season of singing has come, and the cooing of turtledoves is heard in our land.",
+   "lines": [
+    {
+     "text": "The man says, \"The flowers have appeared in the countryside.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "He says, \"The season of singing has come.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "He says the cooing of turtledoves, small doves, is heard in their land.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "The fig tree ripens its figs; the blossoming vines spread their fragrance. Arise, come away, my darling; come away with me, my beautiful one.”",
+   "lines": [
+    {
+     "text": "The man says, \"The fig tree ripens its figs.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "He says, \"The blossoming vines spread their fragrance.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "He says, \"Arise, come away, my darling.\"",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "He says, \"Come away with me, my beautiful one.\"",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "O my dove in the clefts of the rock, in the crevices of the cliff, let me see your face, let me hear your voice; for your voice is sweet, and your countenance is lovely.",
+   "lines": [
+    {
+     "text": "The man calls her his dove in the clefts, the cracks, of the rock.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "He calls her his dove in the crevices of the cliff.",
+     "indices": [
+      2,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "He says, \"Let me see your face.\"",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "He says, \"Let me hear your voice.\"",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "He says, \"Your voice is sweet.\"",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "He says her countenance, her face, is lovely.",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "Catch for us the foxes— the little foxes that ruin the vineyards— for our vineyards are in bloom.",
+   "lines": [
+    {
+     "text": "Someone says, \"Catch for us the foxes, the little foxes that ruin the vineyards.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Someone says their vineyards are in bloom; the vines have flowers.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "My beloved is mine and I am his; he pastures his flock among the lilies.",
+   "lines": [
+    {
+     "text": "The woman says, \"My beloved is mine.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "She says, \"I am his.\"",
+     "indices": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "She says, \"He pastures his flock among the lilies.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17"
+   ],
+   "scripture": "Before the day breaks and shadows flee, turn, my beloved, and be like a gazelle or a young stag on the mountains of Bether.",
+   "lines": [
+    {
+     "text": "The woman speaks of the time before the day breaks and the shadows flee.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "She says, \"Turn, my beloved, and be like a gazelle or a young stag.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "She asks him to be like a stag on the mountains of Bether, a range of hills.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  }
+ ]
+}

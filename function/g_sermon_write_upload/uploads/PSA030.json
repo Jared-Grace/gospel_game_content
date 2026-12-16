@@ -120,12 +120,6 @@
    "scripture": "O LORD, You pulled me up from Sheol; You spared me from descending into the Pit.",
    "lines": [
     {
-     "text": "Sheol is the place of the dead.",
-     "indices": [
-      7
-     ]
-    },
-    {
      "text": "The LORD pulled David up from Sheol.",
      "indices": [
       0,
@@ -136,12 +130,6 @@
       5,
       6,
       7
-     ]
-    },
-    {
-     "text": "The Pit is the grave.",
-     "indices": [
-      15
      ]
     },
     {
@@ -165,12 +153,6 @@
    ],
    "scripture": "Sing to the LORD, O you His saints, and praise His holy name.",
    "lines": [
-    {
-     "text": "Saints are God's holy people.",
-     "indices": [
-      7
-     ]
-    },
     {
      "text": "Sing to the LORD, O you His saints.",
      "indices": [
@@ -203,7 +185,7 @@
    "scripture": "For His anger is fleeting, but His favor lasts a lifetime. Weeping may stay the night, but joy comes in the morning.",
    "lines": [
     {
-     "text": "His anger is fleeting, it passes quickly.",
+     "text": "The LORD's anger is fleeting; it passes quickly.",
      "indices": [
       0,
       1,
@@ -429,13 +411,7 @@
      ]
     },
     {
-     "text": "Sackcloth is rough cloth worn to show sorrow.",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "The LORD peeled off David's sackcloth and clothed him with joy.",
+     "text": "The LORD peeled off David's sackcloth, rough cloth worn in sorrow, and clothed him with joy.",
      "indices": [
       6,
       7,

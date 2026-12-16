@@ -59,7 +59,7 @@
    "scripture": "For He has founded it upon the seas and established it upon the waters.",
    "lines": [
     {
-     "text": "He has founded it upon the seas.",
+     "text": "The LORD has founded the earth upon the seas.",
      "indices": [
       0,
       1,
@@ -174,7 +174,7 @@
    "scripture": "He will receive blessing from the LORD and vindication from the God of his salvation.",
    "lines": [
     {
-     "text": "He will receive blessing from the LORD.",
+     "text": "The one with clean hands will receive blessing from the LORD.",
      "indices": [
       0,
       1,
@@ -186,7 +186,7 @@
      ]
     },
     {
-     "text": "He will receive vindication from the God of his salvation.",
+     "text": "He will receive vindication, being shown right, from the God of his salvation.",
      "indices": [
       7,
       8,
@@ -208,7 +208,7 @@
    "scripture": "Such is the generation of those who seek Him, who seek Your face, O God of Jacob. Selah Lift up your heads, O gates! Be lifted up, O ancient doors, that the King of Glory may enter!",
    "lines": [
     {
-     "text": "Such is the generation of those who seek Him.",
+     "text": "Such is the generation of those who seek the LORD.",
      "indices": [
       0,
       1,
@@ -231,12 +231,7 @@
       13,
       14,
       15,
-      16
-     ]
-    },
-    {
-     "text": "Selah marks a pause in the song.",
-     "indices": [
+      16,
       17
      ]
     },
@@ -376,13 +371,7 @@
      ]
     },
     {
-     "text": "Hosts means armies, the armies of heaven.",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "The LORD of Hosts is the King of Glory.",
+     "text": "The LORD of Hosts, the armies of heaven, is the King of Glory.",
      "indices": [
       7,
       8,

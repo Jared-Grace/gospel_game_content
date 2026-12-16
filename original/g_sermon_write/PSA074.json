@@ -8,12 +8,6 @@
    "scripture": "A Maskil of Asaph.",
    "lines": [
     {
-     "text": "A Maskil is a kind of psalm, perhaps a teaching song.",
-     "indices": [
-      1
-     ]
-    },
-    {
      "text": "This is a Maskil of Asaph.",
      "indices": [
       0,
@@ -31,7 +25,7 @@
    "scripture": "Why have You rejected us forever, O God? Why does Your anger smolder against the sheep of Your pasture?",
    "lines": [
     {
-     "text": "Asaph asked God why He has rejected us forever.",
+     "text": "Asaph asked God why He has rejected His people forever.",
      "indices": [
       0,
       1,
@@ -44,36 +38,19 @@
      ]
     },
     {
-     "text": "A pasture is grassy land where sheep eat.",
-     "indices": [
-      18
-     ]
-    },
-    {
-     "text": "We are the sheep of God's pasture.",
-     "indices": [
-      14,
-      15,
-      16,
-      17,
-      18
-     ]
-    },
-    {
-     "text": "To smolder is to burn slowly with smoke.",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "Asaph asked why God's anger smolders against us.",
+     "text": "Asaph asked why God's anger smolders, burns slowly, against the sheep of His pasture.",
      "indices": [
       8,
       9,
       10,
       11,
       12,
-      13
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
      ]
     }
    ]
@@ -84,12 +61,6 @@
    ],
    "scripture": "Remember Your congregation, which You purchased long ago and redeemed as the tribe of Your inheritance— Mount Zion where You dwell.",
    "lines": [
-    {
-     "text": "A congregation is a gathering of God's people.",
-     "indices": [
-      2
-     ]
-    },
     {
      "text": "Asaph asked God to remember His congregation.",
      "indices": [
@@ -176,12 +147,6 @@
    "scripture": "Your foes have roared within Your meeting place; they have unfurled their banners as signs, like men wielding axes in a thicket of trees and smashing all the carvings with hatchets and picks.",
    "lines": [
     {
-     "text": "Foes are enemies.",
-     "indices": [
-      1
-     ]
-    },
-    {
      "text": "God's foes have roared within His meeting place.",
      "indices": [
       0,
@@ -192,12 +157,6 @@
       5,
       6,
       7
-     ]
-    },
-    {
-     "text": "A banner is a flag.",
-     "indices": [
-      12
      ]
     },
     {
@@ -213,13 +172,7 @@
      ]
     },
     {
-     "text": "A thicket is a thick group of trees.",
-     "indices": [
-      21
-     ]
-    },
-    {
-     "text": "They are like men wielding axes in a thicket of trees.",
+     "text": "They are like men wielding axes in a thicket, a thick group, of trees.",
      "indices": [
       15,
       16,
@@ -268,13 +221,7 @@
      ]
     },
     {
-     "text": "To defile is to make dirty and unholy.",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "They have defiled the dwelling place of God's Name.",
+     "text": "They have defiled the dwelling place of God's Name, making it unholy.",
      "indices": [
       8,
       9,
@@ -349,12 +296,6 @@
      ]
     },
     {
-     "text": "A prophet is one who speaks for God.",
-     "indices": [
-      13
-     ]
-    },
-    {
      "text": "There is no longer any prophet.",
      "indices": [
       8,
@@ -389,12 +330,6 @@
    "scripture": "How long, O God, will the enemy taunt You? Will the foe revile Your name forever?",
    "lines": [
     {
-     "text": "To taunt is to mock.",
-     "indices": [
-      7
-     ]
-    },
-    {
      "text": "Asaph asked God how long the enemy will taunt Him.",
      "indices": [
       0,
@@ -406,12 +341,6 @@
       6,
       7,
       8
-     ]
-    },
-    {
-     "text": "To revile is to speak hateful words.",
-     "indices": [
-      12
      ]
     },
     {
@@ -526,13 +455,7 @@
      ]
     },
     {
-     "text": "Leviathan is a great sea monster.",
-     "indices": [
-      22
-     ]
-    },
-    {
-     "text": "God crushed the heads of Leviathan.",
+     "text": "God crushed the heads of Leviathan, a great sea monster.",
      "indices": [
       17,
       18,
@@ -682,13 +605,7 @@
      ]
     },
     {
-     "text": "To spurn is to reject with contempt.",
-     "indices": [
-      14
-     ]
-    },
-    {
-     "text": "A foolish people has spurned God's name.",
+     "text": "A foolish people has spurned God's name, rejecting it with contempt.",
      "indices": [
       9,
       10,
@@ -709,14 +626,7 @@
    "scripture": "Do not deliver the soul of Your dove to beasts; do not forget the lives of Your afflicted forever.",
    "lines": [
     {
-     "text": "God's dove is His people.",
-     "indices": [
-      6,
-      7
-     ]
-    },
-    {
-     "text": "Asaph asked God not to deliver the soul of His dove to beasts.",
+     "text": "Asaph asked God not to deliver the soul of His dove, His people, to beasts.",
      "indices": [
       0,
       1,
@@ -728,12 +638,6 @@
       7,
       8,
       9
-     ]
-    },
-    {
-     "text": "The afflicted are people who suffer.",
-     "indices": [
-      17
      ]
     },
     {
@@ -758,12 +662,6 @@
    ],
    "scripture": "Consider Your covenant, for haunts of violence fill the dark places of the land.",
    "lines": [
-    {
-     "text": "A covenant is a binding agreement.",
-     "indices": [
-      2
-     ]
-    },
     {
      "text": "Asaph asked God to consider His covenant.",
      "indices": [
@@ -796,12 +694,6 @@
    ],
    "scripture": "Do not let the oppressed retreat in shame; may the poor and needy praise Your name.",
    "lines": [
-    {
-     "text": "The oppressed are people crushed by cruel power.",
-     "indices": [
-      4
-     ]
-    },
     {
      "text": "Asaph asked God not to let the oppressed retreat in shame.",
      "indices": [
@@ -854,8 +746,10 @@
      ]
     },
     {
-     "text": "The fool mocks God all day long.",
+     "text": "Asaph asked God to remember how the fool mocks Him all day long.",
      "indices": [
+      7,
+      8,
       9,
       10,
       11,
@@ -863,13 +757,6 @@
       13,
       14,
       15
-     ]
-    },
-    {
-     "text": "Asaph asked God to remember this.",
-     "indices": [
-      7,
-      8
      ]
     }
    ]
@@ -881,19 +768,7 @@
    "scripture": "Do not disregard the clamor of Your adversaries, the uproar of Your enemies that ascends continually.",
    "lines": [
     {
-     "text": "Adversaries are enemies.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "A clamor is loud shouting.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "Asaph asked God not to disregard the clamor of His adversaries.",
+     "text": "Asaph asked God not to disregard the clamor, the loud shouting, of His adversaries.",
      "indices": [
       0,
       1,

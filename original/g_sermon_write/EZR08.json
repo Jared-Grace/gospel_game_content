@@ -1,0 +1,1473 @@
+{
+ "chapter_code": "EZR08",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14"
+   ],
+   "scripture": "These are the family heads and genealogical records of those who returned with me from Babylon during the reign of King Artaxerxes: from the descendants of Phinehas, Gershom; from the descendants of Ithamar, Daniel; from the descendants of David, Hattush of the descendants of Shecaniah; from the descendants of Parosh, Zechariah, and with him were registered 150 men; from the descendants of Pahath-Moab, Eliehoenai son of Zerahiah, and with him 200 men; from the descendants of Zattu, Shecaniah son of Jahaziel, and with him 300 men; from the descendants of Adin, Ebed son of Jonathan, and with him 50 men; from the descendants of Elam, Jeshaiah son of Athaliah, and with him 70 men; from the descendants of Shephatiah, Zebadiah son of Michael, and with him 80 men; from the descendants of Joab, Obadiah son of Jehiel, and with him 218 men; from the descendants of Bani, Shelomith son of Josiphiah, and with him 160 men; from the descendants of Bebai, Zechariah son of Bebai, and with him 28 men; from the descendants of Azgad, Johanan son of Hakkatan, and with him 110 men; from the later descendants of Adonikam, these were their names: Eliphelet, Jeiel, and Shemaiah, and with them 60 men; and from the descendants of Bigvai, both Uthai and Zaccur, and with them 70 men.",
+   "lines": [
+    {
+     "text": "Here are the family heads who came back from Babylon with Ezra.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "They came during the reign of King Artaxerxes.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Here are their family records.",
+     "indices": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "From the descendants of Phinehas came Gershom.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "From the descendants of Ithamar came Daniel.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "From the descendants of David came Hattush, of the descendants of Shecaniah.",
+     "indices": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+     ]
+    },
+    {
+     "text": "From the descendants of Parosh came Zechariah, and 150 men were listed with him.",
+     "indices": [
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+     ]
+    },
+    {
+     "text": "From the descendants of Pahath-moab came Eliehoenai son of Zerahiah, with 200 men.",
+     "indices": [
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72
+     ]
+    },
+    {
+     "text": "From the descendants of Zattu came Shecaniah son of Jahaziel, with 300 men.",
+     "indices": [
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86
+     ]
+    },
+    {
+     "text": "From the descendants of Adin came Ebed son of Jonathan, with 50 men.",
+     "indices": [
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+     ]
+    },
+    {
+     "text": "From the descendants of Elam came Jeshaiah son of Athaliah, with 70 men.",
+     "indices": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114
+     ]
+    },
+    {
+     "text": "From the descendants of Shephatiah came Zebadiah son of Michael, with 80 men.",
+     "indices": [
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128
+     ]
+    },
+    {
+     "text": "From the descendants of Joab came Obadiah son of Jehiel, with 218 men.",
+     "indices": [
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142
+     ]
+    },
+    {
+     "text": "From the descendants of Bani came Shelomith son of Josiphiah, with 160 men.",
+     "indices": [
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156
+     ]
+    },
+    {
+     "text": "From the descendants of Bebai came Zechariah son of Bebai, with 28 men.",
+     "indices": [
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170
+     ]
+    },
+    {
+     "text": "From the descendants of Azgad came Johanan son of Hakkatan, with 110 men.",
+     "indices": [
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184
+     ]
+    },
+    {
+     "text": "From the later descendants of Adonikam came Eliphelet, Jeiel and Shemaiah, with 60 men.",
+     "indices": [
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203
+     ]
+    },
+    {
+     "text": "From the descendants of Bigvai came Uthai and Zaccur, with 70 men.",
+     "indices": [
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "Now I assembled these exiles at the canal that flows to Ahava, and we camped there three days. And when I searched among the people and priests, I found no Levites there.",
+   "lines": [
+    {
+     "text": "Ezra gathered these exiles at the canal that flows to Ahava.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "They camped there three days.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Ezra looked among the people and priests.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "Ezra found no Levites there.",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "Then I summoned the leaders: Eliezer, Ariel, Shemaiah, Elnathan, Jarib, Elnathan, Nathan, Zechariah, and Meshullam, as well as the teachers Joiarib and Elnathan.",
+   "lines": [
+    {
+     "text": "Then Ezra called for the leaders.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "He called Eliezer, Ariel and Shemaiah.",
+     "indices": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "He called Elnathan, Jarib and Elnathan.",
+     "indices": [
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "He called Nathan, Zechariah and Meshullam.",
+     "indices": [
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "He also called the teachers Joiarib and Elnathan.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17",
+    "18",
+    "19"
+   ],
+   "scripture": "And I sent them to Iddo, the leader at Casiphia, with a message for him and his kinsmen, the temple servants at Casiphia, that they should bring to us ministers for the house of our God. 18 And since the gracious hand of our God was upon us, they brought us Sherebiah—a man of insight from the descendants of Mahli son of Levi, the son of Israel—along with his sons and brothers, men; also Hashabiah, together with Jeshaiah, from the descendants of Merari, and his brothers and their sons, 20 men.",
+   "lines": [
+    {
+     "text": "Ezra sent them to Iddo, the leader at Casiphia.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Iddo's relatives were temple servants at Casiphia.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Ezra sent a message to Iddo and his relatives.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Ezra asked them to bring servants for the house of God.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    },
+    {
+     "text": "The kind hand of God was on them.",
+     "indices": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+     ]
+    },
+    {
+     "text": "So they brought Sherebiah, a wise man.",
+     "indices": [
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+     ]
+    },
+    {
+     "text": "Sherebiah came from the descendants of Mahli son of Levi, son of Israel.",
+     "indices": [
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67
+     ]
+    },
+    {
+     "text": "Sherebiah came with his sons and brothers, 18 men.",
+     "indices": [
+      36,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74
+     ]
+    },
+    {
+     "text": "Hashabiah and Jeshaiah came from the descendants of Merari.",
+     "indices": [
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84
+     ]
+    },
+    {
+     "text": "Their brothers and their sons came too, 20 men.",
+     "indices": [
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "20"
+   ],
+   "scripture": "They also brought 220 of the temple servants, all designated by name. David and the officials had appointed them to assist the Levites.",
+   "lines": [
+    {
+     "text": "They also brought 220 temple servants.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Each one was listed by name.",
+     "indices": [
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "David and the officials had set these servants to help the Levites.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "21"
+   ],
+   "scripture": "And there by the Ahava Canal I proclaimed a fast, so that we might humble ourselves before our God and ask Him for a safe journey for us and our children, with all our possessions.",
+   "lines": [
+    {
+     "text": "There by the Ahava Canal, Ezra called for a fast, a time of going without food to pray.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "They fasted to humble themselves before God.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "They asked God for a safe journey for them and their children and all they owned.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "22"
+   ],
+   "scripture": "For I was ashamed to ask the king for an escort of soldiers and horsemen to protect us from our enemies on the road, since we had told him, “The hand of our God is gracious to all who seek Him, but His great anger is against all who forsake Him.”",
+   "lines": [
+    {
+     "text": "Ezra was ashamed to ask the king for soldiers and horsemen as an escort.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Soldiers could have protected them from enemies on the road.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "He was ashamed because they had told the king something.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "They had said, \"The hand of our God is kind to all who seek Him.\"",
+     "indices": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+     ]
+    },
+    {
+     "text": "They had said, \"But His great anger is against all who forsake Him.\" To forsake is to turn away from.",
+     "indices": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "23"
+   ],
+   "scripture": "So we fasted and petitioned our God about this, and He granted our request.",
+   "lines": [
+    {
+     "text": "So they fasted and asked God about this.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "God answered their prayer.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "24",
+    "25"
+   ],
+   "scripture": "Then I set apart twelve of the leading priests, together with Sherebiah, Hashabiah, and ten of their brothers, and I weighed out to them the contribution of silver and gold and the articles that the king, his counselors, his leaders, and all the Israelites there had offered for the house of our God.",
+   "lines": [
+    {
+     "text": "Then Ezra chose twelve of the leading priests.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Ezra chose Sherebiah, Hashabiah and ten of their brothers with them.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Ezra weighed out to them the gift of silver and gold and the articles.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "The king, his counselors, his leaders and all the Israelites there had given them for the house of God.",
+     "indices": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "26",
+    "27"
+   ],
+   "scripture": "I weighed out into their hands 650 talents of silver, articles of silver weighing 100 talents, 100 talents of gold, 20 gold bowls valued at 1,000 darics, and two articles of fine polished bronze, as precious as gold.",
+   "lines": [
+    {
+     "text": "Ezra weighed out into their hands 650 talents of silver.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "He weighed out silver articles weighing 100 talents.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "He weighed out 100 talents of gold.",
+     "indices": [
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "He weighed out 20 gold bowls worth 1,000 darics.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "He weighed out two articles of fine shiny bronze, as precious as gold.",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "28"
+   ],
+   "scripture": "Then I told them, “You are holy to the LORD, and these articles are holy. The silver and gold are a freewill offering to the LORD, the God of your fathers.",
+   "lines": [
+    {
+     "text": "Then Ezra told them, \"You are holy to the LORD.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Ezra said, \"These articles are holy.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Ezra said, \"The silver and gold are a freewill offering to the LORD, the God of your fathers.\"",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "29"
+   ],
+   "scripture": "Guard them carefully until you weigh them out in the chambers of the house of the LORD in Jerusalem before the leading priests, Levites, and heads of the Israelite families.”",
+   "lines": [
+    {
+     "text": "Ezra said, \"Guard them carefully.\"",
+     "indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Ezra said, \"Weigh them out in the rooms of the house of the LORD in Jerusalem.\"",
+     "indices": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Ezra said, \"Weigh them before the leading priests, the Levites and the family heads of Israel.\"",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "30"
+   ],
+   "scripture": "So the priests and Levites took charge of the silver and gold and sacred articles that had been weighed out to be taken to the house of our God in Jerusalem.",
+   "lines": [
+    {
+     "text": "So the priests and Levites took charge of the silver, gold and holy articles.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "These had been weighed out to be taken to the house of God in Jerusalem.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "31"
+   ],
+   "scripture": "On the twelfth day of the first month we set out from the Ahava Canal to go to Jerusalem, and the hand of our God was upon us to protect us from the hands of the enemies and bandits along the way.",
+   "lines": [
+    {
+     "text": "On the twelfth day of the first month, they left the Ahava Canal to go to Jerusalem.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "The hand of God was on them.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "God kept them safe from enemies and bandits along the way.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "32"
+   ],
+   "scripture": "So we arrived at Jerusalem and rested there for three days.",
+   "lines": [
+    {
+     "text": "They arrived at Jerusalem.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "They rested there three days.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "33"
+   ],
+   "scripture": "On the fourth day, in the house of our God, we weighed out the silver and gold and sacred articles into the hand of Meremoth son of Uriah, the priest. Eleazar son of Phinehas was with him, along with the Levites Jozabad son of Jeshua and Noadiah son of Binnui.",
+   "lines": [
+    {
+     "text": "On the fourth day, in the house of God, they weighed out the silver, gold and holy articles.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "They gave them into the hand of Meremoth son of Uriah, the priest.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Eleazar son of Phinehas was with Meremoth.",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "text": "The Levites Jozabad son of Jeshua and Noadiah son of Binnui were with them.",
+     "indices": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "34"
+   ],
+   "scripture": "Everything was verified by number and weight, and the total weight was recorded at that time.",
+   "lines": [
+    {
+     "text": "Everything was checked by number and weight.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "The total weight was written down at that time.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "35"
+   ],
+   "scripture": "Then the exiles who had returned from captivity sacrificed burnt offerings to the God of Israel: 12 bulls for all Israel, 96 rams, 77 lambs, and a sin offering of 12 male goats. All this was a burnt offering to the LORD.",
+   "lines": [
+    {
+     "text": "Then the exiles who had come back from captivity offered burnt offerings to the God of Israel.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "They offered 12 bulls for all Israel.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "They offered 96 rams and 77 lambs.",
+     "indices": [
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "They offered 12 male goats as a sin offering.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "All this was a burnt offering to the LORD.",
+     "indices": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "36"
+   ],
+   "scripture": "They also delivered the king’s edicts to the royal satraps and governors of the region west of the Euphrates, who proceeded to assist the people and the house of God.",
+   "lines": [
+    {
+     "text": "They gave the king's edicts, his written orders, to his satraps and governors.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "These satraps, rulers over large parts of the kingdom, ruled west of the Euphrates.",
+     "indices": [
+      9,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Then these rulers helped the people and the house of God.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -15,7 +15,7 @@
      ]
     },
     {
-     "text": "It is a psalm of the sons of Korah, a family of temple singers.",
+     "text": "It is a psalm of the sons of Korah.",
      "indices": [
       2,
       3,
@@ -76,12 +76,6 @@
    "scripture": "Beautiful in loftiness, the joy of all the earth, like the peaks of Zaphon is Mount Zion, the city of the great King.",
    "lines": [
     {
-     "text": "Zion is the hill where Jerusalem stands.",
-     "indices": [
-      16
-     ]
-    },
-    {
      "text": "Mount Zion is the city of the great King.",
      "indices": [
       15,
@@ -114,13 +108,7 @@
      ]
     },
     {
-     "text": "Zaphon is a high mountain in the north.",
-     "indices": [
-      13
-     ]
-    },
-    {
-     "text": "Mount Zion is like the peaks of Zaphon.",
+     "text": "Mount Zion is like the peaks of Zaphon, a high mountain in the north.",
      "indices": [
       9,
       10,
@@ -139,13 +127,7 @@
    "scripture": "God is in her citadels; He has shown Himself to be a fortress.",
    "lines": [
     {
-     "text": "Citadels are strong towers.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "God is in the city's citadels.",
+     "text": "God is in the city's citadels, its strong towers.",
      "indices": [
       0,
       1,
@@ -258,13 +240,7 @@
    "scripture": "With a wind from the east You wrecked the ships of Tarshish.",
    "lines": [
     {
-     "text": "Tarshish was a far port with great ships.",
-     "indices": [
-      11
-     ]
-    },
-    {
-     "text": "With a wind from the east God wrecked the ships of Tarshish.",
+     "text": "God sent a wind from the east.",
      "indices": [
       0,
       1,
@@ -272,7 +248,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "With it God wrecked the ships of Tarshish, a far port with great ships.",
+     "indices": [
       7,
       8,
       9,
@@ -332,20 +313,9 @@
      ]
     },
     {
-     "text": "Selah is a pause in the song.",
+     "text": "After a Selah, the psalmist says that within God's temple we contemplate, think deeply about, His loving devotion.",
      "indices": [
-      27
-     ]
-    },
-    {
-     "text": "To contemplate is to think deeply about.",
-     "indices": [
-      34
-     ]
-    },
-    {
-     "text": "Within God's temple we contemplate His loving devotion.",
-     "indices": [
+      27,
       28,
       29,
       30,
@@ -425,7 +395,7 @@
      ]
     },
     {
-     "text": "The daughters of Judah rejoice because of God's judgments.",
+     "text": "The daughters of Judah, the towns around Jerusalem, rejoice because of God's judgments.",
      "indices": [
       4,
       5,
@@ -467,13 +437,7 @@
      ]
     },
     {
-     "text": "Ramparts are the city's walls.",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "Consider her ramparts.",
+     "text": "Consider her ramparts, the city's walls.",
      "indices": [
       8,
       9,

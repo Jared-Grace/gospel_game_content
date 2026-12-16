@@ -8,7 +8,7 @@
    "scripture": "For the choirmaster. A Psalm of the sons of Korah.",
    "lines": [
     {
-     "text": "This is a psalm of the sons of Korah, a family of temple singers.",
+     "text": "This is a psalm of the sons of Korah.",
      "indices": [
       3,
       4,
@@ -20,7 +20,7 @@
      ]
     },
     {
-     "text": "It was given to the choirmaster, the leader of the singers.",
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
@@ -47,7 +47,7 @@
      ]
     },
     {
-     "text": "Shout to God with a voice of triumph, of victory.",
+     "text": "Shout to God with a voice of triumph.",
      "indices": [
       6,
       7,
@@ -100,12 +100,6 @@
    "scripture": "He subdues nations beneath us, and peoples under our feet.",
    "lines": [
     {
-     "text": "To subdue is to bring under control.",
-     "indices": [
-      1
-     ]
-    },
-    {
      "text": "The LORD subdues nations beneath us.",
      "indices": [
       0,
@@ -135,12 +129,6 @@
    "scripture": "He chooses our inheritance for us, the pride of Jacob, whom He loves. Selah God has ascended amid shouts of joy, the LORD with the sound of the horn.",
    "lines": [
     {
-     "text": "An inheritance is what is given to someone as their own.",
-     "indices": [
-      3
-     ]
-    },
-    {
      "text": "God chooses our inheritance for us.",
      "indices": [
       0,
@@ -149,12 +137,6 @@
       3,
       4,
       5
-     ]
-    },
-    {
-     "text": "Jacob is another name for Israel.",
-     "indices": [
-      9
      ]
     },
     {
@@ -175,14 +157,9 @@
      ]
     },
     {
-     "text": "Selah is a pause in the song.",
+     "text": "After a Selah, the psalmist says God has ascended amid shouts of joy.",
      "indices": [
-      13
-     ]
-    },
-    {
-     "text": "God has ascended, gone up, amid shouts of joy.",
-     "indices": [
+      13,
       14,
       15,
       16,
@@ -193,7 +170,7 @@
      ]
     },
     {
-     "text": "The LORD has gone up with the sound of the horn.",
+     "text": "The LORD has gone up with the sound of the horn, a ram's horn trumpet.",
      "indices": [
       21,
       22,
@@ -258,7 +235,7 @@
      ]
     },
     {
-     "text": "Sing profound, deep, praises to God.",
+     "text": "Sing profound, deep, praises to Him.",
      "indices": [
       8,
       9,
@@ -306,13 +283,7 @@
    "scripture": "The nobles of the nations have assembled as the people of the God of Abraham; for the shields of the earth belong to God; He is highly exalted.",
    "lines": [
     {
-     "text": "Nobles are leaders of high rank.",
-     "indices": [
-      1
-     ]
-    },
-    {
-     "text": "The nobles of the nations have assembled as the people of the God of Abraham.",
+     "text": "The nobles, leaders of high rank, have assembled as the people of the God of Abraham.",
      "indices": [
       0,
       1,

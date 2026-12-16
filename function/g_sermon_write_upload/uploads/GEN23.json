@@ -1,0 +1,809 @@
+{
+ "chapter_code": "GEN23",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1"
+   ],
+   "scripture": "Now Sarah lived to be 127 years old.",
+   "lines": [
+    {
+     "text": "Sarah lived to be 127 years old.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2"
+   ],
+   "scripture": "She died in Kiriath-arba (that is, Hebron) in the land of Canaan, and Abraham went out to mourn and to weep for her.",
+   "lines": [
+    {
+     "text": "Sarah died in Kiriath-arba, which is Hebron, in the land of Canaan.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Abraham went to mourn for Sarah, showing deep sadness at her death.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "Abraham went to weep for Sarah.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3",
+    "4"
+   ],
+   "scripture": "Then Abraham got up from beside his dead wife and said to the Hittites, “I am a foreigner and an outsider among you. Give me a burial site among you so that I can bury my dead.”",
+   "lines": [
+    {
+     "text": "Abraham got up from beside his dead wife.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Abraham spoke to the Hittites, the people who lived there.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Abraham said, \"I am a foreigner and an outsider among you.\"",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Abraham asked for a burial site, a place to bury his dead.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5",
+    "6"
+   ],
+   "scripture": "The Hittites replied to Abraham, “Listen to us, sir. You are God’s chosen one among us. Bury your dead in the finest of our tombs. None of us will withhold his tomb for burying your dead.”",
+   "lines": [
+    {
+     "text": "The Hittites replied to Abraham, \"Listen to us, sir.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "They said, \"You are God's chosen one among us.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "They told Abraham to bury his dead in the finest of their tombs, the places where dead bodies are laid.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "They said none of them would keep back his tomb from Abraham.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "Then Abraham rose and bowed down before the people of the land, the Hittites.",
+   "lines": [
+    {
+     "text": "Abraham rose and bowed down before the Hittites, the people of the land.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8",
+    "9"
+   ],
+   "scripture": "“If you are willing for me to bury my dead,” he said to them, “listen to me, and approach Ephron son of Zohar on my behalf to sell me the cave of Machpelah that belongs to him; it is at the end of his field. Let him sell it to me in your presence for full price, so that I may have a burial site.”",
+   "lines": [
+    {
+     "text": "Abraham asked if they were willing for him to bury his dead.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Ephron son of Zohar owned a cave called Machpelah.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "text": "The cave was at the end of Ephron's field.",
+     "indices": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+     ]
+    },
+    {
+     "text": "Abraham asked them to speak to Ephron for him.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "Abraham wanted Ephron to sell him the cave.",
+     "indices": [
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "Abraham wanted to pay full price in front of them.",
+     "indices": [
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56
+     ]
+    },
+    {
+     "text": "Then Abraham would have a burial site.",
+     "indices": [
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10",
+    "11"
+   ],
+   "scripture": "Now Ephron was sitting among the sons of Heth. So in the presence of all the Hittites who had come to the gate of his city, Ephron the Hittite answered Abraham, “No, my lord. Listen to me. I give you the field, and I give you the cave that is in it. I give it to you in the presence of my people. Bury your dead.”",
+   "lines": [
+    {
+     "text": "Ephron was sitting among the sons of Heth, the Hittites.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "All the Hittites who had come to the city gate were there.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "Ephron the Hittite answered Abraham, \"No, my lord. Listen to me.\"",
+     "indices": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "text": "Ephron said, \"I give you the field.\"",
+     "indices": [
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    },
+    {
+     "text": "Ephron said, \"I give you the cave that is in it.\"",
+     "indices": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+     ]
+    },
+    {
+     "text": "Ephron said he gave it in front of his people.",
+     "indices": [
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62
+     ]
+    },
+    {
+     "text": "Ephron said, \"Bury your dead.\"",
+     "indices": [
+      63,
+      64,
+      65
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12",
+    "13"
+   ],
+   "scripture": "Again Abraham bowed down before the people of the land and said to Ephron in their presence, “If you will please listen to me, I will pay you the price of the field. Accept it from me, so that I may bury my dead there.”",
+   "lines": [
+    {
+     "text": "Again Abraham bowed down before the people of the land.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Abraham spoke to Ephron in front of them.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Abraham said, \"I will pay you the price of the field.\"",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "Abraham asked Ephron to accept the money from him.",
+     "indices": [
+      33,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "text": "Then Abraham could bury his dead there.",
+     "indices": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14",
+    "15"
+   ],
+   "scripture": "Ephron answered Abraham, “Listen to me, my lord. The land is worth four hundred shekels of silver, but what is that between you and me? Bury your dead.”",
+   "lines": [
+    {
+     "text": "Ephron answered Abraham, \"Listen to me, my lord.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Ephron said the land was worth four hundred shekels of silver, a shekel being a weight of silver used as money.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Ephron asked, \"But what is that between you and me?\"",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Ephron said, \"Bury your dead.\"",
+     "indices": [
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "Abraham agreed to Ephron’s terms and weighed out for him the price he had named in the hearing of the Hittites: four hundred shekels of silver, according to the standard of the merchants.",
+   "lines": [
+    {
+     "text": "Abraham agreed to Ephron's terms.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Abraham weighed out the price Ephron had named, while the Hittites heard.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "Abraham paid four hundred shekels of silver.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "The silver was weighed by the standard measure of the merchants, the people who buy and sell.",
+     "indices": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17",
+    "18"
+   ],
+   "scripture": "So Ephron’s field at Machpelah near Mamre, the cave that was in it, and all the trees within the boundaries of the field were deeded over to Abraham’s possession in the presence of all the Hittites who had come to the gate of his city.",
+   "lines": [
+    {
+     "text": "Ephron's field at Machpelah, near Mamre, became Abraham's.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "The cave in the field became Abraham's.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "All the trees within the field's borders became Abraham's.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "This was done in front of all the Hittites at the gate of the city.",
+     "indices": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19"
+   ],
+   "scripture": "After this, Abraham buried his wife Sarah in the cave of the field at Machpelah near Mamre (that is, Hebron) in the land of Canaan.",
+   "lines": [
+    {
+     "text": "After this, Abraham buried his wife Sarah.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Abraham buried Sarah in the cave of the field at Machpelah.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "The cave was near Mamre, which is Hebron, in the land of Canaan.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "20"
+   ],
+   "scripture": "So the field and its cave were deeded by the Hittites to Abraham as a burial site.",
+   "lines": [
+    {
+     "text": "So the Hittites gave the field and its cave to Abraham.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "The field and cave became Abraham's burial site.",
+     "indices": [
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  }
+ ]
+}

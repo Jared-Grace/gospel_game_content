@@ -8,7 +8,7 @@
    "scripture": "Of Solomon.",
    "lines": [
     {
-     "text": "This is a psalm of Solomon.",
+     "text": "This is a psalm of Solomon, the son of David who became king after him.",
      "indices": [
       0,
       1
@@ -23,13 +23,7 @@
    "scripture": "Endow the king with Your justice, O God, and the son of the king with Your righteousness.",
    "lines": [
     {
-     "text": "To endow is to give a gift that stays.",
-     "indices": [
-      0
-     ]
-    },
-    {
-     "text": "Solomon asked God to endow the king with His justice.",
+     "text": "Solomon asked God to endow the king with His justice, giving it as a gift that stays.",
      "indices": [
       0,
       1,
@@ -73,12 +67,6 @@
       4,
       5,
       6
-     ]
-    },
-    {
-     "text": "The afflicted are people who suffer.",
-     "indices": [
-      9
      ]
     },
     {
@@ -131,12 +119,6 @@
    "scripture": "May he vindicate the afflicted among the people; may he save the children of the needy and crush the oppressor.",
    "lines": [
     {
-     "text": "To vindicate is to defend someone and show they are right.",
-     "indices": [
-      2
-     ]
-    },
-    {
      "text": "May the king vindicate the afflicted among the people.",
      "indices": [
       0,
@@ -160,12 +142,6 @@
       13,
       14,
       15
-     ]
-    },
-    {
-     "text": "An oppressor is one who crushes others with cruel power.",
-     "indices": [
-      19
      ]
     },
     {
@@ -264,12 +240,6 @@
    "scripture": "May the righteous flourish in his days and prosperity abound, until the moon is no more.",
    "lines": [
     {
-     "text": "To flourish is to grow well and do well.",
-     "indices": [
-      3
-     ]
-    },
-    {
      "text": "May the righteous flourish in the king's days.",
      "indices": [
       0,
@@ -279,12 +249,6 @@
       4,
       5,
       6
-     ]
-    },
-    {
-     "text": "Prosperity is a good and full life.",
-     "indices": [
-      8
      ]
     },
     {
@@ -322,13 +286,7 @@
      ]
     },
     {
-     "text": "The Euphrates is a great river.",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "May he rule from the Euphrates to the ends of the earth.",
+     "text": "May he rule from the Euphrates, a great river, to the ends of the earth.",
      "indices": [
       7,
       8,
@@ -351,13 +309,7 @@
    "scripture": "May the nomads bow before him, and his enemies lick the dust.",
    "lines": [
     {
-     "text": "Nomads are people who move from place to place.",
-     "indices": [
-      2
-     ]
-    },
-    {
-     "text": "May the nomads bow before the king.",
+     "text": "May the nomads, people who move from place to place, bow before the king.",
      "indices": [
       0,
       1,
@@ -387,21 +339,7 @@
    "scripture": "May the kings of Tarshish and distant shores bring tribute; may the kings of Sheba and Seba offer gifts.",
    "lines": [
     {
-     "text": "Tribute is payment given to a greater king.",
-     "indices": [
-      9
-     ]
-    },
-    {
-     "text": "Tarshish, Sheba, and Seba are faraway lands.",
-     "indices": [
-      4,
-      14,
-      16
-     ]
-    },
-    {
-     "text": "May the kings of Tarshish bring tribute.",
+     "text": "May the kings of Tarshish bring tribute, payment given to a greater king.",
      "indices": [
       0,
       1,
@@ -426,7 +364,7 @@
      ]
     },
     {
-     "text": "May the kings of Sheba and Seba offer gifts.",
+     "text": "May the kings of Sheba and Seba, faraway lands, offer gifts.",
      "indices": [
       10,
       11,
@@ -529,12 +467,6 @@
      ]
     },
     {
-     "text": "The oppressed are people crushed by cruel power.",
-     "indices": [
-      15
-     ]
-    },
-    {
      "text": "The king will save the lives of the oppressed.",
      "indices": [
       9,
@@ -554,12 +486,6 @@
    ],
    "scripture": "He will redeem them from oppression and violence, for their blood is precious in his sight.",
    "lines": [
-    {
-     "text": "Oppression is cruel and unjust treatment.",
-     "indices": [
-      5
-     ]
-    },
     {
      "text": "The king will redeem them, set them free, from oppression and violence.",
      "indices": [
@@ -670,12 +596,6 @@
       13,
       14,
       15
-     ]
-    },
-    {
-     "text": "Lebanon is a land known for its great forests.",
-     "indices": [
-      25
      ]
     },
     {
@@ -829,7 +749,7 @@
      ]
     },
     {
-     "text": "Amen means so be it.",
+     "text": "Amen and amen.",
      "indices": [
       16,
       17,
@@ -845,23 +765,17 @@
    "scripture": "Thus conclude the prayers of David son of Jesse.",
    "lines": [
     {
-     "text": "David was the son of Jesse.",
-     "indices": [
-      5,
-      6,
-      7,
-      8
-     ]
-    },
-    {
-     "text": "Thus conclude, here end, the prayers of David.",
+     "text": "Thus conclude, here end, the prayers of David son of Jesse.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5
+      5,
+      6,
+      7,
+      8
      ]
     }
    ]

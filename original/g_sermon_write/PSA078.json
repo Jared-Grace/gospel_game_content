@@ -8,12 +8,6 @@
    "scripture": "A Maskil of Asaph.",
    "lines": [
     {
-     "text": "A Maskil is a kind of psalm, perhaps a teaching song.",
-     "indices": [
-      1
-     ]
-    },
-    {
      "text": "This is a Maskil of Asaph.",
      "indices": [
       0,
@@ -65,13 +59,7 @@
    "scripture": "I will open my mouth in parables; I will utter things hidden from the beginning, that we have heard and known and our fathers have relayed to us.",
    "lines": [
     {
-     "text": "A parable is a story or saying that teaches a lesson.",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "Asaph will open his mouth in parables.",
+     "text": "Asaph will open his mouth in parables, stories and sayings that teach a lesson.",
      "indices": [
       0,
       1,
@@ -186,13 +174,7 @@
    "scripture": "For He established a testimony in Jacob and appointed a law in Israel, which He commanded our fathers to teach to their children, that the coming generation would know them— even children yet to be born— to arise and tell their own children that they should put their confidence in God, not forgetting His works, but keeping His commandments.",
    "lines": [
     {
-     "text": "A testimony is God's witness, His word that tells what is true.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "God established a testimony in Jacob.",
+     "text": "God established a testimony, His witness to what is true, in Jacob.",
      "indices": [
       0,
       1,
@@ -304,10 +286,21 @@
    "scripture": "Then they will not be like their fathers, a stubborn and rebellious generation, whose heart was not loyal, whose spirit was not faithful to God.",
    "lines": [
     {
+     "text": "Then the children will not be like their fathers.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
      "text": "Their fathers were a stubborn and rebellious generation.",
      "indices": [
-      6,
-      7,
       8,
       9,
       10,
@@ -336,17 +329,6 @@
       23,
       24
      ]
-    },
-    {
-     "text": "Then the children will not be like their fathers.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5
-     ]
     }
    ]
   },
@@ -357,19 +339,7 @@
    "scripture": "The archers of Ephraim turned back on the day of battle.",
    "lines": [
     {
-     "text": "Ephraim is a tribe of Israel.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "Archers are soldiers who shoot arrows.",
-     "indices": [
-      1
-     ]
-    },
-    {
-     "text": "The archers of Ephraim turned back on the day of battle.",
+     "text": "The archers, soldiers who shoot arrows, of Ephraim, a tribe of Israel, turned back on the day of battle.",
      "indices": [
       0,
       1,
@@ -392,12 +362,6 @@
    ],
    "scripture": "They failed to keep God’s covenant and refused to live by His law.",
    "lines": [
-    {
-     "text": "A covenant is a binding agreement.",
-     "indices": [
-      5
-     ]
-    },
     {
      "text": "They failed to keep God's covenant.",
      "indices": [
@@ -476,13 +440,7 @@
      ]
     },
     {
-     "text": "Zoan is a city in Egypt.",
-     "indices": [
-      15
-     ]
-    },
-    {
-     "text": "God worked wonders in the region of Zoan.",
+     "text": "God worked wonders in the region of Zoan, a city in Egypt.",
      "indices": [
       11,
       12,
@@ -653,13 +611,6 @@
      ]
     },
     {
-     "text": "The Most High is a name for God.",
-     "indices": [
-      13,
-      14
-     ]
-    },
-    {
      "text": "They rebelled in the desert against the Most High.",
      "indices": [
       7,
@@ -681,16 +632,7 @@
    "scripture": "They willfully tested God by demanding the food they craved.",
    "lines": [
     {
-     "text": "They craved food; they wanted it badly.",
-     "indices": [
-      6,
-      7,
-      8,
-      9
-     ]
-    },
-    {
-     "text": "They willfully tested God by demanding the food they craved.",
+     "text": "They willfully tested God by demanding the food they craved, wanted badly.",
      "indices": [
       0,
       1,
@@ -755,22 +697,11 @@
      ]
     },
     {
-     "text": "Water gushed out.",
+     "text": "Water gushed out, and torrents raged.",
      "indices": [
       5,
       6,
-      7
-     ]
-    },
-    {
-     "text": "Torrents are rushing floods of water.",
-     "indices": [
-      9
-     ]
-    },
-    {
-     "text": "Torrents raged.",
-     "indices": [
+      7,
       8,
       9,
       10
@@ -807,12 +738,6 @@
    ],
    "scripture": "Therefore the LORD heard and was filled with wrath; so a fire was kindled against Jacob, and His anger flared against Israel, because they did not believe God or rely on His salvation.",
    "lines": [
-    {
-     "text": "Wrath is God's strong anger against sin.",
-     "indices": [
-      8
-     ]
-    },
     {
      "text": "So the LORD heard and was filled with wrath.",
      "indices": [
@@ -914,13 +839,7 @@
    "scripture": "He rained down manna for them to eat; He gave them grain from heaven.",
    "lines": [
     {
-     "text": "Manna is the bread God sent from heaven in the desert.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "God rained down manna for them to eat.",
+     "text": "God rained down manna, the bread He sent from heaven in the desert, for them to eat.",
      "indices": [
       0,
       1,
@@ -1215,13 +1134,7 @@
    "scripture": "So He ended their days in futility, and their years in sudden terror.",
    "lines": [
     {
-     "text": "Futility is emptiness, with nothing gained.",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "So God ended their days in futility.",
+     "text": "So God ended their days in futility, emptiness with nothing gained.",
      "indices": [
       0,
       1,
@@ -1265,12 +1178,6 @@
      ]
     },
     {
-     "text": "To repent is to turn away from sin.",
-     "indices": [
-      9
-     ]
-    },
-    {
      "text": "They repented and searched for God.",
      "indices": [
       8,
@@ -1300,12 +1207,6 @@
       5,
       6,
       7
-     ]
-    },
-    {
-     "text": "A Redeemer is one who buys back and sets free.",
-     "indices": [
-      14
      ]
     },
     {
@@ -1399,12 +1300,6 @@
       2,
       3,
       4
-     ]
-    },
-    {
-     "text": "Iniquity means sin.",
-     "indices": [
-      8
      ]
     },
     {
@@ -1532,13 +1427,7 @@
      ]
     },
     {
-     "text": "To provoke is to stir someone to anger.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "They provoked the Holy One of Israel.",
+     "text": "They provoked the Holy One of Israel, stirring Him to anger.",
      "indices": [
       6,
       7,
@@ -1559,24 +1448,7 @@
    "scripture": "They did not remember His power — the day He redeemed them from the adversary, when He performed His signs in Egypt and His wonders in the fields of Zoan.",
    "lines": [
     {
-     "text": "An adversary is an enemy.",
-     "indices": [
-      13
-     ]
-    },
-    {
-     "text": "God redeemed them from the adversary.",
-     "indices": [
-      8,
-      9,
-      10,
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "They did not remember God's power that day.",
+     "text": "They did not remember God's power the day He redeemed them from the adversary.",
      "indices": [
       0,
       1,
@@ -1585,7 +1457,13 @@
       4,
       5,
       6,
-      7
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
      ]
     },
     {
@@ -1699,13 +1577,7 @@
      ]
     },
     {
-     "text": "A locust is an insect that eats crops.",
-     "indices": [
-      14
-     ]
-    },
-    {
-     "text": "God gave the fruit of their labor to the locust.",
+     "text": "God gave the fruit of their labor to the locust, an insect that eats crops.",
      "indices": [
       7,
       8,
@@ -1726,12 +1598,6 @@
    "scripture": "He killed their vines with hailstones and their sycamore-figs with sleet.",
    "lines": [
     {
-     "text": "Hailstones are balls of ice falling from the sky.",
-     "indices": [
-      5
-     ]
-    },
-    {
      "text": "God killed their vines with hailstones.",
      "indices": [
       0,
@@ -1743,13 +1609,7 @@
      ]
     },
     {
-     "text": "Sleet is icy rain.",
-     "indices": [
-      11
-     ]
-    },
-    {
-     "text": "God killed their sycamore figs with sleet.",
+     "text": "God killed their sycamore figs with sleet, icy rain.",
      "indices": [
       6,
       7,
@@ -1811,18 +1671,6 @@
      ]
     },
     {
-     "text": "Indignation is anger at what is wrong.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "Calamity is great disaster.",
-     "indices": [
-      9
-     ]
-    },
-    {
      "text": "God unleashed wrath, indignation, and calamity.",
      "indices": [
       6,
@@ -1874,13 +1722,7 @@
      ]
     },
     {
-     "text": "A plague is a deadly sickness.",
-     "indices": [
-      20
-     ]
-    },
-    {
-     "text": "God delivered their lives to the plague.",
+     "text": "God delivered their lives to the plague, a deadly sickness.",
      "indices": [
       14,
       15,
@@ -1900,13 +1742,7 @@
    "scripture": "He struck all the firstborn of Egypt, the virility in the tents of Ham.",
    "lines": [
     {
-     "text": "The firstborn is the first child born in a family.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "God struck all the firstborn of Egypt.",
+     "text": "God struck all the firstborn of Egypt, the first child born in each family.",
      "indices": [
       0,
       1,
@@ -1918,19 +1754,7 @@
      ]
     },
     {
-     "text": "Ham is a name for Egypt here.",
-     "indices": [
-      13
-     ]
-    },
-    {
-     "text": "Virility is the strength of young men.",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "God struck the virility in the tents of Ham.",
+     "text": "God struck the virility, the strength of young men, in the tents of Ham, a name for Egypt here.",
      "indices": [
       7,
       8,
@@ -2029,21 +1853,16 @@
      ]
     },
     {
-     "text": "God's right hand had acquired, gained, a mountain.",
+     "text": "God brought them to the mountain His right hand had acquired, gained.",
      "indices": [
+      7,
+      8,
       9,
       10,
       11,
       12,
       13,
       14
-     ]
-    },
-    {
-     "text": "God brought them to that mountain.",
-     "indices": [
-      7,
-      8
      ]
     }
    ]
@@ -2063,12 +1882,6 @@
       3,
       4,
       5
-     ]
-    },
-    {
-     "text": "To apportion is to divide and give out shares.",
-     "indices": [
-      7
      ]
     },
     {
@@ -2113,12 +1926,6 @@
       5,
       6,
       7
-     ]
-    },
-    {
-     "text": "Decrees are official commands.",
-     "indices": [
-      14
      ]
     },
     {
@@ -2179,14 +1986,7 @@
    "scripture": "They enraged Him with their high places and provoked His jealousy with their idols.",
    "lines": [
     {
-     "text": "High places were hilltop places where people worshiped idols.",
-     "indices": [
-      5,
-      6
-     ]
-    },
-    {
-     "text": "They enraged God with their high places.",
+     "text": "They enraged God with their high places, hilltops where people worshiped idols.",
      "indices": [
       0,
       1,
@@ -2195,12 +1995,6 @@
       4,
       5,
       6
-     ]
-    },
-    {
-     "text": "Idols are false gods people make.",
-     "indices": [
-      13
      ]
     },
     {
@@ -2252,13 +2046,7 @@
    "scripture": "He abandoned the tabernacle of Shiloh, the tent He had pitched among men.",
    "lines": [
     {
-     "text": "A tabernacle is a holy tent where God was worshiped.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "God abandoned the tabernacle of Shiloh.",
+     "text": "God abandoned the tabernacle of Shiloh, the town where it stood.",
      "indices": [
       0,
       1,
@@ -2289,13 +2077,7 @@
    "scripture": "He delivered His strength to captivity, and His splendor to the hand of the adversary.",
    "lines": [
     {
-     "text": "Captivity is being held as a prisoner.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "God delivered His strength to captivity.",
+     "text": "God delivered His strength to captivity, to be held as a prisoner.",
      "indices": [
       0,
       1,
@@ -2340,14 +2122,7 @@
      ]
     },
     {
-     "text": "God's heritage is His own people.",
-     "indices": [
-      12,
-      13
-     ]
-    },
-    {
-     "text": "God was enraged by His heritage.",
+     "text": "God was enraged by His heritage, His own people.",
      "indices": [
       7,
       8,
@@ -2374,12 +2149,6 @@
       2,
       3,
       4
-     ]
-    },
-    {
-     "text": "Maidens are young women.",
-     "indices": [
-      7
      ]
     },
     {
@@ -2415,13 +2184,7 @@
      ]
     },
     {
-     "text": "To lament is to cry out in sorrow.",
-     "indices": [
-      11
-     ]
-    },
-    {
-     "text": "But their widows could not lament.",
+     "text": "But their widows could not lament, cry out in sorrow.",
      "indices": [
       6,
       7,
@@ -2563,12 +2326,6 @@
    "scripture": "He built His sanctuary like the heights, like the earth He has established forever.",
    "lines": [
     {
-     "text": "A sanctuary is a holy place where God is worshiped.",
-     "indices": [
-      3
-     ]
-    },
-    {
      "text": "God built His sanctuary like the heights.",
      "indices": [
       0,
@@ -2602,24 +2359,13 @@
    "scripture": "He chose David His servant and took him from the sheepfolds; from tending the ewes He brought him to be shepherd of His people Jacob, of Israel His inheritance.",
    "lines": [
     {
-     "text": "David was God's servant.",
-     "indices": [
-      3,
-      4
-     ]
-    },
-    {
-     "text": "God chose David.",
+     "text": "God chose David His servant.",
      "indices": [
       0,
       1,
-      2
-     ]
-    },
-    {
-     "text": "A sheepfold is a pen for sheep.",
-     "indices": [
-      10
+      2,
+      3,
+      4
      ]
     },
     {
@@ -2634,13 +2380,7 @@
      ]
     },
     {
-     "text": "Ewes are female sheep.",
-     "indices": [
-      14
-     ]
-    },
-    {
-     "text": "David was tending the ewes.",
+     "text": "David was tending the ewes, the female sheep.",
      "indices": [
       11,
       12,
@@ -2680,12 +2420,6 @@
    ],
    "scripture": "So David shepherded them with integrity of heart and guided them with skillful hands.",
    "lines": [
-    {
-     "text": "Integrity is being honest and whole.",
-     "indices": [
-      5
-     ]
-    },
     {
      "text": "So David shepherded them with integrity of heart.",
      "indices": [

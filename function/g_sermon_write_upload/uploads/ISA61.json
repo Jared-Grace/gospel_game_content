@@ -1,0 +1,669 @@
+{
+ "chapter_code": "ISA61",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1",
+    "2",
+    "3"
+   ],
+   "scripture": "The Spirit of the Lord GOD is on Me, because the LORD has anointed Me to preach good news to the poor. He has sent Me to bind up the brokenhearted, to proclaim liberty to the captives and freedom to the prisoners, to proclaim the year of the LORD’s favor and the day of our God’s vengeance, to comfort all who mourn, to console the mourners in Zion— to give them a crown of beauty for ashes, the oil of joy for mourning, and a garment of praise for a spirit of despair. So they will be called oaks of righteousness, the planting of the LORD, that He may be glorified.",
+   "lines": [
+    {
+     "text": "The one speaking said, \"The Spirit of the Lord GOD is on Me.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "The one speaking said, \"The LORD has anointed Me to preach good news to the poor.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "The one speaking said the LORD has sent Him to bind up the brokenhearted.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "The speaker was sent to proclaim liberty to the captives.",
+     "indices": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "text": "The speaker was sent to proclaim freedom to the prisoners.",
+     "indices": [
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    },
+    {
+     "text": "The speaker was sent to proclaim the year of the LORD's favor.",
+     "indices": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+     ]
+    },
+    {
+     "text": "The speaker was sent to proclaim the day of our God's vengeance.",
+     "indices": [
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56
+     ]
+    },
+    {
+     "text": "The speaker was sent to comfort all who mourn.",
+     "indices": [
+      57,
+      58,
+      59,
+      60,
+      61
+     ]
+    },
+    {
+     "text": "The speaker was sent to console the mourners in Zion.",
+     "indices": [
+      62,
+      63,
+      64,
+      65,
+      66,
+      67
+     ]
+    },
+    {
+     "text": "The speaker will give them a crown of beauty instead of ashes, a sign of sorrow.",
+     "indices": [
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76
+     ]
+    },
+    {
+     "text": "The speaker will give them the oil of joy instead of mourning.",
+     "indices": [
+      77,
+      78,
+      79,
+      80,
+      81,
+      82
+     ]
+    },
+    {
+     "text": "The speaker will give them a garment of praise instead of a spirit of despair, of no hope.",
+     "indices": [
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92
+     ]
+    },
+    {
+     "text": "So they will be called oaks of righteousness.",
+     "indices": [
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+     ]
+    },
+    {
+     "text": "They will be called the planting of the LORD.",
+     "indices": [
+      101,
+      102,
+      103,
+      104,
+      105
+     ]
+    },
+    {
+     "text": "This is so that the LORD may be glorified.",
+     "indices": [
+      106,
+      107,
+      108,
+      109,
+      110
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "They will rebuild the ancient ruins; they will restore the places long devastated; they will renew the ruined cities, the desolations of many generations.",
+   "lines": [
+    {
+     "text": "They will rebuild the ancient ruins.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "They will restore the places long devastated.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "They will renew the ruined cities.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "The cities were the desolations of many generations.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "Strangers will stand and feed your flocks, and foreigners will be your plowmen and vinedressers.",
+   "lines": [
+    {
+     "text": "Strangers will stand and feed your flocks.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Foreigners will be your plowmen and vinedressers, who care for grapevines.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "But you will be called the priests of the LORD; they will speak of you as ministers of our God; you will feed on the wealth of nations, and you will boast in their riches.",
+   "lines": [
+    {
+     "text": "But you will be called the priests of the LORD.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "They will speak of you as ministers of our God.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "You will feed on the wealth of nations.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "You will boast in their riches.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "Instead of shame, My people will have a double portion, and instead of humiliation, they will rejoice in their share; and so they will inherit a double portion in their land, and everlasting joy will be theirs.",
+   "lines": [
+    {
+     "text": "The LORD said, \"Instead of shame, My people will have a double portion.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Instead of humiliation, they will rejoice in their share.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "So they will inherit a double portion in their land.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "Everlasting joy will be theirs.",
+     "indices": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "For I, the LORD, love justice; I hate robbery and iniquity; in My faithfulness I will give them their recompense and make an everlasting covenant with them.",
+   "lines": [
+    {
+     "text": "The LORD said, \"I, the LORD, love justice.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The LORD said, \"I hate robbery and iniquity.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "In His faithfulness the LORD will give them their recompense.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "The LORD will make an everlasting covenant with them.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "Their descendants will be known among the nations, and their offspring among the peoples. All who see them will acknowledge that they are a people the LORD has blessed.",
+   "lines": [
+    {
+     "text": "Their descendants will be known among the nations.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Their offspring will be known among the peoples.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "All who see them will acknowledge that they are a people the LORD has blessed.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "I will rejoice greatly in the LORD, my soul will exult in my God; for He has clothed me with garments of salvation and wrapped me in a robe of righteousness, as a bridegroom wears a priestly headdress, as a bride adorns herself with her jewels.",
+   "lines": [
+    {
+     "text": "The speaker said, \"I will rejoice greatly in the LORD.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "The speaker said, \"My soul will exult in my God.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "For the LORD has clothed the speaker with garments of salvation.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "The LORD has wrapped the speaker in a robe of righteousness.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "It is like a bridegroom who wears a priestly headdress.",
+     "indices": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    },
+    {
+     "text": "It is like a bride who adorns herself with her jewels.",
+     "indices": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "For as the earth brings forth its growth, and as a garden enables seed to spring up, so the Lord GOD will cause righteousness and praise to spring up before all the nations.",
+   "lines": [
+    {
+     "text": "The earth brings forth its growth.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "A garden makes seed spring up.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "So the Lord GOD will cause righteousness to spring up before all the nations.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "The Lord GOD will cause praise to spring up before all the nations.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    }
+   ]
+  }
+ ]
+}

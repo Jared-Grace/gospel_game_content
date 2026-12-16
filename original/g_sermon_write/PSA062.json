@@ -8,23 +8,11 @@
    "scripture": "For the choirmaster. According to Jeduthun. A Psalm of David.",
    "lines": [
     {
-     "text": "A choirmaster is the leader of the singers.",
-     "indices": [
-      2
-     ]
-    },
-    {
      "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
       2
-     ]
-    },
-    {
-     "text": "Jeduthun was a leader of music in the temple.",
-     "indices": [
-      5
      ]
     },
     {
@@ -98,12 +86,6 @@
       5,
       6,
       7
-     ]
-    },
-    {
-     "text": "A fortress is a strong place that keeps people safe.",
-     "indices": [
-      11
      ]
     },
     {
@@ -194,15 +176,7 @@
    "scripture": "They fully intend to cast him down from his lofty perch; they delight in lies; with their mouths they bless, but inwardly they curse. Selah Rest in God alone, O my soul, for my hope comes from Him.",
    "lines": [
     {
-     "text": "The man stood in a lofty perch, a high place.",
-     "indices": [
-      8,
-      9,
-      10
-     ]
-    },
-    {
-     "text": "They fully intend to cast him down from his lofty perch.",
+     "text": "They fully intend to cast him down from his lofty perch, his high position.",
      "indices": [
       0,
       1,
@@ -246,14 +220,9 @@
      ]
     },
     {
-     "text": "Selah is a word in the psalms that may mean pause.",
-     "indices": [
-      24
-     ]
-    },
-    {
      "text": "David told his soul to rest in God alone.",
      "indices": [
+      24,
       25,
       26,
       27,
@@ -301,7 +270,7 @@
      ]
     },
     {
-     "text": "God is David's fortress, his strong place.",
+     "text": "God is David's fortress.",
      "indices": [
       8,
       9,
@@ -357,7 +326,7 @@
      ]
     },
     {
-     "text": "David's refuge, his safe place, is in God.",
+     "text": "David's refuge is in God.",
      "indices": [
       11,
       12,
@@ -405,19 +374,8 @@
       14,
       15,
       16,
-      17
-     ]
-    },
-    {
-     "text": "Selah is a word in the psalms that may mean pause.",
-     "indices": [
+      17,
       18
-     ]
-    },
-    {
-     "text": "A vapor is a breath that quickly disappears.",
-     "indices": [
-      24
      ]
     },
     {
@@ -473,13 +431,7 @@
    "scripture": "Place no trust in extortion, or false hope in stolen goods. If your riches increase, do not set your heart upon them.",
    "lines": [
     {
-     "text": "Extortion is taking money from people by threats.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "Place no trust in extortion.",
+     "text": "Place no trust in extortion, taking money from people by threats.",
      "indices": [
       0,
       1,
@@ -500,17 +452,12 @@
      ]
     },
     {
-     "text": "Your riches may increase.",
+     "text": "If your riches increase, do not set your heart upon them.",
      "indices": [
       11,
       12,
       13,
-      14
-     ]
-    },
-    {
-     "text": "If they do, do not set your heart upon them.",
-     "indices": [
+      14,
       15,
       16,
       17,
@@ -559,7 +506,7 @@
      ]
     },
     {
-     "text": "Loving devotion, a love that stays loyal, belongs to the Lord.",
+     "text": "Loving devotion belongs to the Lord.",
      "indices": [
       14,
       15,

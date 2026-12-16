@@ -1,0 +1,2452 @@
+{
+ "chapter_code": "1CH06",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1"
+   ],
+   "scripture": "The sons of Levi: Gershon, Kohath, and Merari.",
+   "lines": [
+    {
+     "text": "Levi was one of the sons of Israel.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "The sons of Levi were Gershon, Kohath, and Merari.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2"
+   ],
+   "scripture": "The sons of Kohath: Amram, Izhar, Hebron, and Uzziel.",
+   "lines": [
+    {
+     "text": "Kohath was a son of Levi.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "The sons of Kohath were Amram, Izhar, Hebron, and Uzziel.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "The children of Amram: Aaron, Moses, and Miriam. The sons of Aaron: Nadab, Abihu, Eleazar, and Ithamar.",
+   "lines": [
+    {
+     "text": "The children of Amram were Aaron, Moses, and Miriam.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "The sons of Aaron were Nadab, Abihu, Eleazar, and Ithamar.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14"
+   ],
+   "scripture": "Eleazar was the father of Phinehas, Phinehas was the father of Abishua, Abishua was the father of Bukki, Bukki was the father of Uzzi, Uzzi was the father of Zerahiah, Zerahiah was the father of Meraioth, Meraioth was the father of Amariah, Amariah was the father of Ahitub, Ahitub was the father of Zadok, Zadok was the father of Ahimaaz, Ahimaaz was the father of Azariah, Azariah was the father of Johanan, Johanan was the father of Azariah, who served as priest in the temple that Solomon built in Jerusalem, Azariah was the father of Amariah, Amariah was the father of Ahitub, Ahitub was the father of Zadok, Zadok was the father of Shallum, Shallum was the father of Hilkiah, Hilkiah was the father of Azariah, Azariah was the father of Seraiah, and Seraiah was the father of Jehozadak.",
+   "lines": [
+    {
+     "text": "Eleazar was the father of Phinehas.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Phinehas was the father of Abishua.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Abishua was the father of Bukki.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Bukki was the father of Uzzi.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "Uzzi was the father of Zerahiah.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Zerahiah was the father of Meraioth.",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    },
+    {
+     "text": "Meraioth was the father of Amariah.",
+     "indices": [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    },
+    {
+     "text": "Amariah was the father of Ahitub.",
+     "indices": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+     ]
+    },
+    {
+     "text": "Ahitub was the father of Zadok.",
+     "indices": [
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+     ]
+    },
+    {
+     "text": "Zadok was the father of Ahimaaz.",
+     "indices": [
+      54,
+      55,
+      56,
+      57,
+      58,
+      59
+     ]
+    },
+    {
+     "text": "Ahimaaz was the father of Azariah.",
+     "indices": [
+      60,
+      61,
+      62,
+      63,
+      64,
+      65
+     ]
+    },
+    {
+     "text": "Azariah was the father of Johanan.",
+     "indices": [
+      66,
+      67,
+      68,
+      69,
+      70,
+      71
+     ]
+    },
+    {
+     "text": "Johanan was the father of another Azariah.",
+     "indices": [
+      72,
+      73,
+      74,
+      75,
+      76,
+      77
+     ]
+    },
+    {
+     "text": "This Azariah served as priest, one who offered gifts to God for the people.",
+     "indices": [
+      77,
+      78,
+      79,
+      80,
+      81
+     ]
+    },
+    {
+     "text": "Azariah served in the temple, the house of God, that Solomon built in Jerusalem.",
+     "indices": [
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89
+     ]
+    },
+    {
+     "text": "Azariah was the father of Amariah.",
+     "indices": [
+      90,
+      91,
+      92,
+      93,
+      94,
+      95
+     ]
+    },
+    {
+     "text": "Amariah was the father of Ahitub.",
+     "indices": [
+      96,
+      97,
+      98,
+      99,
+      100,
+      101
+     ]
+    },
+    {
+     "text": "Ahitub was the father of Zadok.",
+     "indices": [
+      102,
+      103,
+      104,
+      105,
+      106,
+      107
+     ]
+    },
+    {
+     "text": "Zadok was the father of Shallum.",
+     "indices": [
+      108,
+      109,
+      110,
+      111,
+      112,
+      113
+     ]
+    },
+    {
+     "text": "Shallum was the father of Hilkiah.",
+     "indices": [
+      114,
+      115,
+      116,
+      117,
+      118,
+      119
+     ]
+    },
+    {
+     "text": "Hilkiah was the father of Azariah.",
+     "indices": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125
+     ]
+    },
+    {
+     "text": "Azariah was the father of Seraiah.",
+     "indices": [
+      126,
+      127,
+      128,
+      129,
+      130,
+      131
+     ]
+    },
+    {
+     "text": "Seraiah was the father of Jehozadak.",
+     "indices": [
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "Jehozadak went into captivity when the LORD sent Judah and Jerusalem into exile by the hand of Nebuchadnezzar.",
+   "lines": [
+    {
+     "text": "The LORD sent Judah and Jerusalem into exile by the hand of Nebuchadnezzar.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Nebuchadnezzar was king of Babylon, a great city and kingdom.",
+     "indices": [
+      17
+     ]
+    },
+    {
+     "text": "Then Jehozadak went into captivity; he was taken away as a prisoner.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "The sons of Levi: Gershom, Kohath, and Merari.",
+   "lines": [
+    {
+     "text": "Levi had three sons.",
+     "indices": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "The sons of Levi were Gershom, Kohath, and Merari.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17"
+   ],
+   "scripture": "These are the names of the sons of Gershom: Libni and Shimei.",
+   "lines": [
+    {
+     "text": "Gershom had two sons.",
+     "indices": [
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "These are the names of the sons of Gershom: Libni and Shimei.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "18"
+   ],
+   "scripture": "The sons of Kohath: Amram, Izhar, Hebron, and Uzziel.",
+   "lines": [
+    {
+     "text": "Kohath had four sons.",
+     "indices": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "The sons of Kohath were Amram, Izhar, Hebron, and Uzziel.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19",
+    "20",
+    "21"
+   ],
+   "scripture": "The sons of Merari: Mahli and Mushi. These are the clans of the Levites listed according to their fathers: Of Gershom: Libni his son, Jahath his son, Zimmah his son, Joah his son, Iddo his son, Zerah his son, and Jeatherai his son.",
+   "lines": [
+    {
+     "text": "The sons of Merari were Mahli and Mushi.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "These are the clans of the Levites, the descendants of Levi, listed by their fathers.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Gershom's son was Libni.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "Libni's son was Jahath.",
+     "indices": [
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "Jahath's son was Zimmah.",
+     "indices": [
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Zimmah's son was Joah.",
+     "indices": [
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "Joah's son was Iddo.",
+     "indices": [
+      33,
+      34,
+      35
+     ]
+    },
+    {
+     "text": "Iddo's son was Zerah.",
+     "indices": [
+      36,
+      37,
+      38
+     ]
+    },
+    {
+     "text": "Zerah's son was Jeatherai.",
+     "indices": [
+      39,
+      40,
+      41,
+      42
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "22",
+    "23",
+    "24"
+   ],
+   "scripture": "The descendants of Kohath: Amminadab his son, Korah his son, Assir his son, Elkanah his son, Ebiasaph his son, Assir his son, Tahath his son, Uriel his son, Uzziah his son, and Shaul his son.",
+   "lines": [
+    {
+     "text": "Kohath's son was Amminadab.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Amminadab's son was Korah.",
+     "indices": [
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Korah's son was Assir.",
+     "indices": [
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Assir's son was Elkanah.",
+     "indices": [
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Elkanah's son was Ebiasaph.",
+     "indices": [
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Ebiasaph's son was Assir.",
+     "indices": [
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Assir's son was Tahath.",
+     "indices": [
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Tahath's son was Uriel.",
+     "indices": [
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "Uriel's son was Uzziah.",
+     "indices": [
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "Uzziah's son was Shaul.",
+     "indices": [
+      31,
+      32,
+      33,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "25",
+    "26",
+    "27"
+   ],
+   "scripture": "The descendants of Elkanah: Amasai, Ahimoth, Elkanah his son, Zophai his son, Nahath his son, Eliab his son, Jeroham his son, and Elkanah his son.",
+   "lines": [
+    {
+     "text": "The descendants of Elkanah were Amasai and Ahimoth.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Ahimoth's son was Elkanah.",
+     "indices": [
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Elkanah's son was Zophai.",
+     "indices": [
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Zophai's son was Nahath.",
+     "indices": [
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Nahath's son was Eliab.",
+     "indices": [
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Eliab's son was Jeroham.",
+     "indices": [
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "Jeroham's son was Elkanah.",
+     "indices": [
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "28"
+   ],
+   "scripture": "The sons of Samuel: Joel his firstborn and Abijah his second son.",
+   "lines": [
+    {
+     "text": "Samuel's firstborn son was Joel.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Samuel's second son was Abijah.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "29",
+    "30"
+   ],
+   "scripture": "The descendants of Merari: Mahli, Libni his son, Shimei his son, Uzzah his son, Shimea his son, Haggiah his son, and Asaiah his son.",
+   "lines": [
+    {
+     "text": "Merari's son was Mahli.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Mahli's son was Libni.",
+     "indices": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Libni's son was Shimei.",
+     "indices": [
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Shimei's son was Uzzah.",
+     "indices": [
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Uzzah's son was Shimea.",
+     "indices": [
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Shimea's son was Haggiah.",
+     "indices": [
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Haggiah's son was Asaiah.",
+     "indices": [
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "31"
+   ],
+   "scripture": "These are the men David put in charge of the music in the house of the LORD after the ark rested there.",
+   "lines": [
+    {
+     "text": "The ark, the holy chest of God, came to rest in the house of the LORD.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "After that, David put these men in charge of the music there.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "32"
+   ],
+   "scripture": "They ministered with song before the tabernacle, the Tent of Meeting, until Solomon built the house of the LORD in Jerusalem. And they performed their duties according to the regulations given them.",
+   "lines": [
+    {
+     "text": "These men served God with song before the tabernacle, a large tent for worshiping God.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "The tabernacle was called the Tent of Meeting.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "They served this way until Solomon built the house of the LORD in Jerusalem.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "They did their duties by the rules given to them.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38"
+   ],
+   "scripture": "These are the men who served, together with their sons. From the Kohathites: Heman the singer, the son of Joel, the son of Samuel, the son of Elkanah, the son of Jeroham, the son of Eliel, the son of Toah, the son of Zuph, the son of Elkanah, the son of Mahath, the son of Amasai, the son of Elkanah, the son of Joel, the son of Azariah, the son of Zephaniah, the son of Tahath, the son of Assir, the son of Ebiasaph, the son of Korah, the son of Izhar, the son of Kohath, the son of Levi, the son of Israel.",
+   "lines": [
+    {
+     "text": "These are the men who served, together with their sons.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "From the Kohathites, the descendants of Kohath, came Heman the singer.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Heman was the son of Joel, the son of Samuel.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "Samuel was the son of Elkanah, the son of Jeroham.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "text": "Jeroham was the son of Eliel, the son of Toah.",
+     "indices": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+     ]
+    },
+    {
+     "text": "Toah was the son of Zuph, the son of Elkanah.",
+     "indices": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+     ]
+    },
+    {
+     "text": "Elkanah was the son of Mahath, the son of Amasai.",
+     "indices": [
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+     ]
+    },
+    {
+     "text": "Amasai was the son of Elkanah, the son of Joel.",
+     "indices": [
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+     ]
+    },
+    {
+     "text": "Joel was the son of Azariah, the son of Zephaniah.",
+     "indices": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71
+     ]
+    },
+    {
+     "text": "Zephaniah was the son of Tahath, the son of Assir.",
+     "indices": [
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79
+     ]
+    },
+    {
+     "text": "Assir was the son of Ebiasaph, the son of Korah.",
+     "indices": [
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87
+     ]
+    },
+    {
+     "text": "Korah was the son of Izhar, the son of Kohath.",
+     "indices": [
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95
+     ]
+    },
+    {
+     "text": "Kohath was the son of Levi, the son of Israel.",
+     "indices": [
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "39",
+    "40",
+    "41",
+    "42",
+    "43"
+   ],
+   "scripture": "Heman’s kinsman was Asaph, who served at his right hand: Asaph the son of Berechiah, the son of Shimea, the son of Michael, the son of Baaseiah, the son of Malchijah, the son of Ethni, the son of Zerah, the son of Adaiah, the son of Ethan, the son of Zimmah, the son of Shimei, the son of Jahath, the son of Gershom, the son of Levi.",
+   "lines": [
+    {
+     "text": "Asaph was Heman's kinsman, his relative.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Asaph served at Heman's right hand.",
+     "indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Asaph was the son of Berechiah, the son of Shimea.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Shimea was the son of Michael, the son of Baaseiah.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "Baaseiah was the son of Malchijah, the son of Ethni.",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    },
+    {
+     "text": "Ethni was the son of Zerah, the son of Adaiah.",
+     "indices": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    },
+    {
+     "text": "Adaiah was the son of Ethan, the son of Zimmah.",
+     "indices": [
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+     ]
+    },
+    {
+     "text": "Zimmah was the son of Shimei, the son of Jahath.",
+     "indices": [
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58
+     ]
+    },
+    {
+     "text": "Jahath was the son of Gershom, the son of Levi.",
+     "indices": [
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "44",
+    "45",
+    "46",
+    "47"
+   ],
+   "scripture": "On the left were their kinsmen, the sons of Merari: Ethan the son of Kishi, the son of Abdi, the son of Malluch, the son of Hashabiah, the son of Amaziah, the son of Hilkiah, the son of Amzi, the son of Bani, the son of Shemer, the son of Mahli, the son of Mushi, the son of Merari, the son of Levi.",
+   "lines": [
+    {
+     "text": "On the left were their kinsmen, the sons of Merari.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Ethan was one of them.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "Ethan was the son of Kishi, the son of Abdi.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Abdi was the son of Malluch, the son of Hashabiah.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "Hashabiah was the son of Amaziah, the son of Hilkiah.",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    },
+    {
+     "text": "Hilkiah was the son of Amzi, the son of Bani.",
+     "indices": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    },
+    {
+     "text": "Bani was the son of Shemer, the son of Mahli.",
+     "indices": [
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+     ]
+    },
+    {
+     "text": "Mahli was the son of Mushi, the son of Merari.",
+     "indices": [
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58
+     ]
+    },
+    {
+     "text": "Merari was the son of Levi.",
+     "indices": [
+      59,
+      60,
+      61,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "48"
+   ],
+   "scripture": "Their fellow Levites were assigned to every kind of service of the tabernacle, the house of God.",
+   "lines": [
+    {
+     "text": "The other Levites were given every kind of service of the tabernacle.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "The tabernacle was the house of God.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "49"
+   ],
+   "scripture": "But Aaron and his sons did all the work of the Most Holy Place. They presented the offerings on the altar of burnt offering and on the altar of incense to make atonement for Israel, according to all that Moses the servant of God had commanded.",
+   "lines": [
+    {
+     "text": "But Aaron and his sons did all the work of the Most Holy Place, the holiest room of the tabernacle.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Aaron and his sons presented offerings on the altar of burnt offering. An altar is a raised place for offerings to God.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "They also presented offerings on the altar of incense, which gave off a sweet smell when burned.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "They did this to make atonement for Israel. Atonement means making things right between people and God.",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    },
+    {
+     "text": "Moses was the servant of God.",
+     "indices": [
+      39,
+      40,
+      41,
+      42,
+      43
+     ]
+    },
+    {
+     "text": "They did all that Moses had commanded.",
+     "indices": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      44,
+      45
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "50",
+    "51",
+    "52",
+    "53"
+   ],
+   "scripture": "These were the descendants of Aaron: Eleazar his son, Phinehas his son, Abishua his son, Bukki his son, Uzzi his son, Zerahiah his son, Meraioth his son, Amariah his son, Ahitub his son, Zadok his son, and Ahimaaz his son.",
+   "lines": [
+    {
+     "text": "These were the descendants of Aaron.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Aaron's son was Eleazar.",
+     "indices": [
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Eleazar's son was Phinehas.",
+     "indices": [
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Phinehas's son was Abishua.",
+     "indices": [
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Abishua's son was Bukki.",
+     "indices": [
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Bukki's son was Uzzi.",
+     "indices": [
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "Uzzi's son was Zerahiah.",
+     "indices": [
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "Zerahiah's son was Meraioth.",
+     "indices": [
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "Meraioth's son was Amariah.",
+     "indices": [
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Amariah's son was Ahitub.",
+     "indices": [
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "Ahitub's son was Zadok.",
+     "indices": [
+      33,
+      34,
+      35
+     ]
+    },
+    {
+     "text": "Zadok's son was Ahimaaz.",
+     "indices": [
+      36,
+      37,
+      38,
+      39
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "54",
+    "55"
+   ],
+   "scripture": "Now these were the territories assigned to the descendants of Aaron from the Kohathite clan for their settlements, because the first lot fell to them: They were given Hebron in the land of Judah and its surrounding pasturelands.",
+   "lines": [
+    {
+     "text": "The first lot, a marked stone thrown to make a choice, fell to the descendants of Aaron from the Kohathite clan.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "So these were the lands given to them to live in.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "They were given Hebron in the land of Judah, with its pasturelands around it.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "56"
+   ],
+   "scripture": "But the fields and villages around the city were given to Caleb son of Jephunneh.",
+   "lines": [
+    {
+     "text": "But the fields and villages around Hebron were given to Caleb.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Caleb was the son of Jephunneh.",
+     "indices": [
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "57",
+    "58",
+    "59"
+   ],
+   "scripture": "So the descendants of Aaron were given Hebron (a city of refuge), Libnah, Jattir, Eshtemoa, Hilen, Debir, Ashan, Juttah, and Beth-shemesh, together with their pasturelands.",
+   "lines": [
+    {
+     "text": "Hebron was a city of refuge, where a person who killed someone by accident could run to be safe.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "So the descendants of Aaron were given Hebron, Libnah, and Jattir.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "They were given Eshtemoa, Hilen, and Debir.",
+     "indices": [
+      5,
+      6,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "They were given Ashan, Juttah, and Beth-shemesh.",
+     "indices": [
+      5,
+      6,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "They were given the pasturelands of these cities too.",
+     "indices": [
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "60"
+   ],
+   "scripture": "And from the tribe of Benjamin they were given Gibeon, Geba, Alemeth, and Anathoth, together with their pasturelands. So they had thirteen cities in all among their families.",
+   "lines": [
+    {
+     "text": "From the tribe of Benjamin they were given Gibeon, Geba, Alemeth, and Anathoth.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "They were given their pasturelands too.",
+     "indices": [
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "So their families had thirteen cities in all.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "61"
+   ],
+   "scripture": "To the rest of the Kohathites, ten cities were allotted from the half-tribe of Manasseh.",
+   "lines": [
+    {
+     "text": "Ten cities were allotted to the rest of the Kohathites.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "These cities came from the half tribe of Manasseh.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "62"
+   ],
+   "scripture": "The Gershomites , according to their clans, were allotted thirteen cities from the tribes of Issachar, Asher, Naphtali, and Manasseh in Bashan.",
+   "lines": [
+    {
+     "text": "The Gershomites, the descendants of Gershom, were given thirteen cities by their clans.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "These cities came from the tribes of Issachar, Asher, and Naphtali.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "They also came from Manasseh in Bashan.",
+     "indices": [
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "63"
+   ],
+   "scripture": "The Merarites, according to their families, were allotted twelve cities from the tribes of Reuben, Gad, and Zebulun.",
+   "lines": [
+    {
+     "text": "The Merarites, the descendants of Merari, were given twelve cities by their families.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "These cities came from the tribes of Reuben, Gad, and Zebulun.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "64"
+   ],
+   "scripture": "So the Israelites gave to the Levites these cities and their pasturelands.",
+   "lines": [
+    {
+     "text": "So the Israelites gave these cities to the Levites.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "They also gave the Levites the pasturelands of these cities.",
+     "indices": [
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "65"
+   ],
+   "scripture": "They assigned by lot the cities named above from the tribes of Judah, Simeon, and Benjamin.",
+   "lines": [
+    {
+     "text": "They gave the cities named above by lot.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "These cities came from the tribes of Judah, Simeon, and Benjamin.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "66",
+    "67",
+    "68",
+    "69"
+   ],
+   "scripture": "And some of the clans of the Kohathites were given cities from the tribe of Ephraim for their territory: They were given Shechem (a city of refuge) with its pasturelands in the hill country of Ephraim, and Gezer, Jokmeam, Beth-horon, Aijalon, and Gath-rimmon, together with their pasturelands.",
+   "lines": [
+    {
+     "text": "Some clans of the Kohathites were given cities from the tribe of Ephraim.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Shechem was a city of refuge.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "They were given Shechem in the hill country of Ephraim.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    },
+    {
+     "text": "They were given Gezer, Jokmeam, and Beth-horon.",
+     "indices": [
+      36,
+      37,
+      38,
+      39,
+      40
+     ]
+    },
+    {
+     "text": "They were given Aijalon and Gath-rimmon.",
+     "indices": [
+      41,
+      42,
+      43,
+      44
+     ]
+    },
+    {
+     "text": "They were given the pasturelands of these cities too.",
+     "indices": [
+      27,
+      28,
+      29,
+      45,
+      46,
+      47,
+      48
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "70"
+   ],
+   "scripture": "And from the half-tribe of Manasseh the remaining clans of the Kohathites were given Aner and Bileam, together with their pasturelands.",
+   "lines": [
+    {
+     "text": "The remaining clans of the Kohathites were given Aner and Bileam.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "These came from the half tribe of Manasseh, with their pasturelands.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "71"
+   ],
+   "scripture": "The Gershomites received the following: From the clan of the half-tribe of Manasseh they were given Golan in Bashan and also Ashtaroth, together with their pasturelands.",
+   "lines": [
+    {
+     "text": "The Gershomites received these cities.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "From the clan of the half tribe of Manasseh they were given Golan in Bashan.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "They were also given Ashtaroth, with their pasturelands.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "72",
+    "73"
+   ],
+   "scripture": "From the tribe of Issachar they were given Kedesh, Daberath, Ramoth, and Anem, together with their pasturelands.",
+   "lines": [
+    {
+     "text": "From the tribe of Issachar they were given Kedesh, Daberath, Ramoth, and Anem.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "They were given their pasturelands too.",
+     "indices": [
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "74",
+    "75"
+   ],
+   "scripture": "From the tribe of Asher they were given Mashal, Abdon, Hukok, and Rehob, together with their pasturelands.",
+   "lines": [
+    {
+     "text": "From the tribe of Asher they were given Mashal, Abdon, Hukok, and Rehob.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "They were given their pasturelands too.",
+     "indices": [
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "76"
+   ],
+   "scripture": "And from the tribe of Naphtali they were given Kedesh in Galilee, Hammon, and Kiriathaim, together with their pasturelands.",
+   "lines": [
+    {
+     "text": "From the tribe of Naphtali they were given Kedesh in Galilee, Hammon, and Kiriathaim.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "They were given their pasturelands too.",
+     "indices": [
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "77"
+   ],
+   "scripture": "The Merarites (the rest of the Levites) received the following: From the tribe of Zebulun they were given Rimmono and Tabor, together with their pasturelands.",
+   "lines": [
+    {
+     "text": "The Merarites were the rest of the Levites.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "From the tribe of Zebulun the Merarites were given Rimmono and Tabor.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "They were given their pasturelands too.",
+     "indices": [
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "78",
+    "79"
+   ],
+   "scripture": "From the tribe of Reuben east of the Jordan opposite Jericho they were given Bezer in the wilderness, Jahzah, Kedemoth, and Mephaath, together with their pasturelands.",
+   "lines": [
+    {
+     "text": "The tribe of Reuben lived east of the Jordan River, across from Jericho.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "From Reuben they were given Bezer in the wilderness.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "They were given Jahzah, Kedemoth, and Mephaath.",
+     "indices": [
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "They were given their pasturelands too.",
+     "indices": [
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "80",
+    "81"
+   ],
+   "scripture": "And from the tribe of Gad they were given Ramoth in Gilead, Mahanaim, Heshbon, and Jazer, together with their pasturelands.",
+   "lines": [
+    {
+     "text": "From the tribe of Gad they were given Ramoth in Gilead and Mahanaim.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "They were given Heshbon and Jazer.",
+     "indices": [
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "They were given their pasturelands too.",
+     "indices": [
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  }
+ ]
+}

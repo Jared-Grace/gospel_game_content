@@ -1,0 +1,770 @@
+{
+ "chapter_code": "ECC10",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1"
+   ],
+   "scripture": "As dead flies bring a stench to the perfumer’s oil, so a little folly outweighs wisdom and honor.",
+   "lines": [
+    {
+     "text": "Dead flies bring a stench, a very bad smell, to the perfumer's oil.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "As dead flies spoil the perfumer's oil, so a little folly outweighs wisdom and honor.",
+     "indices": [
+      0,
+      1,
+      2,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2"
+   ],
+   "scripture": "A wise man’s heart inclines to the right, but the heart of a fool to the left.",
+   "lines": [
+    {
+     "text": "A wise man's heart inclines, or leans, to the right.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "But the heart of a fool inclines to the left.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "Even as the fool walks along the road, his sense is lacking, and he shows everyone that he is a fool.",
+   "lines": [
+    {
+     "text": "Even as the fool walks along the road, his sense is lacking.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "The fool shows everyone that he is a fool.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "If the ruler’s temper flares against you, do not abandon your post, for calmness lays great offenses to rest.",
+   "lines": [
+    {
+     "text": "Suppose the ruler's temper flares against you; he gets angry with you.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Then do not abandon your post, the place where you serve.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Calmness lays great offenses to rest.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5",
+    "6"
+   ],
+   "scripture": "There is an evil I have seen under the sun— an error that proceeds from the ruler: Folly is appointed to great heights, but the rich sit in lowly positions.",
+   "lines": [
+    {
+     "text": "The Teacher has seen an evil under the sun.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "This evil is an error that proceeds from the ruler.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Folly is appointed to great heights.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "But the rich sit in lowly positions.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "I have seen slaves on horseback, while princes go on foot like slaves.",
+   "lines": [
+    {
+     "text": "The Teacher has seen slaves on horseback.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Meanwhile princes go on foot like slaves.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "He who digs a pit may fall into it, and he who breaches a wall may be bitten by a snake.",
+   "lines": [
+    {
+     "text": "The one who digs a pit may fall into it.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "The one who breaches, or breaks through, a wall may be bitten by a snake.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "The one who quarries stones may be injured by them, and he who splits logs endangers himself.",
+   "lines": [
+    {
+     "text": "The one who quarries stones, cutting them out of rock, may be injured by them.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "The one who splits logs endangers himself; he puts himself in danger.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "If the axe is dull and the blade unsharpened, more strength must be exerted, but skill produces success.",
+   "lines": [
+    {
+     "text": "The axe may be dull, with its blade not sharpened.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Then more strength must be used.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "But skill produces success.",
+     "indices": [
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "If the snake bites before it is charmed, there is no profit for the charmer.",
+   "lines": [
+    {
+     "text": "The snake may bite before it is charmed.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Then there is no profit for the charmer, the one who calms snakes with music.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "The words of a wise man’s mouth are gracious, but the lips of a fool consume him.",
+   "lines": [
+    {
+     "text": "The words of a wise man's mouth are gracious, kind and pleasant.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "But the lips of a fool consume him; they eat him up.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "The beginning of his talk is folly, and the end of his speech is evil madness.",
+   "lines": [
+    {
+     "text": "The beginning of a fool's talk is folly.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "The end of his speech is evil madness.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "Yet the fool multiplies words. No one knows what is coming, and who can tell him what will come after him?",
+   "lines": [
+    {
+     "text": "Yet the fool multiplies words; he talks more and more.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "No one knows what is coming.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Who can tell him what will come after him?",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "The toil of a fool wearies him, for he does not know the way to the city.",
+   "lines": [
+    {
+     "text": "The toil of a fool wearies him; his work makes him tired.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "The fool does not know the way to the city.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "Woe to you, O land whose king is a youth, and whose princes feast in the morning.",
+   "lines": [
+    {
+     "text": "Woe to you, O land whose king is a youth! Woe means great trouble.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Woe to the land whose princes feast in the morning.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17"
+   ],
+   "scripture": "Blessed are you, O land whose king is a son of nobles, and whose princes feast at the proper time— for strength and not for drunkenness.",
+   "lines": [
+    {
+     "text": "Blessed are you, O land whose king is a son of nobles, people of high rank.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Blessed is the land whose princes feast at the proper time.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Its princes feast for strength and not for drunkenness.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "18"
+   ],
+   "scripture": "Through laziness the roof caves in, and in the hands of the idle, the house leaks.",
+   "lines": [
+    {
+     "text": "Through laziness the roof caves in.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "In the hands of the idle, who do no work, the house leaks.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19"
+   ],
+   "scripture": "A feast is prepared for laughter, and wine makes life merry, but money is the answer for everything.",
+   "lines": [
+    {
+     "text": "A feast is prepared for laughter.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Wine makes life merry.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "But the Teacher says money is the answer for everything.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "20"
+   ],
+   "scripture": "Do not curse the king even in your thoughts, or curse the rich even in your bedroom, for a bird of the air may carry your words, and a winged creature may report your speech.",
+   "lines": [
+    {
+     "text": "Do not curse the king, even in your thoughts.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Do not curse the rich, even in your bedroom.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "A bird of the air may carry your words.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "A winged creature may report your speech.",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    }
+   ]
+  }
+ ]
+}

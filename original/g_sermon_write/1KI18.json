@@ -1,0 +1,2393 @@
+{
+ "chapter_code": "1KI18",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1"
+   ],
+   "scripture": "After a long time, in the third year of the drought, the word of the LORD came to Elijah: “Go and present yourself to Ahab, and I will send rain upon the face of the earth.”",
+   "lines": [
+    {
+     "text": "A long time passed, until the third year of the drought.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "The word of the LORD came to Elijah.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "The LORD said, \"Go and present yourself to Ahab.\"",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "The LORD said, \"I will send rain upon the face of the earth.\"",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2",
+    "3",
+    "4"
+   ],
+   "scripture": "So Elijah went to present himself to Ahab. The famine was severe in Samaria, and Ahab summoned Obadiah, who was in charge of the palace. (Now Obadiah greatly feared the LORD, for when Jezebel had slaughtered the prophets of the LORD, Obadiah had taken a hundred prophets and hidden them, fifty men per cave, providing them with food and water.)",
+   "lines": [
+    {
+     "text": "So Elijah went to present himself to Ahab.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "The famine was severe in Samaria.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Obadiah was in charge of the palace.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Ahab summoned Obadiah.",
+     "indices": [
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Obadiah greatly feared the LORD.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "Jezebel had slaughtered the prophets of the LORD.",
+     "indices": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+     ]
+    },
+    {
+     "text": "Obadiah had taken a hundred prophets and hidden them.",
+     "indices": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+     ]
+    },
+    {
+     "text": "Obadiah hid fifty men in each cave.",
+     "indices": [
+      50,
+      51,
+      52,
+      53
+     ]
+    },
+    {
+     "text": "Obadiah gave them food and water.",
+     "indices": [
+      54,
+      55,
+      56,
+      57,
+      58,
+      59
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "Then Ahab said to Obadiah, “Go throughout the land to every spring and every valley. Perhaps we will find grass to keep the horses and mules alive so that we will not have to destroy any livestock.”",
+   "lines": [
+    {
+     "text": "Then Ahab said to Obadiah, \"Go throughout the land to every spring and every valley.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Ahab said, \"Perhaps we will find grass to keep the horses and mules alive.\"",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "Ahab said, \"Then we will not have to destroy any livestock.\"",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "So they divided the land to explore. Ahab went one way by himself, and Obadiah went the other way by himself.",
+   "lines": [
+    {
+     "text": "So Ahab and Obadiah divided the land to explore.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Ahab went one way by himself.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Obadiah went the other way by himself.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "Now as Obadiah went on his way, Elijah suddenly met him. When Obadiah recognized him, he fell facedown and said, “Is it you, my lord Elijah?”",
+   "lines": [
+    {
+     "text": "As Obadiah went on his way, Elijah suddenly met him.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Obadiah recognized Elijah.",
+     "indices": [
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Obadiah fell facedown.",
+     "indices": [
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Obadiah said, \"Is it you, my lord Elijah?\"",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "“It is I,” he answered. “Go tell your master, ‘Elijah is here!’ ”",
+   "lines": [
+    {
+     "text": "Elijah answered, \"It is I.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Elijah said, \"Go tell your master, 'Elijah is here!'\"",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "But Obadiah replied, “How have I sinned, that you are handing your servant over to Ahab to put me to death?",
+   "lines": [
+    {
+     "text": "But Obadiah replied, \"How have I sinned?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Obadiah said, \"You are handing your servant over to Ahab to put me to death.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "As surely as the LORD your God lives, there is no nation or kingdom where my lord has not sent someone to search for you. When they said, ‘He is not here,’ he made that kingdom or nation swear that they had not found you.",
+   "lines": [
+    {
+     "text": "Obadiah said, \"As surely as the LORD your God lives...\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Obadiah said, \"My lord Ahab has sent someone to every nation and kingdom to search for you.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Obadiah said, \"They said, 'Elijah is not here.'\"",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "text": "Obadiah said, \"Then Ahab made that kingdom or nation swear that they had not found you.\"",
+     "indices": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "And now you say, ‘Go tell your master that Elijah is here!’",
+   "lines": [
+    {
+     "text": "Obadiah said, \"And now you say, 'Go tell your master that Elijah is here!'\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "I do not know where the Spirit of the LORD may carry you off when I leave you. Then when I go and tell Ahab and he does not find you, he will kill me. But I, your servant, have feared the LORD from my youth.",
+   "lines": [
+    {
+     "text": "Obadiah said, \"When I leave you, the Spirit of the LORD may carry you off.\"",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Obadiah said, \"I do not know where.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Obadiah said, \"I will go and tell Ahab, and he will not find you.\"",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "Obadiah said, \"Then Ahab will kill me.\"",
+     "indices": [
+      31,
+      32,
+      33,
+      34
+     ]
+    },
+    {
+     "text": "Obadiah said, \"But I, your servant, have feared the LORD from my youth.\"",
+     "indices": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "Was it not reported to my lord what I did when Jezebel slaughtered the prophets of the LORD? I hid a hundred prophets of the LORD, fifty men per cave, and I provided them with food and water.",
+   "lines": [
+    {
+     "text": "Obadiah said, \"Was my lord not told what I did when Jezebel slaughtered the prophets of the LORD?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Obadiah said, \"I hid a hundred prophets of the LORD, fifty men in each cave.\"",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Obadiah said, \"I gave them food and water.\"",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "And now you say, ‘Go tell your lord that Elijah is here!’ He will kill me!”",
+   "lines": [
+    {
+     "text": "Obadiah said, \"And now you say, 'Go tell your lord that Elijah is here!'\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Obadiah said, \"Ahab will kill me!\"",
+     "indices": [
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "Then Elijah said, “As surely as the LORD of Hosts lives, before whom I stand, I will present myself to Ahab today.”",
+   "lines": [
+    {
+     "text": "Elijah said, \"As surely as the LORD of Hosts lives, before whom I stand...\" The LORD of Hosts is the LORD who rules great armies.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Elijah said, \"I will present myself to Ahab today.\"",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "So Obadiah went to inform Ahab, who went to meet Elijah.",
+   "lines": [
+    {
+     "text": "So Obadiah went to tell Ahab.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Ahab went to meet Elijah.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17"
+   ],
+   "scripture": "When Ahab saw Elijah, he said to him, “Is that you, O troubler of Israel?”",
+   "lines": [
+    {
+     "text": "Ahab saw Elijah.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Ahab said to Elijah, \"Is that you, O troubler of Israel?\"",
+     "indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "18"
+   ],
+   "scripture": "“I have not troubled Israel,” Elijah replied, “but you and your father’s house have, for you have forsaken the commandments of the LORD and have followed the Baals.",
+   "lines": [
+    {
+     "text": "Elijah replied, \"I have not troubled Israel.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Elijah said, \"But you and your father's house have.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Elijah said, \"You have forsaken the commandments of the LORD.\"",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Elijah said, \"You have followed the Baals.\"",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19"
+   ],
+   "scripture": "Now summon all Israel to meet me on Mount Carmel, along with the four hundred and fifty prophets of Baal and the four hundred prophets of Asherah who eat at Jezebel’s table.”",
+   "lines": [
+    {
+     "text": "Elijah said, \"Now summon all Israel to meet me on Mount Carmel.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Elijah said, \"Bring the four hundred and fifty prophets of Baal.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Elijah said, \"Bring the four hundred prophets of Asherah who eat at Jezebel's table.\" Asherah was a false goddess.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "20"
+   ],
+   "scripture": "So Ahab summoned all the Israelites and assembled the prophets on Mount Carmel.",
+   "lines": [
+    {
+     "text": "So Ahab summoned all the Israelites.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Ahab gathered the prophets on Mount Carmel.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "21"
+   ],
+   "scripture": "Then Elijah approached all the people and said, “How long will you waver between two opinions? If the LORD is God, follow Him. But if Baal is God, follow him.” But the people did not answer a word.",
+   "lines": [
+    {
+     "text": "Then Elijah came near all the people.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Elijah said, \"How long will you waver between two opinions?\" To waver is to keep changing your mind.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Elijah said, \"If the LORD is God, follow Him.\"",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Elijah said, \"But if Baal is God, follow him.\"",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "But the people did not answer a word.",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "22"
+   ],
+   "scripture": "Then Elijah said to the people, “I am the only remaining prophet of the LORD, but Baal has four hundred and fifty prophets.",
+   "lines": [
+    {
+     "text": "Then Elijah said to the people, \"I am the only remaining prophet of the LORD.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Elijah said, \"But Baal has four hundred and fifty prophets.\"",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "23"
+   ],
+   "scripture": "Get two bulls for us. Let the prophets of Baal choose one bull for themselves, cut it into pieces, and place it on the wood but not light the fire. And I will prepare the other bull and place it on the wood but not light the fire.",
+   "lines": [
+    {
+     "text": "Elijah said, \"Get two bulls for us.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Elijah said, \"Let the prophets of Baal choose one bull for themselves.\"",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Elijah said, \"Let them cut it into pieces and place it on the wood.\"",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Elijah said, \"But they must not light the fire.\"",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Elijah said, \"I will prepare the other bull and place it on the wood.\"",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    },
+    {
+     "text": "Elijah said, \"But I will not light the fire.\"",
+     "indices": [
+      43,
+      44,
+      45,
+      46,
+      47
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "24"
+   ],
+   "scripture": "Then you may call on the name of your god, and I will call on the name of the LORD. The God who answers by fire, He is God.” And all the people answered, “What you say is good.”",
+   "lines": [
+    {
+     "text": "Elijah said, \"Then you may call on the name of your god.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Elijah said, \"I will call on the name of the LORD.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Elijah said, \"The God who answers by fire, He is God.\"",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "All the people answered, \"What you say is good.\"",
+     "indices": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "25"
+   ],
+   "scripture": "Then Elijah said to the prophets of Baal, “Since you are so numerous, choose for yourselves one bull and prepare it first. Then call on the name of your god, but do not light the fire.”",
+   "lines": [
+    {
+     "text": "Then Elijah said to the prophets of Baal, \"You are so many, so choose one bull first.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Elijah said, \"Prepare it first.\"",
+     "indices": [
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Elijah said, \"Then call on the name of your god, but do not light the fire.\"",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "26"
+   ],
+   "scripture": "And they took the bull that was given them, prepared it, and called on the name of Baal from morning until noon, shouting, “O Baal, answer us!” But there was no sound, and no one answered as they leaped around the altar they had made.",
+   "lines": [
+    {
+     "text": "The prophets of Baal took the bull that was given them and prepared it.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "They called on the name of Baal from morning until noon.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "They shouted, \"O Baal, answer us!\"",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "But there was no sound, and no one answered.",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    },
+    {
+     "text": "They leaped around the altar they had made.",
+     "indices": [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "27"
+   ],
+   "scripture": "At noon Elijah began to taunt them, saying, “Shout louder, for he is a god! Perhaps he is deep in thought, or occupied, or on a journey. Perhaps he is sleeping and must be awakened!”",
+   "lines": [
+    {
+     "text": "At noon Elijah began to taunt, or mock, the prophets of Baal.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Elijah said, \"Shout louder, for he is a god!\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Elijah said, \"Perhaps he is deep in thought, or busy, or on a journey.\"",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "Elijah said, \"Perhaps he is sleeping and must be woken up!\"",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "28"
+   ],
+   "scripture": "So they shouted louder and cut themselves with knives and lances, as was their custom, until the blood gushed over them.",
+   "lines": [
+    {
+     "text": "So the prophets of Baal shouted louder.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "They cut themselves with knives and lances, or long spears, as was their custom.",
+     "indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "They did this until the blood gushed over them.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "29"
+   ],
+   "scripture": "Midday passed, and they kept on raving until the time of the evening sacrifice. But there was no response; no one answered, no one paid attention.",
+   "lines": [
+    {
+     "text": "Midday passed.",
+     "indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "text": "The prophets of Baal kept on raving until the time of the evening sacrifice.",
+     "indices": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "But there was no response.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "No one answered, and no one paid attention.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "30"
+   ],
+   "scripture": "Then Elijah said to all the people, “Come near to me.” So all the people approached him, and he repaired the altar of the LORD that had been torn down.",
+   "lines": [
+    {
+     "text": "Then Elijah said to all the people, \"Come near to me.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "So all the people came near to Elijah.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "The altar of the LORD had been torn down.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Elijah repaired the altar of the LORD.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "31"
+   ],
+   "scripture": "And Elijah took twelve stones, one for each tribe of the sons of Jacob, to whom the word of the LORD had come and said, “Israel shall be your name.”",
+   "lines": [
+    {
+     "text": "Elijah took twelve stones, one for each tribe of the sons of Jacob.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "The word of the LORD had come to Jacob.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "The LORD had said to Jacob, \"Israel shall be your name.\"",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "32"
+   ],
+   "scripture": "And with the stones, Elijah built an altar in the name of the LORD. Then he dug a trench around the altar large enough to hold two seahs of seed.",
+   "lines": [
+    {
+     "text": "With the stones, Elijah built an altar in the name of the LORD.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Then Elijah dug a trench, a long ditch, around the altar.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "The trench was large enough to hold two seahs of seed, a seah being a measure of grain.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "33",
+    "34"
+   ],
+   "scripture": "Next, he arranged the wood, cut up the bull, placed it on the wood, and said, “Fill four waterpots and pour the water on the offering and on the wood.” “Do it a second time,” he said, and they did it a second time. “Do it a third time,” he said, and they did it a third time.",
+   "lines": [
+    {
+     "text": "Next, Elijah arranged the wood.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Elijah cut up the bull and placed it on the wood.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Elijah said, \"Fill four waterpots and pour the water on the offering and on the wood.\"",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Elijah said, \"Do it a second time.\"",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "text": "They did it a second time.",
+     "indices": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+     ]
+    },
+    {
+     "text": "Elijah said, \"Do it a third time.\"",
+     "indices": [
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+     ]
+    },
+    {
+     "text": "They did it a third time.",
+     "indices": [
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "35"
+   ],
+   "scripture": "So the water ran down around the altar and even filled the trench.",
+   "lines": [
+    {
+     "text": "So the water ran down around the altar.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "The water even filled the trench.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "36"
+   ],
+   "scripture": "At the time of the evening sacrifice, Elijah the prophet approached the altar and said, “O LORD, God of Abraham, Isaac, and Israel, let it be known this day that You are God in Israel and that I am Your servant and have done all these things at Your command.",
+   "lines": [
+    {
+     "text": "At the time of the evening sacrifice, Elijah the prophet came near the altar.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Elijah said, \"O LORD, God of Abraham, Isaac, and Israel...\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Elijah said, \"Let it be known this day that You are God in Israel.\"",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    },
+    {
+     "text": "Elijah said, \"Let it be known that I am Your servant.\"",
+     "indices": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+     ]
+    },
+    {
+     "text": "Elijah said, \"Let it be known that I have done all these things at Your command.\"",
+     "indices": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "37"
+   ],
+   "scripture": "Answer me, O LORD! Answer me, so that this people will know that You, the LORD, are God, and that You have turned their hearts back again.”",
+   "lines": [
+    {
+     "text": "Elijah said, \"Answer me, O LORD! Answer me!\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Elijah said, \"Then this people will know that You, the LORD, are God.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Elijah said, \"They will know that You have turned their hearts back again.\"",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "38"
+   ],
+   "scripture": "Then the fire of the LORD fell and consumed the sacrifice, the wood, the stones, and the dust, and it licked up the water in the trench.",
+   "lines": [
+    {
+     "text": "Then the fire of the LORD fell.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "The fire burned up the sacrifice, the wood, the stones, and the dust.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "The fire licked up the water in the trench.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "39"
+   ],
+   "scripture": "When all the people saw this, they fell facedown and said, “The LORD, He is God! The LORD, He is God!”",
+   "lines": [
+    {
+     "text": "All the people saw this.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The people fell facedown.",
+     "indices": [
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "The people said, \"The LORD, He is God! The LORD, He is God!\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "40"
+   ],
+   "scripture": "Then Elijah ordered them, “Seize the prophets of Baal! Do not let a single one escape.” So they seized them, and Elijah brought them down to the Kishon Valley and slaughtered them there.",
+   "lines": [
+    {
+     "text": "Then Elijah ordered the people, \"Seize the prophets of Baal!\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Elijah said, \"Do not let a single one escape.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "So the people seized the prophets of Baal.",
+     "indices": [
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Elijah brought them down to the Kishon Valley.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "Elijah killed them there.",
+     "indices": [
+      29,
+      30,
+      31,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "41"
+   ],
+   "scripture": "And Elijah said to Ahab, “Go up, eat and drink, for there is the sound of a heavy rain.”",
+   "lines": [
+    {
+     "text": "Elijah said to Ahab, \"Go up, eat and drink.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Elijah said, \"There is the sound of a heavy rain.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "42"
+   ],
+   "scripture": "So Ahab went up to eat and drink. But Elijah climbed to the summit of Carmel, bent down on the ground, and put his face between his knees.",
+   "lines": [
+    {
+     "text": "So Ahab went up to eat and drink.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "But Elijah climbed to the top of Carmel.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Elijah bent down on the ground and put his face between his knees.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "43"
+   ],
+   "scripture": "“Go and look toward the sea,” he said to his servant. So the servant went and looked, and he said, “There is nothing there.” Seven times Elijah said, “Go back.”",
+   "lines": [
+    {
+     "text": "Elijah said to his servant, \"Go and look toward the sea.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "So the servant went and looked.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "The servant said, \"There is nothing there.\"",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "Seven times Elijah said, \"Go back.\"",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "44"
+   ],
+   "scripture": "On the seventh time the servant reported, “There is a cloud as small as a man’s hand rising from the sea.” And Elijah replied, “Go and tell Ahab, ‘Prepare your chariot and go down before the rain stops you.’ ”",
+   "lines": [
+    {
+     "text": "The seventh time, the servant said, \"There is a cloud as small as a man's hand rising from the sea.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "Elijah replied, \"Go and tell Ahab...\"",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "Elijah said, \"Tell Ahab, 'Prepare your chariot and go down before the rain stops you.'\"",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "45"
+   ],
+   "scripture": "Meanwhile, the sky grew dark with clouds and wind, and a heavy rain began to fall. So Ahab rode away and went to Jezreel.",
+   "lines": [
+    {
+     "text": "Meanwhile, the sky grew dark with clouds and wind.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "A heavy rain began to fall.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "So Ahab rode away and went to Jezreel.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "46"
+   ],
+   "scripture": "And the hand of the LORD came upon Elijah, and he tucked his cloak into his belt and ran ahead of Ahab all the way to Jezreel.",
+   "lines": [
+    {
+     "text": "The hand of the LORD came upon Elijah.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Elijah tucked his cloak into his belt.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Elijah ran ahead of Ahab all the way to Jezreel.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,963 @@
+{
+ "chapter_code": "2CH10",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1"
+   ],
+   "scripture": "Then Rehoboam went to Shechem, for all Israel had gone there to make him king.",
+   "lines": [
+    {
+     "text": "Rehoboam went to Shechem, a city in the north of Israel.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "All Israel had gone to Shechem.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "All Israel went there to make Rehoboam king.",
+     "indices": [
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2"
+   ],
+   "scripture": "When Jeroboam son of Nebat heard about this, he returned from Egypt, where he had fled from King Solomon.",
+   "lines": [
+    {
+     "text": "Jeroboam was the son of Nebat.",
+     "indices": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Jeroboam had fled from King Solomon to Egypt.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Jeroboam heard about Rehoboam going to Shechem.",
+     "indices": [
+      0,
+      1,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "So Jeroboam returned from Egypt.",
+     "indices": [
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3",
+    "4"
+   ],
+   "scripture": "So they sent for Jeroboam, and he and all Israel came to Rehoboam and said, “Your father put a heavy yoke on us. But now you should lighten the burden of your father’s service and the heavy yoke he put on us, and we will serve you.”",
+   "lines": [
+    {
+     "text": "So the people of Israel sent for Jeroboam.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Jeroboam and all Israel came to Rehoboam.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "They said, \"Your father put a heavy yoke on us.\" A yoke is a wooden bar that joins two animals for work.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "They said, \"Now lighten the burden of your father's service.\"",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "They said, \"Lighten the heavy yoke he put on us.\"",
+     "indices": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    },
+    {
+     "text": "They said, \"Then we will serve you.\"",
+     "indices": [
+      42,
+      43,
+      44,
+      45,
+      46
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "Rehoboam answered, “Come back to me in three days.” So the people departed.",
+   "lines": [
+    {
+     "text": "Rehoboam answered, \"Come back to me in three days.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "So the people left.",
+     "indices": [
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "Then King Rehoboam consulted with the elders who had served his father Solomon during his lifetime. “How do you advise me to respond to these people?” he asked.",
+   "lines": [
+    {
+     "text": "Some elders had served Solomon, Rehoboam's father, during his lifetime.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "King Rehoboam consulted the elders, asking them for advice.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Rehoboam asked, \"How do you advise me to answer these people?\"",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "They replied, “If you will be kind to these people and please them by speaking kind words to them, they will be your servants forever.”",
+   "lines": [
+    {
+     "text": "The elders replied, \"If you will be kind to these people, they will be your servants forever.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "The elders said, \"Please them by speaking kind words to them.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "But Rehoboam rejected the advice of the elders; instead, he consulted the young men who had grown up with him and served him.",
+   "lines": [
+    {
+     "text": "But Rehoboam rejected the advice of the elders.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Some young men had grown up with Rehoboam.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "These young men served Rehoboam.",
+     "indices": [
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Instead, Rehoboam consulted the young men.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "He asked them, “What message do you advise that we send back to these people who have spoken to me, saying, ‘Lighten the yoke your father put on us’?”",
+   "lines": [
+    {
+     "text": "The people had said to Rehoboam, \"Lighten the yoke your father put on us.\"",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "Rehoboam asked the young men, \"What message do you advise that we send back to these people?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "The young men who had grown up with him replied, “This is how you should answer these people who said to you, ‘Your father made our yoke heavy, but you should make it lighter.’ This is what you should tell them: ‘My little finger is thicker than my father’s waist!",
+   "lines": [
+    {
+     "text": "The young men replied, \"This is how you should answer these people.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "The young men said, \"These people said your father made their yoke heavy.\"",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "The young men said, \"They asked you to make it lighter.\"",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "The young men told Rehoboam to say, \"My little finger is thicker than my father's waist!\"",
+     "indices": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "Whereas my father burdened you with a heavy yoke, I will add to your yoke. Whereas my father scourged you with whips, I will scourge you with scorpions.’ ”",
+   "lines": [
+    {
+     "text": "The young men told Rehoboam to say, \"My father burdened you with a heavy yoke.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "The young men told Rehoboam to say, \"I will add to your yoke.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "The young men told Rehoboam to say, \"My father scourged you with whips.\" To scourge is to beat someone hard.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "The young men told Rehoboam to say, \"I will scourge you with scorpions.\" Scorpions are small animals with a painful sting.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "After three days, Jeroboam and all the people returned to Rehoboam, since the king had said, “Come back to me on the third day.”",
+   "lines": [
+    {
+     "text": "King Rehoboam had said, \"Come back to me on the third day.\"",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "After three days, Jeroboam and all the people returned to Rehoboam.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13",
+    "14"
+   ],
+   "scripture": "And the king answered them harshly. King Rehoboam rejected the advice of the elders and spoke to them as the young men had advised, saying, “Whereas my father made your yoke heavy, I will add to your yoke. Whereas my father scourged you with whips, I will scourge you with scorpions.”",
+   "lines": [
+    {
+     "text": "King Rehoboam answered the people harshly.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "King Rehoboam rejected the advice of the elders.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Rehoboam spoke to the people as the young men had advised.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "Rehoboam said, \"My father made your yoke heavy.\"",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "text": "Rehoboam said, \"I will add to your yoke.\"",
+     "indices": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    },
+    {
+     "text": "Rehoboam said, \"My father scourged you with whips.\"",
+     "indices": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+     ]
+    },
+    {
+     "text": "Rehoboam said, \"I will scourge you with scorpions.\"",
+     "indices": [
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "So the king did not listen to the people, and indeed this turn of events was from God, in order that the LORD might fulfill the word that He had spoken through Ahijah the Shilonite to Jeroboam son of Nebat.",
+   "lines": [
+    {
+     "text": "So King Rehoboam did not listen to the people.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Through Ahijah the Shilonite, the LORD had spoken a word to Jeroboam son of Nebat.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+     ]
+    },
+    {
+     "text": "This turn of events was from God.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "It happened so that the LORD might fulfill His word, making it come true.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16",
+    "17"
+   ],
+   "scripture": "When all Israel saw that the king had refused to listen to them, they answered the king: “What portion do we have in David, and what inheritance in the son of Jesse? To your tents, O Israel! Look now to your own house, O David!” So all the Israelites went home, but Rehoboam still reigned over the Israelites living in the cities of Judah.",
+   "lines": [
+    {
+     "text": "All Israel saw that the king had refused to listen to them.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "All Israel answered the king.",
+     "indices": [
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "They said, \"What portion, what share, do we have in David?\"",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "They said, \"What inheritance do we have in the son of Jesse?\" The son of Jesse is David.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "text": "They said, \"To your tents, O Israel!\"",
+     "indices": [
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "text": "They said, \"Look now to your own house, O David!\"",
+     "indices": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+     ]
+    },
+    {
+     "text": "So all the Israelites went home.",
+     "indices": [
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+     ]
+    },
+    {
+     "text": "But Rehoboam still reigned over the Israelites living in the cities of Judah.",
+     "indices": [
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "18"
+   ],
+   "scripture": "Then King Rehoboam sent out Hadoram, who was in charge of the forced labor, but the Israelites stoned him to death. And King Rehoboam mounted his chariot in haste and escaped to Jerusalem.",
+   "lines": [
+    {
+     "text": "Hadoram was in charge of the forced labor, the work people were made to do.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "King Rehoboam sent out Hadoram.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "But the Israelites stoned Hadoram to death.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "King Rehoboam mounted his chariot in haste, in a hurry.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "King Rehoboam escaped to Jerusalem.",
+     "indices": [
+      29,
+      30,
+      31,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19"
+   ],
+   "scripture": "So to this day Israel has been in rebellion against the house of David.",
+   "lines": [
+    {
+     "text": "Israel rebelled against the house of David, meaning David's family of kings.",
+     "indices": [
+      4,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Israel was still in rebellion on the day this was written.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   ]
+  }
+ ]
+}

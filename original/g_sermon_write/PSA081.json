@@ -8,23 +8,11 @@
    "scripture": "For the choirmaster. According to Gittith. Of Asaph.",
    "lines": [
     {
-     "text": "A choirmaster is the leader of the singers.",
-     "indices": [
-      2
-     ]
-    },
-    {
      "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
       2
-     ]
-    },
-    {
-     "text": "Gittith is a music word whose meaning is uncertain.",
-     "indices": [
-      5
      ]
     },
     {
@@ -51,21 +39,15 @@
    "scripture": "Sing for joy to God our strength; make a joyful noise to the God of Jacob.",
    "lines": [
     {
-     "text": "God is our strength.",
-     "indices": [
-      4,
-      5,
-      6
-     ]
-    },
-    {
-     "text": "Sing for joy to God.",
+     "text": "Sing for joy to God our strength.",
      "indices": [
       0,
       1,
       2,
       3,
-      4
+      4,
+      5,
+      6
      ]
     },
     {
@@ -100,18 +82,11 @@
      ]
     },
     {
-     "text": "Strike the tambourine, a small hand drum.",
+     "text": "Strike the tambourine.",
      "indices": [
       4,
       5,
       6
-     ]
-    },
-    {
-     "text": "A harp and a lyre are stringed instruments.",
-     "indices": [
-      11,
-      13
      ]
     },
     {
@@ -135,14 +110,7 @@
    "scripture": "Sound the ram’s horn at the New Moon, and at the full moon on the day of our Feast.",
    "lines": [
     {
-     "text": "The New Moon was a feast day at the start of each month.",
-     "indices": [
-      6,
-      7
-     ]
-    },
-    {
-     "text": "Sound the ram's horn at the New Moon.",
+     "text": "Sound the ram's horn at the New Moon, the feast day at the start of each month.",
      "indices": [
       0,
       1,
@@ -179,12 +147,6 @@
    "scripture": "For this is a statute for Israel, an ordinance of the God of Jacob.",
    "lines": [
     {
-     "text": "A statute is a law.",
-     "indices": [
-      4
-     ]
-    },
-    {
      "text": "This is a statute for Israel.",
      "indices": [
       0,
@@ -194,12 +156,6 @@
       4,
       5,
       6
-     ]
-    },
-    {
-     "text": "An ordinance is a rule given by authority.",
-     "indices": [
-      8
      ]
     },
     {
@@ -223,12 +179,6 @@
    ],
    "scripture": "He ordained it as a testimony for Joseph when he went out over the land of Egypt, where I heard an unfamiliar language: “I relieved his shoulder of the burden; his hands were freed from the basket.",
    "lines": [
-    {
-     "text": "A testimony is God's witness, His word that tells what is true.",
-     "indices": [
-      5
-     ]
-    },
     {
      "text": "God ordained, set up, it as a testimony for Joseph.",
      "indices": [
@@ -328,13 +278,7 @@
      ]
     },
     {
-     "text": "Meribah is a place where Israel quarreled with God over water.",
-     "indices": [
-      24
-     ]
-    },
-    {
-     "text": "God says, \"I tested you at the waters of Meribah.\"",
+     "text": "God says, \"I tested you at the waters of Meribah.\" Meribah is the place where Israel quarreled with God over water.",
      "indices": [
       17,
       18,
@@ -343,12 +287,7 @@
       21,
       22,
       23,
-      24
-     ]
-    },
-    {
-     "text": "Selah is a word in the psalms that may mean pause.",
-     "indices": [
+      24,
       25
      ]
     },
@@ -500,13 +439,6 @@
    "scripture": "So I gave them up to their stubborn hearts to follow their own devices.",
    "lines": [
     {
-     "text": "Their hearts were stubborn.",
-     "indices": [
-      7,
-      8
-     ]
-    },
-    {
      "text": "So God gave them up to their stubborn hearts.",
      "indices": [
       0,
@@ -518,13 +450,6 @@
       6,
       7,
       8
-     ]
-    },
-    {
-     "text": "Their own devices are their own plans.",
-     "indices": [
-      12,
-      13
      ]
     },
     {
@@ -571,12 +496,6 @@
      ]
     },
     {
-     "text": "To subdue is to bring under control.",
-     "indices": [
-      18
-     ]
-    },
-    {
      "text": "Then God would soon subdue their enemies!",
      "indices": [
       14,
@@ -609,13 +528,7 @@
    "scripture": "Those who hate the LORD would feign obedience, and their doom would last forever.",
    "lines": [
     {
-     "text": "To feign is to pretend.",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "Those who hate the LORD would feign obedience.",
+     "text": "Those who hate the LORD would feign obedience, only pretending to obey.",
      "indices": [
       0,
       1,
@@ -628,13 +541,7 @@
      ]
     },
     {
-     "text": "Doom is a terrible end.",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "Their doom would last forever.",
+     "text": "Their doom, their terrible end, would last forever.",
      "indices": [
       8,
       9,

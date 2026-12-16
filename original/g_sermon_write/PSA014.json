@@ -8,7 +8,7 @@
    "scripture": "For the choirmaster. Of David.",
    "lines": [
     {
-     "text": "This psalm is for the choirmaster, the leader of the singers.",
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
@@ -46,7 +46,7 @@
      ]
     },
     {
-     "text": "They are corrupt.",
+     "text": "Such people are corrupt.",
      "indices": [
       10,
       11,
@@ -168,7 +168,7 @@
    "scripture": "Will the workers of iniquity never learn? They devour my people like bread; they refuse to call upon the LORD.",
    "lines": [
     {
-     "text": "The psalm asks, \"Will the workers of iniquity never learn?\"",
+     "text": "David asks, \"Will the workers of iniquity never learn?\"",
      "indices": [
       0,
       1,
@@ -291,7 +291,7 @@
      ]
     },
     {
-     "text": "The LORD will restore His captive people.",
+     "text": "When the LORD restores His captive people, let Jacob, another name for Israel, rejoice.",
      "indices": [
       10,
       11,
@@ -299,18 +299,7 @@
       13,
       14,
       15,
-      16
-     ]
-    },
-    {
-     "text": "Jacob is another name for Israel.",
-     "indices": [
-      18
-     ]
-    },
-    {
-     "text": "Then let Jacob rejoice.",
-     "indices": [
+      16,
       17,
       18,
       19

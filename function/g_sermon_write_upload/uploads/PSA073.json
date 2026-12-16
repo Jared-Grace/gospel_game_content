@@ -8,12 +8,6 @@
    "scripture": "A Psalm of Asaph.",
    "lines": [
     {
-     "text": "Asaph was a leader of music in the temple.",
-     "indices": [
-      3
-     ]
-    },
-    {
      "text": "This is a psalm of Asaph.",
      "indices": [
       0,
@@ -97,13 +91,17 @@
    "scripture": "For I envied the arrogant when I saw the prosperity of the wicked.",
    "lines": [
     {
-     "text": "Prosperity is wealth and success.",
+     "text": "Asaph envied the arrogant, the proud.",
      "indices": [
-      9
+      0,
+      1,
+      2,
+      3,
+      4
      ]
     },
     {
-     "text": "Asaph saw the prosperity of the wicked.",
+     "text": "He envied them when he saw the prosperity of the wicked.",
      "indices": [
       5,
       6,
@@ -113,22 +111,6 @@
       10,
       11,
       12
-     ]
-    },
-    {
-     "text": "Envy is wanting what someone else has.",
-     "indices": [
-      2
-     ]
-    },
-    {
-     "text": "Asaph envied the arrogant, the proud.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4
      ]
     }
    ]
@@ -183,7 +165,7 @@
      ]
     },
     {
-     "text": "They are not afflicted, troubled, like other men.",
+     "text": "They are not afflicted like other men.",
      "indices": [
       8,
       9,
@@ -232,12 +214,6 @@
    "scripture": "From their prosperity proceeds iniquity; the imaginations of their hearts run wild.",
    "lines": [
     {
-     "text": "Iniquity means sin.",
-     "indices": [
-      4
-     ]
-    },
-    {
      "text": "From their prosperity proceeds iniquity.",
      "indices": [
       0,
@@ -268,12 +244,6 @@
    "scripture": "They mock and speak with malice; with arrogance they threaten oppression.",
    "lines": [
     {
-     "text": "Malice is the wish to hurt others.",
-     "indices": [
-      5
-     ]
-    },
-    {
      "text": "They mock and speak with malice.",
      "indices": [
       0,
@@ -285,13 +255,7 @@
      ]
     },
     {
-     "text": "Oppression is cruel and unjust treatment.",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "With arrogance they threaten oppression.",
+     "text": "With arrogance they threaten oppression, cruel and unjust treatment.",
      "indices": [
       6,
       7,
@@ -318,12 +282,6 @@
       4,
       5,
       6
-     ]
-    },
-    {
-     "text": "To strut is to walk proudly.",
-     "indices": [
-      10
      ]
     },
     {
@@ -377,13 +335,6 @@
    ],
    "scripture": "The wicked say, “How can God know? Does the Most High have knowledge?”",
    "lines": [
-    {
-     "text": "The Most High is a name for God.",
-     "indices": [
-      9,
-      10
-     ]
-    },
     {
      "text": "The wicked say, \"How can God know?\"",
      "indices": [
@@ -454,8 +405,11 @@
    "scripture": "Surely in vain I have kept my heart pure; in innocence I have washed my hands.",
    "lines": [
     {
-     "text": "Asaph has kept his heart pure.",
+     "text": "Asaph says he has kept his heart pure surely in vain.",
      "indices": [
+      0,
+      1,
+      2,
       3,
       4,
       5,
@@ -475,14 +429,6 @@
       14,
       15
      ]
-    },
-    {
-     "text": "Asaph said it was surely in vain, for nothing.",
-     "indices": [
-      0,
-      1,
-      2
-     ]
     }
    ]
   },
@@ -493,7 +439,7 @@
    "scripture": "For I am afflicted all day long and punished every morning.",
    "lines": [
     {
-     "text": "Asaph is afflicted, troubled, all day long.",
+     "text": "Asaph is afflicted all day long.",
      "indices": [
       0,
       1,
@@ -522,7 +468,7 @@
    "scripture": "If I had said, “I will speak this way,” then I would have betrayed Your children.",
    "lines": [
     {
-     "text": "Asaph might have said, \"I will speak this way.\"",
+     "text": "Suppose Asaph had said, \"I will speak this way.\"",
      "indices": [
       0,
       1,
@@ -577,12 +523,6 @@
       10,
       11,
       12
-     ]
-    },
-    {
-     "text": "A sanctuary is a holy place where God is worshiped.",
-     "indices": [
-      17
      ]
     },
     {
@@ -738,14 +678,7 @@
      ]
     },
     {
-     "text": "A brute beast is an animal that does not think.",
-     "indices": [
-      18,
-      19
-     ]
-    },
-    {
-     "text": "Asaph was a brute beast before God.",
+     "text": "Asaph was a brute beast before God, an animal that does not think.",
      "indices": [
       15,
       16,
@@ -793,12 +726,6 @@
    ],
    "scripture": "You guide me with Your counsel, and later receive me in glory.",
    "lines": [
-    {
-     "text": "Counsel is wise advice.",
-     "indices": [
-      5
-     ]
-    },
     {
      "text": "God guides Asaph with His counsel.",
      "indices": [
@@ -889,12 +816,6 @@
      ]
     },
     {
-     "text": "A portion is a share given to someone.",
-     "indices": [
-      17
-     ]
-    },
-    {
      "text": "God is Asaph's portion forever.",
      "indices": [
       15,
@@ -959,12 +880,6 @@
       9,
       10,
       11
-     ]
-    },
-    {
-     "text": "A refuge is a safe place to hide.",
-     "indices": [
-      19
      ]
     },
     {

@@ -9,7 +9,7 @@
    "scripture": "Hallelujah! Praise the name of the LORD. Give praise, O servants of the LORD, who stand in the house of the LORD, in the courts of the house of our God.",
    "lines": [
     {
-     "text": "Hallelujah, praise the LORD!",
+     "text": "The psalmist says, \"Hallelujah!\"",
      "indices": [
       0
      ]
@@ -305,7 +305,7 @@
      ]
     },
     {
-     "text": "They were against Pharaoh and all his servants.",
+     "text": "They were against Pharaoh, the king of Egypt, and all his servants.",
      "indices": [
       10,
       11,
@@ -325,18 +325,13 @@
    "scripture": "He struck down many nations and slaughtered mighty kings: Sihon king of the Amorites, Og king of Bashan, and all the kings of Canaan.",
    "lines": [
     {
-     "text": "He struck down many nations.",
+     "text": "He struck down many nations and slaughtered mighty kings.",
      "indices": [
       0,
       1,
       2,
       3,
-      4
-     ]
-    },
-    {
-     "text": "He slaughtered, killed, mighty kings.",
-     "indices": [
+      4,
       5,
       6,
       7,
@@ -344,27 +339,17 @@
      ]
     },
     {
-     "text": "He killed Sihon king of the Amorites.",
+     "text": "He killed Sihon king of the Amorite people, Og king of Bashan, and all the kings of Canaan.",
      "indices": [
       9,
       10,
       11,
       12,
-      13
-     ]
-    },
-    {
-     "text": "He killed Og king of Bashan.",
-     "indices": [
+      13,
       14,
       15,
       16,
-      17
-     ]
-    },
-    {
-     "text": "He killed all the kings of Canaan.",
-     "indices": [
+      17,
       18,
       19,
       20,
@@ -425,7 +410,7 @@
      ]
     },
     {
-     "text": "His renown, His fame, lasts through all generations.",
+     "text": "His renown lasts through all generations.",
      "indices": [
       6,
       7,
@@ -445,7 +430,7 @@
    "scripture": "For the LORD will vindicate His people and will have compassion on His servants.",
    "lines": [
     {
-     "text": "The LORD will vindicate, defend, His people.",
+     "text": "The LORD will vindicate His people.",
      "indices": [
       0,
       1,
@@ -621,7 +606,7 @@
      ]
     },
     {
-     "text": "House of Levi, bless the LORD.",
+     "text": "House of Levi, the tribe that serves at God's house, bless the LORD.",
      "indices": [
       14,
       15,
@@ -675,7 +660,7 @@
      ]
     },
     {
-     "text": "Hallelujah, praise the LORD!",
+     "text": "The psalmist says, \"Hallelujah!\"",
      "indices": [
       11
      ]

@@ -1,0 +1,2387 @@
+{
+ "chapter_code": "1KI20",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1"
+   ],
+   "scripture": "Now Ben-hadad king of Aram assembled his entire army. Accompanied by thirty-two kings with their horses and chariots, he marched up, besieged Samaria, and waged war against it.",
+   "lines": [
+    {
+     "text": "Ben-hadad king of Aram assembled his entire army.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Thirty-two kings came with Ben-hadad, with their horses and chariots.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Ben-hadad marched up and besieged Samaria.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Ben-hadad waged war against Samaria.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2",
+    "3"
+   ],
+   "scripture": "Then he sent messengers into the city to Ahab king of Israel, saying, “This is what Ben-hadad says: ‘Your silver and gold are mine, and your best wives and children are mine!’ ”",
+   "lines": [
+    {
+     "text": "Then Ben-hadad sent messengers into the city to Ahab king of Israel.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "The messengers said, \"This is what Ben-hadad says.\"",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Ben-hadad says, \"Your silver and gold are mine.\"",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Ben-hadad says, \"Your best wives and children are mine!\"",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "And the king of Israel replied, “Just as you say, my lord the king: I am yours, along with all that I have.”",
+   "lines": [
+    {
+     "text": "The king of Israel replied, \"Just as you say, my lord the king.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Ahab said, \"I am yours, along with all that I have.\"",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "The messengers came back and said, “This is what Ben-hadad says: ‘I have sent to you to demand your silver, your gold, your wives, and your children.",
+   "lines": [
+    {
+     "text": "The messengers came back and said, \"This is what Ben-hadad says.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Ben-hadad says, \"I have sent to you to demand your silver, your gold, your wives, and your children.\"",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "But about this time tomorrow I will send my servants to search your palace and the houses of your servants. They will seize and carry away all that is precious to you.’ ”",
+   "lines": [
+    {
+     "text": "Ben-hadad says, \"About this time tomorrow I will send my servants to search your palace and the houses of your servants.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Ben-hadad says, \"They will seize and carry away all that is precious to you.\"",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "Then the king of Israel summoned all the elders of the land and said, “Please take note and see that this man is looking for trouble, for when he demanded my wives, my children, my silver, and my gold, I did not deny him.”",
+   "lines": [
+    {
+     "text": "Then the king of Israel summoned all the elders of the land.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Ahab said, \"Please take note and see that this man is looking for trouble.\"",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "Ahab said, \"He demanded my wives, my children, my silver, and my gold.\"",
+     "indices": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+     ]
+    },
+    {
+     "text": "Ahab said, \"I did not deny him.\"",
+     "indices": [
+      39,
+      40,
+      41,
+      42,
+      43
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "And the elders and the people all said, “Do not listen to him or consent to his terms.”",
+   "lines": [
+    {
+     "text": "The elders and all the people said, \"Do not listen to him.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "They said, \"Do not consent to his terms.\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "So Ahab answered the messengers of Ben-hadad, “Tell my lord the king, ‘All that you demanded of your servant the first time I will do, but this thing I cannot do.’ ” So the messengers departed and relayed the message to Ben-hadad.",
+   "lines": [
+    {
+     "text": "So Ahab answered the messengers of Ben-hadad, \"Tell my lord the king...\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Ahab said, \"All that you demanded of your servant the first time I will do.\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "Ahab said, \"But this thing I cannot do.\"",
+     "indices": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "So the messengers departed and took the message to Ben-hadad.",
+     "indices": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "Then Ben-hadad sent another message to Ahab: “May the gods deal with me, and ever so severely, if enough dust remains of Samaria for each of my men to have a handful.”",
+   "lines": [
+    {
+     "text": "Then Ben-hadad sent another message to Ahab.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Ben-hadad said, \"May the gods deal with me, and ever so severely...\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Ben-hadad said, \"...if enough dust remains of Samaria for each of my men to have a handful.\"",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "And the king of Israel replied, “Tell him: ‘The one putting on his armor should not boast like one taking it off.’ ”",
+   "lines": [
+    {
+     "text": "The king of Israel replied, \"Tell him...\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Ahab said, \"The one putting on his armor should not boast like one taking it off.\" To boast is to brag.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "Ben-hadad received this message while he and the kings were drinking in their tents, and he said to his servants, “Take your positions.” So they stationed themselves against the city.",
+   "lines": [
+    {
+     "text": "Ben-hadad received this message.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Ben-hadad and the kings were drinking in their tents.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Ben-hadad said to his servants, \"Take your positions.\"",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "So they took their places against the city.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "Meanwhile a prophet approached Ahab king of Israel and declared, “This is what the LORD says: ‘Do you see this entire great army? Behold, I will deliver it into your hand this very day, and you will know that I am the LORD.’ ”",
+   "lines": [
+    {
+     "text": "Meanwhile a prophet came to Ahab king of Israel.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "The prophet said, \"This is what the LORD says.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "The LORD says, \"Do you see this entire great army?\"",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "The LORD says, \"Look, I will deliver it into your hand this very day.\"",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "The LORD says, \"Then you will know that I am the LORD.\"",
+     "indices": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "“By whom?” Ahab asked. And the prophet replied, “This is what the LORD says: ‘By the young officers of the district governors.’ ” “Who will start the battle?” asked Ahab. “You will,” answered the prophet.",
+   "lines": [
+    {
+     "text": "Ahab asked, \"By whom?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "The prophet replied, \"This is what the LORD says.\"",
+     "indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "The LORD says, \"By the young officers of the district governors.\"",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Ahab asked, \"Who will start the battle?\"",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "The prophet answered, \"You will.\"",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "So Ahab assembled the young officers of the district governors, and there were 232 men. And after them, he assembled the rest of the Israelite troops, 7,000 in all.",
+   "lines": [
+    {
+     "text": "So Ahab assembled the young officers of the district governors.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "There were 232 men.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "After them, Ahab assembled the rest of the Israelite troops.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "There were 7,000 in all.",
+     "indices": [
+      26,
+      27,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "They marched out at noon while Ben-hadad and the 32 kings allied with him were in their tents getting drunk.",
+   "lines": [
+    {
+     "text": "The Israelites marched out at noon.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Meanwhile Ben-hadad and the 32 kings allied with him, joined with him for war, were in their tents getting drunk.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17"
+   ],
+   "scripture": "And the young officers of the district governors marched out first. Now Ben-hadad had sent out scouts, who reported to him, “Men are marching out of Samaria.”",
+   "lines": [
+    {
+     "text": "The young officers of the district governors marched out first.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Ben-hadad had sent out scouts, men sent ahead to look around.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "The scouts reported to Ben-hadad, \"Men are marching out of Samaria.\"",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "18"
+   ],
+   "scripture": "“If they have marched out in peace,” he said, “take them alive. Even if they have marched out for war, take them alive.”",
+   "lines": [
+    {
+     "text": "Ben-hadad said, \"If they have marched out in peace, take them alive.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Ben-hadad said, \"Even if they have marched out for war, take them alive.\"",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19",
+    "20"
+   ],
+   "scripture": "Meanwhile, these young officers of the district governors marched out of the city, with the army behind them, and each one struck down his opponent. So the Arameans fled, with the Israelites in pursuit. But Ben-hadad king of Aram escaped on horseback with the cavalry.",
+   "lines": [
+    {
+     "text": "Meanwhile, these young officers of the district governors marched out of the city.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "The army was behind them.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Each one struck down his opponent, the man fighting him.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "So the Arameans, the people of Aram, fled.",
+     "indices": [
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "The Israelites chased them.",
+     "indices": [
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "But Ben-hadad king of Aram escaped on horseback with the cavalry.",
+     "indices": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "21"
+   ],
+   "scripture": "Then the king of Israel marched out and attacked the horses and chariots, inflicting a great slaughter on the Arameans.",
+   "lines": [
+    {
+     "text": "Then the king of Israel marched out and attacked the horses and chariots.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "The king of Israel struck the Arameans with a great slaughter.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "22"
+   ],
+   "scripture": "Afterward, the prophet approached the king of Israel and said, “Go and strengthen your position, and take note what you must do, for in the spring the king of Aram will come up against you.”",
+   "lines": [
+    {
+     "text": "Afterward, the prophet came to the king of Israel.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "The prophet said, \"Go and strengthen your position.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "The prophet said, \"Take note what you must do.\"",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "The prophet said, \"In the spring the king of Aram will come up against you.\"",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "23"
+   ],
+   "scripture": "Meanwhile, the servants of the king of Aram said to him, “Their gods are gods of the hills. That is why they prevailed over us. Instead, we should fight them on the plains; surely then we will prevail.",
+   "lines": [
+    {
+     "text": "Meanwhile, the servants of the king of Aram spoke to him.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "The servants said, \"Their gods are gods of the hills.\"",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "The servants said, \"That is why they prevailed over us.\" To prevail is to win.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "The servants said, \"Instead, we should fight them on the plains.\"",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "The servants said, \"Surely then we will prevail.\"",
+     "indices": [
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "24"
+   ],
+   "scripture": "So do this: Dismiss all the kings from their positions and replace them with other officers.",
+   "lines": [
+    {
+     "text": "The servants said, \"Dismiss all the kings from their positions.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "The servants said, \"Replace them with other officers.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "25"
+   ],
+   "scripture": "And you must raise an army like the one you have lost—horse for horse and chariot for chariot—so we can fight the Israelites on the plain, where we will surely prevail.” And the king approved their plan and acted accordingly.",
+   "lines": [
+    {
+     "text": "The servants said, \"You must raise an army like the one you have lost.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "The servants said, \"Horse for horse and chariot for chariot.\"",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "The servants said, \"Then we can fight the Israelites on the plain, where we will surely prevail.\"",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "The king approved their plan and did it.",
+     "indices": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "26"
+   ],
+   "scripture": "In the spring, Ben-hadad mobilized the Arameans and went up to Aphek to fight against Israel.",
+   "lines": [
+    {
+     "text": "In the spring, Ben-hadad mobilized the Arameans, gathering them for war.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Ben-hadad went up to Aphek to fight against Israel.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "27"
+   ],
+   "scripture": "The Israelites also mobilized, gathered supplies, and marched out to meet them. The Israelites camped before them like two small flocks of goats, while the Arameans covered the countryside.",
+   "lines": [
+    {
+     "text": "The Israelites also mobilized and gathered supplies.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The Israelites marched out to meet them.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "The Israelites camped before them like two small flocks of goats.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "But the Arameans covered the countryside.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "28"
+   ],
+   "scripture": "Then the man of God approached the king of Israel and said, “This is what the LORD says: ‘Because the Arameans think the LORD is a god of the hills and not of the valleys, I will deliver all this great army into your hand. Then you will know that I am the LORD.’ ”",
+   "lines": [
+    {
+     "text": "Then the man of God came to the king of Israel.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "The man of God said, \"This is what the LORD says.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "The LORD says, \"The Arameans think the LORD is a god of the hills and not of the valleys.\"",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    },
+    {
+     "text": "The LORD says, \"So I will deliver all this great army into your hand.\"",
+     "indices": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+     ]
+    },
+    {
+     "text": "The LORD says, \"Then you will know that I am the LORD.\"",
+     "indices": [
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "29"
+   ],
+   "scripture": "For seven days the armies camped opposite each other, and on the seventh day the battle ensued, and the Israelites struck down the Arameans—a hundred thousand foot soldiers in one day.",
+   "lines": [
+    {
+     "text": "For seven days the armies camped opposite each other.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "On the seventh day the battle began.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "The Israelites struck down a hundred thousand Aramean foot soldiers in one day.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "30"
+   ],
+   "scripture": "The rest of them fled into the city of Aphek, where the wall fell on twenty-seven thousand of the remaining men. Ben-hadad also fled to the city and hid in an inner room.",
+   "lines": [
+    {
+     "text": "The rest of them fled into the city of Aphek.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "There the wall fell on twenty-seven thousand of the remaining men.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Ben-hadad also fled to the city.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "Ben-hadad hid in an inner room.",
+     "indices": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "31"
+   ],
+   "scripture": "Then the servants of Ben-hadad said to him, “Look now, we have heard that the kings of the house of Israel are merciful. Let us go out to the king of Israel with sackcloth around our waists and ropes around our heads. Perhaps he will spare your life.”",
+   "lines": [
+    {
+     "text": "Then the servants of Ben-hadad spoke to him.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "The servants said, \"Look, we have heard that the kings of the house of Israel are merciful.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "The servants said, \"Let us go out to the king of Israel with sackcloth around our waists.\" Sackcloth is rough cloth worn to show sorrow.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    },
+    {
+     "text": "The servants said, \"Let us put ropes around our heads.\"",
+     "indices": [
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    },
+    {
+     "text": "The servants said, \"Perhaps he will spare your life.\"",
+     "indices": [
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "32"
+   ],
+   "scripture": "So with sackcloth around their waists and ropes around their heads, they went to the king of Israel and said, “Your servant Ben-hadad says, ‘Please spare my life.’ ” And the king answered, “Is he still alive? He is my brother.”",
+   "lines": [
+    {
+     "text": "So the servants put sackcloth around their waists and ropes around their heads.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "They went to the king of Israel.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "They said, \"Your servant Ben-hadad says, 'Please spare my life.'\"",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "The king answered, \"Is he still alive?\"",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    },
+    {
+     "text": "The king said, \"He is my brother.\"",
+     "indices": [
+      38,
+      39,
+      40,
+      41
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "33"
+   ],
+   "scripture": "Now the men were looking for a sign of hope, and they quickly grasped at this word and replied, “Yes, your brother Ben-hadad.” “Go and get him!” said the king. Then Ben-hadad came out, and Ahab had him come up into his chariot.",
+   "lines": [
+    {
+     "text": "The men were looking for a sign of hope.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "They quickly grasped at this word and replied, \"Yes, your brother Ben-hadad.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "The king said, \"Go and get him!\"",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "Then Ben-hadad came out.",
+     "indices": [
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    },
+    {
+     "text": "Ahab had Ben-hadad come up into his chariot.",
+     "indices": [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "34"
+   ],
+   "scripture": "Ben-hadad said to him, “I will restore the cities my father took from your father; you may set up your own marketplaces in Damascus, as my father did in Samaria.” “By this treaty I release you,” Ahab replied. So he made a treaty with him and sent him away.",
+   "lines": [
+    {
+     "text": "Ben-hadad said to Ahab, \"I will restore the cities my father took from your father.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Ben-hadad said, \"You may set up your own marketplaces in Damascus, as my father did in Samaria.\"",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "Ahab replied, \"By this treaty I release you.\"",
+     "indices": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+     ]
+    },
+    {
+     "text": "So Ahab made a treaty with Ben-hadad and sent him away.",
+     "indices": [
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "35"
+   ],
+   "scripture": "Meanwhile, by the word of the LORD, one of the sons of the prophets said to his companion, “Strike me, please!” But the man refused to strike him.",
+   "lines": [
+    {
+     "text": "By the word of the LORD, one of the sons of the prophets, a group of prophets, spoke to his companion.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "The prophet said, \"Strike me, please!\"",
+     "indices": [
+      14,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "But the man refused to strike him.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "36"
+   ],
+   "scripture": "Then the prophet said to him, “Because you have not obeyed the voice of the LORD, as soon as you depart from me a lion will kill you.” And when he left, a lion found him and killed him.",
+   "lines": [
+    {
+     "text": "Then the prophet said to the man, \"You have not obeyed the voice of the LORD.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "The prophet said, \"So as soon as you depart from me, a lion will kill you.\"",
+     "indices": [
+      6,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "When the man left, a lion found him and killed him.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "37",
+    "38"
+   ],
+   "scripture": "Then the prophet found another man and said, “Strike me, please!” So the man struck him and wounded him, and the prophet went and waited on the road for the king, disguising himself with a bandage over his eyes.",
+   "lines": [
+    {
+     "text": "Then the prophet found another man and said, \"Strike me, please!\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "So the man struck the prophet and wounded him.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "The prophet went and waited on the road for the king.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "The prophet disguised himself with a bandage over his eyes.",
+     "indices": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "39"
+   ],
+   "scripture": "As the king passed by, he cried out to the king: “Your servant had marched out into the middle of the battle, when suddenly a man came over with a captive and told me, ‘Guard this man! If he goes missing for any reason, your life will be exchanged for his life, or you will weigh out a talent of silver.’",
+   "lines": [
+    {
+     "text": "As the king passed by, the prophet cried out to the king.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "The prophet said, \"Your servant had marched out into the middle of the battle.\"",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "The prophet said, \"Suddenly a man came over with a captive and told me...\"",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "The man said, \"Guard this man!\"",
+     "indices": [
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "text": "The man said, \"Suppose he goes missing for any reason.\"",
+     "indices": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+     ]
+    },
+    {
+     "text": "The man said, \"Then your life will be exchanged for his life.\"",
+     "indices": [
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+     ]
+    },
+    {
+     "text": "The man said, \"Or you will weigh out a talent of silver.\"",
+     "indices": [
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "40"
+   ],
+   "scripture": "But while your servant was busy here and there, the man disappeared.” And the king of Israel said to him, “So shall your judgment be; you have pronounced it on yourself.”",
+   "lines": [
+    {
+     "text": "The prophet said, \"But while your servant was busy here and there, the man disappeared.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "The king of Israel said to him, \"So shall your judgment be.\"",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "The king said, \"You have pronounced it on yourself.\"",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "41"
+   ],
+   "scripture": "Then the prophet quickly removed the bandage from his eyes, and the king of Israel recognized him as one of the prophets.",
+   "lines": [
+    {
+     "text": "Then the prophet quickly removed the bandage from his eyes.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "The king of Israel recognized him as one of the prophets.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "42"
+   ],
+   "scripture": "And the prophet said to the king, “This is what the LORD says: ‘Because you have let slip from your hand the man I had devoted to destruction, your life will be exchanged for his life, and your people for his people.’ ”",
+   "lines": [
+    {
+     "text": "The prophet said to the king, \"This is what the LORD says.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "The LORD says, \"You have let slip from your hand the man...\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "The LORD says, \"...the man I had devoted to destruction.\" That means given over to God to be destroyed.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "The LORD says, \"So your life will be exchanged for his life.\"",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    },
+    {
+     "text": "The LORD says, \"And your people for his people.\"",
+     "indices": [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "43"
+   ],
+   "scripture": "Sullen and angry, the king of Israel went home to Samaria.",
+   "lines": [
+    {
+     "text": "The king of Israel went home to Samaria, sullen and angry. Sullen means quiet and in a bad mood.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ]
+  }
+ ]
+}

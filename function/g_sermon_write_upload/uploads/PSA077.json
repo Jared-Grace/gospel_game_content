@@ -8,23 +8,11 @@
    "scripture": "For the choirmaster. According to Jeduthun. A Psalm of Asaph.",
    "lines": [
     {
-     "text": "A choirmaster is the leader of the singers.",
-     "indices": [
-      2
-     ]
-    },
-    {
      "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
       2
-     ]
-    },
-    {
-     "text": "Jeduthun was a leader of music in the temple.",
-     "indices": [
-      5
      ]
     },
     {
@@ -151,12 +139,6 @@
      ]
     },
     {
-     "text": "To muse is to think deeply.",
-     "indices": [
-      9
-     ]
-    },
-    {
      "text": "Asaph mused.",
      "indices": [
       8,
@@ -170,12 +152,7 @@
       11,
       12,
       13,
-      14
-     ]
-    },
-    {
-     "text": "Selah is a word in the psalms that may mean pause.",
-     "indices": [
+      14,
       15
      ]
     },
@@ -265,18 +242,12 @@
      ]
     },
     {
-     "text": "Asaph's spirit pondered, wondered.",
+     "text": "Asaph's spirit pondered.",
      "indices": [
       11,
       12,
       13,
       14
-     ]
-    },
-    {
-     "text": "To spurn is to reject with contempt.",
-     "indices": [
-      18
      ]
     },
     {
@@ -288,12 +259,6 @@
       18,
       19,
       20
-     ]
-    },
-    {
-     "text": "Favor is kindness and goodwill.",
-     "indices": [
-      25
      ]
     },
     {
@@ -348,12 +313,6 @@
    "scripture": "Has God forgotten to be gracious? Has His anger shut off His compassion?” Selah So I said, “I am grieved that the right hand of the Most High has changed.”",
    "lines": [
     {
-     "text": "Gracious means showing kindness we do not earn.",
-     "indices": [
-      5
-     ]
-    },
-    {
      "text": "Asaph asked, \"Has God forgotten to be gracious?\"",
      "indices": [
       0,
@@ -365,12 +324,6 @@
      ]
     },
     {
-     "text": "Compassion is kind care for those who suffer.",
-     "indices": [
-      12
-     ]
-    },
-    {
      "text": "Asaph asked, \"Has His anger shut off His compassion?\"",
      "indices": [
       6,
@@ -379,20 +332,8 @@
       9,
       10,
       11,
-      12
-     ]
-    },
-    {
-     "text": "Selah is a word in the psalms that may mean pause.",
-     "indices": [
+      12,
       13
-     ]
-    },
-    {
-     "text": "The Most High is a name for God.",
-     "indices": [
-      26,
-      27
      ]
     },
     {
@@ -555,12 +496,6 @@
    "scripture": "With power You redeemed Your people, the sons of Jacob and Joseph. Selah The waters saw You, O God; the waters saw You and swirled; even the depths were shaken.",
    "lines": [
     {
-     "text": "To redeem is to buy back and set free.",
-     "indices": [
-      3
-     ]
-    },
-    {
      "text": "With power God redeemed His people.",
      "indices": [
       0,
@@ -579,12 +514,7 @@
       8,
       9,
       10,
-      11
-     ]
-    },
-    {
-     "text": "Selah is a word in the psalms that may mean pause.",
-     "indices": [
+      11,
       12
      ]
     },
@@ -668,13 +598,7 @@
    "scripture": "Your thunder resounded in the whirlwind; the lightning lit up the world; the earth trembled and quaked.",
    "lines": [
     {
-     "text": "A whirlwind is a strong spinning wind.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "God's thunder resounded in the whirlwind.",
+     "text": "God's thunder resounded in the whirlwind, a strong spinning wind.",
      "indices": [
       0,
       1,
@@ -769,7 +693,7 @@
      ]
     },
     {
-     "text": "God led them by the hand of Moses and Aaron.",
+     "text": "God led them by the hand of Moses and Aaron, the brothers who led Israel out of Egypt.",
      "indices": [
       0,
       1,

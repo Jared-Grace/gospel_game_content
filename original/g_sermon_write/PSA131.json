@@ -8,7 +8,7 @@
    "scripture": "A song of ascents. Of David.",
    "lines": [
     {
-     "text": "This is a song of ascents, a song sung going up to Jerusalem.",
+     "text": "This is a song of ascents.",
      "indices": [
       0,
       1,
@@ -44,7 +44,7 @@
      ]
     },
     {
-     "text": "His eyes are not haughty, not looking down on others.",
+     "text": "His eyes are not haughty.",
      "indices": [
       7,
       8,
@@ -93,14 +93,7 @@
      ]
     },
     {
-     "text": "A weaned child no longer drinks his mother's milk.",
-     "indices": [
-      10,
-      11
-     ]
-    },
-    {
-     "text": "His soul is like a weaned child with its mother.",
+     "text": "His soul is like a weaned child with its mother, a child who no longer drinks her milk.",
      "indices": [
       8,
       9,

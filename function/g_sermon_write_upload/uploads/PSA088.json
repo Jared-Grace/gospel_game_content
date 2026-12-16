@@ -27,12 +27,6 @@
      ]
     },
     {
-     "text": "A choirmaster is the leader of the singers.",
-     "indices": [
-      11
-     ]
-    },
-    {
      "text": "This psalm is for the choirmaster.",
      "indices": [
       9,
@@ -41,25 +35,12 @@
      ]
     },
     {
-     "text": "Mahalath Leannoth is a music word whose meaning is uncertain.",
-     "indices": [
-      14,
-      15
-     ]
-    },
-    {
-     "text": "It is sung according to Mahalath Leannoth.",
+     "text": "It is sung according to Mahalath Leannoth, a musical setting.",
      "indices": [
       12,
       13,
       14,
       15
-     ]
-    },
-    {
-     "text": "A Maskil is a kind of psalm, perhaps a teaching song.",
-     "indices": [
-      17
      ]
     },
     {
@@ -126,13 +107,6 @@
      ]
     },
     {
-     "text": "To incline the ear is to bend down and listen.",
-     "indices": [
-      6,
-      8
-     ]
-    },
-    {
      "text": "Heman asked God to incline His ear to his cry.",
      "indices": [
       6,
@@ -164,12 +138,6 @@
      ]
     },
     {
-     "text": "Sheol is the place of the dead.",
-     "indices": [
-      13
-     ]
-    },
-    {
      "text": "Heman's life draws near to Sheol.",
      "indices": [
       7,
@@ -189,12 +157,6 @@
    ],
    "scripture": "I am counted among those descending to the Pit. I am like a man without strength.",
    "lines": [
-    {
-     "text": "The Pit is a name for the grave.",
-     "indices": [
-      8
-     ]
-    },
     {
      "text": "Heman is counted among those going down to the Pit.",
      "indices": [
@@ -230,12 +192,6 @@
    "scripture": "I am forsaken among the dead, like the slain who lie in the grave, whom You remember no more, who are cut off from Your care.",
    "lines": [
     {
-     "text": "Forsaken means left alone.",
-     "indices": [
-      2
-     ]
-    },
-    {
      "text": "Heman is forsaken among the dead.",
      "indices": [
       0,
@@ -247,13 +203,7 @@
      ]
     },
     {
-     "text": "The slain are people who have been killed.",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "Heman is like the slain who lie in the grave.",
+     "text": "Heman is like the slain, those who were killed, who lie in the grave.",
      "indices": [
       6,
       7,
@@ -329,12 +279,6 @@
    "scripture": "Your wrath weighs heavily upon me; all Your waves have submerged me. Selah You have removed my friends from me; You have made me repulsive to them; I am confined and cannot escape.",
    "lines": [
     {
-     "text": "Wrath is God's strong anger against sin.",
-     "indices": [
-      1
-     ]
-    },
-    {
      "text": "God's wrath weighs heavily upon Heman.",
      "indices": [
       0,
@@ -353,12 +297,7 @@
       8,
       9,
       10,
-      11
-     ]
-    },
-    {
-     "text": "Selah is a word in the psalms that may mean pause.",
-     "indices": [
+      11,
       12
      ]
     },
@@ -375,13 +314,7 @@
      ]
     },
     {
-     "text": "Repulsive means disgusting, someone people turn away from.",
-     "indices": [
-      24
-     ]
-    },
-    {
-     "text": "God has made Heman repulsive to them.",
+     "text": "God has made Heman repulsive to them, someone they turn away from.",
      "indices": [
       20,
       21,
@@ -477,20 +410,8 @@
       11,
       12,
       13,
-      14
-     ]
-    },
-    {
-     "text": "Selah is a word in the psalms that may mean pause.",
-     "indices": [
+      14,
       15
-     ]
-    },
-    {
-     "text": "Loving devotion is God's faithful, loyal love.",
-     "indices": [
-      18,
-      19
      ]
     },
     {
@@ -508,13 +429,7 @@
      ]
     },
     {
-     "text": "Abaddon means destruction, a name for the place of the dead.",
-     "indices": [
-      28
-     ]
-    },
-    {
-     "text": "Heman asked if God's faithfulness can be proclaimed in Abaddon.",
+     "text": "Heman asked if God's faithfulness can be proclaimed in Abaddon, a name for the place of the dead meaning destruction.",
      "indices": [
       25,
       26,
@@ -545,13 +460,7 @@
      ]
     },
     {
-     "text": "Oblivion is being forgotten.",
-     "indices": [
-      15
-     ]
-    },
-    {
-     "text": "Heman asked if God's righteousness will be known in the land of oblivion.",
+     "text": "Heman asked if God's righteousness will be known in the land of oblivion, where all is forgotten.",
      "indices": [
       8,
       9,
@@ -640,12 +549,6 @@
    "scripture": "From my youth I was afflicted and near death. I have borne Your terrors; I am in despair.",
    "lines": [
     {
-     "text": "Afflicted means made to suffer.",
-     "indices": [
-      5
-     ]
-    },
-    {
      "text": "From his youth Heman was afflicted and near death.",
      "indices": [
       0,
@@ -667,12 +570,6 @@
       11,
       12,
       13
-     ]
-    },
-    {
-     "text": "Despair is having no hope.",
-     "indices": [
-      17
      ]
     },
     {

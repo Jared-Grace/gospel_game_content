@@ -8,12 +8,6 @@
    "scripture": "For the choirmaster. With stringed instruments. A Psalm. A song.",
    "lines": [
     {
-     "text": "A choirmaster is the leader of the singers.",
-     "indices": [
-      2
-     ]
-    },
-    {
      "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
@@ -53,12 +47,6 @@
    "scripture": "May God be gracious to us and bless us, and cause His face to shine upon us, Selah that Your ways may be known on earth, Your salvation among all nations.",
    "lines": [
     {
-     "text": "Gracious means showing kindness we do not earn.",
-     "indices": [
-      3
-     ]
-    },
-    {
      "text": "May God be gracious to us.",
      "indices": [
       0,
@@ -87,12 +75,7 @@
       13,
       14,
       15,
-      16
-     ]
-    },
-    {
-     "text": "Selah is a word in the psalms that may mean pause.",
-     "indices": [
+      16,
       17
      ]
     },
@@ -202,12 +185,7 @@
       18,
       19,
       20,
-      21
-     ]
-    },
-    {
-     "text": "Selah is a word in the psalms that may mean pause.",
-     "indices": [
+      21,
       22
      ]
     },

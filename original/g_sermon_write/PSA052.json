@@ -8,7 +8,7 @@
    "scripture": "For the choirmaster. A Maskil of David. After Doeg the Edomite went to Saul and told him, “David has gone to the house of Ahimelech.”",
    "lines": [
     {
-     "text": "This psalm is a Maskil of David, a song that teaches.",
+     "text": "This psalm is a Maskil of David.",
      "indices": [
       3,
       4,
@@ -17,7 +17,7 @@
      ]
     },
     {
-     "text": "It was given to the choirmaster, the leader of the singers.",
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
@@ -25,30 +25,19 @@
      ]
     },
     {
-     "text": "Doeg was an Edomite, a man from Edom.",
-     "indices": [
-      8,
-      9,
-      10
-     ]
-    },
-    {
-     "text": "Saul was the king.",
-     "indices": [
-      13
-     ]
-    },
-    {
-     "text": "David wrote it after Doeg went to Saul.",
+     "text": "David wrote it after Doeg the Edomite, a man from Edom, went to King Saul.",
      "indices": [
       7,
+      8,
+      9,
+      10,
       11,
       12,
       13
      ]
     },
     {
-     "text": "Doeg told Saul, \"David has gone to the house of Ahimelech.\"",
+     "text": "Doeg told Saul, \"David has gone to the house of Ahimelech.\" Ahimelech was a priest.",
      "indices": [
       14,
       15,
@@ -108,12 +97,6 @@
    "scripture": "Your tongue devises destruction like a sharpened razor, O worker of deceit.",
    "lines": [
     {
-     "text": "Deceit means lying and tricking.",
-     "indices": [
-      11
-     ]
-    },
-    {
      "text": "The mighty man is a worker of deceit.",
      "indices": [
       8,
@@ -123,7 +106,7 @@
      ]
     },
     {
-     "text": "His tongue devises, plans, destruction like a sharpened razor.",
+     "text": "His tongue devises destruction like a sharpened razor.",
      "indices": [
       0,
       1,
@@ -156,7 +139,7 @@
      ]
     },
     {
-     "text": "He loves falsehood, lies, more than speaking truth.",
+     "text": "He loves falsehood more than speaking truth.",
      "indices": [
       6,
       7,
@@ -166,21 +149,16 @@
      ]
     },
     {
-     "text": "Selah is a pause in the song.",
+     "text": "After a Selah, David calls him a deceitful tongue.",
      "indices": [
-      11
-     ]
-    },
-    {
-     "text": "His tongue is deceitful.",
-     "indices": [
+      11,
       18,
       19,
       20
      ]
     },
     {
-     "text": "He loves every word that devours, that destroys.",
+     "text": "He loves every word that devours.",
      "indices": [
       12,
       13,
@@ -247,14 +225,9 @@
      ]
     },
     {
-     "text": "Selah is a pause in the song.",
+     "text": "After a Selah, David says the righteous will see and fear.",
      "indices": [
-      31
-     ]
-    },
-    {
-     "text": "The righteous will see and fear.",
-     "indices": [
+      31,
       32,
       33,
       34,
@@ -322,7 +295,7 @@
    "scripture": "But I am like an olive tree flourishing in the house of God; I trust in the loving devotion of God forever and ever.",
    "lines": [
     {
-     "text": "David is like an olive tree flourishing, growing well, in the house of God.",
+     "text": "David is like an olive tree flourishing in the house of God.",
      "indices": [
       0,
       1,
@@ -392,12 +365,6 @@
       13,
       14,
       15
-     ]
-    },
-    {
-     "text": "Saints are God's holy people.",
-     "indices": [
-      25
      ]
     },
     {

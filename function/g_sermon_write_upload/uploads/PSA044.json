@@ -8,14 +8,14 @@
    "scripture": "For the choirmaster. A Maskil of the sons of Korah.",
    "lines": [
     {
-     "text": "This psalm is a Maskil, a song that teaches.",
+     "text": "This psalm is a Maskil.",
      "indices": [
       3,
       4
      ]
     },
     {
-     "text": "It is of the sons of Korah, a family of temple singers.",
+     "text": "It is of the sons of Korah.",
      "indices": [
       5,
       6,
@@ -25,7 +25,7 @@
      ]
     },
     {
-     "text": "It was given to the choirmaster, the leader of the singers.",
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
@@ -209,13 +209,7 @@
      ]
     },
     {
-     "text": "Jacob is another name for Israel.",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "God ordains, commands, victories for Jacob.",
+     "text": "God ordains victories for Jacob.",
      "indices": [
       6,
       7,
@@ -233,13 +227,7 @@
    "scripture": "Through You we repel our foes; through Your name we trample our enemies.",
    "lines": [
     {
-     "text": "Foes are enemies.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "Through God His people repel, push back, their foes.",
+     "text": "Through God His people repel their foes.",
      "indices": [
       0,
       1,
@@ -361,14 +349,9 @@
      ]
     },
     {
-     "text": "Selah is a pause in the song.",
+     "text": "After a Selah, the psalmist says God has rejected and humbled His people.",
      "indices": [
-      15
-     ]
-    },
-    {
-     "text": "But God has rejected and humbled His people.",
-     "indices": [
+      15,
       16,
       17,
       18,
@@ -413,12 +396,6 @@
      ]
     },
     {
-     "text": "To plunder is to rob by force.",
-     "indices": [
-      14
-     ]
-    },
-    {
      "text": "Those who hate them have plundered them.",
      "indices": [
       8,
@@ -440,7 +417,7 @@
    "scripture": "You have given us up as sheep to be devoured; You have scattered us among the nations.",
    "lines": [
     {
-     "text": "God has given His people up as sheep to be devoured, eaten.",
+     "text": "God has given His people up as sheep to be devoured.",
      "indices": [
       0,
       1,
@@ -507,12 +484,6 @@
    "scripture": "You have made us a reproach to our neighbors, a mockery and derision to those around us.",
    "lines": [
     {
-     "text": "A reproach is something mocked.",
-     "indices": [
-      5
-     ]
-    },
-    {
      "text": "God has made His people a reproach to their neighbors.",
      "indices": [
       0,
@@ -527,13 +498,7 @@
      ]
     },
     {
-     "text": "Derision is scornful laughter.",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "They are a mockery and derision to those around them.",
+     "text": "They are a mockery and derision, scornful laughter, to those around them.",
      "indices": [
       9,
       10,
@@ -554,13 +519,7 @@
    "scripture": "You have made us a byword among the nations, a laughingstock among the peoples.",
    "lines": [
     {
-     "text": "A byword is a name used as an insult.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "God has made His people a byword among the nations.",
+     "text": "God has made His people a byword, a name used as an insult, among the nations.",
      "indices": [
       0,
       1,
@@ -617,15 +576,7 @@
      ]
     },
     {
-     "text": "A scorner and a reviler are people who mock and insult.",
-     "indices": [
-      19,
-      20,
-      21
-     ]
-    },
-    {
-     "text": "This shame comes at the voice of the scorner and reviler.",
+     "text": "This shame comes at the voice of the scorner and reviler, people who mock and insult.",
      "indices": [
       14,
       15,
@@ -680,12 +631,6 @@
      ]
     },
     {
-     "text": "A covenant is a binding promise.",
-     "indices": [
-      15
-     ]
-    },
-    {
      "text": "God's people have not betrayed His covenant.",
      "indices": [
       12,
@@ -735,13 +680,7 @@
    "scripture": "But You have crushed us in the lair of jackals; You have covered us with deepest darkness.",
    "lines": [
     {
-     "text": "A lair is a wild animal's den.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "God has crushed His people in the lair of jackals, wild dogs.",
+     "text": "God has crushed His people in the lair, the den, of jackals, wild dogs.",
      "indices": [
       0,
       1,
@@ -981,7 +920,7 @@
      ]
     },
     {
-     "text": "The psalmist asks God to redeem, rescue, them because of His loving devotion.",
+     "text": "The psalmist asks God to redeem them because of His loving devotion.",
      "indices": [
       5,
       6,

@@ -1,0 +1,508 @@
+{
+ "chapter_code": "JON03",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1",
+    "2"
+   ],
+   "scripture": "Then the word of the LORD came to Jonah a second time: “Get up! Go to the great city of Nineveh and proclaim to it the message that I give you.”",
+   "lines": [
+    {
+     "text": "The word of the LORD came to Jonah a second time.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "The LORD said, \"Get up!\"",
+     "indices": [
+      12,
+      13
+     ]
+    },
+    {
+     "text": "The LORD said, \"Go to the great city of Nineveh.\"",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "The LORD said, \"Proclaim to it the message that I give you.\"",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "This time Jonah got up and went to Nineveh, in accordance with the word of the LORD. Now Nineveh was an exceedingly great city, requiring a three-day journey.",
+   "lines": [
+    {
+     "text": "This time Jonah got up and went to Nineveh.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Jonah went as the LORD had said.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Nineveh was an exceedingly great city, a very large city.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "It took a three day journey to go through Nineveh.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "On the first day of his journey, Jonah set out into the city and proclaimed, “Forty more days and Nineveh will be overturned!”",
+   "lines": [
+    {
+     "text": "On the first day of his journey, Jonah went into the city.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Jonah proclaimed that in forty more days Nineveh would be overturned, turned upside down and destroyed.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "And the Ninevites believed God. They proclaimed a fast and dressed in sackcloth, from the greatest of them to the least.",
+   "lines": [
+    {
+     "text": "The Ninevites, the people of Nineveh, believed God.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "The Ninevites proclaimed a fast, a time of going without food.",
+     "indices": [
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "The Ninevites dressed in sackcloth, rough cloth worn to show sorrow.",
+     "indices": [
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Everyone did it, from the greatest of them to the least.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "When word reached the king of Nineveh, he got up from his throne, took off his royal robe, covered himself with sackcloth, and sat in ashes.",
+   "lines": [
+    {
+     "text": "Word reached the king of Nineveh.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "The king got up from his throne.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "The king took off his royal robe.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "The king covered himself with sackcloth.",
+     "indices": [
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "The king sat in ashes.",
+     "indices": [
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "Then he issued a proclamation in Nineveh: “By the decree of the king and his nobles: Let no man or beast, herd or flock, taste anything at all. They must not eat or drink.",
+   "lines": [
+    {
+     "text": "The king issued a proclamation in Nineveh.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "It was the decree, the official order, of the king and his nobles, his chief leaders.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "The decree said, \"Let no man or beast taste anything at all.\"",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "No herd of cattle or flock of sheep could taste anything.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "The decree said, \"They must not eat or drink.\"",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "Furthermore, let both man and beast be covered with sackcloth, and have everyone call out earnestly to God. Let each one turn from his evil ways and from the violence in his hands.",
+   "lines": [
+    {
+     "text": "The decree said, \"Let both man and beast be covered with sackcloth.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "The decree said, \"Have everyone call out earnestly to God.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "The decree said, \"Let each one turn from his evil ways.\"",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "The decree said, \"Let each one turn from the violence in his hands.\"",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "Who knows? God may turn and relent; He may turn from His fierce anger, so that we will not perish.”",
+   "lines": [
+    {
+     "text": "The decree said, \"Who knows?\"",
+     "indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "text": "The decree said God may turn and relent, holding back what He planned.",
+     "indices": [
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "The decree said, \"He may turn from His fierce anger.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "The decree said, \"Then we will not perish.\"",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "When God saw their actions—that they had turned from their evil ways—He relented from the disaster He had threatened to bring upon them.",
+   "lines": [
+    {
+     "text": "God saw what the people of Nineveh did.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "God saw they had turned from their evil ways.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "God had threatened to bring disaster upon them.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "God relented from that disaster.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  }
+ ]
+}

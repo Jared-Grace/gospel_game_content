@@ -1,0 +1,971 @@
+{
+ "chapter_code": "1SA08",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1"
+   ],
+   "scripture": "When Samuel grew old, he appointed his sons as judges over Israel.",
+   "lines": [
+    {
+     "text": "Samuel grew old.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Samuel appointed his sons as judges over Israel.",
+     "indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2"
+   ],
+   "scripture": "The name of his firstborn son was Joel, and the name of his second was Abijah. They were judges in Beersheba.",
+   "lines": [
+    {
+     "text": "Samuel's firstborn son was named Joel.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Samuel's second son was named Abijah.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Joel and Abijah were judges in Beersheba.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "But his sons did not walk in his ways; they turned aside toward dishonest gain, accepting bribes and perverting justice.",
+   "lines": [
+    {
+     "text": "Samuel's sons did not walk in Samuel's ways.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Samuel's sons turned aside toward dishonest gain.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Samuel's sons accepted bribes, money given to make someone do wrong.",
+     "indices": [
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Samuel's sons twisted justice.",
+     "indices": [
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "So all the elders of Israel gathered together and came to Samuel at Ramah.",
+   "lines": [
+    {
+     "text": "All the elders of Israel gathered together.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "The elders came to Samuel at Ramah.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "“Look,” they said, “you are old, and your sons do not walk in your ways. Now appoint a king to judge us like all the other nations.”",
+   "lines": [
+    {
+     "text": "The elders said, \"Look, you are old.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The elders said, \"Your sons do not walk in your ways.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "The elders said, \"Now appoint a king to judge us like all the other nations.\"",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "But when they said, “Give us a king to judge us,” their demand was displeasing in the sight of Samuel; so he prayed to the LORD.",
+   "lines": [
+    {
+     "text": "The elders said, \"Give us a king to judge us.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Their demand displeased Samuel.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "So Samuel prayed to the LORD.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "And the LORD said to Samuel, “Listen to the voice of the people in all that they say to you. For it is not you they have rejected, but they have rejected Me as their king.",
+   "lines": [
+    {
+     "text": "The LORD said to Samuel, \"Listen to the voice of the people in all that they say to you.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "The LORD said, \"It is not you they have rejected.\"",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "The LORD said, \"They have rejected Me as their king.\"",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "Just as they have done from the day I brought them up out of Egypt until this day, forsaking Me and serving other gods, so they are doing to you.",
+   "lines": [
+    {
+     "text": "The LORD brought Israel up out of Egypt.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "The LORD said, \"Just as they have forsaken Me and served other gods from that day until this day, so they are doing to you.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "Now listen to them, but you must solemnly warn them and show them the manner of the king who will reign over them.”",
+   "lines": [
+    {
+     "text": "The LORD said, \"Now listen to them.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "The LORD said, \"But you must solemnly warn them.\"",
+     "indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "The LORD said, \"Show them the ways of the king who will reign over them.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "So Samuel spoke all the words of the LORD to the people who were asking him for a king.",
+   "lines": [
+    {
+     "text": "The people were asking Samuel for a king.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "So Samuel spoke all the words of the LORD to the people.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "He said, “This will be the manner of the king who will reign over you: He will take your sons and appoint them to his own chariots and horses, to run in front of his chariots.",
+   "lines": [
+    {
+     "text": "Samuel said, \"This will be the way of the king who will reign over you.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Samuel said, \"The king will take your sons for his own chariots and horses.\" Chariots are carts pulled by horses in war.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "Samuel said, \"Your sons will run in front of his chariots.\"",
+     "indices": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "He will appoint some for himself as commanders of thousands and of fifties, and others to plow his ground, to reap his harvest, to make his weapons of war, and to equip his chariots.",
+   "lines": [
+    {
+     "text": "Samuel said, \"The king will make some of them commanders of thousands and of fifties.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Samuel said, \"Others will plow his ground.\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Samuel said, \"Others will reap his harvest.\"",
+     "indices": [
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Samuel said, \"Others will make his weapons of war.\"",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "Samuel said, \"Others will equip his chariots.\"",
+     "indices": [
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "And he will take your daughters to be perfumers, cooks, and bakers.",
+   "lines": [
+    {
+     "text": "Samuel said, \"The king will take your daughters.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Samuel said, \"They will be perfumers, cooks and bakers for him.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "He will take the best of your fields and vineyards and olive groves and give them to his servants.",
+   "lines": [
+    {
+     "text": "Samuel said, \"The king will take the best of your fields, vineyards and olive groves.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Samuel said, \"The king will give them to his servants.\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "He will take a tenth of your grain and grape harvest and give it to his officials and servants.",
+   "lines": [
+    {
+     "text": "Samuel said, \"The king will take a tenth of your grain and grape harvest.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Samuel said, \"The king will give it to his officials and servants.\"",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "And he will take your menservants and maidservants and your best cattle and donkeys and put them to his own use.",
+   "lines": [
+    {
+     "text": "Samuel said, \"The king will take your menservants and maidservants.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Samuel said, \"The king will take your best cattle and donkeys.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Samuel said, \"The king will put them to his own use.\"",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17"
+   ],
+   "scripture": "He will take a tenth of your flocks, and you yourselves will become his slaves.",
+   "lines": [
+    {
+     "text": "Samuel said, \"The king will take a tenth of your flocks.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Samuel said, \"You yourselves will become his slaves.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "18"
+   ],
+   "scripture": "When that day comes, you will beg for relief from the king you have chosen, but the LORD will not answer you on that day.”",
+   "lines": [
+    {
+     "text": "Samuel said, \"When that day comes, you will beg for relief from the king you have chosen.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Samuel said, \"But the LORD will not answer you on that day.\"",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19"
+   ],
+   "scripture": "Nevertheless, the people refused to listen to Samuel. “No!” they said. “We must have a king over us.",
+   "lines": [
+    {
+     "text": "Still, the people refused to listen to Samuel.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "The people said, \"No! We must have a king over us.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "20"
+   ],
+   "scripture": "Then we will be like all the other nations, with a king to judge us, to go out before us, and to fight our battles.”",
+   "lines": [
+    {
+     "text": "The people said, \"Then we will be like all the other nations.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "The people said, \"We will have a king to judge us.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "The people said, \"The king will go out before us and fight our battles.\"",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "21"
+   ],
+   "scripture": "Samuel listened to all the words of the people and repeated them in the hearing of the LORD.",
+   "lines": [
+    {
+     "text": "Samuel listened to all the words of the people.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Samuel repeated them to the LORD.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "22"
+   ],
+   "scripture": "“Listen to their voice,” the LORD said to Samuel. “Appoint a king for them.” Then Samuel told the men of Israel, “Everyone must go back to his city.”",
+   "lines": [
+    {
+     "text": "The LORD said to Samuel, \"Listen to their voice.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "The LORD said, \"Appoint a king for them.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Then Samuel told the men of Israel, \"Everyone must go back to his city.\"",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  }
+ ]
+}

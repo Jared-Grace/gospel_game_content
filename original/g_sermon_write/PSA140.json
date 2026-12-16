@@ -8,7 +8,7 @@
    "scripture": "For the choirmaster. A Psalm of David.",
    "lines": [
     {
-     "text": "This psalm is for the choirmaster, the leader of the singers.",
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
@@ -57,7 +57,7 @@
      ]
     },
     {
-     "text": "They devise, they plan, evil in their hearts.",
+     "text": "They devise evil in their hearts.",
      "indices": [
       13,
       14,
@@ -89,12 +89,6 @@
    "scripture": "They sharpen their tongues like snakes; the venom of vipers is on their lips. Selah Guard me, O LORD, from the hands of the wicked. Keep me safe from men of violence who scheme to make me stumble.",
    "lines": [
     {
-     "text": "Vipers are poisonous snakes.",
-     "indices": [
-      9
-     ]
-    },
-    {
      "text": "They sharpen their tongues like snakes.",
      "indices": [
       0,
@@ -106,7 +100,7 @@
      ]
     },
     {
-     "text": "The venom of vipers is on their lips.",
+     "text": "The venom of vipers, poisonous snakes, is on their lips.",
      "indices": [
       6,
       7,
@@ -119,14 +113,9 @@
      ]
     },
     {
-     "text": "Selah is a word for a pause in the song.",
-     "indices": [
-      14
-     ]
-    },
-    {
      "text": "David asks the LORD to guard him from the hands of the wicked.",
      "indices": [
+      14,
       15,
       16,
       17,
@@ -172,7 +161,7 @@
    "scripture": "The proud hide a snare for me; the cords of their net are spread along the path, and lures are set out for me. Selah I say to the LORD, “You are my God.” Hear, O LORD, my cry for help.",
    "lines": [
     {
-     "text": "The proud hide a snare, a trap, for David.",
+     "text": "The proud hide a snare for David.",
      "indices": [
       0,
       1,
@@ -211,14 +200,9 @@
      ]
     },
     {
-     "text": "Selah is a word for a pause in the song.",
-     "indices": [
-      24
-     ]
-    },
-    {
      "text": "David says to the LORD, \"You are my God.\"",
      "indices": [
+      24,
       25,
       26,
       27,
@@ -313,7 +297,7 @@
      ]
     },
     {
-     "text": "Otherwise they would be exalted, lifted up.",
+     "text": "Otherwise they would be exalted.",
      "indices": [
       15,
       16,
@@ -322,14 +306,9 @@
      ]
     },
     {
-     "text": "Selah is a word for a pause in the song.",
-     "indices": [
-      19
-     ]
-    },
-    {
      "text": "David's enemies surround him.",
      "indices": [
+      19,
       24,
       25,
       26,
@@ -374,7 +353,7 @@
      ]
     },
     {
-     "text": "May they be thrown into the fire, into the miry pits, the muddy holes.",
+     "text": "May they be thrown into the fire, into the miry pits.",
      "indices": [
       6,
       7,
@@ -407,12 +386,6 @@
    "scripture": "May no slanderer be established in the land; may calamity hunt down the man of violence.",
    "lines": [
     {
-     "text": "A slanderer is someone who tells lies to harm others.",
-     "indices": [
-      2
-     ]
-    },
-    {
      "text": "May no slanderer be established in the land.",
      "indices": [
       0,
@@ -423,12 +396,6 @@
       5,
       6,
       7
-     ]
-    },
-    {
-     "text": "Calamity means disaster.",
-     "indices": [
-      9
      ]
     },
     {

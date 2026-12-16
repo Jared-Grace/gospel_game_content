@@ -8,7 +8,7 @@
    "scripture": "A Psalms of David, when he fled from his son Absalom.",
    "lines": [
     {
-     "text": "This is a psalm of David.",
+     "text": "This is a psalm, a song, of David, the king of Israel.",
      "indices": [
       0,
       1,
@@ -83,14 +83,9 @@
      ]
     },
     {
-     "text": "Selah is a word for a pause in the song.",
+     "text": "After a Selah, a pause in the song, David says the LORD is a shield around him.",
      "indices": [
-      9
-     ]
-    },
-    {
-     "text": "The LORD is a shield around David.",
-     "indices": [
+      9,
       10,
       11,
       12,
@@ -261,7 +256,7 @@
    "scripture": "Salvation belongs to the LORD; may Your blessing be on Your people. Selah",
    "lines": [
     {
-     "text": "Salvation belongs to the LORD.",
+     "text": "Salvation, being rescued, belongs to the LORD.",
      "indices": [
       0,
       1,

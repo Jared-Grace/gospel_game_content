@@ -8,7 +8,7 @@
    "scripture": "For the choirmaster. A Psalm of the sons of Korah.",
    "lines": [
     {
-     "text": "This is a psalm of the sons of Korah, a family of temple singers.",
+     "text": "This is a psalm of the sons of Korah.",
      "indices": [
       3,
       4,
@@ -20,7 +20,7 @@
      ]
     },
     {
-     "text": "It was given to the choirmaster, the leader of the singers.",
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
@@ -47,13 +47,7 @@
      ]
     },
     {
-     "text": "Inhabitants are those who live in a place.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "Listen, all inhabitants of the world.",
+     "text": "Listen, all inhabitants of the world, all who live in it.",
      "indices": [
       5,
       6,
@@ -100,12 +94,6 @@
      ]
     },
     {
-     "text": "Meditation is deep thinking.",
-     "indices": [
-      7
-     ]
-    },
-    {
      "text": "The meditation of his heart will bring understanding.",
      "indices": [
       5,
@@ -129,13 +117,7 @@
    "scripture": "I will incline my ear to a proverb; I will express my riddle with the harp: Why should I fear in times of trouble, when wicked usurpers surround me?",
    "lines": [
     {
-     "text": "A proverb is a short wise saying.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "The psalmist will incline his ear to a proverb.",
+     "text": "The psalmist will incline his ear to a proverb, a short wise saying.",
      "indices": [
       0,
       1,
@@ -148,13 +130,7 @@
      ]
     },
     {
-     "text": "A riddle is a puzzling saying.",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "He will express his riddle with the harp.",
+     "text": "He will express his riddle, his puzzling saying, with the harp.",
      "indices": [
       8,
       9,
@@ -167,13 +143,7 @@
      ]
     },
     {
-     "text": "Usurpers are people who take what is not theirs.",
-     "indices": [
-      26
-     ]
-    },
-    {
-     "text": "Wicked usurpers surround the psalmist.",
+     "text": "Wicked usurpers, people who take what is not theirs, surround the psalmist.",
      "indices": [
       24,
       25,
@@ -233,12 +203,6 @@
    "scripture": "No man can possibly redeem his brother or pay his ransom to God.",
    "lines": [
     {
-     "text": "To redeem is to buy back.",
-     "indices": [
-      4
-     ]
-    },
-    {
      "text": "No man can possibly redeem his brother.",
      "indices": [
       0,
@@ -251,13 +215,7 @@
      ]
     },
     {
-     "text": "A ransom is a price paid to set someone free.",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "No man can pay his brother's ransom to God.",
+     "text": "No man can pay his brother's ransom, the price to set him free, to God.",
      "indices": [
       7,
       8,
@@ -389,13 +347,7 @@
      ]
     },
     {
-     "text": "A namesake is something named after a person.",
-     "indices": [
-      17
-     ]
-    },
-    {
-     "text": "This is so even though their lands were their namesakes.",
+     "text": "This is so even though their lands were their namesakes, named after them.",
      "indices": [
       11,
       12,
@@ -415,7 +367,7 @@
    "scripture": "But a man, despite his wealth, cannot endure; he is like the beasts that perish.",
    "lines": [
     {
-     "text": "Despite his wealth, a man cannot endure, cannot last.",
+     "text": "Despite his wealth, a man cannot endure.",
      "indices": [
       0,
       1,
@@ -449,15 +401,20 @@
    "scripture": "This is the fate of the self-confident and their followers who endorse their sayings. Selah Like sheep they are destined for Sheol. Death will be their shepherd. The upright will rule them in the morning, and their form will decay in Sheol, far from their lofty abode.",
    "lines": [
     {
-     "text": "Some people are self confident, trusting in themselves.",
+     "text": "This is the fate of the self confident, those who trust in themselves.",
      "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
       5,
       6,
       7
      ]
     },
     {
-     "text": "Their followers endorse, approve, their sayings.",
+     "text": "It is also the fate of their followers who endorse, approve, their sayings.",
      "indices": [
       8,
       9,
@@ -469,30 +426,9 @@
      ]
     },
     {
-     "text": "This is the fate of the self confident and their followers.",
+     "text": "After a Selah, the psalmist says that like sheep they are destined for Sheol.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4
-     ]
-    },
-    {
-     "text": "Selah is a pause in the song.",
-     "indices": [
-      15
-     ]
-    },
-    {
-     "text": "Sheol is the place of the dead.",
-     "indices": [
-      22
-     ]
-    },
-    {
-     "text": "Like sheep they are destined for Sheol.",
-     "indices": [
+      15,
       16,
       17,
       18,
@@ -538,13 +474,7 @@
      ]
     },
     {
-     "text": "An abode is a home.",
-     "indices": [
-      47
-     ]
-    },
-    {
-     "text": "They will be far from their lofty, high, abode.",
+     "text": "They will be far from their lofty abode, their high home.",
      "indices": [
       43,
       44,
@@ -589,14 +519,9 @@
      ]
     },
     {
-     "text": "Selah is a pause in the song.",
+     "text": "After a Selah, the psalmist says, \"Do not be amazed when a man grows rich.\"",
      "indices": [
-      16
-     ]
-    },
-    {
-     "text": "Do not be amazed when a man grows rich.",
-     "indices": [
+      16,
       17,
       18,
       19,
@@ -609,7 +534,7 @@
      ]
     },
     {
-     "text": "Do not be amazed when the splendor, the glory, of his house increases.",
+     "text": "Do not be amazed when the splendor of his house increases.",
      "indices": [
       26,
       27,
@@ -723,7 +648,7 @@
    "scripture": "A man who has riches without understanding is like the beasts that perish.",
    "lines": [
     {
-     "text": "A man who has riches without understanding is like the beasts that perish.",
+     "text": "A man may have riches without understanding.",
      "indices": [
       0,
       1,
@@ -731,7 +656,12 @@
       3,
       4,
       5,
-      6,
+      6
+     ]
+    },
+    {
+     "text": "Such a man is like the beasts that perish.",
+     "indices": [
       7,
       8,
       9,

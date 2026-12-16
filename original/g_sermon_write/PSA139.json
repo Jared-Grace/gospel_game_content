@@ -8,7 +8,7 @@
    "scripture": "For the choirmaster. A Psalm of David.",
    "lines": [
     {
-     "text": "This psalm is for the choirmaster, the leader of the singers.",
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
@@ -194,7 +194,7 @@
      ]
     },
     {
-     "text": "It is too lofty, too high, for him to reach.",
+     "text": "It is too lofty for him to reach.",
      "indices": [
       7,
       8,
@@ -246,12 +246,6 @@
    "scripture": "If I ascend to the heavens, You are there; if I make my bed in Sheol, You are there.",
    "lines": [
     {
-     "text": "Sheol is the place of the dead.",
-     "indices": [
-      15
-     ]
-    },
-    {
      "text": "If David goes up to the heavens, the LORD is there.",
      "indices": [
       0,
@@ -290,7 +284,7 @@
    "scripture": "If I rise on the wings of the dawn, if I settle by the farthest sea, even there Your hand will guide me; Your right hand will hold me fast.",
    "lines": [
     {
-     "text": "David may rise on the wings of the dawn.",
+     "text": "Suppose David rises on the wings of the dawn, or settles by the farthest sea.",
      "indices": [
       0,
       1,
@@ -300,12 +294,7 @@
       5,
       6,
       7,
-      8
-     ]
-    },
-    {
-     "text": "He may settle by the farthest sea.",
-     "indices": [
+      8,
       9,
       10,
       11,
@@ -316,7 +305,7 @@
      ]
     },
     {
-     "text": "Even there the LORD's hand will guide him.",
+     "text": "Then even there the LORD's hand will guide him.",
      "indices": [
       16,
       17,
@@ -349,7 +338,7 @@
    "scripture": "If I say, “Surely the darkness will hide me, and the light become night around me”— even the darkness is not dark to You, but the night shines like the day, for darkness is as light to You.",
    "lines": [
     {
-     "text": "David may say that the darkness will hide him.",
+     "text": "Suppose David says the darkness will surely hide him, and the light around him will become night.",
      "indices": [
       0,
       1,
@@ -359,12 +348,7 @@
       5,
       6,
       7,
-      8
-     ]
-    },
-    {
-     "text": "He may say the light around him will become night.",
-     "indices": [
+      8,
       9,
       10,
       11,
@@ -375,7 +359,7 @@
      ]
     },
     {
-     "text": "Even the darkness is not dark to the LORD.",
+     "text": "Then even the darkness is not dark to the LORD.",
      "indices": [
       16,
       17,

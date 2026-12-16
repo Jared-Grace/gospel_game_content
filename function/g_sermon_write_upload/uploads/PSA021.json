@@ -8,7 +8,7 @@
    "scripture": "For the choirmaster. A Psalm of David.",
    "lines": [
     {
-     "text": "This psalm is for the choirmaster, the leader of the singers.",
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
@@ -88,12 +88,7 @@
       11,
       12,
       13,
-      14
-     ]
-    },
-    {
-     "text": "Selah marks a pause in the song.",
-     "indices": [
+      14,
       15
      ]
     },
@@ -302,7 +297,7 @@
    "scripture": "You will place them in a fiery furnace at the time of Your appearing. In His wrath the LORD will engulf them, and the fire will consume them.",
    "lines": [
     {
-     "text": "The LORD will place them in a fiery furnace at the time of His appearing.",
+     "text": "The LORD will place His enemies in a fiery furnace at the time of His appearing.",
      "indices": [
       0,
       1,
@@ -353,7 +348,7 @@
    "scripture": "You will wipe their descendants from the earth, and their offspring from the sons of men.",
    "lines": [
     {
-     "text": "He will wipe their descendants from the earth.",
+     "text": "The LORD will wipe the descendants of His enemies from the earth.",
      "indices": [
       0,
       1,
@@ -387,7 +382,7 @@
    "scripture": "Though they intend You harm, the schemes they devise will not prevail.",
    "lines": [
     {
-     "text": "They intend the LORD harm.",
+     "text": "The LORD's enemies intend Him harm.",
      "indices": [
       0,
       1,
@@ -397,7 +392,7 @@
      ]
     },
     {
-     "text": "The schemes they devise will not prevail.",
+     "text": "Yet the schemes they devise will not prevail.",
      "indices": [
       5,
       6,
@@ -417,7 +412,7 @@
    "scripture": "For You will put them to flight when Your bow is trained upon them.",
    "lines": [
     {
-     "text": "The LORD will put them to flight.",
+     "text": "The LORD will put His enemies to flight.",
      "indices": [
       0,
       1,

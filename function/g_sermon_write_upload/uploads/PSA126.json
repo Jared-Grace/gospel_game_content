@@ -8,7 +8,7 @@
    "scripture": "A song of ascents.",
    "lines": [
     {
-     "text": "This is a song of ascents, a song sung going up to Jerusalem.",
+     "text": "This is a song of ascents.",
      "indices": [
       0,
       1,
@@ -24,12 +24,6 @@
    ],
    "scripture": "When the LORD restored the captives of Zion, we were like dreamers.",
    "lines": [
-    {
-     "text": "Zion is Jerusalem.",
-     "indices": [
-      7
-     ]
-    },
     {
      "text": "The LORD restored the captives of Zion.",
      "indices": [
@@ -143,13 +137,7 @@
    "scripture": "Restore our captives, O LORD, like streams in the Negev.",
    "lines": [
     {
-     "text": "The Negev is a dry land in the south.",
-     "indices": [
-      9
-     ]
-    },
-    {
-     "text": "We ask the LORD to restore our captives like streams in the Negev.",
+     "text": "We ask the LORD to restore our captives like streams in the Negev, the dry land in the south.",
      "indices": [
       0,
       1,
@@ -172,7 +160,7 @@
    "scripture": "Those who sow in tears will reap with shouts of joy.",
    "lines": [
     {
-     "text": "Those who sow, who plant seed, in tears will reap with shouts of joy.",
+     "text": "Those who sow in tears will reap with shouts of joy.",
      "indices": [
       0,
       1,

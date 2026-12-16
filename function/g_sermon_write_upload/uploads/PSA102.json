@@ -8,13 +8,7 @@
    "scripture": "A prayer of one who is afflicted, when he grows faint and pours out his lament before the LORD.",
    "lines": [
     {
-     "text": "Afflicted means suffering.",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "This is a prayer of one who is afflicted.",
+     "text": "This is a prayer of one who is afflicted, suffering.",
      "indices": [
       0,
       1,
@@ -26,7 +20,7 @@
      ]
     },
     {
-     "text": "He prays when he grows faint, weak.",
+     "text": "The afflicted one prays when he grows faint, weak.",
      "indices": [
       7,
       8,
@@ -35,13 +29,7 @@
      ]
     },
     {
-     "text": "A lament is a sad cry of grief.",
-     "indices": [
-      15
-     ]
-    },
-    {
-     "text": "He pours out his lament before the LORD.",
+     "text": "The afflicted one pours out his lament before the LORD.",
      "indices": [
       11,
       12,
@@ -72,7 +60,7 @@
      ]
     },
     {
-     "text": "He asks that his cry for help come before the LORD.",
+     "text": "The psalmist asks that his cry for help come before the LORD.",
      "indices": [
       5,
       6,
@@ -93,7 +81,7 @@
    "scripture": "Do not hide Your face from me in my day of distress. Incline Your ear to me; answer me quickly when I call.",
    "lines": [
     {
-     "text": "He asks the LORD not to hide His face from him in his day of distress.",
+     "text": "The psalmist asks the LORD not to hide His face from him in his day of distress.",
      "indices": [
       0,
       1,
@@ -110,7 +98,7 @@
      ]
     },
     {
-     "text": "He asks the LORD to incline, to turn, His ear to him.",
+     "text": "The psalmist asks the LORD to incline His ear to him.",
      "indices": [
       12,
       13,
@@ -120,7 +108,7 @@
      ]
     },
     {
-     "text": "He asks the LORD to answer him quickly when he calls.",
+     "text": "The psalmist asks the LORD to answer him quickly when he calls.",
      "indices": [
       17,
       18,
@@ -150,13 +138,7 @@
      ]
     },
     {
-     "text": "Embers are pieces of burning wood or coal.",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "His bones burn like glowing embers.",
+     "text": "The psalmist's bones burn like glowing embers, pieces of burning wood or coal.",
      "indices": [
       6,
       7,
@@ -176,7 +158,7 @@
    "scripture": "My heart is afflicted, and withered like grass; I even forget to eat my bread.",
    "lines": [
     {
-     "text": "His heart is afflicted.",
+     "text": "The psalmist's heart is afflicted.",
      "indices": [
       0,
       1,
@@ -185,7 +167,7 @@
      ]
     },
     {
-     "text": "His heart is withered like grass.",
+     "text": "The psalmist's heart is withered like grass.",
      "indices": [
       4,
       5,
@@ -194,7 +176,7 @@
      ]
     },
     {
-     "text": "He even forgets to eat his bread.",
+     "text": "The psalmist even forgets to eat his bread.",
      "indices": [
       8,
       9,
@@ -223,7 +205,7 @@
      ]
     },
     {
-     "text": "His flesh clings to his bones.",
+     "text": "The psalmist's flesh clings to his bones.",
      "indices": [
       4,
       5,
@@ -253,7 +235,7 @@
      ]
     },
     {
-     "text": "He is like an owl among the ruins.",
+     "text": "The psalmist is like an owl among the ruins.",
      "indices": [
       6,
       7,
@@ -280,7 +262,7 @@
      ]
     },
     {
-     "text": "He is like a lone bird on a housetop.",
+     "text": "The psalmist is like a lone bird on a housetop.",
      "indices": [
       3,
       4,
@@ -302,7 +284,7 @@
    "scripture": "All day long my enemies taunt me; they ridicule me and curse me.",
    "lines": [
     {
-     "text": "All day long his enemies taunt, mock, him.",
+     "text": "All day long the psalmist's enemies taunt him.",
      "indices": [
       0,
       1,
@@ -314,7 +296,7 @@
      ]
     },
     {
-     "text": "They ridicule him.",
+     "text": "The psalmist's enemies ridicule him.",
      "indices": [
       7,
       8,
@@ -322,7 +304,7 @@
      ]
     },
     {
-     "text": "They curse him.",
+     "text": "The psalmist's enemies curse him.",
      "indices": [
       10,
       11,
@@ -351,7 +333,7 @@
      ]
     },
     {
-     "text": "He has mixed his drink with tears.",
+     "text": "The psalmist has mixed his drink with tears.",
      "indices": [
       7,
       8,
@@ -359,13 +341,6 @@
       10,
       11,
       12
-     ]
-    },
-    {
-     "text": "Indignation and wrath mean great anger.",
-     "indices": [
-      16,
-      18
      ]
     },
     {
@@ -403,7 +378,7 @@
    "scripture": "My days are like lengthening shadows, and I wither away like grass.",
    "lines": [
     {
-     "text": "His days are like lengthening shadows.",
+     "text": "The psalmist's days are like lengthening shadows.",
      "indices": [
       0,
       1,
@@ -414,7 +389,7 @@
      ]
     },
     {
-     "text": "He withers away like grass.",
+     "text": "The psalmist withers away like grass.",
      "indices": [
       6,
       7,
@@ -445,13 +420,7 @@
      ]
     },
     {
-     "text": "Renown means fame.",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "The LORD's renown endures to all generations.",
+     "text": "The LORD's renown, His fame, endures to all generations.",
      "indices": [
       7,
       8,
@@ -469,12 +438,6 @@
    ],
    "scripture": "You will rise up and have compassion on Zion, for it is time to show her favor— the appointed time has come.",
    "lines": [
-    {
-     "text": "Zion is the city of God.",
-     "indices": [
-      8
-     ]
-    },
     {
      "text": "The LORD will rise up and have compassion on Zion.",
      "indices": [
@@ -533,7 +496,7 @@
      ]
     },
     {
-     "text": "They take pity on her dust.",
+     "text": "The LORD's servants take pity on Zion's dust.",
      "indices": [
       7,
       8,
@@ -567,7 +530,7 @@
      ]
     },
     {
-     "text": "All the kings of the earth will fear His glory.",
+     "text": "All the kings of the earth will fear the LORD's glory.",
      "indices": [
       10,
       11,
@@ -602,7 +565,7 @@
      ]
     },
     {
-     "text": "He has appeared in His glory.",
+     "text": "The LORD has appeared in His glory.",
      "indices": [
       6,
       7,
@@ -621,13 +584,7 @@
    "scripture": "He will turn toward the prayer of the destitute; He will not despise their prayer.",
    "lines": [
     {
-     "text": "The destitute are the very poor.",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "The LORD will turn toward the prayer of the destitute.",
+     "text": "The LORD will turn toward the prayer of the destitute, the very poor.",
      "indices": [
       0,
       1,
@@ -641,7 +598,7 @@
      ]
     },
     {
-     "text": "He will not despise their prayer.",
+     "text": "The LORD will not despise their prayer.",
      "indices": [
       9,
       10,
@@ -701,12 +658,6 @@
    "scripture": "For He looked down from the heights of His sanctuary; the LORD gazed out from heaven to earth to hear a prisoner’s groaning, to release those condemned to death, that they may proclaim the name of the LORD in Zion and praise Him in Jerusalem, when peoples and kingdoms assemble to serve the LORD.",
    "lines": [
     {
-     "text": "A sanctuary is a holy place.",
-     "indices": [
-      9
-     ]
-    },
-    {
      "text": "The LORD looked down from the heights of His sanctuary.",
      "indices": [
       0,
@@ -735,7 +686,7 @@
      ]
     },
     {
-     "text": "He looked to hear a prisoner's groaning.",
+     "text": "The LORD looked to hear a prisoner's groaning.",
      "indices": [
       18,
       19,
@@ -745,7 +696,7 @@
      ]
     },
     {
-     "text": "He looked to release those condemned to death.",
+     "text": "The LORD looked to release those condemned to death.",
      "indices": [
       23,
       24,
@@ -756,7 +707,7 @@
      ]
     },
     {
-     "text": "Then they may proclaim the name of the LORD in Zion.",
+     "text": "Then those set free may proclaim the name of the LORD in Zion.",
      "indices": [
       29,
       30,
@@ -772,7 +723,7 @@
      ]
     },
     {
-     "text": "They may praise Him in Jerusalem.",
+     "text": "Those set free may praise the LORD in Jerusalem.",
      "indices": [
       40,
       41,
@@ -817,7 +768,7 @@
      ]
     },
     {
-     "text": "He has cut short his days.",
+     "text": "The LORD has cut short the psalmist's days.",
      "indices": [
       8,
       9,
@@ -924,7 +875,7 @@
      ]
     },
     {
-     "text": "They will all wear out like a garment.",
+     "text": "The earth and heavens will all wear out like a garment.",
      "indices": [
       6,
       7,
@@ -937,7 +888,7 @@
      ]
     },
     {
-     "text": "God will change them like clothing.",
+     "text": "God will change the earth and heavens like clothing.",
      "indices": [
       14,
       15,
@@ -948,7 +899,7 @@
      ]
     },
     {
-     "text": "They will be passed on, set aside.",
+     "text": "The earth and heavens will be passed on, set aside.",
      "indices": [
       20,
       21,
@@ -1009,7 +960,7 @@
      ]
     },
     {
-     "text": "Their descendants will be established before God.",
+     "text": "The servants' descendants will be established before God.",
      "indices": [
       8,
       9,

@@ -8,12 +8,6 @@
    "scripture": "For the choirmaster. A Psalm of David.",
    "lines": [
     {
-     "text": "A choirmaster is the leader of the singers.",
-     "indices": [
-      2
-     ]
-    },
-    {
      "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
@@ -38,13 +32,6 @@
    ],
    "scripture": "Hear, O God, my voice of complaint; preserve my life from dread of the enemy.",
    "lines": [
-    {
-     "text": "David had a complaint, a sad cry about his trouble.",
-     "indices": [
-      5,
-      6
-     ]
-    },
     {
      "text": "David asked God to hear his voice of complaint.",
      "indices": [
@@ -81,15 +68,6 @@
    "scripture": "Hide me from the scheming of the wicked, from the mob of workers of iniquity, who sharpen their tongues like swords and aim their bitter words like arrows, ambushing the innocent in seclusion, shooting suddenly, without fear.",
    "lines": [
     {
-     "text": "The wicked were scheming, making secret plans.",
-     "indices": [
-      4,
-      5,
-      6,
-      7
-     ]
-    },
-    {
      "text": "David asked God to hide him from the scheming of the wicked.",
      "indices": [
       0,
@@ -100,12 +78,6 @@
       5,
       6,
       7
-     ]
-    },
-    {
-     "text": "Iniquity means sin.",
-     "indices": [
-      14
      ]
     },
     {
@@ -182,12 +154,6 @@
       4,
       5,
       6
-     ]
-    },
-    {
-     "text": "A snare is a trap.",
-     "indices": [
-      12
      ]
     },
     {
@@ -392,7 +358,7 @@
      ]
     },
     {
-     "text": "Let the righteous take refuge, find safety, in the LORD.",
+     "text": "Let the righteous take refuge in the LORD.",
      "indices": [
       7,
       8,
@@ -402,7 +368,7 @@
      ]
     },
     {
-     "text": "Let all the upright in heart exult, rejoicing greatly.",
+     "text": "Let all the upright in heart exult.",
      "indices": [
       12,
       13,

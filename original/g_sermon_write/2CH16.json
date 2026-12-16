@@ -1,0 +1,822 @@
+{
+ "chapter_code": "2CH16",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1"
+   ],
+   "scripture": "In the thirty-sixth year of Asa’s reign, Baasha king of Israel went up against Judah and fortified Ramah to prevent anyone from leaving or entering the territory of Asa king of Judah.",
+   "lines": [
+    {
+     "text": "Baasha was king of Israel.",
+     "indices": [
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "In the thirty-sixth year of Asa's reign, Baasha went up against Judah.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Baasha fortified Ramah, a town.",
+     "indices": [
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Baasha wanted to stop anyone from leaving or entering the land of Asa king of Judah.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2",
+    "3"
+   ],
+   "scripture": "So Asa withdrew the silver and gold from the treasuries of the house of the LORD and the royal palace, and he sent it with this message to Ben-hadad king of Aram, who was ruling in Damascus: “Let there be a treaty between me and you, between my father and your father. See, I have sent you silver and gold. Now go and break your treaty with Baasha king of Israel, so that he will withdraw from me.”",
+   "lines": [
+    {
+     "text": "So Asa took the silver and gold from the treasuries of the house of the LORD.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Asa took silver and gold from the treasuries of the royal palace too.",
+     "indices": [
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Ben-hadad was king of Aram, ruling in Damascus.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    },
+    {
+     "text": "Asa sent the silver and gold with a message to Ben-hadad.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Asa said, \"Let there be a treaty between me and you.\" A treaty is an agreement between kings or nations.",
+     "indices": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+     ]
+    },
+    {
+     "text": "Asa said, \"There was a treaty between my father and your father.\"",
+     "indices": [
+      47,
+      48,
+      49,
+      50,
+      51,
+      52
+     ]
+    },
+    {
+     "text": "Asa said, \"See, I have sent you silver and gold.\"",
+     "indices": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60
+     ]
+    },
+    {
+     "text": "Asa said, \"Now go and break your treaty with Baasha king of Israel.\"",
+     "indices": [
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71
+     ]
+    },
+    {
+     "text": "Asa said, \"Then Baasha will withdraw from me.\"",
+     "indices": [
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "And Ben-hadad listened to King Asa and sent the commanders of his armies against the cities of Israel, conquering Ijon, Dan, Abel-maim, and all the store cities of Naphtali.",
+   "lines": [
+    {
+     "text": "Ben-hadad listened to King Asa.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Ben-hadad sent the commanders of his armies against the cities of Israel.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "They conquered Ijon, Dan, and Abel-maim.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "They conquered all the store cities of Naphtali.",
+     "indices": [
+      19,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "When Baasha learned of this, he stopped fortifying Ramah and abandoned his work.",
+   "lines": [
+    {
+     "text": "Baasha learned of this.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Baasha stopped fortifying Ramah.",
+     "indices": [
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Baasha abandoned his work.",
+     "indices": [
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "Then King Asa brought all the men of Judah, and they carried away the stones of Ramah and the timbers Baasha had used for building. And with these materials he built up Geba and Mizpah.",
+   "lines": [
+    {
+     "text": "Then King Asa brought all the men of Judah.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Baasha had used stones and timbers, large pieces of wood, for building Ramah.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "The men of Judah carried away the stones and timbers of Ramah.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "With these materials Asa built up Geba and Mizpah.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "At that time Hanani the seer came to King Asa of Judah and told him, “Because you have relied on the king of Aram and not on the LORD your God, the army of the king of Aram has escaped from your hand.",
+   "lines": [
+    {
+     "text": "At that time Hanani the seer came to King Asa of Judah.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Hanani told Asa, \"You have relied on the king of Aram.\"",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "Hanani said, \"You have not relied on the LORD your God.\"",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "Hanani said, \"So the army of the king of Aram has escaped from your hand.\"",
+     "indices": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "Were not the Cushites and Libyans a vast army with many chariots and horsemen? Yet because you relied on the LORD, He delivered them into your hand.",
+   "lines": [
+    {
+     "text": "Hanani said, \"The Cushites and Libyans were a vast army with many chariots and horsemen.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Hanani said, \"Yet you relied on the LORD.\"",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "Hanani said, \"So the LORD delivered them into your hand.\"",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "For the eyes of the LORD roam to and fro over all the earth, to show Himself strong on behalf of those whose hearts are fully devoted to Him. You have acted foolishly in this matter. From now on, therefore, you will be at war.”",
+   "lines": [
+    {
+     "text": "Hanani said, \"The eyes of the LORD roam to and fro over all the earth.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Hanani said, \"The LORD shows Himself strong for those whose hearts are fully devoted to Him.\"",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "Hanani said, \"You have acted foolishly in this matter.\"",
+     "indices": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    },
+    {
+     "text": "Hanani said, \"From now on, therefore, you will be at war.\"",
+     "indices": [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "Asa was angry with the seer and became so enraged over this matter that he put the man in prison. And at the same time Asa oppressed some of the people.",
+   "lines": [
+    {
+     "text": "Asa was angry with Hanani the seer.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Asa became so enraged that he put Hanani in prison.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "At the same time Asa oppressed, treated cruelly, some of the people.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "Now the rest of the acts of Asa, from beginning to end, are indeed written in the Book of the Kings of Judah and Israel.",
+   "lines": [
+    {
+     "text": "The rest of the acts of Asa, from beginning to end, are written in the Book of the Kings of Judah and Israel.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "In the thirty-ninth year of his reign, Asa became diseased in his feet, and his malady became increasingly severe. Yet even in his illness he did not seek the LORD, but only the physicians.",
+   "lines": [
+    {
+     "text": "In the thirty-ninth year of his reign, Asa's feet became diseased.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Asa's malady, his sickness, became worse and worse.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Even in his illness Asa did not seek the LORD.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "Asa sought only the physicians, the doctors.",
+     "indices": [
+      31,
+      32,
+      33,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "So in the forty-first year of his reign, Asa died and rested with his fathers.",
+   "lines": [
+    {
+     "text": "In the forty-first year of his reign, Asa died.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Asa rested with his fathers.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "And he was buried in the tomb that he had cut out for himself in the City of David. They laid him on a bier that was full of spices and various blended perfumes; then they made a great fire in his honor.",
+   "lines": [
+    {
+     "text": "Asa had cut out a tomb for himself in the City of David.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Asa was buried in that tomb.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "They laid Asa on a bier, a stand for a dead body, full of spices and various blended perfumes.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "Then they made a great fire in Asa's honor.",
+     "indices": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    }
+   ]
+  }
+ ]
+}

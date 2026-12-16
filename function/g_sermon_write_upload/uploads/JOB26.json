@@ -1,0 +1,443 @@
+{
+ "chapter_code": "JOB26",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1",
+    "2"
+   ],
+   "scripture": "Then Job answered: “How you have helped the powerless and saved the arm that is feeble!",
+   "lines": [
+    {
+     "text": "Then Job answered Bildad.",
+     "indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Job said, \"How you have helped the powerless!\"",
+     "indices": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Job said, \"How you have saved the arm that is feeble!\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "How you have counseled the unwise and provided fully sound insight!",
+   "lines": [
+    {
+     "text": "Job said, \"How you have counseled the unwise!\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Job said, \"How fully you have provided sound insight!\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "To whom have you uttered these words? And whose spirit spoke through you?",
+   "lines": [
+    {
+     "text": "Job asked, \"To whom have you uttered these words?\" To utter words is to speak them.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job asked, \"Whose spirit spoke through you?\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "The dead tremble— those beneath the waters and those who dwell in them.",
+   "lines": [
+    {
+     "text": "Job said, \"The dead tremble.\"",
+     "indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Job said, \"Those beneath the waters tremble.\"",
+     "indices": [
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"Those who dwell in them tremble.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "Sheol is naked before God, and Abaddon has no covering.",
+   "lines": [
+    {
+     "text": "Job said, \"Sheol is naked before God.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Job said, \"Abaddon has no covering.\" Abaddon is a name for the place of destruction.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "He stretches out the north over empty space; He hangs the earth upon nothing.",
+   "lines": [
+    {
+     "text": "Job said, \"He stretches out the north over empty space.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Job said, \"He hangs the earth upon nothing.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "He wraps up the waters in His clouds, yet the clouds do not burst under their own weight.",
+   "lines": [
+    {
+     "text": "Job said, \"He wraps up the waters in His clouds.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Job said, \"Yet the clouds do not burst under their own weight.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "He covers the face of the full moon, spreading over it His cloud.",
+   "lines": [
+    {
+     "text": "Job said, \"He covers the face of the full moon.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Job said, \"He spreads His cloud over it.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "He has inscribed a horizon on the face of the waters at the boundary between light and darkness.",
+   "lines": [
+    {
+     "text": "Job said, \"He has inscribed a horizon on the face of the waters.\" To inscribe is to draw, and the horizon is where sky meets sea.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Job said, \"It is at the boundary between light and darkness.\"",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "The foundations of heaven quake, astounded at His rebuke.",
+   "lines": [
+    {
+     "text": "Job said, \"The foundations of heaven quake.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Job said, \"They are astounded at His rebuke.\"",
+     "indices": [
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "By His power He stirred the sea; by His understanding He shattered Rahab.",
+   "lines": [
+    {
+     "text": "Job said, \"By His power He stirred the sea.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"By His understanding He shattered Rahab.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "By His breath the skies were cleared; His hand pierced the fleeing serpent.",
+   "lines": [
+    {
+     "text": "Job said, \"By His breath the skies were cleared.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"His hand pierced the fleeing serpent.\" A serpent is a snake.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "Indeed, these are but the fringes of His ways; how faint is the whisper we hear of Him! Who then can understand the thunder of His power?”",
+   "lines": [
+    {
+     "text": "Job said, \"Indeed, these are but the fringes of His ways.\" Fringes are the outer edges.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Job said, \"How faint is the whisper we hear of Him!\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Job asked, \"Who then can understand the thunder of His power?\"",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    }
+   ]
+  }
+ ]
+}

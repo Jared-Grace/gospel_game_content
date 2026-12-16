@@ -17,7 +17,7 @@
      ]
     },
     {
-     "text": "It was given to the choirmaster, the leader of the singers.",
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
@@ -99,12 +99,6 @@
      ]
     },
     {
-     "text": "Foes are enemies.",
-     "indices": [
-      24
-     ]
-    },
-    {
      "text": "The LORD will refuse to surrender him to the will of his foes.",
      "indices": [
       14,
@@ -129,7 +123,7 @@
    "scripture": "The LORD will sustain him on his bed of illness and restore him from his bed of sickness.",
    "lines": [
     {
-     "text": "The LORD will sustain, hold up, him on his bed of illness.",
+     "text": "The LORD will sustain him on his bed of illness.",
      "indices": [
       0,
       1,
@@ -204,12 +198,6 @@
    "scripture": "My enemies say with malice: “When will he die and be forgotten?”",
    "lines": [
     {
-     "text": "Malice is the wish to hurt someone.",
-     "indices": [
-      4
-     ]
-    },
-    {
      "text": "David's enemies speak with malice.",
      "indices": [
       0,
@@ -240,18 +228,12 @@
    "scripture": "My visitor speaks falsehood; he gathers slander in his heart; he goes out and spreads it abroad.",
    "lines": [
     {
-     "text": "David's visitor speaks falsehood, lies.",
+     "text": "David's visitor speaks falsehood.",
      "indices": [
       0,
       1,
       2,
       3
-     ]
-    },
-    {
-     "text": "Slander is lies told to hurt someone's name.",
-     "indices": [
-      6
      ]
     },
     {
@@ -307,12 +289,6 @@
       10,
       11,
       12
-     ]
-    },
-    {
-     "text": "Vile means disgusting.",
-     "indices": [
-      14
      ]
     },
     {
@@ -464,12 +440,6 @@
    "scripture": "In my integrity You uphold me and set me in Your presence forever.",
    "lines": [
     {
-     "text": "Integrity means being honest and whole.",
-     "indices": [
-      2
-     ]
-    },
-    {
      "text": "The LORD upholds David in his integrity.",
      "indices": [
       0,
@@ -514,13 +484,7 @@
      ]
     },
     {
-     "text": "Everlasting means without beginning or end.",
-     "indices": [
-      9
-     ]
-    },
-    {
-     "text": "Blessed be the LORD from everlasting to everlasting.",
+     "text": "Blessed be the LORD from everlasting to everlasting, without beginning or end.",
      "indices": [
       8,
       9,
@@ -529,7 +493,7 @@
      ]
     },
     {
-     "text": "Amen means so be it.",
+     "text": "David says, \"Amen and Amen.\" Amen means so be it.",
      "indices": [
       12,
       13,

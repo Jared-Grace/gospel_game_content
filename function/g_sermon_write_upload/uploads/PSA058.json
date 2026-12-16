@@ -8,7 +8,7 @@
    "scripture": "For the choirmaster. To the tune of “Do Not Destroy.” A Miktam of David.",
    "lines": [
     {
-     "text": "This psalm is a Miktam of David, a kind of psalm.",
+     "text": "This psalm is a Miktam of David.",
      "indices": [
       10,
       11,
@@ -17,7 +17,7 @@
      ]
     },
     {
-     "text": "It was given to the choirmaster, the leader of the singers.",
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
@@ -57,12 +57,6 @@
      ]
     },
     {
-     "text": "Uprightly means rightly and honestly.",
-     "indices": [
-      10
-     ]
-    },
-    {
      "text": "David asks the sons of men, \"Do you judge uprightly?\"",
      "indices": [
       7,
@@ -84,7 +78,7 @@
    "scripture": "No, in your hearts you devise injustice; with your hands you mete out violence on the earth.",
    "lines": [
     {
-     "text": "No, in their hearts they devise, plan, injustice.",
+     "text": "No, in their hearts they devise injustice.",
      "indices": [
       0,
       1,
@@ -119,13 +113,7 @@
    "scripture": "The wicked are estranged from the womb; the liars go astray from birth.",
    "lines": [
     {
-     "text": "Estranged means turned away.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "The wicked are estranged from the womb.",
+     "text": "The wicked are estranged, turned away, from the womb.",
      "indices": [
       0,
       1,
@@ -157,13 +145,7 @@
    "scripture": "Their venom is like the venom of a snake, like a cobra that shuts its ears, refusing to hear the tune of the charmer who skillfully weaves his spell.",
    "lines": [
     {
-     "text": "Venom is poison.",
-     "indices": [
-      1
-     ]
-    },
-    {
-     "text": "Their venom is like the venom of a snake.",
+     "text": "Their venom, their poison, is like the venom of a snake.",
      "indices": [
       0,
       1,
@@ -189,13 +171,7 @@
      ]
     },
     {
-     "text": "A charmer is one who calms snakes with music.",
-     "indices": [
-      23
-     ]
-    },
-    {
-     "text": "The cobra refuses to hear the tune of the charmer.",
+     "text": "The cobra refuses to hear the tune of the charmer, one who calms snakes with music.",
      "indices": [
       16,
       17,
@@ -239,12 +215,6 @@
      ]
     },
     {
-     "text": "Fangs are sharp teeth.",
-     "indices": [
-      13
-     ]
-    },
-    {
      "text": "David asks the LORD to tear out the fangs of the lions.",
      "indices": [
       8,
@@ -280,13 +250,7 @@
      ]
     },
     {
-     "text": "Blunted means made dull.",
-     "indices": [
-      17
-     ]
-    },
-    {
-     "text": "When they draw the bow, may their arrows be blunted.",
+     "text": "When they draw the bow, may their arrows be blunted, made dull.",
      "indices": [
       8,
       9,
@@ -309,7 +273,7 @@
    "scripture": "Like a slug that dissolves in its slime, like a woman’s stillborn child, may they never see the sun.",
    "lines": [
     {
-     "text": "A slug dissolves, melts away, in its slime.",
+     "text": "David asks that they be like a slug that dissolves, melts away, in its slime.",
      "indices": [
       0,
       1,
@@ -322,14 +286,7 @@
      ]
     },
     {
-     "text": "A stillborn child is born dead.",
-     "indices": [
-      11,
-      12
-     ]
-    },
-    {
-     "text": "David asks that they be like a woman's stillborn child.",
+     "text": "David asks that they be like a woman's stillborn child, born dead.",
      "indices": [
       8,
       9,
@@ -397,12 +354,6 @@
    ],
    "scripture": "The righteous will rejoice when they see they are avenged; they will wash their feet in the blood of the wicked.",
    "lines": [
-    {
-     "text": "To be avenged is to have wrong paid back.",
-     "indices": [
-      9
-     ]
-    },
     {
      "text": "The righteous will rejoice when they see they are avenged.",
      "indices": [

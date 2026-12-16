@@ -1,0 +1,653 @@
+{
+ "chapter_code": "JOB11",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1",
+    "2"
+   ],
+   "scripture": "Then Zophar the Naamathite replied: “Should this stream of words go unanswered and such a speaker be vindicated?",
+   "lines": [
+    {
+     "text": "Then Zophar the Naamathite replied to Job.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Zophar asked, \"Should this stream of words go unanswered?\"",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Zophar asked, \"Should such a speaker be vindicated?\" To be vindicated is to be shown to be right.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "Should your babbling put others to silence? Will you scoff without rebuke?",
+   "lines": [
+    {
+     "text": "Zophar asked, \"Should your babbling make others silent?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Zophar asked, \"Will you scoff and no one correct you?\" To scoff is to mock.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "You have said, ‘My doctrine is sound, and I am pure in Your sight.’",
+   "lines": [
+    {
+     "text": "Zophar said, \"You have said, 'My doctrine is sound.'\" Doctrine is what a person teaches and believes.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Zophar said, \"You have said to God, 'I am pure in Your sight.'\"",
+     "indices": [
+      1,
+      2,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5",
+    "6"
+   ],
+   "scripture": "But if only God would speak and open His lips against you, and disclose to you the secrets of wisdom, for true wisdom has two sides. Know then that God exacts from you less than your iniquity deserves.",
+   "lines": [
+    {
+     "text": "Zophar said, \"If only God would speak.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Zophar said, \"If only He would open His lips against you.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Zophar said, \"If only He would disclose to you the secrets of wisdom.\" To disclose is to show what was hidden.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Zophar said, \"True wisdom has two sides.\"",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "Zophar said, \"Know then that God asks from you less than your iniquity deserves.\"",
+     "indices": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "Can you fathom the deep things of God or discover the limits of the Almighty?",
+   "lines": [
+    {
+     "text": "Zophar asked, \"Can you fathom the deep things of God?\" To fathom is to understand to the bottom.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Zophar asked, \"Can you find the limits of the Almighty?\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "They are higher than the heavens—what can you do? They are deeper than Sheol—what can you know?",
+   "lines": [
+    {
+     "text": "Zophar said, \"They are higher than the heavens. What can you do?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Zophar said, \"They are deeper than Sheol. What can you know?\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "Their measure is longer than the earth and wider than the sea.",
+   "lines": [
+    {
+     "text": "Zophar said, \"Their measure is longer than the earth.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Zophar said, \"Their measure is wider than the sea.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "If He comes along to imprison you, or convenes a court, who can stop Him?",
+   "lines": [
+    {
+     "text": "Zophar said, \"He may come along to put you in prison.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Zophar said, \"He may call together a court.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Zophar asked, \"Who can stop Him?\"",
+     "indices": [
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "Surely He knows the deceit of men. If He sees iniquity, does He not take note?",
+   "lines": [
+    {
+     "text": "Zophar said, \"Surely He knows the deceit of men.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Zophar asked, \"If He sees iniquity, does He not take note?\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "But a witless man can no more become wise than the colt of a wild donkey can be born a man!",
+   "lines": [
+    {
+     "text": "Zophar said, \"But a witless man can no more become wise.\" Witless means without sense.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Zophar said that a wild donkey's colt, a young donkey, could sooner be born a man.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13",
+    "14",
+    "15"
+   ],
+   "scripture": "As for you, if you direct your heart and lift up your hands to Him, if you put away the iniquity in your hand, and allow no injustice to dwell in your tents, then indeed you will lift up your face without shame; you will stand firm and unafraid.",
+   "lines": [
+    {
+     "text": "Suppose Job would direct his heart to God and lift up his hands to Him.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Suppose Job would put away the iniquity in his hand.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "Suppose Job would let no injustice live in his tents.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "Then, Zophar said, \"Indeed you will lift up your face without shame.\"",
+     "indices": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    },
+    {
+     "text": "Zophar said, \"You will stand firm and unafraid.\"",
+     "indices": [
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "For you will forget your misery, recalling it only as waters gone by.",
+   "lines": [
+    {
+     "text": "Zophar said, \"You will forget your misery.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Zophar said, \"You will remember it only as waters gone by.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17"
+   ],
+   "scripture": "Your life will be brighter than noonday; its darkness will be like the morning.",
+   "lines": [
+    {
+     "text": "Zophar said, \"Your life will be brighter than noonday.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Zophar said, \"Its darkness will be like the morning.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "18"
+   ],
+   "scripture": "You will be secure, because there is hope, and you will look around and lie down in safety.",
+   "lines": [
+    {
+     "text": "Zophar said, \"You will be safe, because there is hope.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Zophar said, \"You will look around and lie down in safety.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19"
+   ],
+   "scripture": "You will lie down without fear, and many will court your favor.",
+   "lines": [
+    {
+     "text": "Zophar said, \"You will lie down without fear.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Zophar said, \"Many will seek your favor.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "20"
+   ],
+   "scripture": "But the eyes of the wicked will fail, and escape will elude them; they will hope for their last breath.”",
+   "lines": [
+    {
+     "text": "Zophar said, \"But the eyes of the wicked will fail.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Zophar said, \"Escape will slip away from them.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Zophar said, \"They will hope only for their last breath.\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  }
+ ]
+}

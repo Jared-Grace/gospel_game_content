@@ -8,7 +8,7 @@
    "scripture": "For the choirmaster. With stringed instruments. A Maskil of David. When the Ziphites went to Saul and said, “Is David not hiding among us?”",
    "lines": [
     {
-     "text": "This psalm is a Maskil of David, a song that teaches.",
+     "text": "This psalm is a Maskil of David.",
      "indices": [
       6,
       7,
@@ -17,7 +17,7 @@
      ]
     },
     {
-     "text": "It was given to the choirmaster, the leader of the singers.",
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
@@ -33,19 +33,7 @@
      ]
     },
     {
-     "text": "The Ziphites were people from the town of Ziph.",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "Saul was the king.",
-     "indices": [
-      15
-     ]
-    },
-    {
-     "text": "David wrote it when the Ziphites went to Saul.",
+     "text": "David wrote it when the Ziphites, people from the town of Ziph, went to King Saul.",
      "indices": [
       10,
       11,
@@ -86,12 +74,6 @@
       4,
       5,
       6
-     ]
-    },
-    {
-     "text": "To vindicate means to show someone is in the right.",
-     "indices": [
-      8
      ]
     },
     {
@@ -156,12 +138,6 @@
      ]
     },
     {
-     "text": "Ruthless means cruel, without pity.",
-     "indices": [
-      7
-     ]
-    },
-    {
      "text": "Ruthless men seek David's life.",
      "indices": [
       6,
@@ -184,14 +160,9 @@
      ]
     },
     {
-     "text": "Selah is a pause in the song.",
+     "text": "After a Selah, David says God is his helper.",
      "indices": [
-      18
-     ]
-    },
-    {
-     "text": "God is David's helper.",
-     "indices": [
+      18,
       19,
       20,
       21,
@@ -200,7 +171,7 @@
      ]
     },
     {
-     "text": "The Lord is the sustainer, the upholder, of David's soul.",
+     "text": "The Lord is the sustainer of David's soul.",
      "indices": [
       24,
       25,
@@ -301,12 +272,6 @@
       5,
       6,
       7
-     ]
-    },
-    {
-     "text": "Foes are enemies.",
-     "indices": [
-      15
      ]
     },
     {

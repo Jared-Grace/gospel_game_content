@@ -1,0 +1,996 @@
+{
+ "chapter_code": "PRO22",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1"
+   ],
+   "scripture": "A good name is more desirable than great riches; favor is better than silver and gold.",
+   "lines": [
+    {
+     "text": "A good name is more desirable than great riches.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Favor is better than silver and gold.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2"
+   ],
+   "scripture": "The rich and the poor have this in common: The LORD is Maker of them all.",
+   "lines": [
+    {
+     "text": "The rich and the poor have this in common.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "The LORD is Maker of them all.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "The prudent see danger and take cover, but the simple keep going and suffer the consequences.",
+   "lines": [
+    {
+     "text": "The prudent see danger and take cover.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "The simple keep going and suffer the consequences.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "The rewards of humility and the fear of the LORD are wealth and honor and life.",
+   "lines": [
+    {
+     "text": "Humility and the fear of the LORD bring rewards.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Their rewards are wealth and honor and life.",
+     "indices": [
+      1,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "Thorns and snares lie on the path of the perverse; he who guards his soul stays far from them.",
+   "lines": [
+    {
+     "text": "Thorns and snares lie on the path of the perverse.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "He who guards his soul stays far from them.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "Train up a child in the way he should go, and when he is old he will not depart from it.",
+   "lines": [
+    {
+     "text": "Train up a child in the way he should go.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "When he is old he will not depart from it.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "The rich rule over the poor, and the borrower is slave to the lender.",
+   "lines": [
+    {
+     "text": "The rich rule over the poor.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The borrower is slave to the lender.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "He who sows injustice will reap disaster, and the rod of his fury will be destroyed.",
+   "lines": [
+    {
+     "text": "A person who sows injustice will reap disaster.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "The rod of his fury will be destroyed.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "A generous man will be blessed, for he shares his bread with the poor.",
+   "lines": [
+    {
+     "text": "A generous man will be blessed.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "This is because he shares his bread with the poor.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "Drive out the mocker, and conflict will depart; even quarreling and insults will cease.",
+   "lines": [
+    {
+     "text": "Drive out the mocker.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Then conflict will depart.",
+     "indices": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Even quarreling and insults will cease.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "He who loves a pure heart and gracious lips will have the king for a friend.",
+   "lines": [
+    {
+     "text": "He who loves a pure heart and gracious lips will have the king for a friend.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "A good king values people who are honest and kind in speech.",
+     "indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "The LORD’s eyes keep watch over knowledge, but He frustrates the words of the faithless.",
+   "lines": [
+    {
+     "text": "The LORD's eyes keep watch over knowledge.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "The LORD frustrates the words of the faithless, keeping them from working.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "The slacker says, “There is a lion outside! I will be slain in the streets!”",
+   "lines": [
+    {
+     "text": "The slacker says, \"There is a lion outside!\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "He says, \"I will be slain in the streets!\"",
+     "indices": [
+      2,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "The mouth of an adulteress is a deep pit; he who is under the wrath of the LORD will fall into it.",
+   "lines": [
+    {
+     "text": "The mouth of an adulteress is a deep pit.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "The one under the wrath of the LORD will fall into it.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "Foolishness is bound up in the heart of a child, but the rod of discipline drives it far from him.",
+   "lines": [
+    {
+     "text": "Foolishness is bound up in the heart of a child.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "The rod of discipline drives it far from him.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "Oppressing the poor to enrich oneself or giving gifts to the rich will surely lead to poverty.",
+   "lines": [
+    {
+     "text": "Some oppress the poor to enrich themselves.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Some give gifts to the rich.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Both will surely lead to poverty.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17",
+    "18"
+   ],
+   "scripture": "Incline your ear and hear the words of the wise— apply your mind to my knowledge— for it is pleasing when you keep them within you and they are constantly on your lips.",
+   "lines": [
+    {
+     "text": "Incline your ear and hear the words of the wise.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Apply your mind to my knowledge.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "It is pleasing when you keep them within you.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "It is pleasing when they are constantly on your lips.",
+     "indices": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19"
+   ],
+   "scripture": "So that your trust may be in the LORD, I instruct you today—yes, you.",
+   "lines": [
+    {
+     "text": "I instruct you today, yes, you.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "I do this so that your trust may be in the LORD.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "20",
+    "21"
+   ],
+   "scripture": "Have I not written for you thirty sayings about counsel and knowledge, to show you true and reliable words, that you may soundly answer those who sent you?",
+   "lines": [
+    {
+     "text": "Have I not written for you thirty sayings?",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "They are about counsel and knowledge.",
+     "indices": [
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "They show you true and reliable words.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Then you may soundly answer those who sent you.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "22",
+    "23"
+   ],
+   "scripture": "Do not rob a poor man because he is poor, and do not crush the afflicted at the gate, for the LORD will take up their case and will plunder those who rob them.",
+   "lines": [
+    {
+     "text": "Do not rob a poor man because he is poor.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Do not crush the afflicted, those who suffer, at the gate, where cases were judged.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "For the LORD will take up their case.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "The LORD will plunder those who rob them.",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "24",
+    "25"
+   ],
+   "scripture": "Do not make friends with an angry man, and do not associate with a hot-tempered man, or you may learn his ways and entangle yourself in a snare.",
+   "lines": [
+    {
+     "text": "Do not make friends with an angry man.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Do not associate with a hot-tempered man.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Or you may learn his ways.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "You may entangle yourself in a snare.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "26"
+   ],
+   "scripture": "Do not be one who gives pledges, who puts up security for debts.",
+   "lines": [
+    {
+     "text": "Do not be one who gives pledges.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Do not be one who puts up security for debts.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "27"
+   ],
+   "scripture": "If you have nothing with which to pay, why should your bed be taken from under you?",
+   "lines": [
+    {
+     "text": "You may have nothing with which to pay.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Then why should your bed be taken from under you?",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "28"
+   ],
+   "scripture": "Do not move an ancient boundary stone which your fathers have placed.",
+   "lines": [
+    {
+     "text": "Do not move an ancient boundary stone.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Your fathers have placed it.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "29"
+   ],
+   "scripture": "Do you see a man skilled in his work? He will be stationed in the presence of kings; he will not stand before obscure men.",
+   "lines": [
+    {
+     "text": "Do you see a man skilled in his work?",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "He will be stationed in the presence of kings.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "He will not stand before obscure men, men nobody knows.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  }
+ ]
+}

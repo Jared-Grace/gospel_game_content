@@ -15,7 +15,7 @@
      ]
     },
     {
-     "text": "It is of the sons of Korah, a family of temple singers.",
+     "text": "It is of the sons of Korah.",
      "indices": [
       3,
       4,
@@ -25,7 +25,7 @@
      ]
     },
     {
-     "text": "It was given to the choirmaster, the leader of the singers.",
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
@@ -98,7 +98,7 @@
      ]
     },
     {
-     "text": "We will not fear though the earth is transformed, changed.",
+     "text": "We will not fear though the earth is transformed.",
      "indices": [
       5,
       6,
@@ -147,14 +147,9 @@
      ]
     },
     {
-     "text": "Selah is a pause in the song.",
+     "text": "After a Selah, the psalmist says there is a river whose streams delight the city of God.",
      "indices": [
-      34
-     ]
-    },
-    {
-     "text": "There is a river whose streams delight the city of God.",
-     "indices": [
+      34,
       35,
       36,
       37,
@@ -265,12 +260,6 @@
    "scripture": "The LORD of Hosts is with us; the God of Jacob is our fortress. Selah Come, see the works of the LORD, who brings devastation upon the earth.",
    "lines": [
     {
-     "text": "Hosts are armies, here the armies of heaven.",
-     "indices": [
-      3
-     ]
-    },
-    {
      "text": "The LORD of Hosts is with us.",
      "indices": [
       0,
@@ -280,12 +269,6 @@
       4,
       5,
       6
-     ]
-    },
-    {
-     "text": "Jacob is another name for Israel.",
-     "indices": [
-      10
      ]
     },
     {
@@ -301,14 +284,9 @@
      ]
     },
     {
-     "text": "Selah is a pause in the song.",
+     "text": "After a Selah, the psalmist says, \"Come, see the works of the LORD.\"",
      "indices": [
-      14
-     ]
-    },
-    {
-     "text": "Come, see the works of the LORD.",
-     "indices": [
+      14,
       15,
       16,
       17,
@@ -319,13 +297,7 @@
      ]
     },
     {
-     "text": "Devastation is great ruin.",
-     "indices": [
-      24
-     ]
-    },
-    {
-     "text": "The LORD brings devastation upon the earth.",
+     "text": "The LORD brings devastation, great ruin, upon the earth.",
      "indices": [
       22,
       23,
@@ -344,7 +316,7 @@
    "scripture": "He makes wars to cease throughout the earth; He breaks the bow and shatters the spear; He burns the shields in the fire.",
    "lines": [
     {
-     "text": "The LORD makes wars cease, stop, throughout the earth.",
+     "text": "The LORD makes wars cease throughout the earth.",
      "indices": [
       0,
       1,
@@ -408,12 +380,6 @@
      ]
     },
     {
-     "text": "To be exalted is to be lifted high and honored.",
-     "indices": [
-      11
-     ]
-    },
-    {
      "text": "God says, \"I will be exalted among the nations.\"",
      "indices": [
       8,
@@ -458,7 +424,7 @@
      ]
     },
     {
-     "text": "The God of Jacob is our fortress.",
+     "text": "The God of Jacob is our fortress, and a Selah follows.",
      "indices": [
       7,
       8,
@@ -466,12 +432,7 @@
       10,
       11,
       12,
-      13
-     ]
-    },
-    {
-     "text": "Selah is a pause in the song.",
-     "indices": [
+      13,
       14
      ]
     }

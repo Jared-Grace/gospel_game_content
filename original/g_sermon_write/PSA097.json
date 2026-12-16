@@ -81,7 +81,7 @@
    "scripture": "Fire goes before Him and consumes His foes on every side.",
    "lines": [
     {
-     "text": "Fire goes before Him.",
+     "text": "Fire goes before the LORD.",
      "indices": [
       0,
       1,
@@ -90,7 +90,7 @@
      ]
     },
     {
-     "text": "Fire consumes His foes on every side.",
+     "text": "Fire consumes the LORD's foes on every side.",
      "indices": [
       4,
       5,
@@ -110,7 +110,7 @@
    "scripture": "His lightning illuminates the world; the earth sees and trembles.",
    "lines": [
     {
-     "text": "His lightning illuminates, lights up, the world.",
+     "text": "The LORD's lightning illuminates, lights up, the world.",
      "indices": [
       0,
       1,
@@ -174,7 +174,7 @@
    "scripture": "The heavens proclaim His righteousness; all the peoples see His glory.",
    "lines": [
     {
-     "text": "The heavens proclaim His righteousness.",
+     "text": "The heavens proclaim the LORD's righteousness.",
      "indices": [
       0,
       1,
@@ -184,7 +184,7 @@
      ]
     },
     {
-     "text": "All the peoples see His glory.",
+     "text": "All the peoples see the LORD's glory.",
      "indices": [
       5,
       6,
@@ -203,14 +203,7 @@
    "scripture": "All worshipers of images are put to shame— those who boast in idols. Worship Him, all you gods!",
    "lines": [
     {
-     "text": "Idols and images are false gods made by people.",
-     "indices": [
-      3,
-      12
-     ]
-    },
-    {
-     "text": "All worshipers of images are put to shame.",
+     "text": "All worshipers of images, carved idols, are put to shame.",
      "indices": [
       0,
       1,
@@ -233,7 +226,7 @@
      ]
     },
     {
-     "text": "All you gods, worship Him!",
+     "text": "All you gods, worship the LORD!",
      "indices": [
       13,
       14,
@@ -251,12 +244,6 @@
    "scripture": "Zion hears and rejoices, and the towns of Judah exult because of Your judgments, O LORD.",
    "lines": [
     {
-     "text": "Zion is the city of God.",
-     "indices": [
-      0
-     ]
-    },
-    {
      "text": "Zion hears and rejoices because of the LORD's judgments.",
      "indices": [
       0,
@@ -272,7 +259,7 @@
      ]
     },
     {
-     "text": "The towns of Judah exult, rejoice greatly.",
+     "text": "The towns of Judah exult.",
      "indices": [
       4,
       5,
@@ -340,13 +327,7 @@
      ]
     },
     {
-     "text": "Saints are God's holy people.",
-     "indices": [
-      14
-     ]
-    },
-    {
-     "text": "He preserves the souls of His saints.",
+     "text": "The LORD preserves the souls of His saints.",
      "indices": [
       8,
       9,
@@ -358,7 +339,7 @@
      ]
     },
     {
-     "text": "He delivers them from the hand of the wicked.",
+     "text": "The LORD delivers His saints from the hand of the wicked.",
      "indices": [
       15,
       16,
@@ -421,7 +402,7 @@
      ]
     },
     {
-     "text": "Praise His holy name.",
+     "text": "Praise the LORD's holy name.",
      "indices": [
       7,
       8,

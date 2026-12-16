@@ -1,0 +1,1190 @@
+{
+ "chapter_code": "NUM13",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1",
+    "2"
+   ],
+   "scripture": "And the LORD said to Moses, “Send out for yourself men to spy out the land of Canaan, which I am giving to the Israelites. From each of their fathers’ tribes send one man who is a leader among them.”",
+   "lines": [
+    {
+     "text": "The LORD spoke to Moses.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The LORD said, \"Send out for yourself men to spy out the land of Canaan.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "The LORD was giving that land to the Israelites.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "The LORD said, \"From each of their fathers' tribes send one man.\"",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "Each man must be a leader among them.",
+     "indices": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15"
+   ],
+   "scripture": "So at the consent of the LORD, Moses sent them out from the Wilderness of Paran. All the men were leaders of the Israelites, and these were their names: From the tribe of Reuben, Shammua son of Zaccur; from the tribe of Simeon, Shaphat son of Hori; from the tribe of Judah, Caleb son of Jephunneh; from the tribe of Issachar, Igal son of Joseph; from the tribe of Ephraim, Hoshea son of Nun; from the tribe of Benjamin, Palti son of Raphu; from the tribe of Zebulun, Gaddiel son of Sodi; from the tribe of Manasseh (a tribe of Joseph), Gaddi son of Susi; from the tribe of Dan, Ammiel son of Gemalli; from the tribe of Asher, Sethur son of Michael; from the tribe of Naphtali, Nahbi son of Vophsi; and from the tribe of Gad, Geuel son of Machi.",
+   "lines": [
+    {
+     "text": "The LORD agreed.",
+     "indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "So Moses sent the men out from the Wilderness of Paran.",
+     "indices": [
+      0,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "All the men were leaders of the Israelites.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "These were their names.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "From the tribe of Reuben came Shammua son of Zaccur.",
+     "indices": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    },
+    {
+     "text": "From the tribe of Simeon came Shaphat son of Hori.",
+     "indices": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+     ]
+    },
+    {
+     "text": "From the tribe of Judah came Caleb son of Jephunneh.",
+     "indices": [
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+     ]
+    },
+    {
+     "text": "From the tribe of Issachar came Igal son of Joseph.",
+     "indices": [
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64
+     ]
+    },
+    {
+     "text": "From the tribe of Ephraim came Hoshea son of Nun.",
+     "indices": [
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73
+     ]
+    },
+    {
+     "text": "From the tribe of Benjamin came Palti son of Raphu.",
+     "indices": [
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82
+     ]
+    },
+    {
+     "text": "From the tribe of Zebulun came Gaddiel son of Sodi.",
+     "indices": [
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91
+     ]
+    },
+    {
+     "text": "From the tribe of Manasseh, a tribe of Joseph, came Gaddi son of Susi.",
+     "indices": [
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104
+     ]
+    },
+    {
+     "text": "From the tribe of Dan came Ammiel son of Gemalli.",
+     "indices": [
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113
+     ]
+    },
+    {
+     "text": "From the tribe of Asher came Sethur son of Michael.",
+     "indices": [
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122
+     ]
+    },
+    {
+     "text": "From the tribe of Naphtali came Nahbi son of Vophsi.",
+     "indices": [
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131
+     ]
+    },
+    {
+     "text": "From the tribe of Gad came Geuel son of Machi.",
+     "indices": [
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "These were the names of the men Moses sent to spy out the land; and Moses gave to Hoshea son of Nun the name Joshua.",
+   "lines": [
+    {
+     "text": "These were the names of the men Moses sent to spy out the land.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Moses gave Hoshea son of Nun the name Joshua.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17"
+   ],
+   "scripture": "When Moses sent them to spy out the land of Canaan, he told them, “Go up through the Negev and into the hill country.",
+   "lines": [
+    {
+     "text": "Moses sent them to spy out the land of Canaan.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Moses told them, \"Go up through the Negev.\" The Negev is a dry region in the south.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Moses said, \"Go into the hill country.\"",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "18"
+   ],
+   "scripture": "See what the land is like and whether its people are strong or weak, few or many.",
+   "lines": [
+    {
+     "text": "Moses said, \"See what the land is like and whether its people are strong or weak, few or many.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19"
+   ],
+   "scripture": "Is the land where they live good or bad? Are the cities where they dwell open camps or fortifications?",
+   "lines": [
+    {
+     "text": "Moses asked, \"Is the land where they live good or bad?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Moses asked, \"Are the cities where they dwell open camps or fortifications?\" A fortification is a place with strong walls.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "20"
+   ],
+   "scripture": "Is the soil fertile or unproductive? Are there trees in it or not? Be courageous, and bring back some of the fruit of the land.” (It was the season for the first ripe grapes.)",
+   "lines": [
+    {
+     "text": "Moses asked, \"Is the soil fertile or unproductive?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Moses asked, \"Are there trees in it or not?\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Moses said, \"Be courageous, and bring back some of the fruit of the land.\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "It was the season for the first ripe grapes.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "21"
+   ],
+   "scripture": "So they went up and spied out the land from the Wilderness of Zin as far as Rehob, toward Lebo-hamath.",
+   "lines": [
+    {
+     "text": "So the men went up and spied out the land.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "They went from the Wilderness of Zin as far as Rehob.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Rehob is toward Lebo-hamath.",
+     "indices": [
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "22"
+   ],
+   "scripture": "They went up through the Negev and came to Hebron, where Ahiman, Sheshai, and Talmai, the descendants of Anak, dwelled. It had been built seven years before Zoan in Egypt.",
+   "lines": [
+    {
+     "text": "They went up through the Negev and came to Hebron.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Ahiman, Sheshai, and Talmai lived in Hebron.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      19
+     ]
+    },
+    {
+     "text": "Ahiman, Sheshai, and Talmai were descendants of Anak.",
+     "indices": [
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Hebron had been built seven years before Zoan, a city in Egypt.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "23"
+   ],
+   "scripture": "When they came to the Valley of Eshcol, they cut down a branch with a single cluster of grapes, which they carried on a pole between two men. They also took some pomegranates and figs.",
+   "lines": [
+    {
+     "text": "The men came to the Valley of Eshcol.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "They cut down a branch with one cluster of grapes.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "They carried it on a pole between two men.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "They also took some pomegranates, red fruits full of seeds, and figs.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "24"
+   ],
+   "scripture": "Because of the cluster of grapes the Israelites cut there, that place was called the Valley of Eshcol.",
+   "lines": [
+    {
+     "text": "The Israelites cut a cluster of grapes there.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "So that place was called the Valley of Eshcol.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "25",
+    "26"
+   ],
+   "scripture": "After forty days the men returned from spying out the land, and they went back to Moses, Aaron, and the whole congregation of Israel in the Wilderness of Paran at Kadesh. They brought back a report for the whole congregation and showed them the fruit of the land.",
+   "lines": [
+    {
+     "text": "After forty days the men came back from spying out the land.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "They went back to Moses, Aaron, and the whole congregation of Israel.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "They were at Kadesh in the Wilderness of Paran.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "The men brought back a report for the whole congregation.",
+     "indices": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+     ]
+    },
+    {
+     "text": "The men showed them the fruit of the land.",
+     "indices": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "27"
+   ],
+   "scripture": "And they gave this account to Moses: “We went into the land to which you sent us, and indeed, it is flowing with milk and honey. Here is some of its fruit!",
+   "lines": [
+    {
+     "text": "The men told Moses, \"We went into the land to which you sent us.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "The men said, \"Indeed, it is flowing with milk and honey.\" That means it is full of good food.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "The men said, \"Here is some of its fruit!\"",
+     "indices": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "28"
+   ],
+   "scripture": "Nevertheless, the people living in the land are strong, and the cities are large and fortified. We even saw the descendants of Anak there.",
+   "lines": [
+    {
+     "text": "The men said, \"Nevertheless, the people living in the land are strong.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "The men said, \"The cities are large and fortified.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "The men said, \"We even saw the descendants of Anak there.\"",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "29"
+   ],
+   "scripture": "The Amalekites live in the land of the Negev; the Hittites, Jebusites, and Amorites live in the hill country; and the Canaanites live by the sea and along the Jordan.”",
+   "lines": [
+    {
+     "text": "The men said, \"The Amalekites live in the land of the Negev.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "The men said, \"The Hittites, Jebusites, and Amorites live in the hill country.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "The men said, \"The Canaanites live by the sea and along the Jordan.\" The Jordan is a river.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "30"
+   ],
+   "scripture": "Then Caleb quieted the people before Moses and said, “We must go up and take possession of the land, for we can certainly conquer it!”",
+   "lines": [
+    {
+     "text": "Then Caleb quieted the people before Moses.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Caleb said, \"We must go up and take possession of the land.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Caleb said, \"We can certainly conquer it!\"",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "31"
+   ],
+   "scripture": "But the men who had gone up with him replied, “We cannot go up against the people, for they are stronger than we are!”",
+   "lines": [
+    {
+     "text": "But the other men who had gone up with Caleb replied.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "They said, \"We cannot go up against the people.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "They said, \"They are stronger than we are!\"",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "32"
+   ],
+   "scripture": "So they gave the Israelites a bad report about the land that they had spied out: “The land we explored devours its inhabitants, and all the people we saw there are great in stature.",
+   "lines": [
+    {
+     "text": "So these men gave the Israelites a bad report about the land they had spied out.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "They said, \"The land we explored devours its inhabitants.\" They meant it eats up the people who live in it.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "They said, \"All the people we saw there are great in stature.\"",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "33"
+   ],
+   "scripture": "We even saw the Nephilim there—the descendants of Anak that come from the Nephilim! We seemed like grasshoppers in our own sight, and we must have seemed the same to them!”",
+   "lines": [
+    {
+     "text": "They said, \"We even saw the Nephilim there.\" The Nephilim were a people of giants.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "They said the descendants of Anak come from the Nephilim.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "They said, \"We seemed like grasshoppers in our own sight.\"",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "They said, \"We must have seemed the same to them!\"",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   ]
+  }
+ ]
+}

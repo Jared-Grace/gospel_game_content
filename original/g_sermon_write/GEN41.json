@@ -1,0 +1,2424 @@
+{
+ "chapter_code": "GEN41",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1",
+    "2"
+   ],
+   "scripture": "After two full years had passed, Pharaoh had a dream: He was standing beside the Nile, when seven cows, sleek and well-fed, came up from the river and began to graze among the reeds.",
+   "lines": [
+    {
+     "text": "Two full years passed.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Pharaoh had a dream.",
+     "indices": [
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "In the dream, Pharaoh was standing beside the Nile, the great river of Egypt.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Seven cows came up from the river.",
+     "indices": [
+      16,
+      17,
+      18,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "The cows were sleek and well fed.",
+     "indices": [
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "The cows began to graze among the reeds, tall grass that grows by water.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "After them, seven other cows, sickly and thin, came up from the Nile and stood beside the well-fed cows on the bank of the river.",
+   "lines": [
+    {
+     "text": "After them, seven other cows came up from the Nile.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "These cows were sickly and thin.",
+     "indices": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "They stood beside the well fed cows on the bank of the river.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4",
+    "5"
+   ],
+   "scripture": "And the cows that were sickly and thin devoured the seven sleek, well-fed cows. Then Pharaoh woke up, but he fell back asleep and dreamed a second time: Seven heads of grain, plump and ripe, came up on one stalk.",
+   "lines": [
+    {
+     "text": "The sickly, thin cows devoured the seven sleek, well fed cows.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Then Pharaoh woke up.",
+     "indices": [
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Pharaoh fell back asleep and dreamed a second time.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "Seven heads of grain came up on one stalk.",
+     "indices": [
+      29,
+      30,
+      31,
+      32,
+      36,
+      37,
+      38,
+      39,
+      40
+     ]
+    },
+    {
+     "text": "The heads of grain were plump and ripe.",
+     "indices": [
+      33,
+      34,
+      35
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "After them, seven other heads of grain sprouted, thin and scorched by the east wind.",
+   "lines": [
+    {
+     "text": "After them, seven other heads of grain sprouted.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "These heads were thin and scorched, dried up, by the east wind.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "And the thin heads of grain swallowed up the seven plump, ripe ones. Then Pharaoh awoke and realized it was a dream.",
+   "lines": [
+    {
+     "text": "The thin heads of grain swallowed up the seven plump, ripe ones.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Then Pharaoh woke up and realized it was a dream.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "In the morning his spirit was troubled, so he summoned all the magicians and wise men of Egypt. Pharaoh told them his dreams, but no one could interpret them for him.",
+   "lines": [
+    {
+     "text": "In the morning Pharaoh’s spirit was troubled.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Pharaoh called for all the magicians and wise men of Egypt.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Pharaoh told them his dreams.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "But no one could interpret them for Pharaoh.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "Then the chief cupbearer said to Pharaoh, “Today I recall my failures.",
+   "lines": [
+    {
+     "text": "A cupbearer served the king his drinks.",
+     "indices": [
+      3
+     ]
+    },
+    {
+     "text": "Then the chief cupbearer spoke to Pharaoh.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "The cupbearer said, “Today I remember my failures.”",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "Pharaoh was once angry with his servants, and he put me and the chief baker in the custody of the captain of the guard.",
+   "lines": [
+    {
+     "text": "The cupbearer said, “Pharaoh was once angry with his servants.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "The cupbearer said, “Pharaoh put me and the chief baker in the custody of the captain of the guard.”",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "One night both the chief baker and I had dreams, and each dream had its own meaning.",
+   "lines": [
+    {
+     "text": "The cupbearer said, “One night the chief baker and I both had dreams.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "The cupbearer said, “Each dream had its own meaning.”",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "Now a young Hebrew was there with us, a servant of the captain of the guard. We told him our dreams and he interpreted them for us individually.",
+   "lines": [
+    {
+     "text": "The cupbearer said, “A young Hebrew was there with us.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "The cupbearer said, “He was a servant of the captain of the guard.”",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "The cupbearer said, “We told him our dreams and he interpreted them for us individually.”",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "And it happened to us just as he had interpreted: I was restored to my position, and the other man was hanged.”",
+   "lines": [
+    {
+     "text": "The cupbearer said, “It happened to us just as he had interpreted.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "The cupbearer said, “I was restored to my position.”",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "The cupbearer said, “The other man was hanged.”",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "So Pharaoh sent for Joseph, who was quickly brought out of the dungeon. After he had shaved and changed his clothes, he went in before Pharaoh.",
+   "lines": [
+    {
+     "text": "So Pharaoh sent for Joseph.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Joseph was quickly brought out of the dungeon, the dark prison.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Joseph shaved and changed his clothes.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "Then Joseph went in before Pharaoh.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "Pharaoh said to Joseph, “I had a dream, and no one can interpret it. But I have heard it said of you that when you hear a dream you can interpret it.”",
+   "lines": [
+    {
+     "text": "Pharaoh said to Joseph, “I had a dream, and no one can interpret it.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Pharaoh said, “I have heard that when you hear a dream you can interpret it.”",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "“I myself cannot do it,” Joseph replied, “but God will give Pharaoh a sound answer.”",
+   "lines": [
+    {
+     "text": "Joseph replied, “I myself cannot do it.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Joseph said, “But God will give Pharaoh a sound answer, a good answer.”",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17",
+    "18"
+   ],
+   "scripture": "Then Pharaoh said to Joseph: “In my dream I was standing on the bank of the Nile, when seven cows, well-fed and sleek, came up from the river and began to graze among the reeds.",
+   "lines": [
+    {
+     "text": "Then Pharaoh told Joseph the dream.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Pharaoh said, “I was standing on the bank of the Nile.”",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Pharaoh said, “Seven cows, well fed and sleek, came up from the river.”",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "Pharaoh said, “They began to graze among the reeds.”",
+     "indices": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19"
+   ],
+   "scripture": "After them, seven other cows—sickly, ugly, and thin—came up. I have never seen such ugly cows in all the land of Egypt!",
+   "lines": [
+    {
+     "text": "Pharaoh said, “After them, seven other cows came up, sickly, ugly, and thin.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Pharaoh said, “I have never seen such ugly cows in all the land of Egypt!”",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "20"
+   ],
+   "scripture": "Then the thin, ugly cows devoured the seven well-fed cows that were there first.",
+   "lines": [
+    {
+     "text": "Pharaoh said, “Then the thin, ugly cows devoured the seven well fed cows.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "The well fed cows were the ones there first.",
+     "indices": [
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "21"
+   ],
+   "scripture": "When they had devoured them, however, no one could tell that they had done so; their appearance was as ugly as it had been before. Then I awoke.",
+   "lines": [
+    {
+     "text": "Pharaoh said, “When they had devoured them, however, no one could tell that they had done so.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Pharaoh said, “Their appearance was as ugly as it had been before.”",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Pharaoh said, “Then I awoke.”",
+     "indices": [
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "22"
+   ],
+   "scripture": "In my dream I also saw seven heads of grain, plump and ripe, growing on a single stalk.",
+   "lines": [
+    {
+     "text": "Pharaoh said, “In my dream I also saw seven heads of grain, plump and ripe.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "The heads of grain were growing on a single stalk.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "23"
+   ],
+   "scripture": "After them, seven other heads of grain sprouted—withered, thin, and scorched by the east wind.",
+   "lines": [
+    {
+     "text": "Pharaoh said, “After them, seven other heads of grain sprouted.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Those heads were withered, thin, and scorched by the east wind.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "24"
+   ],
+   "scripture": "And the thin heads of grain swallowed the seven plump ones. I told this dream to the magicians, but no one could explain it to me.”",
+   "lines": [
+    {
+     "text": "Pharaoh said, “The thin heads of grain swallowed the seven plump ones.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Pharaoh said, “I told this dream to the magicians, but no one could explain it to me.”",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "25"
+   ],
+   "scripture": "At this, Joseph said to Pharaoh, “The dreams of Pharaoh are one and the same. God has revealed to Pharaoh what He is about to do.",
+   "lines": [
+    {
+     "text": "Joseph said to Pharaoh, “The dreams of Pharaoh are one and the same.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Joseph said, “God has shown Pharaoh what He is about to do.”",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "26"
+   ],
+   "scripture": "The seven good cows are seven years, and the seven ripe heads of grain are seven years. The dreams have the same meaning.",
+   "lines": [
+    {
+     "text": "Joseph said, “The seven good cows are seven years.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Joseph said, “The seven ripe heads of grain are seven years.”",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Joseph said, “The dreams have the same meaning.”",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "27"
+   ],
+   "scripture": "Moreover, the seven thin, ugly cows that came up after them are seven years, and so are the seven worthless heads of grain scorched by the east wind—they are seven years of famine.",
+   "lines": [
+    {
+     "text": "Joseph said, “The seven thin, ugly cows that came up after them are seven years.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Joseph said, “So are the seven worthless heads of grain scorched by the east wind.”",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "Joseph said, “They are seven years of famine.”",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "28"
+   ],
+   "scripture": "It is just as I said to Pharaoh: God has shown Pharaoh what He is about to do.",
+   "lines": [
+    {
+     "text": "Joseph said, “It is just as I said to Pharaoh.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Joseph said, “God has shown Pharaoh what He is about to do.”",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "29",
+    "30"
+   ],
+   "scripture": "Behold, seven years of great abundance are coming throughout the land of Egypt, but seven years of famine will follow them. Then all the abundance in the land of Egypt will be forgotten, and the famine will devastate the land.",
+   "lines": [
+    {
+     "text": "Joseph said, “Seven years of great abundance are coming throughout the land of Egypt.” Abundance is more than enough.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Joseph said, “But seven years of famine will follow them.”",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "Joseph said, “Then all the abundance in the land of Egypt will be forgotten.”",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "Joseph said, “The famine will devastate the land.”",
+     "indices": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "31"
+   ],
+   "scripture": "The abundance in the land will not be remembered, since the famine that follows it will be so severe.",
+   "lines": [
+    {
+     "text": "Joseph said, “The abundance in the land will not be remembered.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Joseph said, “The famine that follows it will be so severe.”",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "32"
+   ],
+   "scripture": "Moreover, because the dream was given to Pharaoh in two versions, the matter has been decreed by God, and He will carry it out shortly.",
+   "lines": [
+    {
+     "text": "Joseph said the dream was given to Pharaoh in two versions, two ways.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Joseph said, “The matter has been decreed by God.”",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Joseph said, “He will carry it out shortly.”",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "33"
+   ],
+   "scripture": "Now, therefore, Pharaoh should look for a discerning and wise man and set him over the land of Egypt.",
+   "lines": [
+    {
+     "text": "Joseph said Pharaoh should look for a discerning and wise man, one who understands well.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Joseph said Pharaoh should set that man over the land of Egypt.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "34"
+   ],
+   "scripture": "Let Pharaoh take action and appoint commissioners over the land to take a fifth of the harvest of Egypt during the seven years of abundance.",
+   "lines": [
+    {
+     "text": "Joseph said Pharaoh should take action and appoint commissioners, officials put in charge, over the land.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Joseph said they should take a fifth of the harvest of Egypt during the seven years of abundance.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "35"
+   ],
+   "scripture": "Under the authority of Pharaoh, let them collect all the excess food from these good years, that they may come and lay up the grain to be preserved as food in the cities.",
+   "lines": [
+    {
+     "text": "Joseph said, “Under the authority of Pharaoh, let them collect all the excess food from these good years.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "They would lay up the grain to be preserved as food in the cities.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "36"
+   ],
+   "scripture": "This food will be a reserve for the land during the seven years of famine to come upon the land of Egypt. Then the country will not perish in the famine.”",
+   "lines": [
+    {
+     "text": "Joseph said this food would be a reserve, a supply saved up, for the land.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "It would be for the seven years of famine to come upon the land of Egypt.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Joseph said, “Then the country will not perish in the famine.”",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "37"
+   ],
+   "scripture": "This proposal pleased Pharaoh and all his officials.",
+   "lines": [
+    {
+     "text": "This proposal pleased Pharaoh.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "It pleased all his officials too.",
+     "indices": [
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "38"
+   ],
+   "scripture": "So Pharaoh asked them, “Can we find anyone like this man, in whom the Spirit of God abides?”",
+   "lines": [
+    {
+     "text": "Pharaoh asked his officials, “Can we find anyone like this man?”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Pharaoh said the Spirit of God abides, or stays, in this man.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "39"
+   ],
+   "scripture": "Then Pharaoh said to Joseph, “Since God has made all this known to you, there is no one as discerning and wise as you.",
+   "lines": [
+    {
+     "text": "Pharaoh said to Joseph, “God has made all this known to you.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Pharaoh said, “There is no one as discerning and wise as you.”",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "40"
+   ],
+   "scripture": "You shall be in charge of my house, and all my people are to obey your commands. Only with regard to the throne will I be greater than you.”",
+   "lines": [
+    {
+     "text": "Pharaoh said, “You shall be in charge of my house.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Pharaoh said, “All my people are to obey your commands.”",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Pharaoh said, “Only with regard to the throne will I be greater than you.” A throne is a king’s seat.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "41"
+   ],
+   "scripture": "Pharaoh also told Joseph, “I hereby place you over all the land of Egypt.”",
+   "lines": [
+    {
+     "text": "Pharaoh also spoke to Joseph.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Pharaoh said, “I hereby place you over all the land of Egypt.”",
+     "indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "42"
+   ],
+   "scripture": "Then Pharaoh removed the signet ring from his finger, put it on Joseph’s finger, clothed him in garments of fine linen, and placed a gold chain around his neck.",
+   "lines": [
+    {
+     "text": "Pharaoh took his signet ring, a ring used as a king’s seal, off his finger.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Pharaoh put the ring on Joseph’s finger.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Pharaoh dressed Joseph in clothes of fine linen, a soft cloth.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "Pharaoh put a gold chain around Joseph’s neck.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "43"
+   ],
+   "scripture": "He had Joseph ride in his second chariot, with men calling out before him, “Bow the knee!” So he placed him over all the land of Egypt.",
+   "lines": [
+    {
+     "text": "Pharaoh had Joseph ride in his second chariot, a cart pulled by horses.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Men called out ahead of Joseph, “Bow the knee!”",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "So Pharaoh placed Joseph over all the land of Egypt.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "44"
+   ],
+   "scripture": "And Pharaoh declared to Joseph, “I am Pharaoh, but without your permission, no one in all the land of Egypt shall lift his hand or foot.”",
+   "lines": [
+    {
+     "text": "Pharaoh said to Joseph, “I am Pharaoh.”",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Pharaoh said, “But without your permission, no one in all Egypt shall lift his hand or foot.”",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "45"
+   ],
+   "scripture": "Pharaoh gave Joseph the name Zaphenath-paneah, and he gave him Asenath daughter of Potiphera, priest of On, to be his wife. And Joseph took charge of all the land of Egypt.",
+   "lines": [
+    {
+     "text": "Pharaoh gave Joseph the name Zaphenath-paneah.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Potiphera was a priest of On, a city in Egypt.",
+     "indices": [
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Pharaoh gave Joseph Asenath, Potiphera’s daughter, to be his wife.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Joseph took charge of all the land of Egypt.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "46"
+   ],
+   "scripture": "Now Joseph was thirty years old when he entered the service of Pharaoh king of Egypt. And Joseph left Pharaoh’s presence and traveled throughout the land of Egypt.",
+   "lines": [
+    {
+     "text": "Joseph was thirty years old when he began to serve Pharaoh, king of Egypt.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Joseph left Pharaoh and traveled all over the land of Egypt.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "47"
+   ],
+   "scripture": "During the seven years of abundance, the land brought forth bountifully.",
+   "lines": [
+    {
+     "text": "There were seven years of abundance.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "During those years the land brought forth crops bountifully, in plenty.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "48"
+   ],
+   "scripture": "During those seven years, Joseph collected all the excess food in the land of Egypt and stored it in the cities. In every city he laid up the food from the fields around it.",
+   "lines": [
+    {
+     "text": "During those seven years, Joseph collected all the extra food in Egypt.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Joseph stored it in the cities.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "In every city Joseph stored the food from the fields around it.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "49"
+   ],
+   "scripture": "So Joseph stored up grain in such abundance, like the sand of the sea, that he stopped keeping track of it; for it was beyond measure.",
+   "lines": [
+    {
+     "text": "Joseph stored up grain like the sand of the sea.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "There was so much that Joseph stopped counting it.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "It was beyond measure, too much to measure.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "50"
+   ],
+   "scripture": "Before the years of famine arrived, two sons were born to Joseph by Asenath daughter of Potiphera, priest of On.",
+   "lines": [
+    {
+     "text": "Before the years of famine came, two sons were born to Joseph.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Their mother was Asenath, daughter of Potiphera, priest of On.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "51"
+   ],
+   "scripture": "Joseph named the firstborn Manasseh, saying, “God has made me forget all my hardship and all my father’s household.”",
+   "lines": [
+    {
+     "text": "Joseph named the firstborn Manasseh.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Joseph said, “God has made me forget all my hardship and all my father’s household.”",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "52"
+   ],
+   "scripture": "And the second son he named Ephraim, saying, “God has made me fruitful in the land of my affliction.”",
+   "lines": [
+    {
+     "text": "Joseph named the second son Ephraim.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Joseph said, “God has made me fruitful in the land of my affliction.”",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "53",
+    "54"
+   ],
+   "scripture": "When the seven years of abundance in the land of Egypt came to an end, the seven years of famine began, just as Joseph had said. And although there was famine in every country, there was food throughout the land of Egypt.",
+   "lines": [
+    {
+     "text": "The seven years of abundance in Egypt came to an end.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "The seven years of famine began, just as Joseph had said.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "There was famine in every country.",
+     "indices": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "But there was food throughout the land of Egypt.",
+     "indices": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "55"
+   ],
+   "scripture": "When extreme hunger came to all the land of Egypt and the people cried out to Pharaoh for food, he told all the Egyptians, “Go to Joseph and do whatever he tells you.”",
+   "lines": [
+    {
+     "text": "Great hunger came to all the land of Egypt.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "The people cried out to Pharaoh for food.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Pharaoh told all the Egyptians, “Go to Joseph and do whatever he tells you.”",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "56"
+   ],
+   "scripture": "When the famine had spread over all the land, Joseph opened up all the storehouses and sold grain to the Egyptians; for the famine was severe in the land of Egypt.",
+   "lines": [
+    {
+     "text": "The famine spread over all the land.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Joseph opened all the storehouses, the buildings where food was kept.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Joseph sold grain to the Egyptians.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "The famine was severe in the land of Egypt.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "57"
+   ],
+   "scripture": "And every nation came to Joseph in Egypt to buy grain, because the famine was severe over all the earth.",
+   "lines": [
+    {
+     "text": "Every nation came to Joseph in Egypt to buy grain.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "The famine was severe over all the earth.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  }
+ ]
+}

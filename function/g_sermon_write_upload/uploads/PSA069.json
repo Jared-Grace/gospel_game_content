@@ -8,12 +8,6 @@
    "scripture": "For the choirmaster. To the tune of “Lilies.” Of David.",
    "lines": [
     {
-     "text": "A choirmaster is the leader of the singers.",
-     "indices": [
-      2
-     ]
-    },
-    {
      "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
@@ -76,12 +70,6 @@
    ],
    "scripture": "I have sunk into the miry depths, where there is no footing; I have drifted into deep waters, where the flood engulfs me.",
    "lines": [
-    {
-     "text": "Miry means full of deep, sticky mud.",
-     "indices": [
-      5
-     ]
-    },
     {
      "text": "David has sunk into the miry depths.",
      "indices": [
@@ -174,7 +162,7 @@
    "scripture": "Those who hate me without cause outnumber the hairs of my head; many are those who would destroy me— my enemies for no reason. Though I did not steal, I must repay.",
    "lines": [
     {
-     "text": "Some people hate David without cause.",
+     "text": "Some people hate Christ without cause.",
      "indices": [
       0,
       1,
@@ -185,7 +173,7 @@
      ]
     },
     {
-     "text": "They outnumber the hairs of David's head.",
+     "text": "They outnumber the hairs of Christ's head.",
      "indices": [
       6,
       7,
@@ -196,7 +184,7 @@
      ]
     },
     {
-     "text": "Many would destroy David.",
+     "text": "Many would destroy Christ.",
      "indices": [
       12,
       13,
@@ -208,7 +196,7 @@
      ]
     },
     {
-     "text": "They are David's enemies for no reason.",
+     "text": "They are Christ's enemies for no reason.",
      "indices": [
       19,
       20,
@@ -218,7 +206,7 @@
      ]
     },
     {
-     "text": "David did not steal.",
+     "text": "Christ did not steal.",
      "indices": [
       24,
       25,
@@ -228,7 +216,7 @@
      ]
     },
     {
-     "text": "Still David must repay.",
+     "text": "Still Christ must repay.",
      "indices": [
       29,
       30,
@@ -244,13 +232,7 @@
    "scripture": "You know my folly, O God, and my guilt is not hidden from You.",
    "lines": [
     {
-     "text": "Folly means foolishness.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "God knows David's folly.",
+     "text": "God knows David's folly, his foolishness.",
      "indices": [
       0,
       1,
@@ -281,12 +263,6 @@
    ],
    "scripture": "May those who hope in You not be ashamed through me, O Lord GOD of Hosts; may those who seek You not be dishonored through me, O God of Israel.",
    "lines": [
-    {
-     "text": "Hosts are armies, the armies of heaven.",
-     "indices": [
-      15
-     ]
-    },
     {
      "text": "David asked that those who hope in God not be ashamed through him.",
      "indices": [
@@ -346,12 +322,6 @@
    "scripture": "For I have endured scorn for Your sake, and shame has covered my face.",
    "lines": [
     {
-     "text": "Scorn is mocking and contempt.",
-     "indices": [
-      4
-     ]
-    },
-    {
      "text": "David has endured scorn for God's sake.",
      "indices": [
       0,
@@ -385,7 +355,7 @@
    "scripture": "I have become a stranger to my brothers and a foreigner to my mother’s sons, because zeal for Your house has consumed me, and the insults of those who insult You have fallen on me.",
    "lines": [
     {
-     "text": "David has become a stranger to his brothers.",
+     "text": "Christ has become a stranger to His brothers.",
      "indices": [
       0,
       1,
@@ -398,7 +368,7 @@
      ]
     },
     {
-     "text": "David has become a foreigner to his mother's sons.",
+     "text": "Christ has become a foreigner to His mother's sons.",
      "indices": [
       0,
       1,
@@ -413,13 +383,7 @@
      ]
     },
     {
-     "text": "Zeal is strong, burning love and devotion.",
-     "indices": [
-      16
-     ]
-    },
-    {
-     "text": "Zeal for God's house has consumed David.",
+     "text": "Zeal for God's house, a strong and burning love for it, has consumed Christ.",
      "indices": [
       15,
       16,
@@ -442,7 +406,7 @@
      ]
     },
     {
-     "text": "Their insults have fallen on David.",
+     "text": "Their insults have fallen on Christ.",
      "indices": [
       23,
       24,
@@ -461,12 +425,6 @@
    ],
    "scripture": "I wept and fasted, but it brought me reproach.",
    "lines": [
-    {
-     "text": "To fast is to go without food to seek God.",
-     "indices": [
-      3
-     ]
-    },
     {
      "text": "David wept and fasted.",
      "indices": [
@@ -494,12 +452,6 @@
    ],
    "scripture": "I made sackcloth my clothing, and I was sport to them.",
    "lines": [
-    {
-     "text": "Sackcloth is rough cloth worn in sorrow.",
-     "indices": [
-      2
-     ]
-    },
     {
      "text": "David made sackcloth his clothing.",
      "indices": [
@@ -617,12 +569,6 @@
    "scripture": "Rescue me from the mire and do not let me sink; deliver me from my foes and out of the deep waters.",
    "lines": [
     {
-     "text": "Mire is deep mud.",
-     "indices": [
-      4
-     ]
-    },
-    {
      "text": "David asked God to rescue him from the mire.",
      "indices": [
       0,
@@ -644,7 +590,7 @@
      ]
     },
     {
-     "text": "David asked God to deliver him from his foes, his enemies.",
+     "text": "David asked God to deliver him from his foes.",
      "indices": [
       11,
       12,
@@ -698,12 +644,6 @@
      ]
     },
     {
-     "text": "The Pit is a name for the grave.",
-     "indices": [
-      16
-     ]
-    },
-    {
      "text": "David asked God not to let the Pit close its mouth over him.",
      "indices": [
       13,
@@ -743,20 +683,6 @@
       1,
       2,
       3
-     ]
-    },
-    {
-     "text": "Compassion is kind care for those who suffer.",
-     "indices": [
-      18
-     ]
-    },
-    {
-     "text": "God has great compassion.",
-     "indices": [
-      16,
-      17,
-      18
      ]
     },
     {
@@ -801,7 +727,7 @@
      ]
     },
     {
-     "text": "David is in distress, deep trouble.",
+     "text": "David is in distress.",
      "indices": [
       7,
       8,
@@ -811,7 +737,7 @@
      ]
     },
     {
-     "text": "David asked God to answer him quickly!",
+     "text": "David asked God to answer him quickly.",
      "indices": [
       12,
       13,
@@ -837,23 +763,11 @@
      ]
     },
     {
-     "text": "To redeem is to buy back and set free.",
-     "indices": [
-      6
-     ]
-    },
-    {
      "text": "David asked God to redeem him.",
      "indices": [
       5,
       6,
       7
-     ]
-    },
-    {
-     "text": "A ransom is a price paid to set someone free.",
-     "indices": [
-      8
      ]
     },
     {
@@ -896,12 +810,6 @@
      ]
     },
     {
-     "text": "Adversaries are enemies.",
-     "indices": [
-      10
-     ]
-    },
-    {
      "text": "All David's adversaries are before God.",
      "indices": [
       8,
@@ -931,19 +839,13 @@
      ]
     },
     {
-     "text": "David is in despair, without hope.",
+     "text": "David is in despair.",
      "indices": [
       5,
       6,
       7,
       8,
       9
-     ]
-    },
-    {
-     "text": "Sympathy is sharing someone's sorrow.",
-     "indices": [
-      13
      ]
     },
     {
@@ -980,13 +882,7 @@
    "scripture": "They poisoned my food with gall and gave me vinegar to quench my thirst.",
    "lines": [
     {
-     "text": "Gall is a bitter poison.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "They poisoned David's food with gall.",
+     "text": "They poisoned Christ's food with gall, a bitter poison.",
      "indices": [
       0,
       1,
@@ -997,7 +893,7 @@
      ]
     },
     {
-     "text": "They gave David vinegar to quench his thirst.",
+     "text": "They gave Christ vinegar to quench His thirst.",
      "indices": [
       6,
       7,
@@ -1018,12 +914,6 @@
    "scripture": "May their table become a snare; may it be a retribution and a trap.",
    "lines": [
     {
-     "text": "A snare is a trap.",
-     "indices": [
-      5
-     ]
-    },
-    {
      "text": "David prayed that their table become a snare.",
      "indices": [
       0,
@@ -1035,13 +925,7 @@
      ]
     },
     {
-     "text": "Retribution is punishment that pays back wrong.",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "David prayed that it be a retribution and a trap.",
+     "text": "David prayed that it be a retribution, a payback for wrong, and a trap.",
      "indices": [
       6,
       7,
@@ -1094,12 +978,6 @@
    ],
    "scripture": "Pour out Your wrath upon them, and let Your burning anger overtake them.",
    "lines": [
-    {
-     "text": "Wrath is God's strong anger against sin.",
-     "indices": [
-      3
-     ]
-    },
     {
      "text": "David asked God to pour out His wrath upon them.",
      "indices": [
@@ -1173,13 +1051,7 @@
      ]
     },
     {
-     "text": "To persecute is to hurt someone again and again.",
-     "indices": [
-      2
-     ]
-    },
-    {
-     "text": "They persecute the one God struck.",
+     "text": "They persecute the one God struck, hurting him again and again.",
      "indices": [
       0,
       1,
@@ -1212,12 +1084,6 @@
    "scripture": "Add iniquity to their iniquity; let them not share in Your righteousness.",
    "lines": [
     {
-     "text": "Iniquity means sin.",
-     "indices": [
-      1
-     ]
-    },
-    {
      "text": "David asked God to add iniquity to their iniquity.",
      "indices": [
       0,
@@ -1248,15 +1114,7 @@
    "scripture": "May they be blotted out of the Book of Life and not listed with the righteous.",
    "lines": [
     {
-     "text": "The Book of Life is God's list of the living.",
-     "indices": [
-      7,
-      8,
-      9
-     ]
-    },
-    {
-     "text": "David prayed that they be blotted out of the Book of Life.",
+     "text": "David prayed that they be blotted out of the Book of Life, where God writes the names of His people.",
      "indices": [
       0,
       1,
@@ -1493,12 +1351,6 @@
    "scripture": "For God will save Zion and rebuild the cities of Judah, that they may dwell there and possess it.",
    "lines": [
     {
-     "text": "Zion is the hill of Jerusalem where God was worshiped.",
-     "indices": [
-      4
-     ]
-    },
-    {
      "text": "God will save Zion.",
      "indices": [
       0,
@@ -1540,12 +1392,6 @@
    ],
    "scripture": "The descendants of His servants will inherit it, and those who love His name will settle in it.",
    "lines": [
-    {
-     "text": "Descendants are children, grandchildren, and those after them.",
-     "indices": [
-      1
-     ]
-    },
     {
      "text": "The descendants of God's servants will inherit the land.",
      "indices": [

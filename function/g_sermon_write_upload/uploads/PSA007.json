@@ -8,13 +8,7 @@
    "scripture": "A Shiggaion of David, which he sang to the LORD concerning the words of Cush, a Benjamite.",
    "lines": [
     {
-     "text": "A Shiggaion is a kind of song.",
-     "indices": [
-      1
-     ]
-    },
-    {
-     "text": "This is a Shiggaion of David.",
+     "text": "This is a Shiggaion, a kind of song, of David.",
      "indices": [
       0,
       1,
@@ -34,13 +28,7 @@
      ]
     },
     {
-     "text": "A Benjamite is a man from the tribe of Benjamin.",
-     "indices": [
-      16
-     ]
-    },
-    {
-     "text": "The song is about the words of Cush, a Benjamite.",
+     "text": "The song is about the words of Cush, a Benjamite, a man from the tribe of Benjamin.",
      "indices": [
       10,
       11,
@@ -204,14 +192,9 @@
      ]
     },
     {
-     "text": "Selah marks a pause in the song.",
-     "indices": [
-      54
-     ]
-    },
-    {
      "text": "David asks the LORD to arise in His anger.",
      "indices": [
+      54,
       55,
       56,
       57,
@@ -432,7 +415,7 @@
    "scripture": "If one does not repent, God will sharpen His sword; He has bent and strung His bow.",
    "lines": [
     {
-     "text": "If one does not repent, God will sharpen His sword.",
+     "text": "If one does not repent, turning away from sin, God will sharpen His sword.",
      "indices": [
       0,
       1,
@@ -614,7 +597,7 @@
      ]
     },
     {
-     "text": "David will sing praise to the name of the LORD Most High.",
+     "text": "David will sing praise to the name of the LORD Most High, the God above all.",
      "indices": [
       8,
       9,

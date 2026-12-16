@@ -54,7 +54,7 @@
    "scripture": "Let us enter His presence with thanksgiving; let us make a joyful noise to Him in song.",
    "lines": [
     {
-     "text": "Let us enter His presence with thanksgiving.",
+     "text": "Let us enter the LORD's presence with thanksgiving.",
      "indices": [
       0,
       1,
@@ -66,7 +66,7 @@
      ]
     },
     {
-     "text": "Let us make a joyful noise to Him in song.",
+     "text": "Let us make a joyful noise to the LORD in song.",
      "indices": [
       7,
       8,
@@ -120,7 +120,7 @@
    "scripture": "In His hand are the depths of the earth, and the mountain peaks belong to Him.",
    "lines": [
     {
-     "text": "The depths of the earth are in His hand.",
+     "text": "The depths of the earth are in the LORD's hand.",
      "indices": [
       0,
       1,
@@ -134,7 +134,7 @@
      ]
     },
     {
-     "text": "The mountain peaks belong to Him.",
+     "text": "The mountain peaks belong to the LORD.",
      "indices": [
       9,
       10,
@@ -154,7 +154,7 @@
    "scripture": "The sea is His, for He made it, and His hands formed the dry land.",
    "lines": [
     {
-     "text": "He made the sea.",
+     "text": "The LORD made the sea.",
      "indices": [
       4,
       5,
@@ -163,7 +163,7 @@
      ]
     },
     {
-     "text": "The sea is His.",
+     "text": "So the sea is His.",
      "indices": [
       0,
       1,
@@ -172,7 +172,7 @@
      ]
     },
     {
-     "text": "His hands formed the dry land.",
+     "text": "The LORD's hands formed the dry land.",
      "indices": [
       8,
       9,
@@ -236,7 +236,7 @@
    "scripture": "For He is our God, and we are the people of His pasture, the sheep under His care. Today, if you hear His voice, do not harden your hearts as you did at Meribah, in the day at Massah in the wilderness, where your fathers tested and tried Me, though they had seen My work.",
    "lines": [
     {
-     "text": "He is our God.",
+     "text": "The LORD is our God.",
      "indices": [
       0,
       1,
@@ -246,7 +246,7 @@
      ]
     },
     {
-     "text": "We are the people of His pasture.",
+     "text": "We are the people of the LORD's pasture.",
      "indices": [
       5,
       6,
@@ -269,7 +269,7 @@
      ]
     },
     {
-     "text": "Today, if you hear His voice, do not harden your hearts.",
+     "text": "Today, if you hear God's voice, do not harden your hearts, refusing to listen.",
      "indices": [
       18,
       19,
@@ -285,7 +285,7 @@
      ]
     },
     {
-     "text": "Your fathers hardened their hearts at Meribah and Massah in the wilderness.",
+     "text": "Your fathers hardened their hearts at Meribah and at Massah, a name meaning testing, in the wilderness.",
      "indices": [
       29,
       30,
@@ -315,7 +315,7 @@
      ]
     },
     {
-     "text": "They had seen His work.",
+     "text": "Your fathers had seen God's work.",
      "indices": [
       49,
       50,

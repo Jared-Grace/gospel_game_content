@@ -1,0 +1,1574 @@
+{
+ "chapter_code": "2SA17",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1"
+   ],
+   "scripture": "Furthermore, Ahithophel said to Absalom, “Let me choose twelve thousand men and set out tonight in pursuit of David.",
+   "lines": [
+    {
+     "text": "Ahithophel said to Absalom, \"Let me choose twelve thousand men.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Ahithophel said, \"Let me set out tonight in pursuit of David.\"",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2",
+    "3"
+   ],
+   "scripture": "I will attack him while he is weak and weary; I will throw him into a panic, and all the people with him will flee; I will strike down only the king and bring all the people back to you as a bride returning to her husband. You seek the life of only one man; then all the people will be at peace.”",
+   "lines": [
+    {
+     "text": "Ahithophel said, \"I will attack David while he is weak and weary.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Ahithophel said, \"I will throw him into a panic.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Ahithophel said, \"All the people with him will flee.\"",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Ahithophel said, \"I will strike down only the king.\"",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "text": "Ahithophel said, \"I will bring all the people back to you as a bride returning to her husband.\"",
+     "indices": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+     ]
+    },
+    {
+     "text": "Ahithophel said, \"You seek the life of only one man.\"",
+     "indices": [
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+     ]
+    },
+    {
+     "text": "Ahithophel said, \"Then all the people will be at peace.\"",
+     "indices": [
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "This proposal seemed good to Absalom and all the elders of Israel.",
+   "lines": [
+    {
+     "text": "This proposal seemed good to Absalom.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "It also seemed good to all the elders of Israel.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "Then Absalom said, “Summon Hushai the Archite as well, and let us hear what he too has to say.”",
+   "lines": [
+    {
+     "text": "Then Absalom said, \"Summon Hushai the Archite as well.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Absalom said, \"Let us hear what he too has to say.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "So Hushai came to Absalom, who told him, “Ahithophel has spoken this proposal. Should we carry it out? If not, what do you say?”",
+   "lines": [
+    {
+     "text": "So Hushai came to Absalom.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Absalom told Hushai, \"Ahithophel has spoken this proposal.\"",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Absalom asked, \"Should we carry it out?\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Absalom asked, \"If not, what do you say?\"",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "Hushai replied, “This time the advice of Ahithophel is not sound.”",
+   "lines": [
+    {
+     "text": "Hushai replied to Absalom.",
+     "indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "text": "Hushai said, \"This time the advice of Ahithophel is not sound.\" Sound advice is wise advice.",
+     "indices": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "He continued, “You know your father and his men. They are mighty men, and as fierce as a wild bear robbed of her cubs. Moreover, your father is a man of war who will not spend the night with the troops.",
+   "lines": [
+    {
+     "text": "Hushai continued, \"You know your father and his men.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Hushai said, \"They are mighty men.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Hushai said, \"They are as fierce as a wild bear robbed of her cubs.\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "Hushai said, \"Moreover, your father is a man of war.\"",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "text": "Hushai said, \"He will not spend the night with the troops.\"",
+     "indices": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "Surely by now he is hiding in a cave or some other location. If some of your troops fall first, whoever hears of it will say, ‘There has been a slaughter among the troops who follow Absalom.’",
+   "lines": [
+    {
+     "text": "Hushai said, \"Surely by now he is hiding in a cave or some other location.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Hushai said, \"Some of your troops may fall first.\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Hushai said, \"Whoever hears of it will say, 'There has been a slaughter among the troops who follow Absalom.'\"",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "Then even the most valiant soldier with the heart of a lion will melt with fear, because all Israel knows that your father is a mighty man who has valiant men with him.",
+   "lines": [
+    {
+     "text": "Hushai said, \"Then even the most valiant soldier with the heart of a lion will melt with fear.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Hushai said, \"All Israel knows that your father is a mighty man.\"",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "Hushai said, \"He has valiant men with him.\"",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "Instead, I advise that all Israel from Dan to Beersheba—a multitude like the sand on the seashore—be gathered to you, and that you yourself lead them into battle.",
+   "lines": [
+    {
+     "text": "Hushai said, \"Instead, I advise that all Israel from Dan to Beersheba be gathered to you.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Hushai said, \"They will be a multitude like the sand on the seashore.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Hushai said, \"You yourself should lead them into battle.\"",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "Then we will attack David wherever we find him, and we will descend on him like dew on the ground. And of all the men with him, not even one will remain.",
+   "lines": [
+    {
+     "text": "Hushai said, \"Then we will attack David wherever we find him.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Hushai said, \"We will descend on him like dew on the ground.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Hushai said, \"Of all the men with him, not even one will remain.\"",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "If he retreats to a city, all Israel will bring ropes to that city, and we will drag it down to the valley until not even a pebble can be found.”",
+   "lines": [
+    {
+     "text": "Hushai said, \"He may retreat to a city.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Hushai said, \"Then all Israel will bring ropes to that city.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Hushai said, \"We will drag it down to the valley until not even a pebble can be found.\"",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "Then Absalom and all the men of Israel said, “The advice of Hushai the Archite is better than that of Ahithophel.” For the LORD had purposed to thwart the good counsel of Ahithophel in order to bring disaster on Absalom.",
+   "lines": [
+    {
+     "text": "Then Absalom and all the men of Israel said, \"The advice of Hushai the Archite is better than that of Ahithophel.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "The LORD had purposed to thwart the good counsel of Ahithophel.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "The LORD did this in order to bring disaster on Absalom.",
+     "indices": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "So Hushai told Zadok and Abiathar, the priests, “This is what Ahithophel has advised Absalom and the elders of Israel, and this is what I have advised.",
+   "lines": [
+    {
+     "text": "So Hushai told Zadok and Abiathar the priests, \"This is what Ahithophel has advised Absalom and the elders of Israel.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Hushai said, \"And this is what I have advised.\"",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "Now send quickly and tell David, ‘Do not spend the night at the fords of the wilderness, but be sure to cross over. Otherwise the king and all the people with him will be swallowed up.’ ”",
+   "lines": [
+    {
+     "text": "Hushai said, \"Now send quickly and tell David.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Hushai said, \"Tell him, 'Do not spend the night at the fords of the wilderness.'\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Hushai said, \"Tell him, 'Be sure to cross over.'\"",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Hushai said, \"Otherwise the king and all the people with him will be swallowed up.\"",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17"
+   ],
+   "scripture": "Now Jonathan and Ahimaaz were staying at En-rogel, where a servant girl would come and pass along information to them. They in turn would go and inform King David, for they dared not be seen entering the city.",
+   "lines": [
+    {
+     "text": "Jonathan and Ahimaaz were staying at En-rogel, a spring near Jerusalem.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "A servant girl would come and pass along information to them.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "Jonathan and Ahimaaz in turn would go and inform King David.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Jonathan and Ahimaaz dared not be seen entering the city.",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "18"
+   ],
+   "scripture": "But a young man did see them and told Absalom. So the two left quickly and came to the house of a man in Bahurim. He had a well in his courtyard, and they climbed down into it.",
+   "lines": [
+    {
+     "text": "But a young man did see them and told Absalom.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "So the two left quickly.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "They came to the house of a man in Bahurim.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "The man had a well in his courtyard.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "text": "Jonathan and Ahimaaz climbed down into the well.",
+     "indices": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19"
+   ],
+   "scripture": "Then the man’s wife took a covering and spread it over the mouth of the well, scattering grain over it so nobody would know a thing.",
+   "lines": [
+    {
+     "text": "Then the man's wife took a covering.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "She spread it over the mouth of the well.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "She scattered grain over it so nobody would know a thing.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "20"
+   ],
+   "scripture": "When Absalom’s servants came to the woman at the house, they asked, “Where are Ahimaaz and Jonathan?” “They have crossed over the brook,” she replied. The men searched but did not find them, so they returned to Jerusalem.",
+   "lines": [
+    {
+     "text": "Absalom's servants came to the woman at the house.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "They asked, \"Where are Ahimaaz and Jonathan?\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "The woman replied, \"They have crossed over the brook.\"",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "The men searched but did not find them.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "So the men returned to Jerusalem.",
+     "indices": [
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "21"
+   ],
+   "scripture": "After the men had gone, Ahimaaz and Jonathan climbed up out of the well and went to inform King David, saying, “Get up and cross over the river at once, for Ahithophel has given this advice against you.”",
+   "lines": [
+    {
+     "text": "After the men had gone, Ahimaaz and Jonathan climbed up out of the well.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Ahimaaz and Jonathan went to inform King David.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "They said, \"Get up and cross over the river at once.\"",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "They said, \"For Ahithophel has given this advice against you.\"",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "22"
+   ],
+   "scripture": "So David and all the people with him got up and crossed the Jordan. By daybreak, there was no one left who had not crossed the Jordan.",
+   "lines": [
+    {
+     "text": "So David and all the people with him got up and crossed the Jordan.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "By daybreak, no one was left who had not crossed the Jordan.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "23"
+   ],
+   "scripture": "When Ahithophel saw that his advice had not been followed, he saddled his donkey and set out for his house in his hometown. He put his affairs in order and hanged himself. So he died and was buried in his father’s tomb.",
+   "lines": [
+    {
+     "text": "Ahithophel saw that his advice had not been followed.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Ahithophel saddled his donkey.",
+     "indices": [
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Ahithophel set out for his house in his hometown.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Ahithophel put his affairs in order.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "Then Ahithophel hanged himself.",
+     "indices": [
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "text": "So Ahithophel died.",
+     "indices": [
+      32,
+      33,
+      34
+     ]
+    },
+    {
+     "text": "Ahithophel was buried in his father's tomb.",
+     "indices": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "24"
+   ],
+   "scripture": "Then David went to Mahanaim, and Absalom crossed the Jordan with all the men of Israel.",
+   "lines": [
+    {
+     "text": "Then David went to Mahanaim.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Absalom crossed the Jordan with all the men of Israel.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "25"
+   ],
+   "scripture": "Absalom had appointed Amasa over the army in place of Joab. Amasa was the son of a man named Ithra, the Ishmaelite who had married Abigail, the daughter of Nahash and sister of Zeruiah the mother of Joab.",
+   "lines": [
+    {
+     "text": "Absalom had appointed Amasa over the army in place of Joab.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Amasa was the son of a man named Ithra.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Ithra was an Ishmaelite, from the people descended from Abraham's son Ishmael.",
+     "indices": [
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Ithra had married Abigail.",
+     "indices": [
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "Abigail was the daughter of Nahash.",
+     "indices": [
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Abigail was the sister of Zeruiah.",
+     "indices": [
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "Zeruiah was the mother of Joab.",
+     "indices": [
+      34,
+      35,
+      36,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "26"
+   ],
+   "scripture": "So the Israelites and Absalom camped in the land of Gilead.",
+   "lines": [
+    {
+     "text": "So the Israelites and Absalom camped.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "They camped in the land of Gilead.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "27"
+   ],
+   "scripture": "When David came to Mahanaim, he was met by Shobi son of Nahash from Rabbah of the Ammonites, Machir son of Ammiel from Lo-debar, and Barzillai the Gileadite from Rogelim.",
+   "lines": [
+    {
+     "text": "David came to Mahanaim.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Shobi son of Nahash met David there.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Shobi was from Rabbah of the Ammonites.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Machir son of Ammiel from Lo-debar met David too.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Barzillai the Gileadite from Rogelim met David too.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "28",
+    "29"
+   ],
+   "scripture": "They brought beds, basins, and earthen vessels, as well as wheat, barley, flour, roasted grain, beans, lentils, honey, curds, sheep, and cheese from the herd for David and his people to eat. For they said, “The people have become hungry, exhausted, and thirsty in the wilderness.”",
+   "lines": [
+    {
+     "text": "They brought beds, basins, and earthen vessels, which are clay pots.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "They brought wheat, barley, flour, and roasted grain.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "They brought beans, lentils, and honey.",
+     "indices": [
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "They brought curds, a kind of thick soured milk, and sheep and cheese from the herd.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "They brought it for David and his people to eat.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "text": "They said, \"The people have become hungry, exhausted, and thirsty in the wilderness.\"",
+     "indices": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+     ]
+    }
+   ]
+  }
+ ]
+}

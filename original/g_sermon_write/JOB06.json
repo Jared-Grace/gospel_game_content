@@ -1,0 +1,942 @@
+{
+ "chapter_code": "JOB06",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1",
+    "2"
+   ],
+   "scripture": "Then Job replied: “If only my grief could be weighed and placed with my calamity on the scales.",
+   "lines": [
+    {
+     "text": "Then Job replied.",
+     "indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Job said, \"If only my grief could be weighed with my calamity on the scales.\"",
+     "indices": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "For then it would outweigh the sand of the seas— no wonder my words have been rash.",
+   "lines": [
+    {
+     "text": "Job said, \"Then it would weigh more than the sand of the seas.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Job said, \"No wonder my words have been rash.\" Rash words are spoken too quickly, without care.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "For the arrows of the Almighty have pierced me; my spirit drinks in their poison; the terrors of God are arrayed against me.",
+   "lines": [
+    {
+     "text": "Job said, \"The arrows of the Almighty have pierced me.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Job said, \"My spirit drinks in their poison.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Job said, \"The terrors of God are lined up against me.\"",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "Does a wild donkey bray over fresh grass, or an ox low over its fodder?",
+   "lines": [
+    {
+     "text": "Job asked, \"Does a wild donkey bray when it has fresh grass?\" To bray is to give a donkey's loud cry.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Job asked, \"Does an ox low over its fodder?\" To low is to moo, and fodder is animal food.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "Is tasteless food eaten without salt, or is there flavor in the white of an egg ?",
+   "lines": [
+    {
+     "text": "Job asked, \"Is tasteless food eaten without salt?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Job asked, \"Is there flavor in the white of an egg?\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "My soul refuses to touch them; they are loathsome food to me.",
+   "lines": [
+    {
+     "text": "Job said, \"My soul refuses to touch them.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Job said, \"They are loathsome food to me.\" Loathsome means disgusting.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8",
+    "9"
+   ],
+   "scripture": "If only my request were granted and God would fulfill my hope: that God would be willing to crush me, to unleash His hand and cut me off!",
+   "lines": [
+    {
+     "text": "Job said, \"If only my request were granted.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Job said, \"If only God would give me what I hope for.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Job said, \"I hope that God would be willing to crush me.\"",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Job said, \"I hope that He would let loose His hand and cut me off!\"",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "It still brings me comfort, and joy through unrelenting pain, that I have not denied the words of the Holy One.",
+   "lines": [
+    {
+     "text": "Job said, \"I have not denied the words of the Holy One.\" The Holy One is God.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "Job said, \"That still brings me comfort.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Job said, \"It brings me joy through pain that does not let up.\"",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "What strength do I have, that I should still hope? What is my future, that I should be patient?",
+   "lines": [
+    {
+     "text": "Job asked, \"What strength do I have, that I should still hope?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Job asked, \"What is my future, that I should be patient?\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "Is my strength like that of stone, or my flesh made of bronze?",
+   "lines": [
+    {
+     "text": "Job asked, \"Is my strength like the strength of stone?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job asked, \"Is my flesh made of bronze?\" Bronze is a hard metal.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "Is there any help within me now that success is driven from me?",
+   "lines": [
+    {
+     "text": "Job asked, \"Is there any help within me now?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"Success has been driven from me.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "A despairing man should have the kindness of his friend, even if he forsakes the fear of the Almighty.",
+   "lines": [
+    {
+     "text": "Job said, \"A despairing man should have the kindness of his friend.\" A despairing man has lost all hope.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Job said, \"He should have it even if he forsakes the fear of the Almighty.\" To forsake is to leave behind.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15",
+    "16",
+    "17"
+   ],
+   "scripture": "But my brothers are as faithless as wadis, as seasonal streams that overflow, darkened because of the ice and the inflow of melting snow, but ceasing in the dry season and vanishing from their channels in the heat.",
+   "lines": [
+    {
+     "text": "Job said, \"But my brothers are as faithless as wadis.\" Wadis are streambeds that dry up in the dry season.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Job said, \"They are like streams that overflow in their season.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Job said, \"They are darkened by the ice and the melting snow flowing in.\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "Job said, \"But they stop in the dry season.\"",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Job said, \"They vanish from their channels in the heat.\"",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "18"
+   ],
+   "scripture": "Caravans turn aside from their routes; they go into the wasteland and perish.",
+   "lines": [
+    {
+     "text": "Job said, \"Caravans turn aside from their routes.\" Caravans are groups of travelers with camels.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Job said, \"They go into the wasteland and perish.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19"
+   ],
+   "scripture": "The caravans of Tema look for water; the travelers of Sheba hope to find it.",
+   "lines": [
+    {
+     "text": "Job said, \"The caravans of Tema look for water.\" Tema was a desert town in Arabia.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"The travelers of Sheba hope to find it.\" Sheba was a land in southern Arabia.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "20"
+   ],
+   "scripture": "They are confounded because they had hoped; their arrival brings disappointment.",
+   "lines": [
+    {
+     "text": "Job said, \"They are confused because they had hoped.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"When they arrive, they are disappointed.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "21"
+   ],
+   "scripture": "For now you are of no help; you see terror, and you are afraid.",
+   "lines": [
+    {
+     "text": "Job said to his friends, \"Now you are no help.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"You see terror, and you are afraid.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "22",
+    "23"
+   ],
+   "scripture": "Have I ever said, ‘Give me something; offer me a bribe from your wealth; deliver me from the hand of the enemy; redeem me from the grasp of the ruthless’?",
+   "lines": [
+    {
+     "text": "Job asked, \"Have I ever said, 'Give me something'?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job asked, \"Have I ever said, 'Pay a bribe for me from your wealth'?\" A bribe is a gift given to make someone do wrong.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Job asked, \"Have I ever said, 'Rescue me from the hand of the enemy'?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Job asked, \"Have I ever said, 'Redeem me from the grasp of the ruthless'?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "24"
+   ],
+   "scripture": "Teach me, and I will be silent. Help me understand how I have erred.",
+   "lines": [
+    {
+     "text": "Job said, \"Teach me, and I will be silent.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"Help me understand how I have done wrong.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "25"
+   ],
+   "scripture": "How painful are honest words! But what does your argument prove?",
+   "lines": [
+    {
+     "text": "Job said, \"How painful are honest words!\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Job asked, \"But what does your argument prove?\"",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "26"
+   ],
+   "scripture": "Do you intend to correct my words, and treat as wind my cry of despair?",
+   "lines": [
+    {
+     "text": "Job asked, \"Do you mean to correct my words?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job asked, \"Do you treat my cry of despair as wind?\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "27"
+   ],
+   "scripture": "You would even cast lots for an orphan and barter away your friend.",
+   "lines": [
+    {
+     "text": "Job said, \"You would even cast lots for an orphan.\" Lots were thrown like dice to make a choice.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Job said, \"You would trade away your friend.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "28"
+   ],
+   "scripture": "But now, please look at me. Would I lie to your face?",
+   "lines": [
+    {
+     "text": "Job said, \"But now, please look at me.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Job asked, \"Would I lie to your face?\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "29"
+   ],
+   "scripture": "Reconsider; do not be unjust. Reconsider, for my righteousness is at stake.",
+   "lines": [
+    {
+     "text": "Job said, \"Think again; do not be unjust.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Job said, \"Think again, for my righteousness is at stake.\"",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "30"
+   ],
+   "scripture": "Is there iniquity on my tongue? Can my mouth not discern malice?",
+   "lines": [
+    {
+     "text": "Job asked, \"Is there iniquity on my tongue?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Job asked, \"Can my mouth not tell what malice is?\" Malice is the wish to hurt others.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  }
+ ]
+}

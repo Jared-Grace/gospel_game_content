@@ -1,0 +1,703 @@
+{
+ "chapter_code": "SNG01",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1"
+   ],
+   "scripture": "This is Solomon’s Song of Songs.",
+   "lines": [
+    {
+     "text": "This is Solomon's Song of Songs.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The name Song of Songs means the best of all songs.",
+     "indices": [
+      3,
+      4,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2"
+   ],
+   "scripture": "Let him kiss me with the kisses of his mouth! For your love is more delightful than wine.",
+   "lines": [
+    {
+     "text": "The woman says, \"Let him kiss me with the kisses of his mouth!\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "She says to the man, \"Your love is more delightful than wine.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "The fragrance of your perfume is pleasing; your name is like perfume poured out. No wonder the maidens adore you.",
+   "lines": [
+    {
+     "text": "The woman says the fragrance, the sweet smell, of his perfume is pleasing.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "She says, \"Your name is like perfume poured out.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "She says the maidens, the young women, adore him; no wonder they love and admire him.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "Take me away with you—let us hurry! May the king bring me to his chambers. We will rejoice and delight in you; we will praise your love more than wine. It is only right that they adore you.",
+   "lines": [
+    {
+     "text": "The woman says, \"Take me away with you; let us hurry!\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "She says, \"May the king bring me to his chambers.\" Chambers are private rooms.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Others say, \"We will rejoice and delight in you.\"",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "They say, \"We will praise your love more than wine.\"",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "The woman says, \"It is only right that they adore you.\"",
+     "indices": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "I am dark, yet lovely, O daughters of Jerusalem, like the tents of Kedar, like the curtains of Solomon.",
+   "lines": [
+    {
+     "text": "The woman says, \"I am dark, yet lovely, O daughters of Jerusalem.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "The daughters of Jerusalem are the young women of Jerusalem, the capital city of Israel.",
+     "indices": [
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "She says she is like the tents of Kedar, a desert people who lived in tents.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "She says she is like the curtains of Solomon.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "Do not stare because I am dark, for the sun has gazed upon me. My mother’s sons were angry with me; they made me a keeper of the vineyards, but my own vineyard I have neglected.",
+   "lines": [
+    {
+     "text": "The woman says, \"Do not stare because I am dark.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "She says, \"The sun has gazed upon me.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Her mother's sons were angry with her.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "They made her a keeper of the vineyards, the fields where grapes grow.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "But her own vineyard she has neglected; she has not cared for it.",
+     "indices": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "Tell me, O one I love, where do you pasture your sheep? Where do you rest them at midday? Why should I be like a veiled woman beside the flocks of your companions?",
+   "lines": [
+    {
+     "text": "The woman says, \"Tell me, O one I love.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "She asks where he pastures his sheep, letting them feed on grass.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "She asks where he rests them at midday, the middle of the day.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "She asks why she should be like a veiled woman, her face covered, beside his companions' flocks.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "If you do not know, O fairest of women, follow the tracks of the flock, and graze your young goats near the tents of the shepherds.",
+   "lines": [
+    {
+     "text": "The woman is told, \"If you do not know, O fairest of women, follow the tracks of the flock.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "She is told to graze, or feed, her young goats near the tents of the shepherds.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "I compare you, my darling, to a mare among Pharaoh’s chariots.",
+   "lines": [
+    {
+     "text": "The man says, \"I compare you, my darling, to a mare among Pharaoh's chariots.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "A mare is a female horse, and Pharaoh was the king of Egypt.",
+     "indices": [
+      7,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "Your cheeks are beautiful with ornaments, your neck with strings of jewels.",
+   "lines": [
+    {
+     "text": "The man says her cheeks are beautiful with ornaments, things worn to decorate.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "He says, \"Your neck is beautiful with strings of jewels.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "We will make you ornaments of gold, studded with beads of silver.",
+   "lines": [
+    {
+     "text": "Others say, \"We will make you ornaments of gold.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "The ornaments will be studded, or set, with beads of silver.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "While the king was at his table, my perfume spread its fragrance.",
+   "lines": [
+    {
+     "text": "The woman speaks of the time while the king was at his table.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "She says, \"My perfume spread its fragrance.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "My beloved is to me a sachet of myrrh resting between my breasts.",
+   "lines": [
+    {
+     "text": "The woman says her beloved, the one she loves, is to her a sachet of myrrh.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "This small bag of sweet spice rests between her breasts.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "My beloved is to me a cluster of henna blossoms in the vineyards of En-gedi.",
+   "lines": [
+    {
+     "text": "The woman says, \"My beloved is to me a cluster of henna blossoms.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Henna is a sweet-smelling flower, here in the vineyards of En-gedi, an oasis in Israel.",
+     "indices": [
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "How beautiful you are, my darling! Oh, how very beautiful! Your eyes are like doves.",
+   "lines": [
+    {
+     "text": "The man says, \"How beautiful you are, my darling!\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "He says, \"Oh, how very beautiful!\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "He says, \"Your eyes are like doves.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "How handsome you are, my beloved! Oh, how delightful! The soft grass is our bed.",
+   "lines": [
+    {
+     "text": "The woman says, \"How handsome you are, my beloved!\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "She says, \"Oh, how delightful!\"",
+     "indices": [
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "She says, \"The soft grass is our bed.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17"
+   ],
+   "scripture": "The beams of our house are cedars; our rafters are fragrant firs.",
+   "lines": [
+    {
+     "text": "The woman says the beams of their house are cedars, tall trees with strong wood.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "She says their rafters, the roof beams, are fragrant firs, evergreen trees.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  }
+ ]
+}

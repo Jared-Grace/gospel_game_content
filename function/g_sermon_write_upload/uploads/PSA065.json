@@ -8,12 +8,6 @@
    "scripture": "For the choirmaster. A Psalm of David. A song.",
    "lines": [
     {
-     "text": "A choirmaster is the leader of the singers.",
-     "indices": [
-      2
-     ]
-    },
-    {
      "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
@@ -46,12 +40,6 @@
    "scripture": "Praise awaits You, O God, in Zion; to You our vows will be fulfilled.",
    "lines": [
     {
-     "text": "Zion is the hill of Jerusalem where God was worshiped.",
-     "indices": [
-      6
-     ]
-    },
-    {
      "text": "Praise awaits God in Zion.",
      "indices": [
       0,
@@ -61,12 +49,6 @@
       4,
       5,
       6
-     ]
-    },
-    {
-     "text": "A vow is a solemn promise to God.",
-     "indices": [
-      10
      ]
     },
     {
@@ -120,12 +102,6 @@
    "scripture": "When iniquities prevail against me, You atone for our transgressions.",
    "lines": [
     {
-     "text": "Iniquities are sins.",
-     "indices": [
-      1
-     ]
-    },
-    {
      "text": "Iniquities prevail against David; they overpower him.",
      "indices": [
       0,
@@ -136,19 +112,7 @@
      ]
     },
     {
-     "text": "Transgressions are sins, the breaking of God's law.",
-     "indices": [
-      9
-     ]
-    },
-    {
-     "text": "To atone means to cover and remove sin.",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "God atones for our transgressions.",
+     "text": "God atones for our transgressions. Atonement means making things right between people and God.",
      "indices": [
       5,
       6,
@@ -166,33 +130,6 @@
    "scripture": "Blessed is the one You choose and bring near to dwell in Your courts! We are filled with the goodness of Your house, the holiness of Your temple.",
    "lines": [
     {
-     "text": "God chooses some people and brings them near.",
-     "indices": [
-      3,
-      4,
-      5,
-      6,
-      7,
-      8
-     ]
-    },
-    {
-     "text": "God's courts are the yards of His house.",
-     "indices": [
-      13
-     ]
-    },
-    {
-     "text": "They dwell in God's courts.",
-     "indices": [
-      9,
-      10,
-      11,
-      12,
-      13
-     ]
-    },
-    {
      "text": "Blessed is the one God chooses.",
      "indices": [
       0,
@@ -201,6 +138,19 @@
       3,
       4,
       5
+     ]
+    },
+    {
+     "text": "God brings that one near to dwell in His courts, the yards of His house.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
      ]
     },
     {
@@ -239,12 +189,6 @@
    ],
    "scripture": "With awesome deeds of righteousness You answer us, O God of our salvation, the hope of all the ends of the earth and of the farthest seas.",
    "lines": [
-    {
-     "text": "Righteousness means doing what is right.",
-     "indices": [
-      4
-     ]
-    },
     {
      "text": "God answers us with awesome deeds of righteousness.",
      "indices": [
@@ -356,13 +300,7 @@
      ]
     },
     {
-     "text": "A tumult is a loud uproar.",
-     "indices": [
-      14
-     ]
-    },
-    {
-     "text": "God stilled the tumult of the nations.",
+     "text": "God stilled the tumult, the loud uproar, of the nations.",
      "indices": [
       12,
       13,
@@ -480,13 +418,7 @@
    "scripture": "You soak its furrows and level its ridges; You soften it with showers and bless its growth.",
    "lines": [
     {
-     "text": "Furrows are the long cuts a plow makes in a field.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "God soaks the furrows of the earth.",
+     "text": "God soaks the furrows of the earth, the long cuts a plow makes in a field.",
      "indices": [
       0,
       1,
@@ -496,13 +428,7 @@
      ]
     },
     {
-     "text": "Ridges are the raised lines of soil between the furrows.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "God levels its ridges.",
+     "text": "God levels its ridges, the raised soil between the furrows.",
      "indices": [
       5,
       6,
@@ -537,13 +463,7 @@
    "scripture": "You crown the year with Your bounty, and Your paths overflow with plenty.",
    "lines": [
     {
-     "text": "Bounty is a rich supply of good things.",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "God crowns the year with His bounty.",
+     "text": "God crowns the year with His bounty, a rich supply of good things.",
      "indices": [
       0,
       1,
@@ -573,12 +493,6 @@
    ],
    "scripture": "The pastures of the wilderness overflow; the hills are robed with joy.",
    "lines": [
-    {
-     "text": "A pasture is grassy land where animals eat.",
-     "indices": [
-      1
-     ]
-    },
     {
      "text": "The pastures of the wilderness overflow.",
      "indices": [

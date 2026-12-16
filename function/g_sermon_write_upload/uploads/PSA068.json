@@ -8,12 +8,6 @@
    "scripture": "For the choirmaster. A Psalm of David. A song.",
    "lines": [
     {
-     "text": "A choirmaster is the leader of the singers.",
-     "indices": [
-      2
-     ]
-    },
-    {
      "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
@@ -83,15 +77,6 @@
    "scripture": "As smoke is blown away, You will drive them out; as wax melts before the fire, the wicked will perish in the presence of God.",
    "lines": [
     {
-     "text": "Smoke is blown away.",
-     "indices": [
-      1,
-      2,
-      3,
-      4
-     ]
-    },
-    {
      "text": "As smoke is blown away, God will drive His enemies out.",
      "indices": [
       0,
@@ -104,16 +89,6 @@
       7,
       8,
       9
-     ]
-    },
-    {
-     "text": "Wax melts before the fire.",
-     "indices": [
-      11,
-      12,
-      13,
-      14,
-      15
      ]
     },
     {
@@ -250,12 +225,6 @@
    "scripture": "A father of the fatherless, and a defender of the widows, is God in His holy habitation.",
    "lines": [
     {
-     "text": "The fatherless are children with no father.",
-     "indices": [
-      4
-     ]
-    },
-    {
      "text": "God is a father of the fatherless.",
      "indices": [
       0,
@@ -265,12 +234,6 @@
       4,
       11,
       12
-     ]
-    },
-    {
-     "text": "A widow is a woman whose husband has died.",
-     "indices": [
-      10
      ]
     },
     {
@@ -364,13 +327,7 @@
      ]
     },
     {
-     "text": "A wasteland is an empty desert.",
-     "indices": [
-      14
-     ]
-    },
-    {
-     "text": "God marched through the wasteland.",
+     "text": "God marched through the wasteland, an empty desert.",
      "indices": [
       9,
       10,
@@ -381,14 +338,9 @@
      ]
     },
     {
-     "text": "Selah is a word in the psalms that may mean pause.",
-     "indices": [
-      15
-     ]
-    },
-    {
      "text": "Then the earth shook before God.",
      "indices": [
+      15,
       16,
       17,
       18,
@@ -410,13 +362,7 @@
      ]
     },
     {
-     "text": "Sinai is the mountain where God gave His law.",
-     "indices": [
-      30
-     ]
-    },
-    {
-     "text": "God is the One on Sinai.",
+     "text": "God is the One on Sinai, the mountain where God gave His law.",
      "indices": [
       27,
       28,
@@ -455,12 +401,6 @@
      ]
     },
     {
-     "text": "God's inheritance is His own people.",
-     "indices": [
-      10
-     ]
-    },
-    {
      "text": "God refreshed His weary inheritance.",
      "indices": [
       6,
@@ -485,12 +425,6 @@
       1,
       2,
       3
-     ]
-    },
-    {
-     "text": "Bounty is a rich supply of good things.",
-     "indices": [
-      8
      ]
     },
     {
@@ -552,12 +486,6 @@
      ]
     },
     {
-     "text": "Plunder is the goods taken from an enemy in war.",
-     "indices": [
-      26
-     ]
-    },
-    {
      "text": "She who waits at home divides the plunder.",
      "indices": [
       19,
@@ -579,13 +507,7 @@
    "scripture": "Though you lie down among the sheepfolds, the wings of the dove are covered with silver, and her feathers with shimmering gold.”",
    "lines": [
     {
-     "text": "A sheepfold is a pen for sheep.",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "You may lie down among the sheepfolds.",
+     "text": "You may lie down among the sheepfolds, the pens for sheep.",
      "indices": [
       0,
       1,
@@ -630,13 +552,7 @@
    "scripture": "When the Almighty scattered the kings in the land, it was like the snow falling on Zalmon.",
    "lines": [
     {
-     "text": "The Almighty is God, who has all power.",
-     "indices": [
-      2
-     ]
-    },
-    {
-     "text": "The Almighty scattered the kings in the land.",
+     "text": "The Almighty, God who has all power, scattered the kings in the land.",
      "indices": [
       0,
       1,
@@ -650,13 +566,7 @@
      ]
     },
     {
-     "text": "Zalmon is a mountain.",
-     "indices": [
-      16
-     ]
-    },
-    {
-     "text": "It was like the snow falling on Zalmon.",
+     "text": "It was like the snow falling on Zalmon, a mountain.",
      "indices": [
       9,
       10,
@@ -710,12 +620,6 @@
    "scripture": "Why do you gaze in envy, O mountains of many peaks? This is the mountain God chose for His dwelling, where the LORD will surely dwell forever.",
    "lines": [
     {
-     "text": "Envy is wanting what someone else has.",
-     "indices": [
-      5
-     ]
-    },
-    {
      "text": "The mountains of many peaks gaze in envy.",
      "indices": [
       1,
@@ -731,7 +635,7 @@
      ]
     },
     {
-     "text": "The psalm asks them why they gaze in envy.",
+     "text": "David asks them why they gaze in envy.",
      "indices": [
       0,
       1,
@@ -776,12 +680,6 @@
    "scripture": "The chariots of God are tens of thousands— thousands of thousands are they; the Lord is in His sanctuary as He was at Sinai.",
    "lines": [
     {
-     "text": "A chariot is a cart pulled by horses for battle.",
-     "indices": [
-      1
-     ]
-    },
-    {
      "text": "The chariots of God are tens of thousands.",
      "indices": [
       0,
@@ -805,7 +703,7 @@
      ]
     },
     {
-     "text": "The Lord is in His sanctuary, His holy place.",
+     "text": "The Lord is in His sanctuary.",
      "indices": [
       13,
       14,
@@ -841,12 +739,6 @@
       2,
       3,
       4
-     ]
-    },
-    {
-     "text": "Captives are people taken as prisoners.",
-     "indices": [
-      8
      ]
     },
     {
@@ -926,12 +818,7 @@
       10,
       11,
       12,
-      13
-     ]
-    },
-    {
-     "text": "Selah is a word in the psalms that may mean pause.",
-     "indices": [
+      13,
       14
      ]
     },
@@ -1052,12 +939,6 @@
      ]
     },
     {
-     "text": "Foes are enemies.",
-     "indices": [
-      31
-     ]
-    },
-    {
      "text": "This is so your foot may be dipped in the blood of your foes.",
      "indices": [
       20,
@@ -1095,12 +976,6 @@
    ],
    "scripture": "They have seen Your procession, O God— the march of my God and King into the sanctuary.",
    "lines": [
-    {
-     "text": "A procession is a group walking together in order.",
-     "indices": [
-      4
-     ]
-    },
     {
      "text": "They have seen God's procession.",
      "indices": [
@@ -1165,13 +1040,7 @@
      ]
     },
     {
-     "text": "Maidens are young women.",
-     "indices": [
-      11
-     ]
-    },
-    {
-     "text": "They are among the maidens playing tambourines, small hand drums.",
+     "text": "They are among the maidens, young women, playing tambourines, small hand drums.",
      "indices": [
       9,
       10,
@@ -1188,12 +1057,6 @@
    ],
    "scripture": "Bless God in the great congregation; bless the LORD from the fountain of Israel.",
    "lines": [
-    {
-     "text": "A congregation is a gathering of God's people.",
-     "indices": [
-      5
-     ]
-    },
     {
      "text": "Bless God in the great congregation.",
      "indices": [
@@ -1227,16 +1090,7 @@
    "scripture": "There is Benjamin, the youngest, ruling them, the princes of Judah in their company, the princes of Zebulun and of Naphtali.",
    "lines": [
     {
-     "text": "Benjamin, Judah, Zebulun, and Naphtali are tribes of Israel.",
-     "indices": [
-      2,
-      10,
-      17,
-      20
-     ]
-    },
-    {
-     "text": "There is Benjamin, the youngest, ruling them.",
+     "text": "There is Benjamin, the youngest tribe, ruling them.",
      "indices": [
       0,
       1,
@@ -1260,7 +1114,7 @@
      ]
     },
     {
-     "text": "The princes of Zebulun and of Naphtali are there.",
+     "text": "The princes of Zebulun and of Naphtali, two tribes of Israel, are there.",
      "indices": [
       14,
       15,
@@ -1351,19 +1205,7 @@
    "scripture": "Rebuke the beast in the reeds, the herd of bulls among the calves of the nations, until it submits, bringing bars of silver. Scatter the nations who delight in war.",
    "lines": [
     {
-     "text": "To rebuke is to speak strongly against someone.",
-     "indices": [
-      0
-     ]
-    },
-    {
-     "text": "Reeds are tall grasses that grow in water.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "Rebuke the beast in the reeds.",
+     "text": "Rebuke the beast in the reeds, the tall grasses that grow in water.",
      "indices": [
       0,
       1,
@@ -1422,13 +1264,7 @@
    "scripture": "Envoys will arrive from Egypt; Cush will stretch out her hands to God.",
    "lines": [
     {
-     "text": "Envoys are messengers sent by a nation.",
-     "indices": [
-      0
-     ]
-    },
-    {
-     "text": "Envoys will arrive from Egypt.",
+     "text": "Envoys, messengers sent by a nation, will arrive from Egypt.",
      "indices": [
       0,
       1,
@@ -1438,13 +1274,7 @@
      ]
     },
     {
-     "text": "Cush is a land south of Egypt.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "Cush will stretch out her hands to God.",
+     "text": "Cush, a land south of Egypt, will stretch out her hands to God.",
      "indices": [
       5,
       6,
@@ -1485,12 +1315,7 @@
       9,
       10,
       11,
-      12
-     ]
-    },
-    {
-     "text": "Selah is a word in the psalms that may mean pause.",
-     "indices": [
+      12,
       13
      ]
     },
@@ -1528,19 +1353,13 @@
    "scripture": "Ascribe the power to God, whose majesty is over Israel, whose strength is in the skies.",
    "lines": [
     {
-     "text": "To ascribe power to God is to say the power is His.",
+     "text": "Ascribe the power to God.",
      "indices": [
       0,
       1,
       2,
       3,
       4
-     ]
-    },
-    {
-     "text": "Majesty is royal greatness.",
-     "indices": [
-      6
      ]
     },
     {

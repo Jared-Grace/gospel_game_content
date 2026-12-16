@@ -23,15 +23,7 @@
    "scripture": "Bless the LORD, O my soul; all that is within me, bless His holy name.",
    "lines": [
     {
-     "text": "To bless the LORD means to praise Him.",
-     "indices": [
-      0,
-      1,
-      2
-     ]
-    },
-    {
-     "text": "David tells his soul to bless the LORD.",
+     "text": "David tells his soul to bless the LORD, to praise Him.",
      "indices": [
       0,
       1,
@@ -42,7 +34,7 @@
      ]
     },
     {
-     "text": "All that is within David should bless His holy name.",
+     "text": "All that is within David should bless the LORD's holy name.",
      "indices": [
       6,
       7,
@@ -78,7 +70,7 @@
      ]
     },
     {
-     "text": "Do not forget all His kind deeds.",
+     "text": "David tells his soul not to forget all the LORD's kind deeds.",
      "indices": [
       6,
       7,
@@ -91,13 +83,7 @@
      ]
     },
     {
-     "text": "Iniquities are sins.",
-     "indices": [
-      19
-     ]
-    },
-    {
-     "text": "He forgives all your iniquities.",
+     "text": "The LORD forgives all your iniquities.",
      "indices": [
       14,
       15,
@@ -108,7 +94,7 @@
      ]
     },
     {
-     "text": "He heals all your diseases.",
+     "text": "The LORD heals all your diseases.",
      "indices": [
       20,
       21,
@@ -118,7 +104,7 @@
      ]
     },
     {
-     "text": "He redeems, buys back, your life from the Pit, the grave.",
+     "text": "The LORD redeems your life from the Pit.",
      "indices": [
       25,
       26,
@@ -130,7 +116,7 @@
      ]
     },
     {
-     "text": "He crowns you with loving devotion and compassion.",
+     "text": "The LORD crowns you with loving devotion and compassion.",
      "indices": [
       32,
       33,
@@ -143,7 +129,7 @@
      ]
     },
     {
-     "text": "He satisfies you with good things.",
+     "text": "The LORD satisfies you with good things.",
      "indices": [
       40,
       41,
@@ -204,7 +190,7 @@
    "scripture": "He made known His ways to Moses, His deeds to the people of Israel.",
    "lines": [
     {
-     "text": "He made known His ways to Moses.",
+     "text": "The LORD made known His ways to Moses.",
      "indices": [
       0,
       1,
@@ -216,7 +202,7 @@
      ]
     },
     {
-     "text": "He made known His deeds to the people of Israel.",
+     "text": "The LORD made known His deeds to the people of Israel.",
      "indices": [
       7,
       8,
@@ -272,7 +258,7 @@
    "scripture": "He will not always accuse us, nor harbor His anger forever.",
    "lines": [
     {
-     "text": "He will not always accuse us.",
+     "text": "The LORD will not always accuse us.",
      "indices": [
       0,
       1,
@@ -283,7 +269,7 @@
      ]
     },
     {
-     "text": "He will not harbor, hold onto, His anger forever.",
+     "text": "The LORD will not harbor, hold onto, His anger forever.",
      "indices": [
       6,
       7,
@@ -301,7 +287,7 @@
    "scripture": "He has not dealt with us according to our sins or repaid us according to our iniquities.",
    "lines": [
     {
-     "text": "He has not dealt with us according to our sins.",
+     "text": "The LORD has not dealt with us according to our sins.",
      "indices": [
       0,
       1,
@@ -316,7 +302,7 @@
      ]
     },
     {
-     "text": "He has not repaid us according to our iniquities.",
+     "text": "The LORD has not repaid us according to our iniquities.",
      "indices": [
       10,
       11,
@@ -336,8 +322,9 @@
    "scripture": "For as high as the heavens are above the earth, so great is His loving devotion for those who fear Him.",
    "lines": [
     {
-     "text": "The heavens are high above the earth.",
+     "text": "As high as the heavens are above the earth, so great is the LORD's loving devotion for those who fear Him.",
      "indices": [
+      0,
       1,
       2,
       3,
@@ -346,13 +333,7 @@
       6,
       7,
       8,
-      9
-     ]
-    },
-    {
-     "text": "So great is His loving devotion for those who fear Him.",
-     "indices": [
-      0,
+      9,
       10,
       11,
       12,
@@ -375,7 +356,7 @@
    "scripture": "As far as the east is from the west, so far has He removed our transgressions from us.",
    "lines": [
     {
-     "text": "The east is far from the west.",
+     "text": "As far as the east is from the west, so far has the LORD removed our transgressions from us.",
      "indices": [
       0,
       1,
@@ -385,18 +366,7 @@
       5,
       6,
       7,
-      8
-     ]
-    },
-    {
-     "text": "Transgressions are sins, breaking God's law.",
-     "indices": [
-      15
-     ]
-    },
-    {
-     "text": "So far has He removed our transgressions from us.",
-     "indices": [
+      8,
       9,
       10,
       11,
@@ -417,7 +387,7 @@
    "scripture": "As a father has compassion on his children, so the LORD has compassion on those who fear Him.",
    "lines": [
     {
-     "text": "A father has compassion on his children.",
+     "text": "As a father has compassion on his children, so the LORD has compassion on those who fear Him.",
      "indices": [
       0,
       1,
@@ -426,12 +396,7 @@
       4,
       5,
       6,
-      7
-     ]
-    },
-    {
-     "text": "So the LORD has compassion on those who fear Him.",
-     "indices": [
+      7,
       8,
       9,
       10,
@@ -453,7 +418,7 @@
    "scripture": "For He knows our frame; He is mindful that we are dust.",
    "lines": [
     {
-     "text": "He knows our frame, how we are made.",
+     "text": "The LORD knows our frame, how we are made.",
      "indices": [
       0,
       1,
@@ -463,7 +428,7 @@
      ]
     },
     {
-     "text": "He is mindful that we are dust.",
+     "text": "The LORD is mindful that we are dust.",
      "indices": [
       5,
       6,
@@ -497,7 +462,7 @@
      ]
     },
     {
-     "text": "He blooms like a flower of the field.",
+     "text": "Man blooms like a flower of the field.",
      "indices": [
       8,
       9,
@@ -522,7 +487,7 @@
      ]
     },
     {
-     "text": "Its place remembers it no more.",
+     "text": "The flower's place remembers it no more.",
      "indices": [
       23,
       24,
@@ -542,13 +507,6 @@
    ],
    "scripture": "But from everlasting to everlasting the loving devotion of the LORD extends to those who fear Him, and His righteousness to their children’s children— to those who keep His covenant and remember to obey His precepts.",
    "lines": [
-    {
-     "text": "Everlasting means without end.",
-     "indices": [
-      2,
-      4
-     ]
-    },
     {
      "text": "From everlasting to everlasting the LORD's loving devotion extends to those who fear Him.",
      "indices": [
@@ -572,7 +530,7 @@
      ]
     },
     {
-     "text": "His righteousness extends to their children's children.",
+     "text": "The LORD's righteousness extends to their children's children.",
      "indices": [
       17,
       18,
@@ -584,7 +542,7 @@
      ]
     },
     {
-     "text": "It extends to those who keep His covenant.",
+     "text": "The LORD's righteousness extends to those who keep His covenant.",
      "indices": [
       24,
       25,
@@ -595,13 +553,7 @@
      ]
     },
     {
-     "text": "Precepts are commands.",
-     "indices": [
-      35
-     ]
-    },
-    {
-     "text": "It extends to those who remember to obey His precepts.",
+     "text": "The LORD's righteousness extends to those who remember to obey His precepts.",
      "indices": [
       30,
       31,
@@ -633,7 +585,7 @@
      ]
     },
     {
-     "text": "His kingdom rules over all.",
+     "text": "The LORD's kingdom rules over all.",
      "indices": [
       8,
       9,
@@ -666,7 +618,7 @@
      ]
     },
     {
-     "text": "His angels carry out His word.",
+     "text": "The LORD's angels carry out His word.",
      "indices": [
       9,
       10,
@@ -676,7 +628,7 @@
      ]
     },
     {
-     "text": "His angels hearken, listen, to the voice of His command.",
+     "text": "The LORD's angels hearken, listen, to the voice of His command.",
      "indices": [
       14,
       15,
@@ -697,12 +649,6 @@
    "scripture": "Bless the LORD, all His hosts, you servants who do His will.",
    "lines": [
     {
-     "text": "Hosts are great armies.",
-     "indices": [
-      5
-     ]
-    },
-    {
      "text": "Bless the LORD, all His hosts.",
      "indices": [
       0,
@@ -714,7 +660,7 @@
      ]
     },
     {
-     "text": "His hosts are servants who do His will.",
+     "text": "The LORD's hosts are servants who do His will.",
      "indices": [
       6,
       7,
@@ -732,12 +678,6 @@
    ],
    "scripture": "Bless the LORD, all His works in all places of His dominion. Bless the LORD, O my soul!",
    "lines": [
-    {
-     "text": "Dominion means rule.",
-     "indices": [
-      11
-     ]
-    },
     {
      "text": "Bless the LORD, all His works in all places of His dominion.",
      "indices": [

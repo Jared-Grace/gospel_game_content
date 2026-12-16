@@ -8,12 +8,6 @@
    "scripture": "A Psalm of Asaph.",
    "lines": [
     {
-     "text": "Asaph was a leader of music in the temple.",
-     "indices": [
-      3
-     ]
-    },
-    {
      "text": "This is a psalm of Asaph.",
      "indices": [
       0,
@@ -33,13 +27,7 @@
    "scripture": "God presides in the divine assembly; He renders judgment among the gods: “How long will you judge unjustly and show partiality to the wicked? Selah Defend the cause of the weak and fatherless; uphold the rights of the afflicted and oppressed.",
    "lines": [
     {
-     "text": "To preside is to lead a meeting.",
-     "indices": [
-      1
-     ]
-    },
-    {
-     "text": "God presides in the divine assembly.",
+     "text": "God presides in the divine assembly, leading it.",
      "indices": [
       0,
       1,
@@ -72,32 +60,15 @@
      ]
     },
     {
-     "text": "Partiality is unfair favor.",
-     "indices": [
-      20
-     ]
-    },
-    {
-     "text": "God asks, \"How long will you show partiality to the wicked?\"",
+     "text": "God asks, \"How long will you show partiality to the wicked?\" Partiality is unfair favor.",
      "indices": [
       18,
       19,
       20,
       21,
       22,
-      23
-     ]
-    },
-    {
-     "text": "Selah is a word in the psalms that may mean pause.",
-     "indices": [
+      23,
       24
-     ]
-    },
-    {
-     "text": "The fatherless are children with no father.",
-     "indices": [
-      32
      ]
     },
     {
@@ -111,18 +82,6 @@
       30,
       31,
       32
-     ]
-    },
-    {
-     "text": "The afflicted are people who suffer.",
-     "indices": [
-      38
-     ]
-    },
-    {
-     "text": "The oppressed are people crushed by cruel power.",
-     "indices": [
-      40
      ]
     },
     {
@@ -220,13 +179,6 @@
    "scripture": "I have said, ‘You are gods; you are all sons of the Most High.’",
    "lines": [
     {
-     "text": "The Most High is a name for God.",
-     "indices": [
-      12,
-      13
-     ]
-    },
-    {
      "text": "God says, \"I have said, You are gods.\"",
      "indices": [
       0,
@@ -259,13 +211,7 @@
    "scripture": "But like mortals you will die, and like rulers you will fall.”",
    "lines": [
     {
-     "text": "Mortals are people who die.",
-     "indices": [
-      2
-     ]
-    },
-    {
-     "text": "God says, \"But like mortals you will die.\"",
+     "text": "God says, \"But like mortals you will die.\" Mortals are people who die.",
      "indices": [
       0,
       1,

@@ -1,0 +1,1890 @@
+{
+ "chapter_code": "2CH29",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1"
+   ],
+   "scripture": "Hezekiah was twenty-five years old when he became king, and he reigned in Jerusalem twenty-nine years. His mother’s name was Abijah, the daughter of Zechariah.",
+   "lines": [
+    {
+     "text": "Hezekiah was twenty-five years old when he became king.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Hezekiah reigned in Jerusalem twenty-nine years.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Hezekiah's mother was named Abijah.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Abijah was the daughter of Zechariah.",
+     "indices": [
+      23,
+      24,
+      25,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2"
+   ],
+   "scripture": "And he did what was right in the eyes of the LORD, just as his father David had done.",
+   "lines": [
+    {
+     "text": "Hezekiah did what was right in the eyes of the LORD.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Hezekiah did just as his father David had done.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "In the first month of the first year of his reign, Hezekiah opened and repaired the doors of the house of the LORD.",
+   "lines": [
+    {
+     "text": "In the first month of the first year of his reign, Hezekiah opened the doors of the house of the LORD.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Hezekiah also repaired those doors.",
+     "indices": [
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "Then he brought in the priests and Levites and gathered them in the square on the east side.",
+   "lines": [
+    {
+     "text": "Then Hezekiah brought in the priests and Levites.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Hezekiah gathered them in the square on the east side.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "“Listen to me, O Levites,” he said. “Consecrate yourselves now and consecrate the house of the LORD, the God of your fathers. Remove from the Holy Place every impurity.",
+   "lines": [
+    {
+     "text": "Hezekiah said, \"Listen to me, O Levites.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Hezekiah said, \"Consecrate yourselves now.\"",
+     "indices": [
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Hezekiah said, \"Consecrate the house of the LORD, the God of your fathers.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Hezekiah said, \"Remove every impurity from the Holy Place.\"",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "For our fathers were unfaithful and did evil in the sight of the LORD our God. They abandoned Him, turned their faces away from the dwelling place of the LORD, and turned their backs on Him.",
+   "lines": [
+    {
+     "text": "Hezekiah said, \"For our fathers were unfaithful and did evil in the sight of the LORD our God.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Hezekiah said, \"They abandoned Him.\"",
+     "indices": [
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Hezekiah said, \"They turned their faces away from the dwelling place of the LORD.\"",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Hezekiah said, \"They turned their backs on Him.\"",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "They also shut the doors of the portico and extinguished the lamps. They did not burn incense or present burnt offerings in the Holy Place of the God of Israel.",
+   "lines": [
+    {
+     "text": "Hezekiah said, \"They also shut the doors of the portico.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Hezekiah said, \"They put out the lamps.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Hezekiah said, \"They did not burn incense or offer burnt offerings in the Holy Place of the God of Israel.\"",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "Therefore, the wrath of the LORD has fallen upon Judah and Jerusalem, and He has made them an object of terror, horror, and mockery, as you can see with your own eyes.",
+   "lines": [
+    {
+     "text": "Hezekiah said, \"Therefore the wrath of the LORD has fallen on Judah and Jerusalem.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Hezekiah said, \"He has made them an object of terror, horror, and mockery.\"",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "Hezekiah said, \"You can see it with your own eyes.\"",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "For behold, this is why our fathers have fallen by the sword, and our sons and daughters and wives are in captivity.",
+   "lines": [
+    {
+     "text": "Hezekiah said, \"Behold, this is why our fathers have fallen by the sword.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Hezekiah said, \"Our sons and daughters and wives are in captivity.\"",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "Now it is in my heart to make a covenant with the LORD, the God of Israel, so that His fierce anger will turn away from us.",
+   "lines": [
+    {
+     "text": "Hezekiah said, \"Now it is in my heart to make a covenant with the LORD, the God of Israel.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Hezekiah said, \"Then His fierce anger will turn away from us.\"",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "Now, my sons, do not be negligent, for the LORD has chosen you to stand before Him, to serve Him, to minister before Him, and to burn incense.”",
+   "lines": [
+    {
+     "text": "Hezekiah said, \"Now, my sons, do not be negligent.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Hezekiah said, \"For the LORD has chosen you to stand before Him and serve Him.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Hezekiah said, \"He chose you to minister before Him and to burn incense.\"",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12",
+    "13",
+    "14"
+   ],
+   "scripture": "Then the Levites set to work: Mahath son of Amasai and Joel son of Azariah from the Kohathites; Kish son of Abdi and Azariah son of Jehallelel from the Merarites; Joah son of Zimmah and Eden son of Joah from the Gershonites; Shimri and Jeuel from the Elizaphanites; Zechariah and Mattaniah from the Asaphites; Jehiel and Shimei from the Hemanites; and Shemaiah and Uzziel from the Jeduthunites.",
+   "lines": [
+    {
+     "text": "Then the Levites set to work.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "From the Kohathites came Mahath son of Amasai and Joel son of Azariah.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "From the Merarites, another Levite family, came Kish son of Abdi and Azariah son of Jehallelel.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "From the Gershonites, a third Levite family, came Joah son of Zimmah and Eden son of Joah.",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    },
+    {
+     "text": "From the Elizaphanites came Shimri and Jeuel.",
+     "indices": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+     ]
+    },
+    {
+     "text": "From the Asaphites came Zechariah and Mattaniah.",
+     "indices": [
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+     ]
+    },
+    {
+     "text": "From the Hemanites came Jehiel and Shimei.",
+     "indices": [
+      54,
+      55,
+      56,
+      57,
+      58,
+      59
+     ]
+    },
+    {
+     "text": "From the Jeduthunites came Shemaiah and Uzziel.",
+     "indices": [
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "When they had assembled their brothers and consecrated themselves, they went in to cleanse the house of the LORD, according to the command of the king by the words of the LORD.",
+   "lines": [
+    {
+     "text": "The Levites gathered their brothers and consecrated themselves.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Then they went in to cleanse the house of the LORD.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "They did it by the command of King Hezekiah, by the words of the LORD.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "So the priests went inside the house of the LORD to cleanse it, and they brought out to the courtyard all the unclean things that they found in the temple of the LORD. Then the Levites took these things and carried them out to the Kidron Valley.",
+   "lines": [
+    {
+     "text": "So the priests went inside the house of the LORD to cleanse it.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "The priests brought out to the courtyard all the unclean things they found in the temple of the LORD.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "Then the Levites took these things and carried them out to the Kidron Valley.",
+     "indices": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17"
+   ],
+   "scripture": "They began the consecration on the first day of the first month, and on the eighth day of the month they reached the portico of the LORD. For eight more days they consecrated the house of the LORD itself, finishing on the sixteenth day of the first month.",
+   "lines": [
+    {
+     "text": "They began the consecration on the first day of the first month.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "On the eighth day of the month they reached the portico of the LORD.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "For eight more days they consecrated the house of the LORD itself.",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+     ]
+    },
+    {
+     "text": "They finished on the sixteenth day of the first month.",
+     "indices": [
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "18"
+   ],
+   "scripture": "Then they went in to King Hezekiah and reported, “We have cleansed the entire house of the LORD, the altar of burnt offering with all its utensils, and the table of the showbread with all its utensils.",
+   "lines": [
+    {
+     "text": "Then the Levites went in to King Hezekiah and reported.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "The Levites said, \"We have cleansed the whole house of the LORD.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "The Levites said, \"We have cleansed the altar of burnt offering with all its utensils.\"",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "The Levites said, \"We have cleansed the table of the showbread with all its utensils.\"",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19"
+   ],
+   "scripture": "Moreover, we have prepared and consecrated all the articles that King Ahaz in his unfaithfulness cast aside during his reign. They are now in front of the altar of the LORD.”",
+   "lines": [
+    {
+     "text": "King Ahaz, in his unfaithfulness, threw aside some articles during his reign.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "The Levites said, \"Moreover, we have prepared and consecrated all the articles King Ahaz threw aside.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "The Levites said, \"They are now in front of the altar of the LORD.\"",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "20"
+   ],
+   "scripture": "Early the next morning King Hezekiah gathered the city officials and went up to the house of the LORD.",
+   "lines": [
+    {
+     "text": "Early the next morning King Hezekiah gathered the city officials.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "They went up to the house of the LORD.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "21"
+   ],
+   "scripture": "They brought seven bulls, seven rams, seven lambs, and seven male goats as a sin offering for the kingdom, for the sanctuary, and for Judah. And the king commanded the priests, the descendants of Aaron, to offer them on the altar of the LORD.",
+   "lines": [
+    {
+     "text": "They brought seven bulls, seven rams, seven lambs, and seven male goats.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "These were a sin offering for the kingdom, the sanctuary, and Judah, a sin offering being an animal offered to God for sin.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "King Hezekiah commanded the priests, the descendants of Aaron, to offer them on the altar of the LORD.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "22"
+   ],
+   "scripture": "So they slaughtered the bulls, and the priests took the blood and sprinkled it on the altar. They slaughtered the rams and sprinkled the blood on the altar. And they slaughtered the lambs and sprinkled the blood on the altar.",
+   "lines": [
+    {
+     "text": "So they killed the bulls.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "The priests took the blood and sprinkled it on the altar.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "They killed the rams and sprinkled the blood on the altar.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "They killed the lambs and sprinkled the blood on the altar.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "23"
+   ],
+   "scripture": "Then they brought the goats for the sin offering before the king and the assembly, who laid their hands on them.",
+   "lines": [
+    {
+     "text": "Then they brought the goats for the sin offering before the king and the assembly.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "The king and the assembly laid their hands on the goats.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "24"
+   ],
+   "scripture": "And the priests slaughtered the goats and put their blood on the altar for a sin offering, to make atonement for all Israel, because the king had ordered the burnt offering and the sin offering for all Israel.",
+   "lines": [
+    {
+     "text": "The priests killed the goats.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The priests put the goats' blood on the altar for a sin offering.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "It was to make atonement for all Israel, atonement meaning making things right between people and God.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "This was because King Hezekiah had ordered the burnt offering and the sin offering for all Israel.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "25"
+   ],
+   "scripture": "Hezekiah stationed the Levites in the house of the LORD with cymbals, harps, and lyres according to the command of David, of Gad the king’s seer, and of Nathan the prophet. For the command had come from the LORD through His prophets.",
+   "lines": [
+    {
+     "text": "Hezekiah placed the Levites in the house of the LORD with cymbals, harps, and lyres.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Hezekiah did this by the command of David, of Gad the king's seer, and of Nathan the prophet.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "For the command had come from the LORD through His prophets.",
+     "indices": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "26"
+   ],
+   "scripture": "The Levites stood with the instruments of David, and the priests with the trumpets.",
+   "lines": [
+    {
+     "text": "The Levites stood with the instruments of David.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "The priests stood with the trumpets.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "27"
+   ],
+   "scripture": "And Hezekiah ordered that the burnt offering be sacrificed on the altar. When the burnt offering began, the song of the LORD and the trumpets began as well, accompanied by the instruments of David king of Israel.",
+   "lines": [
+    {
+     "text": "Hezekiah ordered that the burnt offering be sacrificed on the altar.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "When the burnt offering began, the song of the LORD and the trumpets began as well.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "The instruments of David king of Israel played along.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "28"
+   ],
+   "scripture": "The whole assembly was worshiping, the singers were singing, and the trumpeters were playing. All this continued until the burnt offering was completed.",
+   "lines": [
+    {
+     "text": "The whole assembly was worshiping.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "The singers were singing.",
+     "indices": [
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "The trumpeters were playing.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "All this went on until the burnt offering was finished.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "29"
+   ],
+   "scripture": "When the offerings were completed, the king and all those present with him bowed down and worshiped.",
+   "lines": [
+    {
+     "text": "When the offerings were finished, the king and all who were with him bowed down.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Then the king and all those with him worshiped.",
+     "indices": [
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "30"
+   ],
+   "scripture": "Then King Hezekiah and his officials ordered the Levites to sing praises to the LORD in the words of David and of Asaph the seer. So they sang praises with gladness and bowed their heads and worshiped.",
+   "lines": [
+    {
+     "text": "Then King Hezekiah and his officials ordered the Levites to sing praises to the LORD in the words of David and of Asaph the seer.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "So the Levites sang praises with gladness.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "The Levites bowed their heads and worshiped.",
+     "indices": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "31"
+   ],
+   "scripture": "Then Hezekiah said, “Now that you have consecrated yourselves to the LORD, come near and bring sacrifices and thank offerings to the house of the LORD.” So the assembly brought sacrifices and thank offerings, and all whose hearts were willing brought burnt offerings.",
+   "lines": [
+    {
+     "text": "Then Hezekiah said, \"Now you have consecrated yourselves to the LORD.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Hezekiah said, \"Come near and bring sacrifices and thank offerings to the house of the LORD.\" Thank offerings are gifts to thank God.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "So the assembly brought sacrifices and thank offerings.",
+     "indices": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "All whose hearts were willing brought burnt offerings.",
+     "indices": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "32"
+   ],
+   "scripture": "The number of burnt offerings the assembly brought was seventy bulls, a hundred rams, and two hundred lambs; all these were for a burnt offering to the LORD.",
+   "lines": [
+    {
+     "text": "The assembly brought seventy bulls as burnt offerings.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "The assembly brought a hundred rams.",
+     "indices": [
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "The assembly brought two hundred lambs.",
+     "indices": [
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "All these were for a burnt offering to the LORD.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "33"
+   ],
+   "scripture": "And the consecrated offerings were six hundred bulls and three thousand sheep.",
+   "lines": [
+    {
+     "text": "The consecrated offerings were six hundred bulls.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "The consecrated offerings were also three thousand sheep.",
+     "indices": [
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "34"
+   ],
+   "scripture": "However, since there were not enough priests to skin all the burnt offerings, their Levite brothers helped them until the work was finished and until the priests had been consecrated. For the Levites had been more diligent in consecrating themselves than the priests had been.",
+   "lines": [
+    {
+     "text": "However, there were not enough priests to skin all the burnt offerings.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "So their Levite brothers helped the priests.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "The Levites helped until the work was finished and until the priests had been consecrated.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "For the Levites had been more diligent in consecrating themselves than the priests had been.",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "35"
+   ],
+   "scripture": "Furthermore, the burnt offerings were abundant, along with the fat of the peace offerings and the drink offerings for the burnt offerings. So the service of the house of the LORD was established.",
+   "lines": [
+    {
+     "text": "Furthermore, there were many burnt offerings.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "There was also the fat of the peace offerings.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "There were the drink offerings for the burnt offerings, drink offerings being wine poured out to God.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "So the service of the house of the LORD was set in order again.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "36"
+   ],
+   "scripture": "Then Hezekiah and all the people rejoiced at what God had prepared for the people, because everything had been accomplished so quickly.",
+   "lines": [
+    {
+     "text": "Then Hezekiah and all the people rejoiced at what God had prepared for the people.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "They rejoiced because everything had been done so quickly.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  }
+ ]
+}

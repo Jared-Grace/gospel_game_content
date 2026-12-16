@@ -8,7 +8,7 @@
    "scripture": "A song of ascents.",
    "lines": [
     {
-     "text": "This is a song of ascents, a song sung going up to Jerusalem.",
+     "text": "This is a song of ascents.",
      "indices": [
       0,
       1,
@@ -25,15 +25,6 @@
    ],
    "scripture": "Many a time they have persecuted me from my youth— let Israel now declare— many a time they have persecuted me from my youth, but they have not prevailed against me.",
    "lines": [
-    {
-     "text": "Let Israel now say this.",
-     "indices": [
-      10,
-      11,
-      12,
-      13
-     ]
-    },
     {
      "text": "Many times enemies have persecuted Israel since its youth.",
      "indices": [
@@ -60,7 +51,7 @@
      ]
     },
     {
-     "text": "But they have not prevailed, not won, against Israel.",
+     "text": "But they have not prevailed against Israel.",
      "indices": [
       24,
       25,
@@ -69,6 +60,15 @@
       28,
       29,
       30
+     ]
+    },
+    {
+     "text": "Let Israel now declare all this.",
+     "indices": [
+      10,
+      11,
+      12,
+      13
      ]
     }
    ]
@@ -91,7 +91,7 @@
      ]
     },
     {
-     "text": "They made their furrows, their cuts, long.",
+     "text": "They made their furrows long.",
      "indices": [
       6,
       7,
@@ -189,15 +189,7 @@
      ]
     },
     {
-     "text": "A reaper cuts grain, and a binder ties it into sheaves, into bundles.",
-     "indices": [
-      21,
-      27,
-      29
-     ]
-    },
-    {
-     "text": "That grass cannot fill the hands of the reaper or the arms of the binder.",
+     "text": "That grass cannot fill the hands of the reaper, who cuts grain, or the arms of the binder, who ties sheaves.",
      "indices": [
       14,
       15,

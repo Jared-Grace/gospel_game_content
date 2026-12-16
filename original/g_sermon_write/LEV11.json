@@ -1,0 +1,1926 @@
+{
+ "chapter_code": "LEV11",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1",
+    "2",
+    "3"
+   ],
+   "scripture": "The LORD spoke again to Moses and Aaron, telling them, “Say to the Israelites, ‘Of all the beasts of the earth, these ones you may eat: You may eat any animal that has a split hoof completely divided and that chews the cud.",
+   "lines": [
+    {
+     "text": "The LORD spoke again to Moses and Aaron.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "The LORD said, \"Say to the Israelites what beasts of the earth you may eat.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "Some animals have a split hoof, completely divided in two.",
+     "indices": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    },
+    {
+     "text": "Some animals chew the cud, bringing food up from the stomach to chew again.",
+     "indices": [
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    },
+    {
+     "text": "You may eat any animal that has a split hoof and chews the cud.",
+     "indices": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "But of those that only chew the cud or only have a divided hoof, you are not to eat the following: The camel, though it chews the cud, does not have a divided hoof; it is unclean for you.",
+   "lines": [
+    {
+     "text": "Some animals only chew the cud.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Some animals only have a divided hoof.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "You are not to eat the following ones.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "The camel chews the cud.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "But the camel does not have a divided hoof.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "The camel is unclean for you.",
+     "indices": [
+      34,
+      35,
+      36,
+      37,
+      38
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "The rock badger, though it chews the cud, does not have a divided hoof; it is unclean for you.",
+   "lines": [
+    {
+     "text": "The rock badger, a small furry animal that lives among rocks, chews the cud.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "But the rock badger does not have a divided hoof.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "The rock badger is unclean for you.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "The rabbit, though it chews the cud, does not have a divided hoof; it is unclean for you.",
+   "lines": [
+    {
+     "text": "The rabbit chews the cud.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "But the rabbit does not have a divided hoof.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "The rabbit is unclean for you.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "And the pig, though it has a split hoof completely divided, does not chew the cud; it is unclean for you.",
+   "lines": [
+    {
+     "text": "The pig has a split hoof, completely divided.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "But the pig does not chew the cud.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "The pig is unclean for you.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "You must not eat their meat or touch their carcasses; they are unclean for you.",
+   "lines": [
+    {
+     "text": "You must not eat their meat.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "You must not touch their carcasses.",
+     "indices": [
+      0,
+      1,
+      2,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "They are unclean for you.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "Of all the creatures that live in the water, whether in the seas or in the streams, you may eat anything with fins and scales.",
+   "lines": [
+    {
+     "text": "Some creatures live in the water, in the seas or in the streams.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "You may eat anything with fins and scales.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "But the following among all the teeming life and creatures in the water are detestable to you: everything in the seas or streams that does not have fins and scales.",
+   "lines": [
+    {
+     "text": "There is teeming life in the water, swarming in great numbers.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Some things in the seas or streams do not have fins and scales.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Those are detestable to you.",
+     "indices": [
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "They shall be an abomination to you; you must not eat their meat, and you must detest their carcasses.",
+   "lines": [
+    {
+     "text": "They shall be an abomination to you.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "You must not eat their meat.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "You must detest their carcasses.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "Everything in the water that does not have fins and scales shall be detestable to you.",
+   "lines": [
+    {
+     "text": "Everything in the water that does not have fins and scales shall be detestable to you.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19"
+   ],
+   "scripture": "Additionally, you are to detest the following birds, and they must not be eaten because they are detestable: the eagle, the bearded vulture, the black vulture, the kite, any kind of falcon, any kind of raven, the ostrich, the screech owl, the gull, any kind of hawk, the little owl, the cormorant, the great owl, the white owl, the desert owl, the osprey, the stork, any kind of heron, the hoopoe, and the bat.",
+   "lines": [
+    {
+     "text": "Additionally, you are to detest the following birds.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "They must not be eaten because they are detestable.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Do not eat the eagle.",
+     "indices": [
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Do not eat the bearded vulture, a large bird that eats dead animals.",
+     "indices": [
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Do not eat the black vulture.",
+     "indices": [
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "Do not eat the kite, a kind of hunting bird.",
+     "indices": [
+      26,
+      27
+     ]
+    },
+    {
+     "text": "Do not eat any kind of falcon.",
+     "indices": [
+      28,
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "text": "Do not eat any kind of raven.",
+     "indices": [
+      32,
+      33,
+      34,
+      35
+     ]
+    },
+    {
+     "text": "Do not eat the ostrich.",
+     "indices": [
+      36,
+      37
+     ]
+    },
+    {
+     "text": "Do not eat the screech owl.",
+     "indices": [
+      38,
+      39,
+      40
+     ]
+    },
+    {
+     "text": "Do not eat the gull.",
+     "indices": [
+      41,
+      42
+     ]
+    },
+    {
+     "text": "Do not eat any kind of hawk.",
+     "indices": [
+      43,
+      44,
+      45,
+      46
+     ]
+    },
+    {
+     "text": "Do not eat the little owl.",
+     "indices": [
+      47,
+      48,
+      49
+     ]
+    },
+    {
+     "text": "Do not eat the cormorant, a bird that dives for fish.",
+     "indices": [
+      50,
+      51
+     ]
+    },
+    {
+     "text": "Do not eat the great owl.",
+     "indices": [
+      52,
+      53,
+      54
+     ]
+    },
+    {
+     "text": "Do not eat the white owl.",
+     "indices": [
+      55,
+      56,
+      57
+     ]
+    },
+    {
+     "text": "Do not eat the desert owl.",
+     "indices": [
+      58,
+      59,
+      60
+     ]
+    },
+    {
+     "text": "Do not eat the osprey, a bird that catches fish.",
+     "indices": [
+      61,
+      62
+     ]
+    },
+    {
+     "text": "Do not eat the stork.",
+     "indices": [
+      63,
+      64
+     ]
+    },
+    {
+     "text": "Do not eat any kind of heron.",
+     "indices": [
+      65,
+      66,
+      67,
+      68
+     ]
+    },
+    {
+     "text": "Do not eat the hoopoe, a bird with a crest of feathers on its head.",
+     "indices": [
+      69,
+      70
+     ]
+    },
+    {
+     "text": "Do not eat the bat.",
+     "indices": [
+      71,
+      72,
+      73
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "20"
+   ],
+   "scripture": "All flying insects that walk on all fours are detestable to you.",
+   "lines": [
+    {
+     "text": "All flying insects that walk on all fours are detestable to you.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "21"
+   ],
+   "scripture": "However, you may eat the following kinds of flying insects that walk on all fours: those having jointed legs above their feet for hopping on the ground.",
+   "lines": [
+    {
+     "text": "However, you may eat some kinds of flying insects that walk on all fours.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "You may eat those having jointed legs above their feet for hopping on the ground.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "22"
+   ],
+   "scripture": "Of these you may eat any kind of locust, katydid, cricket, or grasshopper.",
+   "lines": [
+    {
+     "text": "Of these you may eat any kind of locust, a kind of grasshopper.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "You may eat any kind of katydid, an insect like a grasshopper.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "You may eat any kind of cricket.",
+     "indices": [
+      10
+     ]
+    },
+    {
+     "text": "You may eat any kind of grasshopper.",
+     "indices": [
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "23"
+   ],
+   "scripture": "All other flying insects that have four legs are detestable to you.",
+   "lines": [
+    {
+     "text": "All other flying insects that have four legs are detestable to you.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "24",
+    "25"
+   ],
+   "scripture": "These creatures will make you unclean. Whoever touches their carcasses will be unclean until evening, and whoever picks up one of their carcasses must wash his clothes, and he will be unclean until evening.",
+   "lines": [
+    {
+     "text": "These creatures will make you unclean.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Whoever touches their carcasses will be unclean until evening.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Whoever picks up one of their carcasses must wash his clothes.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "He will be unclean until evening.",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "26"
+   ],
+   "scripture": "Every animal with hooves not completely divided or that does not chew the cud is unclean for you. Whoever touches any of them will be unclean.",
+   "lines": [
+    {
+     "text": "Some animals have hooves not completely divided.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Some animals do not chew the cud.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Each of these is unclean for you.",
+     "indices": [
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Whoever touches any of them will be unclean.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "27",
+    "28"
+   ],
+   "scripture": "All the four-footed animals that walk on their paws are unclean for you; whoever touches their carcasses will be unclean until evening, and anyone who picks up a carcass must wash his clothes, and he will be unclean until evening. They are unclean for you.",
+   "lines": [
+    {
+     "text": "All four-footed animals that walk on their paws are unclean for you.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Whoever touches their carcasses will be unclean until evening.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Anyone who picks up a carcass must wash his clothes.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "He will be unclean until evening.",
+     "indices": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+     ]
+    },
+    {
+     "text": "They are unclean for you.",
+     "indices": [
+      41,
+      42,
+      43,
+      44,
+      45
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "29",
+    "30"
+   ],
+   "scripture": "The following creatures that move along the ground are unclean for you: the mole, the mouse, any kind of great lizard, the gecko, the monitor lizard, the common lizard, the skink, and the chameleon.",
+   "lines": [
+    {
+     "text": "Some creatures that move along the ground are unclean for you.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "The mole, a small animal that digs underground, is unclean.",
+     "indices": [
+      12,
+      13
+     ]
+    },
+    {
+     "text": "The mouse is unclean.",
+     "indices": [
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Any kind of great lizard is unclean.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "The gecko, a small lizard, is unclean.",
+     "indices": [
+      21,
+      22
+     ]
+    },
+    {
+     "text": "The monitor lizard is unclean.",
+     "indices": [
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "The common lizard is unclean.",
+     "indices": [
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "The skink, another kind of lizard, is unclean.",
+     "indices": [
+      29,
+      30
+     ]
+    },
+    {
+     "text": "The chameleon, a lizard that can change color, is unclean.",
+     "indices": [
+      31,
+      32,
+      33
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "31"
+   ],
+   "scripture": "These animals are unclean for you among all the crawling creatures. Whoever touches them when they are dead shall be unclean until evening.",
+   "lines": [
+    {
+     "text": "These animals are unclean for you among all the crawling creatures.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Whoever touches them when they are dead shall be unclean until evening.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "32"
+   ],
+   "scripture": "When one of them dies and falls on something, that article becomes unclean; any article of wood, clothing, leather, sackcloth, or any implement used for work must be rinsed with water and will remain unclean until evening; then it will be clean.",
+   "lines": [
+    {
+     "text": "One of them may die and fall on something.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "That article, that thing, becomes unclean.",
+     "indices": [
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "It may be an article of wood, clothing, leather or sackcloth, a rough cloth.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "It may be any implement, any tool, used for work.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "It must be rinsed with water.",
+     "indices": [
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "It will remain unclean until evening.",
+     "indices": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "text": "Then it will be clean.",
+     "indices": [
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "33"
+   ],
+   "scripture": "If any of them falls into a clay pot, everything in it will be unclean; you must break the pot.",
+   "lines": [
+    {
+     "text": "One of them may fall into a clay pot.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Then everything in it will be unclean.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "You must break the pot.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "34"
+   ],
+   "scripture": "Any food coming into contact with water from that pot will be unclean, and any drink in such a container will be unclean.",
+   "lines": [
+    {
+     "text": "Any food that touches water from that pot will be unclean.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Any drink in such a container will be unclean.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "35"
+   ],
+   "scripture": "Anything upon which one of their carcasses falls will be unclean. If it is an oven or cooking pot, it must be smashed; it is unclean and will remain unclean for you.",
+   "lines": [
+    {
+     "text": "Anything that one of their carcasses falls on will be unclean.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "It may be an oven or cooking pot.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Then it must be smashed.",
+     "indices": [
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "It is unclean and will remain unclean for you.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "36"
+   ],
+   "scripture": "Nevertheless, a spring or cistern containing water will remain clean, but one who touches a carcass in it will be unclean.",
+   "lines": [
+    {
+     "text": "Nevertheless, a spring, where water comes out of the ground, will remain clean.",
+     "indices": [
+      0,
+      1,
+      2,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "A cistern, a pit dug to hold water, will remain clean too.",
+     "indices": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "But one who touches a carcass in it will be unclean.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "37",
+    "38"
+   ],
+   "scripture": "If a carcass falls on any seed for sowing, the seed is clean; but if water has been put on the seed and a carcass falls on it, it is unclean for you.",
+   "lines": [
+    {
+     "text": "A carcass may fall on seed for sowing, for planting.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Then the seed is clean.",
+     "indices": [
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "But water may have been put on the seed.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Then if a carcass falls on it, it is unclean for you.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "39"
+   ],
+   "scripture": "If an animal that you may eat dies, anyone who touches the carcass will be unclean until evening.",
+   "lines": [
+    {
+     "text": "An animal that you may eat may die.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Then anyone who touches the carcass will be unclean until evening.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "40"
+   ],
+   "scripture": "Whoever eats from the carcass must wash his clothes and will be unclean until evening, and anyone who picks up the carcass must wash his clothes and will be unclean until evening.",
+   "lines": [
+    {
+     "text": "Whoever eats from the carcass must wash his clothes.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "He will be unclean until evening.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Anyone who picks up the carcass must wash his clothes.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "He will be unclean until evening.",
+     "indices": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "41"
+   ],
+   "scripture": "Every creature that moves along the ground is detestable; it must not be eaten.",
+   "lines": [
+    {
+     "text": "Every creature that moves along the ground is detestable.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "It must not be eaten.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "42"
+   ],
+   "scripture": "Do not eat any creature that moves along the ground, whether it crawls on its belly or walks on four or more feet; for such creatures are detestable.",
+   "lines": [
+    {
+     "text": "Do not eat any creature that moves along the ground.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "This holds whether it crawls on its belly.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "This holds whether it walks on four or more feet.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "For such creatures are detestable.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "43"
+   ],
+   "scripture": "Do not defile yourselves by any crawling creature; do not become unclean or defiled by them.",
+   "lines": [
+    {
+     "text": "Do not defile yourselves, or make yourselves unclean, by any crawling creature.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Do not become unclean or defiled by them.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "44"
+   ],
+   "scripture": "For I am the LORD your God; consecrate yourselves, therefore, and be holy, because I am holy. You must not defile yourselves by any creature that crawls along the ground.",
+   "lines": [
+    {
+     "text": "The LORD said, \"I am the LORD your God.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "The LORD said, \"Consecrate yourselves, therefore, and be holy.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "The LORD said, \"I am holy.\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "You must not defile yourselves by any creature that crawls along the ground.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "45"
+   ],
+   "scripture": "For I am the LORD, who brought you up out of the land of Egypt so that I would be your God; therefore be holy, because I am holy.",
+   "lines": [
+    {
+     "text": "The LORD said, \"I am the LORD.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "The LORD brought the Israelites up out of the land of Egypt, a land in Africa.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "The LORD did this so that He would be their God.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "The LORD said, \"Therefore be holy, because I am holy.\"",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "46"
+   ],
+   "scripture": "This is the law regarding animals, birds, all living creatures that move in the water, and all creatures that crawl along the ground.",
+   "lines": [
+    {
+     "text": "This is the law about animals.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "It is the law about birds.",
+     "indices": [
+      6
+     ]
+    },
+    {
+     "text": "It is the law about all living creatures that move in the water.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "It is the law about all creatures that crawl along the ground.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "47"
+   ],
+   "scripture": "You must distinguish between the unclean and the clean, between animals that may be eaten and those that may not.’ ”",
+   "lines": [
+    {
+     "text": "You must distinguish between the unclean and the clean.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "You must distinguish between animals that may be eaten and those that may not.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  }
+ ]
+}

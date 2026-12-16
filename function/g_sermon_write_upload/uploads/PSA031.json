@@ -17,7 +17,7 @@
      ]
     },
     {
-     "text": "It was given to the choirmaster, the leader of the singers.",
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
@@ -76,7 +76,7 @@
    "scripture": "Incline Your ear to me; come quickly to my rescue. Be my rock of refuge, the stronghold of my deliverance.",
    "lines": [
     {
-     "text": "David asks the LORD to incline His ear to him, to listen.",
+     "text": "David asks the LORD to incline His ear to him.",
      "indices": [
       0,
       1,
@@ -106,7 +106,7 @@
      ]
     },
     {
-     "text": "David asks the LORD to be the stronghold, the strong place, of his deliverance.",
+     "text": "David asks the LORD to be the stronghold of his deliverance.",
      "indices": [
       15,
       16,
@@ -216,7 +216,7 @@
      ]
     },
     {
-     "text": "The LORD has redeemed David, bought him back.",
+     "text": "The LORD has redeemed David.",
      "indices": [
       7,
       8,
@@ -243,13 +243,7 @@
    "scripture": "I hate those who cling to worthless idols, but in the LORD I trust.",
    "lines": [
     {
-     "text": "Idols are false gods made by people.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "David hates those who cling to worthless idols.",
+     "text": "David hates those who cling to worthless idols, statues people worship as gods.",
      "indices": [
       0,
       1,
@@ -296,7 +290,7 @@
      ]
     },
     {
-     "text": "The LORD has seen David's affliction, his suffering.",
+     "text": "The LORD has seen David's affliction.",
      "indices": [
       10,
       11,
@@ -362,7 +356,7 @@
    "scripture": "Be merciful to me, O LORD, for I am in distress; my eyes fail from sorrow, my soul and body as well.",
    "lines": [
     {
-     "text": "David is in distress, in trouble.",
+     "text": "David is in distress.",
      "indices": [
       6,
       7,
@@ -412,7 +406,7 @@
    "scripture": "For my life is consumed with grief and my years with groaning; my iniquity has drained my strength, and my bones are wasting away.",
    "lines": [
     {
-     "text": "David's life is consumed, used up, with grief.",
+     "text": "David's life is consumed with grief.",
      "indices": [
       0,
       1,
@@ -431,12 +425,6 @@
       9,
       10,
       11
-     ]
-    },
-    {
-     "text": "David has iniquity, sin.",
-     "indices": [
-      13
      ]
     },
     {
@@ -494,7 +482,7 @@
      ]
     },
     {
-     "text": "David's friends dread him; they fear him.",
+     "text": "David is dreaded by his friends.",
      "indices": [
       14,
       15,
@@ -560,12 +548,6 @@
    ],
    "scripture": "For I hear the slander of many; there is terror on every side. They conspire against me and plot to take my life.",
    "lines": [
-    {
-     "text": "Slander is lies told to hurt someone's name.",
-     "indices": [
-      4
-     ]
-    },
     {
      "text": "David hears the slander of many.",
      "indices": [
@@ -670,7 +652,7 @@
      ]
     },
     {
-     "text": "David asks the LORD to deliver him from those who pursue, chase, him.",
+     "text": "David asks the LORD to deliver him from those who pursue him.",
      "indices": [
       11,
       12,
@@ -762,12 +744,6 @@
      ]
     },
     {
-     "text": "Sheol is the place of the dead.",
-     "indices": [
-      25
-     ]
-    },
-    {
      "text": "David asks that the wicked lie silent in Sheol.",
      "indices": [
       20,
@@ -800,7 +776,7 @@
      ]
     },
     {
-     "text": "Those lips are full of pride and contempt, scorn.",
+     "text": "Those lips are full of pride and contempt.",
      "indices": [
       13,
       14,
@@ -948,16 +924,7 @@
      ]
     },
     {
-     "text": "A city under siege is surrounded by an enemy army.",
-     "indices": [
-      13,
-      14,
-      15,
-      16
-     ]
-    },
-    {
-     "text": "The LORD has shown David His loving devotion in a city under siege.",
+     "text": "The LORD has shown David His loving devotion in a city under siege, surrounded by an enemy army.",
      "indices": [
       4,
       5,
@@ -1037,12 +1004,6 @@
    "scripture": "Love the LORD, all His saints. The LORD preserves the faithful, but fully repays the arrogant.",
    "lines": [
     {
-     "text": "Saints are God's holy people.",
-     "indices": [
-      5
-     ]
-    },
-    {
      "text": "Love the LORD, all His saints.",
      "indices": [
       0,
@@ -1064,7 +1025,7 @@
      ]
     },
     {
-     "text": "The LORD fully repays the arrogant, the proud.",
+     "text": "The LORD fully repays the arrogant.",
      "indices": [
       11,
       12,
@@ -1101,7 +1062,7 @@
      ]
     },
     {
-     "text": "Be courageous, brave, all you who hope in the LORD.",
+     "text": "Be courageous, all you who hope in the LORD.",
      "indices": [
       2,
       3

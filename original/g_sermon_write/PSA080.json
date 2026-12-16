@@ -8,12 +8,6 @@
    "scripture": "For the choirmaster. To the tune of “The Lilies of the Covenant.” A Psalm of Asaph.",
    "lines": [
     {
-     "text": "A choirmaster is the leader of the singers.",
-     "indices": [
-      2
-     ]
-    },
-    {
      "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
@@ -54,19 +48,14 @@
    "scripture": "Hear us, O Shepherd of Israel, who leads Joseph like a flock; You who sit enthroned between the cherubim, shine forth before Ephraim, Benjamin, and Manasseh. Rally Your mighty power and come to save us.",
    "lines": [
     {
-     "text": "God is the Shepherd of Israel.",
+     "text": "Asaph asked God, the Shepherd of Israel, to hear us.",
      "indices": [
+      0,
+      1,
       2,
       3,
       4,
       5
-     ]
-    },
-    {
-     "text": "Asaph asked God to hear us.",
-     "indices": [
-      0,
-      1
      ]
     },
     {
@@ -81,12 +70,6 @@
      ]
     },
     {
-     "text": "Cherubim are mighty angels.",
-     "indices": [
-      18
-     ]
-    },
-    {
      "text": "God sits enthroned between the cherubim.",
      "indices": [
       12,
@@ -96,14 +79,6 @@
       16,
       17,
       18
-     ]
-    },
-    {
-     "text": "Ephraim, Benjamin, and Manasseh are tribes of Israel.",
-     "indices": [
-      22,
-      23,
-      25
      ]
     },
     {
@@ -146,12 +121,6 @@
    "scripture": "Restore us, O God, and cause Your face to shine upon us, that we may be saved.",
    "lines": [
     {
-     "text": "To restore is to make new again.",
-     "indices": [
-      0
-     ]
-    },
-    {
      "text": "Asaph asked God to restore us.",
      "indices": [
       0,
@@ -191,18 +160,6 @@
    ],
    "scripture": "O LORD God of Hosts, how long will Your anger smolder against the prayers of Your people?",
    "lines": [
-    {
-     "text": "Hosts are armies, the armies of heaven.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "To smolder is to burn slowly with smoke.",
-     "indices": [
-      10
-     ]
-    },
     {
      "text": "Asaph asked the LORD God of Hosts how long His anger will smolder.",
      "indices": [
@@ -275,12 +232,6 @@
    "scripture": "You make us contend with our neighbors; our enemies mock us.",
    "lines": [
     {
-     "text": "To contend is to fight or argue.",
-     "indices": [
-      3
-     ]
-    },
-    {
      "text": "God makes us contend with our neighbors.",
      "indices": [
       0,
@@ -351,12 +302,6 @@
    ],
    "scripture": "You uprooted a vine from Egypt; You drove out the nations and transplanted it.",
    "lines": [
-    {
-     "text": "A vine is a plant that grows grapes.",
-     "indices": [
-      3
-     ]
-    },
     {
      "text": "God uprooted a vine from Egypt.",
      "indices": [
@@ -445,12 +390,6 @@
      ]
     },
     {
-     "text": "Cedars are tall, strong trees.",
-     "indices": [
-      10
-     ]
-    },
-    {
      "text": "The mighty cedars were covered with its branches.",
      "indices": [
       7,
@@ -484,13 +423,7 @@
      ]
     },
     {
-     "text": "Shoots are new young branches.",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "The vine sent its shoots toward the River.",
+     "text": "The vine sent its shoots, its new young branches, toward the River.",
      "indices": [
       8,
       9,
@@ -543,13 +476,7 @@
    "scripture": "The boar from the forest ravages it, and the creatures of the field feed upon it.",
    "lines": [
     {
-     "text": "A boar is a wild pig.",
-     "indices": [
-      1
-     ]
-    },
-    {
-     "text": "The boar from the forest ravages, tears up, the vine.",
+     "text": "The boar, the wild pig, from the forest ravages, tears up, the vine.",
      "indices": [
       0,
       1,
@@ -584,7 +511,7 @@
    "scripture": "Return, O God of Hosts, we pray! Look down from heaven and see! Attend to this vine— the root Your right hand has planted, the son You have raised up for Yourself.",
    "lines": [
     {
-     "text": "We pray to the God of Hosts to return!",
+     "text": "Asaph prayed for the God of Hosts to return!",
      "indices": [
       0,
       1,
@@ -662,13 +589,7 @@
      ]
     },
     {
-     "text": "God's countenance is His face.",
-     "indices": [
-      15
-     ]
-    },
-    {
-     "text": "They perish at the rebuke of God's countenance.",
+     "text": "They perish at the rebuke of God's countenance, His face.",
      "indices": [
       8,
       9,
@@ -705,8 +626,9 @@
      ]
     },
     {
-     "text": "God has raised up the son of man for Himself.",
+     "text": "Asaph asked that God's hand be on the son of man He has raised up for Himself.",
      "indices": [
+      11,
       12,
       13,
       14,
@@ -717,16 +639,6 @@
       19,
       20,
       21
-     ]
-    },
-    {
-     "text": "Asaph asked that God's hand be on the son of man.",
-     "indices": [
-      11,
-      12,
-      13,
-      14,
-      15
      ]
     }
    ]
@@ -751,7 +663,7 @@
      ]
     },
     {
-     "text": "Asaph asked God to revive us, to make us live again.",
+     "text": "Asaph asked God to revive us.",
      "indices": [
       8,
       9

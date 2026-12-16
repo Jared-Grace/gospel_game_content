@@ -42,13 +42,7 @@
    "scripture": "Praise the LORD with the harp; make music to Him with ten strings.",
    "lines": [
     {
-     "text": "A harp is a musical instrument with strings.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "Praise the LORD with the harp.",
+     "text": "Praise the LORD with the harp, a musical instrument with strings.",
      "indices": [
       0,
       1,
@@ -266,7 +260,7 @@
      ]
     },
     {
-     "text": "Let all the people of the world revere, honor, the LORD.",
+     "text": "Let all the people of the world revere the LORD.",
      "indices": [
       7,
       8,
@@ -353,7 +347,7 @@
    "scripture": "The counsel of the LORD stands forever, the purposes of His heart to all generations.",
    "lines": [
     {
-     "text": "The counsel, the plan, of the LORD stands forever.",
+     "text": "The counsel of the LORD stands forever.",
      "indices": [
       0,
       1,
@@ -400,12 +394,6 @@
      ]
     },
     {
-     "text": "An inheritance is what belongs to someone as their own.",
-     "indices": [
-      16
-     ]
-    },
-    {
      "text": "Blessed are the people the LORD has chosen as His inheritance.",
      "indices": [
       9,
@@ -438,7 +426,7 @@
      ]
     },
     {
-     "text": "The LORD sees all the sons of men, all people.",
+     "text": "The LORD sees all the sons of men.",
      "indices": [
       6,
       7,
@@ -634,13 +622,7 @@
      ]
     },
     {
-     "text": "A famine is a time with no food.",
-     "indices": [
-      31
-     ]
-    },
-    {
-     "text": "The LORD keeps them alive in famine.",
+     "text": "The LORD keeps them alive in famine, a time with no food.",
      "indices": [
       26,
       27,

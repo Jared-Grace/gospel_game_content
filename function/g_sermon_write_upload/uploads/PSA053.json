@@ -8,7 +8,7 @@
    "scripture": "For the choirmaster. According to Mahalath. A Maskil of David.",
    "lines": [
     {
-     "text": "This psalm is a Maskil of David, a song that teaches.",
+     "text": "This psalm is a Maskil of David.",
      "indices": [
       6,
       7,
@@ -17,7 +17,7 @@
      ]
     },
     {
-     "text": "It was given to the choirmaster, the leader of the singers.",
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
@@ -56,17 +56,11 @@
      ]
     },
     {
-     "text": "Fools are corrupt, rotten.",
+     "text": "Fools are corrupt.",
      "indices": [
       10,
       11,
       12
-     ]
-    },
-    {
-     "text": "Vile means disgusting.",
-     "indices": [
-      16
      ]
     },
     {
@@ -183,14 +177,6 @@
    "scripture": "Will the workers of iniquity never learn? They devour my people like bread; they refuse to call upon God.",
    "lines": [
     {
-     "text": "Workers of iniquity are those who do evil.",
-     "indices": [
-      2,
-      3,
-      4
-     ]
-    },
-    {
      "text": "David asks, \"Will the workers of iniquity never learn?\"",
      "indices": [
       0,
@@ -203,7 +189,7 @@
      ]
     },
     {
-     "text": "They devour, eat up, God's people like bread.",
+     "text": "They devour God's people like bread.",
      "indices": [
       7,
       8,
@@ -233,7 +219,7 @@
    "scripture": "There they are, overwhelmed with dread, where there was nothing to fear. For God has scattered the bones of those who besieged you. You put them to shame, for God has despised them.",
    "lines": [
     {
-     "text": "There they are, overwhelmed with dread, great fear.",
+     "text": "There they are, overwhelmed with dread.",
      "indices": [
       0,
       1,
@@ -252,12 +238,6 @@
       9,
       10,
       11
-     ]
-    },
-    {
-     "text": "To besiege a city is to surround it with an army.",
-     "indices": [
-      21
      ]
     },
     {
@@ -287,7 +267,7 @@
      ]
     },
     {
-     "text": "God has despised, rejected, them.",
+     "text": "God has despised them.",
      "indices": [
       28,
       29,
@@ -305,12 +285,6 @@
    "scripture": "Oh, that the salvation of Israel would come from Zion! When God restores His captive people, let Jacob rejoice, let Israel be glad!",
    "lines": [
     {
-     "text": "Zion is the hill where Jerusalem stands.",
-     "indices": [
-      9
-     ]
-    },
-    {
      "text": "David longs for the salvation of Israel to come from Zion!",
      "indices": [
       0,
@@ -326,14 +300,6 @@
      ]
     },
     {
-     "text": "God's people are captive, held prisoner.",
-     "indices": [
-      13,
-      14,
-      15
-     ]
-    },
-    {
      "text": "God restores His captive people.",
      "indices": [
       10,
@@ -342,12 +308,6 @@
       13,
       14,
       15
-     ]
-    },
-    {
-     "text": "Jacob is another name for Israel.",
-     "indices": [
-      17
      ]
     },
     {

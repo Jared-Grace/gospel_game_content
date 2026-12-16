@@ -1,0 +1,744 @@
+{
+ "chapter_code": "JOB27",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "scripture": "Job continued his discourse: “As surely as God lives, who has deprived me of justice— the Almighty, who has embittered my soul— as long as my breath is still within me and the breath of God remains in my nostrils, my lips will not speak wickedness, and my tongue will not utter deceit.",
+   "lines": [
+    {
+     "text": "Job continued his discourse, his long speech.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Job said, \"God has deprived me of justice.\"",
+     "indices": [
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Job said, \"The Almighty has embittered my soul.\"",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Job said, \"My breath is still within me.\"",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "Job said, \"The breath of God remains in my nostrils.\"",
+     "indices": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+     ]
+    },
+    {
+     "text": "Job said, \"As surely as God lives, my lips will not speak wickedness.\"",
+     "indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+     ]
+    },
+    {
+     "text": "Job said, \"My tongue will not utter deceit.\"",
+     "indices": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "I will never say that you are right; I will maintain my integrity until I die.",
+   "lines": [
+    {
+     "text": "Job said to his friends, \"I will never say that you are right.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Job said, \"I will maintain my integrity until I die.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "I will cling to my righteousness and never let go. As long as I live, my conscience will not accuse me.",
+   "lines": [
+    {
+     "text": "Job said, \"I will cling to my righteousness and never let go.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Job said, \"As long as I live, my conscience will not accuse me.\" The conscience is the inner sense of right and wrong.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "May my enemy be like the wicked and my opponent like the unjust.",
+   "lines": [
+    {
+     "text": "Job said, \"May my enemy be like the wicked.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"May my opponent be like the unjust.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "For what is the hope of the godless when he is cut off, when God takes away his life?",
+   "lines": [
+    {
+     "text": "Job asked, \"What is the hope of the godless when he is cut off?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Job asked, \"What is his hope when God takes away his life?\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "Will God hear his cry when distress comes upon him?",
+   "lines": [
+    {
+     "text": "Job asked, \"Will God hear his cry when distress comes upon him?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "Will he delight in the Almighty? Will he call upon God at all times?",
+   "lines": [
+    {
+     "text": "Job asked, \"Will the godless delight in the Almighty?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Job asked, \"Will he call upon God at all times?\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "I will instruct you in the power of God. I will not conceal the ways of the Almighty.",
+   "lines": [
+    {
+     "text": "Job said, \"I will instruct you in the power of God.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Job said, \"I will not conceal the ways of the Almighty.\" To conceal is to hide.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "Surely all of you have seen it for yourselves. Why then do you keep up this empty talk?",
+   "lines": [
+    {
+     "text": "Job said, \"Surely all of you have seen it for yourselves.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Job asked, \"Why then do you keep up this empty talk?\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "This is the wicked man’s portion from God— the heritage the ruthless receive from the Almighty.",
+   "lines": [
+    {
+     "text": "Job said, \"This is the wicked man's portion from God.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Job said, \"This is the heritage the ruthless receive from the Almighty.\" A heritage is what someone receives to keep.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "Though his sons are many, they are destined for the sword; and his offspring will never have enough food.",
+   "lines": [
+    {
+     "text": "Job said, \"His sons may be many.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Job said, \"Yet they are destined for the sword.\"",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Job said, \"His offspring will never have enough food.\"",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "His survivors will be buried by the plague, and their widows will not weep for them.",
+   "lines": [
+    {
+     "text": "Job said, \"His survivors will be buried by the plague.\" A plague is a deadly sickness that spreads.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Job said, \"Their widows will not weep for them.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16",
+    "17"
+   ],
+   "scripture": "Though he heaps up silver like dust and piles up a wardrobe like clay, what he lays up, the righteous will wear, and his silver will be divided by the innocent.",
+   "lines": [
+    {
+     "text": "Job said, \"He may heap up silver like dust.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"He may pile up a wardrobe like clay.\" A wardrobe is a store of clothes.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Job said, \"What he lays up, the righteous will wear.\"",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Job said, \"His silver will be divided by the innocent.\"",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "18"
+   ],
+   "scripture": "The house he built is like a moth’s cocoon, like a hut set up by a watchman.",
+   "lines": [
+    {
+     "text": "Job said, \"The house he built is like a moth's cocoon.\" A cocoon is a thin case a moth spins around itself.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Job said, \"It is like a hut set up by a watchman.\" A watchman is a guard who keeps watch.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19"
+   ],
+   "scripture": "He lies down wealthy, but will do so no more; when he opens his eyes, all is gone.",
+   "lines": [
+    {
+     "text": "Job said, \"He lies down wealthy, but will do so no more.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Job said, \"When he opens his eyes, all is gone.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "20"
+   ],
+   "scripture": "Terrors overtake him like a flood; a tempest sweeps him away in the night.",
+   "lines": [
+    {
+     "text": "Job said, \"Terrors overtake him like a flood.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Job said, \"A tempest sweeps him away in the night.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "21"
+   ],
+   "scripture": "The east wind carries him away, and he is gone; it sweeps him out of his place.",
+   "lines": [
+    {
+     "text": "Job said, \"The east wind carries him away, and he is gone.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Job said, \"It sweeps him out of his place.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "22"
+   ],
+   "scripture": "It hurls itself against him without mercy as he flees headlong from its power.",
+   "lines": [
+    {
+     "text": "Job said, \"It hurls itself against him without mercy.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"He flees headlong from its power.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "23"
+   ],
+   "scripture": "It claps its hands at him and hisses him out of his place.",
+   "lines": [
+    {
+     "text": "Job said, \"It claps its hands at him.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Job said, \"It hisses him out of his place.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  }
+ ]
+}

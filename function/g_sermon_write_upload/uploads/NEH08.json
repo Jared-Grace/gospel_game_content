@@ -1,0 +1,1253 @@
+{
+ "chapter_code": "NEH08",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1"
+   ],
+   "scripture": "At that time all the people gathered together in the square before the Water Gate, and they asked Ezra the scribe to bring out the Book of the Law of Moses, which the LORD had commanded for Israel.",
+   "lines": [
+    {
+     "text": "All the people gathered together in the square in front of the Water Gate.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "The LORD had commanded the Law of Moses for Israel. It held the commands God gave through Moses.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    },
+    {
+     "text": "The people asked Ezra the scribe, a man who studied and taught God's Law, to bring out the Book.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2"
+   ],
+   "scripture": "On the first day of the seventh month, Ezra the priest brought the Law before the assembly of men and women and all who could listen and understand.",
+   "lines": [
+    {
+     "text": "It was the first day of the seventh month.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Ezra the priest brought the Law before the assembly.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Men and women were there.",
+     "indices": [
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "Everyone who could listen and understand was there.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "So Ezra read it aloud from daybreak until noon as he faced the square before the Water Gate, in front of the men and women and those who could understand. And all the people listened attentively to the Book of the Law.",
+   "lines": [
+    {
+     "text": "Ezra read it aloud from daybreak until noon.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Ezra faced the square in front of the Water Gate.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Ezra read in front of the men and women and those who could understand.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "All the people listened closely to the Book of the Law.",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "Ezra the scribe stood on a high wooden platform built for this occasion. At his right side stood Mattithiah, Shema, Anaiah, Uriah, Hilkiah, and Maaseiah, and at his left were Pedaiah, Mishael, Malchijah, Hashum, Hash-baddanah, Zechariah, and Meshullam.",
+   "lines": [
+    {
+     "text": "Ezra the scribe stood on a high wooden platform.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "The platform was built for this time.",
+     "indices": [
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Mattithiah stood at Ezra's right side.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Shema stood at Ezra's right side.",
+     "indices": [
+      15,
+      16,
+      17,
+      19
+     ]
+    },
+    {
+     "text": "Anaiah stood at Ezra's right side.",
+     "indices": [
+      15,
+      16,
+      17,
+      20
+     ]
+    },
+    {
+     "text": "Uriah stood at Ezra's right side.",
+     "indices": [
+      15,
+      16,
+      17,
+      21
+     ]
+    },
+    {
+     "text": "Hilkiah stood at Ezra's right side.",
+     "indices": [
+      15,
+      16,
+      17,
+      22
+     ]
+    },
+    {
+     "text": "Maaseiah stood at Ezra's right side.",
+     "indices": [
+      15,
+      16,
+      17,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Pedaiah was at Ezra's left.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "Mishael was at Ezra's left.",
+     "indices": [
+      28,
+      29,
+      31
+     ]
+    },
+    {
+     "text": "Malchijah was at Ezra's left.",
+     "indices": [
+      28,
+      29,
+      32
+     ]
+    },
+    {
+     "text": "Hashum was at Ezra's left.",
+     "indices": [
+      28,
+      29,
+      33
+     ]
+    },
+    {
+     "text": "Hash-baddanah was at Ezra's left.",
+     "indices": [
+      28,
+      29,
+      34,
+      35
+     ]
+    },
+    {
+     "text": "Zechariah was at Ezra's left.",
+     "indices": [
+      28,
+      29,
+      36
+     ]
+    },
+    {
+     "text": "Meshullam was at Ezra's left.",
+     "indices": [
+      28,
+      29,
+      37,
+      38
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "Ezra opened the book in full view of all the people, since he was standing above them all, and as he opened it, all the people stood up.",
+   "lines": [
+    {
+     "text": "Ezra was standing above all the people.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Ezra opened the book where all the people could see.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "As Ezra opened it, all the people stood up.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "Then Ezra blessed the LORD, the great God, and with their hands uplifted, all the people said, “Amen, Amen!” Then they bowed down and worshiped the LORD with their faces to the ground.",
+   "lines": [
+    {
+     "text": "Ezra blessed the LORD, the great God.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "All the people lifted up their hands.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "All the people said, \"Amen, Amen!\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "They bowed down with their faces to the ground.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "They worshiped the LORD.",
+     "indices": [
+      20,
+      23,
+      24,
+      25,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "The Levites—Jeshua, Bani, Sherebiah, Jamin, Akkub, Shabbethai, Hodiah, Maaseiah, Kelita, Azariah, Jozabad, Hanan, and Pelaiah—instructed the people in the Law as they stood in their places.",
+   "lines": [
+    {
+     "text": "Jeshua, Bani, Sherebiah, Jamin, and Akkub were Levites.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Shabbethai, Hodiah, Maaseiah, Kelita, and Azariah were Levites.",
+     "indices": [
+      1,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Jozabad, Hanan, and Pelaiah were Levites.",
+     "indices": [
+      1,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "These Levites taught the people the Law.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "The people stood in their places.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "So they read from the Book of the Law of God, explaining it and giving insight, so that the people could understand what was being read.",
+   "lines": [
+    {
+     "text": "They read from the Book of the Law of God.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "They explained it.",
+     "indices": [
+      11,
+      12
+     ]
+    },
+    {
+     "text": "They gave insight, helping people see what it meant.",
+     "indices": [
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "So the people could understand what was being read.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "Nehemiah the governor, Ezra the priest and scribe, and the Levites who were instructing the people said to all of them, “This day is holy to the LORD your God. Do not mourn or weep.” For all the people were weeping as they heard the words of the Law.",
+   "lines": [
+    {
+     "text": "Nehemiah was the governor.",
+     "indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Ezra was the priest and scribe.",
+     "indices": [
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Nehemiah, Ezra, and the teaching Levites spoke to all the people.",
+     "indices": [
+      0,
+      3,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "They said, \"This day is holy to the LORD your God.\"",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "They said, \"Do not mourn or weep.\"",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    },
+    {
+     "text": "They said this because all the people were weeping as they heard the words of the Law.",
+     "indices": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "Then Nehemiah told them, “Go and eat what is rich, drink what is sweet, and send out portions to those who have nothing prepared, since today is holy to our Lord. Do not grieve, for the joy of the LORD is your strength.”",
+   "lines": [
+    {
+     "text": "Nehemiah said to them, \"Go and eat rich food.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Nehemiah said, \"Drink what is sweet.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Nehemiah said, \"Send portions to those who have nothing ready.\"",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "Nehemiah said, \"Do this since today is holy to our Lord.\"",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "Nehemiah said, \"Do not grieve, for the joy of the LORD is your strength.\"",
+     "indices": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "And the Levites calmed all the people, saying, “Be still, since today is holy. Do not grieve.”",
+   "lines": [
+    {
+     "text": "The Levites calmed all the people.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "The Levites said, \"Be still, since today is holy.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "The Levites said, \"Do not grieve.\"",
+     "indices": [
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "Then all the people began to eat and drink, to send out portions, and to rejoice greatly, because they understood the words that had been made known to them.",
+   "lines": [
+    {
+     "text": "All the people began to eat and drink.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "They sent out portions of food.",
+     "indices": [
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "They rejoiced greatly.",
+     "indices": [
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "They did this because they understood the words that had been made known to them.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "On the second day of the month, the heads of all the families, along with the priests and Levites, gathered around Ezra the scribe to study the words of the Law.",
+   "lines": [
+    {
+     "text": "It was the second day of the month.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "The heads of all the families gathered around Ezra the scribe.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "The priests and Levites gathered with them.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "They came to study the words of the Law.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "And they found written in the Law, which the LORD had commanded through Moses, that the Israelites were to dwell in booths during the feast of the seventh month.",
+   "lines": [
+    {
+     "text": "The LORD had commanded the Law through Moses.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "They found in the Law that the Israelites were to live in booths, small shelters made of branches.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "They were to do it during the feast of the seventh month.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "So they proclaimed this message and spread it throughout their towns and in Jerusalem, saying, “Go out to the hill country and bring back branches of olive, wild olive, myrtle, palm, and other leafy trees, to make booths, as it is written.”",
+   "lines": [
+    {
+     "text": "They announced this message in their towns and in Jerusalem.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "They said, \"Go out to the hill country.\"",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "They said, \"Bring back branches of olive, wild olive, myrtle, palm, and other leafy trees.\" Myrtle is a sweet-smelling bush.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    },
+    {
+     "text": "They said, \"Make booths, as it is written.\"",
+     "indices": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "And the people went out, brought back branches, and made booths on their own rooftops, in their courtyards, in the court of the house of God, and in the squares by the Water Gate and by the Gate of Ephraim.",
+   "lines": [
+    {
+     "text": "The people went out and brought back branches.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "They made booths on their own rooftops.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "They made booths in their courtyards.",
+     "indices": [
+      9,
+      10,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "They made booths in the court of the house of God.",
+     "indices": [
+      9,
+      10,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "They made booths in the square by the Water Gate.",
+     "indices": [
+      9,
+      10,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "They made booths in the square by the Gate of Ephraim.",
+     "indices": [
+      9,
+      10,
+      28,
+      29,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17"
+   ],
+   "scripture": "The whole assembly who had returned from exile made booths and lived in them. From the days of Joshua son of Nun until that day, the Israelites had not celebrated like this. And there was great rejoicing.",
+   "lines": [
+    {
+     "text": "The whole assembly who had come back from exile made booths.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "They lived in the booths.",
+     "indices": [
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Joshua was the son of Nun. Joshua led Israel into the land long before.",
+     "indices": [
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "From the days of Joshua until that day, the Israelites had not celebrated like this.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "text": "There was great joy.",
+     "indices": [
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "18"
+   ],
+   "scripture": "Day after day, from the first day to the last, Ezra read from the Book of the Law of God. The Israelites kept the feast for seven days, and on the eighth day they held an assembly, according to the ordinance.",
+   "lines": [
+    {
+     "text": "Day after day, from the first day to the last, Ezra read from the Book of the Law of God.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "The Israelites kept the feast for seven days.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "On the eighth day, they held an assembly.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "text": "They did this according to the ordinance.",
+     "indices": [
+      37,
+      38,
+      39,
+      40
+     ]
+    }
+   ]
+  }
+ ]
+}

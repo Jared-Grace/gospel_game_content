@@ -8,7 +8,7 @@
    "scripture": "Hallelujah! I will give thanks to the LORD with all my heart in the council of the upright and in the assembly.",
    "lines": [
     {
-     "text": "Hallelujah means praise the LORD!",
+     "text": "The psalmist says, \"Hallelujah!\"",
      "indices": [
       0
      ]
@@ -30,7 +30,7 @@
      ]
     },
     {
-     "text": "He will give thanks in the council of the upright and in the assembly.",
+     "text": "The psalmist will give thanks in the council of the upright and in the assembly.",
      "indices": [
       12,
       13,
@@ -65,7 +65,7 @@
      ]
     },
     {
-     "text": "All who delight in His works ponder them, think about them.",
+     "text": "All who delight in the LORD's works ponder them.",
      "indices": [
       7,
       8,
@@ -87,7 +87,7 @@
    "scripture": "Splendid and majestic is His work; His righteousness endures forever.",
    "lines": [
     {
-     "text": "His work is splendid and majestic.",
+     "text": "The LORD's work is splendid and majestic.",
      "indices": [
       0,
       1,
@@ -98,7 +98,7 @@
      ]
     },
     {
-     "text": "His righteousness endures forever.",
+     "text": "The LORD's righteousness endures forever.",
      "indices": [
       6,
       7,
@@ -115,7 +115,7 @@
    "scripture": "He has caused His wonders to be remembered; the LORD is gracious and compassionate.",
    "lines": [
     {
-     "text": "He has caused His wonders to be remembered.",
+     "text": "The LORD has caused His wonders to be remembered.",
      "indices": [
       0,
       1,
@@ -147,7 +147,7 @@
    "scripture": "He provides food for those who fear Him; He remembers His covenant forever.",
    "lines": [
     {
-     "text": "He provides food for those who fear Him.",
+     "text": "The LORD provides food for those who fear Him.",
      "indices": [
       0,
       1,
@@ -160,13 +160,7 @@
      ]
     },
     {
-     "text": "A covenant is a binding agreement.",
-     "indices": [
-      11
-     ]
-    },
-    {
-     "text": "He remembers His covenant forever.",
+     "text": "The LORD remembers His covenant forever.",
      "indices": [
       8,
       9,
@@ -184,7 +178,7 @@
    "scripture": "He has shown His people the power of His works by giving them the inheritance of the nations.",
    "lines": [
     {
-     "text": "He has shown His people the power of His works.",
+     "text": "The LORD has shown His people the power of His works.",
      "indices": [
       0,
       1,
@@ -199,7 +193,7 @@
      ]
     },
     {
-     "text": "He did this by giving them the inheritance of the nations.",
+     "text": "The LORD did this by giving them the inheritance of the nations.",
      "indices": [
       10,
       11,
@@ -220,7 +214,7 @@
    "scripture": "The works of His hands are truth and justice; all His precepts are trustworthy.",
    "lines": [
     {
-     "text": "The works of His hands are truth and justice.",
+     "text": "The works of the LORD's hands are truth and justice.",
      "indices": [
       0,
       1,
@@ -234,13 +228,7 @@
      ]
     },
     {
-     "text": "Precepts are commands.",
-     "indices": [
-      11
-     ]
-    },
-    {
-     "text": "All His precepts are trustworthy.",
+     "text": "All the LORD's precepts are trustworthy.",
      "indices": [
       9,
       10,
@@ -258,7 +246,7 @@
    "scripture": "They are upheld forever and ever, enacted in truth and uprightness.",
    "lines": [
     {
-     "text": "His precepts are upheld forever and ever.",
+     "text": "The LORD's precepts are upheld forever and ever.",
      "indices": [
       0,
       1,
@@ -269,7 +257,7 @@
      ]
     },
     {
-     "text": "They are enacted, carried out, in truth and uprightness.",
+     "text": "The LORD's precepts are enacted, carried out, in truth and uprightness.",
      "indices": [
       6,
       7,
@@ -287,13 +275,7 @@
    "scripture": "He has sent redemption to His people; He has ordained His covenant forever; holy and awesome is His name.",
    "lines": [
     {
-     "text": "Redemption means rescue.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "He has sent redemption to His people.",
+     "text": "The LORD has sent redemption, rescue, to His people.",
      "indices": [
       0,
       1,
@@ -305,7 +287,7 @@
      ]
     },
     {
-     "text": "He has ordained, established, His covenant forever.",
+     "text": "The LORD has ordained His covenant forever.",
      "indices": [
       7,
       8,
@@ -316,7 +298,7 @@
      ]
     },
     {
-     "text": "His name is holy and awesome.",
+     "text": "The LORD's name is holy and awesome.",
      "indices": [
       13,
       14,
@@ -350,20 +332,25 @@
      ]
     },
     {
-     "text": "All who follow His precepts gain rich understanding.",
+     "text": "Let us follow the LORD's precepts.",
      "indices": [
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "Then we gain rich understanding.",
+     "indices": [
       15,
       16,
       17
      ]
     },
     {
-     "text": "His praise endures forever!",
+     "text": "The LORD's praise endures forever!",
      "indices": [
       18,
       19,

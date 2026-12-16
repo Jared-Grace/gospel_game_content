@@ -1,0 +1,1008 @@
+{
+ "chapter_code": "PRO31",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1",
+    "2"
+   ],
+   "scripture": "These are the words of King Lemuel—the burden that his mother taught him: What shall I say, O my son? What, O son of my womb? What, O son of my vows?",
+   "lines": [
+    {
+     "text": "These are the words of King Lemuel.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "It is the burden that his mother taught him.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "His mother said, \"What shall I say, O my son?\"",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "\"What, O son of my womb?\"",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "\"What, O son of my vows?\"",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "Do not spend your strength on women or your vigor on those who ruin kings.",
+   "lines": [
+    {
+     "text": "King Lemuel's mother said, \"Do not spend your strength on women.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "\"Do not spend your vigor on those who ruin kings.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4",
+    "5"
+   ],
+   "scripture": "It is not for kings, O Lemuel, it is not for kings to drink wine, or for rulers to crave strong drink, lest they drink and forget what is decreed, depriving all the oppressed of justice.",
+   "lines": [
+    {
+     "text": "King Lemuel's mother said, \"It is not for kings, O Lemuel, it is not for kings to drink wine.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "\"It is not for rulers to crave strong drink.\"",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "She said, \"Or they may drink and forget what is decreed.\" What is decreed is what is set down as law.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "\"They would deprive all the oppressed of justice.\"",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "Give strong drink to one who is perishing, and wine to the bitter in soul.",
+   "lines": [
+    {
+     "text": "King Lemuel's mother said, \"Give strong drink to one who is perishing.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "\"Give wine to the bitter in soul.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "Let him drink and forget his poverty, and remember his misery no more.",
+   "lines": [
+    {
+     "text": "King Lemuel's mother said, \"Let him drink and forget his poverty.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "\"Let him remember his misery no more.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "Open your mouth for those with no voice, for the cause of all the dispossessed.",
+   "lines": [
+    {
+     "text": "King Lemuel's mother said, \"Open your mouth for those with no voice.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "She said, \"Speak for the cause of all the dispossessed.\" The dispossessed are those whose things were taken from them.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "Open your mouth, judge righteously, and defend the cause of the poor and needy.",
+   "lines": [
+    {
+     "text": "King Lemuel's mother said, \"Open your mouth and judge righteously.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "\"Defend the cause of the poor and needy.\"",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "A wife of noble character, who can find? She is far more precious than rubies.",
+   "lines": [
+    {
+     "text": "A wife of noble character, who can find?",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "She is far more precious than rubies.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "The heart of her husband trusts in her, and he lacks nothing of value.",
+   "lines": [
+    {
+     "text": "The heart of her husband trusts in her.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "He lacks nothing of value.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "She brings him good and not harm all the days of her life.",
+   "lines": [
+    {
+     "text": "She brings him good and not harm.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "She does this all the days of her life.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "She selects wool and flax and works with eager hands.",
+   "lines": [
+    {
+     "text": "She selects wool and flax, a plant used to make cloth.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "She works with eager hands.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "She is like the merchant ships, bringing her food from afar.",
+   "lines": [
+    {
+     "text": "She is like the merchant ships, bringing her food from afar.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "She goes to great lengths to care for her household.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "She rises while it is still night to provide food for her household and portions for her maidservants.",
+   "lines": [
+    {
+     "text": "She rises while it is still night.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "She provides food for her household.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "She gives portions to her maidservants.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "She appraises a field and buys it; from her earnings she plants a vineyard.",
+   "lines": [
+    {
+     "text": "She appraises a field, judging what it is worth, and buys it.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "From her earnings she plants a vineyard.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17"
+   ],
+   "scripture": "She girds herself with strength and shows that her arms are strong.",
+   "lines": [
+    {
+     "text": "She girds herself, wrapping herself ready, with strength.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "She shows that her arms are strong.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "18"
+   ],
+   "scripture": "She sees that her gain is good, and her lamp is not extinguished at night.",
+   "lines": [
+    {
+     "text": "She sees that her gain is good.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Her lamp is not extinguished at night.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19"
+   ],
+   "scripture": "She stretches out her hands to the distaff and grasps the spindle with her fingers.",
+   "lines": [
+    {
+     "text": "She stretches out her hands to the distaff, a tool for spinning thread.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "She grasps the spindle, another spinning tool, with her fingers.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "20"
+   ],
+   "scripture": "She opens her arms to the poor and reaches out her hands to the needy.",
+   "lines": [
+    {
+     "text": "She opens her arms to the poor.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "She reaches out her hands to the needy.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "21"
+   ],
+   "scripture": "When it snows, she has no fear for her household, for they are all clothed in scarlet.",
+   "lines": [
+    {
+     "text": "When it snows, she has no fear for her household.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "They are all clothed in scarlet, a deep red cloth.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "22"
+   ],
+   "scripture": "She makes coverings for her bed; her clothing is fine linen and purple.",
+   "lines": [
+    {
+     "text": "She makes coverings for her bed.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Her clothing is fine linen and purple.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "23"
+   ],
+   "scripture": "Her husband is known at the city gate, where he sits among the elders of the land.",
+   "lines": [
+    {
+     "text": "Her husband is known at the city gate.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "There he sits among the elders, the older leaders, of the land.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "24"
+   ],
+   "scripture": "She makes linen garments and sells them; she delivers sashes to the merchants.",
+   "lines": [
+    {
+     "text": "She makes linen garments and sells them.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "She delivers sashes, cloth belts, to the merchants.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "25"
+   ],
+   "scripture": "Strength and honor are her clothing, and she can laugh at the days to come.",
+   "lines": [
+    {
+     "text": "Strength and honor are her clothing.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "She can laugh at the days to come.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "26"
+   ],
+   "scripture": "She opens her mouth with wisdom, and faithful instruction is on her tongue.",
+   "lines": [
+    {
+     "text": "She opens her mouth with wisdom.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Faithful instruction is on her tongue.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "27"
+   ],
+   "scripture": "She watches over the affairs of her household and does not eat the bread of idleness.",
+   "lines": [
+    {
+     "text": "She watches over the affairs of her household.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "She does not eat the bread of idleness.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "28",
+    "29"
+   ],
+   "scripture": "Her children rise up and call her blessed; her husband praises her as well: “Many daughters have done noble things, but you surpass them all!”",
+   "lines": [
+    {
+     "text": "Her children rise up and call her blessed.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Her husband praises her as well.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "He says, \"Many daughters have done noble things, but you surpass them all!\"",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "30"
+   ],
+   "scripture": "Charm is deceptive and beauty is fleeting, but a woman who fears the LORD is to be praised.",
+   "lines": [
+    {
+     "text": "Charm is deceptive, and beauty is fleeting; it does not last.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "But a woman who fears the LORD is to be praised.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "31"
+   ],
+   "scripture": "Give her the fruit of her hands, and let her works praise her at the gates.",
+   "lines": [
+    {
+     "text": "Give her the fruit of her hands.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Let her works praise her at the gates.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  }
+ ]
+}

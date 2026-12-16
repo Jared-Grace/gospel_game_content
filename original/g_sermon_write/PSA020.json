@@ -8,7 +8,7 @@
    "scripture": "For the choirmaster. A Psalm of David.",
    "lines": [
     {
-     "text": "This psalm is for the choirmaster, the leader of the singers.",
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
@@ -71,7 +71,7 @@
    "scripture": "May He send you help from the sanctuary and sustain you from Zion.",
    "lines": [
     {
-     "text": "May He send you help from the sanctuary, God's holy place.",
+     "text": "May the LORD send you help from the sanctuary, God's holy place.",
      "indices": [
       0,
       1,
@@ -103,7 +103,7 @@
    "scripture": "May He remember all your gifts and look favorably on your burnt offerings. Selah May He give you the desires of your heart and make all your plans succeed.",
    "lines": [
     {
-     "text": "May He remember all your gifts.",
+     "text": "May the LORD remember all your gifts.",
      "indices": [
       0,
       1,
@@ -114,14 +114,7 @@
      ]
     },
     {
-     "text": "Burnt offerings are animals burned whole as a gift to God.",
-     "indices": [
-      11,
-      12
-     ]
-    },
-    {
-     "text": "May He look favorably on your burnt offerings.",
+     "text": "May He look favorably on your burnt offerings, animals burned whole as a gift to God.",
      "indices": [
       6,
       7,
@@ -129,12 +122,7 @@
       9,
       10,
       11,
-      12
-     ]
-    },
-    {
-     "text": "Selah marks a pause in the song.",
-     "indices": [
+      12,
       13
      ]
     },
@@ -309,7 +297,7 @@
    "scripture": "They collapse and fall, but we rise up and stand firm.",
    "lines": [
     {
-     "text": "They collapse and fall.",
+     "text": "Those who trust in chariots and horses collapse and fall.",
      "indices": [
       0,
       1,
@@ -338,7 +326,7 @@
    "scripture": "O LORD, save the king. Answer us on the day we call.",
    "lines": [
     {
-     "text": "David asks the LORD to save the king.",
+     "text": "The people ask the LORD to save the king.",
      "indices": [
       0,
       1,
@@ -348,7 +336,7 @@
      ]
     },
     {
-     "text": "David asks the LORD to answer us on the day we call.",
+     "text": "They ask the LORD to answer them on the day they call.",
      "indices": [
       5,
       6,

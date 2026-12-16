@@ -1,0 +1,2103 @@
+{
+ "chapter_code": "1SA20",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1"
+   ],
+   "scripture": "Then David fled from Naioth in Ramah. He came to Jonathan and asked, “What have I done? What is my iniquity? How have I sinned against your father, that he wants to take my life?”",
+   "lines": [
+    {
+     "text": "David fled from Naioth in Ramah.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "David came to Jonathan.",
+     "indices": [
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "David asked, \"What have I done?\"",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "David asked, \"What is my iniquity?\"",
+     "indices": [
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "David asked, \"How have I sinned against your father, that he wants to take my life?\"",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2"
+   ],
+   "scripture": "“Far from it!” Jonathan replied. “You will not die. Indeed, my father does nothing, great or small, without telling me. So why would he hide this matter from me? This cannot be true!”",
+   "lines": [
+    {
+     "text": "Jonathan replied, \"Far from it! You will not die.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Jonathan said, \"My father does nothing, great or small, without telling me.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Jonathan said, \"So why would he hide this matter from me?\"",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "Jonathan said, \"This cannot be true!\"",
+     "indices": [
+      29,
+      30,
+      31,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "But David again vowed, “Your father knows very well that I have found favor in your eyes, and he has said, ‘Jonathan must not know of this, or he will be grieved.’ As surely as the LORD lives and as you yourself live, there is but a step between me and death.”",
+   "lines": [
+    {
+     "text": "But David again vowed.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "David said, \"Your father knows very well that I have found favor in your eyes.\"",
+     "indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "David said, \"Your father has said, 'Jonathan must not know of this, or he will be grieved.'\"",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "text": "David said, \"As surely as the LORD lives and as you yourself live, there is but a step between me and death.\"",
+     "indices": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "Then Jonathan said to David, “Whatever you desire, I will do for you.”",
+   "lines": [
+    {
+     "text": "Then Jonathan spoke to David.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Jonathan said, \"Whatever you desire, I will do for you.\"",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "So David told him, “Look, tomorrow is the New Moon, and I am supposed to dine with the king. Instead, let me go and hide in the field until the third evening from now.",
+   "lines": [
+    {
+     "text": "David told Jonathan, \"Look, tomorrow is the New Moon.\" The New Moon was a feast at the start of each month.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "David said, \"I am supposed to dine with the king.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "David said, \"Instead, let me go and hide in the field until the third evening from now.\"",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "If your father misses me at all, tell him, ‘David urgently requested my permission to hurry to Bethlehem, his hometown, because there is an annual sacrifice for his whole clan.’",
+   "lines": [
+    {
+     "text": "David said, \"Your father may miss me.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Bethlehem was David's hometown.",
+     "indices": [
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "David said, \"Then tell him, 'David urgently asked my permission to hurry to Bethlehem.'\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "David said, \"Tell him there is a yearly sacrifice there for his whole clan.\"",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "If he says, ‘Good,’ then your servant is safe, but if he is enraged, you will know he has evil intentions.",
+   "lines": [
+    {
+     "text": "David said, \"If your father says, 'Good,' then your servant is safe.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "David said, \"If he is enraged, very angry, you will know he has evil intentions.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "Therefore deal faithfully with your servant, for you have brought me into a covenant with you before the LORD. If there is iniquity in me, then kill me yourself; why should you bring me to your father?”",
+   "lines": [
+    {
+     "text": "David said, \"Deal faithfully with your servant.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "David said, \"You have brought me into a covenant with you before the LORD.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "David said, \"If there is iniquity in me, then kill me yourself.\"",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "David said, \"Why should you bring me to your father?\"",
+     "indices": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "“Never!” Jonathan replied. “If I ever found out that my father had evil intentions against you, would I not tell you?”",
+   "lines": [
+    {
+     "text": "Jonathan replied, \"Never!\"",
+     "indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Jonathan said, \"If I ever found out that my father had evil intentions against you, would I not tell you?\"",
+     "indices": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "Then David asked Jonathan, “Who will tell me if your father answers you harshly?”",
+   "lines": [
+    {
+     "text": "Then David asked Jonathan a question.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "David asked, \"Who will tell me if your father answers you harshly?\"",
+     "indices": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11",
+    "12"
+   ],
+   "scripture": "“Come,” he replied, “let us go out to the field.” So the two of them went out into the field, and Jonathan said, “By the LORD, the God of Israel, I will sound out my father by this time tomorrow or the next day. If he is favorable toward you, will I not send for you and tell you?",
+   "lines": [
+    {
+     "text": "Jonathan replied, \"Come, let us go out to the field.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "So the two of them went out into the field.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Jonathan spoke by the LORD, the God of Israel.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Jonathan said, \"I will sound out my father, finding out what he thinks.\"",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    },
+    {
+     "text": "Jonathan said, \"I will do it by this time tomorrow or the next day.\"",
+     "indices": [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+     ]
+    },
+    {
+     "text": "Jonathan said, \"If he is favorable toward you, will I not send for you and tell you?\"",
+     "indices": [
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "But if my father intends to bring evil on you, then may the LORD punish me, and ever so severely, if I do not tell you and send you on your way in safety. May the LORD be with you, just as He has been with my father.",
+   "lines": [
+    {
+     "text": "Jonathan said, \"My father may intend to bring evil on you.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Jonathan said, \"If I do not tell you and send you on your way in safety, may the LORD punish me, and ever so severely.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "Jonathan said, \"May the LORD be with you, just as He has been with my father.\"",
+     "indices": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14",
+    "15"
+   ],
+   "scripture": "And as long as I live, treat me with the LORD’s loving devotion, that I may not die, and do not ever cut off your loving devotion from my household—not even when the LORD cuts off every one of David’s enemies from the face of the earth.”",
+   "lines": [
+    {
+     "text": "Jonathan said, \"As long as I live, treat me with the LORD's loving devotion.\" Loving devotion is a faithful, lasting love.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Jonathan said, \"Treat me that way so that I may not die.\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Jonathan said, \"Do not ever cut off your loving devotion from my household.\"",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Jonathan said, \"Do not cut it off, not even when the LORD cuts off every one of David's enemies from the face of the earth.\"",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "So Jonathan made a covenant with the house of David, saying, “May the LORD hold David’s enemies accountable.”",
+   "lines": [
+    {
+     "text": "So Jonathan made a covenant with the house, the family, of David.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Jonathan said, \"May the LORD hold David's enemies accountable.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17"
+   ],
+   "scripture": "And Jonathan had David reaffirm his vow out of love for him, for Jonathan loved David as he loved himself.",
+   "lines": [
+    {
+     "text": "Jonathan had David reaffirm his vow, promising it again.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Jonathan did this out of love for David.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Jonathan loved David as he loved himself.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "18"
+   ],
+   "scripture": "Then Jonathan said to David, “Tomorrow is the New Moon, and you will be missed if your seat is empty.",
+   "lines": [
+    {
+     "text": "Jonathan said to David, \"Tomorrow is the New Moon feast.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Jonathan said, \"You will be missed if your seat is empty.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19"
+   ],
+   "scripture": "When you have stayed three days, hurry down to the place you hid on the day this trouble began, and remain beside the stone Ezel.",
+   "lines": [
+    {
+     "text": "Jonathan said, \"When you have stayed three days, hurry down to the place you hid when this trouble began.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Jonathan said, \"Stay beside the stone called Ezel.\"",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "20"
+   ],
+   "scripture": "I will shoot three arrows to the side of it, as if I were aiming at a target.",
+   "lines": [
+    {
+     "text": "Jonathan said, \"I will shoot three arrows to the side of the stone.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Jonathan said, \"I will shoot as if I were aiming at a target.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "21"
+   ],
+   "scripture": "Then I will send a boy and say, ‘Go, find the arrows!’ Now, if I expressly say to him, ‘Look, the arrows are on this side of you; bring them,’ then come, because as surely as the LORD lives, it is safe for you and there is no danger.",
+   "lines": [
+    {
+     "text": "Jonathan said, \"Then I will send a boy and say, 'Go, find the arrows!'\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Jonathan said, \"I may say to the boy, 'Look, the arrows are on this side of you; bring them.'\"",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Jonathan said, \"If I say that, then come.\"",
+     "indices": [
+      30,
+      31
+     ]
+    },
+    {
+     "text": "Jonathan said, \"As surely as the LORD lives, it will be safe for you, and there will be no danger.\"",
+     "indices": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "22"
+   ],
+   "scripture": "But if I say to the young man, ‘Look, the arrows are beyond you,’ then you must go, for the LORD has sent you away.",
+   "lines": [
+    {
+     "text": "Jonathan said, \"But I may say to the young man, 'Look, the arrows are beyond you.'\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Jonathan said, \"If I say that, then you must go.\"",
+     "indices": [
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Jonathan said, \"Then the LORD has sent you away.\"",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "23"
+   ],
+   "scripture": "And as for the matter you and I have discussed, the LORD is a witness between you and me forever.”",
+   "lines": [
+    {
+     "text": "Jonathan spoke of the matter he and David had discussed.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Jonathan said, \"The LORD is a witness between you and me forever.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "24"
+   ],
+   "scripture": "So David hid in the field, and when the New Moon had come, the king sat down to eat.",
+   "lines": [
+    {
+     "text": "So David hid in the field.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The New Moon came.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "King Saul sat down to eat.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "25"
+   ],
+   "scripture": "He sat in his usual place by the wall, opposite Jonathan and beside Abner, but David’s place was empty.",
+   "lines": [
+    {
+     "text": "Saul sat in his usual place by the wall.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Saul sat across from Jonathan.",
+     "indices": [
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Abner was beside Saul.",
+     "indices": [
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "But David's place was empty.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "26"
+   ],
+   "scripture": "Saul said nothing that day because he thought, “Something has happened to David to make him ceremonially unclean—surely he is unclean.”",
+   "lines": [
+    {
+     "text": "Saul said nothing that day.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Saul thought, \"Something has happened to David.\"",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Saul thought it made David ceremonially unclean, not clean enough by God's law to take part in worship.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Saul thought, \"Surely he is unclean.\"",
+     "indices": [
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "27"
+   ],
+   "scripture": "But on the day after the New Moon, the second day, David’s place was still empty, and Saul asked his son Jonathan, “Why hasn’t the son of Jesse come to the meal either yesterday or today?”",
+   "lines": [
+    {
+     "text": "The second day came, the day after the New Moon.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "David's place was still empty.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "David was the son of Jesse.",
+     "indices": [
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "Saul asked his son Jonathan, \"Why hasn't the son of Jesse come to the meal, either yesterday or today?\"",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "28",
+    "29"
+   ],
+   "scripture": "Jonathan answered, “David urgently requested my permission to go to Bethlehem, saying, ‘Please let me go, because our clan is holding a sacrifice in the city, and my brother has told me to be there. So now, if I have found favor in your eyes, please let me go and see my brothers.’ That is why he did not come to the king’s table.”",
+   "lines": [
+    {
+     "text": "Jonathan answered, \"David urgently asked my permission to go to Bethlehem.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Jonathan said David asked, \"Please let me go, because our clan is holding a sacrifice in the city.\"",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "Jonathan said David asked, \"My brother has told me to be there.\"",
+     "indices": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    },
+    {
+     "text": "Jonathan said David asked, \"If I have found favor in your eyes, please let me go and see my brothers.\"",
+     "indices": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52
+     ]
+    },
+    {
+     "text": "Jonathan said, \"That is why David did not come to the king's table.\"",
+     "indices": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "30"
+   ],
+   "scripture": "Then Saul’s anger burned against Jonathan, and he said to him, “You son of a perverse and rebellious woman! Do I not know that you have chosen the son of Jesse to your own shame and to the disgrace of the mother who bore you?",
+   "lines": [
+    {
+     "text": "Then Saul's anger burned against Jonathan.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Saul said to Jonathan, \"You son of a perverse and rebellious woman!\" Perverse means twisted and wrong.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Saul said, \"Do I not know that you have chosen the son of Jesse?\"",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "Saul said, \"You chose him to your own shame.\"",
+     "indices": [
+      31,
+      32,
+      33,
+      34
+     ]
+    },
+    {
+     "text": "Saul said, \"You chose him to the disgrace of the mother who bore you.\"",
+     "indices": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "31"
+   ],
+   "scripture": "For as long as the son of Jesse lives on this earth, neither you nor your kingship shall be established. Now send for him and bring him to me, for he must surely die!”",
+   "lines": [
+    {
+     "text": "Saul said, \"As long as the son of Jesse lives on this earth, neither you nor your kingship shall be established.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Saul said, \"Now send for him and bring him to me.\"",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "Saul said, \"He must surely die!\"",
+     "indices": [
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "32"
+   ],
+   "scripture": "“Why must he be put to death?” Jonathan replied. “What has he done?”",
+   "lines": [
+    {
+     "text": "Jonathan replied, \"Why must he be put to death?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Jonathan said, \"What has he done?\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "33"
+   ],
+   "scripture": "Then Saul hurled his spear at Jonathan to kill him; so Jonathan knew that his father was determined to kill David.",
+   "lines": [
+    {
+     "text": "Then Saul hurled his spear at Jonathan to kill him.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "So Jonathan knew that his father was determined to kill David.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "34"
+   ],
+   "scripture": "Jonathan got up from the table in fierce anger and did not eat any food that second day of the month, for he was grieved by his father’s shameful treatment of David.",
+   "lines": [
+    {
+     "text": "Jonathan got up from the table in fierce anger.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Jonathan did not eat any food that second day of the month.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "Jonathan was grieved by his father's shameful treatment of David.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "35"
+   ],
+   "scripture": "In the morning Jonathan went out to the field for the appointment with David, and a small boy was with him.",
+   "lines": [
+    {
+     "text": "In the morning Jonathan went out to the field to meet David as planned.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "A small boy was with Jonathan.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "36"
+   ],
+   "scripture": "He said to the boy, “Run and find the arrows I shoot.” And as the boy ran, Jonathan shot an arrow beyond him.",
+   "lines": [
+    {
+     "text": "Jonathan said to the boy, \"Run and find the arrows I shoot.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "As the boy ran, Jonathan shot an arrow beyond him.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "37"
+   ],
+   "scripture": "When the boy reached the place where Jonathan’s arrow had fallen, Jonathan called to him, “Isn’t the arrow beyond you?”",
+   "lines": [
+    {
+     "text": "The boy reached the place where Jonathan's arrow had fallen.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Jonathan called to the boy, \"Isn't the arrow beyond you?\"",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "38"
+   ],
+   "scripture": "Then Jonathan cried out, “Hurry! Make haste! Do not delay!” So the boy picked up the arrow and returned to his master.",
+   "lines": [
+    {
+     "text": "Jonathan cried out, \"Hurry! Make haste! Do not delay!\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "So the boy picked up the arrow.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "The boy returned to his master, Jonathan.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "39"
+   ],
+   "scripture": "But the boy did not know anything; only Jonathan and David knew the arrangement.",
+   "lines": [
+    {
+     "text": "But the boy did not know anything.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Only Jonathan and David knew the plan.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "40"
+   ],
+   "scripture": "Then Jonathan gave his equipment to the boy and said, “Go, take it back to the city.”",
+   "lines": [
+    {
+     "text": "Jonathan gave his equipment, his bow and arrows, to the boy.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Jonathan said, \"Go, take it back to the city.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "41"
+   ],
+   "scripture": "When the young man had gone, David got up from the south side of the stone, fell facedown, and bowed three times. Then he and Jonathan kissed each other and wept together—though David wept more.",
+   "lines": [
+    {
+     "text": "The young man had gone.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "David got up from the south side of the stone.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "David fell facedown and bowed three times.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Then David and Jonathan kissed each other.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "David and Jonathan wept together.",
+     "indices": [
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "text": "David wept more.",
+     "indices": [
+      32,
+      33,
+      34,
+      35
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "42"
+   ],
+   "scripture": "And Jonathan said to David, “Go in peace, for the two of us have sworn in the name of the LORD, saying, ‘May the LORD be a witness between you and me, and between your descendants and mine forever.’ ” Then David got up and departed, and Jonathan went back into the city.",
+   "lines": [
+    {
+     "text": "Jonathan said to David, \"Go in peace.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Jonathan said, \"The two of us have sworn in the name of the LORD.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "Jonathan said they swore, \"May the LORD be a witness between you and me.\"",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "text": "Jonathan said they swore, \"May the LORD be a witness between your descendants and mine forever.\"",
+     "indices": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+     ]
+    },
+    {
+     "text": "Then David got up and departed.",
+     "indices": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+     ]
+    },
+    {
+     "text": "Jonathan went back into the city.",
+     "indices": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52
+     ]
+    }
+   ]
+  }
+ ]
+}

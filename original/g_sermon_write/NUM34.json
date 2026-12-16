@@ -1,0 +1,807 @@
+{
+ "chapter_code": "NUM34",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "scripture": "Then the LORD said to Moses, “Command the Israelites and say to them: When you enter the land of Canaan, it will be allotted to you as an inheritance with these boundaries: Your southern border will extend from the Wilderness of Zin along the border of Edom. On the east, your southern border will run from the end of the Salt Sea, cross south of the Ascent of Akrabbim, continue to Zin, and go south of Kadesh-barnea. Then it will go on to Hazar-addar and proceed to Azmon, where it will turn from Azmon, join the Brook of Egypt, and end at the Sea.",
+   "lines": [
+    {
+     "text": "The LORD spoke to Moses.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The LORD said, \"Command the Israelites and say this to them.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "The LORD said, \"When you enter the land of Canaan, it will be given to you as an inheritance with these boundaries.\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "text": "The LORD said, \"Your southern border will reach from the Wilderness of Zin along the border of Edom.\"",
+     "indices": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+     ]
+    },
+    {
+     "text": "The LORD said, \"On the east, your southern border will run from the end of the Salt Sea.\" That is a very salty lake.",
+     "indices": [
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61
+     ]
+    },
+    {
+     "text": "The LORD said, \"It will cross south of the Ascent of Akrabbim.\" An ascent is a path going up a hill.",
+     "indices": [
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68
+     ]
+    },
+    {
+     "text": "The LORD said, \"It will continue to Zin, and go south of Kadesh-barnea.\"",
+     "indices": [
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77
+     ]
+    },
+    {
+     "text": "The LORD said, \"Then it will go on to Hazar-addar and on to Azmon.\"",
+     "indices": [
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89
+     ]
+    },
+    {
+     "text": "The LORD said, \"From Azmon it will turn, join the Brook of Egypt, and end at the Sea.\"",
+     "indices": [
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "Your western border will be the coastline of the Great Sea; this will be your boundary on the west.",
+   "lines": [
+    {
+     "text": "The LORD said, \"Your western border will be the coast of the Great Sea.\" That is the big sea to the west.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "The LORD said, \"This will be your boundary on the west.\"",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7",
+    "8",
+    "9"
+   ],
+   "scripture": "Your northern border will run from the Great Sea directly to Mount Hor, and from Mount Hor to Lebo-hamath, then extend to Zedad, continue to Ziphron, and end at Hazar-enan. This will be your boundary on the north.",
+   "lines": [
+    {
+     "text": "The LORD said, \"Your northern border will run from the Great Sea straight to Mount Hor.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "The LORD said, \"From Mount Hor it will go to Lebo-hamath, then reach to Zedad.\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "The LORD said, \"It will continue to Ziphron and end at Hazar-enan.\"",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "text": "The LORD said, \"This will be your boundary on the north.\"",
+     "indices": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10",
+    "11"
+   ],
+   "scripture": "And your eastern border will run straight from Hazar-enan to Shepham, then go down from Shepham to Riblah on the east side of Ain and continue along the slopes east of the Sea of Chinnereth.",
+   "lines": [
+    {
+     "text": "The LORD said, \"Your eastern border will run straight from Hazar-enan to Shepham.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "The LORD said, \"Then it will go down from Shepham to Riblah, on the east side of Ain.\"",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "The LORD said, \"It will continue along the slopes east of the Sea of Chinnereth.\" That sea is a lake in the north.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "Then the border will go down along the Jordan and end at the Salt Sea. This will be your land, defined by its borders on all sides.”",
+   "lines": [
+    {
+     "text": "The LORD said, \"Then the border will go down along the Jordan and end at the Salt Sea.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "The LORD said, \"This will be your land, marked by its borders on all sides.\"",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "So Moses commanded the Israelites, “Apportion this land by lot as an inheritance. The LORD has commanded that it be given to the nine and a half tribes.",
+   "lines": [
+    {
+     "text": "Moses commanded the Israelites, \"Apportion this land by lot as an inheritance.\" To apportion is to divide into shares.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Moses said, \"The LORD has commanded that it be given to the nine and a half tribes.\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "For the tribes of the Reubenites and Gadites, along with the half-tribe of Manasseh, have already received their inheritance.",
+   "lines": [
+    {
+     "text": "Moses spoke of the tribes of the Reubenites and Gadites, along with the half tribe of Manasseh.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Moses said they \"have already received their inheritance.\"",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "These two and a half tribes have received their inheritance across the Jordan from Jericho, toward the sunrise.”",
+   "lines": [
+    {
+     "text": "Moses said, \"These two and a half tribes have received their inheritance across the Jordan from Jericho.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Their land was toward the sunrise, to the east.",
+     "indices": [
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16",
+    "17"
+   ],
+   "scripture": "Then the LORD said to Moses, “These are the names of the men who are to assign the land as an inheritance for you: Eleazar the priest and Joshua son of Nun.",
+   "lines": [
+    {
+     "text": "The LORD spoke to Moses.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The LORD said, \"These are the names of the men who are to assign the land as an inheritance for you.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "The LORD said, \"They are Eleazar the priest and Joshua son of Nun.\"",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "18"
+   ],
+   "scripture": "Appoint one leader from each tribe to distribute the land.",
+   "lines": [
+    {
+     "text": "The LORD said, \"Appoint one leader from each tribe.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Each leader would hand out the land.",
+     "indices": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28"
+   ],
+   "scripture": "These are their names: Caleb son of Jephunneh from the tribe of Judah; Shemuel son of Ammihud from the tribe of Simeon; Elidad son of Chislon from the tribe of Benjamin; Bukki son of Jogli, a leader from the tribe of Dan; Hanniel son of Ephod, a leader from the tribe of Manasseh son of Joseph; Kemuel son of Shiphtan, a leader from the tribe of Ephraim; Eli-zaphan son of Parnach, a leader from the tribe of Zebulun; Paltiel son of Azzan, a leader from the tribe of Issachar; Ahihud son of Shelomi, a leader from the tribe of Asher; and Pedahel son of Ammihud, a leader from the tribe of Naphtali.”",
+   "lines": [
+    {
+     "text": "The LORD said, \"These are their names.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Caleb son of Jephunneh was from the tribe of Judah.",
+     "indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Shemuel son of Ammihud was from the tribe of Simeon.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Elidad son of Chislon was from the tribe of Benjamin.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "Bukki son of Jogli was a leader from the tribe of Dan.",
+     "indices": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    },
+    {
+     "text": "Hanniel son of Ephod was a leader from the tribe of Manasseh son of Joseph.",
+     "indices": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+     ]
+    },
+    {
+     "text": "Kemuel son of Shiphtan was a leader from the tribe of Ephraim.",
+     "indices": [
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66
+     ]
+    },
+    {
+     "text": "Eli-zaphan son of Parnach was a leader from the tribe of Zebulun.",
+     "indices": [
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78
+     ]
+    },
+    {
+     "text": "Paltiel son of Azzan was a leader from the tribe of Issachar.",
+     "indices": [
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89
+     ]
+    },
+    {
+     "text": "Ahihud son of Shelomi was a leader from the tribe of Asher.",
+     "indices": [
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+     ]
+    },
+    {
+     "text": "Pedahel son of Ammihud was a leader from the tribe of Naphtali.",
+     "indices": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "29"
+   ],
+   "scripture": "These are the ones whom the LORD commanded to apportion the inheritance to the Israelites in the land of Canaan.",
+   "lines": [
+    {
+     "text": "These are the men the LORD commanded.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "They would hand out the inheritance to the Israelites in the land of Canaan.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  }
+ ]
+}

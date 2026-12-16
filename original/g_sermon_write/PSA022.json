@@ -8,7 +8,7 @@
    "scripture": "For the choirmaster. To the tune of “The Doe of the Dawn.” A Psalm of David.",
    "lines": [
     {
-     "text": "This psalm is for the choirmaster, the leader of the singers.",
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
@@ -47,13 +47,7 @@
    "scripture": "My God, my God, why have You forsaken me? Why are You so far from saving me, so far from my words of groaning?",
    "lines": [
     {
-     "text": "Forsaken means left alone.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "David cries, \"My God, my God, why have You forsaken me?\"",
+     "text": "Christ cries, \"My God, My God, why have You forsaken Me?\" Forsaken means left all alone.",
      "indices": [
       0,
       1,
@@ -67,7 +61,7 @@
      ]
     },
     {
-     "text": "David asks why God is so far from saving him.",
+     "text": "Christ asks why God is so far from saving Him.",
      "indices": [
       9,
       10,
@@ -80,7 +74,7 @@
      ]
     },
     {
-     "text": "David asks why God is so far from his words of groaning.",
+     "text": "Christ asks why God is so far from His words of groaning.",
      "indices": [
       17,
       18,
@@ -100,7 +94,7 @@
    "scripture": "I cry out by day, O my God, but You do not answer, and by night, but I have no rest.",
    "lines": [
     {
-     "text": "David cries out to God by day, but God does not answer.",
+     "text": "Christ cries out to God by day, but God does not answer.",
      "indices": [
       0,
       1,
@@ -118,7 +112,7 @@
      ]
     },
     {
-     "text": "David cries out by night, but he has no rest.",
+     "text": "Christ cries out by night, but He has no rest.",
      "indices": [
       13,
       14,
@@ -231,7 +225,7 @@
    "scripture": "But I am a worm and not a man, scorned by men and despised by the people.",
    "lines": [
     {
-     "text": "David says, \"I am a worm and not a man.\"",
+     "text": "Christ says, \"I am a worm and not a man.\"",
      "indices": [
       0,
       1,
@@ -245,7 +239,7 @@
      ]
     },
     {
-     "text": "David is scorned by men.",
+     "text": "Christ is scorned by men.",
      "indices": [
       9,
       10,
@@ -253,7 +247,7 @@
      ]
     },
     {
-     "text": "David is despised by the people.",
+     "text": "Christ is despised by the people.",
      "indices": [
       12,
       13,
@@ -272,7 +266,7 @@
    "scripture": "All who see me mock me; they sneer and shake their heads: “He trusts in the LORD, let the LORD deliver him; let the LORD rescue him, since He delights in him.”",
    "lines": [
     {
-     "text": "All who see David mock him.",
+     "text": "All who see Christ mock Him.",
      "indices": [
       0,
       1,
@@ -294,7 +288,7 @@
      ]
     },
     {
-     "text": "They say, \"He trusts in the LORD; let the LORD deliver him.\"",
+     "text": "They say, \"He trusts in the LORD; let the LORD deliver Him.\"",
      "indices": [
       12,
       13,
@@ -309,7 +303,7 @@
      ]
     },
     {
-     "text": "They say, \"Let the LORD rescue him, since He delights in him.\"",
+     "text": "They say, \"Let the LORD rescue Him, since He delights in Him.\"",
      "indices": [
       22,
       23,
@@ -332,7 +326,7 @@
    "scripture": "Yet You brought me forth from the womb; You made me secure at my mother’s breast.",
    "lines": [
     {
-     "text": "God brought David forth from the womb.",
+     "text": "God brought Christ forth from the womb.",
      "indices": [
       0,
       1,
@@ -345,7 +339,7 @@
      ]
     },
     {
-     "text": "God made him secure at his mother's breast.",
+     "text": "God made Him secure at His mother's breast.",
      "indices": [
       8,
       9,
@@ -366,7 +360,7 @@
    "scripture": "From birth I was cast upon You; from my mother’s womb You have been my God.",
    "lines": [
     {
-     "text": "From birth David was cast upon God.",
+     "text": "From birth Christ was cast upon God.",
      "indices": [
       0,
       1,
@@ -378,7 +372,7 @@
      ]
     },
     {
-     "text": "From his mother's womb God has been David's God.",
+     "text": "From His mother's womb God has been Christ's God.",
      "indices": [
       7,
       8,
@@ -400,7 +394,7 @@
    "scripture": "Be not far from me, for trouble is near and there is no one to help.",
    "lines": [
     {
-     "text": "David asks God not to be far from him.",
+     "text": "Christ asks God not to be far from Him.",
      "indices": [
       0,
       1,
@@ -439,7 +433,7 @@
    "scripture": "Many bulls surround me; strong bulls of Bashan encircle me.",
    "lines": [
     {
-     "text": "Many bulls surround David.",
+     "text": "Many bulls surround Christ.",
      "indices": [
       0,
       1,
@@ -448,13 +442,7 @@
      ]
     },
     {
-     "text": "Bashan was a land known for strong cattle.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "Strong bulls of Bashan encircle him.",
+     "text": "Strong bulls of Bashan, a land known for strong cattle, encircle Him.",
      "indices": [
       4,
       5,
@@ -473,7 +461,7 @@
    "scripture": "They open their jaws against me like lions that roar and maul.",
    "lines": [
     {
-     "text": "They open their jaws against David like lions.",
+     "text": "They open their jaws against Christ like lions.",
      "indices": [
       0,
       1,
@@ -486,7 +474,7 @@
      ]
     },
     {
-     "text": "The lions roar and maul, tear their prey.",
+     "text": "The lions roar and maul, tearing their prey.",
      "indices": [
       8,
       9,
@@ -503,7 +491,7 @@
    "scripture": "I am poured out like water, and all my bones are disjointed. My heart is like wax; it melts away within me.",
    "lines": [
     {
-     "text": "David is poured out like water.",
+     "text": "Christ is poured out like water.",
      "indices": [
       0,
       1,
@@ -514,7 +502,7 @@
      ]
     },
     {
-     "text": "All his bones are disjointed, pulled out of place.",
+     "text": "All His bones are disjointed, pulled out of place.",
      "indices": [
       6,
       7,
@@ -535,7 +523,7 @@
      ]
     },
     {
-     "text": "It melts away within him.",
+     "text": "It melts away within Him.",
      "indices": [
       17,
       18,
@@ -553,13 +541,7 @@
    "scripture": "My strength is dried up like a potsherd, and my tongue sticks to the roof of my mouth. You lay me in the dust of death.",
    "lines": [
     {
-     "text": "A potsherd is a piece of broken pottery.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "David's strength is dried up like a potsherd.",
+     "text": "Christ's strength is dried up like a potsherd, a piece of broken pottery.",
      "indices": [
       0,
       1,
@@ -572,7 +554,7 @@
      ]
     },
     {
-     "text": "His tongue sticks to the roof of his mouth.",
+     "text": "His tongue sticks to the roof of His mouth.",
      "indices": [
       8,
       9,
@@ -587,7 +569,7 @@
      ]
     },
     {
-     "text": "God lays him in the dust of death.",
+     "text": "God lays Him in the dust of death.",
      "indices": [
       18,
       19,
@@ -608,7 +590,7 @@
    "scripture": "For dogs surround me; a band of evil men encircles me; they have pierced my hands and feet.",
    "lines": [
     {
-     "text": "Dogs surround David.",
+     "text": "Dogs surround Christ.",
      "indices": [
       0,
       1,
@@ -617,7 +599,7 @@
      ]
     },
     {
-     "text": "A band of evil men encircles him.",
+     "text": "A band of evil men encircles Him.",
      "indices": [
       4,
       5,
@@ -629,7 +611,7 @@
      ]
     },
     {
-     "text": "They have pierced his hands and feet.",
+     "text": "They have pierced His hands and feet.",
      "indices": [
       11,
       12,
@@ -649,7 +631,7 @@
    "scripture": "I can count all my bones; they stare and gloat over me.",
    "lines": [
     {
-     "text": "David can count all his bones.",
+     "text": "Christ can count all His bones.",
      "indices": [
       0,
       1,
@@ -660,7 +642,7 @@
      ]
     },
     {
-     "text": "They stare and gloat over him.",
+     "text": "They stare and gloat over Him.",
      "indices": [
       6,
       7,
@@ -679,7 +661,7 @@
    "scripture": "They divide my garments among them and cast lots for my clothing.",
    "lines": [
     {
-     "text": "They divide his garments among them.",
+     "text": "They divide Christ's garments among them.",
      "indices": [
       0,
       1,
@@ -690,14 +672,7 @@
      ]
     },
     {
-     "text": "Casting lots is like throwing dice to decide something.",
-     "indices": [
-      7,
-      8
-     ]
-    },
-    {
-     "text": "They cast lots for his clothing.",
+     "text": "They cast lots for His clothing, throwing marked stones like dice to decide who gets it.",
      "indices": [
       6,
       7,
@@ -716,7 +691,7 @@
    "scripture": "But You, O LORD, be not far off; O my Strength, come quickly to help me.",
    "lines": [
     {
-     "text": "David asks the LORD not to be far off.",
+     "text": "Christ asks the LORD not to be far off.",
      "indices": [
       0,
       1,
@@ -729,7 +704,7 @@
      ]
     },
     {
-     "text": "The LORD is David's Strength.",
+     "text": "The LORD is Christ's Strength.",
      "indices": [
       8,
       9,
@@ -737,7 +712,7 @@
      ]
     },
     {
-     "text": "David asks Him to come quickly to help him.",
+     "text": "Christ asks the LORD to come quickly to help Him.",
      "indices": [
       11,
       12,
@@ -755,7 +730,7 @@
    "scripture": "Deliver my soul from the sword, my precious life from the power of wild dogs.",
    "lines": [
     {
-     "text": "David asks God to deliver his soul from the sword.",
+     "text": "Christ asks God to deliver His soul from the sword.",
      "indices": [
       0,
       1,
@@ -766,7 +741,7 @@
      ]
     },
     {
-     "text": "David asks God to deliver his precious life from the power of wild dogs.",
+     "text": "Christ asks God to deliver His precious life from the power of wild dogs.",
      "indices": [
       6,
       7,
@@ -788,7 +763,7 @@
    "scripture": "Save me from the mouth of the lion; at the horns of the wild oxen You have answered me!",
    "lines": [
     {
-     "text": "David asks God to save him from the mouth of the lion.",
+     "text": "Christ asks God to save Him from the mouth of the lion.",
      "indices": [
       0,
       1,
@@ -801,7 +776,7 @@
      ]
     },
     {
-     "text": "At the horns of the wild oxen God has answered David!",
+     "text": "At the horns of the wild oxen God has answered Christ!",
      "indices": [
       8,
       9,
@@ -825,7 +800,7 @@
    "scripture": "I will proclaim Your name to my brothers; I will praise You in the assembly.",
    "lines": [
     {
-     "text": "David will proclaim God's name to his brothers.",
+     "text": "Christ will proclaim God's name to His brothers.",
      "indices": [
       0,
       1,
@@ -838,7 +813,7 @@
      ]
     },
     {
-     "text": "David will praise God in the assembly.",
+     "text": "Christ will praise God in the assembly.",
      "indices": [
       8,
       9,
@@ -900,7 +875,7 @@
    "scripture": "For He has not despised or detested the torment of the afflicted. He has not hidden His face from him, but has attended to his cry for help.",
    "lines": [
     {
-     "text": "He has not despised or detested the torment of the afflicted.",
+     "text": "The LORD has not despised or detested the torment of the afflicted.",
      "indices": [
       0,
       1,
@@ -917,7 +892,7 @@
      ]
     },
     {
-     "text": "He has not hidden His face from him.",
+     "text": "He has not hidden His face from the afflicted one.",
      "indices": [
       12,
       13,
@@ -951,7 +926,7 @@
    "scripture": "My praise for You resounds in the great assembly; I will fulfill my vows before those who fear You.",
    "lines": [
     {
-     "text": "David's praise for God resounds in the great assembly.",
+     "text": "Christ's praise for God resounds in the great assembly.",
      "indices": [
       0,
       1,
@@ -965,7 +940,7 @@
      ]
     },
     {
-     "text": "David will fulfill his vows, his promises, before those who fear God.",
+     "text": "Christ will fulfill His vows, His promises, before those who fear God.",
      "indices": [
       9,
       10,
@@ -1154,7 +1129,7 @@
    "scripture": "Posterity will serve Him; they will declare the Lord to a new generation.",
    "lines": [
     {
-     "text": "Posterity, people yet to come, will serve Him.",
+     "text": "Posterity, people yet to come, will serve God.",
      "indices": [
       0,
       1,
@@ -1185,7 +1160,7 @@
    "scripture": "They will come and proclaim His righteousness to a people yet unborn— all that He has done.",
    "lines": [
     {
-     "text": "They will come and proclaim His righteousness.",
+     "text": "Those people will come and proclaim God's righteousness.",
      "indices": [
       0,
       1,
@@ -1207,7 +1182,7 @@
      ]
     },
     {
-     "text": "They will tell all that He has done.",
+     "text": "They will tell all that God has done.",
      "indices": [
       12,
       13,

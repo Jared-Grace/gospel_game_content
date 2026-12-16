@@ -17,7 +17,7 @@
      ]
     },
     {
-     "text": "It was given to the choirmaster, the leader of the singers.",
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
@@ -44,7 +44,7 @@
      ]
     },
     {
-     "text": "The LORD inclined, bent down, to David.",
+     "text": "The LORD inclined to David.",
      "indices": [
       6,
       7,
@@ -70,13 +70,7 @@
    "scripture": "He lifted me up from the pit of despair, out of the miry clay; He set my feet upon a rock, and made my footsteps firm.",
    "lines": [
     {
-     "text": "Despair is the loss of all hope.",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "The LORD lifted David up from the pit of despair.",
+     "text": "The LORD lifted David up from the pit of despair, the loss of all hope.",
      "indices": [
       0,
       1,
@@ -90,14 +84,7 @@
      ]
     },
     {
-     "text": "Miry clay is deep, sticky mud.",
-     "indices": [
-      12,
-      13
-     ]
-    },
-    {
-     "text": "The LORD lifted David out of the miry clay.",
+     "text": "The LORD lifted David out of the miry clay, deep sticky mud.",
      "indices": [
       9,
       10,
@@ -220,12 +207,6 @@
      ]
     },
     {
-     "text": "Falsehood means lies.",
-     "indices": [
-      24
-     ]
-    },
-    {
      "text": "That man has not turned to those who lapse, slip, into falsehood.",
      "indices": [
       18,
@@ -315,13 +296,7 @@
    "scripture": "Sacrifice and offering You did not desire, but my ears You have opened. Burnt offerings and sin offerings You did not require.",
    "lines": [
     {
-     "text": "A sacrifice is a gift offered to God.",
-     "indices": [
-      0
-     ]
-    },
-    {
-     "text": "The LORD did not desire sacrifice and offering.",
+     "text": "Christ says God did not desire sacrifice and offering.",
      "indices": [
       0,
       1,
@@ -333,7 +308,7 @@
      ]
     },
     {
-     "text": "The LORD has opened David's ears.",
+     "text": "God has opened Christ's ears.",
      "indices": [
       7,
       8,
@@ -344,7 +319,7 @@
      ]
     },
     {
-     "text": "The LORD did not require burnt offerings and sin offerings.",
+     "text": "God did not require burnt offerings and sin offerings, offerings made because of sin.",
      "indices": [
       13,
       14,
@@ -367,13 +342,7 @@
    "scripture": "Then I said, “Here I am, I have come— it is written about me in the scroll: I delight to do Your will, O my God; Your law is within my heart.”",
    "lines": [
     {
-     "text": "A scroll is a rolled up book.",
-     "indices": [
-      16
-     ]
-    },
-    {
-     "text": "Then David said, \"Here I am, I have come.\"",
+     "text": "Then Christ said, \"Here I am, I have come.\"",
      "indices": [
       0,
       1,
@@ -387,7 +356,7 @@
      ]
     },
     {
-     "text": "David said, \"It is written about me in the scroll.\"",
+     "text": "Christ said, \"It is written about Me in the scroll.\" A scroll is a rolled up book.",
      "indices": [
       9,
       10,
@@ -400,7 +369,7 @@
      ]
     },
     {
-     "text": "David delights to do God's will.",
+     "text": "Christ delights to do God's will.",
      "indices": [
       17,
       18,
@@ -414,7 +383,7 @@
      ]
     },
     {
-     "text": "God's law is within David's heart.",
+     "text": "God's law is within Christ's heart.",
      "indices": [
       26,
       27,
@@ -503,7 +472,7 @@
      ]
     },
     {
-     "text": "David has not concealed, hidden, the LORD's loving devotion and faithfulness from the great assembly.",
+     "text": "David has not concealed the LORD's loving devotion and faithfulness from the great assembly.",
      "indices": [
       17,
       18,
@@ -656,7 +625,7 @@
    "scripture": "May those who seek my life be ashamed and confounded; may those who wish me harm be repelled and humiliated.",
    "lines": [
     {
-     "text": "David asks that those who seek his life be ashamed and confounded, confused.",
+     "text": "David asks that those who seek his life be ashamed and confounded.",
      "indices": [
       0,
       1,
@@ -739,12 +708,6 @@
       8,
       9,
       10
-     ]
-    },
-    {
-     "text": "To magnify the LORD means to make His greatness known.",
-     "indices": [
-      22
      ]
     },
     {

@@ -8,7 +8,7 @@
    "scripture": "For the choirmaster. To the tune of “Do Not Destroy.” A Miktam of David, when he fled from Saul into the cave.",
    "lines": [
     {
-     "text": "This psalm is a Miktam of David, a kind of psalm.",
+     "text": "This psalm is a Miktam of David.",
      "indices": [
       10,
       11,
@@ -17,7 +17,7 @@
      ]
     },
     {
-     "text": "It was given to the choirmaster, the leader of the singers.",
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
@@ -37,18 +37,13 @@
      ]
     },
     {
-     "text": "Saul was the king.",
-     "indices": [
-      18
-     ]
-    },
-    {
-     "text": "David wrote it when he fled from Saul into the cave.",
+     "text": "David wrote it when he fled from King Saul into the cave.",
      "indices": [
       14,
       15,
       16,
       17,
+      18,
       19,
       20,
       21
@@ -133,7 +128,7 @@
      ]
     },
     {
-     "text": "God fulfills, carries out, His purpose for David.",
+     "text": "God fulfills His purpose for David.",
      "indices": [
       7,
       8,
@@ -167,12 +162,6 @@
      ]
     },
     {
-     "text": "To rebuke is to scold sharply.",
-     "indices": [
-      9
-     ]
-    },
-    {
      "text": "God rebukes those who trample David.",
      "indices": [
       8,
@@ -184,14 +173,9 @@
      ]
     },
     {
-     "text": "Selah is a pause in the song.",
+     "text": "After a Selah, David says God sends forth His loving devotion and His truth.",
      "indices": [
-      14
-     ]
-    },
-    {
-     "text": "God sends forth His loving devotion and His truth.",
-     "indices": [
+      14,
       15,
       16,
       17,
@@ -223,13 +207,7 @@
      ]
     },
     {
-     "text": "Ravenous means very hungry.",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "David lies down with ravenous beasts.",
+     "text": "David lies down with ravenous, very hungry, beasts.",
      "indices": [
       6,
       7,
@@ -270,12 +248,6 @@
    ],
    "scripture": "Be exalted, O God, above the heavens; may Your glory cover all the earth.",
    "lines": [
-    {
-     "text": "To be exalted is to be lifted high.",
-     "indices": [
-      1
-     ]
-    },
     {
      "text": "David asks God to be exalted above the heavens.",
      "indices": [
@@ -322,13 +294,7 @@
      ]
     },
     {
-     "text": "Despondent means without hope.",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "David's soul was despondent.",
+     "text": "David's soul was despondent, without hope.",
      "indices": [
       7,
       8,
@@ -360,20 +326,9 @@
      ]
     },
     {
-     "text": "Selah is a pause in the song.",
+     "text": "After a Selah, David says his heart is steadfast, firm and steady.",
      "indices": [
-      24
-     ]
-    },
-    {
-     "text": "Steadfast means firm and steady.",
-     "indices": [
-      28
-     ]
-    },
-    {
-     "text": "David's heart is steadfast.",
-     "indices": [
+      24,
       25,
       26,
       27,
@@ -414,14 +369,7 @@
      ]
     },
     {
-     "text": "A harp and a lyre are stringed instruments.",
-     "indices": [
-      5,
-      7
-     ]
-    },
-    {
-     "text": "David calls the harp and lyre to awake!",
+     "text": "David calls the harp and lyre to awake! A lyre is a small harp.",
      "indices": [
       3,
       4,

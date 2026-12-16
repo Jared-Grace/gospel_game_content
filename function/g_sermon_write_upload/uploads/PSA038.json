@@ -32,12 +32,6 @@
    "scripture": "O LORD, do not rebuke me in Your anger or discipline me in Your wrath.",
    "lines": [
     {
-     "text": "To rebuke is to scold sharply.",
-     "indices": [
-      4
-     ]
-    },
-    {
      "text": "David asks the LORD not to rebuke him in His anger.",
      "indices": [
       0,
@@ -49,12 +43,6 @@
       6,
       7,
       8
-     ]
-    },
-    {
-     "text": "Wrath is great anger.",
-     "indices": [
-      14
      ]
     },
     {
@@ -110,13 +98,7 @@
    "scripture": "There is no soundness in my body because of Your anger; there is no rest in my bones because of my sin.",
    "lines": [
     {
-     "text": "Soundness means health.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "There is no soundness in David's body because of the LORD's anger.",
+     "text": "There is no soundness, no health, in David's body because of the LORD's anger.",
      "indices": [
       0,
       1,
@@ -156,7 +138,7 @@
    "scripture": "For my iniquities have overwhelmed me; they are a burden too heavy to bear.",
    "lines": [
     {
-     "text": "David's iniquities, his sins, have overwhelmed him.",
+     "text": "David's iniquities have overwhelmed him.",
      "indices": [
       0,
       1,
@@ -188,20 +170,19 @@
    "scripture": "My wounds are foul and festering because of my sinful folly.",
    "lines": [
     {
-     "text": "Folly is foolishness.",
-     "indices": [
-      10
-     ]
-    },
-    {
-     "text": "David's wounds are foul and festering, rotting, because of his sinful folly.",
+     "text": "David's wounds are foul and festering, rotting.",
      "indices": [
       0,
       1,
       2,
       3,
       4,
-      5,
+      5
+     ]
+    },
+    {
+     "text": "His wounds are like this because of his sinful folly.",
+     "indices": [
       6,
       7,
       8,
@@ -249,13 +230,7 @@
    "scripture": "For my loins are full of burning pain, and no soundness remains in my body.",
    "lines": [
     {
-     "text": "The loins are the lower back and hips.",
-     "indices": [
-      2
-     ]
-    },
-    {
-     "text": "David's loins are full of burning pain.",
+     "text": "David's loins, his lower back and hips, are full of burning pain.",
      "indices": [
       0,
       1,
@@ -299,7 +274,7 @@
      ]
     },
     {
-     "text": "David groans in anguish, deep pain, of heart.",
+     "text": "David groans in anguish of heart.",
      "indices": [
       6,
       7,
@@ -407,13 +382,7 @@
      ]
     },
     {
-     "text": "Kinsmen are relatives.",
-     "indices": [
-      9
-     ]
-    },
-    {
-     "text": "David's kinsmen stand at a distance.",
+     "text": "David's kinsmen, his relatives, stand at a distance.",
      "indices": [
       7,
       8,
@@ -432,12 +401,6 @@
    ],
    "scripture": "Those who seek my life lay snares; those who wish me harm speak destruction, plotting deceit all day long.",
    "lines": [
-    {
-     "text": "A snare is a trap.",
-     "indices": [
-      6
-     ]
-    },
     {
      "text": "Those who seek David's life lay snares.",
      "indices": [
@@ -495,13 +458,7 @@
      ]
     },
     {
-     "text": "Mute means unable to speak.",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "Like a mute man, David does not open his mouth.",
+     "text": "Like a mute man, unable to speak, David does not open his mouth.",
      "indices": [
       9,
       10,
@@ -592,7 +549,7 @@
    "scripture": "For I said, “Let them not gloat over me— those who taunt me when my foot slips.”",
    "lines": [
     {
-     "text": "Some taunt David, mocking him, when his foot slips.",
+     "text": "Some taunt David when his foot slips.",
      "indices": [
       9,
       10,
@@ -748,7 +705,7 @@
    "scripture": "Do not forsake me, O LORD; be not far from me, O my God.",
    "lines": [
     {
-     "text": "David asks the LORD not to forsake, abandon, him.",
+     "text": "David asks the LORD not to forsake him.",
      "indices": [
       0,
       1,

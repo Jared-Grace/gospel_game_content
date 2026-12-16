@@ -8,14 +8,6 @@
    "scripture": "A Psalm of the sons of Korah. A song.",
    "lines": [
     {
-     "text": "The sons of Korah were singers in the temple.",
-     "indices": [
-      4,
-      5,
-      6
-     ]
-    },
-    {
      "text": "This is a psalm of the sons of Korah.",
      "indices": [
       0,
@@ -65,12 +57,6 @@
    "scripture": "The LORD loves the gates of Zion more than all the dwellings of Jacob.",
    "lines": [
     {
-     "text": "Zion is the hill of Jerusalem where God was worshiped.",
-     "indices": [
-      6
-     ]
-    },
-    {
      "text": "The LORD loves the gates of Zion.",
      "indices": [
       0,
@@ -104,13 +90,7 @@
    "scripture": "Glorious things are ascribed to you, O city of God. Selah “I will mention Rahab and Babylon among those who know Me— along with Philistia, Tyre, and Cush — when I say, ‘This one was born in Zion.’ ”",
    "lines": [
     {
-     "text": "To ascribe is to say something belongs to someone.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "Glorious things are ascribed to the city of God.",
+     "text": "Glorious things are ascribed to the city of God, said to belong to her.",
      "indices": [
       0,
       1,
@@ -121,23 +101,12 @@
       6,
       7,
       8,
-      9
-     ]
-    },
-    {
-     "text": "Selah is a word in the psalms that may mean pause.",
-     "indices": [
+      9,
       10
      ]
     },
     {
-     "text": "Rahab here is a name for Egypt.",
-     "indices": [
-      14
-     ]
-    },
-    {
-     "text": "God says, \"I will mention Rahab and Babylon among those who know Me.\"",
+     "text": "God says He will mention Rahab, a name for Egypt, and Babylon, a great kingdom, among those who know Him.",
      "indices": [
       11,
       12,
@@ -208,13 +177,6 @@
      ]
     },
     {
-     "text": "The Most High is a name for God.",
-     "indices": [
-      18,
-      19
-     ]
-    },
-    {
      "text": "The Most High Himself will establish her.",
      "indices": [
       16,
@@ -237,13 +199,7 @@
    "scripture": "The LORD will record in the register of the peoples: “This one was born in Zion.” Selah Singers and pipers will proclaim, “All my springs of joy are in You.”",
    "lines": [
     {
-     "text": "A register is a written list of names.",
-     "indices": [
-      6
-     ]
-    },
-    {
-     "text": "The LORD will record in the register of the peoples.",
+     "text": "The LORD will record in the register, the written list, of the peoples.",
      "indices": [
       0,
       1,
@@ -265,23 +221,12 @@
       12,
       13,
       14,
-      15
-     ]
-    },
-    {
-     "text": "Selah is a word in the psalms that may mean pause.",
-     "indices": [
+      15,
       16
      ]
     },
     {
-     "text": "Pipers are people who play pipes, or flutes.",
-     "indices": [
-      19
-     ]
-    },
-    {
-     "text": "Singers and pipers will proclaim, \"All my springs of joy are in You.\"",
+     "text": "Singers and pipers, who play flutes, will proclaim, \"All my springs of joy are in You.\"",
      "indices": [
       17,
       18,

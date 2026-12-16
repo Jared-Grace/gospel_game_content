@@ -8,14 +8,6 @@
    "scripture": "Bless the LORD, O my soul! O LORD my God, You are very great; You are clothed with splendor and majesty.",
    "lines": [
     {
-     "text": "To bless the LORD means to praise Him.",
-     "indices": [
-      0,
-      1,
-      2
-     ]
-    },
-    {
      "text": "The psalmist tells his soul to bless the LORD!",
      "indices": [
       0,
@@ -61,7 +53,7 @@
    "scripture": "He wraps Himself in light as with a garment; He stretches out the heavens like a tent, laying the beams of His chambers in the waters above, making the clouds His chariot, walking on the wings of the wind.",
    "lines": [
     {
-     "text": "He wraps Himself in light as with a garment.",
+     "text": "The LORD wraps Himself in light as with a garment.",
      "indices": [
       0,
       1,
@@ -75,7 +67,7 @@
      ]
     },
     {
-     "text": "He stretches out the heavens like a tent.",
+     "text": "The LORD stretches out the heavens like a tent.",
      "indices": [
       9,
       10,
@@ -88,13 +80,7 @@
      ]
     },
     {
-     "text": "Chambers are rooms.",
-     "indices": [
-      22
-     ]
-    },
-    {
-     "text": "He lays the beams of His chambers in the waters above.",
+     "text": "The LORD lays the beams of His chambers in the waters above.",
      "indices": [
       17,
       18,
@@ -109,7 +95,7 @@
      ]
     },
     {
-     "text": "He makes the clouds His chariot.",
+     "text": "The LORD makes the clouds His chariot.",
      "indices": [
       27,
       28,
@@ -119,7 +105,7 @@
      ]
     },
     {
-     "text": "He walks on the wings of the wind.",
+     "text": "The LORD walks on the wings of the wind.",
      "indices": [
       32,
       33,
@@ -139,7 +125,7 @@
    "scripture": "He makes the winds His messengers, flames of fire His servants.",
    "lines": [
     {
-     "text": "He makes the winds His messengers.",
+     "text": "The LORD makes the winds His messengers.",
      "indices": [
       0,
       1,
@@ -150,7 +136,7 @@
      ]
     },
     {
-     "text": "He makes flames of fire His servants.",
+     "text": "The LORD makes flames of fire His servants.",
      "indices": [
       6,
       7,
@@ -168,7 +154,7 @@
    "scripture": "He set the earth on its foundations, never to be moved.",
    "lines": [
     {
-     "text": "He set the earth on its foundations.",
+     "text": "The LORD set the earth on its foundations.",
      "indices": [
       0,
       1,
@@ -197,13 +183,7 @@
    "scripture": "You covered it with the deep like a garment; the waters stood above the mountains.",
    "lines": [
     {
-     "text": "The deep is the great sea.",
-     "indices": [
-      5
-     ]
-    },
-    {
-     "text": "God covered the earth with the deep like a garment.",
+     "text": "God covered the earth with the deep, the great sea, like a garment.",
      "indices": [
       0,
       1,
@@ -238,13 +218,7 @@
    "scripture": "At Your rebuke the waters fled; at the sound of Your thunder they hurried away— the mountains rose and the valleys sank to the place You assigned for them— You set a boundary they cannot cross, that they may never again cover the earth.",
    "lines": [
     {
-     "text": "A rebuke is a sharp word of correction.",
-     "indices": [
-      2
-     ]
-    },
-    {
-     "text": "At God's rebuke the waters fled.",
+     "text": "At God's rebuke, His sharp word, the waters fled.",
      "indices": [
       0,
       1,
@@ -255,7 +229,7 @@
      ]
     },
     {
-     "text": "At the sound of His thunder they hurried away.",
+     "text": "At the sound of God's thunder the waters hurried away.",
      "indices": [
       6,
       7,
@@ -305,7 +279,7 @@
      ]
     },
     {
-     "text": "So they may never again cover the earth.",
+     "text": "So the waters may never again cover the earth.",
      "indices": [
       36,
       37,
@@ -326,7 +300,7 @@
    "scripture": "He sends forth springs in the valleys; they flow between the mountains.",
    "lines": [
     {
-     "text": "He sends forth springs in the valleys.",
+     "text": "God sends forth springs in the valleys.",
      "indices": [
       0,
       1,
@@ -403,7 +377,7 @@
      ]
     },
     {
-     "text": "They sing among the branches.",
+     "text": "The birds sing among the branches.",
      "indices": [
       9,
       10,
@@ -421,7 +395,7 @@
    "scripture": "He waters the mountains from His chambers; the earth is satisfied by the fruit of His works.",
    "lines": [
     {
-     "text": "He waters the mountains from His chambers.",
+     "text": "God waters the mountains from His chambers.",
      "indices": [
       0,
       1,
@@ -433,7 +407,7 @@
      ]
     },
     {
-     "text": "The earth is satisfied by the fruit of His works.",
+     "text": "The earth is satisfied by the fruit of God's works.",
      "indices": [
       7,
       8,
@@ -457,13 +431,7 @@
    "scripture": "He makes the grass grow for the livestock and provides crops for man to cultivate, bringing forth food from the earth: wine that gladdens the heart of man, oil that makes his face to shine, and bread that sustains his heart.",
    "lines": [
     {
-     "text": "Livestock are farm animals.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "He makes the grass grow for the livestock.",
+     "text": "God makes the grass grow for the livestock.",
      "indices": [
       0,
       1,
@@ -476,13 +444,7 @@
      ]
     },
     {
-     "text": "To cultivate means to farm the ground.",
-     "indices": [
-      14
-     ]
-    },
-    {
-     "text": "He provides crops for man to cultivate.",
+     "text": "God provides crops for man to cultivate.",
      "indices": [
       8,
       9,
@@ -494,7 +456,7 @@
      ]
     },
     {
-     "text": "He brings forth food from the earth.",
+     "text": "God brings forth food from the earth.",
      "indices": [
       15,
       16,
@@ -517,7 +479,7 @@
      ]
     },
     {
-     "text": "Oil makes his face shine.",
+     "text": "Oil makes man's face shine.",
      "indices": [
       28,
       29,
@@ -529,7 +491,7 @@
      ]
     },
     {
-     "text": "Bread sustains, strengthens, his heart.",
+     "text": "Bread sustains, strengthens, man's heart.",
      "indices": [
       35,
       36,
@@ -640,7 +602,7 @@
    "scripture": "He made the moon to mark the seasons; the sun knows when to set.",
    "lines": [
     {
-     "text": "He made the moon to mark the seasons.",
+     "text": "God made the moon to mark the seasons.",
      "indices": [
       0,
       1,
@@ -684,12 +646,6 @@
      ]
     },
     {
-     "text": "To prowl means to move quietly looking for food.",
-     "indices": [
-      14
-     ]
-    },
-    {
      "text": "Then all the beasts of the forest prowl.",
      "indices": [
       7,
@@ -711,12 +667,6 @@
    "scripture": "The young lions roar for their prey and seek their food from God.",
    "lines": [
     {
-     "text": "Prey is an animal hunted for food.",
-     "indices": [
-      6
-     ]
-    },
-    {
      "text": "The young lions roar for their prey.",
      "indices": [
       0,
@@ -729,7 +679,7 @@
      ]
     },
     {
-     "text": "They seek their food from God.",
+     "text": "The young lions seek their food from God.",
      "indices": [
       7,
       8,
@@ -759,7 +709,7 @@
      ]
     },
     {
-     "text": "They lie down in their dens.",
+     "text": "The lions lie down in their dens.",
      "indices": [
       6,
       7,
@@ -820,7 +770,7 @@
      ]
     },
     {
-     "text": "He has made them all in wisdom.",
+     "text": "The LORD has made them all in wisdom.",
      "indices": [
       7,
       8,
@@ -832,7 +782,7 @@
      ]
     },
     {
-     "text": "The earth is full of His creatures.",
+     "text": "The earth is full of the LORD's creatures.",
      "indices": [
       14,
       15,
@@ -902,15 +852,10 @@
      ]
     },
     {
-     "text": "Leviathan is a great sea creature.",
-     "indices": [
-      4,
-      5
-     ]
-    },
-    {
      "text": "God formed Leviathan to frolic, to play, there.",
      "indices": [
+      4,
+      5,
       6,
       7,
       8,
@@ -954,7 +899,7 @@
    "scripture": "When You give it to them, they gather it up; when You open Your hand, they are satisfied with good things.",
    "lines": [
     {
-     "text": "When God gives food to them, they gather it up.",
+     "text": "When God gives food to the creatures, they gather it up.",
      "indices": [
       0,
       1,
@@ -993,7 +938,7 @@
    "scripture": "When You hide Your face, they are terrified; when You take away their breath, they die and return to dust.",
    "lines": [
     {
-     "text": "When God hides His face, they are terrified.",
+     "text": "When God hides His face, the creatures are terrified.",
      "indices": [
       0,
       1,
@@ -1019,7 +964,7 @@
      ]
     },
     {
-     "text": "Then they return to dust.",
+     "text": "Then the creatures return to dust.",
      "indices": [
       16,
       17,
@@ -1036,7 +981,7 @@
    "scripture": "When You send Your Spirit, they are created, and You renew the face of the earth.",
    "lines": [
     {
-     "text": "When God sends His Spirit, they are created.",
+     "text": "When God sends His Spirit, the creatures are created.",
      "indices": [
       0,
       1,
@@ -1103,7 +1048,7 @@
    "scripture": "He looks on the earth, and it trembles; He touches the mountains, and they smolder.",
    "lines": [
     {
-     "text": "He looks on the earth, and it trembles.",
+     "text": "The LORD looks on the earth, and it trembles.",
      "indices": [
       0,
       1,
@@ -1116,7 +1061,7 @@
      ]
     },
     {
-     "text": "He touches the mountains, and they smolder, they smoke.",
+     "text": "The LORD touches the mountains, and they smolder, they smoke.",
      "indices": [
       8,
       9,
@@ -1150,7 +1095,7 @@
      ]
     },
     {
-     "text": "He will sing praise to his God while he has his being.",
+     "text": "The psalmist will sing praise to his God while he has his being.",
      "indices": [
       9,
       10,
@@ -1174,12 +1119,6 @@
    ],
    "scripture": "May my meditation be pleasing to Him, for I rejoice in the LORD.",
    "lines": [
-    {
-     "text": "Meditation means deep thinking.",
-     "indices": [
-      2
-     ]
-    },
     {
      "text": "The psalmist hopes his meditation is pleasing to the LORD.",
      "indices": [
@@ -1245,7 +1184,7 @@
      ]
     },
     {
-     "text": "Hallelujah means praise the LORD!",
+     "text": "The psalmist says, \"Hallelujah!\" It means praise the LORD.",
      "indices": [
       18
      ]

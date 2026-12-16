@@ -1,0 +1,818 @@
+{
+ "chapter_code": "JOS12",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1",
+    "2",
+    "3"
+   ],
+   "scripture": "Now these are the kings of the land whom the Israelites struck down and whose lands they took beyond the Jordan to the east, from the Arnon Valley to Mount Hermon, including all the Arabah eastward: Sihon king of the Amorites, who lived in Heshbon. He ruled from Aroer on the rim of the Arnon Valley, along the middle of the valley, up to the Jabbok River (the border of the Ammonites), that is, half of Gilead, as well as the Arabah east of the Sea of Chinnereth to the Sea of the Arabah (the Salt Sea ), eastward through Beth-jeshimoth, and southward below the slopes of Pisgah.",
+   "lines": [
+    {
+     "text": "The Israelites struck down kings east of the Jordan River.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "The Israelites took their lands.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "These lands reached from the Arnon Valley to Mount Hermon.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "These lands included all the Arabah to the east.",
+     "indices": [
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    },
+    {
+     "text": "Sihon was king of the Amorites.",
+     "indices": [
+      36,
+      37,
+      38,
+      39,
+      40
+     ]
+    },
+    {
+     "text": "Sihon lived in Heshbon.",
+     "indices": [
+      41,
+      42,
+      43,
+      44
+     ]
+    },
+    {
+     "text": "Sihon ruled from Aroer on the rim of the Arnon Valley.",
+     "indices": [
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+     ]
+    },
+    {
+     "text": "His land went along the middle of the valley up to the Jabbok River.",
+     "indices": [
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66
+     ]
+    },
+    {
+     "text": "The Jabbok River was the border of the Ammonites.",
+     "indices": [
+      67,
+      68,
+      69,
+      70,
+      71
+     ]
+    },
+    {
+     "text": "That is half of Gilead.",
+     "indices": [
+      72,
+      73,
+      74,
+      75,
+      76
+     ]
+    },
+    {
+     "text": "Sihon also ruled the Arabah east of the Sea of Chinnereth.",
+     "indices": [
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87
+     ]
+    },
+    {
+     "text": "It reached to the Sea of the Arabah, the Salt Sea.",
+     "indices": [
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97
+     ]
+    },
+    {
+     "text": "It went east through Beth-jeshimoth.",
+     "indices": [
+      98,
+      99,
+      100,
+      101
+     ]
+    },
+    {
+     "text": "It went south below the slopes of Pisgah.",
+     "indices": [
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "And Og king of Bashan, one of the remnant of the Rephaim, who lived in Ashtaroth and Edrei.",
+   "lines": [
+    {
+     "text": "Og was king of Bashan.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Og was one of the last of the Rephaim, a people of giants.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Og lived in Ashtaroth and Edrei.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "He ruled over Mount Hermon, Salecah, all of Bashan up to the border of the Geshurites and Maacathites, and half of Gilead to the border of Sihon king of Heshbon.",
+   "lines": [
+    {
+     "text": "Og ruled over Mount Hermon and Salecah.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Og ruled all of Bashan up to the border of the Geshurites and Maacathites.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Og ruled half of Gilead to the border of Sihon king of Heshbon.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "Moses, the servant of the LORD, and the Israelites had struck them down and given their land as an inheritance to the Reubenites, the Gadites, and the half-tribe of Manasseh.",
+   "lines": [
+    {
+     "text": "Moses was the servant of the LORD.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Moses and the Israelites had struck down Sihon and Og.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Moses gave their land as an inheritance.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "He gave it to the Reubenites, the Gadites and the half tribe of Manasseh.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24"
+   ],
+   "scripture": "And these are the kings of the land that Joshua and the Israelites conquered beyond the Jordan to the west, from Baal-gad in the Valley of Lebanon to Mount Halak, which rises toward Seir (according to the allotments to the tribes of Israel, Joshua gave them as an inheritance the hill country, the foothills, the Arabah, the slopes, the wilderness, and the Negev—the lands of the Hittites, Amorites, Canaanites, Perizzites, Hivites, and Jebusites): the king of Jericho, one; the king of Ai, which is near Bethel, one; the king of Jerusalem, one; the king of Hebron, one; the king of Jarmuth, one; the king of Lachish, one; the king of Eglon, one; the king of Gezer, one; the king of Debir, one; the king of Geder, one; the king of Hormah, one; the king of Arad, one; the king of Libnah, one; the king of Adullam, one; the king of Makkedah, one; the king of Bethel, one; the king of Tappuah, one; the king of Hepher, one; the king of Aphek, one; the king of Lasharon, one; the king of Madon, one; the king of Hazor, one; the king of Shimron-meron, one; the king of Achshaph, one; the king of Taanach, one; the king of Megiddo, one; the king of Kedesh, one; the king of Jokneam in Carmel, one; the king of Dor in Naphath-dor, one; the king of Goiim in Gilgal, one; and the king of Tirzah, one. So there were thirty-one kings in all.",
+   "lines": [
+    {
+     "text": "Joshua and the Israelites conquered kings west of the Jordan.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "The land reached from Baal-gad in the Valley of Lebanon to Mount Halak.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "Mount Halak rises toward Seir.",
+     "indices": [
+      31,
+      32,
+      33,
+      34
+     ]
+    },
+    {
+     "text": "Joshua gave the land to the tribes of Israel as an inheritance, by their shares.",
+     "indices": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+     ]
+    },
+    {
+     "text": "He gave the hill country, the foothills and the Arabah.",
+     "indices": [
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56
+     ]
+    },
+    {
+     "text": "He gave the slopes, the wilderness and the Negev.",
+     "indices": [
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+     ]
+    },
+    {
+     "text": "These were the lands of the Hittites, Amorites, Canaanites, Perizzites, Hivites and Jebusites.",
+     "indices": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74
+     ]
+    },
+    {
+     "text": "The king of Jericho was one.",
+     "indices": [
+      75,
+      76,
+      77,
+      78,
+      79
+     ]
+    },
+    {
+     "text": "The king of Ai, near Bethel, was one.",
+     "indices": [
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88
+     ]
+    },
+    {
+     "text": "The king of Jerusalem was one.",
+     "indices": [
+      89,
+      90,
+      91,
+      92,
+      93
+     ]
+    },
+    {
+     "text": "The king of Hebron was one.",
+     "indices": [
+      94,
+      95,
+      96,
+      97,
+      98
+     ]
+    },
+    {
+     "text": "The king of Jarmuth was one.",
+     "indices": [
+      99,
+      100,
+      101,
+      102,
+      103
+     ]
+    },
+    {
+     "text": "The king of Lachish was one.",
+     "indices": [
+      104,
+      105,
+      106,
+      107,
+      108
+     ]
+    },
+    {
+     "text": "The king of Eglon was one.",
+     "indices": [
+      109,
+      110,
+      111,
+      112,
+      113
+     ]
+    },
+    {
+     "text": "The king of Gezer was one.",
+     "indices": [
+      114,
+      115,
+      116,
+      117,
+      118
+     ]
+    },
+    {
+     "text": "The king of Debir was one.",
+     "indices": [
+      119,
+      120,
+      121,
+      122,
+      123
+     ]
+    },
+    {
+     "text": "The king of Geder was one.",
+     "indices": [
+      124,
+      125,
+      126,
+      127,
+      128
+     ]
+    },
+    {
+     "text": "The king of Hormah was one.",
+     "indices": [
+      129,
+      130,
+      131,
+      132,
+      133
+     ]
+    },
+    {
+     "text": "The king of Arad was one.",
+     "indices": [
+      134,
+      135,
+      136,
+      137,
+      138
+     ]
+    },
+    {
+     "text": "The king of Libnah was one.",
+     "indices": [
+      139,
+      140,
+      141,
+      142,
+      143
+     ]
+    },
+    {
+     "text": "The king of Adullam was one.",
+     "indices": [
+      144,
+      145,
+      146,
+      147,
+      148
+     ]
+    },
+    {
+     "text": "The king of Makkedah was one.",
+     "indices": [
+      149,
+      150,
+      151,
+      152,
+      153
+     ]
+    },
+    {
+     "text": "The king of Bethel was one.",
+     "indices": [
+      154,
+      155,
+      156,
+      157,
+      158
+     ]
+    },
+    {
+     "text": "The king of Tappuah was one.",
+     "indices": [
+      159,
+      160,
+      161,
+      162,
+      163
+     ]
+    },
+    {
+     "text": "The king of Hepher was one.",
+     "indices": [
+      164,
+      165,
+      166,
+      167,
+      168
+     ]
+    },
+    {
+     "text": "The king of Aphek was one.",
+     "indices": [
+      169,
+      170,
+      171,
+      172,
+      173
+     ]
+    },
+    {
+     "text": "The king of Lasharon was one.",
+     "indices": [
+      174,
+      175,
+      176,
+      177,
+      178
+     ]
+    },
+    {
+     "text": "The king of Madon was one.",
+     "indices": [
+      179,
+      180,
+      181,
+      182,
+      183
+     ]
+    },
+    {
+     "text": "The king of Hazor was one.",
+     "indices": [
+      184,
+      185,
+      186,
+      187,
+      188
+     ]
+    },
+    {
+     "text": "The king of Shimron-meron was one.",
+     "indices": [
+      189,
+      190,
+      191,
+      192,
+      193,
+      194
+     ]
+    },
+    {
+     "text": "The king of Achshaph was one.",
+     "indices": [
+      195,
+      196,
+      197,
+      198,
+      199
+     ]
+    },
+    {
+     "text": "The king of Taanach was one.",
+     "indices": [
+      200,
+      201,
+      202,
+      203,
+      204
+     ]
+    },
+    {
+     "text": "The king of Megiddo was one.",
+     "indices": [
+      205,
+      206,
+      207,
+      208,
+      209
+     ]
+    },
+    {
+     "text": "The king of Kedesh was one.",
+     "indices": [
+      210,
+      211,
+      212,
+      213,
+      214
+     ]
+    },
+    {
+     "text": "The king of Jokneam in Carmel was one.",
+     "indices": [
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221
+     ]
+    },
+    {
+     "text": "The king of Dor in Naphath-dor was one.",
+     "indices": [
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229
+     ]
+    },
+    {
+     "text": "The king of Goiim in Gilgal was one.",
+     "indices": [
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236
+     ]
+    },
+    {
+     "text": "The king of Tirzah was one.",
+     "indices": [
+      237,
+      238,
+      239,
+      240,
+      241,
+      242
+     ]
+    },
+    {
+     "text": "So there were thirty-one kings in all.",
+     "indices": [
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250
+     ]
+    }
+   ]
+  }
+ ]
+}

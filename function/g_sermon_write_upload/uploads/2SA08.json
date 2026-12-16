@@ -1,0 +1,794 @@
+{
+ "chapter_code": "2SA08",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1"
+   ],
+   "scripture": "Some time later, David defeated the Philistines, subdued them, and took Metheg-ammah from the hand of the Philistines.",
+   "lines": [
+    {
+     "text": "Some time later, David defeated the Philistines.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "David subdued the Philistines.",
+     "indices": [
+      7,
+      8
+     ]
+    },
+    {
+     "text": "David took Metheg-ammah from the hand of the Philistines.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2"
+   ],
+   "scripture": "David also defeated the Moabites, made them lie down on the ground, and measured them off with a cord. He measured off with two lengths those to be put to death, and with one length those to be spared. So the Moabites became subject to David and brought him tribute.",
+   "lines": [
+    {
+     "text": "David also defeated the Moabites, a people living east of Israel.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "David made them lie down on the ground.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "David measured them off with a cord.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "With two lengths, David measured off those to be put to death.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "With one length, David measured off those to be spared.",
+     "indices": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+     ]
+    },
+    {
+     "text": "So the Moabites became subject to David.",
+     "indices": [
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+     ]
+    },
+    {
+     "text": "The Moabites brought David tribute, payment to a ruler.",
+     "indices": [
+      46,
+      47,
+      48,
+      49
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "David also defeated Hadadezer son of Rehob, king of Zobah, who had marched out to restore his dominion along the Euphrates River.",
+   "lines": [
+    {
+     "text": "Hadadezer son of Rehob was king of Zobah.",
+     "indices": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Hadadezer had marched out to restore his dominion, his rule, along the Euphrates River.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "David also defeated Hadadezer.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "David captured from him a thousand chariots, seven thousand charioteers, and twenty thousand foot soldiers, and he hamstrung all the horses except a hundred he kept for the chariots.",
+   "lines": [
+    {
+     "text": "David captured a thousand chariots from Hadadezer.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "David captured seven thousand charioteers.",
+     "indices": [
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "David captured twenty thousand foot soldiers.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "David hamstrung all the horses, cutting their legs so they could not run.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "David kept a hundred horses for the chariots.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "When the Arameans of Damascus came to help King Hadadezer of Zobah, David struck down twenty-two thousand men.",
+   "lines": [
+    {
+     "text": "The Arameans of Damascus, a people north of Israel, came to help King Hadadezer of Zobah.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "David struck down twenty-two thousand men.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "Then he placed garrisons in Aram of Damascus, and the Arameans became subject to David and brought him tribute. So the LORD made David victorious wherever he went.",
+   "lines": [
+    {
+     "text": "Then David placed garrisons, groups of guarding soldiers, in Aram of Damascus.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "The Arameans became subject to David.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "The Arameans brought David tribute.",
+     "indices": [
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "So the LORD made David victorious wherever he went.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "And David took the gold shields that belonged to the officers of Hadadezer and brought them to Jerusalem.",
+   "lines": [
+    {
+     "text": "The officers of Hadadezer had gold shields.",
+     "indices": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "David took the gold shields.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "David brought them to Jerusalem.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "And from Betah and Berothai, cities of Hadadezer, King David took a large amount of bronze.",
+   "lines": [
+    {
+     "text": "Betah and Berothai were cities of Hadadezer.",
+     "indices": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "King David took a large amount of bronze from Betah and Berothai.",
+     "indices": [
+      0,
+      1,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "scripture": "When King Toi of Hamath heard that David had defeated the entire army of Hadadezer, he sent his son Joram to greet King David and bless him for fighting and defeating Hadadezer, who had been at war with Toi. Joram brought with him articles of silver and gold and bronze, and King David dedicated these to the LORD, along with the silver and gold he had dedicated from all the nations he had subdued— from Edom and Moab, from the Ammonites and Philistines and Amalekites, and from the spoil of Hadadezer son of Rehob, king of Zobah.",
+   "lines": [
+    {
+     "text": "Toi was king of Hamath.",
+     "indices": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Hadadezer had been at war with Toi.",
+     "indices": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+     ]
+    },
+    {
+     "text": "King Toi heard that David had defeated the entire army of Hadadezer.",
+     "indices": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Toi sent his son Joram to greet King David.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "Joram was to bless David for fighting and defeating Hadadezer.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "text": "Joram brought articles of silver and gold and bronze.",
+     "indices": [
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+     ]
+    },
+    {
+     "text": "King David dedicated these to the LORD, setting them apart for Him.",
+     "indices": [
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+     ]
+    },
+    {
+     "text": "David had subdued many nations.",
+     "indices": [
+      69,
+      70,
+      71,
+      72,
+      73
+     ]
+    },
+    {
+     "text": "David had already dedicated silver and gold from all those nations.",
+     "indices": [
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70
+     ]
+    },
+    {
+     "text": "That silver and gold came from Edom, a nation south of Israel, and from Moab.",
+     "indices": [
+      74,
+      75,
+      76,
+      77
+     ]
+    },
+    {
+     "text": "That silver and gold came from the Ammonites, a people east of Israel, and from the Philistines and Amalekites.",
+     "indices": [
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84
+     ]
+    },
+    {
+     "text": "It came from the spoil of Hadadezer son of Rehob, king of Zobah, spoil being goods taken in war.",
+     "indices": [
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "And David made a name for himself when he returned from striking down eighteen thousand Edomites in the Valley of Salt.",
+   "lines": [
+    {
+     "text": "David struck down eighteen thousand Edomites in the Valley of Salt.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "David made a name for himself, becoming famous, when he returned.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "He placed garrisons throughout Edom, and all the Edomites were subject to David. So the LORD made David victorious wherever he went.",
+   "lines": [
+    {
+     "text": "David placed garrisons throughout Edom.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "All the Edomites were subject to David.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "So the LORD made David victorious wherever he went.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15",
+    "16",
+    "17",
+    "18"
+   ],
+   "scripture": "Thus David reigned over all Israel and administered justice and righteousness for all his people: Joab son of Zeruiah was over the army; Jehoshaphat son of Ahilud was the recorder; Zadok son of Ahitub and Ahimelech son of Abiathar were priests; Seraiah was the scribe; Benaiah son of Jehoiada was over the Cherethites and Pelethites; and David’s sons were priestly leaders.",
+   "lines": [
+    {
+     "text": "David reigned over all Israel.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "David administered justice and righteousness for all his people.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Joab son of Zeruiah was over the army.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Jehoshaphat son of Ahilud was the recorder, who wrote down what happened.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Zadok son of Ahitub was a priest, a man who served God for the people.",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      39,
+      40
+     ]
+    },
+    {
+     "text": "Ahimelech son of Abiathar was a priest.",
+     "indices": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+     ]
+    },
+    {
+     "text": "Seraiah was the scribe, the official who wrote letters and records.",
+     "indices": [
+      41,
+      42,
+      43,
+      44
+     ]
+    },
+    {
+     "text": "Benaiah son of Jehoiada was over the Cherethites and Pelethites, the king's guard soldiers.",
+     "indices": [
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+     ]
+    },
+    {
+     "text": "David's sons were priestly leaders.",
+     "indices": [
+      55,
+      56,
+      57,
+      58,
+      59,
+      60
+     ]
+    }
+   ]
+  }
+ ]
+}

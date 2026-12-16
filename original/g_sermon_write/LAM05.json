@@ -1,0 +1,697 @@
+{
+ "chapter_code": "LAM05",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1"
+   ],
+   "scripture": "Remember, O LORD, what has happened to us. Look and see our disgrace!",
+   "lines": [
+    {
+     "text": "The people prayed, \"Remember, O LORD, what has happened to us.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "The people prayed, \"Look and see our disgrace!\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2"
+   ],
+   "scripture": "Our inheritance has been turned over to strangers, our houses to foreigners.",
+   "lines": [
+    {
+     "text": "Their inheritance, the land God gave their fathers, has been turned over to strangers.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Their houses have been turned over to foreigners.",
+     "indices": [
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "We have become fatherless orphans; our mothers are widows.",
+   "lines": [
+    {
+     "text": "The people have become fatherless orphans.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Their mothers are widows.",
+     "indices": [
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "We must buy the water we drink; our wood comes at a price.",
+   "lines": [
+    {
+     "text": "They must buy the water they drink.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Their wood costs money too.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "We are closely pursued; we are weary and find no rest.",
+   "lines": [
+    {
+     "text": "Enemies chase them closely.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "They are weary, very tired.",
+     "indices": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "They find no rest.",
+     "indices": [
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "We submitted to Egypt and Assyria to get enough bread.",
+   "lines": [
+    {
+     "text": "The people submitted to Egypt and Assyria, two strong nations.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "They did it to get enough bread.",
+     "indices": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "Our fathers sinned and are no more, but we bear their punishment.",
+   "lines": [
+    {
+     "text": "Their fathers sinned.",
+     "indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Their fathers are no more.",
+     "indices": [
+      1,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "But the people bear their fathers' punishment.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "Slaves rule over us; there is no one to deliver us from their hands.",
+   "lines": [
+    {
+     "text": "Slaves rule over them.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "No one can deliver them, set them free, from the slaves' hands.",
+     "indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "We get our bread at the risk of our lives because of the sword in the wilderness.",
+   "lines": [
+    {
+     "text": "There is a sword in the wilderness.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "So they get their bread at the risk of their lives.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "Our skin is as hot as an oven with fever from our hunger.",
+   "lines": [
+    {
+     "text": "They are hungry.",
+     "indices": [
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Their hunger gives them a fever.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Their skin is as hot as an oven.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "Women have been ravished in Zion, virgins in the cities of Judah.",
+   "lines": [
+    {
+     "text": "Women have been ravished, taken by force, in Zion.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Virgins have been ravished in the cities of Judah.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "Princes have been hung up by their hands; elders receive no respect.",
+   "lines": [
+    {
+     "text": "Princes have been hung up by their hands.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "The elders receive no respect.",
+     "indices": [
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "Young men toil at millstones; boys stagger under loads of wood.",
+   "lines": [
+    {
+     "text": "Young men toil at millstones, heavy stones for grinding grain.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Boys stagger under loads of wood.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "The elders have left the city gate; the young men have stopped their music.",
+   "lines": [
+    {
+     "text": "The elders have left the city gate.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "The young men have stopped their music.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "Joy has left our hearts; our dancing has turned to mourning.",
+   "lines": [
+    {
+     "text": "Joy has left their hearts.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Their dancing has turned to mourning.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "The crown has fallen from our head. Woe to us, for we have sinned!",
+   "lines": [
+    {
+     "text": "The crown has fallen from their head.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "The people said, \"Woe to us, for we have sinned!\" Woe is a cry of deep sorrow.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17",
+    "18"
+   ],
+   "scripture": "Because of this, our hearts are faint; because of these, our eyes grow dim— because of Mount Zion, which lies desolate, patrolled by foxes.",
+   "lines": [
+    {
+     "text": "Because of this, their hearts are faint, weak.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Because of these things, their eyes grow dim.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Mount Zion lies desolate, empty and ruined.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "Foxes patrol Mount Zion.",
+     "indices": [
+      16,
+      17,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "Their eyes grow dim because of Mount Zion.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19"
+   ],
+   "scripture": "You, O LORD, reign forever; Your throne endures from generation to generation.",
+   "lines": [
+    {
+     "text": "The people prayed, \"You, O LORD, reign forever.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "The people prayed, \"Your throne endures from generation to generation.\"",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "20"
+   ],
+   "scripture": "Why have You forgotten us forever? Why have You forsaken us for so long?",
+   "lines": [
+    {
+     "text": "The people asked the LORD, \"Why have You forgotten us forever?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The people asked the LORD, \"Why have You forsaken us for so long?\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "21",
+    "22"
+   ],
+   "scripture": "Restore us to Yourself, O LORD, so we may return; renew our days as of old, unless You have utterly rejected us and remain angry with us beyond measure.",
+   "lines": [
+    {
+     "text": "The people prayed, \"Restore us to Yourself, O LORD, so we may return.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "The people prayed, \"Renew our days as of old.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "The people added, \"Unless You have utterly rejected us.\"",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "The people added, \"Unless You remain angry with us beyond measure.\"",
+     "indices": [
+      16,
+      17,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    }
+   ]
+  }
+ ]
+}

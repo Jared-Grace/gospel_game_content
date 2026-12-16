@@ -1,0 +1,763 @@
+{
+ "chapter_code": "SNG05",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1"
+   ],
+   "scripture": "I have come to my garden, my sister, my bride; I have gathered my myrrh with my spice. I have eaten my honeycomb with my honey; I have drunk my wine with my milk. Eat, O friends, and drink; drink freely, O beloved.",
+   "lines": [
+    {
+     "text": "The man says, \"I have come to my garden, my sister, my bride.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "He says, \"I have gathered my myrrh with my spice.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "He says, \"I have eaten my honeycomb with my honey.\"",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "He says, \"I have drunk my wine with my milk.\"",
+     "indices": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "Someone says, \"Eat, O friends, and drink.\"",
+     "indices": [
+      34,
+      35,
+      36,
+      37,
+      38
+     ]
+    },
+    {
+     "text": "Someone says, \"Drink freely, O beloved.\"",
+     "indices": [
+      39,
+      40,
+      41,
+      42
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2"
+   ],
+   "scripture": "I sleep, but my heart is awake. A sound! My beloved is knocking: “Open to me, my sister, my darling, my dove, my flawless one. My head is drenched with dew, my hair with the dampness of the night.”",
+   "lines": [
+    {
+     "text": "The woman says, \"I sleep, but my heart is awake.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "She says, \"A sound! My beloved is knocking.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Her beloved says, \"Open to me, my sister, my darling.\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "He calls her, \"My dove, my flawless one.\"",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "He says his head is drenched with dew, the drops of water that form at night.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "He says, \"My hair is drenched with the dampness of the night.\"",
+     "indices": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "I have taken off my robe— must I put it back on? I have washed my feet— must I soil them again?",
+   "lines": [
+    {
+     "text": "The woman says, \"I have taken off my robe; must I put it back on?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "She has washed her feet, and asks if she must soil them, make them dirty, again.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "My beloved put his hand to the latch; my heart pounded for him.",
+   "lines": [
+    {
+     "text": "The woman's beloved put his hand to the latch, the lock that holds the door shut.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "She says, \"My heart pounded for him.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "I rose up to open for my beloved. My hands dripped with myrrh, my fingers with flowing myrrh on the handles of the bolt.",
+   "lines": [
+    {
+     "text": "The woman says, \"I rose up to open for my beloved.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "She says, \"My hands dripped with myrrh.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Her fingers dripped with flowing myrrh on the handles of the bolt, the bar that locks the door.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "I opened for my beloved, but he had turned and gone. My heart sank at his departure. I sought him, but did not find him. I called, but he did not answer.",
+   "lines": [
+    {
+     "text": "The woman says, \"I opened for my beloved.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "But her beloved had turned and gone.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "She says, \"My heart sank at his departure, at his leaving.\"",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "She says, \"I sought him, but did not find him.\"",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "She says, \"I called, but he did not answer.\"",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "I encountered the watchmen on their rounds of the city. They beat me and bruised me; they took away my cloak, those guardians of the walls.",
+   "lines": [
+    {
+     "text": "The woman met the watchmen on their rounds of the city.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "The watchmen beat her.",
+     "indices": [
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "The watchmen bruised her.",
+     "indices": [
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Those guardians of the walls took away her cloak, her outer coat.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "O daughters of Jerusalem, I adjure you, if you find my beloved, tell him I am sick with love.",
+   "lines": [
+    {
+     "text": "The woman says, \"O daughters of Jerusalem, I adjure you.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "She says, \"If you find my beloved, tell him I am sick with love.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "How is your beloved better than others, O most beautiful among women? How is your beloved better than another, that you charge us so?",
+   "lines": [
+    {
+     "text": "The daughters of Jerusalem answer her.",
+     "indices": [
+      0
+     ]
+    },
+    {
+     "text": "They ask, \"How is your beloved better than others, O most beautiful among women?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "They ask how her beloved is better than another, that she charges, or commands, them so.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "My beloved is dazzling and ruddy, outstanding among ten thousand.",
+   "lines": [
+    {
+     "text": "The woman says her beloved is dazzling, very bright, and ruddy, with a healthy red color.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Her beloved is outstanding among ten thousand.",
+     "indices": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "His head is purest gold; his hair is wavy and black as a raven.",
+   "lines": [
+    {
+     "text": "The woman says, \"His head is purest gold.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "She says his hair is wavy and black as a raven, a big black bird.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "His eyes are like doves beside the streams of water, bathed in milk and mounted like jewels.",
+   "lines": [
+    {
+     "text": "The woman says, \"His eyes are like doves beside the streams of water.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "His eyes are bathed in milk.",
+     "indices": [
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "His eyes are mounted like jewels.",
+     "indices": [
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "His cheeks are like beds of spice, towers of perfume. His lips are like lilies, dripping with flowing myrrh.",
+   "lines": [
+    {
+     "text": "The woman says, \"His cheeks are like beds of spice.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "His cheeks are like towers of perfume.",
+     "indices": [
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "She says, \"His lips are like lilies.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "His lips are dripping with flowing myrrh.",
+     "indices": [
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "His arms are rods of gold set with beryl. His body is an ivory panel bedecked with sapphires.",
+   "lines": [
+    {
+     "text": "The woman says his arms are rods of gold set with beryl, a precious stone.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "She says his body is an ivory panel bedecked, or decorated, with blue sapphire stones.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "His legs are pillars of marble set on bases of pure gold. His appearance is like Lebanon, as majestic as the cedars.",
+   "lines": [
+    {
+     "text": "The woman says his legs are pillars of marble, smooth stone, set on bases of pure gold.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "She says, \"His appearance is like Lebanon.\"",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Her beloved is as majestic, as grand and noble, as the cedars.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "His mouth is most sweet; he is altogether lovely. This is my beloved, and this is my friend, O daughters of Jerusalem.",
+   "lines": [
+    {
+     "text": "The woman says, \"His mouth is most sweet.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "She says, \"He is altogether lovely.\"",
+     "indices": [
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "She says, \"This is my beloved, O daughters of Jerusalem.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "She says, \"This is my friend.\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -8,12 +8,6 @@
    "scripture": "For the choirmaster: To the tune of “Do Not Destroy.” A Psalm of Asaph. A song.",
    "lines": [
     {
-     "text": "A choirmaster is the leader of the singers.",
-     "indices": [
-      2
-     ]
-    },
-    {
      "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
@@ -125,12 +119,6 @@
    "scripture": "When the earth and all its dwellers quake, it is I who bear up its pillars. Selah I say to the proud, ‘Do not boast,’ and to the wicked, ‘Do not lift up your horn.",
    "lines": [
     {
-     "text": "To quake is to shake.",
-     "indices": [
-      7
-     ]
-    },
-    {
      "text": "The earth and all its dwellers quake.",
      "indices": [
       0,
@@ -144,13 +132,7 @@
      ]
     },
     {
-     "text": "Pillars are strong posts that hold something up.",
-     "indices": [
-      15
-     ]
-    },
-    {
-     "text": "God says, \"It is I who bear up its pillars.\"",
+     "text": "God says, \"It is I who bear up its pillars.\" Pillars are strong posts that hold something up.",
      "indices": [
       8,
       9,
@@ -159,12 +141,7 @@
       12,
       13,
       14,
-      15
-     ]
-    },
-    {
-     "text": "Selah is a word in the psalms that may mean pause.",
-     "indices": [
+      15,
       16
      ]
     },
@@ -179,12 +156,6 @@
       22,
       23,
       24
-     ]
-    },
-    {
-     "text": "A horn is a sign of strength and power.",
-     "indices": [
-      34
      ]
     },
     {
@@ -224,17 +195,7 @@
      ]
     },
     {
-     "text": "To speak with an outstretched neck is to speak proudly.",
-     "indices": [
-      9,
-      10,
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "God says, \"Do not speak with an outstretched neck.\"",
+     "text": "God says, \"Do not speak with an outstretched neck.\" That means to speak proudly.",
      "indices": [
       8,
       9,
@@ -254,12 +215,6 @@
    ],
    "scripture": "For exaltation comes neither from east nor west, nor out of the desert, but it is God who judges; He brings down one and exalts another.",
    "lines": [
-    {
-     "text": "Exaltation is being lifted up to honor.",
-     "indices": [
-      1
-     ]
-    },
     {
      "text": "Exaltation comes neither from east nor west.",
      "indices": [
@@ -359,13 +314,7 @@
      ]
     },
     {
-     "text": "Dregs are the last bitter bits at the bottom of a cup.",
-     "indices": [
-      34
-     ]
-    },
-    {
-     "text": "All the wicked of the earth drink it down to the dregs.",
+     "text": "All the wicked of the earth drink it down to the dregs, the last bitter bits at the bottom.",
      "indices": [
       22,
       23,

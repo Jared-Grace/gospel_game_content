@@ -1,0 +1,933 @@
+{
+ "chapter_code": "JOB22",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1",
+    "2"
+   ],
+   "scripture": "Then Eliphaz the Temanite replied: “Can a man be of use to God? Can even a wise man benefit Him?",
+   "lines": [
+    {
+     "text": "Then Eliphaz the Temanite replied to Job.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Eliphaz asked, \"Can a man be of use to God?\"",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Eliphaz asked, \"Can even a wise man benefit Him?\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "Does it delight the Almighty that you are righteous? Does He profit if your ways are blameless?",
+   "lines": [
+    {
+     "text": "Eliphaz asked, \"Does it delight the Almighty that you are righteous?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Eliphaz asked, \"Does He profit if your ways are blameless?\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "Is it for your reverence that He rebukes you and enters into judgment against you?",
+   "lines": [
+    {
+     "text": "Eliphaz asked, \"Is it for your reverence that He rebukes you?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Eliphaz asked, \"Is it for your reverence that He enters into judgment against you?\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "Is not your wickedness great? Are not your iniquities endless?",
+   "lines": [
+    {
+     "text": "Eliphaz asked Job, \"Is not your wickedness great?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Eliphaz asked, \"Are not your iniquities endless?\"",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "For you needlessly demanded security from your brothers and deprived the naked of their clothing.",
+   "lines": [
+    {
+     "text": "Eliphaz said, \"You needlessly demanded security from your brothers.\" Security here is something held until a debt is paid.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Eliphaz said, \"You took the clothing of the naked.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7",
+    "8"
+   ],
+   "scripture": "You gave no water to the weary and withheld food from the famished, while the land belonged to a mighty man, and a man of honor lived on it.",
+   "lines": [
+    {
+     "text": "Eliphaz said, \"You gave no water to the weary.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Eliphaz said, \"You withheld food from the famished.\" Famished means very hungry.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Eliphaz said, \"Meanwhile the land belonged to a mighty man.\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "Eliphaz said, \"A man of honor lived on it.\"",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "You sent widows away empty-handed, and the strength of the fatherless was crushed.",
+   "lines": [
+    {
+     "text": "Eliphaz said, \"You sent widows away empty handed.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Eliphaz said, \"The strength of the fatherless was crushed.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10",
+    "11"
+   ],
+   "scripture": "Therefore snares surround you, and sudden peril terrifies you; it is so dark you cannot see, and a flood of water covers you.",
+   "lines": [
+    {
+     "text": "Eliphaz said, \"Therefore snares surround you.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Eliphaz said, \"Sudden peril terrifies you.\" Peril is danger.",
+     "indices": [
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Eliphaz said, \"It is so dark you cannot see.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Eliphaz said, \"A flood of water covers you.\"",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "Is not God as high as the heavens? Look at the highest stars, how lofty they are!",
+   "lines": [
+    {
+     "text": "Eliphaz asked, \"Is not God as high as the heavens?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Eliphaz said, \"Look at the highest stars, how lofty they are!\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "Yet you say: ‘What does God know? Does He judge through thick darkness?",
+   "lines": [
+    {
+     "text": "Eliphaz said to Job, \"Yet you say, 'What does God know?'\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Eliphaz said, \"You say, 'Does He judge through thick darkness?'\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "Thick clouds veil Him so He does not see us as He traverses the vault of heaven.’",
+   "lines": [
+    {
+     "text": "Eliphaz said, \"You say, 'Thick clouds veil Him.'\" To veil is to hide behind a cover.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Eliphaz said, \"You say, 'So He does not see us.'\"",
+     "indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Eliphaz said, \"You say, 'He traverses the vault of heaven.'\" The vault of heaven is the great dome of the sky.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "Will you stay on the ancient path that wicked men have trod?",
+   "lines": [
+    {
+     "text": "Eliphaz said, \"Wicked men have trod an ancient path.\"",
+     "indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Eliphaz asked, \"Will you stay on that path?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "They were snatched away before their time, and their foundations were swept away by a flood.",
+   "lines": [
+    {
+     "text": "Eliphaz said, \"They were snatched away before their time.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Eliphaz said, \"Their foundations were swept away by a flood.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17"
+   ],
+   "scripture": "They said to God, ‘Depart from us. What can the Almighty do to us?’",
+   "lines": [
+    {
+     "text": "Eliphaz said, \"They said to God, 'Depart from us.'\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Eliphaz said, \"They asked, 'What can the Almighty do to us?'\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "18"
+   ],
+   "scripture": "But it was He who filled their houses with good things; so I stay far from the counsel of the wicked.",
+   "lines": [
+    {
+     "text": "Eliphaz said, \"But it was He who filled their houses with good things.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Eliphaz said, \"So I stay far from the counsel of the wicked.\"",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19",
+    "20"
+   ],
+   "scripture": "The righteous see it and are glad; the innocent mock them: ‘Surely our foes are destroyed, and fire has consumed their excess.’",
+   "lines": [
+    {
+     "text": "Eliphaz said, \"The righteous see it and are glad.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Eliphaz said, \"The innocent mock them.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Eliphaz said, \"They say, 'Surely our foes are destroyed.'\" Foes are enemies.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Eliphaz said, \"They say, 'Fire has consumed their excess.'\" Their excess is what they had left.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "21"
+   ],
+   "scripture": "Reconcile now and be at peace with Him; thereby good will come to you.",
+   "lines": [
+    {
+     "text": "Eliphaz said, \"Reconcile now and be at peace with Him.\" To reconcile is to become friends again.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Eliphaz said, \"Thereby good will come to you.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "22"
+   ],
+   "scripture": "Receive instruction from His mouth, and lay up His words in your heart.",
+   "lines": [
+    {
+     "text": "Eliphaz said, \"Receive instruction from His mouth.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Eliphaz said, \"Lay up His words in your heart.\"",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "23",
+    "24",
+    "25"
+   ],
+   "scripture": "If you return to the Almighty, you will be restored. If you remove injustice from your tents and consign your gold to the dust and the gold of Ophir to the stones of the ravines, then the Almighty will be your gold and the finest silver for you.",
+   "lines": [
+    {
+     "text": "Eliphaz said, \"If you return to the Almighty, you will be restored.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Suppose Job removed injustice from his tents.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Suppose Job consigned his gold to the dust, throwing it away.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "Suppose he threw the gold of Ophir among the stones of the ravines. Ophir was a place known for gold.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    },
+    {
+     "text": "Then, Eliphaz said, the Almighty would be Job's gold.",
+     "indices": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    },
+    {
+     "text": "Then the Almighty would be the finest silver for Job.",
+     "indices": [
+      35,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "26"
+   ],
+   "scripture": "Surely then you will delight in the Almighty and lift up your face to God.",
+   "lines": [
+    {
+     "text": "Eliphaz said, \"Surely then you will delight in the Almighty.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Eliphaz said, \"You will lift up your face to God.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "27"
+   ],
+   "scripture": "You will pray to Him, and He will hear you, and you will fulfill your vows.",
+   "lines": [
+    {
+     "text": "Eliphaz said, \"You will pray to Him, and He will hear you.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Eliphaz said, \"You will fulfill your vows.\" A vow is a solemn promise made to God.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "28"
+   ],
+   "scripture": "Your decisions will be carried out, and light will shine on your ways.",
+   "lines": [
+    {
+     "text": "Eliphaz said, \"Your decisions will be carried out.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Eliphaz said, \"Light will shine on your ways.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "29"
+   ],
+   "scripture": "When men are brought low and you say, ‘Lift them up!’ then He will save the lowly.",
+   "lines": [
+    {
+     "text": "Suppose men are brought low, and Job says, \"Lift them up!\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Then, Eliphaz said, God will save the lowly.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "30"
+   ],
+   "scripture": "He will deliver even one who is not innocent, rescuing him through the cleanness of your hands.”",
+   "lines": [
+    {
+     "text": "Eliphaz said, \"He will deliver even one who is not innocent.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Eliphaz said, \"He will rescue him through the cleanness of your hands.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  }
+ ]
+}

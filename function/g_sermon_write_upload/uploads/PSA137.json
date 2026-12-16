@@ -8,13 +8,7 @@
    "scripture": "By the rivers of Babylon we sat and wept when we remembered Zion.",
    "lines": [
     {
-     "text": "Babylon was the land where Israel was held captive.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "By the rivers of Babylon the captives sat and wept.",
+     "text": "By the rivers of Babylon, the captives from Israel sat and wept.",
      "indices": [
       0,
       1,
@@ -46,13 +40,7 @@
    "scripture": "There on the willows we hung our harps, for there our captors requested a song; our tormentors demanded songs of joy: “Sing us a song of Zion.”",
    "lines": [
     {
-     "text": "Willows are trees that grow by water.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "There the captives hung their harps on the willows.",
+     "text": "There the captives hung their harps on the willows, trees that grow by water.",
      "indices": [
       0,
       1,
@@ -202,12 +190,6 @@
    ],
    "scripture": "Remember, O LORD, the sons of Edom on the day Jerusalem fell: “Destroy it,” they said, “tear it down to its foundations!”",
    "lines": [
-    {
-     "text": "Edom was a nation near Israel.",
-     "indices": [
-      6
-     ]
-    },
     {
      "text": "On the day Jerusalem fell, the sons of Edom said, \"Destroy it.\"",
      "indices": [

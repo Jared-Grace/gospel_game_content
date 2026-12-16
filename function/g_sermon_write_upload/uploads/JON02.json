@@ -1,0 +1,420 @@
+{
+ "chapter_code": "JON02",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1",
+    "2"
+   ],
+   "scripture": "From inside the fish, Jonah prayed to the LORD his God, saying: “In my distress I called to the LORD, and He answered me. From the belly of Sheol I called for help, and You heard my voice.",
+   "lines": [
+    {
+     "text": "Jonah prayed from inside the fish.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Jonah prayed to the LORD his God.",
+     "indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Jonah said, \"In my distress I called to the LORD.\"",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Jonah said, \"He answered me.\"",
+     "indices": [
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "Jonah called for help from the belly of Sheol, the place of the dead.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "Jonah said to the LORD, \"You heard my voice.\"",
+     "indices": [
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "For You cast me into the deep, into the heart of the seas, and the current swirled about me; all Your breakers and waves swept over me.",
+   "lines": [
+    {
+     "text": "Jonah said to the LORD, \"You cast me into the deep.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Jonah said, \"You cast me into the heart of the seas.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Jonah said, \"The current swirled about me.\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Jonah said all the LORD's breakers, big crashing waves, swept over him.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "At this, I said, ‘I have been banished from Your sight; yet I will look once more toward Your holy temple.’",
+   "lines": [
+    {
+     "text": "Jonah said he had been banished, sent away, from the LORD's sight.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Yet Jonah would look once more toward the LORD's holy temple, His house in Jerusalem.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "The waters engulfed me to take my life; the watery depths closed around me; the seaweed wrapped around my head.",
+   "lines": [
+    {
+     "text": "Jonah said, \"The waters engulfed me to take my life.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Jonah said, \"The watery depths closed around me.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Jonah said, \"The seaweed wrapped around my head.\"",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "To the roots of the mountains I descended; the earth beneath me barred me in forever! But You raised my life from the pit, O LORD my God!",
+   "lines": [
+    {
+     "text": "Jonah said he went down to the roots of the mountains.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "The earth beneath him barred him in, locking him in forever.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Jonah said, \"But You raised my life from the pit, O LORD my God!\"",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "As my life was fading away, I remembered the LORD. My prayer went up to You, to Your holy temple.",
+   "lines": [
+    {
+     "text": "Jonah's life was fading away.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Then Jonah remembered the LORD.",
+     "indices": [
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Jonah said, \"My prayer went up to You, to Your holy temple.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "Those who cling to worthless idols forsake His loving devotion.",
+   "lines": [
+    {
+     "text": "Some people cling to worthless idols, statues they worship as gods.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Those people forsake, leaving behind, His loving devotion, His faithful love.",
+     "indices": [
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "But I, with the voice of thanksgiving, will sacrifice to You. I will fulfill what I have vowed. Salvation is from the LORD!”",
+   "lines": [
+    {
+     "text": "Jonah said, \"But I, with the voice of thanksgiving, will sacrifice to You.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Jonah said, \"I will fulfill what I have vowed.\"",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Jonah said salvation, being saved and rescued, is from the LORD!",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "And the LORD commanded the fish, and it vomited Jonah onto dry land.",
+   "lines": [
+    {
+     "text": "The LORD commanded the fish.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The fish vomited Jonah onto dry land.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  }
+ ]
+}

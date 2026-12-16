@@ -8,7 +8,7 @@
    "scripture": "A song of ascents.",
    "lines": [
     {
-     "text": "This is a song of ascents, a song sung going up to Jerusalem.",
+     "text": "This is a song of ascents.",
      "indices": [
       0,
       1,
@@ -64,16 +64,7 @@
      ]
     },
     {
-     "text": "The Mighty One of Jacob is a name for God.",
-     "indices": [
-      24,
-      25,
-      26,
-      27
-     ]
-    },
-    {
-     "text": "David made a vow to the Mighty One of Jacob.",
+     "text": "David made a vow to the Mighty One of Jacob, a name for God.",
      "indices": [
       20,
       21,
@@ -154,13 +145,7 @@
    "scripture": "We heard that the ark was in Ephrathah; we found it in the fields of Jaar.",
    "lines": [
     {
-     "text": "The ark was the holy chest of God's covenant.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "We heard that the ark was in Ephrathah.",
+     "text": "We heard that the ark, the holy chest of God's covenant, was in Ephrathah, another name for Bethlehem.",
      "indices": [
       0,
       1,
@@ -203,12 +188,6 @@
       4,
       5,
       6
-     ]
-    },
-    {
-     "text": "A footstool is a low stool for resting the feet.",
-     "indices": [
-      12
      ]
     },
     {
@@ -293,13 +272,6 @@
    ],
    "scripture": "For the sake of Your servant David, do not reject Your anointed one.",
    "lines": [
-    {
-     "text": "The anointed one is the king God has chosen.",
-     "indices": [
-      11,
-      12
-     ]
-    },
     {
      "text": "For David's sake, the psalmist asks the LORD not to reject His anointed one.",
      "indices": [
@@ -540,12 +512,6 @@
    ],
    "scripture": "There I will make a horn grow for David; I have prepared a lamp for My anointed one.",
    "lines": [
-    {
-     "text": "A horn here stands for strength.",
-     "indices": [
-      5
-     ]
-    },
     {
      "text": "There the LORD will make a horn grow for David.",
      "indices": [

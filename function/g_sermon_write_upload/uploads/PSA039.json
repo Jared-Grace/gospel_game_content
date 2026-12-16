@@ -17,7 +17,7 @@
      ]
     },
     {
-     "text": "It was given to the choirmaster, the leader of the singers.",
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
@@ -61,13 +61,7 @@
      ]
     },
     {
-     "text": "A muzzle is a cover over the mouth.",
-     "indices": [
-      23
-     ]
-    },
-    {
-     "text": "David said he would guard his mouth with a muzzle while the wicked are present.",
+     "text": "David said he would guard his mouth with a muzzle, a cover over the mouth, while the wicked are present.",
      "indices": [
       16,
       17,
@@ -186,13 +180,7 @@
      ]
     },
     {
-     "text": "Fleeting means passing quickly.",
-     "indices": [
-      34
-     ]
-    },
-    {
-     "text": "David asked to know how fleeting his life is.",
+     "text": "David asked to know how fleeting, how quickly passing, his life is.",
      "indices": [
       30,
       31,
@@ -214,13 +202,7 @@
    "scripture": "You, indeed, have made my days as handbreadths, and my lifetime as nothing before You. Truly each man at his best exists as but a breath. Selah Surely every man goes about like a phantom; surely he bustles in vain; he heaps up riches not knowing who will haul them away.",
    "lines": [
     {
-     "text": "A handbreadth is the width of a hand.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "The LORD has made David's days as handbreadths.",
+     "text": "The LORD has made David's days as handbreadths, each the width of a hand.",
      "indices": [
       0,
       1,
@@ -261,20 +243,9 @@
      ]
     },
     {
-     "text": "Selah is a pause in the song.",
+     "text": "After a Selah, David says every man goes about like a phantom, a ghost.",
      "indices": [
-      26
-     ]
-    },
-    {
-     "text": "A phantom is a shadow, a ghost.",
-     "indices": [
-      34
-     ]
-    },
-    {
-     "text": "Every man goes about like a phantom.",
-     "indices": [
+      26,
       27,
       28,
       29,
@@ -357,7 +328,7 @@
    "scripture": "Deliver me from all my transgressions; do not make me the reproach of fools.",
    "lines": [
     {
-     "text": "David asks the Lord to deliver him from all his transgressions, his sins.",
+     "text": "David asks the Lord to deliver him from all his transgressions.",
      "indices": [
       0,
       1,
@@ -365,12 +336,6 @@
       3,
       4,
       5
-     ]
-    },
-    {
-     "text": "A reproach is something mocked.",
-     "indices": [
-      11
      ]
     },
     {
@@ -395,7 +360,7 @@
    "scripture": "I have become mute; I do not open my mouth because of what You have done.",
    "lines": [
     {
-     "text": "David has become mute, silent.",
+     "text": "David has become mute.",
      "indices": [
       0,
       1,
@@ -429,13 +394,7 @@
    "scripture": "Remove Your scourge from me; I am perishing by the force of Your hand.",
    "lines": [
     {
-     "text": "A scourge is a whip.",
-     "indices": [
-      2
-     ]
-    },
-    {
-     "text": "David asks the LORD to remove His scourge from him.",
+     "text": "David asks the LORD to remove His scourge, His whip, from him.",
      "indices": [
       0,
       1,
@@ -507,14 +466,9 @@
      ]
     },
     {
-     "text": "Selah is a pause in the song.",
+     "text": "After a Selah, David asks the LORD to hear his prayer.",
      "indices": [
-      24
-     ]
-    },
-    {
-     "text": "David asks the LORD to hear his prayer.",
-     "indices": [
+      24,
       25,
       26,
       27,

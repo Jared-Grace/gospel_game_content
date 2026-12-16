@@ -1,0 +1,755 @@
+{
+ "chapter_code": "EXO31",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1",
+    "2"
+   ],
+   "scripture": "Then the LORD said to Moses, “See, I have called by name Bezalel son of Uri, the son of Hur, of the tribe of Judah.",
+   "lines": [
+    {
+     "text": "Then the LORD spoke to Moses.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The LORD had called a man named Bezalel by name.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Bezalel was the son of Uri.",
+     "indices": [
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Uri was the son of Hur.",
+     "indices": [
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Bezalel was from the tribe of Judah.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3",
+    "4",
+    "5"
+   ],
+   "scripture": "And I have filled him with the Spirit of God, with skill, ability, and knowledge in all kinds of craftsmanship, to design artistic works in gold, silver, and bronze, to cut gemstones for settings, and to carve wood, so that he may be a master of every craft.",
+   "lines": [
+    {
+     "text": "The LORD filled Bezalel with the Spirit of God.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "He filled Bezalel with skill, ability, and knowledge in every kind of craft.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Bezalel could design works of art in gold, silver, and bronze.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "He could cut gemstones for settings.",
+     "indices": [
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "He could carve wood.",
+     "indices": [
+      34,
+      35,
+      36,
+      37
+     ]
+    },
+    {
+     "text": "Bezalel would be a master of every craft.",
+     "indices": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "scripture": "Moreover, I have selected Oholiab son of Ahisamach, of the tribe of Dan, as his assistant. I have also given skill to all the craftsmen, that they may fashion all that I have commanded you: the Tent of Meeting, the ark of the Testimony and the mercy seat upon it, and all the other furnishings of the tent— the table with its utensils, the pure gold lampstand with all its utensils, the altar of incense, the altar of burnt offering with all its utensils, and the basin with its stand— as well as the woven garments, both the holy garments for Aaron the priest and the garments for his sons to serve as priests, in addition to the anointing oil and fragrant incense for the Holy Place. They are to make them according to all that I have commanded you.”",
+   "lines": [
+    {
+     "text": "The LORD also chose Oholiab to help Bezalel.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Oholiab was the son of Ahisamach.",
+     "indices": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Oholiab was from the tribe of Dan.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "The LORD gave skill to all the craftsmen.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "They would make all that the LORD commanded Moses.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    },
+    {
+     "text": "They would make the Tent of Meeting.",
+     "indices": [
+      35,
+      36,
+      37,
+      38
+     ]
+    },
+    {
+     "text": "They would make the ark of the Testimony.",
+     "indices": [
+      39,
+      40,
+      41,
+      42,
+      43
+     ]
+    },
+    {
+     "text": "They would make the mercy seat on it.",
+     "indices": [
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+     ]
+    },
+    {
+     "text": "They would make all the other furnishings, the things that fill a room for its use, of the tent.",
+     "indices": [
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+     ]
+    },
+    {
+     "text": "They would make the table with its utensils.",
+     "indices": [
+      58,
+      59,
+      60,
+      61,
+      62
+     ]
+    },
+    {
+     "text": "They would make the pure gold lampstand with all its utensils.",
+     "indices": [
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70
+     ]
+    },
+    {
+     "text": "They would make the altar of incense.",
+     "indices": [
+      71,
+      72,
+      73,
+      74
+     ]
+    },
+    {
+     "text": "They would make the altar of burnt offering with all its utensils.",
+     "indices": [
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83
+     ]
+    },
+    {
+     "text": "They would make the basin with its stand.",
+     "indices": [
+      84,
+      85,
+      86,
+      87,
+      88,
+      89
+     ]
+    },
+    {
+     "text": "They would make the woven garments.",
+     "indices": [
+      90,
+      91,
+      92,
+      93,
+      94,
+      95
+     ]
+    },
+    {
+     "text": "They would make the holy garments for Aaron the priest.",
+     "indices": [
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103
+     ]
+    },
+    {
+     "text": "They would make garments for Aaron's sons to serve as priests.",
+     "indices": [
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113
+     ]
+    },
+    {
+     "text": "They would make the anointing oil.",
+     "indices": [
+      114,
+      115,
+      116,
+      117,
+      118,
+      119
+     ]
+    },
+    {
+     "text": "They would make sweet incense for the Holy Place.",
+     "indices": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126
+     ]
+    },
+    {
+     "text": "They were to make everything just as the LORD commanded Moses.",
+     "indices": [
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12",
+    "13"
+   ],
+   "scripture": "And the LORD said to Moses, “Tell the Israelites, ‘Surely you must keep My Sabbaths, for this will be a sign between Me and you for the generations to come, so that you may know that I am the LORD who sanctifies you.",
+   "lines": [
+    {
+     "text": "The LORD told Moses to speak to the Israelites.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "The Israelites must keep the LORD's Sabbaths.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "The Sabbath would be a sign between the LORD and the Israelites for all generations to come.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Then they would know that the LORD sanctifies them, making them holy.",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "Keep the Sabbath, for it is holy to you. Anyone who profanes it must surely be put to death. Whoever does any work on that day must be cut off from among his people.",
+   "lines": [
+    {
+     "text": "The Israelites were to keep the Sabbath.",
+     "indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "text": "It was holy to them.",
+     "indices": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Anyone who profaned the Sabbath, treating it as common, must be put to death.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Anyone who did work on that day must be cut off from his people.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "For six days work may be done, but the seventh day is a Sabbath of complete rest, holy to the LORD. Whoever does any work on the Sabbath day must surely be put to death.",
+   "lines": [
+    {
+     "text": "Work could be done for six days.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "The seventh day was a Sabbath of complete rest.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "It was holy to the LORD.",
+     "indices": [
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "Anyone who did work on the Sabbath day must be put to death.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "The Israelites must keep the Sabbath, celebrating it as a permanent covenant for the generations to come.",
+   "lines": [
+    {
+     "text": "The Israelites must keep the Sabbath.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "They were to celebrate it as a lasting covenant for all generations to come.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17"
+   ],
+   "scripture": "It is a sign between Me and the Israelites forever; for in six days the LORD made the heavens and the earth, but on the seventh day He rested and was refreshed.’ ”",
+   "lines": [
+    {
+     "text": "The Sabbath is a sign between the LORD and the Israelites forever.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "In six days the LORD made the heavens and the earth.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "On the seventh day He rested.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "He was refreshed.",
+     "indices": [
+      29,
+      30,
+      31,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "18"
+   ],
+   "scripture": "When the LORD had finished speaking with Moses on Mount Sinai, He gave him the two tablets of the Testimony, tablets of stone inscribed by the finger of God.",
+   "lines": [
+    {
+     "text": "The LORD finished speaking with Moses on Mount Sinai.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "The LORD gave Moses the two tablets of the Testimony.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "They were tablets of stone.",
+     "indices": [
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "They were written by the finger of God.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    }
+   ]
+  }
+ ]
+}

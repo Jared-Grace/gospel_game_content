@@ -1,0 +1,799 @@
+{
+ "chapter_code": "1SA11",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1"
+   ],
+   "scripture": "Soon Nahash the Ammonite came up and laid siege to Jabesh-gilead. All the men of Jabesh said to him, “Make a treaty with us, and we will serve you.”",
+   "lines": [
+    {
+     "text": "Soon Nahash the Ammonite, a man from the people of Ammon, came up and laid siege to the town of Jabesh-gilead, surrounding it to make it give up.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "All the men of Jabesh said to Nahash, \"Make a treaty with us, and we will serve you.\" A treaty is an agreement between peoples.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2"
+   ],
+   "scripture": "But Nahash the Ammonite replied, “I will make a treaty with you on one condition, that I may put out everyone’s right eye and bring reproach upon all Israel.”",
+   "lines": [
+    {
+     "text": "Nahash the Ammonite replied, \"I will make a treaty with you on one condition.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Nahash said, \"I will put out everyone's right eye.\"",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Nahash said, \"I will bring shame upon all Israel.\"",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "“Hold off for seven days,” replied the elders of Jabesh, “and let us send messengers throughout Israel. If there is no one to save us, we will surrender to you.”",
+   "lines": [
+    {
+     "text": "The elders of Jabesh replied, \"Hold off for seven days.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "The elders said, \"Let us send messengers throughout Israel.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "The elders said, \"If there is no one to save us, we will surrender to you.\"",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "When the messengers came to Gibeah of Saul and relayed these words in the hearing of the people, they all wept aloud.",
+   "lines": [
+    {
+     "text": "The messengers came to Gibeah of Saul.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "The messengers told these words to the people.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "All the people wept aloud.",
+     "indices": [
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "Just then Saul was returning from the field, behind his oxen. “What troubles the people?” asked Saul. “Why are they weeping?” And they relayed to him the words of the men from Jabesh.",
+   "lines": [
+    {
+     "text": "Just then Saul was coming back from the field, behind his oxen.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Saul asked, \"What troubles the people?\"",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Saul asked, \"Why are they weeping?\"",
+     "indices": [
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "The people told Saul the words of the men from Jabesh.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "When Saul heard their words, the Spirit of God rushed upon him, and he burned with great anger.",
+   "lines": [
+    {
+     "text": "Saul heard their words.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "The Spirit of God rushed upon Saul.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Saul burned with great anger.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "He took a pair of oxen, cut them into pieces, and sent them by messengers throughout the land of Israel, proclaiming, “This is what will be done to the oxen of anyone who does not march behind Saul and Samuel.” Then the terror of the LORD fell upon the people, and they turned out as one man.",
+   "lines": [
+    {
+     "text": "Saul took a pair of oxen and cut them into pieces.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Saul sent the pieces by messengers throughout the land of Israel.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Saul said, \"This is what will be done to the oxen of anyone who does not march behind Saul and Samuel.\"",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+     ]
+    },
+    {
+     "text": "Then the terror of the LORD fell upon the people.",
+     "indices": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+     ]
+    },
+    {
+     "text": "The people came out as one man.",
+     "indices": [
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "And when Saul numbered them at Bezek, there were 300,000 Israelites and 30,000 men of Judah.",
+   "lines": [
+    {
+     "text": "Saul counted the people at Bezek.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "There were 300,000 Israelites.",
+     "indices": [
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "There were 30,000 men of Judah.",
+     "indices": [
+      7,
+      8,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "So they said to the messengers who had come, “Tell the men of Jabesh-gilead: ‘Deliverance will be yours tomorrow by the time the sun is hot.’ ” And when the messengers relayed this to the men of Jabesh, they rejoiced.",
+   "lines": [
+    {
+     "text": "They spoke to the messengers who had come.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "They said, \"Tell the men of Jabesh-gilead, 'Deliverance will be yours tomorrow by the time the sun is hot.'\" Deliverance means being saved.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "The messengers told this to the men of Jabesh.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+     ]
+    },
+    {
+     "text": "The men of Jabesh rejoiced.",
+     "indices": [
+      39,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "Then the men of Jabesh said to Nahash, “Tomorrow we will come out, and you can do with us whatever seems good to you.”",
+   "lines": [
+    {
+     "text": "Then the men of Jabesh said to Nahash, \"Tomorrow we will come out.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "The men of Jabesh said, \"You can do with us whatever seems good to you.\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "The next day Saul organized the troops into three divisions, and during the morning watch they invaded the camp of the Ammonites and slaughtered them, until the hottest part of the day. And the survivors were so scattered that no two of them were left together.",
+   "lines": [
+    {
+     "text": "The next day Saul put the troops into three groups.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "During the morning watch, the time just before morning, they invaded the camp of the Ammonites.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "They slaughtered the Ammonites until the hottest part of the day.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "text": "The survivors were so scattered that no two of them were left together.",
+     "indices": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "Then the people said to Samuel, “Who said that Saul should not reign over us? Bring those men here so we can kill them!”",
+   "lines": [
+    {
+     "text": "Then the people said to Samuel, \"Who said that Saul should not reign over us?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "The people said, \"Bring those men here so we can kill them!\"",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "But Saul ordered, “No one shall be put to death this day, for today the LORD has worked salvation in Israel.”",
+   "lines": [
+    {
+     "text": "But Saul ordered, \"No one shall be put to death this day.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Saul said, \"Today the LORD has worked salvation in Israel.\"",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "Then Samuel said to the people, “Come, let us go to Gilgal and renew the kingship there.”",
+   "lines": [
+    {
+     "text": "Samuel said to the people, \"Come, let us go to Gilgal.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Samuel said, \"Let us renew the kingship there.\"",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "So all the people went to Gilgal and confirmed Saul as king in the presence of the LORD. There they sacrificed peace offerings before the LORD, and Saul and all the Israelites rejoiced greatly.",
+   "lines": [
+    {
+     "text": "So all the people went to Gilgal.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "The people confirmed Saul as king in the presence of the LORD.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "There they sacrificed peace offerings before the LORD.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "Saul and all the Israelites rejoiced greatly.",
+     "indices": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    }
+   ]
+  }
+ ]
+}

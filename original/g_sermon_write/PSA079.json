@@ -8,12 +8,6 @@
    "scripture": "A Psalm of Asaph.",
    "lines": [
     {
-     "text": "Asaph was a leader of music in the temple.",
-     "indices": [
-      3
-     ]
-    },
-    {
      "text": "This is a psalm of Asaph.",
      "indices": [
       0,
@@ -31,13 +25,6 @@
    "scripture": "The nations, O God, have invaded Your inheritance; they have defiled Your holy temple and reduced Jerusalem to rubble.",
    "lines": [
     {
-     "text": "God's inheritance is His own land and people.",
-     "indices": [
-      6,
-      7
-     ]
-    },
-    {
      "text": "The nations have invaded God's inheritance.",
      "indices": [
       0,
@@ -48,12 +35,6 @@
       5,
       6,
       7
-     ]
-    },
-    {
-     "text": "To defile is to make dirty and unholy.",
-     "indices": [
-      10
      ]
     },
     {
@@ -68,13 +49,7 @@
      ]
     },
     {
-     "text": "Rubble is broken pieces of stone.",
-     "indices": [
-      18
-     ]
-    },
-    {
-     "text": "They have reduced Jerusalem to rubble.",
+     "text": "They have reduced Jerusalem to rubble, broken pieces of stone.",
      "indices": [
       14,
       15,
@@ -92,13 +67,7 @@
    "scripture": "They have given the corpses of Your servants as food to the birds of the air, the flesh of Your saints to the beasts of the earth.",
    "lines": [
     {
-     "text": "Corpses are dead bodies.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "They have given the corpses of God's servants as food to the birds of the air.",
+     "text": "They have given the corpses, the dead bodies, of God's servants as food to the birds of the air.",
      "indices": [
       0,
       1,
@@ -116,12 +85,6 @@
       13,
       14,
       15
-     ]
-    },
-    {
-     "text": "Saints are God's holy people.",
-     "indices": [
-      20
      ]
     },
     {
@@ -187,12 +150,6 @@
    "scripture": "We have become a reproach to our neighbors, a scorn and derision to those around us.",
    "lines": [
     {
-     "text": "A reproach is a thing people blame and shame.",
-     "indices": [
-      4
-     ]
-    },
-    {
      "text": "We have become a reproach to our neighbors.",
      "indices": [
       0,
@@ -203,12 +160,6 @@
       5,
       6,
       7
-     ]
-    },
-    {
-     "text": "Derision is mocking laughter.",
-     "indices": [
-      11
      ]
     },
     {
@@ -252,14 +203,7 @@
      ]
     },
     {
-     "text": "God's jealousy is His burning care for what belongs to Him.",
-     "indices": [
-      10,
-      11
-     ]
-    },
-    {
-     "text": "Asaph asked, \"Will Your jealousy burn like fire?\"",
+     "text": "Asaph asked, \"Will Your jealousy burn like fire?\" God's jealousy is His burning care for what belongs to Him.",
      "indices": [
       9,
       10,
@@ -279,14 +223,13 @@
    "scripture": "Pour out Your wrath on the nations that do not acknowledge You, on the kingdoms that refuse to call on Your name, for they have devoured Jacob and devastated his homeland.",
    "lines": [
     {
-     "text": "Wrath is God's strong anger against sin.",
+     "text": "Asaph asked God to pour out His wrath on the nations that do not acknowledge Him.",
      "indices": [
-      3
-     ]
-    },
-    {
-     "text": "Some nations do not acknowledge God.",
-     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
       5,
       6,
       7,
@@ -297,20 +240,10 @@
      ]
     },
     {
-     "text": "Asaph asked God to pour out His wrath on those nations.",
+     "text": "Asaph asked God to pour it on the kingdoms that refuse to call on His name.",
      "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6
-     ]
-    },
-    {
-     "text": "Some kingdoms refuse to call on God's name.",
-     "indices": [
+      12,
+      13,
       14,
       15,
       16,
@@ -319,20 +252,6 @@
       19,
       20,
       21
-     ]
-    },
-    {
-     "text": "Asaph asked God to pour out His wrath on those kingdoms.",
-     "indices": [
-      12,
-      13,
-      14
-     ]
-    },
-    {
-     "text": "Jacob here means the people of Israel.",
-     "indices": [
-      26
      ]
     },
     {
@@ -375,12 +294,6 @@
      ]
     },
     {
-     "text": "Compassion is kind care for those who suffer.",
-     "indices": [
-      9
-     ]
-    },
-    {
      "text": "Asaph asked that God's compassion come quickly.",
      "indices": [
       7,
@@ -409,20 +322,15 @@
    "scripture": "Help us, O God of our salvation, for the glory of Your name; deliver us and atone for our sins, for the sake of Your name.",
    "lines": [
     {
-     "text": "God is the God of our salvation.",
+     "text": "Asaph asked the God of our salvation to help us for the glory of His name.",
      "indices": [
+      0,
+      1,
       2,
       3,
       4,
       5,
-      6
-     ]
-    },
-    {
-     "text": "Asaph asked God to help us for the glory of His name.",
-     "indices": [
-      0,
-      1,
+      6,
       7,
       8,
       9,
@@ -432,21 +340,10 @@
      ]
     },
     {
-     "text": "Asaph asked God to deliver us.",
+     "text": "Asaph asked God to deliver us and atone for our sins, for the sake of His name.",
      "indices": [
       13,
-      14
-     ]
-    },
-    {
-     "text": "To atone means to cover and remove sin.",
-     "indices": [
-      16
-     ]
-    },
-    {
-     "text": "Asaph asked God to atone for our sins for the sake of His name.",
-     "indices": [
+      14,
       15,
       16,
       17,
@@ -483,23 +380,11 @@
      ]
     },
     {
-     "text": "Vengeance is paying back a wrong.",
+     "text": "Asaph asked God to make known among the nations, before our eyes, His vengeance, His paying back, for the bloodshed of His servants.",
      "indices": [
-      18
-     ]
-    },
-    {
-     "text": "The nations shed the blood of God's servants.",
-     "indices": [
-      21,
-      22,
-      23,
-      24
-     ]
-    },
-    {
-     "text": "Asaph asked God to make known among the nations His vengeance for that bloodshed.",
-     "indices": [
+      9,
+      10,
+      11,
       12,
       13,
       14,
@@ -514,14 +399,6 @@
       23,
       24
      ]
-    },
-    {
-     "text": "Asaph asked God to do it before our eyes.",
-     "indices": [
-      9,
-      10,
-      11
-     ]
     }
    ]
   },
@@ -531,12 +408,6 @@
    ],
    "scripture": "May the groans of the captives reach You; by the strength of Your arm preserve those condemned to death.",
    "lines": [
-    {
-     "text": "Captives are people taken as prisoners.",
-     "indices": [
-      5
-     ]
-    },
     {
      "text": "Asaph asked that the groans of the captives reach God.",
      "indices": [
@@ -551,16 +422,7 @@
      ]
     },
     {
-     "text": "Some are condemned to death.",
-     "indices": [
-      15,
-      16,
-      17,
-      18
-     ]
-    },
-    {
-     "text": "Asaph asked God to preserve them by the strength of His arm.",
+     "text": "Asaph asked God to preserve those condemned to death by the strength of His arm.",
      "indices": [
       8,
       9,
@@ -569,7 +431,10 @@
       12,
       13,
       14,
-      15
+      15,
+      16,
+      17,
+      18
      ]
     }
    ]
@@ -581,10 +446,17 @@
    "scripture": "Pay back into the laps of our neighbors sevenfold the reproach they hurled at You, O Lord.",
    "lines": [
     {
-     "text": "Our neighbors hurled reproach at the Lord.",
+     "text": "Asaph asked the Lord to pay back into the laps of our neighbors sevenfold the reproach they hurled at Him.",
      "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
       6,
       7,
+      8,
       9,
       10,
       11,
@@ -593,24 +465,6 @@
       14,
       15,
       16
-     ]
-    },
-    {
-     "text": "Sevenfold means seven times as much.",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "Asaph asked the Lord to pay it back into their laps sevenfold.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      8
      ]
     }
    ]

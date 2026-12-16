@@ -25,7 +25,7 @@
    "scripture": "In my distress I cried to the LORD, and He answered me.",
    "lines": [
     {
-     "text": "The psalmist was in distress, in deep trouble.",
+     "text": "The psalmist was in distress.",
      "indices": [
       0,
       1,
@@ -33,7 +33,7 @@
      ]
     },
     {
-     "text": "He cried to the LORD.",
+     "text": "The psalmist cried to the LORD.",
      "indices": [
       3,
       4,
@@ -43,7 +43,7 @@
      ]
     },
     {
-     "text": "The LORD answered him.",
+     "text": "The LORD answered the psalmist.",
      "indices": [
       8,
       9,
@@ -73,7 +73,7 @@
      ]
     },
     {
-     "text": "He asks to be delivered from a deceitful tongue.",
+     "text": "The psalmist asks to be delivered from a deceitful tongue.",
      "indices": [
       8,
       9,
@@ -104,7 +104,7 @@
      ]
     },
     {
-     "text": "He asks what more will be added to it.",
+     "text": "The psalmist asks what more will be added to the deceitful tongue.",
      "indices": [
       6,
       7,
@@ -136,14 +136,7 @@
      ]
     },
     {
-     "text": "A broom tree is a desert bush whose wood burns hot.",
-     "indices": [
-      12,
-      13
-     ]
-    },
-    {
-     "text": "Burning coals of the broom tree will come too.",
+     "text": "Burning coals of the broom tree, a desert bush whose wood burns hot, will come too.",
      "indices": [
       7,
       8,
@@ -163,14 +156,7 @@
    "scripture": "Woe to me that I dwell in Meshech, that I live among the tents of Kedar!",
    "lines": [
     {
-     "text": "Meshech and Kedar are faraway places.",
-     "indices": [
-      7,
-      15
-     ]
-    },
-    {
-     "text": "Woe to the psalmist, for he dwells in Meshech.",
+     "text": "Woe, great sorrow, to the psalmist, for he dwells in Meshech, a faraway place.",
      "indices": [
       0,
       1,
@@ -183,7 +169,7 @@
      ]
     },
     {
-     "text": "He lives among the tents of Kedar.",
+     "text": "The psalmist lives among the tents of Kedar, another faraway place.",
      "indices": [
       8,
       9,
@@ -238,7 +224,7 @@
      ]
     },
     {
-     "text": "When he speaks, they want war.",
+     "text": "When the psalmist speaks, those who hate peace want war.",
      "indices": [
       6,
       7,

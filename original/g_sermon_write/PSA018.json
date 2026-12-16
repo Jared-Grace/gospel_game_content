@@ -9,7 +9,7 @@
    "scripture": "For the choirmaster. Of David the servant of the LORD, who sang this song to the LORD on the day the LORD had delivered him from the hand of all his enemies and from the hand of Saul. He said: I love You, O LORD, my strength.",
    "lines": [
     {
-     "text": "This psalm is for the choirmaster, the leader of the singers.",
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
@@ -61,7 +61,7 @@
      ]
     },
     {
-     "text": "The LORD also delivered him from the hand of Saul.",
+     "text": "The LORD also delivered him from the hand of Saul, the king before David.",
      "indices": [
       32,
       33,
@@ -136,13 +136,7 @@
      ]
     },
     {
-     "text": "A horn is a sign of strength.",
-     "indices": [
-      24
-     ]
-    },
-    {
-     "text": "God is the horn of David's salvation.",
+     "text": "God is the horn of David's salvation, a horn being a sign of strength.",
      "indices": [
       22,
       23,
@@ -235,12 +229,6 @@
    ],
    "scripture": "The cords of Sheol entangled me; the snares of death confronted me.",
    "lines": [
-    {
-     "text": "Sheol is the place of the dead.",
-     "indices": [
-      3
-     ]
-    },
     {
      "text": "The cords of Sheol entangled David.",
      "indices": [
@@ -375,7 +363,7 @@
    "scripture": "Smoke rose from His nostrils, and consuming fire came from His mouth; glowing coals blazed forth.",
    "lines": [
     {
-     "text": "Smoke rose from His nostrils.",
+     "text": "Smoke rose from the LORD's nostrils.",
      "indices": [
       0,
       1,
@@ -414,7 +402,7 @@
    "scripture": "He parted the heavens and came down with dark clouds beneath His feet.",
    "lines": [
     {
-     "text": "He parted the heavens and came down.",
+     "text": "The LORD parted the heavens and came down.",
      "indices": [
       0,
       1,
@@ -445,13 +433,7 @@
    "scripture": "He mounted a cherub and flew; He soared on the wings of the wind.",
    "lines": [
     {
-     "text": "A cherub is a kind of angel.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "He mounted a cherub and flew.",
+     "text": "The LORD mounted a cherub, a kind of angel, and flew.",
      "indices": [
       0,
       1,
@@ -483,7 +465,7 @@
    "scripture": "He made darkness His hiding place, and storm clouds a canopy around Him.",
    "lines": [
     {
-     "text": "He made darkness His hiding place.",
+     "text": "The LORD made darkness His hiding place.",
      "indices": [
       0,
       1,
@@ -514,7 +496,7 @@
    "scripture": "From the brightness of His presence His clouds advanced— hailstones and coals of fire.",
    "lines": [
     {
-     "text": "From the brightness of His presence His clouds advanced.",
+     "text": "From the brightness of the LORD's presence His clouds advanced.",
      "indices": [
       0,
       1,
@@ -586,7 +568,7 @@
    "scripture": "He shot His arrows and scattered the foes; He hurled lightning and routed them.",
    "lines": [
     {
-     "text": "He shot His arrows and scattered the foes.",
+     "text": "The LORD shot His arrows and scattered the foes.",
      "indices": [
       0,
       1,
@@ -674,7 +656,7 @@
    "scripture": "He reached down from on high and took hold of me; He drew me out of deep waters.",
    "lines": [
     {
-     "text": "He reached down from on high and took hold of David.",
+     "text": "The LORD reached down from on high and took hold of David.",
      "indices": [
       0,
       1,
@@ -710,7 +692,7 @@
    "scripture": "He rescued me from my powerful enemy, from foes too mighty for me.",
    "lines": [
     {
-     "text": "He rescued David from his powerful enemy.",
+     "text": "The LORD rescued David from his powerful enemy.",
      "indices": [
       0,
       1,
@@ -741,7 +723,7 @@
    "scripture": "They confronted me in my day of calamity, but the LORD was my support.",
    "lines": [
     {
-     "text": "They confronted David in his day of calamity, of disaster.",
+     "text": "David's enemies confronted him in his day of calamity, of disaster.",
      "indices": [
       0,
       1,
@@ -773,7 +755,7 @@
    "scripture": "He brought me out into the open; He rescued me because He delighted in me.",
    "lines": [
     {
-     "text": "He brought David out into the open.",
+     "text": "The LORD brought David out into the open.",
      "indices": [
       0,
       1,
@@ -879,7 +861,7 @@
    "scripture": "For all His ordinances are before me; I have not disregarded His statutes.",
    "lines": [
     {
-     "text": "All His ordinances, His rules, are before David.",
+     "text": "All the LORD's ordinances, His rules, are before David.",
      "indices": [
       0,
       1,
@@ -910,7 +892,7 @@
    "scripture": "And I have been blameless before Him and kept myself from iniquity.",
    "lines": [
     {
-     "text": "David has been blameless before Him.",
+     "text": "David has been blameless before the LORD.",
      "indices": [
       0,
       1,
@@ -1245,7 +1227,7 @@
    "scripture": "He makes my feet like those of a deer and stations me upon the heights.",
    "lines": [
     {
-     "text": "He makes David's feet like those of a deer.",
+     "text": "God makes David's feet like those of a deer.",
      "indices": [
       0,
       1,
@@ -1278,7 +1260,7 @@
    "scripture": "He trains my hands for battle; my arms can bend a bow of bronze.",
    "lines": [
     {
-     "text": "He trains David's hands for battle.",
+     "text": "God trains David's hands for battle.",
      "indices": [
       0,
       1,
@@ -1417,7 +1399,7 @@
    "scripture": "I crushed them so they could not rise; they have fallen under my feet.",
    "lines": [
     {
-     "text": "David crushed them so they could not rise.",
+     "text": "David crushed his enemies so they could not rise.",
      "indices": [
       0,
       1,
@@ -1517,7 +1499,7 @@
    "scripture": "They cried for help, but there was no one to save them— to the LORD, but He did not answer.",
    "lines": [
     {
-     "text": "They cried for help, but there was no one to save them.",
+     "text": "David's enemies cried for help, but there was no one to save them.",
      "indices": [
       0,
       1,
@@ -1555,7 +1537,7 @@
    "scripture": "I ground them as dust in the face of the wind; I trampled them like mud in the streets.",
    "lines": [
     {
-     "text": "David ground them as dust in the face of the wind.",
+     "text": "David ground his enemies as dust in the face of the wind.",
      "indices": [
       0,
       1,
@@ -1828,7 +1810,7 @@
    "scripture": "Great salvation He brings to His king. He shows loving devotion to His anointed, to David and his descendants forever.",
    "lines": [
     {
-     "text": "He brings great salvation to His king.",
+     "text": "The LORD brings great salvation to His king.",
      "indices": [
       0,
       1,

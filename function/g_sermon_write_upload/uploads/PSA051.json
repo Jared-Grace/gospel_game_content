@@ -17,17 +17,11 @@
      ]
     },
     {
-     "text": "It was given to the choirmaster, the leader of the singers.",
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
       2
-     ]
-    },
-    {
-     "text": "Adultery is sex with someone who is not your spouse.",
-     "indices": [
-      16
      ]
     },
     {
@@ -40,17 +34,12 @@
      ]
     },
     {
-     "text": "Nathan was a prophet, a man who spoke God's message.",
-     "indices": [
-      8,
-      9,
-      10
-     ]
-    },
-    {
-     "text": "David wrote it when Nathan the prophet came to him after his adultery.",
+     "text": "David wrote it when Nathan the prophet, a man who spoke God's message, came to him after his adultery.",
      "indices": [
       7,
+      8,
+      9,
+      10,
       11,
       12,
       13,
@@ -79,12 +68,6 @@
       8,
       9,
       10
-     ]
-    },
-    {
-     "text": "Transgressions are sins, breaking God's law.",
-     "indices": [
-      19
      ]
     },
     {
@@ -240,12 +223,6 @@
      ]
     },
     {
-     "text": "To conceive is to begin a baby in the womb.",
-     "indices": [
-      13
-     ]
-    },
-    {
      "text": "David was sinful when his mother conceived him.",
      "indices": [
       7,
@@ -267,14 +244,7 @@
    "scripture": "Surely You desire truth in the inmost being; You teach me wisdom in the inmost place.",
    "lines": [
     {
-     "text": "The inmost being is the deepest part of a person.",
-     "indices": [
-      6,
-      7
-     ]
-    },
-    {
-     "text": "God desires truth in the inmost being.",
+     "text": "God desires truth in the inmost being, the deepest part of a person.",
      "indices": [
       0,
       1,
@@ -308,18 +278,17 @@
    "scripture": "Purify me with hyssop, and I will be clean; wash me, and I will be whiter than snow.",
    "lines": [
     {
-     "text": "Hyssop is a small plant used to sprinkle water in cleansing.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "David asks God to purify him with hyssop, and he will be clean.",
+     "text": "David asks God to purify him with hyssop, a plant used to sprinkle cleansing water.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Then David will be clean.",
+     "indices": [
       4,
       5,
       6,
@@ -494,7 +463,7 @@
      ]
     },
     {
-     "text": "David asks God to sustain, hold up, him with a willing spirit.",
+     "text": "David asks God to sustain him with a willing spirit.",
      "indices": [
       8,
       9,
@@ -513,12 +482,6 @@
    ],
    "scripture": "Then I will teach transgressors Your ways, and sinners will return to You.",
    "lines": [
-    {
-     "text": "Transgressors are those who break God's law.",
-     "indices": [
-      4
-     ]
-    },
     {
      "text": "Then David will teach transgressors God's ways.",
      "indices": [
@@ -563,13 +526,7 @@
      ]
     },
     {
-     "text": "Bloodguilt is the guilt of shedding blood.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "David asks God to deliver him from bloodguilt.",
+     "text": "David asks God to deliver him from bloodguilt, the guilt of shedding blood.",
      "indices": [
       0,
       1,
@@ -684,12 +641,6 @@
      ]
     },
     {
-     "text": "Contrite means sorry for sin.",
-     "indices": [
-      12
-     ]
-    },
-    {
      "text": "God will not despise a broken and contrite heart.",
      "indices": [
       8,
@@ -714,12 +665,6 @@
    ],
    "scripture": "In Your good pleasure, cause Zion to prosper; build up the walls of Jerusalem.",
    "lines": [
-    {
-     "text": "Zion is the hill where Jerusalem stands.",
-     "indices": [
-      5
-     ]
-    },
     {
      "text": "David asks God in His good pleasure to cause Zion to prosper.",
      "indices": [

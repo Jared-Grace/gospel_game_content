@@ -40,7 +40,7 @@
    "scripture": "Because He has inclined His ear to me, I will call on Him as long as I live.",
    "lines": [
     {
-     "text": "The LORD has inclined, turned, His ear to the psalmist.",
+     "text": "The LORD has inclined His ear to the psalmist.",
      "indices": [
       0,
       1,
@@ -53,7 +53,7 @@
      ]
     },
     {
-     "text": "So the psalmist will call on Him as long as he lives.",
+     "text": "So the psalmist will call on the LORD as long as he lives.",
      "indices": [
       8,
       9,
@@ -76,7 +76,7 @@
    "scripture": "The ropes of death entangled me; the anguish of Sheol overcame me; I was confronted by trouble and sorrow.",
    "lines": [
     {
-     "text": "The ropes of death entangled him.",
+     "text": "The ropes of death entangled the psalmist.",
      "indices": [
       0,
       1,
@@ -87,13 +87,7 @@
      ]
     },
     {
-     "text": "Sheol is the place of the dead.",
-     "indices": [
-      9
-     ]
-    },
-    {
-     "text": "The anguish, the great pain, of Sheol overcame him.",
+     "text": "The anguish of Sheol overcame the psalmist.",
      "indices": [
       6,
       7,
@@ -104,7 +98,7 @@
      ]
     },
     {
-     "text": "He was confronted by trouble and sorrow.",
+     "text": "The psalmist was confronted by trouble and sorrow.",
      "indices": [
       12,
       13,
@@ -124,7 +118,7 @@
    "scripture": "Then I called on the name of the LORD: “O LORD, deliver my soul!”",
    "lines": [
     {
-     "text": "Then he called on the name of the LORD.",
+     "text": "Then the psalmist called on the name of the LORD.",
      "indices": [
       0,
       1,
@@ -138,7 +132,7 @@
      ]
     },
     {
-     "text": "He prayed, \"O LORD, deliver my soul!\"",
+     "text": "The psalmist prayed, \"O LORD, deliver my soul!\"",
      "indices": [
       9,
       10,
@@ -186,7 +180,7 @@
    "scripture": "The LORD preserves the simplehearted; I was helpless, and He saved me.",
    "lines": [
     {
-     "text": "The LORD preserves, protects, the simplehearted.",
+     "text": "The LORD preserves the simplehearted, those who are simple and trusting.",
      "indices": [
       0,
       1,
@@ -254,7 +248,7 @@
    "scripture": "For You have delivered my soul from death, my eyes from tears, my feet from stumbling.",
    "lines": [
     {
-     "text": "The LORD has delivered his soul from death.",
+     "text": "The LORD has delivered the psalmist's soul from death.",
      "indices": [
       0,
       1,
@@ -267,7 +261,7 @@
      ]
     },
     {
-     "text": "The LORD has delivered his eyes from tears.",
+     "text": "The LORD has delivered the psalmist's eyes from tears.",
      "indices": [
       8,
       9,
@@ -276,7 +270,7 @@
      ]
     },
     {
-     "text": "The LORD has delivered his feet from stumbling.",
+     "text": "The LORD has delivered the psalmist's feet from stumbling.",
      "indices": [
       12,
       13,
@@ -325,7 +319,7 @@
      ]
     },
     {
-     "text": "Therefore he said, \"I am greatly afflicted.\"",
+     "text": "Therefore the psalmist said, \"I am greatly afflicted.\"",
      "indices": [
       2,
       3,
@@ -345,7 +339,7 @@
    "scripture": "In my alarm I said, “All men are liars!”",
    "lines": [
     {
-     "text": "In his alarm, his fear, he said, \"All men are liars!\"",
+     "text": "In his alarm the psalmist said, \"All men are liars!\"",
      "indices": [
       0,
       1,
@@ -377,7 +371,7 @@
      ]
     },
     {
-     "text": "He asks, \"How can I repay the LORD?\"",
+     "text": "The psalmist asks, \"How can I repay the LORD?\"",
      "indices": [
       0,
       1,
@@ -397,7 +391,7 @@
    "scripture": "I will lift the cup of salvation and call on the name of the LORD.",
    "lines": [
     {
-     "text": "He will lift the cup of salvation.",
+     "text": "The psalmist will lift the cup of salvation.",
      "indices": [
       0,
       1,
@@ -409,7 +403,7 @@
      ]
     },
     {
-     "text": "He will call on the name of the LORD.",
+     "text": "The psalmist will call on the name of the LORD.",
      "indices": [
       7,
       8,
@@ -430,13 +424,7 @@
    "scripture": "I will fulfill my vows to the LORD in the presence of all His people.",
    "lines": [
     {
-     "text": "Vows are solemn promises.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "He will fulfill his vows to the LORD in the presence of all His people.",
+     "text": "The psalmist will fulfill his vows to the LORD in the presence of all His people.",
      "indices": [
       0,
       1,
@@ -464,13 +452,7 @@
    "scripture": "Precious in the sight of the LORD is the death of His saints.",
    "lines": [
     {
-     "text": "Saints are God's holy people.",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "The death of His saints is precious in the sight of the LORD.",
+     "text": "The death of the LORD's saints is precious in His sight.",
      "indices": [
       0,
       1,
@@ -512,13 +494,7 @@
      ]
     },
     {
-     "text": "A maidservant is a female servant.",
-     "indices": [
-      15
-     ]
-    },
-    {
-     "text": "He is the son of the LORD's maidservant.",
+     "text": "The psalmist is the son of the LORD's maidservant.",
      "indices": [
       11,
       12,
@@ -528,7 +504,7 @@
      ]
     },
     {
-     "text": "The LORD has broken his bonds, his chains.",
+     "text": "The LORD has broken the psalmist's bonds, his chains.",
      "indices": [
       16,
       17,
@@ -546,7 +522,7 @@
    "scripture": "I will offer to You a sacrifice of thanksgiving and call on the name of the LORD.",
    "lines": [
     {
-     "text": "He will offer to the LORD a sacrifice of thanksgiving.",
+     "text": "The psalmist will offer to the LORD a sacrifice of thanksgiving.",
      "indices": [
       0,
       1,
@@ -560,7 +536,7 @@
      ]
     },
     {
-     "text": "He will call on the name of the LORD.",
+     "text": "The psalmist will call on the name of the LORD.",
      "indices": [
       9,
       10,
@@ -582,7 +558,7 @@
    "scripture": "I will fulfill my vows to the LORD in the presence of all His people, in the courts of the LORD’s house, in your midst, O Jerusalem. Hallelujah!",
    "lines": [
     {
-     "text": "He will fulfill his vows to the LORD in the presence of all His people.",
+     "text": "The psalmist will fulfill his vows to the LORD in the presence of all His people.",
      "indices": [
       0,
       1,
@@ -602,7 +578,7 @@
      ]
     },
     {
-     "text": "He will do it in the courts of the LORD's house.",
+     "text": "The psalmist will do it in the courts of the LORD's house.",
      "indices": [
       15,
       16,
@@ -614,7 +590,7 @@
      ]
     },
     {
-     "text": "He will do it in the midst of Jerusalem.",
+     "text": "The psalmist will do it in the midst of Jerusalem.",
      "indices": [
       22,
       23,
@@ -624,7 +600,7 @@
      ]
     },
     {
-     "text": "Hallelujah means praise the LORD!",
+     "text": "The psalmist says, \"Hallelujah!\"",
      "indices": [
       27
      ]

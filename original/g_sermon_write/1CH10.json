@@ -1,0 +1,652 @@
+{
+ "chapter_code": "1CH10",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1"
+   ],
+   "scripture": "Now the Philistines fought against Israel, and the men of Israel fled before them, and many fell slain on Mount Gilboa.",
+   "lines": [
+    {
+     "text": "The Philistines fought against Israel.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The men of Israel ran away from the Philistines.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Many men of Israel fell dead on Mount Gilboa.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2"
+   ],
+   "scripture": "The Philistines followed hard after Saul and his sons, and they killed Saul’s sons Jonathan, Abinadab, and Malchishua.",
+   "lines": [
+    {
+     "text": "The Philistines chased hard after Saul and his sons.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "The Philistines killed Saul's sons Jonathan, Abinadab, and Malchishua.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "When the battle intensified against Saul, the archers overtook him and wounded him.",
+   "lines": [
+    {
+     "text": "The battle grew fierce against Saul.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The archers caught up with Saul and wounded him.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "Then Saul said to his armor-bearer, “Draw your sword and run it through me, or these uncircumcised men will come and torture me!” But his armor-bearer was terrified and refused to do it. So Saul took his own sword and fell on it.",
+   "lines": [
+    {
+     "text": "Saul said to his armor-bearer, the man who carried his weapons, \"Draw your sword and run it through me.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Saul said, \"Or these uncircumcised men will come and torture me!\"",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "Uncircumcised meant they did not have circumcision, the mark on the body God gave Israel's men.",
+     "indices": [
+      17,
+      18
+     ]
+    },
+    {
+     "text": "But Saul's armor-bearer was terrified.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "The armor-bearer refused to do it.",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      34
+     ]
+    },
+    {
+     "text": "So Saul took his own sword and fell on it.",
+     "indices": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "When his armor-bearer saw that Saul was dead, he too fell on his own sword and died.",
+   "lines": [
+    {
+     "text": "Saul's armor-bearer saw that Saul was dead.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Then the armor-bearer too fell on his own sword and died.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "So Saul died together with his three sons and all his house.",
+   "lines": [
+    {
+     "text": "So Saul died together with his three sons.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "All Saul's house died with him.",
+     "indices": [
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "When all the Israelites in the valley saw that the army had fled and that Saul and his sons had died, they abandoned their cities and ran away. So the Philistines came and occupied their cities.",
+   "lines": [
+    {
+     "text": "The Israelites in the valley saw that the army had run away.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "They saw that Saul and his sons had died.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "So they left their cities and ran away.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "So the Philistines came and lived in their cities.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "The next day, when the Philistines came to strip the dead, they found Saul and his sons fallen on Mount Gilboa.",
+   "lines": [
+    {
+     "text": "The next day, the Philistines came to strip the dead, to take their things.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "The Philistines found Saul and his sons fallen on Mount Gilboa.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "They stripped Saul, cut off his head, took his armor, and sent messengers throughout the land of the Philistines to proclaim the news in the temple of their idols and among their people.",
+   "lines": [
+    {
+     "text": "The Philistines stripped Saul.",
+     "indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "text": "They cut off Saul's head.",
+     "indices": [
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "They took Saul's armor.",
+     "indices": [
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "They sent messengers through all the land of the Philistines.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "The messengers told the news in the temple of their idols, statues people worship as gods, and among their people.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "They put his armor in the temple of their gods and hung his head in the temple of Dagon.",
+   "lines": [
+    {
+     "text": "They put Saul's armor in the temple of their gods.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "They hung Saul's head in the temple of Dagon, a god of the Philistines.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11",
+    "12"
+   ],
+   "scripture": "When the people of Jabesh-gilead heard about everything the Philistines had done to Saul, all their men of valor set out and retrieved the bodies of Saul and his sons and brought them to Jabesh. And they buried their bones under the oak in Jabesh and fasted seven days.",
+   "lines": [
+    {
+     "text": "The people of the town of Jabesh-gilead heard about all the Philistines had done to Saul.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "All their brave men set out.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "They took back the bodies of Saul and his sons.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "They brought the bodies to Jabesh.",
+     "indices": [
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    },
+    {
+     "text": "They buried their bones under the oak tree in Jabesh.",
+     "indices": [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+     ]
+    },
+    {
+     "text": "They fasted, going without food, for seven days.",
+     "indices": [
+      46,
+      47,
+      48,
+      49
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13",
+    "14"
+   ],
+   "scripture": "So Saul died for his unfaithfulness to the LORD, because he did not keep the word of the LORD and even consulted a medium for guidance, and he failed to inquire of the LORD. So the LORD put him to death and turned the kingdom over to David son of Jesse.",
+   "lines": [
+    {
+     "text": "Saul died for his unfaithfulness to the LORD.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Saul died because he did not keep the word of the LORD.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Saul even asked a medium, a person who claims to speak with the dead, for guidance.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "Saul did not ask the LORD.",
+     "indices": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "So the LORD put Saul to death.",
+     "indices": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+     ]
+    },
+    {
+     "text": "The LORD turned the kingdom over to David son of Jesse.",
+     "indices": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+     ]
+    }
+   ]
+  }
+ ]
+}

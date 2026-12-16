@@ -8,12 +8,6 @@
    "scripture": "For the choirmaster. According to Gittith. A Psalm of the sons of Korah.",
    "lines": [
     {
-     "text": "A choirmaster is the leader of the singers.",
-     "indices": [
-      2
-     ]
-    },
-    {
      "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
@@ -22,25 +16,11 @@
      ]
     },
     {
-     "text": "Gittith is a music word whose meaning is uncertain.",
-     "indices": [
-      5
-     ]
-    },
-    {
      "text": "It is sung according to Gittith.",
      "indices": [
       3,
       4,
       5
-     ]
-    },
-    {
-     "text": "The sons of Korah were singers in the temple.",
-     "indices": [
-      10,
-      11,
-      12
      ]
     },
     {
@@ -63,12 +43,6 @@
    ],
    "scripture": "How lovely is Your dwelling place, O LORD of Hosts!",
    "lines": [
-    {
-     "text": "Hosts are armies, the armies of heaven.",
-     "indices": [
-      9
-     ]
-    },
     {
      "text": "How lovely is the dwelling place of the LORD of Hosts!",
      "indices": [
@@ -93,30 +67,19 @@
    "scripture": "My soul longs, even faints, for the courts of the LORD; my heart and my flesh cry out for the living God.",
    "lines": [
     {
-     "text": "The LORD's courts are the yards of His house.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "The psalmist's soul longs for the courts of the LORD.",
+     "text": "The psalmist's soul longs, even faints, for the courts of the LORD.",
      "indices": [
       0,
       1,
       2,
+      3,
+      4,
       5,
       6,
       7,
       8,
       9,
       10
-     ]
-    },
-    {
-     "text": "His soul even faints, grows weak, for them.",
-     "indices": [
-      3,
-      4
      ]
     },
     {
@@ -144,12 +107,6 @@
    "scripture": "Even the sparrow has found a home, and the swallow a nest for herself, where she places her young near Your altars, O LORD of Hosts, my King and my God.",
    "lines": [
     {
-     "text": "A sparrow is a small bird.",
-     "indices": [
-      2
-     ]
-    },
-    {
      "text": "Even the sparrow has found a home.",
      "indices": [
       0,
@@ -162,12 +119,6 @@
      ]
     },
     {
-     "text": "A swallow is a small bird.",
-     "indices": [
-      9
-     ]
-    },
-    {
      "text": "The swallow has found a nest for herself.",
      "indices": [
       7,
@@ -177,12 +128,6 @@
       11,
       12,
       13
-     ]
-    },
-    {
-     "text": "An altar is a raised place where offerings are made to God.",
-     "indices": [
-      21
      ]
     },
     {
@@ -242,12 +187,7 @@
       10,
       11,
       12,
-      13
-     ]
-    },
-    {
-     "text": "Selah is a word in the psalms that may mean pause.",
-     "indices": [
+      13,
       14
      ]
     },
@@ -265,13 +205,7 @@
      ]
     },
     {
-     "text": "A pilgrimage is a journey to a holy place.",
-     "indices": [
-      28
-     ]
-    },
-    {
-     "text": "Blessed are those whose hearts are set on pilgrimage.",
+     "text": "Blessed are those whose hearts are set on pilgrimage, a journey to a holy place.",
      "indices": [
       15,
       16,
@@ -292,13 +226,7 @@
    "scripture": "As they pass through the Valley of Baca, they make it a place of springs; even the autumn rain covers it with pools.",
    "lines": [
     {
-     "text": "Baca may mean weeping.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "They pass through the Valley of Baca.",
+     "text": "They pass through the Valley of Baca, a name that may mean weeping.",
      "indices": [
       0,
       1,
@@ -355,12 +283,6 @@
      ]
     },
     {
-     "text": "Zion is the hill of Jerusalem where God was worshiped.",
-     "indices": [
-      12
-     ]
-    },
-    {
      "text": "Each one appears before God in Zion.",
      "indices": [
       6,
@@ -395,19 +317,14 @@
      ]
     },
     {
-     "text": "The psalmist asked the God of Jacob to give ear, to listen.",
+     "text": "The psalmist asked the God of Jacob to give ear.",
      "indices": [
       8,
       9,
       10,
       11,
       12,
-      13
-     ]
-    },
-    {
-     "text": "Selah is a word in the psalms that may mean pause.",
-     "indices": [
+      13,
       14
      ]
     },
@@ -421,13 +338,6 @@
       19,
       20,
       21
-     ]
-    },
-    {
-     "text": "God's anointed is the one God chose and set apart.",
-     "indices": [
-      30,
-      31
      ]
     },
     {
@@ -468,12 +378,6 @@
       9,
       10,
       11
-     ]
-    },
-    {
-     "text": "A doorkeeper guards the door of a house.",
-     "indices": [
-      17
      ]
     },
     {
@@ -530,12 +434,6 @@
      ]
     },
     {
-     "text": "Grace is kindness we do not earn.",
-     "indices": [
-      13
-     ]
-    },
-    {
      "text": "The LORD gives grace and glory.",
      "indices": [
       10,
@@ -547,30 +445,19 @@
      ]
     },
     {
-     "text": "Integrity is being honest and whole.",
-     "indices": [
-      26
-     ]
-    },
-    {
-     "text": "Let us walk with integrity.",
-     "indices": [
-      22,
-      23,
-      24,
-      25,
-      26
-     ]
-    },
-    {
-     "text": "Then the LORD will withhold no good thing from us.",
+     "text": "He withholds no good thing from those who walk with integrity.",
      "indices": [
       16,
       17,
       18,
       19,
       20,
-      21
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
      ]
     }
    ]

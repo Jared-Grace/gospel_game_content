@@ -8,12 +8,6 @@
    "scripture": "In You, O LORD, I have taken refuge; let me never be put to shame.",
    "lines": [
     {
-     "text": "A refuge is a safe place to hide.",
-     "indices": [
-      7
-     ]
-    },
-    {
      "text": "The psalmist has taken refuge in the LORD.",
      "indices": [
       0,
@@ -47,12 +41,6 @@
    "scripture": "In Your justice, rescue and deliver me; incline Your ear and save me.",
    "lines": [
     {
-     "text": "Justice means doing what is fair and right.",
-     "indices": [
-      2
-     ]
-    },
-    {
      "text": "The psalmist asked God in His justice to rescue him.",
      "indices": [
       0,
@@ -71,14 +59,6 @@
       4,
       5,
       6
-     ]
-    },
-    {
-     "text": "To incline the ear is to bend down to listen.",
-     "indices": [
-      7,
-      8,
-      9
      ]
     },
     {
@@ -147,12 +127,6 @@
      ]
     },
     {
-     "text": "A fortress is a strong place that keeps people safe.",
-     "indices": [
-      23
-     ]
-    },
-    {
      "text": "God is the psalmist's fortress.",
      "indices": [
       17,
@@ -184,12 +158,6 @@
       8,
       9,
       10
-     ]
-    },
-    {
-     "text": "Ruthless means cruel, without mercy.",
-     "indices": [
-      18
      ]
     },
     {
@@ -290,13 +258,7 @@
    "scripture": "I have become a portent to many, but You are my strong refuge.",
    "lines": [
     {
-     "text": "A portent is a sign that warns or amazes people.",
-     "indices": [
-      4
-     ]
-    },
-    {
-     "text": "The psalmist has become a portent to many.",
+     "text": "The psalmist has become a portent to many, a sign that warns or amazes them.",
      "indices": [
       0,
       1,
@@ -342,12 +304,6 @@
      ]
     },
     {
-     "text": "Splendor is shining greatness.",
-     "indices": [
-      10
-     ]
-    },
-    {
      "text": "The psalmist's mouth is filled with God's splendor all day long.",
      "indices": [
       0,
@@ -382,12 +338,6 @@
       5,
       6,
       7
-     ]
-    },
-    {
-     "text": "To forsake is to leave someone alone.",
-     "indices": [
-      10
      ]
     },
     {
@@ -434,12 +384,6 @@
       12,
       13,
       14
-     ]
-    },
-    {
-     "text": "To conspire is to plan evil together.",
-     "indices": [
-      15
      ]
     },
     {
@@ -557,12 +501,6 @@
       13,
       14,
       15
-     ]
-    },
-    {
-     "text": "Scorn is mocking and contempt.",
-     "indices": [
-      19
      ]
     },
     {
@@ -845,12 +783,6 @@
    "scripture": "Though You have shown me many troubles and misfortunes, You will revive me once again. Even from the depths of the earth You will bring me back up.",
    "lines": [
     {
-     "text": "Misfortunes are bad things that happen.",
-     "indices": [
-      8
-     ]
-    },
-    {
      "text": "God has shown the psalmist many troubles and misfortunes.",
      "indices": [
       0,
@@ -932,13 +864,6 @@
    "scripture": "So I will praise You with the harp for Your faithfulness, O my God; I will sing praise to You with the lyre, O Holy One of Israel.",
    "lines": [
     {
-     "text": "A harp and a lyre are stringed instruments.",
-     "indices": [
-      7,
-      22
-     ]
-    },
-    {
      "text": "The psalmist will praise God with the harp for His faithfulness.",
      "indices": [
       0,
@@ -989,12 +914,6 @@
    ],
    "scripture": "When I sing praise to You my lips will shout for joy, along with my soul, which You have redeemed.",
    "lines": [
-    {
-     "text": "To redeem is to buy back and set free.",
-     "indices": [
-      19
-     ]
-    },
     {
      "text": "God has redeemed the psalmist's soul.",
      "indices": [
@@ -1055,7 +974,7 @@
      ]
     },
     {
-     "text": "Those who seek his harm are disgraced and confounded, confused.",
+     "text": "Those who seek his harm are disgraced and confounded.",
      "indices": [
       10,
       11,

@@ -1,0 +1,1264 @@
+{
+ "chapter_code": "1SA19",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1",
+    "2"
+   ],
+   "scripture": "Then Saul ordered his son Jonathan and all his servants to kill David. But Jonathan delighted greatly in David, so he warned David, saying, “My father Saul intends to kill you. Be on your guard in the morning; find a secret place and hide there.",
+   "lines": [
+    {
+     "text": "Saul ordered his son Jonathan and all his servants to kill David.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "But Jonathan delighted greatly in David.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "So Jonathan warned David.",
+     "indices": [
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Jonathan said, \"My father Saul intends to kill you.\"",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "Jonathan said, \"Be on your guard in the morning.\"",
+     "indices": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    },
+    {
+     "text": "Jonathan said, \"Find a secret place and hide there.\"",
+     "indices": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "I will go out and stand beside my father in the field where you are, so I can ask about you. And if I find out anything, I will tell you.”",
+   "lines": [
+    {
+     "text": "Jonathan said, \"I will go out and stand beside my father in the field where you are.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Jonathan said, \"I will ask my father about you.\"",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "Jonathan said, \"If I find out anything, I will tell you.\"",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "Then Jonathan spoke well of David to his father Saul and said to him, “The king should not sin against his servant David; he has not sinned against you. In fact, his actions have been highly beneficial to you.",
+   "lines": [
+    {
+     "text": "Jonathan spoke well of David to his father Saul.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Jonathan said, \"The king should not sin against his servant David.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Jonathan said, \"David has not sinned against you.\"",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "Jonathan said, \"In fact, his actions have been highly beneficial to you; they have helped you greatly.\"",
+     "indices": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "He took his life in his hands when he struck down the Philistine, and the LORD worked a great salvation for all Israel. You saw it and rejoiced, so why would you sin against innocent blood by killing David for no reason?”",
+   "lines": [
+    {
+     "text": "Jonathan said, \"David took his life in his hands; he risked his life.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Jonathan said, \"David struck down the Philistine.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Jonathan said, \"The LORD worked a great salvation for all Israel.\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Jonathan said, \"You saw it and rejoiced.\"",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "Jonathan said, \"Why would you sin against innocent blood by killing David for no reason?\"",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "Saul listened to the voice of Jonathan and swore an oath: “As surely as the LORD lives, David will not be put to death.”",
+   "lines": [
+    {
+     "text": "Saul listened to the voice of Jonathan.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Saul swore an oath.",
+     "indices": [
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Saul said, \"As surely as the LORD lives, David will not be put to death.\"",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "So Jonathan summoned David and told him all these things. Then Jonathan brought David to Saul to serve him as he had before.",
+   "lines": [
+    {
+     "text": "Jonathan summoned David, calling him to come.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Jonathan told David all these things.",
+     "indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Then Jonathan brought David to Saul.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "David served Saul as he had before.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "When war broke out again, David went out and fought the Philistines and struck them with such a mighty blow that they fled before him.",
+   "lines": [
+    {
+     "text": "War broke out again.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "David went out and fought the Philistines.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "David struck them with a mighty blow.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "So the Philistines fled before David; they ran away.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9",
+    "10"
+   ],
+   "scripture": "But as Saul was sitting in his house with his spear in his hand, a spirit of distress from the LORD came upon him. While David was playing the harp, Saul tried to pin him to the wall with his spear. But the spear struck the wall and David eluded him, ran away, and escaped that night.",
+   "lines": [
+    {
+     "text": "Saul was sitting in his house.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Saul had his spear in his hand.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "A spirit of distress from the LORD came upon Saul.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "David was playing the harp.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Saul tried to pin David to the wall with his spear.",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+     ]
+    },
+    {
+     "text": "But the spear struck the wall.",
+     "indices": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+     ]
+    },
+    {
+     "text": "David eluded Saul; he got away.",
+     "indices": [
+      47,
+      48,
+      49,
+      50
+     ]
+    },
+    {
+     "text": "David ran away and escaped that night.",
+     "indices": [
+      51,
+      52,
+      53,
+      54,
+      55,
+      56
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "Then Saul sent messengers to David’s house to watch him and kill him in the morning. But David’s wife Michal warned him, “If you do not run for your life tonight, tomorrow you will be dead!”",
+   "lines": [
+    {
+     "text": "Saul sent messengers to David's house.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "They were to watch David and kill him in the morning.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Michal was David's wife.",
+     "indices": [
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "But Michal warned David.",
+     "indices": [
+      16,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Michal said, \"If you do not run for your life tonight, tomorrow you will be dead!\"",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "So Michal lowered David from the window, and he ran away and escaped.",
+   "lines": [
+    {
+     "text": "So Michal let David down through the window.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "David ran away and escaped.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "Then Michal took a household idol and laid it in the bed, placed some goat hair on its head, and covered it with a garment.",
+   "lines": [
+    {
+     "text": "Michal took a household idol, a statue of a false god kept in a home.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Michal laid it in the bed.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Michal put some goat hair on its head.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Michal covered it with a garment, a piece of clothing.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "When Saul sent the messengers to seize David, Michal said, “He is ill.”",
+   "lines": [
+    {
+     "text": "Saul sent the messengers to seize David, to grab him.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Michal said, \"He is ill.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "But Saul sent the messengers back to see David and told them, “Bring him up to me in his bed so I can kill him.”",
+   "lines": [
+    {
+     "text": "But Saul sent the messengers back to see David.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Saul told them, \"Bring him up to me in his bed.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Saul said, \"Then I can kill him.\"",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "And when the messengers entered, there was the idol in the bed with the quilt of goats’ hair on its head.",
+   "lines": [
+    {
+     "text": "The messengers went in.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "There was the idol in the bed.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "The quilt of goats' hair was on its head.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17"
+   ],
+   "scripture": "And Saul said to Michal, “Why did you deceive me like this? You sent my enemy away and he has escaped!” Michal replied, “He said to me, ‘Help me get away, or I will kill you!’ ”",
+   "lines": [
+    {
+     "text": "Saul said to Michal, \"Why did you deceive me like this?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Saul said, \"You sent my enemy away, and he has escaped!\"",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "Michal replied, \"He said to me, 'Help me get away, or I will kill you!'\"",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "18"
+   ],
+   "scripture": "So David ran away and escaped. And he went to Samuel at Ramah and told him all that Saul had done to him. Then he and Samuel went to Naioth and stayed there.",
+   "lines": [
+    {
+     "text": "So David ran away and escaped.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "David went to Samuel at Ramah.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "David told Samuel all that Saul had done to him.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Then David and Samuel went to a place called Naioth.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "They stayed there.",
+     "indices": [
+      30,
+      31,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19",
+    "20"
+   ],
+   "scripture": "When Saul was told that David was at Naioth in Ramah, he sent messengers to capture him. But when they saw the group of prophets prophesying, with Samuel leading them, the Spirit of God came upon them, and Saul’s messengers also began to prophesy.",
+   "lines": [
+    {
+     "text": "Saul was told that David was at Naioth in Ramah.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Saul sent messengers to capture David.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "The messengers saw the group of prophets prophesying.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "Samuel was leading the prophets.",
+     "indices": [
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "The Spirit of God came upon Saul's messengers.",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "text": "Saul's messengers also began to prophesy.",
+     "indices": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "21"
+   ],
+   "scripture": "When this was reported to Saul, he sent more messengers, but they began to prophesy as well. So Saul tried again and sent messengers a third time, and even they began to prophesy.",
+   "lines": [
+    {
+     "text": "This was reported to Saul.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Saul sent more messengers.",
+     "indices": [
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "But they began to prophesy as well.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "So Saul tried again and sent messengers a third time.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "Even they began to prophesy.",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "22"
+   ],
+   "scripture": "Finally, Saul himself left for Ramah and came to the large cistern at Secu, where he asked, “Where are Samuel and David?” “At Naioth in Ramah,” he was told.",
+   "lines": [
+    {
+     "text": "Finally, Saul himself left for Ramah.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Saul came to the large cistern at Secu.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "There Saul asked, \"Where are Samuel and David?\"",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Saul was told, \"At Naioth in Ramah.\"",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "23"
+   ],
+   "scripture": "So Saul went to Naioth in Ramah. But the Spirit of God came upon even Saul, and he walked along prophesying until he came to Naioth in Ramah.",
+   "lines": [
+    {
+     "text": "So Saul went to Naioth in Ramah.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "But the Spirit of God came upon even Saul.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Saul walked along prophesying until he came to Naioth in Ramah.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "24"
+   ],
+   "scripture": "Then Saul stripped off his robes and also prophesied before Samuel. And he collapsed and lay naked all that day and night. That is why it is said, “Is Saul also among the prophets?”",
+   "lines": [
+    {
+     "text": "Saul stripped off his robes.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Saul also prophesied before Samuel.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Saul collapsed and lay naked all that day and night.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "That is why people say, \"Is Saul also among the prophets?\"",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    }
+   ]
+  }
+ ]
+}

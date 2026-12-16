@@ -1,0 +1,861 @@
+{
+ "chapter_code": "JOB03",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1"
+   ],
+   "scripture": "After this, Job opened his mouth and cursed the day of his birth.",
+   "lines": [
+    {
+     "text": "After this, Job opened his mouth.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Job cursed the day of his birth.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2",
+    "3"
+   ],
+   "scripture": "And this is what he said: “May the day of my birth perish, and the night it was said, ‘A boy is conceived.’",
+   "lines": [
+    {
+     "text": "This is what Job said.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Job said, \"May the day of my birth perish.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Job said, \"May the night perish when it was said, 'A boy is conceived.'\" Conceived means begun to grow inside a mother.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "If only that day had turned to darkness! May God above disregard it; may no light shine upon it.",
+   "lines": [
+    {
+     "text": "Job said, \"If only that day had turned to darkness!\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Job said, \"May God above not care about it.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Job said, \"May no light shine on it.\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "May darkness and gloom reclaim it, and a cloud settle over it; may the blackness of the day overwhelm it.",
+   "lines": [
+    {
+     "text": "Job said, \"May darkness and gloom take it back.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Job said, \"May a cloud settle over it.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Job said, \"May the blackness of the day overwhelm it.\"",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "If only darkness had taken that night away! May it not appear among the days of the year; may it never be entered in any of the months.",
+   "lines": [
+    {
+     "text": "Job said, \"If only darkness had taken that night away!\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Job said, \"May it not appear among the days of the year.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Job said, \"May it never be counted in any of the months.\"",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "Behold, may that night be barren; may no joyful voice come into it.",
+   "lines": [
+    {
+     "text": "Job said, \"Look, may that night be barren.\" Barren means no child is born.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Job said, \"May no joyful voice come into it.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "May it be cursed by those who curse the day — those prepared to rouse Leviathan.",
+   "lines": [
+    {
+     "text": "Job said, \"May that night be cursed by those who curse the day.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Job said, \"They are ready to rouse Leviathan.\" Leviathan is a great and fearsome sea monster.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "May its morning stars grow dark; may it wait in vain for daylight; may it not see the breaking of dawn.",
+   "lines": [
+    {
+     "text": "Job said, \"May its morning stars grow dark.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Job said, \"May it wait for daylight that never comes.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Job said, \"May it not see the dawn break.\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "For that night did not shut the doors of the womb to hide the sorrow from my eyes.",
+   "lines": [
+    {
+     "text": "Job said, \"That night did not shut the doors of the womb.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Job said, \"It did not hide sorrow from my eyes.\"",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "Why did I not perish at birth; why did I not die as I came from the womb?",
+   "lines": [
+    {
+     "text": "Job asked, \"Why did I not perish at birth?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job asked, \"Why did I not die as I came from the womb?\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "Why were there knees to receive me, and breasts that I should be nursed?",
+   "lines": [
+    {
+     "text": "Job asked, \"Why were there knees to receive me?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job asked, \"Why were there breasts to nurse me?\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13",
+    "14",
+    "15"
+   ],
+   "scripture": "For now I would be lying down in peace; I would be asleep and at rest with kings and counselors of the earth, who built for themselves cities now in ruins, or with princes who had gold, who filled their houses with silver.",
+   "lines": [
+    {
+     "text": "Job said, \"Then I would be lying down in peace.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Job said, \"I would be asleep and at rest.\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Job said, \"I would rest with kings and counselors of the earth.\" Counselors give advice to kings.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Job said, \"They built cities for themselves that are now in ruins.\"",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "Job said, \"Or I would rest with princes who had gold.\"",
+     "indices": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "text": "Job said, \"They filled their houses with silver.\"",
+     "indices": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "Or why was I not hidden like a stillborn child, like an infant who never sees daylight?",
+   "lines": [
+    {
+     "text": "Job asked, \"Why was I not hidden like a stillborn child?\" A stillborn child is a baby born dead.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Job asked, \"Why was I not like a baby who never sees daylight?\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17"
+   ],
+   "scripture": "There the wicked cease from raging, and there the weary find rest.",
+   "lines": [
+    {
+     "text": "Job said, \"There the wicked stop raging.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Job said, \"There the weary, the tired, find rest.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "18"
+   ],
+   "scripture": "The captives enjoy their ease; they do not hear the voice of the oppressor.",
+   "lines": [
+    {
+     "text": "Job said, \"The captives enjoy their ease.\" Captives are prisoners.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Job said, \"They do not hear the voice of the oppressor.\" An oppressor treats people cruelly.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19"
+   ],
+   "scripture": "Both small and great are there, and the slave is freed from his master.",
+   "lines": [
+    {
+     "text": "Job said, \"Both small and great are there.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Job said, \"The slave is freed from his master.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "20",
+    "21",
+    "22"
+   ],
+   "scripture": "Why is light given to the miserable, and life to the bitter of soul, who long for death that does not come, and search for it like hidden treasure, who rejoice and greatly exult when they can find the grave?",
+   "lines": [
+    {
+     "text": "Job asked, \"Why is light given to the miserable?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job asked, \"Why is life given to the bitter of soul?\"",
+     "indices": [
+      0,
+      1,
+      3,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Job said, \"They long for death that does not come.\"",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Job said, \"They search for it like hidden treasure.\"",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "Job said, \"They rejoice greatly when they find the grave.\"",
+     "indices": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "23"
+   ],
+   "scripture": "Why is life given to a man whose way is hidden, whom God has hedged in?",
+   "lines": [
+    {
+     "text": "Job asked, \"Why is life given to a man whose way is hidden?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Job asked, \"Why is life given to a man whom God has hedged in, closed in on every side?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "24"
+   ],
+   "scripture": "I sigh when food is put before me, and my groans pour out like water.",
+   "lines": [
+    {
+     "text": "Job said, \"I sigh when food is put before me.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Job said, \"My groans pour out like water.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "25"
+   ],
+   "scripture": "For the thing I feared has overtaken me, and what I dreaded has befallen me.",
+   "lines": [
+    {
+     "text": "Job said, \"The thing I feared has overtaken me.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Job said, \"What I dreaded has happened to me.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "26"
+   ],
+   "scripture": "I am not at ease or quiet; I have no rest, for trouble has come.”",
+   "lines": [
+    {
+     "text": "Job said, \"I am not at ease or quiet.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"I have no rest, for trouble has come.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  }
+ ]
+}

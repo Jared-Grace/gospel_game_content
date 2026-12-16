@@ -8,7 +8,7 @@
    "scripture": "For the choirmaster. To the tune of “A Dove on Distant Oaks.” A Miktam of David, when the Philistines seized him in Gath.",
    "lines": [
     {
-     "text": "This psalm is a Miktam of David, a kind of psalm.",
+     "text": "This psalm is a Miktam of David.",
      "indices": [
       12,
       13,
@@ -17,7 +17,7 @@
      ]
     },
     {
-     "text": "It was given to the choirmaster, the leader of the singers.",
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
@@ -39,16 +39,11 @@
      ]
     },
     {
-     "text": "The Philistines were enemies of Israel.",
-     "indices": [
-      18
-     ]
-    },
-    {
-     "text": "David wrote it when the Philistines seized him in Gath.",
+     "text": "David wrote it when the Philistines, enemies of Israel, seized him in the city of Gath.",
      "indices": [
       16,
       17,
+      18,
       19,
       20,
       21,
@@ -116,12 +111,6 @@
      ]
     },
     {
-     "text": "To assail is to attack.",
-     "indices": [
-      10
-     ]
-    },
-    {
      "text": "Many proudly assail David.",
      "indices": [
       7,
@@ -140,12 +129,17 @@
    "scripture": "When I am afraid, I put my trust in You.",
    "lines": [
     {
-     "text": "When David is afraid, he puts his trust in God.",
+     "text": "Sometimes David is afraid.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Then he puts his trust in God.",
+     "indices": [
       4,
       5,
       6,
@@ -224,13 +218,7 @@
      ]
     },
     {
-     "text": "A demise is a death or downfall.",
-     "indices": [
-      13
-     ]
-    },
-    {
-     "text": "All their thoughts are on David's demise.",
+     "text": "All their thoughts are on David's demise, his death or downfall.",
      "indices": [
       7,
       8,
@@ -250,13 +238,7 @@
    "scripture": "They conspire, they lurk, they watch my steps while they wait to take my life.",
    "lines": [
     {
-     "text": "To conspire is to plan evil together.",
-     "indices": [
-      1
-     ]
-    },
-    {
-     "text": "They conspire and lurk, hide and wait.",
+     "text": "They conspire and lurk.",
      "indices": [
       0,
       1,
@@ -478,12 +460,6 @@
    ],
    "scripture": "Your vows are upon me, O God; I will render thank offerings to You.",
    "lines": [
-    {
-     "text": "Vows are solemn promises.",
-     "indices": [
-      1
-     ]
-    },
     {
      "text": "David's vows to God are upon him.",
      "indices": [

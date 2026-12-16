@@ -8,16 +8,11 @@
    "scripture": "For the choirmaster. A Psalm of David.",
    "lines": [
     {
-     "text": "This psalm is for the choirmaster, the leader of the singers.",
+     "text": "This is a psalm of David, for the choirmaster.",
      "indices": [
       0,
       1,
-      2
-     ]
-    },
-    {
-     "text": "It is a psalm of David.",
-     "indices": [
+      2,
       3,
       4,
       5,
@@ -33,7 +28,7 @@
    "scripture": "O God of my praise, be not silent.",
    "lines": [
     {
-     "text": "David praises God.",
+     "text": "God is the One David praises.",
      "indices": [
       0,
       1,
@@ -72,7 +67,7 @@
      ]
     },
     {
-     "text": "They speak against him with lying tongues.",
+     "text": "David's enemies speak against him with lying tongues.",
      "indices": [
       8,
       9,
@@ -92,7 +87,7 @@
    "scripture": "They surround me with hateful words and attack me without cause.",
    "lines": [
     {
-     "text": "They surround David with hateful words.",
+     "text": "David's enemies surround him with hateful words.",
      "indices": [
       0,
       1,
@@ -103,7 +98,7 @@
      ]
     },
     {
-     "text": "They attack him without cause, for no reason.",
+     "text": "David's enemies attack him without cause.",
      "indices": [
       6,
       7,
@@ -121,7 +116,7 @@
    "scripture": "In return for my love they accuse me, but I am a man of prayer.",
    "lines": [
     {
-     "text": "In return for David's love they accuse him.",
+     "text": "In return for David's love his enemies accuse him.",
      "indices": [
       0,
       1,
@@ -154,7 +149,7 @@
    "scripture": "They repay me evil for good, and hatred for my love.",
    "lines": [
     {
-     "text": "They repay David evil for good.",
+     "text": "David's enemies repay him evil for good.",
      "indices": [
       0,
       1,
@@ -165,7 +160,7 @@
      ]
     },
     {
-     "text": "They repay him hatred for his love.",
+     "text": "David's enemies repay him hatred for his love.",
      "indices": [
       6,
       7,
@@ -194,13 +189,7 @@
      ]
     },
     {
-     "text": "An accuser is one who charges someone with wrong.",
-     "indices": [
-      8
-     ]
-    },
-    {
-     "text": "He asks that an accuser stand at his enemy's right hand.",
+     "text": "David asks that an accuser stand at his enemy's right hand.",
      "indices": [
       6,
       7,
@@ -266,7 +255,7 @@
      ]
     },
     {
-     "text": "He asks that another take his position.",
+     "text": "David asks that another take his enemy's position.",
      "indices": [
       5,
       6,
@@ -294,7 +283,7 @@
      ]
     },
     {
-     "text": "He asks that his enemy's wife be a widow.",
+     "text": "David asks that his enemy's wife be a widow.",
      "indices": [
       5,
       6,
@@ -323,13 +312,7 @@
      ]
     },
     {
-     "text": "Sustenance means food to live on.",
-     "indices": [
-      7
-     ]
-    },
-    {
-     "text": "They would seek sustenance far from their ruined homes.",
+     "text": "The children would seek sustenance, food to live on, far from their ruined homes.",
      "indices": [
       6,
       7,
@@ -349,13 +332,7 @@
    "scripture": "May the creditor seize all he owns, and strangers plunder the fruits of his labor.",
    "lines": [
     {
-     "text": "A creditor is someone who is owed money.",
-     "indices": [
-      2
-     ]
-    },
-    {
-     "text": "David asks that the creditor seize all his enemy owns.",
+     "text": "David asks that the creditor, someone who is owed money, seize all his enemy owns.",
      "indices": [
       0,
       1,
@@ -367,7 +344,7 @@
      ]
     },
     {
-     "text": "He asks that strangers plunder, steal, the fruits of his labor.",
+     "text": "David asks that strangers plunder the fruits of his enemy's labor.",
      "indices": [
       7,
       8,
@@ -403,7 +380,7 @@
      ]
     },
     {
-     "text": "He asks that no one favor his fatherless children.",
+     "text": "David asks that no one favor his enemy's fatherless children.",
      "indices": [
       10,
       11,
@@ -435,7 +412,7 @@
      ]
     },
     {
-     "text": "He asks that their name be blotted out from the next generation.",
+     "text": "David asks that their name be blotted out from the next generation.",
      "indices": [
       6,
       7,
@@ -458,12 +435,6 @@
    "scripture": "May the iniquity of his fathers be remembered before the LORD, and the sin of his mother never be blotted out.",
    "lines": [
     {
-     "text": "Iniquity means sin.",
-     "indices": [
-      2
-     ]
-    },
-    {
      "text": "David asks that the iniquity of his enemy's fathers be remembered before the LORD.",
      "indices": [
       0,
@@ -480,7 +451,7 @@
      ]
     },
     {
-     "text": "He asks that the sin of his enemy's mother never be blotted out.",
+     "text": "David asks that the sin of his enemy's mother never be blotted out.",
      "indices": [
       11,
       12,
@@ -539,7 +510,7 @@
    "scripture": "For he never thought to show kindness, but pursued the poor and needy and brokenhearted, even to their death.",
    "lines": [
     {
-     "text": "His enemy never thought to show kindness.",
+     "text": "David's enemy never thought to show kindness.",
      "indices": [
       0,
       1,
@@ -551,7 +522,7 @@
      ]
     },
     {
-     "text": "He pursued the poor and needy and brokenhearted, even to their death.",
+     "text": "David's enemy pursued the poor and needy and brokenhearted, even to their death.",
      "indices": [
       7,
       8,
@@ -576,7 +547,7 @@
    "scripture": "The cursing that he loved, may it fall on him; the blessing in which he refused to delight, may it be far from him.",
    "lines": [
     {
-     "text": "His enemy loved cursing.",
+     "text": "David's enemy loved cursing.",
      "indices": [
       0,
       1,
@@ -586,7 +557,7 @@
      ]
     },
     {
-     "text": "David asks that the cursing fall on him.",
+     "text": "David asks that the cursing fall on his enemy.",
      "indices": [
       5,
       6,
@@ -596,7 +567,7 @@
      ]
     },
     {
-     "text": "His enemy refused to delight in blessing.",
+     "text": "David's enemy refused to delight in blessing.",
      "indices": [
       10,
       11,
@@ -609,7 +580,7 @@
      ]
     },
     {
-     "text": "David asks that blessing be far from him.",
+     "text": "David asks that blessing be far from his enemy.",
      "indices": [
       18,
       19,
@@ -628,7 +599,7 @@
    "scripture": "The cursing that he wore like a coat, may it soak into his body like water, and into his bones like oil.",
    "lines": [
     {
-     "text": "His enemy wore cursing like a coat.",
+     "text": "David's enemy wore cursing like a coat.",
      "indices": [
       0,
       1,
@@ -641,7 +612,7 @@
      ]
     },
     {
-     "text": "David asks that it soak into his body like water.",
+     "text": "David asks that the cursing soak into his enemy's body like water.",
      "indices": [
       8,
       9,
@@ -654,7 +625,7 @@
      ]
     },
     {
-     "text": "He asks that it soak into his bones like oil.",
+     "text": "David asks that the cursing soak into his enemy's bones like oil.",
      "indices": [
       16,
       17,
@@ -673,7 +644,7 @@
    "scripture": "May it be like a robe wrapped about him, like a belt tied forever around him.",
    "lines": [
     {
-     "text": "David asks that it be like a robe wrapped about him.",
+     "text": "David asks that the cursing be like a robe wrapped about his enemy.",
      "indices": [
       0,
       1,
@@ -687,7 +658,7 @@
      ]
     },
     {
-     "text": "He asks that it be like a belt tied forever around him.",
+     "text": "David asks that the cursing be like a belt tied forever around his enemy.",
      "indices": [
       9,
       10,
@@ -721,7 +692,7 @@
      ]
     },
     {
-     "text": "His accusers speak evil against him.",
+     "text": "David's accusers speak evil against him.",
      "indices": [
       9,
       10,
@@ -762,7 +733,7 @@
      ]
     },
     {
-     "text": "He asks God to deliver him by the goodness of His loving devotion.",
+     "text": "David asks God to deliver him by the goodness of His loving devotion.",
      "indices": [
       16,
       17,
@@ -795,7 +766,7 @@
      ]
     },
     {
-     "text": "His heart is wounded within him.",
+     "text": "David's heart is wounded within him.",
      "indices": [
       6,
       7,
@@ -827,13 +798,7 @@
      ]
     },
     {
-     "text": "A locust is an insect.",
-     "indices": [
-      14
-     ]
-    },
-    {
-     "text": "He is shaken off like a locust.",
+     "text": "David is shaken off like a locust.",
      "indices": [
       8,
       9,
@@ -853,12 +818,6 @@
    "scripture": "My knees are weak from fasting, and my body grows lean and gaunt.",
    "lines": [
     {
-     "text": "Fasting means going without food.",
-     "indices": [
-      5
-     ]
-    },
-    {
      "text": "David's knees are weak from fasting.",
      "indices": [
       0,
@@ -870,7 +829,7 @@
      ]
     },
     {
-     "text": "His body grows lean and gaunt, very thin.",
+     "text": "David's body grows lean and gaunt, very thin.",
      "indices": [
       6,
       7,
@@ -890,12 +849,6 @@
    "scripture": "I am an object of scorn to my accusers; when they see me, they shake their heads.",
    "lines": [
     {
-     "text": "Scorn means mocking.",
-     "indices": [
-      5
-     ]
-    },
-    {
      "text": "David is an object of scorn to his accusers.",
      "indices": [
       0,
@@ -910,7 +863,7 @@
      ]
     },
     {
-     "text": "When they see him, they shake their heads.",
+     "text": "When David's accusers see him, they shake their heads.",
      "indices": [
       9,
       10,
@@ -942,7 +895,7 @@
      ]
     },
     {
-     "text": "He asks God to save him according to His loving devotion.",
+     "text": "David asks God to save him according to His loving devotion.",
      "indices": [
       6,
       7,
@@ -962,7 +915,7 @@
    "scripture": "Let them know that this is Your hand, that You, O LORD, have done it.",
    "lines": [
     {
-     "text": "Let them know that this is the LORD's hand.",
+     "text": "Let David's enemies know that this is the LORD's hand.",
      "indices": [
       0,
       1,
@@ -975,7 +928,7 @@
      ]
     },
     {
-     "text": "Let them know that the LORD has done it.",
+     "text": "Let David's enemies know that the LORD has done it.",
      "indices": [
       8,
       9,
@@ -995,7 +948,7 @@
    "scripture": "Though they curse, You will bless. When they rise up, they will be put to shame, but Your servant will rejoice.",
    "lines": [
     {
-     "text": "They may curse, but the LORD will bless.",
+     "text": "David's enemies may curse, but the LORD will bless.",
      "indices": [
       0,
       1,
@@ -1006,7 +959,7 @@
      ]
     },
     {
-     "text": "When they rise up, they will be put to shame.",
+     "text": "When David's enemies rise up, they will be put to shame.",
      "indices": [
       6,
       7,
@@ -1039,12 +992,6 @@
    "scripture": "May my accusers be clothed with disgrace; may they wear their shame like a robe.",
    "lines": [
     {
-     "text": "Disgrace means shame.",
-     "indices": [
-      6
-     ]
-    },
-    {
      "text": "David asks that his accusers be clothed with disgrace.",
      "indices": [
       0,
@@ -1057,7 +1004,7 @@
      ]
     },
     {
-     "text": "He asks that they wear their shame like a robe.",
+     "text": "David asks that his accusers wear their shame like a robe.",
      "indices": [
       7,
       8,
@@ -1092,7 +1039,7 @@
      ]
     },
     {
-     "text": "He will praise Him in the presence of many.",
+     "text": "David will praise the LORD in the presence of many.",
      "indices": [
       9,
       10,
@@ -1130,7 +1077,7 @@
      ]
     },
     {
-     "text": "He saves him from those who condemn his soul.",
+     "text": "The LORD saves the needy one from those who condemn his soul.",
      "indices": [
       11,
       12,

@@ -8,15 +8,10 @@
    "scripture": "For the choirmaster. To the tune of “The Lilies.” A Maskil of the sons of Korah. A love song.",
    "lines": [
     {
-     "text": "This psalm is a Maskil, a song that teaches.",
+     "text": "This psalm is a Maskil of the sons of Korah.",
      "indices": [
       9,
-      10
-     ]
-    },
-    {
-     "text": "It is of the sons of Korah, a family of temple singers.",
-     "indices": [
+      10,
       11,
       12,
       13,
@@ -33,7 +28,7 @@
      ]
     },
     {
-     "text": "It was given to the choirmaster, the leader of the singers.",
+     "text": "This psalm is for the choirmaster.",
      "indices": [
       0,
       1,
@@ -120,12 +115,6 @@
      ]
     },
     {
-     "text": "To anoint is to pour oil on someone to set him apart.",
-     "indices": [
-      9
-     ]
-    },
-    {
      "text": "Grace has anointed the king's lips.",
      "indices": [
       7,
@@ -171,13 +160,6 @@
       3,
       4,
       5
-     ]
-    },
-    {
-     "text": "Majesty and splendor mean royal greatness and beauty.",
-     "indices": [
-      12,
-      14
      ]
     },
     {
@@ -256,12 +238,6 @@
    "scripture": "Your arrows pierce the hearts of the king’s foes; the nations fall beneath your feet.",
    "lines": [
     {
-     "text": "Foes are enemies.",
-     "indices": [
-      8
-     ]
-    },
-    {
      "text": "The king's arrows pierce the hearts of the king's foes.",
      "indices": [
       0,
@@ -295,7 +271,7 @@
    "scripture": "Your throne, O God, endures forever and ever, and justice is the scepter of Your kingdom.",
    "lines": [
     {
-     "text": "Your throne, O God, endures forever and ever.",
+     "text": "God says to His Son, Christ, \"Your throne, O God, endures forever and ever.\"",
      "indices": [
       0,
       1,
@@ -308,13 +284,7 @@
      ]
     },
     {
-     "text": "A scepter is a rod held by a king to show his rule.",
-     "indices": [
-      12
-     ]
-    },
-    {
-     "text": "Justice is the scepter of Your kingdom.",
+     "text": "God says, \"Justice is the scepter of Your kingdom.\"",
      "indices": [
       8,
       9,
@@ -335,7 +305,7 @@
    "scripture": "You have loved righteousness and hated wickedness; therefore God, your God, has anointed you above your companions with the oil of joy.",
    "lines": [
     {
-     "text": "The king has loved righteousness.",
+     "text": "Christ has loved righteousness.",
      "indices": [
       0,
       1,
@@ -344,7 +314,7 @@
      ]
     },
     {
-     "text": "The king has hated wickedness.",
+     "text": "Christ has hated wickedness.",
      "indices": [
       4,
       5,
@@ -352,7 +322,7 @@
      ]
     },
     {
-     "text": "Therefore God, the king's God, has anointed him with the oil of joy.",
+     "text": "Therefore God, His God, has anointed Him with the oil of joy.",
      "indices": [
       7,
       8,
@@ -369,7 +339,7 @@
      ]
     },
     {
-     "text": "God has anointed him above his companions.",
+     "text": "God has anointed Him above His companions.",
      "indices": [
       14,
       15,
@@ -385,15 +355,7 @@
    "scripture": "All your garments are fragrant with myrrh and aloes and cassia; from palaces of ivory the harps make you glad.",
    "lines": [
     {
-     "text": "Myrrh, aloes, and cassia are sweet smelling spices.",
-     "indices": [
-      6,
-      8,
-      10
-     ]
-    },
-    {
-     "text": "All the king's garments are fragrant with myrrh and aloes and cassia.",
+     "text": "All the king's garments are fragrant with myrrh and aloes and cassia, sweet smelling spices.",
      "indices": [
       0,
       1,
@@ -409,13 +371,7 @@
      ]
     },
     {
-     "text": "Ivory is white bone from elephant tusks.",
-     "indices": [
-      14
-     ]
-    },
-    {
-     "text": "From palaces of ivory the harps make the king glad.",
+     "text": "From palaces of ivory, white bone from elephant tusks, the harps make the king glad.",
      "indices": [
       11,
       12,
@@ -463,13 +419,7 @@
      ]
     },
     {
-     "text": "Ophir was a land famous for fine gold.",
-     "indices": [
-      21
-     ]
-    },
-    {
-     "text": "The queen is adorned with the gold of Ophir.",
+     "text": "The queen is adorned with the gold of Ophir, a land famous for fine gold.",
      "indices": [
       16,
       17,
@@ -557,13 +507,7 @@
    "scripture": "The Daughter of Tyre will come with a gift; men of wealth will seek your favor.",
    "lines": [
     {
-     "text": "Tyre was a rich city by the sea.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "The Daughter of Tyre will come with a gift.",
+     "text": "The Daughter of Tyre, a rich city by the sea, will come with a gift.",
      "indices": [
       0,
       1,
@@ -596,12 +540,6 @@
    ],
    "scripture": "All glorious is the princess in her chamber; her gown is embroidered with gold.",
    "lines": [
-    {
-     "text": "A chamber is a private room.",
-     "indices": [
-      7
-     ]
-    },
     {
      "text": "The princess is all glorious in her chamber.",
      "indices": [
@@ -702,13 +640,7 @@
    "scripture": "Your sons will succeed your fathers; you will make them princes throughout the land.",
    "lines": [
     {
-     "text": "To succeed means to take the place of.",
-     "indices": [
-      3
-     ]
-    },
-    {
-     "text": "The king's sons will succeed his fathers.",
+     "text": "The king's sons will succeed his fathers, taking their place.",
      "indices": [
       0,
       1,
@@ -740,13 +672,7 @@
    "scripture": "I will commemorate your name through all generations; therefore the nations will praise you forever and ever.",
    "lines": [
     {
-     "text": "To commemorate means to keep in memory.",
-     "indices": [
-      2
-     ]
-    },
-    {
-     "text": "The psalmist will commemorate the king's name through all generations.",
+     "text": "The psalmist will commemorate, keep in memory, the king's name through all generations.",
      "indices": [
       0,
       1,

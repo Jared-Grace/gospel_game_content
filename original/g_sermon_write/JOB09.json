@@ -1,0 +1,1182 @@
+{
+ "chapter_code": "JOB09",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1",
+    "2"
+   ],
+   "scripture": "Then Job answered: “Yes, I know that it is so, but how can a mortal be righteous before God?",
+   "lines": [
+    {
+     "text": "Then Job answered.",
+     "indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Job said, \"Yes, I know that it is so.\"",
+     "indices": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Job asked, \"But how can a mortal be righteous before God?\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "If one wished to contend with God, he could not answer Him one time out of a thousand.",
+   "lines": [
+    {
+     "text": "Job said, \"Someone might wish to contend with God.\" To contend is to argue against someone.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"He could not answer Him one time out of a thousand.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "God is wise in heart and mighty in strength. Who has resisted Him and prospered?",
+   "lines": [
+    {
+     "text": "Job said, \"God is wise in heart.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Job said, \"God is mighty in strength.\"",
+     "indices": [
+      0,
+      1,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Job asked, \"Who has fought against Him and done well?\"",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5"
+   ],
+   "scripture": "He moves mountains without their knowledge and overturns them in His anger.",
+   "lines": [
+    {
+     "text": "Job said, \"He moves mountains without their knowing.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Job said, \"He overturns them in His anger.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "He shakes the earth from its place, so that its foundations tremble.",
+   "lines": [
+    {
+     "text": "Job said, \"He shakes the earth from its place.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"Its foundations tremble.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7"
+   ],
+   "scripture": "He commands the sun not to shine; He seals off the stars.",
+   "lines": [
+    {
+     "text": "Job said, \"He commands the sun not to shine.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"He seals off the stars.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "8"
+   ],
+   "scripture": "He alone stretches out the heavens and treads on the waves of the sea.",
+   "lines": [
+    {
+     "text": "Job said, \"He alone stretches out the heavens.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Job said, \"He walks on the waves of the sea.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "He is the Maker of the Bear and Orion, of the Pleiades and the constellations of the south.",
+   "lines": [
+    {
+     "text": "Job said, \"He is the Maker of the Bear and Orion.\" These are groups of stars.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Job said, \"He is the Maker of the Pleiades.\" The Pleiades are a small cluster of stars.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Job said, \"He is the Maker of the constellations of the south.\" Constellations are groups of stars.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "He does great things beyond searching out, and wonders without number.",
+   "lines": [
+    {
+     "text": "Job said, \"He does great things beyond searching out.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"He does wonders without number.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "Were He to pass by me, I would not see Him; were He to move, I would not recognize Him.",
+   "lines": [
+    {
+     "text": "Job said, \"If He passed by me, I would not see Him.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Job said, \"If He moved, I would not know Him.\"",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "If He takes away, who can stop Him? Who dares to ask Him, ‘What are You doing?’",
+   "lines": [
+    {
+     "text": "Job asked, \"If He takes away, who can stop Him?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Job asked, \"Who dares to ask Him, 'What are You doing?'\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13"
+   ],
+   "scripture": "God does not restrain His anger; the helpers of Rahab cower beneath Him.",
+   "lines": [
+    {
+     "text": "Job said, \"God does not hold back His anger.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Job said, \"The helpers of Rahab cower beneath Him.\" Rahab is a sea monster, a picture of proud enemies of God.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "14"
+   ],
+   "scripture": "How then can I answer Him or choose my arguments against Him?",
+   "lines": [
+    {
+     "text": "Job asked, \"How then can I answer Him?\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Job asked, \"How can I choose my arguments against Him?\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "For even if I were right, I could not answer. I could only beg my Judge for mercy.",
+   "lines": [
+    {
+     "text": "Job said, \"Even if I were right, I could not answer.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Job said, \"I could only beg my Judge for mercy.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "16"
+   ],
+   "scripture": "If I summoned Him and He answered me, I do not believe He would listen to my voice.",
+   "lines": [
+    {
+     "text": "Job said, \"I might call Him, and He might answer me.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Job said, \"Still I do not believe He would listen to my voice.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "17"
+   ],
+   "scripture": "For He would crush me with a tempest and multiply my wounds without cause.",
+   "lines": [
+    {
+     "text": "Job said, \"He would crush me with a tempest.\" A tempest is a violent storm.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Job said, \"He would multiply my wounds without cause.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "18"
+   ],
+   "scripture": "He does not let me catch my breath, but overwhelms me with bitterness.",
+   "lines": [
+    {
+     "text": "Job said, \"He does not let me catch my breath.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Job said, \"He overwhelms me with bitterness.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19"
+   ],
+   "scripture": "If it is a matter of strength, He is indeed mighty! If it is a matter of justice, who can summon Him ?",
+   "lines": [
+    {
+     "text": "Job said, \"If it is a matter of strength, He is mighty indeed!\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Job asked, \"If it is a matter of justice, who can call Him to court?\"",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "20"
+   ],
+   "scripture": "Even if I were righteous, my mouth would condemn me; if I were blameless, it would declare me guilty.",
+   "lines": [
+    {
+     "text": "Job said, \"Even if I were righteous, my mouth would condemn me.\" To condemn is to declare guilty.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Job said, \"If I were blameless, it would declare me guilty.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "21"
+   ],
+   "scripture": "Though I am blameless, I have no concern for myself; I despise my own life.",
+   "lines": [
+    {
+     "text": "Job said, \"I am blameless.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Job said, \"Yet I have no concern for myself.\"",
+     "indices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Job said, \"I despise my own life.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "22"
+   ],
+   "scripture": "It is all the same, and so I say, ‘He destroys both the blameless and the wicked.’",
+   "lines": [
+    {
+     "text": "Job said, \"It is all the same.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Job said, \"So I say, 'He destroys both the blameless and the wicked.'\"",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "23"
+   ],
+   "scripture": "When the scourge brings sudden death, He mocks the despair of the innocent.",
+   "lines": [
+    {
+     "text": "Job said, \"The scourge brings sudden death.\" Here the scourge is a disaster that strikes like a whip.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Job said, \"Then He mocks the despair of the innocent.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "24"
+   ],
+   "scripture": "The earth is given into the hand of the wicked; He blindfolds its judges. If it is not He, then who is it?",
+   "lines": [
+    {
+     "text": "Job said, \"The earth is given into the hand of the wicked.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Job said, \"He blindfolds its judges.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Job asked, \"If it is not He, then who is it?\"",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "25"
+   ],
+   "scripture": "My days are swifter than a runner; they flee without seeing good.",
+   "lines": [
+    {
+     "text": "Job said, \"My days are faster than a runner.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"They flee without seeing good.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "26"
+   ],
+   "scripture": "They sweep by like boats of papyrus, like an eagle swooping down on its prey.",
+   "lines": [
+    {
+     "text": "Job said, \"They sweep by like boats of papyrus.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"They are like an eagle swooping down on its prey.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "27",
+    "28"
+   ],
+   "scripture": "If I were to say, ‘I will forget my complaint and change my expression and smile,’ I would still dread all my sufferings; I know that You will not acquit me.",
+   "lines": [
+    {
+     "text": "Job said, \"I might say, 'I will forget my complaint.'\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Job said, \"I might say, 'I will change my look and smile.'\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Job said, \"I would still dread all my sufferings.\"",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Job said, \"I know that You will not acquit me.\" To acquit is to declare not guilty.",
+     "indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "29"
+   ],
+   "scripture": "Since I am already found guilty, why should I labor in vain?",
+   "lines": [
+    {
+     "text": "Job said, \"I am already found guilty.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Job asked, \"So why should I work for nothing?\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "30",
+    "31"
+   ],
+   "scripture": "If I should wash myself with snow and cleanse my hands with lye, then You would plunge me into the pit, and even my own clothes would despise me.",
+   "lines": [
+    {
+     "text": "Job said, \"I might wash myself with snow.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"I might clean my hands with lye.\" Lye is a strong soap.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Job said, \"Then You would plunge me into the pit.\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "Job said, \"Even my own clothes would despise me.\"",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "32"
+   ],
+   "scripture": "For He is not a man like me, that I can answer Him, that we can take each other to court.",
+   "lines": [
+    {
+     "text": "Job said, \"He is not a man like me.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Job said, \"I cannot answer Him as I would a man.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Job said, \"We cannot take each other to court.\"",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "33"
+   ],
+   "scripture": "Nor is there a mediator between us, to lay his hand upon us both.",
+   "lines": [
+    {
+     "text": "Job said, \"There is no mediator between us.\" A mediator stands between two sides to make peace.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"No one can lay his hand on us both.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "34"
+   ],
+   "scripture": "Let Him remove His rod from me, so that His terror will no longer frighten me.",
+   "lines": [
+    {
+     "text": "Job said, \"Let Him take His rod away from me.\" A rod is a stick used to strike.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Job said, \"Then His terror will no longer frighten me.\"",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "35"
+   ],
+   "scripture": "Then I would speak without fear of Him. But as it is, I am on my own.",
+   "lines": [
+    {
+     "text": "Job said, \"Then I would speak without fear of Him.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Job said, \"But as it is, I am on my own.\"",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  }
+ ]
+}

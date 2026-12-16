@@ -1,0 +1,3321 @@
+{
+ "chapter_code": "NUM07",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1"
+   ],
+   "scripture": "On the day Moses finished setting up the tabernacle, he anointed and consecrated it and all its furnishings, along with the altar and all its utensils.",
+   "lines": [
+    {
+     "text": "Moses finished setting up the tabernacle.",
+     "indices": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "On that day, Moses anointed the tabernacle and consecrated it.",
+     "indices": [
+      0,
+      1,
+      2,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Moses anointed and consecrated all its furnishings.",
+     "indices": [
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Moses anointed and consecrated the altar and all its tools.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2"
+   ],
+   "scripture": "And the leaders of Israel, the heads of their families, presented an offering. These men were the tribal leaders who had supervised the registration.",
+   "lines": [
+    {
+     "text": "The leaders of Israel were the heads of their families.",
+     "indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "The leaders of Israel presented an offering.",
+     "indices": [
+      0,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "These men were the tribal leaders.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "They had been in charge of counting the people.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "They brought as their offering before the LORD six covered carts and twelve oxen—an ox from each leader and a cart from every two leaders—and presented them before the tabernacle.",
+   "lines": [
+    {
+     "text": "The leaders brought their offering before the LORD.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "They brought six covered carts and twelve oxen.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Each leader gave an ox.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Every two leaders gave a cart.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "They presented them in front of the tabernacle.",
+     "indices": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4",
+    "5"
+   ],
+   "scripture": "And the LORD said to Moses, “Accept these gifts from them, that they may be used in the work of the Tent of Meeting. And give them to the Levites, to each man according to his service.”",
+   "lines": [
+    {
+     "text": "The LORD spoke to Moses.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The LORD said, \"Accept these gifts from them.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "The gifts would be used in the work of the Tent of Meeting.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "The LORD said, \"Give them to the Levites.\"",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Each man would get what his work needed.",
+     "indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "6"
+   ],
+   "scripture": "So Moses took the carts and oxen and gave them to the Levites.",
+   "lines": [
+    {
+     "text": "So Moses took the carts and the oxen.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Moses gave them to the Levites.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "7",
+    "8"
+   ],
+   "scripture": "He gave the Gershonites two carts and four oxen, as their service required, and he gave the Merarites four carts and eight oxen, as their service required, all under the direction of Ithamar son of Aaron the priest.",
+   "lines": [
+    {
+     "text": "Moses gave the Gershonites two carts and four oxen.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "That was what their work needed.",
+     "indices": [
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Moses gave the Merarites four carts and eight oxen.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "That was what their work needed.",
+     "indices": [
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "All their work was led by Ithamar, the son of Aaron the priest.",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "9"
+   ],
+   "scripture": "But he did not give any to the Kohathites, since they were to carry on their shoulders the holy objects for which they were responsible.",
+   "lines": [
+    {
+     "text": "Moses did not give any carts to the Kohathites.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "The Kohathites were in charge of the holy objects.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "The Kohathites had to carry them on their shoulders.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "10"
+   ],
+   "scripture": "When the altar was anointed, the leaders approached with their offerings for its dedication and presented them before the altar.",
+   "lines": [
+    {
+     "text": "The altar was anointed.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "The leaders came with offerings for the dedication of the altar, which means giving it to God for His use.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "They presented their offerings in front of the altar.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "11"
+   ],
+   "scripture": "And the LORD said to Moses, “Each day one leader is to present his offering for the dedication of the altar.”",
+   "lines": [
+    {
+     "text": "The LORD spoke to Moses.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The LORD said, \"Each day one leader is to present his offering.\"",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "The offering is for the dedication of the altar.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "12"
+   ],
+   "scripture": "On the first day Nahshon son of Amminadab from the tribe of Judah drew near with his offering.",
+   "lines": [
+    {
+     "text": "Nahshon was the son of Amminadab.",
+     "indices": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Nahshon was from the tribe of Judah.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "On the first day, Nahshon came near with his offering.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "13",
+    "14",
+    "15",
+    "16",
+    "17"
+   ],
+   "scripture": "His offering was one silver platter weighing a hundred and thirty shekels, and one silver bowl weighing seventy shekels, both according to the sanctuary shekel and filled with fine flour mixed with oil for a grain offering; one gold dish weighing ten shekels, filled with incense; one young bull, one ram, and one male lamb a year old for a burnt offering; one male goat for a sin offering; and a peace offering of two oxen, five rams, five male goats, and five male lambs a year old. This was the offering of Nahshon son of Amminadab.",
+   "lines": [
+    {
+     "text": "Nahshon's offering was one silver platter, a large plate.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The platter weighed a hundred and thirty shekels.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Nahshon's offering had one silver bowl too.",
+     "indices": [
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "The bowl weighed seventy shekels.",
+     "indices": [
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Both were weighed by the sanctuary shekel.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Both were filled with fine flour mixed with oil for a grain offering.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "text": "Nahshon gave one gold dish weighing ten shekels.",
+     "indices": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    },
+    {
+     "text": "The gold dish was filled with incense.",
+     "indices": [
+      43,
+      44,
+      45
+     ]
+    },
+    {
+     "text": "Nahshon gave one young bull, one ram, and one male lamb a year old for a burnt offering.",
+     "indices": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61
+     ]
+    },
+    {
+     "text": "Nahshon gave one male goat for a sin offering.",
+     "indices": [
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68
+     ]
+    },
+    {
+     "text": "For a peace offering, Nahshon gave two oxen, five rams, five male goats, and five male lambs a year old.",
+     "indices": [
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87
+     ]
+    },
+    {
+     "text": "This was the offering of Nahshon son of Amminadab.",
+     "indices": [
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "18"
+   ],
+   "scripture": "On the second day Nethanel son of Zuar, the leader of Issachar, drew near.",
+   "lines": [
+    {
+     "text": "Nethanel was the son of Zuar.",
+     "indices": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Nethanel was the leader of Issachar.",
+     "indices": [
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "On the second day, Nethanel came near.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "19",
+    "20",
+    "21",
+    "22",
+    "23"
+   ],
+   "scripture": "The offering he presented was one silver platter weighing a hundred and thirty shekels, and one silver bowl weighing seventy shekels, both according to the sanctuary shekel and filled with fine flour mixed with oil for a grain offering; one gold dish weighing ten shekels, filled with incense; one young bull, one ram, and one male lamb a year old for a burnt offering; one male goat for a sin offering; and a peace offering of two oxen, five rams, five male goats, and five male lambs a year old. This was the offering of Nethanel son of Zuar.",
+   "lines": [
+    {
+     "text": "The offering Nethanel presented was one silver platter.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "The platter weighed a hundred and thirty shekels.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Nethanel's offering had one silver bowl too.",
+     "indices": [
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "The bowl weighed seventy shekels.",
+     "indices": [
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "Both were weighed by the sanctuary shekel.",
+     "indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "Both were filled with fine flour mixed with oil for a grain offering.",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+     ]
+    },
+    {
+     "text": "Nethanel gave one gold dish weighing ten shekels.",
+     "indices": [
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+     ]
+    },
+    {
+     "text": "The gold dish was filled with incense.",
+     "indices": [
+      45,
+      46,
+      47
+     ]
+    },
+    {
+     "text": "Nethanel gave one young bull, one ram, and one male lamb a year old for a burnt offering.",
+     "indices": [
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+     ]
+    },
+    {
+     "text": "Nethanel gave one male goat for a sin offering.",
+     "indices": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70
+     ]
+    },
+    {
+     "text": "For a peace offering, Nethanel gave two oxen, five rams, five male goats, and five male lambs a year old.",
+     "indices": [
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89
+     ]
+    },
+    {
+     "text": "This was the offering of Nethanel son of Zuar.",
+     "indices": [
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "24"
+   ],
+   "scripture": "On the third day Eliab son of Helon, the leader of the Zebulunites, drew near.",
+   "lines": [
+    {
+     "text": "Eliab was the son of Helon.",
+     "indices": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Eliab was the leader of the Zebulunites.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "On the third day, Eliab came near.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "25",
+    "26",
+    "27",
+    "28",
+    "29"
+   ],
+   "scripture": "His offering was one silver platter weighing a hundred and thirty shekels, and one silver bowl weighing seventy shekels, both according to the sanctuary shekel and filled with fine flour mixed with oil for a grain offering; one gold dish weighing ten shekels, filled with incense; one young bull, one ram, and one male lamb a year old for a burnt offering; one male goat for a sin offering; and a peace offering of two oxen, five rams, five male goats, and five male lambs a year old. This was the offering of Eliab son of Helon.",
+   "lines": [
+    {
+     "text": "Eliab's offering was one silver platter.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The platter weighed a hundred and thirty shekels.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Eliab's offering had one silver bowl too.",
+     "indices": [
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "The bowl weighed seventy shekels.",
+     "indices": [
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Both were weighed by the sanctuary shekel.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Both were filled with fine flour mixed with oil for a grain offering.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "text": "Eliab gave one gold dish weighing ten shekels.",
+     "indices": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    },
+    {
+     "text": "The gold dish was filled with incense.",
+     "indices": [
+      43,
+      44,
+      45
+     ]
+    },
+    {
+     "text": "Eliab gave one young bull, one ram, and one male lamb a year old for a burnt offering.",
+     "indices": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61
+     ]
+    },
+    {
+     "text": "Eliab gave one male goat for a sin offering.",
+     "indices": [
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68
+     ]
+    },
+    {
+     "text": "For a peace offering, Eliab gave two oxen, five rams, five male goats, and five male lambs a year old.",
+     "indices": [
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87
+     ]
+    },
+    {
+     "text": "This was the offering of Eliab son of Helon.",
+     "indices": [
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "30"
+   ],
+   "scripture": "On the fourth day Elizur son of Shedeur, the leader of the Reubenites, drew near.",
+   "lines": [
+    {
+     "text": "Elizur was the son of Shedeur.",
+     "indices": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Elizur was the leader of the Reubenites.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "On the fourth day, Elizur came near.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "31",
+    "32",
+    "33",
+    "34",
+    "35"
+   ],
+   "scripture": "His offering was one silver platter weighing a hundred and thirty shekels, and one silver bowl weighing seventy shekels, both according to the sanctuary shekel and filled with fine flour mixed with oil for a grain offering; one gold dish weighing ten shekels, filled with incense; one young bull, one ram, and one male lamb a year old for a burnt offering; one male goat for a sin offering; and a peace offering of two oxen, five rams, five male goats, and five male lambs a year old. This was the offering of Elizur son of Shedeur.",
+   "lines": [
+    {
+     "text": "Elizur's offering was one silver platter.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The platter weighed a hundred and thirty shekels.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Elizur's offering had one silver bowl too.",
+     "indices": [
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "The bowl weighed seventy shekels.",
+     "indices": [
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Both were weighed by the sanctuary shekel.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Both were filled with fine flour mixed with oil for a grain offering.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "text": "Elizur gave one gold dish weighing ten shekels.",
+     "indices": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    },
+    {
+     "text": "The gold dish was filled with incense.",
+     "indices": [
+      43,
+      44,
+      45
+     ]
+    },
+    {
+     "text": "Elizur gave one young bull, one ram, and one male lamb a year old for a burnt offering.",
+     "indices": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61
+     ]
+    },
+    {
+     "text": "Elizur gave one male goat for a sin offering.",
+     "indices": [
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68
+     ]
+    },
+    {
+     "text": "For a peace offering, Elizur gave two oxen, five rams, five male goats, and five male lambs a year old.",
+     "indices": [
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87
+     ]
+    },
+    {
+     "text": "This was the offering of Elizur son of Shedeur.",
+     "indices": [
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "36"
+   ],
+   "scripture": "On the fifth day Shelumiel son of Zurishaddai, the leader of the Simeonites, drew near.",
+   "lines": [
+    {
+     "text": "Shelumiel was the son of Zurishaddai.",
+     "indices": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Shelumiel was the leader of the Simeonites.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "On the fifth day, Shelumiel came near.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "scripture": "His offering was one silver platter weighing a hundred and thirty shekels, and one silver bowl weighing seventy shekels, both according to the sanctuary shekel and filled with fine flour mixed with oil for a grain offering; one gold dish weighing ten shekels, filled with incense; one young bull, one ram, and one male lamb a year old for a burnt offering; one male goat for a sin offering; and a peace offering of two oxen, five rams, five male goats, and five male lambs a year old. This was the offering of Shelumiel son of Zurishaddai.",
+   "lines": [
+    {
+     "text": "Shelumiel's offering was one silver platter.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The platter weighed a hundred and thirty shekels.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Shelumiel's offering had one silver bowl too.",
+     "indices": [
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "The bowl weighed seventy shekels.",
+     "indices": [
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Both were weighed by the sanctuary shekel.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Both were filled with fine flour mixed with oil for a grain offering.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "text": "Shelumiel gave one gold dish weighing ten shekels.",
+     "indices": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    },
+    {
+     "text": "The gold dish was filled with incense.",
+     "indices": [
+      43,
+      44,
+      45
+     ]
+    },
+    {
+     "text": "Shelumiel gave one young bull, one ram, and one male lamb a year old for a burnt offering.",
+     "indices": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61
+     ]
+    },
+    {
+     "text": "Shelumiel gave one male goat for a sin offering.",
+     "indices": [
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68
+     ]
+    },
+    {
+     "text": "For a peace offering, Shelumiel gave two oxen, five rams, five male goats, and five male lambs a year old.",
+     "indices": [
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87
+     ]
+    },
+    {
+     "text": "This was the offering of Shelumiel son of Zurishaddai.",
+     "indices": [
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "42"
+   ],
+   "scripture": "On the sixth day Eliasaph son of Deuel, the leader of the Gadites, drew near.",
+   "lines": [
+    {
+     "text": "Eliasaph was the son of Deuel.",
+     "indices": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Eliasaph was the leader of the Gadites.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "On the sixth day, Eliasaph came near.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "43",
+    "44",
+    "45",
+    "46",
+    "47"
+   ],
+   "scripture": "His offering was one silver platter weighing a hundred and thirty shekels, and one silver bowl weighing seventy shekels, both according to the sanctuary shekel and filled with fine flour mixed with oil for a grain offering; one gold dish weighing ten shekels, filled with incense; one young bull, one ram, and one male lamb a year old for a burnt offering; one male goat for a sin offering; and a peace offering of two oxen, five rams, five male goats, and five male lambs a year old. This was the offering of Eliasaph son of Deuel.",
+   "lines": [
+    {
+     "text": "Eliasaph's offering was one silver platter.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The platter weighed a hundred and thirty shekels.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Eliasaph's offering had one silver bowl too.",
+     "indices": [
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "The bowl weighed seventy shekels.",
+     "indices": [
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Both were weighed by the sanctuary shekel.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Both were filled with fine flour mixed with oil for a grain offering.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "text": "Eliasaph gave one gold dish weighing ten shekels.",
+     "indices": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    },
+    {
+     "text": "The gold dish was filled with incense.",
+     "indices": [
+      43,
+      44,
+      45
+     ]
+    },
+    {
+     "text": "Eliasaph gave one young bull, one ram, and one male lamb a year old for a burnt offering.",
+     "indices": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61
+     ]
+    },
+    {
+     "text": "Eliasaph gave one male goat for a sin offering.",
+     "indices": [
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68
+     ]
+    },
+    {
+     "text": "For a peace offering, Eliasaph gave two oxen, five rams, five male goats, and five male lambs a year old.",
+     "indices": [
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87
+     ]
+    },
+    {
+     "text": "This was the offering of Eliasaph son of Deuel.",
+     "indices": [
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "48"
+   ],
+   "scripture": "On the seventh day Elishama son of Ammihud, the leader of the Ephraimites, drew near.",
+   "lines": [
+    {
+     "text": "Elishama was the son of Ammihud.",
+     "indices": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Elishama was the leader of the Ephraimites.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "On the seventh day, Elishama came near.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "49",
+    "50",
+    "51",
+    "52",
+    "53"
+   ],
+   "scripture": "His offering was one silver platter weighing a hundred and thirty shekels, and one silver bowl weighing seventy shekels, both according to the sanctuary shekel and filled with fine flour mixed with oil for a grain offering; one gold dish weighing ten shekels, filled with incense; one young bull, one ram, and one male lamb a year old for a burnt offering; one male goat for a sin offering; and a peace offering of two oxen, five rams, five male goats, and five male lambs a year old. This was the offering of Elishama son of Ammihud.",
+   "lines": [
+    {
+     "text": "Elishama's offering was one silver platter.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The platter weighed a hundred and thirty shekels.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Elishama's offering had one silver bowl too.",
+     "indices": [
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "The bowl weighed seventy shekels.",
+     "indices": [
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Both were weighed by the sanctuary shekel.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Both were filled with fine flour mixed with oil for a grain offering.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "text": "Elishama gave one gold dish weighing ten shekels.",
+     "indices": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    },
+    {
+     "text": "The gold dish was filled with incense.",
+     "indices": [
+      43,
+      44,
+      45
+     ]
+    },
+    {
+     "text": "Elishama gave one young bull, one ram, and one male lamb a year old for a burnt offering.",
+     "indices": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61
+     ]
+    },
+    {
+     "text": "Elishama gave one male goat for a sin offering.",
+     "indices": [
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68
+     ]
+    },
+    {
+     "text": "For a peace offering, Elishama gave two oxen, five rams, five male goats, and five male lambs a year old.",
+     "indices": [
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87
+     ]
+    },
+    {
+     "text": "This was the offering of Elishama son of Ammihud.",
+     "indices": [
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "54"
+   ],
+   "scripture": "On the eighth day Gamaliel son of Pedahzur, the leader of the Manassites, drew near.",
+   "lines": [
+    {
+     "text": "Gamaliel was the son of Pedahzur.",
+     "indices": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Gamaliel was the leader of the Manassites.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "On the eighth day, Gamaliel came near.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "55",
+    "56",
+    "57",
+    "58",
+    "59"
+   ],
+   "scripture": "His offering was one silver platter weighing a hundred and thirty shekels, and one silver bowl weighing seventy shekels, both according to the sanctuary shekel and filled with fine flour mixed with oil for a grain offering; one gold dish weighing ten shekels, filled with incense; one young bull, one ram, and one male lamb a year old for a burnt offering; one male goat for a sin offering; and a peace offering of two oxen, five rams, five male goats, and five male lambs a year old. This was the offering of Gamaliel son of Pedahzur.",
+   "lines": [
+    {
+     "text": "Gamaliel's offering was one silver platter.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The platter weighed a hundred and thirty shekels.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Gamaliel's offering had one silver bowl too.",
+     "indices": [
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "The bowl weighed seventy shekels.",
+     "indices": [
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Both were weighed by the sanctuary shekel.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Both were filled with fine flour mixed with oil for a grain offering.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "text": "Gamaliel gave one gold dish weighing ten shekels.",
+     "indices": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    },
+    {
+     "text": "The gold dish was filled with incense.",
+     "indices": [
+      43,
+      44,
+      45
+     ]
+    },
+    {
+     "text": "Gamaliel gave one young bull, one ram, and one male lamb a year old for a burnt offering.",
+     "indices": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61
+     ]
+    },
+    {
+     "text": "Gamaliel gave one male goat for a sin offering.",
+     "indices": [
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68
+     ]
+    },
+    {
+     "text": "For a peace offering, Gamaliel gave two oxen, five rams, five male goats, and five male lambs a year old.",
+     "indices": [
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87
+     ]
+    },
+    {
+     "text": "This was the offering of Gamaliel son of Pedahzur.",
+     "indices": [
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "60"
+   ],
+   "scripture": "On the ninth day Abidan son of Gideoni, the leader of the Benjamites, drew near.",
+   "lines": [
+    {
+     "text": "Abidan was the son of Gideoni.",
+     "indices": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Abidan was the leader of the Benjamites.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "On the ninth day, Abidan came near.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "61",
+    "62",
+    "63",
+    "64",
+    "65"
+   ],
+   "scripture": "His offering was one silver platter weighing a hundred and thirty shekels, and one silver bowl weighing seventy shekels, both according to the sanctuary shekel and filled with fine flour mixed with oil for a grain offering; one gold dish weighing ten shekels, filled with incense; one young bull, one ram, and one male lamb a year old for a burnt offering; one male goat for a sin offering; and a peace offering of two oxen, five rams, five male goats, and five male lambs a year old. This was the offering of Abidan son of Gideoni.",
+   "lines": [
+    {
+     "text": "Abidan's offering was one silver platter.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The platter weighed a hundred and thirty shekels.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Abidan's offering had one silver bowl too.",
+     "indices": [
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "The bowl weighed seventy shekels.",
+     "indices": [
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Both were weighed by the sanctuary shekel.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Both were filled with fine flour mixed with oil for a grain offering.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "text": "Abidan gave one gold dish weighing ten shekels.",
+     "indices": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    },
+    {
+     "text": "The gold dish was filled with incense.",
+     "indices": [
+      43,
+      44,
+      45
+     ]
+    },
+    {
+     "text": "Abidan gave one young bull, one ram, and one male lamb a year old for a burnt offering.",
+     "indices": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61
+     ]
+    },
+    {
+     "text": "Abidan gave one male goat for a sin offering.",
+     "indices": [
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68
+     ]
+    },
+    {
+     "text": "For a peace offering, Abidan gave two oxen, five rams, five male goats, and five male lambs a year old.",
+     "indices": [
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87
+     ]
+    },
+    {
+     "text": "This was the offering of Abidan son of Gideoni.",
+     "indices": [
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "66"
+   ],
+   "scripture": "On the tenth day Ahiezer son of Ammishaddai, the leader of the Danites, drew near.",
+   "lines": [
+    {
+     "text": "Ahiezer was the son of Ammishaddai.",
+     "indices": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Ahiezer was the leader of the Danites.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "On the tenth day, Ahiezer came near.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "67",
+    "68",
+    "69",
+    "70",
+    "71"
+   ],
+   "scripture": "His offering was one silver platter weighing a hundred and thirty shekels, and one silver bowl weighing seventy shekels, both according to the sanctuary shekel and filled with fine flour mixed with oil for a grain offering; one gold dish weighing ten shekels, filled with incense; one young bull, one ram, and one male lamb a year old for a burnt offering; one male goat for a sin offering; and a peace offering of two oxen, five rams, five male goats, and five male lambs a year old. This was the offering of Ahiezer son of Ammishaddai.",
+   "lines": [
+    {
+     "text": "Ahiezer's offering was one silver platter.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The platter weighed a hundred and thirty shekels.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Ahiezer's offering had one silver bowl too.",
+     "indices": [
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "The bowl weighed seventy shekels.",
+     "indices": [
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Both were weighed by the sanctuary shekel.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Both were filled with fine flour mixed with oil for a grain offering.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "text": "Ahiezer gave one gold dish weighing ten shekels.",
+     "indices": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    },
+    {
+     "text": "The gold dish was filled with incense.",
+     "indices": [
+      43,
+      44,
+      45
+     ]
+    },
+    {
+     "text": "Ahiezer gave one young bull, one ram, and one male lamb a year old for a burnt offering.",
+     "indices": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61
+     ]
+    },
+    {
+     "text": "Ahiezer gave one male goat for a sin offering.",
+     "indices": [
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68
+     ]
+    },
+    {
+     "text": "For a peace offering, Ahiezer gave two oxen, five rams, five male goats, and five male lambs a year old.",
+     "indices": [
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87
+     ]
+    },
+    {
+     "text": "This was the offering of Ahiezer son of Ammishaddai.",
+     "indices": [
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "72"
+   ],
+   "scripture": "On the eleventh day Pagiel son of Ocran, the leader of the Asherites, drew near.",
+   "lines": [
+    {
+     "text": "Pagiel was the son of Ocran.",
+     "indices": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Pagiel was the leader of the Asherites.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "On the eleventh day, Pagiel came near.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "73",
+    "74",
+    "75",
+    "76",
+    "77"
+   ],
+   "scripture": "His offering was one silver platter weighing a hundred and thirty shekels, and one silver bowl weighing seventy shekels, both according to the sanctuary shekel and filled with fine flour mixed with oil for a grain offering; one gold dish weighing ten shekels, filled with incense; one young bull, one ram, and one male lamb a year old for a burnt offering; one male goat for a sin offering; and a peace offering of two oxen, five rams, five male goats, and five male lambs a year old. This was the offering of Pagiel son of Ocran.",
+   "lines": [
+    {
+     "text": "Pagiel's offering was one silver platter.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The platter weighed a hundred and thirty shekels.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Pagiel's offering had one silver bowl too.",
+     "indices": [
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "The bowl weighed seventy shekels.",
+     "indices": [
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Both were weighed by the sanctuary shekel.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Both were filled with fine flour mixed with oil for a grain offering.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "text": "Pagiel gave one gold dish weighing ten shekels.",
+     "indices": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    },
+    {
+     "text": "The gold dish was filled with incense.",
+     "indices": [
+      43,
+      44,
+      45
+     ]
+    },
+    {
+     "text": "Pagiel gave one young bull, one ram, and one male lamb a year old for a burnt offering.",
+     "indices": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61
+     ]
+    },
+    {
+     "text": "Pagiel gave one male goat for a sin offering.",
+     "indices": [
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68
+     ]
+    },
+    {
+     "text": "For a peace offering, Pagiel gave two oxen, five rams, five male goats, and five male lambs a year old.",
+     "indices": [
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87
+     ]
+    },
+    {
+     "text": "This was the offering of Pagiel son of Ocran.",
+     "indices": [
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "78"
+   ],
+   "scripture": "On the twelfth day Ahira son of Enan, the leader of the Naphtalites, drew near.",
+   "lines": [
+    {
+     "text": "Ahira was the son of Enan.",
+     "indices": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Ahira was the leader of the Naphtalites.",
+     "indices": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "On the twelfth day, Ahira came near.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      13,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "79",
+    "80",
+    "81",
+    "82",
+    "83"
+   ],
+   "scripture": "His offering was one silver platter weighing a hundred and thirty shekels, and one silver bowl weighing seventy shekels, both according to the sanctuary shekel and filled with fine flour mixed with oil for a grain offering; one gold dish weighing ten shekels, filled with incense; one young bull, one ram, and one male lamb a year old for a burnt offering; one male goat for a sin offering; and a peace offering of two oxen, five rams, five male goats, and five male lambs a year old. This was the offering of Ahira son of Enan.",
+   "lines": [
+    {
+     "text": "Ahira's offering was one silver platter.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The platter weighed a hundred and thirty shekels.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Ahira's offering had one silver bowl too.",
+     "indices": [
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "The bowl weighed seventy shekels.",
+     "indices": [
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Both were weighed by the sanctuary shekel.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Both were filled with fine flour mixed with oil for a grain offering.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "text": "Ahira gave one gold dish weighing ten shekels.",
+     "indices": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    },
+    {
+     "text": "The gold dish was filled with incense.",
+     "indices": [
+      43,
+      44,
+      45
+     ]
+    },
+    {
+     "text": "Ahira gave one young bull, one ram, and one male lamb a year old for a burnt offering.",
+     "indices": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61
+     ]
+    },
+    {
+     "text": "Ahira gave one male goat for a sin offering.",
+     "indices": [
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68
+     ]
+    },
+    {
+     "text": "For a peace offering, Ahira gave two oxen, five rams, five male goats, and five male lambs a year old.",
+     "indices": [
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87
+     ]
+    },
+    {
+     "text": "This was the offering of Ahira son of Enan.",
+     "indices": [
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "84"
+   ],
+   "scripture": "So these were the offerings from the leaders of Israel for the dedication of the altar when it was anointed: twelve silver platters, twelve silver bowls, and twelve gold dishes.",
+   "lines": [
+    {
+     "text": "These were the offerings from the leaders of Israel.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "They were for the dedication of the altar when it was anointed.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "There were twelve silver platters, twelve silver bowls, and twelve gold dishes.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "85"
+   ],
+   "scripture": "Each silver platter weighed a hundred and thirty shekels, and each silver bowl seventy shekels. The total weight of the silver articles was two thousand four hundred shekels, according to the sanctuary shekel.",
+   "lines": [
+    {
+     "text": "Each silver platter weighed a hundred and thirty shekels.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Each silver bowl weighed seventy shekels.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "All the silver together weighed two thousand four hundred shekels.",
+     "indices": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "It was weighed by the sanctuary shekel.",
+     "indices": [
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "86"
+   ],
+   "scripture": "The twelve gold dishes filled with incense weighed ten shekels each, according to the sanctuary shekel. The total weight of the gold dishes was a hundred and twenty shekels.",
+   "lines": [
+    {
+     "text": "The twelve gold dishes were filled with incense.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Each gold dish weighed ten shekels, by the sanctuary shekel.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "All the gold dishes together weighed a hundred and twenty shekels.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "87"
+   ],
+   "scripture": "All the livestock for the burnt offering totaled twelve bulls, twelve rams, and twelve male lambs a year old—together with their grain offerings—and twelve male goats for the sin offering.",
+   "lines": [
+    {
+     "text": "For the burnt offering there were twelve bulls, twelve rams, and twelve male lambs a year old.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Their grain offerings came with them.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "There were twelve male goats for the sin offering.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "88"
+   ],
+   "scripture": "All the livestock sacrificed for the peace offering totaled twenty-four bulls, sixty rams, sixty male goats, and sixty male lambs a year old. This was the dedication offering for the altar after it was anointed.",
+   "lines": [
+    {
+     "text": "For the peace offering there were twenty-four bulls, sixty rams, sixty male goats, and sixty male lambs a year old.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "This was the dedication offering for the altar after it was anointed.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "89"
+   ],
+   "scripture": "When Moses entered the Tent of Meeting to speak with the LORD, he heard the voice speaking to him from between the two cherubim above the mercy seat on the ark of the Testimony. Thus the LORD spoke to him.",
+   "lines": [
+    {
+     "text": "Moses went into the Tent of Meeting to speak with the LORD.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "text": "The mercy seat was the cover on top of the ark of the Testimony.",
+     "indices": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "text": "Two cherubim, heavenly beings, were above the mercy seat.",
+     "indices": [
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Moses heard the voice speaking to him from between the two cherubim.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "text": "In this way the LORD spoke to Moses.",
+     "indices": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+     ]
+    }
+   ]
+  }
+ ]
+}

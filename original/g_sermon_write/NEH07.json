@@ -1,0 +1,2026 @@
+{
+ "chapter_code": "NEH07",
+ "passages": [
+  {
+   "verse_numbers": [
+    "1"
+   ],
+   "scripture": "When the wall had been rebuilt and I had set the doors in place, the gatekeepers, singers, and Levites were appointed.",
+   "lines": [
+    {
+     "text": "The wall had been rebuilt.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Nehemiah had set the doors in place.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "The gatekeepers, who guarded the gates, were given their jobs, with the singers and Levites.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "2"
+   ],
+   "scripture": "Then I put my brother Hanani in charge of Jerusalem, along with Hananiah the commander of the fortress, because he was a faithful man who feared God more than most.",
+   "lines": [
+    {
+     "text": "Nehemiah put his brother Hanani in charge of Jerusalem.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Hananiah was the commander of the fortress, a strong guarded building.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "Nehemiah put Hananiah in charge too.",
+     "indices": [
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Nehemiah did this because Hananiah was a faithful man.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "Hananiah feared God more than most people did.",
+     "indices": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "3"
+   ],
+   "scripture": "And I told them, “Do not open the gates of Jerusalem until the sun is hot. While the guards are on duty, keep the doors shut and securely fastened. And appoint the residents of Jerusalem as guards, some at their posts and some at their own homes.”",
+   "lines": [
+    {
+     "text": "Nehemiah said to them, \"Do not open the gates of Jerusalem until the sun is hot.\"",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Nehemiah said, \"While the guards are on duty, keep the doors shut and locked tight.\"",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "text": "Nehemiah said, \"Choose people who live in Jerusalem as guards.\"",
+     "indices": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "text": "Nehemiah said, \"Put some at their posts.\"",
+     "indices": [
+      37,
+      38,
+      39,
+      40
+     ]
+    },
+    {
+     "text": "Nehemiah said, \"Put some at their own homes.\"",
+     "indices": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "4"
+   ],
+   "scripture": "Now the city was large and spacious, but there were few people in it, and the houses had not yet been rebuilt.",
+   "lines": [
+    {
+     "text": "The city was large and roomy.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "But there were few people in it.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "The houses had not yet been rebuilt.",
+     "indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38"
+   ],
+   "scripture": "Then my God put it into my heart to assemble the nobles, the officials, and the people to be enrolled by genealogy. I found the genealogical register of those who had first returned, and I found the following written in it: These are the people of the province who came up from the captivity of the exiles carried away to Babylon by Nebuchadnezzar its king. They returned to Jerusalem and Judah, each to his own town, accompanied by Zerubbabel, Jeshua, Nehemiah, Azariah, Raamiah, Nahamani, Mordecai, Bilshan, Mispereth, Bigvai, Nehum, and Baanah. This is the count of the men of Israel: the descendants of Parosh, 2,172; the descendants of Shephatiah, 372; the descendants of Arah, 652; the descendants of Pahath-moab (through the line of Jeshua and Joab), 2,818; the descendants of Elam, 1,254; the descendants of Zattu, 845; the descendants of Zaccai, 760; the descendants of Binnui, 648; the descendants of Bebai, 628; the descendants of Azgad, 2,322; the descendants of Adonikam, 667; the descendants of Bigvai, 2,067; the descendants of Adin, 655; the descendants of Ater (through Hezekiah), 98; the descendants of Hashum, 328; the descendants of Bezai, 324; the descendants of Hariph, 112; the descendants of Gibeon, 95; the men of Bethlehem and Netophah, 188; the men of Anathoth, 128; the men of Beth-azmaveth, 42; the men of Kiriath-jearim, Chephirah, and Beeroth, 743; the men of Ramah and Geba, 621; the men of Michmash, 122; the men of Bethel and Ai, 123; the men of the other Nebo, 52; the descendants of the other Elam, 1,254; the descendants of Harim, 320; the men of Jericho, 345; the men of Lod, Hadid, and Ono, 721; and the descendants of Senaah, 3,930.",
+   "lines": [
+    {
+     "text": "God put it into Nehemiah's heart to gather the nobles, the officials, and the people.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "They were to be listed by genealogy, the record of each family line.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Nehemiah found the genealogy record of those who had come back first.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "text": "Nehemiah found these things written in it.",
+     "indices": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+     ]
+    },
+    {
+     "text": "Nebuchadnezzar, the king of Babylon, a great empire, had carried exiles away to Babylon.",
+     "indices": [
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64
+     ]
+    },
+    {
+     "text": "These are the people of the province who came up from that captivity.",
+     "indices": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+     ]
+    },
+    {
+     "text": "They came back to Jerusalem and Judah, each to his own town.",
+     "indices": [
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75
+     ]
+    },
+    {
+     "text": "Zerubbabel came with them.",
+     "indices": [
+      76,
+      77,
+      78
+     ]
+    },
+    {
+     "text": "Jeshua came with them.",
+     "indices": [
+      79
+     ]
+    },
+    {
+     "text": "Nehemiah came with them.",
+     "indices": [
+      80
+     ]
+    },
+    {
+     "text": "Azariah came with them.",
+     "indices": [
+      81
+     ]
+    },
+    {
+     "text": "Raamiah came with them.",
+     "indices": [
+      82
+     ]
+    },
+    {
+     "text": "Nahamani came with them.",
+     "indices": [
+      83
+     ]
+    },
+    {
+     "text": "Mordecai came with them.",
+     "indices": [
+      84
+     ]
+    },
+    {
+     "text": "Bilshan came with them.",
+     "indices": [
+      85
+     ]
+    },
+    {
+     "text": "Mispereth came with them.",
+     "indices": [
+      86
+     ]
+    },
+    {
+     "text": "Bigvai came with them.",
+     "indices": [
+      87
+     ]
+    },
+    {
+     "text": "Nehum came with them.",
+     "indices": [
+      88
+     ]
+    },
+    {
+     "text": "Baanah came with them.",
+     "indices": [
+      89,
+      90
+     ]
+    },
+    {
+     "text": "Here is the count of the men of Israel.",
+     "indices": [
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99
+     ]
+    },
+    {
+     "text": "The descendants of Parosh were 2,172.",
+     "indices": [
+      100,
+      101,
+      102,
+      103,
+      104
+     ]
+    },
+    {
+     "text": "The descendants of Shephatiah were 372.",
+     "indices": [
+      105,
+      106,
+      107,
+      108,
+      109
+     ]
+    },
+    {
+     "text": "The descendants of Arah were 652.",
+     "indices": [
+      110,
+      111,
+      112,
+      113,
+      114
+     ]
+    },
+    {
+     "text": "The descendants of Pahath-moab were 2,818.",
+     "indices": [
+      115,
+      116,
+      117,
+      118,
+      119,
+      127
+     ]
+    },
+    {
+     "text": "They came through the line of Jeshua and Joab.",
+     "indices": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126
+     ]
+    },
+    {
+     "text": "The descendants of Elam were 1,254.",
+     "indices": [
+      128,
+      129,
+      130,
+      131,
+      132
+     ]
+    },
+    {
+     "text": "The descendants of Zattu were 845.",
+     "indices": [
+      133,
+      134,
+      135,
+      136,
+      137
+     ]
+    },
+    {
+     "text": "The descendants of Zaccai were 760.",
+     "indices": [
+      138,
+      139,
+      140,
+      141,
+      142
+     ]
+    },
+    {
+     "text": "The descendants of Binnui were 648.",
+     "indices": [
+      143,
+      144,
+      145,
+      146,
+      147
+     ]
+    },
+    {
+     "text": "The descendants of Bebai were 628.",
+     "indices": [
+      148,
+      149,
+      150,
+      151,
+      152
+     ]
+    },
+    {
+     "text": "The descendants of Azgad were 2,322.",
+     "indices": [
+      153,
+      154,
+      155,
+      156,
+      157
+     ]
+    },
+    {
+     "text": "The descendants of Adonikam were 667.",
+     "indices": [
+      158,
+      159,
+      160,
+      161,
+      162
+     ]
+    },
+    {
+     "text": "The descendants of Bigvai were 2,067.",
+     "indices": [
+      163,
+      164,
+      165,
+      166,
+      167
+     ]
+    },
+    {
+     "text": "The descendants of Adin were 655.",
+     "indices": [
+      168,
+      169,
+      170,
+      171,
+      172
+     ]
+    },
+    {
+     "text": "The descendants of Ater, through Hezekiah, were 98.",
+     "indices": [
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179
+     ]
+    },
+    {
+     "text": "The descendants of Hashum were 328.",
+     "indices": [
+      180,
+      181,
+      182,
+      183,
+      184
+     ]
+    },
+    {
+     "text": "The descendants of Bezai were 324.",
+     "indices": [
+      185,
+      186,
+      187,
+      188,
+      189
+     ]
+    },
+    {
+     "text": "The descendants of Hariph were 112.",
+     "indices": [
+      190,
+      191,
+      192,
+      193,
+      194
+     ]
+    },
+    {
+     "text": "The descendants of Gibeon were 95.",
+     "indices": [
+      195,
+      196,
+      197,
+      198,
+      199
+     ]
+    },
+    {
+     "text": "The men of Bethlehem and Netophah were 188.",
+     "indices": [
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206
+     ]
+    },
+    {
+     "text": "The men of Anathoth were 128.",
+     "indices": [
+      207,
+      208,
+      209,
+      210,
+      211
+     ]
+    },
+    {
+     "text": "The men of Beth-azmaveth were 42.",
+     "indices": [
+      212,
+      213,
+      214,
+      215,
+      216,
+      217
+     ]
+    },
+    {
+     "text": "The men of Kiriath-jearim, Chephirah, and Beeroth were 743.",
+     "indices": [
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226
+     ]
+    },
+    {
+     "text": "The men of Ramah and Geba were 621.",
+     "indices": [
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233
+     ]
+    },
+    {
+     "text": "The men of Michmash were 122.",
+     "indices": [
+      234,
+      235,
+      236,
+      237,
+      238
+     ]
+    },
+    {
+     "text": "The men of Bethel and Ai were 123.",
+     "indices": [
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245
+     ]
+    },
+    {
+     "text": "The men of the other Nebo were 52.",
+     "indices": [
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252
+     ]
+    },
+    {
+     "text": "The descendants of the other Elam were 1,254.",
+     "indices": [
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259
+     ]
+    },
+    {
+     "text": "The descendants of Harim were 320.",
+     "indices": [
+      260,
+      261,
+      262,
+      263,
+      264
+     ]
+    },
+    {
+     "text": "The men of Jericho were 345.",
+     "indices": [
+      265,
+      266,
+      267,
+      268,
+      269
+     ]
+    },
+    {
+     "text": "The men of Lod, Hadid, and Ono were 721.",
+     "indices": [
+      270,
+      271,
+      272,
+      273,
+      274,
+      275,
+      276,
+      277
+     ]
+    },
+    {
+     "text": "The descendants of Senaah were 3,930.",
+     "indices": [
+      278,
+      279,
+      280,
+      281,
+      282,
+      283
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "39",
+    "40",
+    "41",
+    "42"
+   ],
+   "scripture": "The priests: the descendants of Jedaiah (through the house of Jeshua), 973; the descendants of Immer, 1,052; the descendants of Pashhur, 1,247; and the descendants of Harim, 1,017.",
+   "lines": [
+    {
+     "text": "Next come the priests.",
+     "indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "text": "The descendants of Jedaiah were 973.",
+     "indices": [
+      2,
+      3,
+      4,
+      5,
+      11
+     ]
+    },
+    {
+     "text": "They came through the house of Jeshua.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "The descendants of Immer were 1,052.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "The descendants of Pashhur were 1,247.",
+     "indices": [
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "The descendants of Harim were 1,017.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "43"
+   ],
+   "scripture": "The Levites: the descendants of Jeshua (through Kadmiel, through the line of Hodevah ), 74.",
+   "lines": [
+    {
+     "text": "Next come the Levites.",
+     "indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "text": "The descendants of Jeshua were 74.",
+     "indices": [
+      2,
+      3,
+      4,
+      5,
+      14
+     ]
+    },
+    {
+     "text": "They came through Kadmiel, through the line of Hodevah.",
+     "indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "44"
+   ],
+   "scripture": "The singers: the descendants of Asaph, 148.",
+   "lines": [
+    {
+     "text": "Next come the singers.",
+     "indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "text": "The descendants of Asaph were 148.",
+     "indices": [
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "45"
+   ],
+   "scripture": "The gatekeepers: the descendants of Shallum, the descendants of Ater, the descendants of Talmon, the descendants of Akkub, the descendants of Hatita, and the descendants of Shobai, 138 in all.",
+   "lines": [
+    {
+     "text": "Next come the gatekeepers.",
+     "indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "text": "The descendants of Shallum were gatekeepers.",
+     "indices": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The descendants of Ater were gatekeepers.",
+     "indices": [
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "The descendants of Talmon were gatekeepers.",
+     "indices": [
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "The descendants of Akkub were gatekeepers.",
+     "indices": [
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "The descendants of Hatita were gatekeepers.",
+     "indices": [
+      18,
+      19,
+      20,
+      21
+     ]
+    },
+    {
+     "text": "The descendants of Shobai were gatekeepers.",
+     "indices": [
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "The gatekeepers were 138 in all.",
+     "indices": [
+      27,
+      28,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56"
+   ],
+   "scripture": "The temple servants: the descendants of Ziha, the descendants of Hasupha, the descendants of Tabbaoth, the descendants of Keros, the descendants of Sia, the descendants of Padon, the descendants of Lebanah, the descendants of Hagabah, the descendants of Shalmai, the descendants of Hanan, the descendants of Giddel, the descendants of Gahar, the descendants of Reaiah, the descendants of Rezin, the descendants of Nekoda, the descendants of Gazzam, the descendants of Uzza, the descendants of Paseah, the descendants of Besai, the descendants of Meunim, the descendants of Nephushesim, the descendants of Bakbuk, the descendants of Hakupha, the descendants of Harhur, the descendants of Bazlith, the descendants of Mehida, the descendants of Harsha, the descendants of Barkos, the descendants of Sisera, the descendants of Temah, the descendants of Neziah, and the descendants of Hatipha.",
+   "lines": [
+    {
+     "text": "Next come the temple servants.",
+     "indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "text": "The descendants of Ziha were temple servants.",
+     "indices": [
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "The descendants of Hasupha were temple servants.",
+     "indices": [
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "The descendants of Tabbaoth were temple servants.",
+     "indices": [
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "The descendants of Keros were temple servants.",
+     "indices": [
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "The descendants of Sia were temple servants.",
+     "indices": [
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "The descendants of Padon were temple servants.",
+     "indices": [
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "The descendants of Lebanah were temple servants.",
+     "indices": [
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "The descendants of Hagabah were temple servants.",
+     "indices": [
+      31,
+      32,
+      33,
+      34
+     ]
+    },
+    {
+     "text": "The descendants of Shalmai were temple servants.",
+     "indices": [
+      35,
+      36,
+      37,
+      38
+     ]
+    },
+    {
+     "text": "The descendants of Hanan were temple servants.",
+     "indices": [
+      39,
+      40,
+      41,
+      42
+     ]
+    },
+    {
+     "text": "The descendants of Giddel were temple servants.",
+     "indices": [
+      43,
+      44,
+      45,
+      46
+     ]
+    },
+    {
+     "text": "The descendants of Gahar were temple servants.",
+     "indices": [
+      47,
+      48,
+      49,
+      50
+     ]
+    },
+    {
+     "text": "The descendants of Reaiah were temple servants.",
+     "indices": [
+      51,
+      52,
+      53,
+      54
+     ]
+    },
+    {
+     "text": "The descendants of Rezin were temple servants.",
+     "indices": [
+      55,
+      56,
+      57,
+      58
+     ]
+    },
+    {
+     "text": "The descendants of Nekoda were temple servants.",
+     "indices": [
+      59,
+      60,
+      61,
+      62
+     ]
+    },
+    {
+     "text": "The descendants of Gazzam were temple servants.",
+     "indices": [
+      63,
+      64,
+      65,
+      66
+     ]
+    },
+    {
+     "text": "The descendants of Uzza were temple servants.",
+     "indices": [
+      67,
+      68,
+      69,
+      70
+     ]
+    },
+    {
+     "text": "The descendants of Paseah were temple servants.",
+     "indices": [
+      71,
+      72,
+      73,
+      74
+     ]
+    },
+    {
+     "text": "The descendants of Besai were temple servants.",
+     "indices": [
+      75,
+      76,
+      77,
+      78
+     ]
+    },
+    {
+     "text": "The descendants of Meunim were temple servants.",
+     "indices": [
+      79,
+      80,
+      81,
+      82
+     ]
+    },
+    {
+     "text": "The descendants of Nephushesim were temple servants.",
+     "indices": [
+      83,
+      84,
+      85,
+      86
+     ]
+    },
+    {
+     "text": "The descendants of Bakbuk were temple servants.",
+     "indices": [
+      87,
+      88,
+      89,
+      90
+     ]
+    },
+    {
+     "text": "The descendants of Hakupha were temple servants.",
+     "indices": [
+      91,
+      92,
+      93,
+      94
+     ]
+    },
+    {
+     "text": "The descendants of Harhur were temple servants.",
+     "indices": [
+      95,
+      96,
+      97,
+      98
+     ]
+    },
+    {
+     "text": "The descendants of Bazlith were temple servants.",
+     "indices": [
+      99,
+      100,
+      101,
+      102
+     ]
+    },
+    {
+     "text": "The descendants of Mehida were temple servants.",
+     "indices": [
+      103,
+      104,
+      105,
+      106
+     ]
+    },
+    {
+     "text": "The descendants of Harsha were temple servants.",
+     "indices": [
+      107,
+      108,
+      109,
+      110
+     ]
+    },
+    {
+     "text": "The descendants of Barkos were temple servants.",
+     "indices": [
+      111,
+      112,
+      113,
+      114
+     ]
+    },
+    {
+     "text": "The descendants of Sisera were temple servants.",
+     "indices": [
+      115,
+      116,
+      117,
+      118
+     ]
+    },
+    {
+     "text": "The descendants of Temah were temple servants.",
+     "indices": [
+      119,
+      120,
+      121,
+      122
+     ]
+    },
+    {
+     "text": "The descendants of Neziah were temple servants.",
+     "indices": [
+      123,
+      124,
+      125,
+      126
+     ]
+    },
+    {
+     "text": "The descendants of Hatipha were temple servants.",
+     "indices": [
+      127,
+      128,
+      129,
+      130,
+      131
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "57",
+    "58",
+    "59"
+   ],
+   "scripture": "The descendants of the servants of Solomon: the descendants of Sotai, the descendants of Sophereth, the descendants of Perida, the descendants of Jaala, the descendants of Darkon, the descendants of Giddel, the descendants of Shephatiah, the descendants of Hattil, the descendants of Pochereth-hazzebaim, and the descendants of Amon.",
+   "lines": [
+    {
+     "text": "Next come the descendants of the servants of Solomon, a great king of Israel.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "The descendants of Sotai were among them.",
+     "indices": [
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "The descendants of Sophereth were among them.",
+     "indices": [
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "The descendants of Perida were among them.",
+     "indices": [
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "The descendants of Jaala were among them.",
+     "indices": [
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "The descendants of Darkon were among them.",
+     "indices": [
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "The descendants of Giddel were among them.",
+     "indices": [
+      27,
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "text": "The descendants of Shephatiah were among them.",
+     "indices": [
+      31,
+      32,
+      33,
+      34
+     ]
+    },
+    {
+     "text": "The descendants of Hattil were among them.",
+     "indices": [
+      35,
+      36,
+      37,
+      38
+     ]
+    },
+    {
+     "text": "The descendants of Pochereth-hazzebaim were among them.",
+     "indices": [
+      39,
+      40,
+      41,
+      42,
+      43
+     ]
+    },
+    {
+     "text": "The descendants of Amon were among them.",
+     "indices": [
+      44,
+      45,
+      46,
+      47,
+      48
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "60"
+   ],
+   "scripture": "The temple servants and descendants of the servants of Solomon numbered 392 in all.",
+   "lines": [
+    {
+     "text": "The temple servants and the descendants of Solomon's servants were 392 in all.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "61",
+    "62"
+   ],
+   "scripture": "The following came up from Tel-melah, Tel-harsha, Cherub, Addon, and Immer, but could not prove that their families were descended from Israel: the descendants of Delaiah, the descendants of Tobiah, and the descendants of Nekoda, 642 in all.",
+   "lines": [
+    {
+     "text": "Some people came up from Tel-melah, Tel-harsha, Cherub, Addon, and Immer.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "But they could not prove that their families came from Israel.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "text": "The descendants of Delaiah were among them.",
+     "indices": [
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    {
+     "text": "The descendants of Tobiah were among them.",
+     "indices": [
+      28,
+      29,
+      30,
+      31
+     ]
+    },
+    {
+     "text": "The descendants of Nekoda were among them.",
+     "indices": [
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "text": "They were 642 in all.",
+     "indices": [
+      37,
+      38,
+      39
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "63"
+   ],
+   "scripture": "And from among the priests: the descendants of Hobaiah, the descendants of Hakkoz, and the descendants of Barzillai (who had married a daughter of Barzillai the Gileadite and was called by their name).",
+   "lines": [
+    {
+     "text": "Some were from among the priests.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "The descendants of Hobaiah were among them.",
+     "indices": [
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "The descendants of Hakkoz were among them.",
+     "indices": [
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "The descendants of Barzillai were among them.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "One of them had married a daughter of Barzillai the Gileadite, a man from Gilead.",
+     "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "text": "He was called by their name.",
+     "indices": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "64"
+   ],
+   "scripture": "These men searched for their family records, but they could not find them and so were excluded from the priesthood as unclean.",
+   "lines": [
+    {
+     "text": "These men searched for their family records.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "But they could not find them.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "So they were kept out of the priesthood as unclean, not fit to serve.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "65"
+   ],
+   "scripture": "The governor ordered them not to eat the most holy things until there was a priest to consult the Urim and Thummim.",
+   "lines": [
+    {
+     "text": "The governor told them not to eat the most holy things, food set apart for God and His priests.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "They had to wait for a priest with the Urim and Thummim, objects used to ask God for answers.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "66",
+    "67"
+   ],
+   "scripture": "The whole assembly numbered 42,360, in addition to their 7,337 menservants and maidservants, as well as their 245 male and female singers.",
+   "lines": [
+    {
+     "text": "The whole assembly was 42,360 people.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "They also had 7,337 menservants and maidservants.",
+     "indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "They also had 245 male and female singers.",
+     "indices": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "68",
+    "69"
+   ],
+   "scripture": "They had 736 horses, 245 mules, 435 camels, and 6,720 donkeys.",
+   "lines": [
+    {
+     "text": "They had 736 horses.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "They had 245 mules.",
+     "indices": [
+      4,
+      5
+     ]
+    },
+    {
+     "text": "They had 435 camels.",
+     "indices": [
+      6,
+      7
+     ]
+    },
+    {
+     "text": "They had 6,720 donkeys.",
+     "indices": [
+      8,
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "70"
+   ],
+   "scripture": "Some of the heads of the families contributed to the project. The governor gave to the treasury 1,000 darics of gold, 50 bowls, and 530 priestly garments.",
+   "lines": [
+    {
+     "text": "Some of the heads of the families gave to the work.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "The governor gave 1,000 darics of gold to the treasury. A daric was a gold coin.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "text": "The governor gave 50 bowls.",
+     "indices": [
+      12,
+      13,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "The governor gave 530 garments for the priests.",
+     "indices": [
+      12,
+      13,
+      23,
+      24,
+      25,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "71"
+   ],
+   "scripture": "And some of the heads of the families gave to the treasury for the project 20,000 darics of gold and 2,200 minas of silver.",
+   "lines": [
+    {
+     "text": "Some of the heads of the families gave to the treasury for the work.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "They gave 20,000 darics of gold.",
+     "indices": [
+      15,
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "text": "They gave 2,200 minas of silver. A mina was about half a kilogram.",
+     "indices": [
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "72"
+   ],
+   "scripture": "The rest of the people gave a total of 20,000 darics of gold, 2,000 minas of silver, and 67 priestly garments.",
+   "lines": [
+    {
+     "text": "The rest of the people gave 20,000 darics of gold.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "They gave 2,000 minas of silver.",
+     "indices": [
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "text": "They gave 67 garments for the priests.",
+     "indices": [
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "73"
+   ],
+   "scripture": "So the priests, Levites, gatekeepers, singers, and temple servants, along with some of the people and the rest of the Israelites, settled in their own towns. And by the seventh month the Israelites had settled in their towns.",
+   "lines": [
+    {
+     "text": "The priests, Levites, gatekeepers, singers, and temple servants settled in their own towns.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "Some of the people and the rest of the Israelites settled in their own towns too.",
+     "indices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "By the seventh month, the Israelites had settled in their towns.",
+     "indices": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    }
+   ]
+  }
+ ]
+}
