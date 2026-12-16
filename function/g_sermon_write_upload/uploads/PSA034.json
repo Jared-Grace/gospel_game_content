@@ -198,13 +198,18 @@
    "scripture": "Those who look to Him are radiant with joy; their faces shall never be ashamed.",
    "lines": [
     {
-     "text": "Those who look to the LORD are radiant, shining, with joy.",
+     "text": "Let us look to the LORD.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Then we will be radiant, shining, with joy.",
+     "indices": [
       5,
       6,
       7,
@@ -212,7 +217,7 @@
      ]
     },
     {
-     "text": "Their faces shall never be ashamed.",
+     "text": "Then our faces will never be ashamed.",
      "indices": [
       9,
       10,
@@ -323,10 +328,8 @@
      ]
     },
     {
-     "text": "Blessed is the man who takes refuge in the LORD!",
+     "text": "Let us take refuge in the LORD.",
      "indices": [
-      8,
-      9,
       10,
       11,
       12,
@@ -334,6 +337,13 @@
       14,
       15,
       16
+     ]
+    },
+    {
+     "text": "Then we will be blessed.",
+     "indices": [
+      8,
+      9
      ]
     }
    ]
@@ -362,13 +372,18 @@
      ]
     },
     {
-     "text": "Those who fear the LORD lack nothing.",
+     "text": "Let us fear the LORD.",
      "indices": [
       6,
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "Then we will lack nothing.",
+     "indices": [
       11,
       12
      ]
@@ -393,14 +408,19 @@
      ]
     },
     {
-     "text": "Those who seek the LORD lack no good thing.",
+     "text": "Let us seek the LORD.",
      "indices": [
       6,
       7,
       8,
       9,
       10,
-      11,
+      11
+     ]
+    },
+    {
+     "text": "Then we will lack no good thing.",
+     "indices": [
       12,
       13,
       14,

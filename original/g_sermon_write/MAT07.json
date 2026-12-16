@@ -335,32 +335,47 @@
    "scripture": "For everyone who asks receives; he who seeks finds; and to him who knocks, the door will be opened.",
    "lines": [
     {
-     "text": "Everyone who asks receives.",
+     "text": "Let us ask.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Then we will receive.",
+     "indices": [
       4
      ]
     },
     {
-     "text": "He who seeks finds.",
+     "text": "Let us seek.",
      "indices": [
       5,
       6,
-      7,
+      7
+     ]
+    },
+    {
+     "text": "Then we will find.",
+     "indices": [
       8
      ]
     },
     {
-     "text": "To him who knocks, the door will be opened.",
+     "text": "Let us knock.",
      "indices": [
       9,
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "Then the door will be opened to us.",
+     "indices": [
       14,
       15,
       16,

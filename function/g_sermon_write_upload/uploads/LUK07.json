@@ -1078,11 +1078,8 @@
    "scripture": "Blessed is the one who does not fall away on account of Me.”",
    "lines": [
     {
-     "text": "Blessed is the one who does not fall away because of Jesus.",
+     "text": "Let us not fall away because of Jesus.",
      "indices": [
-      0,
-      1,
-      2,
       3,
       4,
       5,
@@ -1093,6 +1090,14 @@
       10,
       11,
       12
+     ]
+    },
+    {
+     "text": "Then we will be blessed.",
+     "indices": [
+      0,
+      1,
+      2
      ]
     }
    ]

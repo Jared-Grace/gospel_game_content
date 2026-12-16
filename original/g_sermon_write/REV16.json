@@ -783,11 +783,8 @@
      ]
     },
     {
-     "text": "Blessed is the one who stays awake.",
+     "text": "Let us stay awake.",
      "indices": [
-      7,
-      8,
-      9,
       10,
       11,
       12,
@@ -795,14 +792,22 @@
      ]
     },
     {
-     "text": "Blessed is the one who stays clothed.",
+     "text": "Let us stay clothed.",
      "indices": [
       14,
       15
      ]
     },
     {
-     "text": "Then he will not go naked.",
+     "text": "Then we will be blessed.",
+     "indices": [
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Then we will not go naked.",
      "indices": [
       16,
       17,
@@ -814,7 +819,7 @@
      ]
     },
     {
-     "text": "Then his shame will not be exposed, shown to all.",
+     "text": "Then our shame will not be exposed, shown to all.",
      "indices": [
       23,
       24,

@@ -753,12 +753,17 @@
    "scripture": "Whoever believes in Him is not condemned, but whoever does not believe has already been condemned, because he has not believed in the name of God’s one and only Son.",
    "lines": [
     {
-     "text": "Whoever believes in the Son is not condemned.",
+     "text": "Let us believe in the Son.",
      "indices": [
       0,
       1,
       2,
-      3,
+      3
+     ]
+    },
+    {
+     "text": "Then we are not condemned.",
+     "indices": [
       4,
       5,
       6
