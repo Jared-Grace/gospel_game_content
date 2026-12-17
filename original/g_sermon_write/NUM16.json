@@ -143,7 +143,7 @@
      ]
     },
     {
-     "text": "They asked, \"Why then do you exalt yourselves above the assembly of the LORD?\" To exalt yourself means to lift yourself up as greater.",
+     "text": "They asked why Moses and Aaron exalt themselves, lifting themselves up as greater, above the LORD's assembly.",
      "indices": [
       32,
       33,
@@ -1240,7 +1240,7 @@
      ]
     },
     {
-     "text": "Moses said, \"If these men die a natural death, or if they suffer the fate of all men, then the LORD has not sent me.\"",
+     "text": "Moses said, \"If these men die a natural death, or suffer the fate of all men...\"",
      "indices": [
       27,
       28,
@@ -1257,7 +1257,12 @@
       39,
       40,
       41,
-      42,
+      42
+     ]
+    },
+    {
+     "text": "Moses said, \"...then the LORD has not sent me.\"",
+     "indices": [
       43,
       44,
       45,
@@ -1276,7 +1281,7 @@
    "scripture": "But if the LORD brings about something unprecedented, and the earth opens its mouth and swallows them and all that belongs to them so that they go down alive into Sheol, then you will know that these men have treated the LORD with contempt.”",
    "lines": [
     {
-     "text": "Suppose the LORD did something never done before, and the earth opened its mouth and swallowed them and all they owned, so they went down alive into Sheol, the place of the dead.",
+     "text": "Moses said the LORD might do something never done before: the earth might open its mouth and swallow them.",
      "indices": [
       0,
       1,
@@ -1294,7 +1299,12 @@
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "It might swallow all they own, so they go down alive into Sheol, the place of the dead.",
+     "indices": [
       17,
       18,
       19,

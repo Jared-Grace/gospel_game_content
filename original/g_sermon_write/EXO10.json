@@ -145,7 +145,7 @@
      ]
     },
     {
-     "text": "The LORD's words were, \"How long will you refuse to humble yourself before Me?\" To humble yourself is to stop being proud and give in.",
+     "text": "The LORD asked how long Pharaoh would refuse to humble himself, to stop being proud and give in, before Him.",
      "indices": [
       21,
       22,
@@ -183,7 +183,7 @@
    "scripture": "But if you refuse to let My people go, I will bring locusts into your territory tomorrow.",
    "lines": [
     {
-     "text": "The LORD's words were, \"If you refuse to let My people go, I will bring locusts into your land tomorrow.\" Locusts are big grasshoppers that swarm and eat plants.",
+     "text": "The LORD's words were, \"If you refuse to let My people go...\"",
      "indices": [
       0,
       1,
@@ -193,7 +193,12 @@
       5,
       6,
       7,
-      8,
+      8
+     ]
+    },
+    {
+     "text": "The LORD said He will bring locusts, big grasshoppers that swarm and eat plants, into Pharaoh's land tomorrow.",
+     "indices": [
       9,
       10,
       11,
@@ -499,7 +504,7 @@
    "scripture": "Then Pharaoh told them, “May the LORD be with you if I ever let you go with your little ones. Clearly you are bent on evil.",
    "lines": [
     {
-     "text": "Pharaoh told them mockingly, \"May the LORD be with you if I ever let you go with your little ones!\" He meant he never would.",
+     "text": "Pharaoh mockingly told them, \"May the LORD be with you if I ever let you go with your little ones!\"",
      "indices": [
       0,
       1,
@@ -521,6 +526,17 @@
       17,
       18,
       19
+     ]
+    },
+    {
+     "text": "Pharaoh meant he would never let them go.",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
      ]
     },
     {
@@ -1218,7 +1234,7 @@
    "scripture": "But Moses replied, “You must also provide us with sacrifices and burnt offerings to present to the LORD our God.",
    "lines": [
     {
-     "text": "Moses replied, \"You must also give us sacrifices and burnt offerings to offer to the LORD our God.\" A burnt offering is an animal burned whole as a gift to God.",
+     "text": "Moses said Pharaoh must also give them sacrifices and burnt offerings, animals burned whole as gifts, for the LORD their God.",
      "indices": [
       0,
       1,

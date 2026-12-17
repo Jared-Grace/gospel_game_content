@@ -98,7 +98,7 @@
      ]
     },
     {
-     "text": "David said, \"Let us also send word to the priests and Levites in their cities and pasturelands, so that they may join us.\"",
+     "text": "David said, \"Let us also send word to the priests and Levites in their cities and pasturelands.\"",
      "indices": [
       43,
       44,
@@ -111,7 +111,12 @@
       51,
       52,
       53,
-      54,
+      54
+     ]
+    },
+    {
+     "text": "David said, \"Then they may join us.\"",
+     "indices": [
       55,
       56,
       57,
@@ -144,7 +149,7 @@
      ]
     },
     {
-     "text": "To inquire of God is to ask God what to do. David said, \"For we did not inquire of Him in the days of Saul.\"",
+     "text": "David said, \"We did not inquire of Him in Saul's days.\" To inquire is to ask God's will.",
      "indices": [
       10,
       11,

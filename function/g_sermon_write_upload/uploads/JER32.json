@@ -1907,7 +1907,7 @@
    "scripture": "Now therefore, about this city of which you say, ‘It will be delivered into the hand of the king of Babylon by sword and famine and plague,’ this is what the LORD, the God of Israel, says: I will surely gather My people from all the lands to which I have banished them in My furious anger and great wrath, and I will return them to this place and make them dwell in safety.",
    "lines": [
     {
-     "text": "The people say about this city, \"It will be delivered into the hand of the king of Babylon by sword and famine and plague.\"",
+     "text": "The people say this city will be delivered into the hand of the king of Babylon.",
      "indices": [
       0,
       1,
@@ -1929,7 +1929,15 @@
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "They say it will fall by sword and famine and plague.",
+     "indices": [
+      9,
+      10,
+      11,
       21,
       22,
       23,

@@ -206,7 +206,7 @@
      ]
     },
     {
-     "text": "Burnt offerings were also made on the Sabbaths, the days of rest, on New Moons, the first days of the months, and on the appointed feasts of the LORD our God.",
+     "text": "Burnt offerings were also made on the Sabbaths, the days of rest, and on New Moons, the first days of months.",
      "indices": [
       40,
       41,
@@ -215,7 +215,12 @@
       44,
       45,
       46,
-      47,
+      47
+     ]
+    },
+    {
+     "text": "They were also made on the appointed feasts of the LORD our God.",
+     "indices": [
       48,
       49,
       50,
@@ -902,7 +907,7 @@
      ]
     },
     {
-     "text": "Hiram said, \"We will float them to you as rafts by sea down to Joppa.\" Joppa was a port town on Israel's coast.",
+     "text": "Hiram said they would float the logs to Solomon as rafts by sea down to Joppa, a port on Israel's coast.",
      "indices": [
       11,
       12,

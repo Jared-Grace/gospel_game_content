@@ -655,18 +655,8 @@
      ]
     },
     {
-     "text": "Jonathan said, \"If I do not tell you and send you on your way in safety, may the LORD punish me, and ever so severely.\"",
+     "text": "Jonathan said, \"If I do not tell you and send you on your way in safety...\"",
      "indices": [
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
       20,
       21,
       22,
@@ -681,6 +671,21 @@
       31,
       32,
       33
+     ]
+    },
+    {
+     "text": "Jonathan said, \"...then may the LORD punish me, and ever so severely.\"",
+     "indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
      ]
     },
     {
@@ -757,7 +762,7 @@
      ]
     },
     {
-     "text": "Jonathan said, \"Do not cut it off, not even when the LORD cuts off every one of David's enemies from the face of the earth.\"",
+     "text": "He asked David not to cut it off, even when the LORD cuts off all David's enemies from the earth.",
      "indices": [
       30,
       31,

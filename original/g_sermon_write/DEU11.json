@@ -90,7 +90,7 @@
      ]
     },
     {
-     "text": "Moses said, \"They did not see the signs and works He did in Egypt to Pharaoh king of Egypt and all his land.\"",
+     "text": "Moses said, \"They did not see the signs and works He did in Egypt to Pharaoh and all his land.\"",
      "indices": [
       30,
       31,
@@ -1392,7 +1392,7 @@
      ]
     },
     {
-     "text": "Moses said, \"When you take it and settle in it, be careful to follow all the statutes and ordinances I set before you today.\"",
+     "text": "Moses said, \"When you take the land and settle in it, be careful.\"",
      "indices": [
       22,
       23,
@@ -1405,7 +1405,12 @@
       30,
       31,
       32,
-      33,
+      33
+     ]
+    },
+    {
+     "text": "Moses said, \"Follow all the statutes and ordinances I set before you today.\"",
+     "indices": [
       34,
       35,
       36,

@@ -74,7 +74,7 @@
      ]
     },
     {
-     "text": "They came to plead before the LORD by asking the priests of the house of the LORD of Hosts, as well as the prophets.",
+     "text": "They came to plead before the LORD by asking the priests of the LORD's house.",
      "indices": [
       15,
       16,
@@ -92,7 +92,12 @@
       28,
       29,
       30,
-      31,
+      31
+     ]
+    },
+    {
+     "text": "They also asked the prophets.",
+     "indices": [
       32,
       33,
       34,
@@ -501,7 +506,7 @@
    "scripture": "And just as I had called and they would not listen, so when they called I would not listen, says the LORD of Hosts.",
    "lines": [
     {
-     "text": "The LORD of Hosts says, \"Just as I had called and they would not listen, so when they called I would not listen.\"",
+     "text": "The LORD of Hosts says, \"As they would not listen when I called, so I would not listen when they called.\"",
      "indices": [
       0,
       1,

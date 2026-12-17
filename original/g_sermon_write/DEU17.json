@@ -58,7 +58,7 @@
    "scripture": "If a man or woman among you in one of the towns that the LORD your God gives you is found doing evil in the sight of the LORD your God by transgressing His covenant and going to worship other gods, bowing down to them or to the sun or moon or any of the host of heaven—which I have forbidden— and if it is reported and you hear about it, you must investigate it thoroughly. If the report is true and such an abomination has happened in Israel, you must bring out to your gates the man or woman who has done this evil thing, and you must stone that person to death.",
    "lines": [
     {
-     "text": "Moses said, \"A man or woman in one of the towns the LORD your God gives you may be found doing evil in His sight.\"",
+     "text": "Moses said a man or woman in a town God gives them may be found doing evil in His sight.",
      "indices": [
       0,
       1,
@@ -528,7 +528,7 @@
      ]
     },
     {
-     "text": "Moses said, \"He may refuse to listen to the priest who stands there to serve the LORD your God, or to the judge.\"",
+     "text": "Moses said, \"He may refuse to listen to the priest serving the LORD your God there, or to the judge.\"",
      "indices": [
       6,
       7,
@@ -838,7 +838,7 @@
    "scripture": "When he is seated on his royal throne, he must write for himself a copy of this instruction on a scroll in the presence of the Levitical priests.",
    "lines": [
     {
-     "text": "Moses said that when the king sits on his throne, he must write for himself a copy of this law on a scroll, a long roll for writing.",
+     "text": "Moses said when the king sits on his royal throne, he must write himself a copy of this law.",
      "indices": [
       0,
       1,
@@ -857,15 +857,15 @@
       14,
       15,
       16,
-      17,
-      18,
-      19,
-      20
+      17
      ]
     },
     {
-     "text": "Moses said, \"He must do it in front of the Levitical priests.\"",
+     "text": "Moses said he must write it on a scroll, a long roll, in front of the Levitical priests.",
      "indices": [
+      18,
+      19,
+      20,
       21,
       22,
       23,

@@ -1150,7 +1150,7 @@
      ]
     },
     {
-     "text": "The LORD said, \"If you will listen carefully to the voice of the LORD your God, do what is right in His eyes, pay attention to His commands, and keep all His statutes, then I will not bring on you any of the diseases I sent on the Egyptians.\"",
+     "text": "The LORD said, \"If you listen carefully to the LORD your God and do what is right in His eyes...\"",
      "indices": [
       41,
       42,
@@ -1173,7 +1173,12 @@
       59,
       60,
       61,
-      62,
+      62
+     ]
+    },
+    {
+     "text": "The LORD said, \"...and pay attention to His commands and keep all His statutes...\"",
+     "indices": [
       63,
       64,
       65,
@@ -1184,7 +1189,12 @@
       70,
       71,
       72,
-      73,
+      73
+     ]
+    },
+    {
+     "text": "The LORD said, \"Then I will not bring on you any of the diseases I sent on the Egyptians.\"",
+     "indices": [
       74,
       75,
       76,

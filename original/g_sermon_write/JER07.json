@@ -348,7 +348,7 @@
      ]
     },
     {
-     "text": "The LORD asked, \"And then come and stand before Me in this house, which bears My Name?\" That means the house belongs to Him.",
+     "text": "The LORD asked if they would then come and stand before Him in this house, which bears His Name and is His.",
      "indices": [
       22,
       23,
@@ -1107,7 +1107,7 @@
    "scripture": "From the day your fathers came out of the land of Egypt until this day, I have sent you all My servants the prophets again and again.",
    "lines": [
     {
-     "text": "The LORD said, \"From the day your fathers came out of the land of Egypt until this day, I have sent you all My servants the prophets again and again.\"",
+     "text": "The LORD said, \"From the day your fathers came out of the land of Egypt until this day...\"",
      "indices": [
       0,
       1,
@@ -1123,7 +1123,12 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "The LORD said, \"...I have sent you all My servants the prophets again and again.\"",
+     "indices": [
       15,
       16,
       17,
@@ -1542,7 +1547,7 @@
    "scripture": "The corpses of this people will become food for the birds of the air and the beasts of the earth, and there will be no one to scare them away.",
    "lines": [
     {
-     "text": "The corpses, the dead bodies, of this people will become food for the birds of the air and the beasts of the earth.",
+     "text": "This people's corpses, their dead bodies, will be food for the birds of the air and beasts of the earth.",
      "indices": [
       0,
       1,

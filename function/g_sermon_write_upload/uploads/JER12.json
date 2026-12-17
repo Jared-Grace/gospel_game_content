@@ -246,7 +246,7 @@
    "scripture": "“If you have raced with men on foot and they have worn you out, how can you compete with horses? If you stumble in a peaceful land, how will you do in the thickets of the Jordan?",
    "lines": [
     {
-     "text": "Suppose Jeremiah has raced with men on foot, and they have worn him out.",
+     "text": "The LORD said, \"If you have raced with men on foot and they have worn you out...\"",
      "indices": [
       0,
       1,
@@ -265,7 +265,7 @@
      ]
     },
     {
-     "text": "Then the LORD asked, \"How can you compete with horses?\"",
+     "text": "The LORD asked, \"...how can you compete with horses?\"",
      "indices": [
       14,
       15,
@@ -276,7 +276,7 @@
      ]
     },
     {
-     "text": "Suppose he stumbles in a peaceful land.",
+     "text": "The LORD said, \"If you stumble in a peaceful land...\"",
      "indices": [
       20,
       21,
@@ -288,7 +288,7 @@
      ]
     },
     {
-     "text": "Then the LORD asked, \"How will you do in the thickets of the Jordan?\" The Jordan is the great river of the land, lined with thick bushes.",
+     "text": "The LORD asked, \"...how will you do in the thickets of the Jordan?\" Thickets are thick bushes.",
      "indices": [
       27,
       28,
@@ -828,7 +828,7 @@
    "scripture": "And if they will diligently learn the ways of My people and swear by My name, saying, ‘As surely as the LORD lives’—just as they once taught My people to swear by Baal—then they will be established among My people.",
    "lines": [
     {
-     "text": "Suppose those neighbors will diligently learn the ways of the LORD's people.",
+     "text": "Suppose those neighbors diligently learn the ways of the LORD's people.",
      "indices": [
       0,
       1,
@@ -898,7 +898,7 @@
    "scripture": "But if they will not obey, then I will uproot that nation; I will uproot it and destroy it, declares the LORD.”",
    "lines": [
     {
-     "text": "Suppose they will not obey.",
+     "text": "Suppose they do not obey.",
      "indices": [
       0,
       1,

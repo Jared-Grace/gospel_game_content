@@ -142,14 +142,19 @@
      ]
     },
     {
-     "text": "So Saul blew the ram's horn, a horn blown like a trumpet to call people, throughout the land, saying, \"Let the Hebrews hear!\"",
+     "text": "So Saul blew the ram's horn, a horn blown like a trumpet.",
      "indices": [
       14,
       15,
       16,
       17,
       18,
-      19,
+      19
+     ]
+    },
+    {
+     "text": "He blew it throughout the land, saying, \"Let the Hebrews hear!\"",
+     "indices": [
       20,
       21,
       22,

@@ -1036,7 +1036,7 @@
      ]
     },
     {
-     "text": "These were a sin offering for the kingdom, the sanctuary, and Judah, a sin offering being an animal offered to God for sin.",
+     "text": "These were a sin offering, an animal offered to God for sin, for the kingdom, the sanctuary, and Judah.",
      "indices": [
       12,
       13,
@@ -1502,7 +1502,7 @@
    "scripture": "Then King Hezekiah and his officials ordered the Levites to sing praises to the LORD in the words of David and of Asaph the seer. So they sang praises with gladness and bowed their heads and worshiped.",
    "lines": [
     {
-     "text": "Then King Hezekiah and his officials ordered the Levites to sing praises to the LORD in the words of David and of Asaph the seer.",
+     "text": "Then King Hezekiah and his officials ordered the Levites to sing praises to the LORD.",
      "indices": [
       0,
       1,
@@ -1518,7 +1518,12 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "They were to use the words of David and of Asaph the seer.",
+     "indices": [
       15,
       16,
       17,
@@ -1579,7 +1584,7 @@
      ]
     },
     {
-     "text": "Hezekiah said, \"Come near and bring sacrifices and thank offerings to the house of the LORD.\" Thank offerings are gifts to thank God.",
+     "text": "Hezekiah told them to come near and bring sacrifices and thank offerings, gifts to thank God, to the LORD's house.",
      "indices": [
       12,
       13,

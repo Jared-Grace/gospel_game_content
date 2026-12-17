@@ -508,7 +508,7 @@
      ]
     },
     {
-     "text": "Hannah said, \"O LORD of Hosts, if only You will look upon the affliction of Your maidservant and remember me.\" Affliction means suffering.",
+     "text": "Hannah asked the LORD of Hosts to look upon the affliction, the suffering, of His maidservant and remember her.",
      "indices": [
       6,
       7,
@@ -545,7 +545,7 @@
      ]
     },
     {
-     "text": "Hannah said, \"Then I will dedicate him to the LORD all the days of his life.\" To dedicate him is to give him fully to God.",
+     "text": "Hannah said she would dedicate him, give him fully, to the LORD all the days of his life.",
      "indices": [
       33,
       34,
@@ -1157,7 +1157,7 @@
      ]
     },
     {
-     "text": "Hannah also took a three-year-old bull, an ephah of flour, about a large basketful, and a skin of wine, a bag made of animal skin.",
+     "text": "Hannah also took a three-year-old bull and an ephah of flour, about a large basketful.",
      "indices": [
       11,
       12,
@@ -1169,7 +1169,12 @@
       18,
       19,
       20,
-      21,
+      21
+     ]
+    },
+    {
+     "text": "She took a skin of wine too, a bag made of animal skin.",
+     "indices": [
       22,
       23,
       24,

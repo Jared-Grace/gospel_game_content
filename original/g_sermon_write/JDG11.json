@@ -587,7 +587,7 @@
      ]
     },
     {
-     "text": "The king said, \"They took it from the Arnon to the Jabbok, and all the way to the Jordan.\" The Arnon and the Jabbok are rivers.",
+     "text": "The king said they took it from the Arnon River to the Jabbok River and all the way to the Jordan.",
      "indices": [
       19,
       20,
@@ -1451,7 +1451,7 @@
      ]
     },
     {
-     "text": "Jephthah said, \"If You give the Ammonites into my hand, whatever comes out of my house to greet me will be the LORD's.\"",
+     "text": "Jephthah said, \"If You give the Ammonites into my hand,\"",
      "indices": [
       7,
       8,
@@ -1462,7 +1462,12 @@
       13,
       14,
       15,
-      16,
+      16
+     ]
+    },
+    {
+     "text": "Jephthah said, \"Whatever comes out of my house to greet me will be the LORD's.\"",
+     "indices": [
       17,
       18,
       19,

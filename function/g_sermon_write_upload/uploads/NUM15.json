@@ -86,7 +86,7 @@
      ]
     },
     {
-     "text": "It may be a burnt offering or a sacrifice, for a special vow, as a freewill offering that a person gives because he wants to, or for a set feast.",
+     "text": "It may be a burnt offering or a sacrifice, for a special vow or a set feast.",
      "indices": [
       50,
       51,
@@ -99,12 +99,17 @@
       58,
       59,
       60,
-      61,
-      62,
-      63,
       64,
       65,
       66
+     ]
+    },
+    {
+     "text": "It may also be a freewill offering, one a person gives because he wants to.",
+     "indices": [
+      61,
+      62,
+      63
      ]
     },
     {

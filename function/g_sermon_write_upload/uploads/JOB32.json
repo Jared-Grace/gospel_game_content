@@ -42,29 +42,29 @@
    "scripture": "This kindled the anger of Elihu son of Barachel the Buzite, of the family of Ram. He burned with anger against Job for justifying himself rather than God, and he burned with anger against Job’s three friends because they had failed to refute Job, and yet had condemned him.",
    "lines": [
     {
-     "text": "Elihu was the son of Barachel the Buzite, of the family of Ram. The Buzites were Elihu's people.",
-     "indices": [
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15
-     ]
-    },
-    {
-     "text": "This kindled the anger of Elihu. To kindle is to light a fire.",
+     "text": "This kindled the anger of Elihu son of Barachel the Buzite. To kindle is to light a fire.",
      "indices": [
       0,
       1,
       2,
       3,
-      4
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Elihu was from the family of Ram.",
+     "indices": [
+      11,
+      12,
+      13,
+      14,
+      15
      ]
     },
     {

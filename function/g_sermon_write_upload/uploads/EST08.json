@@ -236,7 +236,7 @@
      ]
     },
     {
-     "text": "Esther said, \"If it pleases the king, and if I have found favor in his sight, may an order be written.\"",
+     "text": "Esther said, \"If it pleases the king, if I have his favor, and if it seems right to him,\"",
      "indices": [
       0,
       1,
@@ -254,16 +254,6 @@
       13,
       14,
       15,
-      31,
-      32,
-      33,
-      34,
-      35
-     ]
-    },
-    {
-     "text": "Esther said, \"And if the matter seems right to the king, and I am pleasing in his sight, may an order be written.\"",
-     "indices": [
       16,
       17,
       18,
@@ -278,7 +268,12 @@
       27,
       28,
       29,
-      30,
+      30
+     ]
+    },
+    {
+     "text": "Esther said, \"Then may an order be written.\"",
+     "indices": [
       31,
       32,
       33,

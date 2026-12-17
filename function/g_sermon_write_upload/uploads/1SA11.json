@@ -8,7 +8,7 @@
    "scripture": "Soon Nahash the Ammonite came up and laid siege to Jabesh-gilead. All the men of Jabesh said to him, “Make a treaty with us, and we will serve you.”",
    "lines": [
     {
-     "text": "Soon Nahash the Ammonite, a man from the people of Ammon, came up and laid siege to the town of Jabesh-gilead, surrounding it to make it give up.",
+     "text": "Soon Nahash the Ammonite, from the people of Ammon, came up to the town of Jabesh-gilead.",
      "indices": [
       0,
       1,
@@ -16,16 +16,21 @@
       3,
       4,
       5,
-      6,
-      7,
-      8,
       9,
       10,
       11
      ]
     },
     {
-     "text": "All the men of Jabesh said to Nahash, \"Make a treaty with us, and we will serve you.\" A treaty is an agreement between peoples.",
+     "text": "He laid siege to it, surrounding it to make it give up.",
+     "indices": [
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "All the men of Jabesh asked Nahash to make a treaty, an agreement, with them, and they would serve him.",
      "indices": [
       12,
       13,
@@ -453,14 +458,19 @@
      ]
     },
     {
-     "text": "They said, \"Tell the men of Jabesh-gilead, 'Deliverance will be yours tomorrow by the time the sun is hot.'\" Deliverance means being saved.",
+     "text": "They said, \"Tell the men of Jabesh-gilead this.\"",
      "indices": [
       9,
       10,
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "Deliverance, being saved, will be theirs tomorrow by the time the sun is hot.",
+     "indices": [
       15,
       16,
       17,

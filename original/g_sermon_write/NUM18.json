@@ -137,7 +137,7 @@
      ]
     },
     {
-     "text": "The LORD said, \"But they must not come near to the furnishings of the sanctuary or the altar, or both they and you will die.\"",
+     "text": "The LORD said they must not come near the furnishings of the sanctuary or the altar.",
      "indices": [
       15,
       16,
@@ -153,7 +153,12 @@
       26,
       27,
       28,
-      29,
+      29
+     ]
+    },
+    {
+     "text": "If they did, both they and Aaron would die.",
+     "indices": [
       30,
       31,
       32,
@@ -426,7 +431,7 @@
      ]
     },
     {
-     "text": "The LORD said, \"As for all the sacred offerings of the Israelites, I have given them to you and your sons as a portion.\"",
+     "text": "The LORD said He has given all the Israelites' sacred offerings to Aaron and his sons as a portion.",
      "indices": [
       16,
       17,
@@ -786,7 +791,7 @@
      ]
     },
     {
-     "text": "But Aaron must surely redeem every firstborn son and every firstborn male of unclean animals, the animals God's law did not allow as offerings.",
+     "text": "But Aaron must redeem every firstborn son and firstborn male of unclean animals, ones not allowed as offerings.",
      "indices": [
       18,
       19,
@@ -975,7 +980,7 @@
    "scripture": "All the holy offerings that the Israelites present to the LORD I give to you and to your sons and daughters as a permanent statute. It is a permanent covenant of salt before the LORD for you and your offspring.”",
    "lines": [
     {
-     "text": "The LORD said, \"All the holy offerings that the Israelites present to the LORD I give to you and to your sons and daughters.\"",
+     "text": "The LORD gives Aaron and his sons and daughters all the holy offerings the Israelites present to Him.",
      "indices": [
       0,
       1,
@@ -1010,7 +1015,7 @@
      ]
     },
     {
-     "text": "It is a lasting covenant of salt before the LORD for Aaron and his children after him, which means a promise that will not end.",
+     "text": "It is a lasting covenant of salt, a promise that will not end, before the LORD for Aaron and his offspring.",
      "indices": [
       25,
       26,
@@ -1098,7 +1103,7 @@
    "scripture": "Behold, I have given to the Levites all the tithes in Israel as an inheritance in return for the work they do, the service of the Tent of Meeting.",
    "lines": [
     {
-     "text": "The LORD said, \"Behold, I have given to the Levites all the tithes in Israel as an inheritance.\" A tithe is a tenth given to God.",
+     "text": "The LORD gave the Levites all the tithes, the tenths given to God, in Israel as an inheritance.",
      "indices": [
       0,
       1,

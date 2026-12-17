@@ -1321,7 +1321,7 @@
      ]
     },
     {
-     "text": "She said, \"He held you back from avenging yourself with your own hand.\" To avenge yourself is to pay back a wrong yourself.",
+     "text": "Abigail said He held David back from avenging himself, paying back a wrong with his own hand.",
      "indices": [
       23,
       24,
@@ -1475,7 +1475,7 @@
      ]
     },
     {
-     "text": "Abigail said, \"Then the life of my lord will be bound securely by the LORD your God in the bundle of the living.\"",
+     "text": "Abigail said the LORD would keep her lord's life bound securely in the bundle of the living.",
      "indices": [
       9,
       10,
@@ -1728,7 +1728,7 @@
      ]
     },
     {
-     "text": "David said, \"If you had not come quickly to meet me, then surely no male belonging to Nabal would have been left alive by morning light.\"",
+     "text": "David said, \"If you had not come quickly to meet me...\"",
      "indices": [
       0,
       18,
@@ -1739,7 +1739,12 @@
       23,
       24,
       25,
-      26,
+      26
+     ]
+    },
+    {
+     "text": "David said, \"...no male of Nabal's would have been left alive by morning light.\"",
+     "indices": [
       27,
       28,
       29,

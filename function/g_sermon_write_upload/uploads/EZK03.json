@@ -730,7 +730,7 @@
      ]
     },
     {
-     "text": "The LORD said, \"Son of man, I have made you a watchman for the house of Israel.\" A watchman is a guard who warns of danger.",
+     "text": "The LORD said, \"Son of man, I have made you a watchman for the house of Israel.\" A watchman warns of danger.",
      "indices": [
       15,
       16,
@@ -852,7 +852,7 @@
    "scripture": "But if you warn a wicked man and he does not turn from his wickedness and his wicked way, he will die in his iniquity, but you will have saved yourself.",
    "lines": [
     {
-     "text": "The LORD said, \"But if you warn a wicked man and he does not turn from his wicked way, he will die in his iniquity.\"",
+     "text": "The LORD said, \"But if you warn a wicked man and he does not turn from his wicked way,\"",
      "indices": [
       0,
       1,
@@ -872,18 +872,18 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "The LORD said, \"He will die in his iniquity, but you will have saved yourself.\"",
+     "indices": [
       19,
       20,
       21,
       22,
       23,
-      24
-     ]
-    },
-    {
-     "text": "The LORD said, \"But you will have saved yourself.\"",
-     "indices": [
+      24,
       25,
       26,
       27,

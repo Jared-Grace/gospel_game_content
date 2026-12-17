@@ -490,7 +490,7 @@
    "scripture": "Although they may fast, I will not listen to their cry; although they may offer burnt offerings and grain offerings, I will not accept them. Instead, I will finish them off by sword and famine and plague.”",
    "lines": [
     {
-     "text": "The LORD said, \"Although they may fast, I will not listen to their cry.\" To fast is to go without food to seek God.",
+     "text": "The LORD said, \"Although they may fast, I will not listen to their cry.\" To fast is to go without food.",
      "indices": [
       0,
       1,
@@ -506,7 +506,7 @@
      ]
     },
     {
-     "text": "The LORD said, \"Although they may offer burnt offerings and grain offerings, I will not accept them.\" Grain offerings were gifts of grain to God.",
+     "text": "The LORD said He would not accept them, though they offer burnt offerings and grain offerings, gifts of grain.",
      "indices": [
       11,
       12,
@@ -525,7 +525,7 @@
      ]
     },
     {
-     "text": "The LORD said, \"Instead, I will finish them off by sword and famine and plague.\" A plague is a deadly sickness that spreads.",
+     "text": "The LORD said, \"Instead, I will finish them off by sword and famine and plague.\" A plague is a deadly sickness.",
      "indices": [
       25,
       26,

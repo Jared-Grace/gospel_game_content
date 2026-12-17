@@ -245,7 +245,7 @@
    "scripture": "You shall not take the name of the LORD your God in vain, for the LORD will not leave anyone unpunished who takes His name in vain.",
    "lines": [
     {
-     "text": "God said, \"You shall not take the name of the LORD your God in vain.\" In vain means in an empty or false way.",
+     "text": "God said not to take the name of the LORD in vain, meaning in an empty or false way.",
      "indices": [
       0,
       1,
@@ -469,13 +469,18 @@
    "scripture": "Honor your father and mother, so that your days may be long in the land that the LORD your God is giving you.",
    "lines": [
     {
-     "text": "God said, \"Honor your father and mother, so that your days may be long in the land the LORD your God is giving you.\"",
+     "text": "God said, \"Honor your father and mother.\"",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "God said, \"Then your days may be long in the land the LORD your God is giving you.\"",
+     "indices": [
       5,
       6,
       7,

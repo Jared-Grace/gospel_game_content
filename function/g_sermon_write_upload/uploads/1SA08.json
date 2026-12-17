@@ -332,7 +332,7 @@
      ]
     },
     {
-     "text": "The LORD said, \"Just as they have forsaken Me and served other gods from that day until this day, so they are doing to you.\"",
+     "text": "The LORD said, \"From that day until this day they have forsaken Me and served other gods.\"",
      "indices": [
       0,
       1,
@@ -350,7 +350,14 @@
       20,
       21,
       22,
-      23,
+      23
+     ]
+    },
+    {
+     "text": "The LORD said, \"So they are doing to you as well.\"",
+     "indices": [
+      0,
+      1,
       24,
       25,
       26,

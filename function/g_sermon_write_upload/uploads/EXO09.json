@@ -66,7 +66,7 @@
    "scripture": "But if you continue to restrain them and refuse to let them go, then the hand of the LORD will bring a severe plague on your livestock in the field—on your horses, donkeys, camels, herds, and flocks.",
    "lines": [
     {
-     "text": "The LORD's words were, \"Suppose you keep holding them back and refuse to let them go.\"",
+     "text": "The LORD warned Pharaoh against holding them back and refusing to let them go.",
      "indices": [
       0,
       1,
@@ -84,7 +84,7 @@
      ]
     },
     {
-     "text": "The LORD's words were, \"Then the hand of the LORD will bring a severe plague on your livestock in the field.\" Livestock are farm animals.",
+     "text": "The LORD said His hand would bring a severe plague on Pharaoh's livestock, his farm animals, in the field.",
      "indices": [
       13,
       14,
@@ -310,7 +310,7 @@
    "scripture": "Then the LORD said to Moses and Aaron, “Take handfuls of soot from the furnace; in the sight of Pharaoh, Moses is to toss it into the air.",
    "lines": [
     {
-     "text": "The LORD said to Moses and Aaron, \"Take handfuls of soot from the furnace.\" Soot is black dust left by fire, and a furnace is a very hot oven.",
+     "text": "The LORD told Moses and Aaron to take handfuls of soot, black dust left by fire, from the furnace, a hot oven.",
      "indices": [
       0,
       1,
@@ -372,7 +372,7 @@
      ]
     },
     {
-     "text": "The LORD said, \"Festering boils will break out on people and animals all through the land.\" Festering boils are painful sores full of pus.",
+     "text": "The LORD said festering boils, painful sores full of pus, will break out on people and animals throughout the land.",
      "indices": [
       11,
       12,
@@ -746,7 +746,7 @@
    "scripture": "Still, you lord it over My people and do not allow them to go.",
    "lines": [
     {
-     "text": "The LORD's words were, \"Still, you lord it over My people.\" To lord it over people is to act as a harsh boss over them.",
+     "text": "The LORD said Pharaoh still lords it over His people, acting as a harsh boss over them.",
      "indices": [
       0,
       1,
@@ -778,7 +778,7 @@
    "scripture": "Behold, at this time tomorrow I will rain down the worst hail that has ever fallen on Egypt, from the day it was founded until now.",
    "lines": [
     {
-     "text": "The LORD's words were, \"See, at this time tomorrow I will rain down very bad hail.\" Hail is balls of ice falling from the sky.",
+     "text": "The LORD said at this time tomorrow He will rain down very bad hail, balls of ice falling from the sky.",
      "indices": [
       0,
       1,
@@ -1416,11 +1416,24 @@
    "scripture": "(Now the flax and barley were destroyed, since the barley was ripe and the flax was in bloom; but the wheat and spelt were not destroyed, because they are late crops.)",
    "lines": [
     {
-     "text": "The flax and barley were destroyed, since the barley was ripe and the flax was in bloom, flax being a plant used for cloth and barley a grain.",
+     "text": "The flax, a plant used for cloth, was destroyed, since it was in bloom.",
      "indices": [
       0,
       1,
       2,
+      5,
+      6,
+      7,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "The barley, a grain, was destroyed too, since it was ripe.",
+     "indices": [
       3,
       4,
       5,
@@ -1430,12 +1443,7 @@
       9,
       10,
       11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17
+      12
      ]
     },
     {

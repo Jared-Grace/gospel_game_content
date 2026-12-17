@@ -679,7 +679,7 @@
    "scripture": "One day Jesse said to his son David, “Take this ephah of roasted grain and these ten loaves of bread for your brothers and hurry to their camp.",
    "lines": [
     {
-     "text": "One day Jesse said to his son David, \"Take this ephah of roasted grain and these ten loaves of bread for your brothers.\"",
+     "text": "One day Jesse said to his son David, \"Take this ephah of roasted grain for your brothers.\"",
      "indices": [
       0,
       1,
@@ -695,15 +695,20 @@
       11,
       12,
       13,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Jesse said, \"Take these ten loaves of bread too.\"",
+     "indices": [
       14,
       15,
       16,
       17,
       18,
-      19,
-      20,
-      21,
-      22
+      19
      ]
     },
     {
@@ -1123,7 +1128,7 @@
    "scripture": "David asked the men who were standing with him, “What will be done for the man who kills this Philistine and removes this disgrace from Israel? Just who is this uncircumcised Philistine, that he should defy the armies of the living God?”",
    "lines": [
     {
-     "text": "David asked the men standing with him, \"What will be done for the man who kills this Philistine and takes away this shame from Israel?\"",
+     "text": "David asked what would be done for the man who kills this Philistine and takes away Israel's shame.",
      "indices": [
       0,
       1,
@@ -2120,7 +2125,7 @@
      ]
     },
     {
-     "text": "David said, \"I will give the dead bodies of the Philistines to the birds of the air and the creatures of the earth.\"",
+     "text": "David said he would give the Philistines' dead bodies to the birds of the air and creatures of the earth.",
      "indices": [
       21,
       22,

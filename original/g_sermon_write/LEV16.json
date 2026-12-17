@@ -861,7 +861,7 @@
    "scripture": "No one may be in the Tent of Meeting from the time Aaron goes in to make atonement in the Most Holy Place until he leaves, after he has made atonement for himself, his household, and the whole assembly of Israel.",
    "lines": [
     {
-     "text": "No one may be in the Tent of Meeting from the time Aaron goes in to make atonement in the Most Holy Place until he leaves.",
+     "text": "No one may be in the Tent of Meeting from when Aaron goes in to make atonement until he leaves.",
      "indices": [
       0,
       1,
@@ -881,19 +881,19 @@
       15,
       16,
       17,
-      18,
-      19,
-      20,
-      21,
-      22,
       23,
       24,
       25
      ]
     },
     {
-     "text": "Aaron makes atonement for himself, his household, and the whole assembly of Israel.",
+     "text": "Aaron makes atonement in the Most Holy Place for himself, his household, and all Israel.",
      "indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
       26,
       27,
       28,
@@ -1506,7 +1506,7 @@
      ]
     },
     {
-     "text": "The LORD said, \"On the tenth day of the seventh month, you shall humble yourselves.\" To humble yourselves is to make yourselves low.",
+     "text": "The LORD said that on the tenth day of the seventh month they must humble themselves, making themselves low.",
      "indices": [
       9,
       10,

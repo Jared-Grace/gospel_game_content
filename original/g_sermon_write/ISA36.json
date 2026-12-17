@@ -310,7 +310,7 @@
    "scripture": "But if you say to me, ‘We trust in the LORD our God,’ is He not the One whose high places and altars Hezekiah has removed, saying to Judah and Jerusalem, ‘You must worship before this altar’?",
    "lines": [
     {
-     "text": "The Rabshakeh said, \"But if you say to me, 'We trust in the LORD our God,' is He not the One whose high places and altars Hezekiah has removed?\"",
+     "text": "The Rabshakeh said, \"But you may say to me, 'We trust in the LORD our God.'\"",
      "indices": [
       0,
       1,
@@ -324,7 +324,12 @@
       9,
       10,
       11,
-      12,
+      12
+     ]
+    },
+    {
+     "text": "The Rabshakeh asked, \"Is He not the One whose high places and altars Hezekiah has removed?\"",
+     "indices": [
       13,
       14,
       15,
@@ -503,7 +508,7 @@
    "scripture": "Then Eliakim, Shebna, and Joah said to the Rabshakeh, “Please speak to your servants in Aramaic, since we understand it. Do not speak to us in Hebrew in the hearing of the people on the wall.”",
    "lines": [
     {
-     "text": "Then Eliakim, Shebna, and Joah said to the Rabshakeh, \"Please speak to your servants in Aramaic, since we understand it.\"",
+     "text": "Then Eliakim, Shebna, and Joah asked the Rabshakeh to speak in Aramaic, the officials' language, since they understood it.",
      "indices": [
       0,
       1,
@@ -528,7 +533,7 @@
      ]
     },
     {
-     "text": "They said, \"Do not speak to us in Hebrew in the hearing of the people on the wall.\" Hebrew was the language of the people; Aramaic was the language of the officials.",
+     "text": "They asked him not to speak Hebrew, the people's language, where the people on the wall could hear.",
      "indices": [
       20,
       21,

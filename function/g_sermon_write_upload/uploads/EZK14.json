@@ -721,7 +721,7 @@
      ]
     },
     {
-     "text": "The Lord GOD declares, \"As surely as I live, even if these three men were in it, they could not deliver their own sons or daughters.\"",
+     "text": "The Lord GOD declares, \"As surely as I live, even if these three men were in it,\"",
      "indices": [
       26,
       27,
@@ -740,7 +740,12 @@
       40,
       41,
       42,
-      43,
+      43
+     ]
+    },
+    {
+     "text": "God said, \"They could not deliver their own sons or daughters.\"",
+     "indices": [
       44,
       45,
       46,
@@ -816,7 +821,7 @@
      ]
     },
     {
-     "text": "The Lord GOD declares, \"As surely as I live, even if these three men were in it, they could not deliver their own sons or daughters.\"",
+     "text": "The Lord GOD declares, \"As surely as I live, even if these three men were in it,\"",
      "indices": [
       28,
       29,
@@ -835,7 +840,12 @@
       42,
       43,
       44,
-      45,
+      45
+     ]
+    },
+    {
+     "text": "God said, \"They could not deliver their own sons or daughters.\"",
+     "indices": [
       46,
       47,
       48,
@@ -903,7 +913,7 @@
      ]
     },
     {
-     "text": "The Lord GOD declares, \"As surely as I live, even if Noah, Daniel, and Job were in it, they could not deliver their own sons or daughters.\"",
+     "text": "The Lord GOD declares, \"As surely as I live, even if Noah, Daniel, and Job were in it,\"",
      "indices": [
       26,
       27,
@@ -923,7 +933,12 @@
       41,
       42,
       43,
-      44,
+      44
+     ]
+    },
+    {
+     "text": "God said, \"They could not deliver their own sons or daughters.\"",
+     "indices": [
       45,
       46,
       47,

@@ -103,7 +103,7 @@
      ]
     },
     {
-     "text": "Esther said, \"If I have found favor in your sight, O king, and if it pleases the king, grant me my life as my petition.\"",
+     "text": "Esther said, \"If I have found favor in your sight, O king, and if it pleases the king,\"",
      "indices": [
       3,
       4,
@@ -120,7 +120,12 @@
       15,
       16,
       17,
-      18,
+      18
+     ]
+    },
+    {
+     "text": "Esther said, \"Then grant me my life as my petition.\"",
+     "indices": [
       19,
       20,
       21,

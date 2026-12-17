@@ -156,7 +156,7 @@
    "scripture": "And when the LORD brings you into the land of the Canaanites, Hittites, Amorites, Hivites, and Jebusites—the land He swore to your fathers that He would give you, a land flowing with milk and honey—you shall keep this service in this month.",
    "lines": [
     {
-     "text": "When the LORD brings them into the land of the Canaanites, Hittites, Amorites, Hivites, and Jebusites, they must keep this service in this month.",
+     "text": "The LORD will bring them into the land of the Canaanites, Hittites, Amorites, Hivites, and Jebusites.",
      "indices": [
       0,
       1,
@@ -174,15 +174,7 @@
       13,
       14,
       15,
-      16,
-      36,
-      37,
-      38,
-      39,
-      40,
-      41,
-      42,
-      43
+      16
      ]
     },
     {
@@ -212,6 +204,19 @@
       33,
       34,
       35
+     ]
+    },
+    {
+     "text": "There they must keep this service in this month.",
+     "indices": [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
      ]
     }
    ]
@@ -776,7 +781,7 @@
      ]
     },
     {
-     "text": "God did not lead them along the road through the land of the Philistines, though it was shorter, the Philistines being another people with their own land.",
+     "text": "God did not lead them on the shorter road through the land of the Philistines, another people with their own land.",
      "indices": [
       6,
       7,

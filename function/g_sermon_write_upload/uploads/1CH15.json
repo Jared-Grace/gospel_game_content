@@ -94,7 +94,7 @@
      ]
     },
     {
-     "text": "To minister is to serve. David said, \"The LORD chose them to minister before Him forever.\"",
+     "text": "David said, \"The LORD chose them to minister before Him forever.\" To minister is to serve.",
      "indices": [
       27,
       28,
@@ -334,7 +334,7 @@
      ]
     },
     {
-     "text": "To consecrate yourself is to make yourself clean and set apart for God. David said, \"You and your relatives must consecrate yourselves.\"",
+     "text": "David said, \"You and your relatives must consecrate yourselves.\" To consecrate yourself is to make yourself clean and set apart for God.",
      "indices": [
       13,
       14,
@@ -346,7 +346,7 @@
      ]
     },
     {
-     "text": "David said, \"Then you may bring the ark of the LORD, the God of Israel, to the place I have prepared for it.\"",
+     "text": "David said, \"Then you may bring the ark of the LORD, the God of Israel.\"",
      "indices": [
       20,
       21,
@@ -361,7 +361,12 @@
       30,
       31,
       32,
-      33,
+      33
+     ]
+    },
+    {
+     "text": "David said, \"Bring it to the place I have prepared for it.\"",
+     "indices": [
       34,
       35,
       36,

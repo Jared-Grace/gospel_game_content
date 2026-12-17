@@ -1146,7 +1146,7 @@
    "scripture": "Yes, this is what the LORD of Hosts, the God of Israel, says about the articles that remain in the house of the LORD, in the palace of the king of Judah, and in Jerusalem: ‘They will be carried to Babylon and will remain there until the day I attend to them again,’ declares the LORD. ‘Then I will bring them back and restore them to this place.’ ”",
    "lines": [
     {
-     "text": "The LORD of Hosts, the God of Israel, spoke about the articles left in the house of the LORD, in the king's palace and in Jerusalem.",
+     "text": "The LORD of Hosts, the God of Israel, spoke about the articles left in the house of the LORD.",
      "indices": [
       0,
       1,
@@ -1171,7 +1171,16 @@
       20,
       21,
       22,
-      23,
+      23
+     ]
+    },
+    {
+     "text": "He also spoke of those in the palace of Judah's king and in Jerusalem.",
+     "indices": [
+      12,
+      13,
+      14,
+      15,
       24,
       25,
       26,

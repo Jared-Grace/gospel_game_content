@@ -198,7 +198,7 @@
    "scripture": "Now if you will indeed obey My voice and keep My covenant, you will be My treasured possession out of all the nations—for the whole earth is Mine.",
    "lines": [
     {
-     "text": "If Israel would truly obey His voice and keep His covenant, then Israel would be the LORD's treasured possession out of all nations.",
+     "text": "If Israel truly obeys His voice and keeps His covenant, it will be the LORD's treasured possession among all nations.",
      "indices": [
       0,
       1,
@@ -383,7 +383,7 @@
    "scripture": "The LORD said to Moses, “Behold, I will come to you in a dense cloud, so that the people will hear when I speak with you, and they will always put their trust in you.” And Moses relayed to the LORD what the people had said.",
    "lines": [
     {
-     "text": "The LORD told Moses He would come to him in a thick cloud, so that the people would hear the LORD speak with Moses and would always trust Moses.",
+     "text": "The LORD told Moses He would come to him in a thick cloud.",
      "indices": [
       0,
       1,
@@ -399,7 +399,12 @@
       11,
       12,
       13,
-      14,
+      14
+     ]
+    },
+    {
+     "text": "Then the people would hear Him speak with Moses and always trust Moses.",
+     "indices": [
       15,
       16,
       17,

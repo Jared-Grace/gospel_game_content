@@ -102,7 +102,7 @@
    "scripture": "Now go and attack the Amalekites and devote to destruction all that belongs to them. Do not spare them, but put to death men and women, children and infants, oxen and sheep, camels and donkeys.’ ”",
    "lines": [
     {
-     "text": "The LORD said, \"Now go and attack the Amalekites, and devote to destruction all that belongs to them.\" This means destroying everything completely, as given over to God.",
+     "text": "The LORD said to attack the Amalekites and devote all they have to destruction, destroying everything as given over to God.",
      "indices": [
       0,
       1,
@@ -239,13 +239,18 @@
    "scripture": "And he warned the Kenites, “Since you showed kindness to all the Israelites when they came up out of Egypt, go on and get away from the Amalekites. Otherwise I will sweep you away with them.” So the Kenites moved away from the Amalekites.",
    "lines": [
     {
-     "text": "Saul warned the Kenites, a people who lived near the Amalekites, \"You showed kindness to all the Israelites when they came up out of Egypt.\"",
+     "text": "Saul warned the Kenites, a people living near the Amalekites.",
      "indices": [
       0,
       1,
       2,
       3,
-      4,
+      4
+     ]
+    },
+    {
+     "text": "Saul said, \"You showed kindness to all the Israelites when they came up out of Egypt.\"",
+     "indices": [
       5,
       6,
       7,
@@ -572,7 +577,7 @@
      ]
     },
     {
-     "text": "Samuel was told, \"Look, Saul has set up a monument for himself.\" A monument is a stone set up so people remember something.",
+     "text": "Samuel was told Saul had set up a monument, a stone to help people remember, for himself.",
      "indices": [
       19,
       20,

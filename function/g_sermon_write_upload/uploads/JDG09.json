@@ -61,7 +61,7 @@
      ]
     },
     {
-     "text": "Abimelech said, \"Ask them, 'Is it better for you that seventy men, all the sons of Jerubbaal, rule over you, or just one man?'\"",
+     "text": "Abimelech said to ask if it is better for them that seventy men, all Jerubbaal's sons, rule them, or one man.",
      "indices": [
       31,
       32,
@@ -370,7 +370,7 @@
    "scripture": "One day the trees set out to anoint a king for themselves. They said to the olive tree, ‘Reign over us.’",
    "lines": [
     {
-     "text": "Jotham said, \"One day the trees went out to anoint a king for themselves.\" To anoint a king is to pour oil on him to make him king.",
+     "text": "Jotham said, \"One day the trees went out to anoint a king.\" To anoint a king is to pour oil on him.",
      "indices": [
       0,
       1,
@@ -621,7 +621,7 @@
    "scripture": "But the thornbush replied, ‘If you really are anointing me as king over you, come and find refuge in my shade. But if not, may fire come out of the thornbush and consume the cedars of Lebanon.’",
    "lines": [
     {
-     "text": "Jotham said, \"The thornbush answered, 'If you really are anointing me as king over you, come and find refuge in my shade.'\" Refuge is a safe place.",
+     "text": "Jotham said the thornbush answered, \"If you really are anointing me as king over you,\"",
      "indices": [
       0,
       1,
@@ -636,7 +636,12 @@
       10,
       11,
       12,
-      13,
+      13
+     ]
+    },
+    {
+     "text": "It said to come and find refuge, a safe place, in its shade.",
+     "indices": [
       14,
       15,
       16,
@@ -815,7 +820,7 @@
      ]
     },
     {
-     "text": "Jotham said, \"If you have acted faithfully and honestly toward Jerubbaal and his house today, then be glad in Abimelech, and may he be glad in you.\"",
+     "text": "Jotham said, \"If you have acted faithfully and honestly toward Jerubbaal and his house today,\"",
      "indices": [
       91,
       92,
@@ -830,7 +835,12 @@
       101,
       102,
       103,
-      104,
+      104
+     ]
+    },
+    {
+     "text": "Jotham said, \"Then be glad in Abimelech, and may he be glad in you.\"",
+     "indices": [
       105,
       106,
       107,
@@ -1258,7 +1268,7 @@
      ]
     },
     {
-     "text": "Gaal said, \"Serve the men of Hamor, the father of Shechem.\" Hamor had ruled the city long before, and his son was named Shechem.",
+     "text": "Gaal said, \"Serve the men of Hamor, the father of Shechem.\" Hamor once ruled the city.",
      "indices": [
       31,
       32,
@@ -1310,7 +1320,7 @@
      ]
     },
     {
-     "text": "Gaal said, \"I would say to him, 'Muster your army and come out!'\" To muster an army is to gather it for battle.",
+     "text": "Gaal said he would tell Abimelech to muster, or gather, his army and come out.",
      "indices": [
       12,
       13,

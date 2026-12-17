@@ -84,7 +84,7 @@
      ]
     },
     {
-     "text": "On the fifteenth day of the first month, the day after the Passover, the Israelites set out from Rameses, a city in Egypt.",
+     "text": "This was the fifteenth day of the first month.",
      "indices": [
       20,
       21,
@@ -93,7 +93,12 @@
       24,
       25,
       26,
-      27,
+      27
+     ]
+    },
+    {
+     "text": "The Israelites set out from Rameses, a city in Egypt, on the day after the Passover.",
+     "indices": [
       28,
       29,
       30,
@@ -1609,7 +1614,7 @@
      ]
     },
     {
-     "text": "The LORD said, \"When you cross the Jordan into the land of Canaan, you must drive out all the inhabitants of the land before you.\"",
+     "text": "The LORD said they will cross the Jordan into the land of Canaan.",
      "indices": [
       23,
       24,
@@ -1620,7 +1625,12 @@
       29,
       30,
       31,
-      32,
+      32
+     ]
+    },
+    {
+     "text": "The LORD said, \"You must drive out all the inhabitants of the land before you.\"",
+     "indices": [
       33,
       34,
       35,
@@ -1786,7 +1796,7 @@
    "scripture": "But if you do not drive out the inhabitants of the land before you, those you allow to remain will become barbs in your eyes and thorns in your sides; they will harass you in the land where you settle.",
    "lines": [
     {
-     "text": "The LORD said, \"But suppose you do not drive out the inhabitants of the land before you.\"",
+     "text": "The LORD said, \"But if you do not drive out the inhabitants of the land before you...\"",
      "indices": [
       0,
       1,
@@ -1805,7 +1815,7 @@
      ]
     },
     {
-     "text": "The LORD said, \"Then those you allow to remain will become barbs in your eyes and thorns in your sides.\" Barbs are sharp points.",
+     "text": "The LORD said those they allow to remain will become barbs, sharp points, in their eyes and thorns in their sides.",
      "indices": [
       14,
       15,

@@ -466,7 +466,7 @@
      ]
     },
     {
-     "text": "The servant said, \"Look, I have here in my hand a quarter shekel of silver.\" A shekel is a weight of silver used as money.",
+     "text": "The servant said he had in his hand a quarter shekel, a weight of silver used as money.",
      "indices": [
       5,
       6,
@@ -519,7 +519,7 @@
    "scripture": "(Formerly in Israel, a man on his way to inquire of God would say, “Come, let us go to the seer.” For the prophet of today was formerly called the seer.)",
    "lines": [
     {
-     "text": "In Israel long ago, a man going to inquire of God, to ask God something, would say, \"Come, let us go to the seer.\"",
+     "text": "In Israel long ago, a man going to ask something of God would say, \"Come, let us go to the seer.\"",
      "indices": [
       0,
       1,
@@ -678,7 +678,7 @@
      ]
     },
     {
-     "text": "The young women said, \"Today he has come to the city because the people have a sacrifice on the high place.\" A high place is a hilltop place for worship.",
+     "text": "The young women said, \"Today he has come to the city.\"",
      "indices": [
       10,
       11,
@@ -687,7 +687,12 @@
       14,
       15,
       16,
-      17,
+      17
+     ]
+    },
+    {
+     "text": "The people have a sacrifice on the high place, a hilltop place for worship.",
+     "indices": [
       18,
       19,
       20,
@@ -709,7 +714,7 @@
    "scripture": "As soon as you enter the city, you will find him before he goes up to the high place to eat. The people will not eat until he comes, because he must bless the sacrifice; after that, the guests will eat. Go up at once; you will find him.”",
    "lines": [
     {
-     "text": "The young women said, \"As soon as you enter the city, you will find him before he goes up to the high place to eat.\"",
+     "text": "The young women said, \"As soon as you enter the city, you will find him.\"",
      "indices": [
       0,
       1,
@@ -721,7 +726,12 @@
       7,
       8,
       9,
-      10,
+      10
+     ]
+    },
+    {
+     "text": "The young women said, \"Find him before he goes up to the high place to eat.\"",
+     "indices": [
       11,
       12,
       13,
@@ -1179,7 +1189,7 @@
      ]
     },
     {
-     "text": "Saul said, \"Is not my clan the least of all the clans of Benjamin?\" A clan is a family group within a tribe.",
+     "text": "Saul said his clan, a family group in his tribe, was the least of all the clans of Benjamin.",
      "indices": [
       13,
       14,

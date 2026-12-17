@@ -83,9 +83,14 @@
      ]
     },
     {
-     "text": "After a Selah, a pause in the song, David says the LORD is a shield around him.",
+     "text": "Then the psalm says Selah, a pause in the song.",
      "indices": [
-      9,
+      9
+     ]
+    },
+    {
+     "text": "David says the LORD is a shield around him.",
+     "indices": [
       10,
       11,
       12,

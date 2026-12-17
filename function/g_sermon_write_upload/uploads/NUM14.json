@@ -679,7 +679,7 @@
      ]
     },
     {
-     "text": "They have heard that the LORD goes before them in a pillar of cloud by day and a pillar of fire by night.",
+     "text": "They have heard the LORD goes before them in a pillar of cloud by day and a pillar of fire by night.",
      "indices": [
       42,
       43,
@@ -736,7 +736,7 @@
      ]
     },
     {
-     "text": "The nations would say, \"Because the LORD was unable to bring this people into the land He swore to give them, He has slaughtered them in the wilderness.\"",
+     "text": "The nations would say the LORD could not bring this people into the land He swore to give them.",
      "indices": [
       18,
       19,
@@ -754,7 +754,12 @@
       31,
       32,
       33,
-      34,
+      34
+     ]
+    },
+    {
+     "text": "So, they would say, He slaughtered them in the wilderness.",
+     "indices": [
       35,
       36,
       37,
@@ -801,7 +806,7 @@
      ]
     },
     {
-     "text": "The LORD had declared, \"The LORD is slow to anger and abounding in loving devotion, forgiving iniquity and transgression.\" Transgression means breaking God's law.",
+     "text": "The LORD had declared He is slow to anger and abounding in loving devotion, forgiving iniquity and transgression, breaking His law.",
      "indices": [
       17,
       18,

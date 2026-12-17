@@ -251,7 +251,7 @@
      ]
     },
     {
-     "text": "Jehu wrote, \"If you are on my side and will obey me, bring the heads of your master's sons to me at Jezreel by this time tomorrow.\"",
+     "text": "Jehu wrote, \"If you are on my side and will obey me,\"",
      "indices": [
       9,
       10,
@@ -264,7 +264,12 @@
       17,
       18,
       19,
-      20,
+      20
+     ]
+    },
+    {
+     "text": "Jehu wrote, \"Bring the heads of your master's sons to me at Jezreel by this time tomorrow.\"",
+     "indices": [
       21,
       22,
       23,
@@ -1720,7 +1725,7 @@
    "scripture": "As for the rest of the acts of Jehu, along with all his accomplishments and all his might, are they not written in the Book of the Chronicles of the Kings of Israel?",
    "lines": [
     {
-     "text": "The rest of Jehu's acts, all he did and all his strength, are written in the Book of the Chronicles of the Kings of Israel.",
+     "text": "The rest of Jehu's acts and all his strength are written in the Book of the Chronicles of the Kings of Israel.",
      "indices": [
       0,
       1,
