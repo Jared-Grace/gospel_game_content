@@ -37,7 +37,7 @@
    "scripture": "Suddenly a leper came and knelt before Him, saying, “Lord, if You are willing, You can make me clean.”",
    "lines": [
     {
-     "text": "A leper is a person with leprosy, a skin disease that made people unclean.",
+     "text": "A leper is a person with leprosy, a skin disease that kept people apart from others.",
      "indices": [
       2
      ]
@@ -1256,6 +1256,12 @@
       9,
       10,
       11,
+      12
+     ]
+    },
+    {
+     "text": "The land of the Gadarenes was on the east side of the Sea of Galilee.",
+     "indices": [
       12
      ]
     },

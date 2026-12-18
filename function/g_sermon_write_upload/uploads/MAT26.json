@@ -72,6 +72,13 @@
    "scripture": "At that time the chief priests and elders of the people assembled in the courtyard of the high priest, whose name was Caiaphas, and they conspired to arrest Jesus covertly and kill Him.",
    "lines": [
     {
+     "text": "The high priest was the leader of all the priests.",
+     "indices": [
+      17,
+      18
+     ]
+    },
+    {
      "text": "Caiaphas was the high priest.",
      "indices": [
       16,
@@ -1398,6 +1405,12 @@
       9,
       10,
       11,
+      12
+     ]
+    },
+    {
+     "text": "Gethsemane was at the Mount of Olives, just east of Jerusalem.",
+     "indices": [
       12
      ]
     },

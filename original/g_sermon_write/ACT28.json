@@ -29,6 +29,12 @@
       11,
       12
      ]
+    },
+    {
+     "text": "Malta is a small island in the Mediterranean Sea, south of Italy.",
+     "indices": [
+      12
+     ]
     }
    ]
   },
@@ -532,6 +538,12 @@
       7,
       8
      ]
+    },
+    {
+     "text": "Syracuse was a city on the island of Sicily, south of Italy.",
+     "indices": [
+      3
+     ]
     }
    ]
   },
@@ -552,6 +564,12 @@
       5,
       6,
       7,
+      8
+     ]
+    },
+    {
+     "text": "Rhegium was a port at the southern tip of Italy.",
+     "indices": [
       8
      ]
     },
@@ -579,6 +597,12 @@
       22,
       23,
       24,
+      25
+     ]
+    },
+    {
+     "text": "Puteoli was a port in Italy, south of Rome.",
+     "indices": [
       25
      ]
     }

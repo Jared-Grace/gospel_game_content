@@ -22,6 +22,18 @@
      ]
     },
     {
+     "text": "Judea is the southern part of the land, around Jerusalem.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "Bethlehem is a town in the hills of Judea, just south of Jerusalem.",
+     "indices": [
+      5
+     ]
+    },
+    {
      "text": "Jesus was born in the time of King Herod.",
      "indices": [
       8,
@@ -47,6 +59,12 @@
       17,
       18,
       19,
+      20
+     ]
+    },
+    {
+     "text": "Jerusalem is a city in the hills of Judea, west of the Dead Sea.",
+     "indices": [
       20
      ]
     },
@@ -136,7 +154,7 @@
    "scripture": "And when he had assembled all the chief priests and scribes of the people, he asked them where the Christ was to be born.",
    "lines": [
     {
-     "text": "Priests served God at the temple.",
+     "text": "Priests served God at His house in Jerusalem.",
      "indices": [
       8
      ]
@@ -659,6 +677,12 @@
      ]
     },
     {
+     "text": "Egypt is a great land south-west of Israel.",
+     "indices": [
+      29
+     ]
+    },
+    {
      "text": "The angel told Joseph to stay there until the angel told him.",
      "indices": [
       30,
@@ -888,6 +912,12 @@
       12,
       13,
       14,
+      15
+     ]
+    },
+    {
+     "text": "Ramah is a town just north of Jerusalem.",
+     "indices": [
       15
      ]
     },
@@ -1133,6 +1163,12 @@
      ]
     },
     {
+     "text": "Galilee is the northern part of the land.",
+     "indices": [
+      35
+     ]
+    },
+    {
      "text": "Joseph lived in a town called Nazareth.",
      "indices": [
       36,
@@ -1144,6 +1180,12 @@
       42,
       43,
       44,
+      45
+     ]
+    },
+    {
+     "text": "Nazareth is a small town in the hills of Galilee.",
+     "indices": [
       45
      ]
     },

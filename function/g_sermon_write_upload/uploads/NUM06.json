@@ -432,7 +432,7 @@
    "scripture": "And the priest is to offer one as a sin offering and the other as a burnt offering to make atonement for him, because he has sinned by being in the presence of the dead body. On that day he must consecrate his head again.",
    "lines": [
     {
-     "text": "The priest must offer one bird as a sin offering.",
+     "text": "The priest must offer one bird as a sin offering, an offering given for sin.",
      "indices": [
       0,
       1,
@@ -525,7 +525,7 @@
      ]
     },
     {
-     "text": "He must bring a male lamb one year old as a guilt offering.",
+     "text": "He must bring a male lamb one year old as a guilt offering, an offering to make up for a wrong.",
      "indices": [
       10,
       11,
@@ -954,7 +954,7 @@
    "scripture": "The priest shall then wave them as a wave offering before the LORD. This is a holy portion for the priest, in addition to the breast of the wave offering and the thigh that was presented. After that, the Nazirite may drink wine.",
    "lines": [
     {
-     "text": "The priest shall then wave them before the LORD as a wave offering.",
+     "text": "The priest shall then wave them before the LORD as a wave offering, an offering lifted and waved before God.",
      "indices": [
       0,
       1,
@@ -1128,6 +1128,12 @@
       17,
       18,
       19
+     ]
+    },
+    {
+     "text": "To bless is to ask God to do good to someone.",
+     "indices": [
+      17
      ]
     },
     {

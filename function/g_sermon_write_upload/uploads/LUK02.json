@@ -71,6 +71,12 @@
      ]
     },
     {
+     "text": "Syria is the land to the north of Galilee.",
+     "indices": [
+      13
+     ]
+    },
+    {
      "text": "This was the first census while Quirinius was governor.",
      "indices": [
       0,
@@ -160,6 +166,12 @@
       9,
       10,
       11,
+      17
+     ]
+    },
+    {
+     "text": "Bethlehem is a town in the hills of Judea, just south of Jerusalem.",
+     "indices": [
       17
      ]
     }
@@ -932,6 +944,12 @@
      ]
     },
     {
+     "text": "Jerusalem is a city in the hills of Judea, west of the Dead Sea.",
+     "indices": [
+      19
+     ]
+    },
+    {
      "text": "They came to present Him to the Lord.",
      "indices": [
       20,
@@ -1170,9 +1188,16 @@
      ]
     },
     {
-     "text": "Simeon called God \"Sovereign Lord,\" the Lord who rules over all.",
+     "text": "Simeon called God \"Sovereign Lord.\"",
      "indices": [
       38,
+      39,
+      40
+     ]
+    },
+    {
+     "text": "Sovereign Lord means the Lord who rules over all.",
+     "indices": [
       39,
       40
      ]

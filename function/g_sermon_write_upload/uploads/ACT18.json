@@ -25,6 +25,12 @@
       7,
       8
      ]
+    },
+    {
+     "text": "Corinth was a city in the south of Greece, west of Athens.",
+     "indices": [
+      8
+     ]
     }
    ]
   },
@@ -73,6 +79,12 @@
       13,
       14,
       15,
+      16
+     ]
+    },
+    {
+     "text": "Italy is the land west of Greece, across the sea, where Rome is.",
+     "indices": [
       16
      ]
     },
@@ -522,6 +534,12 @@
      ]
     },
     {
+     "text": "Achaia was the Roman province of southern Greece, where Corinth and Athens lay.",
+     "indices": [
+      5
+     ]
+    },
+    {
      "text": "The Jews coordinated an attack on Paul.",
      "indices": [
       6,
@@ -851,6 +869,12 @@
       0,
       1,
       2,
+      3
+     ]
+    },
+    {
+     "text": "Ephesus was a great city by the sea, in the province of Asia.",
+     "indices": [
       3
      ]
     },

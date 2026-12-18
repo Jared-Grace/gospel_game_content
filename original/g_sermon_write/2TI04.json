@@ -474,6 +474,12 @@
      ]
     },
     {
+     "text": "Thessalonica was a city in Macedonia, in the north of Greece.",
+     "indices": [
+      22
+     ]
+    },
+    {
      "text": "Crescens has gone to Galatia.",
      "indices": [
       23,
@@ -484,11 +490,23 @@
      ]
     },
     {
+     "text": "Galatia was a region in what is now central Turkey.",
+     "indices": [
+      27
+     ]
+    },
+    {
      "text": "Titus has gone to Dalmatia.",
      "indices": [
       28,
       29,
       30,
+      31
+     ]
+    },
+    {
+     "text": "Dalmatia was a land by the sea, north-west of Greece, across the sea from Italy.",
+     "indices": [
       31
      ]
     }
@@ -574,6 +592,12 @@
       9,
       10,
       11,
+      12
+     ]
+    },
+    {
+     "text": "Troas was a port town in the north-west of what is now Turkey.",
+     "indices": [
       12
      ]
     },
@@ -917,6 +941,12 @@
      ]
     },
     {
+     "text": "Corinth was a great city in the south of Greece.",
+     "indices": [
+      4
+     ]
+    },
+    {
      "text": "Trophimus was sick.",
      "indices": [
       9
@@ -931,6 +961,12 @@
       8,
       9,
       10,
+      11
+     ]
+    },
+    {
+     "text": "Miletus was a port town by the sea, south of Ephesus.",
+     "indices": [
       11
      ]
     }

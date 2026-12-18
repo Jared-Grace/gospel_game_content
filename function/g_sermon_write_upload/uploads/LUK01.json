@@ -157,7 +157,13 @@
      ]
     },
     {
-     "text": "A priest is a man who serves God at the temple.",
+     "text": "Judea is the southern part of the land, around Jerusalem.",
+     "indices": [
+      7
+     ]
+    },
+    {
+     "text": "A priest is a man who serves God at His house in Jerusalem.",
      "indices": [
       11
      ]
@@ -355,6 +361,12 @@
       25,
       26,
       27
+     ]
+    },
+    {
+     "text": "The temple was God's house in Jerusalem.",
+     "indices": [
+      31
      ]
     },
     {
@@ -624,6 +636,13 @@
       32,
       33,
       34
+     ]
+    },
+    {
+     "text": "The Holy Spirit is God's Spirit.",
+     "indices": [
+      42,
+      43
      ]
     },
     {
@@ -1152,7 +1171,7 @@
    "scripture": "In the sixth month, God sent the angel Gabriel to a town in Galilee called Nazareth, to a virgin pledged in marriage to a man named Joseph, who was of the house of David. And the virgin’s name was Mary.",
    "lines": [
     {
-     "text": "Nazareth was a town in Galilee.",
+     "text": "Nazareth was a small town in the hills of Galilee.",
      "indices": [
       9,
       10,
@@ -1161,6 +1180,12 @@
       13,
       14,
       15
+     ]
+    },
+    {
+     "text": "Galilee is the northern part of the land.",
+     "indices": [
+      13
      ]
     },
     {

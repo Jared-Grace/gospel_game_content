@@ -50,6 +50,12 @@
      ]
     },
     {
+     "text": "The devil is the enemy of God.",
+     "indices": [
+      29
+     ]
+    },
+    {
      "text": "There the devil tempted Jesus for forty days.",
      "indices": [
       20,
@@ -1087,6 +1093,13 @@
       15,
       16
      ]
+    },
+    {
+     "text": "Zarephath was a town near the city of Sidon, by the Mediterranean Sea, north of Galilee.",
+     "indices": [
+      14,
+      16
+     ]
     }
    ]
   },
@@ -1275,7 +1288,7 @@
    "scripture": "Then He went down to Capernaum, a town in Galilee, and on the Sabbath He began to teach the people.",
    "lines": [
     {
-     "text": "Capernaum was a town in Galilee.",
+     "text": "Capernaum was a town in Galilee, on the north shore of the Lake of Gennesaret.",
      "indices": [
       5,
       6,
@@ -1855,6 +1868,14 @@
    ],
    "scripture": "But Jesus told them, “I must preach the good news of the kingdom of God to the other towns as well, because that is why I was sent.”",
    "lines": [
+    {
+     "text": "The kingdom of God is where God rules as King.",
+     "indices": [
+      12,
+      13,
+      14
+     ]
+    },
     {
      "text": "Jesus said He must preach the good news of the kingdom of God to the other towns too.",
      "indices": [

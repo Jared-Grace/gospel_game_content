@@ -8,6 +8,13 @@
    "scripture": "It is actually reported that there is sexual immorality among you, and of a kind that is intolerable even among pagans: A man has his father’s wife.",
    "lines": [
     {
+     "text": "Sexual immorality is sex outside of marriage.",
+     "indices": [
+      7,
+      8
+     ]
+    },
+    {
      "text": "It is reported that there is sexual immorality among you.",
      "indices": [
       0,
@@ -200,6 +207,12 @@
       23,
       24,
       25
+     ]
+    },
+    {
+     "text": "Satan is the devil, the enemy of God.",
+     "indices": [
+      31
      ]
     },
     {

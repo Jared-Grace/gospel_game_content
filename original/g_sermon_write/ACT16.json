@@ -251,6 +251,12 @@
       23,
       24
      ]
+    },
+    {
+     "text": "Galatia was a region in what is now central Turkey.",
+     "indices": [
+      24
+     ]
     }
    ]
   },
@@ -281,6 +287,13 @@
       10,
       11,
       12,
+      13
+     ]
+    },
+    {
+     "text": "Mysia and Bithynia were regions in the north-west of what is now Turkey.",
+     "indices": [
+      8,
       13
      ]
     },
@@ -320,6 +333,12 @@
       8,
       9
      ]
+    },
+    {
+     "text": "Troas was a port by the sea, in the north-west of what is now Turkey.",
+     "indices": [
+      9
+     ]
     }
    ]
   },
@@ -354,6 +373,12 @@
       14,
       15,
       16
+     ]
+    },
+    {
+     "text": "Macedonia was a land in the north of Greece, across the sea from Troas.",
+     "indices": [
+      11
      ]
     },
     {
@@ -607,6 +632,12 @@
       14,
       15,
       16,
+      17
+     ]
+    },
+    {
+     "text": "Thyatira was a city in the province of Asia.",
+     "indices": [
       17
      ]
     },

@@ -77,6 +77,12 @@
      ]
     },
     {
+     "text": "The church is the people who follow Jesus.",
+     "indices": [
+      28
+     ]
+    },
+    {
      "text": "A church meets at Philemon's house.",
      "indices": [
       28,
@@ -134,6 +140,12 @@
      "text": "Saints are God's holy people.",
      "indices": [
       26
+     ]
+    },
+    {
+     "text": "Faith is trust in God.",
+     "indices": [
+      15
      ]
     },
     {
@@ -456,6 +468,12 @@
    ],
    "scripture": "I would have liked to keep him with me, so that on your behalf he could minister to me in my chains for the gospel.",
    "lines": [
+    {
+     "text": "The gospel is the good news about Jesus.",
+     "indices": [
+      24
+     ]
+    },
     {
      "text": "Paul is in chains for the gospel.",
      "indices": [

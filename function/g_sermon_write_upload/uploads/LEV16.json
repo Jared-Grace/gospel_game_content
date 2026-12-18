@@ -395,7 +395,7 @@
      ]
     },
     {
-     "text": "The other goat is for the scapegoat.",
+     "text": "The other goat is for the scapegoat, the goat to be sent away into the wilderness.",
      "indices": [
       12,
       13,
@@ -1605,6 +1605,15 @@
      ]
     },
     {
+     "text": "It is a Sabbath, a holy day of rest.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
      "text": "The LORD said, \"It is so that you may humble yourselves.\"",
      "indices": [
       9,
@@ -1634,7 +1643,7 @@
    "scripture": "The priest who is anointed and ordained to succeed his father as high priest shall make atonement. He will put on the sacred linen garments and make atonement for the Most Holy Place, the Tent of Meeting, and the altar, and for the priests and all the people of the assembly.",
    "lines": [
     {
-     "text": "The priest who is anointed and ordained to succeed his father as high priest shall make atonement.",
+     "text": "The priest who is anointed and ordained to succeed his father as high priest, the chief priest, shall make atonement.",
      "indices": [
       0,
       1,
@@ -1656,7 +1665,7 @@
      ]
     },
     {
-     "text": "The high priest, the chief priest, will put on the sacred linen garments.",
+     "text": "The high priest will put on the sacred linen garments.",
      "indices": [
       12,
       13,

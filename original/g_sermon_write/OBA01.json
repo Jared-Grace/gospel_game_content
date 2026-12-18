@@ -9,7 +9,7 @@
    "scripture": "This is the vision of Obadiah: This is what the Lord GOD says about Edom— We have heard a message from the LORD; an envoy has been sent among the nations to say, “Rise up, and let us go to battle against her!”— “Behold, I will make you small among the nations; you will be deeply despised.",
    "lines": [
     {
-     "text": "This is the vision of Obadiah.",
+     "text": "This is the vision of Obadiah. A vision is a message God shows.",
      "indices": [
       0,
       1,
@@ -31,6 +31,13 @@
       12,
       13,
       14
+     ]
+    },
+    {
+     "text": "Lord GOD means the Master whose name is the LORD.",
+     "indices": [
+      10,
+      11
      ]
     },
     {

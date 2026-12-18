@@ -726,6 +726,19 @@
       26,
       27
      ]
+    },
+    {
+     "text": "Chios and Samos are islands near the coast of Asia.",
+     "indices": [
+      10,
+      18
+     ]
+    },
+    {
+     "text": "Miletus was a port in the province of Asia, south of Ephesus.",
+     "indices": [
+      27
+     ]
     }
    ]
   },
@@ -1276,6 +1289,12 @@
      "text": "A flock is a group of sheep.",
      "indices": [
       7
+     ]
+    },
+    {
+     "text": "An overseer is a leader who watches over the church.",
+     "indices": [
+      16
      ]
     },
     {

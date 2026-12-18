@@ -49,6 +49,12 @@
      ]
     },
     {
+     "text": "The church is the people who follow Jesus.",
+     "indices": [
+      17
+     ]
+    },
+    {
      "text": "They wrote to the church of God in Corinth.",
      "indices": [
       15,
@@ -57,6 +63,12 @@
       18,
       19,
       20,
+      21
+     ]
+    },
+    {
+     "text": "Corinth was a great city in Achaia, the Roman province of southern Greece.",
+     "indices": [
       21
      ]
     },
@@ -70,6 +82,12 @@
       26,
       27,
       28
+     ]
+    },
+    {
+     "text": "Grace means God gives a gift.",
+     "indices": [
+      29
      ]
     },
     {
@@ -360,6 +378,12 @@
       15,
       16,
       17,
+      18
+     ]
+    },
+    {
+     "text": "The province of Asia was in the west of what is now Turkey.",
+     "indices": [
       18
      ]
     },
@@ -770,6 +794,12 @@
      ]
     },
     {
+     "text": "Macedonia was a region in the north of Greece.",
+     "indices": [
+      9
+     ]
+    },
+    {
      "text": "He wanted to come back to them from Macedonia.",
      "indices": [
       10,
@@ -795,6 +825,12 @@
       25,
       26,
       27,
+      28
+     ]
+    },
+    {
+     "text": "Judea is the land around the city of Jerusalem, west of the Dead Sea.",
+     "indices": [
       28
      ]
     }
@@ -1107,6 +1143,12 @@
    ],
    "scripture": "Not that we lord it over your faith, but we are fellow workers with you for your joy, because it is by faith that you stand firm.",
    "lines": [
+    {
+     "text": "Faith is trust in God.",
+     "indices": [
+      7
+     ]
+    },
     {
      "text": "Paul did not rule over their faith.",
      "indices": [

@@ -234,6 +234,12 @@
      ]
     },
     {
+     "text": "Faith is trust in God.",
+     "indices": [
+      6
+     ]
+    },
+    {
      "text": "Sincere faith lived first in Lois.",
      "indices": [
       5,
@@ -418,6 +424,12 @@
       11,
       12,
       13
+     ]
+    },
+    {
+     "text": "The gospel is the good news about Jesus.",
+     "indices": [
+      23
      ]
     },
     {
@@ -776,6 +788,13 @@
      ]
     },
     {
+     "text": "The Holy Spirit is God's Spirit.",
+     "indices": [
+      11,
+      12
+     ]
+    },
+    {
      "text": "The Holy Spirit lives in us.",
      "indices": [
       10,
@@ -808,7 +827,7 @@
    "scripture": "You know that everyone in the Province of Asia has deserted me, including Phygelus and Hermogenes.",
    "lines": [
     {
-     "text": "Asia was a Roman province, a region.",
+     "text": "Asia was a Roman province, a region in the west of what is now Turkey.",
      "indices": [
       5,
       6,
@@ -920,6 +939,12 @@
      ]
     },
     {
+     "text": "Rome was the capital of the Roman Empire, in Italy, far to the west of the land of Israel.",
+     "indices": [
+      5
+     ]
+    },
+    {
      "text": "He searched hard until he found Paul.",
      "indices": [
       6,
@@ -962,6 +987,12 @@
       18,
       19,
       20,
+      21
+     ]
+    },
+    {
+     "text": "Ephesus was a great city in the province of Asia.",
+     "indices": [
       21
      ]
     },

@@ -52,6 +52,14 @@
      ]
     },
     {
+     "text": "The kingdom of heaven is where God rules as King.",
+     "indices": [
+      18,
+      19,
+      20
+     ]
+    },
+    {
      "text": "John said the kingdom of heaven is near.",
      "indices": [
       16,
@@ -209,7 +217,7 @@
      ]
     },
     {
-     "text": "The Jordan is a river.",
+     "text": "The Jordan is a river on the east side of the land, flowing south into the Dead Sea.",
      "indices": [
       16
      ]
@@ -246,6 +254,12 @@
       0,
       1,
       2
+     ]
+    },
+    {
+     "text": "To baptize is to wash a person with water.",
+     "indices": [
+      5
      ]
     },
     {

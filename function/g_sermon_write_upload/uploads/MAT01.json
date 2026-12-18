@@ -471,7 +471,7 @@
      ]
     },
     {
-     "text": "The exile was when the people were carried away from their land to Babylon.",
+     "text": "The exile was when the people were carried away from their land to Babylon, a great city far to the east.",
      "indices": [
       30,
       31,
@@ -798,6 +798,13 @@
      ]
     },
     {
+     "text": "The Holy Spirit is God's Spirit.",
+     "indices": [
+      33,
+      34
+     ]
+    },
+    {
      "text": "Mary was with child through the Holy Spirit.",
      "indices": [
       29,
@@ -1002,6 +1009,12 @@
      "text": "To fulfill means to make come true.",
      "indices": [
       5
+     ]
+    },
+    {
+     "text": "A prophet is someone who speaks for God.",
+     "indices": [
+      13
      ]
     },
     {

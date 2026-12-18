@@ -48,7 +48,7 @@
    "scripture": "As you are aware, we had already endured suffering and shameful treatment in Philippi. But in the face of strong opposition, we were bold in our God to speak to you the gospel of God.",
    "lines": [
     {
-     "text": "Philippi is a city.",
+     "text": "Philippi is a city in Macedonia, east of Thessalonica.",
      "indices": [
       13
      ]
@@ -749,7 +749,7 @@
    "scripture": "For you, brothers, became imitators of the churches of God in Judea that are in Christ Jesus. You suffered from your own countrymen the very things they suffered from the Jews, who killed both the Lord Jesus and their own prophets, and drove us out as well. They are displeasing to God and hostile to all men, hindering us from telling the Gentiles how they may be saved. As a result, they continue to heap up their sins to full capacity; the utmost wrath has come upon them.",
    "lines": [
     {
-     "text": "Judea is the land of the Jews.",
+     "text": "Judea is the land of the Jews, around the city of Jerusalem.",
      "indices": [
       11
      ]
@@ -819,6 +819,12 @@
       34,
       35,
       36
+     ]
+    },
+    {
+     "text": "A prophet is someone who speaks for God.",
+     "indices": [
+      40
      ]
     },
     {
@@ -1000,6 +1006,12 @@
       11,
       12,
       13
+     ]
+    },
+    {
+     "text": "Satan is the devil, the enemy of God.",
+     "indices": [
+      15
      ]
     },
     {

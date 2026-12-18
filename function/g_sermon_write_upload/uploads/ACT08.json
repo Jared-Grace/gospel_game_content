@@ -1035,6 +1035,12 @@
       23,
       24
      ]
+    },
+    {
+     "text": "Gaza is a city by the Mediterranean Sea, in the south-west of the land.",
+     "indices": [
+      24
+     ]
     }
    ]
   },
@@ -1072,6 +1078,12 @@
       10,
       11,
       12
+     ]
+    },
+    {
+     "text": "Ethiopia was a land in Africa, south of Egypt.",
+     "indices": [
+      11
      ]
     },
     {
@@ -1581,6 +1593,12 @@
      ]
     },
     {
+     "text": "Azotus is a town by the Mediterranean Sea, west of Jerusalem.",
+     "indices": [
+      4
+     ]
+    },
+    {
      "text": "Philip traveled through that region.",
      "indices": [
       5,
@@ -1604,6 +1622,12 @@
       18,
       19,
       20,
+      21
+     ]
+    },
+    {
+     "text": "Caesarea is a city by the Mediterranean Sea, north-west of Jerusalem.",
+     "indices": [
       21
      ]
     }

@@ -45,6 +45,12 @@
    "scripture": "As it is written in Isaiah the prophet: “Behold, I will send My messenger ahead of You, who will prepare Your way.”",
    "lines": [
     {
+     "text": "A prophet is someone who speaks for God.",
+     "indices": [
+      7
+     ]
+    },
+    {
      "text": "Isaiah the prophet wrote, “Look, I will send My messenger ahead of You.”",
      "indices": [
       0,
@@ -140,6 +146,12 @@
      ]
     },
     {
+     "text": "Baptism is washing a person with water.",
+     "indices": [
+      9
+     ]
+    },
+    {
      "text": "John preached a baptism of repentance — turning from sin back to God.",
      "indices": [
       7,
@@ -187,12 +199,24 @@
      ]
     },
     {
+     "text": "Jerusalem is a city in the hills of Judea, west of the Dead Sea.",
+     "indices": [
+      8
+     ]
+    },
+    {
      "text": "They also came from the countryside of Judea.",
      "indices": [
       9,
       10,
       11,
       12,
+      13
+     ]
+    },
+    {
+     "text": "Judea is the southern part of the land, around Jerusalem.",
+     "indices": [
       13
      ]
     },
@@ -214,6 +238,13 @@
       21,
       22,
       23,
+      24,
+      25
+     ]
+    },
+    {
+     "text": "The Jordan is a river on the east side of the land, flowing south into the Dead Sea.",
+     "indices": [
       24,
       25
      ]
@@ -348,6 +379,13 @@
       2,
       3,
       4
+     ]
+    },
+    {
+     "text": "The Holy Spirit is God's Spirit.",
+     "indices": [
+      12,
+      13
      ]
     },
     {
@@ -697,7 +735,14 @@
      ]
     },
     {
-     "text": "The Sea of Galilee is a large lake.",
+     "text": "The Sea of Galilee is a large lake in Galilee.",
+     "indices": [
+      7,
+      8
+     ]
+    },
+    {
+     "text": "The Jordan River flows south out of this lake.",
      "indices": [
       7,
       8
@@ -1062,7 +1107,7 @@
      ]
     },
     {
-     "text": "Jesus was from Nazareth, a small town in Galilee.",
+     "text": "Jesus was from the town of Nazareth.",
      "indices": [
       18,
       20

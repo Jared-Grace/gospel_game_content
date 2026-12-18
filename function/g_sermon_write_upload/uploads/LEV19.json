@@ -77,7 +77,7 @@
      ]
     },
     {
-     "text": "You must keep the LORD's Sabbaths, the seventh days, days of rest.",
+     "text": "You must keep the LORD's Sabbaths, the seventh days.",
      "indices": [
       9,
       10,
@@ -582,6 +582,13 @@
       16,
       17,
       18,
+      19
+     ]
+    },
+    {
+     "text": "To fear God is to honor Him so much that you obey Him.",
+     "indices": [
+      17,
       19
      ]
     },

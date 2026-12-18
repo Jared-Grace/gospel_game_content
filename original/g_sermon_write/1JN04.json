@@ -8,6 +8,12 @@
    "scripture": "Beloved, do not believe every spirit, but test the spirits to see whether they are from God. For many false prophets have gone out into the world.",
    "lines": [
     {
+     "text": "A prophet is someone who speaks for God.",
+     "indices": [
+      20
+     ]
+    },
+    {
      "text": "Many false prophets have gone out into the world — led astray by the spirit of the antichrist.",
      "indices": [
       17,
@@ -261,6 +267,12 @@
    ],
    "scripture": "We are from God. Whoever knows God listens to us; whoever is not from God does not listen to us. That is how we know the Spirit of truth and the spirit of deception.",
    "lines": [
+    {
+     "text": "An apostle is someone sent out by Christ.",
+     "indices": [
+      0
+     ]
+    },
     {
      "text": "Apostles like John are from God.",
      "indices": [
@@ -627,47 +639,6 @@
   },
   {
    "verse_numbers": [
-    "15"
-   ],
-   "scripture": "If anyone confesses that Jesus is the Son of God, God abides in him, and he in God.",
-   "lines": [
-    {
-     "text": "Suppose someone confesses that Jesus is the Son of God.",
-     "indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9
-     ]
-    },
-    {
-     "text": "Then God remains in that person.",
-     "indices": [
-      10,
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "text": "And that person remains in God.",
-     "indices": [
-      14,
-      15,
-      16,
-      17
-     ]
-    }
-   ]
-  },
-  {
-   "verse_numbers": [
     "14"
    ],
    "scripture": "And we have seen and testify that the Father has sent His Son to be the Savior of the world.",
@@ -705,6 +676,47 @@
       17,
       18,
       19
+     ]
+    }
+   ]
+  },
+  {
+   "verse_numbers": [
+    "15"
+   ],
+   "scripture": "If anyone confesses that Jesus is the Son of God, God abides in him, and he in God.",
+   "lines": [
+    {
+     "text": "Suppose someone confesses that Jesus is the Son of God.",
+     "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "text": "Then God remains in that person.",
+     "indices": [
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "And that person remains in God.",
+     "indices": [
+      14,
+      15,
+      16,
+      17
      ]
     }
    ]

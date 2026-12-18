@@ -69,6 +69,13 @@
      ]
     },
     {
+     "text": "The Holy Spirit is God's Spirit.",
+     "indices": [
+      32,
+      33
+     ]
+    },
+    {
      "text": "Jesus gave these instructions through the Holy Spirit.",
      "indices": [
       29,
@@ -230,6 +237,12 @@
    ],
    "scripture": "For John baptized with water, but in a few days you will be baptized with the Holy Spirit.”",
    "lines": [
+    {
+     "text": "To baptize is to wash a person with water.",
+     "indices": [
+      2
+     ]
+    },
     {
      "text": "Jesus told His apostles, “John the Baptist baptized people with water.”",
      "indices": [

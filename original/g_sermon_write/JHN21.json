@@ -758,7 +758,7 @@
      ]
     },
     {
-     "text": "Jesus told him, \"Shepherd My sheep,\" care for My sheep.",
+     "text": "Jesus told him, \"Shepherd My sheep.\"",
      "indices": [
       22,
       23,
@@ -766,6 +766,12 @@
       25,
       26,
       27
+     ]
+    },
+    {
+     "text": "To shepherd sheep is to care for them.",
+     "indices": [
+      25
      ]
     }
    ]

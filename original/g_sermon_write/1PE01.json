@@ -9,6 +9,12 @@
    "scripture": "Peter, an apostle of Jesus Christ, To the elect who are exiles of the Dispersion throughout Pontus, Galatia, Cappadocia, Asia, and Bithynia, chosen according to the foreknowledge of God the Father and sanctified by the Spirit for obedience to Jesus Christ and sprinkling by His blood: Grace and peace be yours in abundance.",
    "lines": [
     {
+     "text": "An apostle is someone sent out by Christ.",
+     "indices": [
+      2
+     ]
+    },
+    {
      "text": "Peter is an apostle of Jesus Christ.",
      "indices": [
       0,
@@ -51,6 +57,16 @@
      ]
     },
     {
+     "text": "These were Roman provinces in what is now Turkey.",
+     "indices": [
+      16,
+      17,
+      18,
+      19,
+      21
+     ]
+    },
+    {
      "text": "God the Father knew and chose these believers beforehand.",
      "indices": [
       22,
@@ -62,6 +78,12 @@
       28,
       29,
       30
+     ]
+    },
+    {
+     "text": "The Holy Spirit is God's Spirit.",
+     "indices": [
+      35
      ]
     },
     {
@@ -92,6 +114,12 @@
       43,
       44,
       45
+     ]
+    },
+    {
+     "text": "Grace is God's kindness we do not earn.",
+     "indices": [
+      46
      ]
     },
     {
@@ -187,6 +215,12 @@
      ]
     },
     {
+     "text": "Resurrection is rising from the dead.",
+     "indices": [
+      27
+     ]
+    },
+    {
      "text": "This hope comes through the resurrection of Jesus Christ from the dead.",
      "indices": [
       25,
@@ -238,6 +272,12 @@
      "indices": [
       42,
       43
+     ]
+    },
+    {
+     "text": "Faith is trust in God.",
+     "indices": [
+      51
      ]
     },
     {
@@ -496,6 +536,12 @@
    "scripture": "Concerning this salvation, the prophets who foretold the grace to come to you searched and investigated carefully, trying to determine the time and setting to which the Spirit of Christ in them was pointing when He predicted the sufferings of Christ and the glories to follow.",
    "lines": [
     {
+     "text": "A prophet is someone who speaks for God.",
+     "indices": [
+      4
+     ]
+    },
+    {
      "text": "The prophets searched our salvation carefully.",
      "indices": [
       0,
@@ -608,6 +654,12 @@
      ]
     },
     {
+     "text": "The gospel is the good news about Jesus.",
+     "indices": [
+      25
+     ]
+    },
+    {
      "text": "You have heard others announce and preach the truths of the gospel to you.",
      "indices": [
       18,
@@ -642,6 +694,12 @@
       32,
       33,
       34
+     ]
+    },
+    {
+     "text": "Angels are messengers from God.",
+     "indices": [
+      36
      ]
     },
     {

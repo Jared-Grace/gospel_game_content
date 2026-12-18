@@ -38,6 +38,12 @@
      ]
     },
     {
+     "text": "The Thessalonians were the people of Thessalonica, a city in Macedonia, in the north of Greece.",
+     "indices": [
+      9
+     ]
+    },
+    {
      "text": "A church is a gathering of people who believe in Jesus.",
      "indices": [
       6
@@ -122,6 +128,12 @@
       18,
       19,
       20
+     ]
+    },
+    {
+     "text": "Faith is trust in God.",
+     "indices": [
+      24
      ]
     },
     {
@@ -229,6 +241,13 @@
       24,
       25,
       26
+     ]
+    },
+    {
+     "text": "The Holy Spirit is God's Spirit.",
+     "indices": [
+      29,
+      30
      ]
     },
     {
@@ -364,7 +383,7 @@
    "scripture": "As a result, you have become an example to all the believers in Macedonia and Achaia.",
    "lines": [
     {
-     "text": "Macedonia and Achaia were lands in Greece.",
+     "text": "Macedonia and Achaia were lands in the north and the south of Greece.",
      "indices": [
       13,
       14,

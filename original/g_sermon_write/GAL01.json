@@ -85,12 +85,24 @@
      ]
     },
     {
+     "text": "The church is the people who follow Jesus.",
+     "indices": [
+      32
+     ]
+    },
+    {
      "text": "Paul writes to the churches of Galatia.",
      "indices": [
       30,
       31,
       32,
       33,
+      34
+     ]
+    },
+    {
+     "text": "Galatia was a region in what is now central Turkey.",
+     "indices": [
       34
      ]
     },
@@ -795,6 +807,12 @@
      ]
     },
     {
+     "text": "Jerusalem is a city in the hills of Judea, west of the Dead Sea.",
+     "indices": [
+      50
+     ]
+    },
+    {
      "text": "Paul went into Arabia.",
      "indices": [
       58,
@@ -805,12 +823,24 @@
      ]
     },
     {
+     "text": "Arabia was a land of deserts to the east and south-east of the land of Israel.",
+     "indices": [
+      62
+     ]
+    },
+    {
      "text": "Later Paul returned to Damascus.",
      "indices": [
       63,
       64,
       65,
       66,
+      67
+     ]
+    },
+    {
+     "text": "Damascus is a large city in Syria, north-east of the land of Israel.",
+     "indices": [
       67
      ]
     }
@@ -959,9 +989,21 @@
      ]
     },
     {
+     "text": "Syria was a Roman province north of the land of Israel.",
+     "indices": [
+      7
+     ]
+    },
+    {
      "text": "Later Paul went to the regions of Cilicia.",
      "indices": [
       8,
+      9
+     ]
+    },
+    {
+     "text": "Cilicia was a region west of Syria, in the south-east of what is now Turkey.",
+     "indices": [
       9
      ]
     }
@@ -983,6 +1025,12 @@
       11,
       12,
       13
+     ]
+    },
+    {
+     "text": "Judea is the land around Jerusalem.",
+     "indices": [
+      9
      ]
     },
     {
@@ -1013,6 +1061,12 @@
       8,
       9,
       10
+     ]
+    },
+    {
+     "text": "The faith is what the followers of Jesus believe.",
+     "indices": [
+      15
      ]
     },
     {

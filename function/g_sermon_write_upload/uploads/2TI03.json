@@ -488,6 +488,12 @@
      ]
     },
     {
+     "text": "This Antioch was a city inland, in what is now central Turkey, not the Antioch in Syria.",
+     "indices": [
+      28
+     ]
+    },
+    {
      "text": "Paul suffered in Iconium.",
      "indices": [
       29
@@ -497,6 +503,13 @@
      "text": "Paul suffered in Lystra.",
      "indices": [
       30,
+      31
+     ]
+    },
+    {
+     "text": "Iconium and Lystra were towns to the east of this Antioch.",
+     "indices": [
+      29,
       31
      ]
     },

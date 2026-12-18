@@ -728,7 +728,7 @@
    "scripture": "“Do not cling to Me,” Jesus said, “for I have not yet ascended to the Father. But go and tell My brothers, ‘I am ascending to My Father and your Father, to My God and your God.’ ”",
    "lines": [
     {
-     "text": "Jesus said, \"Do not cling to Me,\" do not hold on to Me.",
+     "text": "Jesus said, \"Do not cling to Me.\"",
      "indices": [
       0,
       1,
@@ -737,6 +737,12 @@
       4,
       5,
       6
+     ]
+    },
+    {
+     "text": "To cling to someone is to hold on to him.",
+     "indices": [
+      2
      ]
     },
     {
@@ -1074,7 +1080,7 @@
      ]
     },
     {
-     "text": "Jesus said, \"If you withhold forgiveness from anyone, it is withheld,\" kept back.",
+     "text": "Jesus said, \"If you withhold forgiveness from anyone, it is withheld.\"",
      "indices": [
       9,
       10,
@@ -1085,6 +1091,12 @@
       15,
       16,
       17
+     ]
+    },
+    {
+     "text": "To withhold is to keep back.",
+     "indices": [
+      11
      ]
     }
    ]

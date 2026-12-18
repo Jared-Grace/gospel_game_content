@@ -177,6 +177,12 @@
       22,
       23
      ]
+    },
+    {
+     "text": "Jerusalem is a city in the hills of Judah, west of the Dead Sea.",
+     "indices": [
+      19
+     ]
     }
    ]
   },
@@ -333,7 +339,7 @@
    "scripture": "Serve the LORD with fear, and rejoice with trembling.",
    "lines": [
     {
-     "text": "Serve the LORD with fear.",
+     "text": "Serve the LORD with fear. To fear the LORD is to honor Him so much that you obey Him.",
      "indices": [
       0,
       1,
@@ -385,6 +391,12 @@
       10,
       11,
       12
+     ]
+    },
+    {
+     "text": "Wrath is great anger.",
+     "indices": [
+      15
      ]
     },
     {

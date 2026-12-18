@@ -28,6 +28,12 @@
      ]
     },
     {
+     "text": "The church is the people who follow Jesus.",
+     "indices": [
+      6
+     ]
+    },
+    {
      "text": "They wrote to the church of the Thessalonians.",
      "indices": [
       4,
@@ -35,6 +41,12 @@
       6,
       7,
       8,
+      9
+     ]
+    },
+    {
+     "text": "The Thessalonians were the people of Thessalonica, a city in Macedonia, in the north of Greece.",
+     "indices": [
       9
      ]
     },
@@ -389,6 +401,12 @@
       55,
       56,
       57
+     ]
+    },
+    {
+     "text": "The gospel is the good news about Jesus.",
+     "indices": [
+      63
      ]
     },
     {

@@ -32,6 +32,14 @@
      ]
     },
     {
+     "text": "The Mount of Olives is a hill just east of Jerusalem.",
+     "indices": [
+      10,
+      11,
+      12
+     ]
+    },
+    {
      "text": "Jesus sent out two disciples.",
      "indices": [
       13,
@@ -758,6 +766,12 @@
       8,
       9,
       10,
+      11
+     ]
+    },
+    {
+     "text": "Bethany is a village on the Mount of Olives, just east of Jerusalem.",
+     "indices": [
       11
      ]
     },

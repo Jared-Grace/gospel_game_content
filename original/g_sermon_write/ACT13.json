@@ -203,6 +203,12 @@
      ]
     },
     {
+     "text": "Seleucia was a port by the sea, near Antioch in Syria.",
+     "indices": [
+      13
+     ]
+    },
+    {
      "text": "They sailed from there to Cyprus.",
      "indices": [
       14,
@@ -680,6 +686,13 @@
       4,
       5,
       6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Pisidian Antioch was a different city from Antioch in Syria; it was inland, in what is now Turkey.",
+     "indices": [
       7,
       8
      ]
@@ -2311,6 +2324,12 @@
       12,
       13,
       14,
+      15
+     ]
+    },
+    {
+     "text": "Iconium was a city in what is now central Turkey, east of Pisidian Antioch.",
+     "indices": [
       15
      ]
     }

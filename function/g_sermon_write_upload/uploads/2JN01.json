@@ -10,6 +10,12 @@
    "scripture": "The elder, To the chosen lady and her children, whom I love in the truth—and not I alone, but also all who know the truth— because of the truth that abides in us and will be with us forever: Grace, mercy, and peace from God the Father and from Jesus Christ, the Son of the Father, will be with us in truth and love.",
    "lines": [
     {
+     "text": "An elder is an older leader.",
+     "indices": [
+      1
+     ]
+    },
+    {
      "text": "The elder writes this letter.",
      "indices": [
       0,
@@ -82,6 +88,12 @@
       37,
       38,
       39
+     ]
+    },
+    {
+     "text": "Grace is God's kindness we do not earn.",
+     "indices": [
+      40
      ]
     },
     {

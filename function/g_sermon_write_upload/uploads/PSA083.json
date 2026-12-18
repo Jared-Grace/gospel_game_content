@@ -237,7 +237,7 @@
    "scripture": "Even Assyria has joined them, lending strength to the sons of Lot. Selah Do to them as You did to Midian, as to Sisera and Jabin at the River Kishon, who perished at Endor and became like dung on the ground.",
    "lines": [
     {
-     "text": "Even Assyria, a great and cruel empire, has joined them.",
+     "text": "Even Assyria, a great and cruel empire far to the north-east, has joined them.",
      "indices": [
       0,
       1,
@@ -292,6 +292,13 @@
       30,
       31,
       32,
+      33
+     ]
+    },
+    {
+     "text": "The River Kishon and the town of Endor were in the north of the land.",
+     "indices": [
+      29,
       33
      ]
     },

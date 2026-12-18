@@ -9,7 +9,7 @@
    "scripture": "A few days later Jesus went back to Capernaum. And when the people heard that He was home, they gathered in such large numbers that there was no more room, not even outside the door, as Jesus spoke the word to them.",
    "lines": [
     {
-     "text": "A few days later Jesus went back to Capernaum — Capernaum was a town by the Sea of Galilee where Jesus had taught before.",
+     "text": "A few days later Jesus went back to Capernaum, where Jesus had taught before.",
      "indices": [
       0,
       1,
@@ -450,7 +450,7 @@
    "scripture": "But so that you may know that the Son of Man has authority on earth to forgive sins...” He said to the paralytic, “I tell you, get up, pick up your mat, and go home.”",
    "lines": [
     {
-     "text": "Jesus called Himself the Son of Man — Mary gave birth to Jesus and Mary is ultimately from the man Adam.",
+     "text": "The Son of Man is a name Jesus used for Himself.",
      "indices": [
       7,
       8,
@@ -766,6 +766,13 @@
      "text": "Here “sinners” means people known for living sinful lives.",
      "indices": [
       11
+     ]
+    },
+    {
+     "text": "Tax collectors gathered taxes from the people.",
+     "indices": [
+      8,
+      9
      ]
     },
     {

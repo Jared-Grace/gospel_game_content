@@ -534,7 +534,7 @@
      ]
     },
     {
-     "text": "They shouted, \"Anyone who declares himself a king is defying Caesar,\" standing against him.",
+     "text": "They shouted, \"Anyone who declares himself a king is defying Caesar.\"",
      "indices": [
       24,
       25,
@@ -545,6 +545,12 @@
       30,
       31,
       32
+     ]
+    },
+    {
+     "text": "To defy someone is to stand against him.",
+     "indices": [
+      31
      ]
     }
    ]
@@ -762,6 +768,15 @@
       6,
       7,
       8,
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "text": "The Place of the Skull was outside the city of Jerusalem.",
+     "indices": [
       9,
       10,
       11,
