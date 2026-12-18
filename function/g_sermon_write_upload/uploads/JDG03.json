@@ -43,6 +43,12 @@
      ]
     },
     {
+     "text": "Canaan is the land between the Jordan River and the Great Sea, the Mediterranean Sea.",
+     "indices": [
+      22
+     ]
+    },
+    {
      "text": "He left them to teach war to the later generations of Israel.",
      "indices": [
       23,
@@ -105,6 +111,12 @@
       60,
       61,
       62,
+      63
+     ]
+    },
+    {
+     "text": "Lebanon is the mountain land north of Canaan.",
+     "indices": [
       63
      ]
     },
@@ -1346,6 +1358,24 @@
       29,
       30,
       31
+     ]
+    },
+    {
+     "text": "The Jordan is a river on the east side of Canaan.",
+     "indices": [
+      28
+     ]
+    },
+    {
+     "text": "It flows south through a lake later called the Sea of Galilee.",
+     "indices": [
+      28
+     ]
+    },
+    {
+     "text": "Then it flows into the Salt Sea, later called the Dead Sea, a very salty lake.",
+     "indices": [
+      28
      ]
     },
     {

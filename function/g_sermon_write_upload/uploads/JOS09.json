@@ -102,7 +102,7 @@
    "scripture": "But the people of Gibeon, having heard what Joshua had done to Jericho and Ai, acted deceptively and set out as envoys, carrying on their donkeys worn-out sacks and old wineskins, cracked and mended.",
    "lines": [
     {
-     "text": "The people of Gibeon, a city in the land, heard what Joshua had done to Jericho and Ai.",
+     "text": "The people of Gibeon heard what Joshua had done to Jericho and Ai.",
      "indices": [
       0,
       1,
@@ -119,6 +119,12 @@
       12,
       13,
       14
+     ]
+    },
+    {
+     "text": "Gibeon is a city in the hills of Canaan, south-west of Bethel.",
+     "indices": [
+      4
      ]
     },
     {
@@ -436,6 +442,12 @@
       54,
       55,
       56,
+      57
+     ]
+    },
+    {
+     "text": "Bashan is a land east of the Jordan, in the north.",
+     "indices": [
       57
      ]
     },

@@ -166,7 +166,7 @@
    "scripture": "Now what do you have against Me, O Tyre, Sidon, and all the regions of Philistia? Are you rendering against Me a recompense? If you retaliate against Me, I will swiftly and speedily return your recompense upon your heads.",
    "lines": [
     {
-     "text": "The LORD asked Tyre and Sidon, cities by the sea, what they had against Him.",
+     "text": "The LORD asked Tyre and Sidon, cities by the Great Sea, north of Israel, what they had against Him.",
      "indices": [
       0,
       1,
@@ -182,7 +182,7 @@
      ]
     },
     {
-     "text": "He asked the same of all the regions of Philistia, the land of the Philistines.",
+     "text": "He asked the same of all the regions of Philistia, the land of the Philistines, on the plain by the Great Sea, in the south-west.",
      "indices": [
       0,
       1,
@@ -292,6 +292,12 @@
       7,
       8,
       9,
+      10
+     ]
+    },
+    {
+     "text": "Greece is a land far to the north-west, across the Great Sea.",
+     "indices": [
       10
      ]
     },
@@ -918,6 +924,12 @@
      ]
     },
     {
+     "text": "Egypt is a great land south-west of Israel.",
+     "indices": [
+      0
+     ]
+    },
+    {
      "text": "Edom, the nation that came from Esau, will become a desert wasteland.",
      "indices": [
       4,
@@ -925,6 +937,12 @@
       6,
       7,
       8
+     ]
+    },
+    {
+     "text": "Edom is a land south and east of the Dead Sea.",
+     "indices": [
+      4
      ]
     },
     {

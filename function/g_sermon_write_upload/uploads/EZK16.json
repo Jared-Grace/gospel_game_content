@@ -1384,7 +1384,7 @@
      ]
     },
     {
-     "text": "The Philistines were a nation near Israel.",
+     "text": "The Philistines were a nation on the plain by the Great Sea, west of Judah.",
      "indices": [
       28
      ]
@@ -1453,6 +1453,12 @@
       10,
       11,
       12
+     ]
+    },
+    {
+     "text": "Assyria was a great kingdom far to the north-east.",
+     "indices": [
+      6
      ]
     },
     {
@@ -2951,7 +2957,7 @@
      ]
     },
     {
-     "text": "Edom was a nation near Israel.",
+     "text": "Edom was a nation south-east of Israel, beyond the Dead Sea.",
      "indices": [
       33
      ]

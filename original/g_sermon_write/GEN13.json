@@ -429,6 +429,27 @@
      ]
     },
     {
+     "text": "The Jordan is a river on the east side of Canaan.",
+     "indices": [
+      11,
+      12
+     ]
+    },
+    {
+     "text": "It flows south through a lake later called the Sea of Galilee.",
+     "indices": [
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Then it flows into a very salty lake, the Salt Sea, later called the Dead Sea.",
+     "indices": [
+      11,
+      12
+     ]
+    },
+    {
      "text": "The plain was well watered, like the garden of the LORD.",
      "indices": [
       18,
@@ -786,6 +807,13 @@
       11,
       12,
       13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Hebron is a town in the hills of southern Canaan.",
+     "indices": [
       14,
       15
      ]

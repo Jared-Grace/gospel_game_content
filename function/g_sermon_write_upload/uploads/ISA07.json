@@ -35,7 +35,7 @@
      ]
     },
     {
-     "text": "Rezin was king of Aram, a kingdom to the north.",
+     "text": "Rezin was king of Aram, a kingdom north-east of Israel, ruled from the city of Damascus.",
      "indices": [
       17,
       18,
@@ -429,6 +429,12 @@
      ]
     },
     {
+     "text": "Samaria is a city on a hill in the middle of the land, north of Jerusalem.",
+     "indices": [
+      5
+     ]
+    },
+    {
      "text": "The head of Samaria is the son of Remaliah.",
      "indices": [
       6,
@@ -776,7 +782,7 @@
      ]
     },
     {
-     "text": "Isaiah said, \"He will bring the king of Assyria.\" Assyria was a great and powerful kingdom.",
+     "text": "Isaiah said, \"He will bring the king of Assyria.\" Assyria was a great and powerful kingdom far to the north-east.",
      "indices": [
       28,
       29,
@@ -814,6 +820,12 @@
       13,
       14,
       15,
+      16
+     ]
+    },
+    {
+     "text": "Egypt is a great land south-west of Israel.",
+     "indices": [
       16
      ]
     },

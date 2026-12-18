@@ -234,6 +234,12 @@
       22,
       23
      ]
+    },
+    {
+     "text": "Jerusalem is a city in the hills, just north of Bethlehem.",
+     "indices": [
+      13
+     ]
     }
    ]
   },
@@ -499,7 +505,7 @@
    "scripture": "Now Hiram king of Tyre sent envoys to David, along with cedar logs, carpenters, and stonemasons, and they built a palace for David.",
    "lines": [
     {
-     "text": "Hiram king of Tyre, a city by the sea, sent envoys, messengers, to David.",
+     "text": "Hiram king of Tyre, a city by the Great Sea, north of Israel, sent envoys, messengers, to David.",
      "indices": [
       0,
       1,

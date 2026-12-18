@@ -364,6 +364,12 @@
      ]
     },
     {
+     "text": "Shechem is a town in the hills in the middle of Canaan.",
+     "indices": [
+      11
+     ]
+    },
+    {
      "text": "Then it went south to include the inhabitants of En-tappuah.",
      "indices": [
       12,
@@ -566,6 +572,13 @@
      ]
     },
     {
+     "text": "Beth-shean is a town near the Jordan, south of the lake of Chinnereth.",
+     "indices": [
+      7,
+      8
+     ]
+    },
+    {
      "text": "They were Endor, Taanach and Megiddo.",
      "indices": [
       14,
@@ -749,6 +762,15 @@
      ]
     },
     {
+     "text": "The hill country of Ephraim is the high land in the middle of Canaan, north of Jerusalem.",
+     "indices": [
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
      "text": "Then they should go to the forest.",
      "indices": [
       20,
@@ -830,6 +852,14 @@
       29,
       30,
       31,
+      32,
+      33,
+      34
+     ]
+    },
+    {
+     "text": "The Valley of Jezreel is a wide valley in the north, between Mount Carmel and the Jordan.",
+     "indices": [
       32,
       33,
       34

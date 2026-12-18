@@ -56,6 +56,12 @@
      ]
     },
     {
+     "text": "The Arnon is a river that flows from the east into the Salt Sea.",
+     "indices": [
+      26
+     ]
+    },
+    {
      "text": "These lands included all the Arabah to the east.",
      "indices": [
       31,
@@ -133,6 +139,12 @@
       73,
       74,
       75,
+      76
+     ]
+    },
+    {
+     "text": "Gilead is the hill country east of the Jordan.",
+     "indices": [
       76
      ]
     },
@@ -761,6 +773,18 @@
       219,
       220,
       221
+     ]
+    },
+    {
+     "text": "Mount Carmel is a ridge of hills by the Great Sea, in the north of Canaan.",
+     "indices": [
+      220
+     ]
+    },
+    {
+     "text": "Megiddo is a city south-east of Mount Carmel.",
+     "indices": [
+      208
      ]
     },
     {

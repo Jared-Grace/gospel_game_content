@@ -451,7 +451,7 @@
      ]
     },
     {
-     "text": "The priests said, \"If it goes up the road to its homeland, toward Beth-shemesh, a town in Israel...\"",
+     "text": "The priests said, \"If it goes up the road to its homeland, toward Beth-shemesh...\"",
      "indices": [
       40,
       41,
@@ -463,6 +463,13 @@
       47,
       48,
       49,
+      50,
+      51
+     ]
+    },
+    {
+     "text": "Beth-shemesh is an Israelite town in the low hills, just east of the Philistine plain.",
+     "indices": [
       50,
       51
      ]

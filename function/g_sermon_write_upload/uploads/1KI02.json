@@ -446,6 +446,12 @@
      ]
     },
     {
+     "text": "Mahanaim is a town east of the Jordan.",
+     "indices": [
+      30
+     ]
+    },
+    {
      "text": "David said, \"Shimei came down to meet me at the Jordan.\"",
      "indices": [
       31,
@@ -458,6 +464,12 @@
       38,
       39,
       40,
+      41
+     ]
+    },
+    {
+     "text": "The Jordan is a river on the east side of the land, flowing south into the Salt Sea, later called the Dead Sea.",
+     "indices": [
       41
      ]
     },
@@ -597,7 +609,7 @@
      ]
     },
     {
-     "text": "David reigned seven years in Hebron, a city of Judah.",
+     "text": "David reigned seven years in Hebron, a city in the hills of Judah, south of Jerusalem.",
      "indices": [
       10,
       11,
@@ -613,6 +625,12 @@
       16,
       17,
       18,
+      19
+     ]
+    },
+    {
+     "text": "Jerusalem is a city in the hills, west of the Salt Sea.",
+     "indices": [
       19
      ]
     }
@@ -1381,7 +1399,7 @@
      ]
     },
     {
-     "text": "The LORD had spoken a word at Shiloh, a town in Israel, against Eli's house, an earlier priest's family.",
+     "text": "The LORD had spoken a word at Shiloh, a town in the hills north of Jerusalem, against Eli's house, an earlier priest's family.",
      "indices": [
       13,
       14,
@@ -1962,6 +1980,13 @@
       15,
       16,
       17
+     ]
+    },
+    {
+     "text": "The Kidron Valley runs just east of Jerusalem.",
+     "indices": [
+      9,
+      10
      ]
     },
     {

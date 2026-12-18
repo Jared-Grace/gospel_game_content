@@ -35,6 +35,27 @@
      ]
     },
     {
+     "text": "The Jordan is a river on the east side of Canaan.",
+     "indices": [
+      15,
+      16
+     ]
+    },
+    {
+     "text": "It flows south through the lake of Chinnereth, later called the Sea of Galilee.",
+     "indices": [
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Then it flows into the Salt Sea, later called the Dead Sea, a very salty lake.",
+     "indices": [
+      15,
+      16
+     ]
+    },
+    {
      "text": "Moses spoke in the Arabah, a low, dry valley, opposite Suph.",
      "indices": [
       17,
@@ -79,7 +100,7 @@
      ]
     },
     {
-     "text": "The journey goes to Kadesh-barnea, a place in the wilderness.",
+     "text": "The journey goes to Kadesh-barnea, a place in the desert just south of Canaan.",
      "indices": [
       8,
       9,
@@ -91,6 +112,14 @@
      "indices": [
       11,
       12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Mount Seir is the hill country of Edom, south and east of the Salt Sea.",
+     "indices": [
       13,
       14,
       15
@@ -182,6 +211,13 @@
      ]
     },
     {
+     "text": "Bashan is a land east of the Jordan, in the north.",
+     "indices": [
+      23,
+      24
+     ]
+    },
+    {
      "text": "Og lived in Ashtaroth.",
      "indices": [
       25,
@@ -224,7 +260,7 @@
    "scripture": "On the east side of the Jordan in the land of Moab, Moses began to explain this law, saying: The LORD our God said to us at Horeb: “You have stayed at this mountain long enough.",
    "lines": [
     {
-     "text": "Moab was a land on the east side of the Jordan.",
+     "text": "Moab was a land east of the Jordan River and the Salt Sea.",
      "indices": [
       0,
       1,
@@ -336,7 +372,7 @@
      ]
     },
     {
-     "text": "The LORD told them to go to the Negev, a dry land in the south, and along the seacoast.",
+     "text": "The LORD told them to go to the Negev, the dry land in the south of Canaan, and along the seacoast.",
      "indices": [
       28,
       29,
@@ -359,6 +395,15 @@
       41,
       42,
       43
+     ]
+    },
+    {
+     "text": "Their land is Canaan, between the Jordan River and the Great Sea, the Mediterranean Sea.",
+     "indices": [
+      37,
+      38,
+      39,
+      40
      ]
     },
     {
@@ -1369,6 +1414,13 @@
       28,
       29,
       30
+     ]
+    },
+    {
+     "text": "Egypt is a great land south-west of Canaan.",
+     "indices": [
+      20,
+      21
      ]
     },
     {

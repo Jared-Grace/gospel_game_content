@@ -508,6 +508,13 @@
       15,
       16
      ]
+    },
+    {
+     "text": "Moab lay east of the Salt Sea.",
+     "indices": [
+      12,
+      13
+     ]
     }
    ]
   },
@@ -562,6 +569,13 @@
       9,
       10,
       11,
+      12,
+      13
+     ]
+    },
+    {
+     "text": "The Arnon flows from the east into the Salt Sea.",
+     "indices": [
       12,
       13
      ]
@@ -1393,7 +1407,7 @@
    "scripture": "Then they turned and went up the road to Bashan, and Og king of Bashan and his whole army came out to meet them in battle at Edrei.",
    "lines": [
     {
-     "text": "Then they turned and went up the road to Bashan, a land to the north.",
+     "text": "Then they turned and went up the road to Bashan, a land east of the Jordan, in the north.",
      "indices": [
       0,
       1,

@@ -59,13 +59,19 @@
      ]
     },
     {
-     "text": "The LORD replied, \"To Hebron.\" Hebron was a town in Judah.",
+     "text": "The LORD replied, \"To Hebron.\"",
      "indices": [
       31,
       32,
       33,
       34,
       35
+     ]
+    },
+    {
+     "text": "Hebron is the chief town in the hills of southern Judah.",
+     "indices": [
+      32
      ]
     }
    ]
@@ -102,6 +108,12 @@
       15,
       16,
       17,
+      18
+     ]
+    },
+    {
+     "text": "This Carmel is a town in the hills of Judah, south of Hebron, not Mount Carmel in the north.",
+     "indices": [
       18
      ]
     }
@@ -510,6 +522,12 @@
       17,
       18,
       19,
+      20
+     ]
+    },
+    {
+     "text": "Gibeon is a town in the hills of Benjamin, west of the Jordan.",
+     "indices": [
       20
      ]
     },
@@ -1291,6 +1309,12 @@
       21,
       22
      ]
+    },
+    {
+     "text": "The Jordan is a river on the east side of the land, flowing south into the Salt Sea, later called the Dead Sea.",
+     "indices": [
+      15
+     ]
     }
    ]
   },
@@ -1371,6 +1395,12 @@
       9,
       10,
       11,
+      12
+     ]
+    },
+    {
+     "text": "Bethlehem is a town in the hills of Judah, north of Hebron.",
+     "indices": [
       12
      ]
     },

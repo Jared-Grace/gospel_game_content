@@ -80,7 +80,7 @@
      ]
     },
     {
-     "text": "The eagle came to Lebanon, a land of tall trees, and took away the top of the cedar.",
+     "text": "The eagle came to Lebanon, a land of tall trees north of Israel, and took away the top of the cedar.",
      "indices": [
       50,
       51,
@@ -660,6 +660,12 @@
       17,
       18,
       19
+     ]
+    },
+    {
+     "text": "Egypt is a great land south-west of Israel.",
+     "indices": [
+      11
      ]
     },
     {

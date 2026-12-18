@@ -8,7 +8,7 @@
    "scripture": "Now there was a man named Elkanah who was from Ramathaim-zophim in the hill country of Ephraim. He was the son of Jeroham, the son of Elihu, the son of Tohu, the son of Zuph, an Ephraimite.",
    "lines": [
     {
-     "text": "There was a man named Elkanah from the town of Ramathaim-zophim, in the hill country of Ephraim, a part of Israel.",
+     "text": "There was a man named Elkanah from the town of Ramathaim-zophim, in the hill country of Ephraim.",
      "indices": [
       0,
       1,
@@ -24,6 +24,15 @@
       11,
       12,
       13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "The hill country of Ephraim is the high land in the middle of Israel.",
+     "indices": [
       14,
       15,
       16,
@@ -139,6 +148,12 @@
       8,
       9,
       19,
+      20
+     ]
+    },
+    {
+     "text": "Shiloh is a town in the hill country of Ephraim.",
+     "indices": [
       20
      ]
     },

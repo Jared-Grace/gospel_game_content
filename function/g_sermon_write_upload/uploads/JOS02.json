@@ -30,7 +30,7 @@
      ]
     },
     {
-     "text": "Joshua said, \"Go, inspect the land, especially Jericho.\" Jericho was a city in the land.",
+     "text": "Joshua said, \"Go, inspect the land, especially Jericho.\"",
      "indices": [
       11,
       12,
@@ -38,6 +38,12 @@
       14,
       15,
       16,
+      17
+     ]
+    },
+    {
+     "text": "Jericho is a city just west of the Jordan, north of the Salt Sea.",
+     "indices": [
       17
      ]
     },
@@ -543,6 +549,12 @@
       19,
       20,
       21,
+      22
+     ]
+    },
+    {
+     "text": "Egypt is a great land south-west of Canaan.",
+     "indices": [
       22
      ]
     },

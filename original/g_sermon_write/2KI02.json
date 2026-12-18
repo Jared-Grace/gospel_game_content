@@ -53,7 +53,7 @@
      ]
     },
     {
-     "text": "Elijah said, \"The LORD has sent me on to Bethel.\" Bethel was a town.",
+     "text": "Elijah said, \"The LORD has sent me on to Bethel.\" Bethel was a town in the hills, north of Jerusalem.",
      "indices": [
       29,
       30,
@@ -325,6 +325,12 @@
       14,
       15,
       16,
+      17
+     ]
+    },
+    {
+     "text": "The Jordan is a river on the east side of the land, flowing south into the Salt Sea, later called the Dead Sea.",
+     "indices": [
       17
      ]
     },
@@ -1403,7 +1409,7 @@
    "scripture": "And Elisha went on to Mount Carmel, and from there he returned to Samaria.",
    "lines": [
     {
-     "text": "Elisha went on to Mount Carmel, a mountain near the sea.",
+     "text": "Elisha went on to Mount Carmel, a ridge of hills by the Great Sea, in the north of the land.",
      "indices": [
       0,
       1,

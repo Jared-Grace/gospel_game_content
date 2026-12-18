@@ -19,6 +19,12 @@
      ]
     },
     {
+     "text": "Hazor is a city in the north of Canaan, north of the lake of Chinnereth.",
+     "indices": [
+      5
+     ]
+    },
+    {
      "text": "Jabin heard about these things.",
      "indices": [
       0,
@@ -374,6 +380,12 @@
       41,
       42,
       43
+     ]
+    },
+    {
+     "text": "Sidon is a city far to the north, by the Great Sea.",
+     "indices": [
+      40
      ]
     },
     {
@@ -822,6 +834,12 @@
       33,
       34,
       35,
+      36
+     ]
+    },
+    {
+     "text": "Mount Seir is the hill country of Edom, south and east of the Salt Sea.",
+     "indices": [
       36
      ]
     },

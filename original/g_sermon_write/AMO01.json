@@ -19,7 +19,7 @@
      ]
     },
     {
-     "text": "Amos was among the sheepherders of Tekoa, a town in Judah.",
+     "text": "Amos was among the sheepherders of Tekoa, a town in the hills of Judah, south of Jerusalem.",
      "indices": [
       6,
       7,
@@ -110,6 +110,12 @@
      ]
     },
     {
+     "text": "Jerusalem is a city in the hills of Judah, west of the Dead Sea.",
+     "indices": [
+      12
+     ]
+    },
+    {
      "text": "The pastures of the shepherds mourn.",
      "indices": [
       13,
@@ -121,7 +127,7 @@
      ]
     },
     {
-     "text": "The top of Carmel, a fruitful mountain, withers.",
+     "text": "The top of Carmel, a fruitful mountain by the Great Sea in the north, withers.",
      "indices": [
       19,
       20,
@@ -151,7 +157,7 @@
      ]
     },
     {
-     "text": "Damascus, a city of Aram, has three transgressions, even four, sin after sin.",
+     "text": "Damascus, the chief city of Aram, north-east of Israel, has three transgressions, even four, sin after sin.",
      "indices": [
       6,
       7,
@@ -174,7 +180,7 @@
      ]
     },
     {
-     "text": "This is because they threshed Gilead, a land of Israel, with sledges of iron, boards for beating grain.",
+     "text": "This is because they threshed Gilead, the hill country of Israel east of the Jordan, with sledges of iron, boards for beating grain.",
      "indices": [
       19,
       20,
@@ -310,7 +316,7 @@
      ]
     },
     {
-     "text": "Gaza, a city of the Philistines, Israel's enemies by the sea, has three transgressions, even four.",
+     "text": "Gaza, a city of the Philistines, Israel's enemies on the plain by the Great Sea, in the south-west, has three transgressions, even four.",
      "indices": [
       6,
       7,
@@ -464,7 +470,7 @@
      ]
     },
     {
-     "text": "Tyre, a city by the sea, has three transgressions, even four.",
+     "text": "Tyre, a city by the Great Sea, north of Israel, has three transgressions, even four.",
      "indices": [
       6,
       7,
@@ -574,6 +580,12 @@
       10,
       11,
       12
+     ]
+    },
+    {
+     "text": "Edom is a land south and east of the Dead Sea.",
+     "indices": [
+      10
      ]
     },
     {
@@ -736,7 +748,7 @@
    "scripture": "So I will kindle a fire in the walls of Rabbah to consume its citadels amid war cries on the day of battle and a violent wind on the day of tempest.",
    "lines": [
     {
-     "text": "The LORD will kindle a fire in the walls of Rabbah, a city of the Ammonites.",
+     "text": "The LORD will kindle a fire in the walls of Rabbah, the Ammonite capital east of the Jordan.",
      "indices": [
       0,
       1,

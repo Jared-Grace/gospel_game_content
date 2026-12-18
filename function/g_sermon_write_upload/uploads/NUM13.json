@@ -37,6 +37,13 @@
      ]
     },
     {
+     "text": "Canaan is the land between the Jordan River and the Great Sea, the Mediterranean Sea.",
+     "indices": [
+      16,
+      17
+     ]
+    },
+    {
      "text": "The LORD was giving that land to the Israelites.",
      "indices": [
       18,
@@ -383,7 +390,7 @@
      ]
     },
     {
-     "text": "Moses told them, \"Go up through the Negev.\" The Negev is a dry region in the south.",
+     "text": "Moses told them, \"Go up through the Negev.\" The Negev is the dry land in the south of Canaan.",
      "indices": [
       11,
       12,
@@ -602,6 +609,13 @@
      ]
     },
     {
+     "text": "Hebron is a town in the hills of southern Canaan.",
+     "indices": [
+      8,
+      9
+     ]
+    },
+    {
      "text": "Ahiman, Sheshai, and Talmai lived in Hebron.",
      "indices": [
       10,
@@ -791,6 +805,12 @@
      ]
     },
     {
+     "text": "Kadesh was in the desert just south of Canaan.",
+     "indices": [
+      30
+     ]
+    },
+    {
      "text": "The men brought back a report for the whole congregation.",
      "indices": [
       31,
@@ -957,7 +977,7 @@
      ]
     },
     {
-     "text": "The men said, \"The Canaanites live by the sea and along the Jordan.\" The Jordan is a river.",
+     "text": "The men said, \"The Canaanites live by the sea and along the Jordan.\"",
      "indices": [
       19,
       20,
@@ -970,6 +990,27 @@
       27,
       28,
       29
+     ]
+    },
+    {
+     "text": "The Jordan is a river on the east side of Canaan.",
+     "indices": [
+      27,
+      28
+     ]
+    },
+    {
+     "text": "It flows south through a lake later called the Sea of Galilee.",
+     "indices": [
+      27,
+      28
+     ]
+    },
+    {
+     "text": "Then it flows into the Salt Sea, later called the Dead Sea, a very salty lake.",
+     "indices": [
+      27,
+      28
      ]
     }
    ]

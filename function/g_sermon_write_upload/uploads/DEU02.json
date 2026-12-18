@@ -1094,6 +1094,13 @@
      ]
     },
     {
+     "text": "The Arnon is a river that flows from the east into the Salt Sea.",
+     "indices": [
+      6,
+      7
+     ]
+    },
+    {
      "text": "Sihon the Amorite was king of Heshbon.",
      "indices": [
       15,
@@ -1689,6 +1696,12 @@
       17,
       18,
       19,
+      20
+     ]
+    },
+    {
+     "text": "Gilead is the hill country east of the Jordan.",
+     "indices": [
       20
      ]
     },

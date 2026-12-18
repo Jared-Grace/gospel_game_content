@@ -338,7 +338,7 @@
    "scripture": "Are you better than Thebes, stationed by the Nile with water around her, whose rampart was the sea, whose wall was the water?",
    "lines": [
     {
-     "text": "Nahum asked Nineveh, \"Are you better than Thebes?\" Thebes was a great city of Egypt.",
+     "text": "Nahum asked Nineveh, \"Are you better than Thebes?\" Thebes was a great city far up the Nile, in the south of Egypt.",
      "indices": [
       0,
       1,
@@ -398,6 +398,13 @@
       4,
       5,
       6
+     ]
+    },
+    {
+     "text": "Egypt is a great land south-west of Israel, and Cush lies south of Egypt.",
+     "indices": [
+      0,
+      2
      ]
     },
     {

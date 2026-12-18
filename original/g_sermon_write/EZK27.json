@@ -193,7 +193,7 @@
    "scripture": "Of oaks from Bashan they made your oars; of wood from the coasts of Cyprus they made your deck, inlaid with ivory.",
    "lines": [
     {
-     "text": "They made its oars of oaks from Bashan, a land known for its oak trees.",
+     "text": "They made its oars of oaks from Bashan, a land east of the Jordan known for its oak trees.",
      "indices": [
       0,
       1,
@@ -297,7 +297,7 @@
    "scripture": "The men of Sidon and Arvad were your oarsmen. Your men of skill, O Tyre, were there as your captains.",
    "lines": [
     {
-     "text": "The men of Sidon and Arvad, cities by the sea, rowed Tyre's ship.",
+     "text": "The men of Sidon and Arvad, cities by the sea north of Tyre, rowed Tyre's ship.",
      "indices": [
       0,
       1,
@@ -399,6 +399,12 @@
       9,
       10,
       11
+     ]
+    },
+    {
+     "text": "Persia was a land far to the east, beyond Babylon.",
+     "indices": [
+      2
      ]
     },
     {

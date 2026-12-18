@@ -19,6 +19,12 @@
      ]
     },
     {
+     "text": "Jerusalem is a city in the hills of Canaan, west of the Salt Sea.",
+     "indices": [
+      5
+     ]
+    },
+    {
      "text": "Adoni-zedek heard that Joshua had captured Ai.",
      "indices": [
       6,
@@ -179,6 +185,12 @@
       9,
       10,
       11,
+      12
+     ]
+    },
+    {
+     "text": "Hebron is a town in the hills of southern Canaan.",
+     "indices": [
       12
      ]
     },
@@ -2190,6 +2202,19 @@
      ]
     },
     {
+     "text": "Kadesh-barnea was in the desert just south of Canaan.",
+     "indices": [
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Gaza is a city by the Great Sea, in the south-west of Canaan.",
+     "indices": [
+      8
+     ]
+    },
+    {
      "text": "He conquered the whole region of Goshen as far as Gibeon.",
      "indices": [
       9,
@@ -2202,6 +2227,12 @@
       16,
       17,
       18
+     ]
+    },
+    {
+     "text": "This Goshen was in the south of Canaan, not the Goshen in Egypt.",
+     "indices": [
+      14
      ]
     }
    ]

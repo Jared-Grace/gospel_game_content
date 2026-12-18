@@ -345,6 +345,12 @@
       39,
       40
      ]
+    },
+    {
+     "text": "Jerusalem is a city in the hills of Canaan, west of the Salt Sea.",
+     "indices": [
+      37
+     ]
     }
    ]
   },
@@ -451,6 +457,12 @@
       13,
       14,
       15
+     ]
+    },
+    {
+     "text": "Hebron is a town in the hills of southern Canaan.",
+     "indices": [
+      10
      ]
     },
     {
@@ -881,6 +893,14 @@
       10,
       11
      ]
+    },
+    {
+     "text": "Gaza, Ashkelon and Ekron are cities on the plain by the Great Sea, in the south-west of Canaan.",
+     "indices": [
+      4,
+      5,
+      7
+     ]
     }
    ]
   },
@@ -1051,6 +1071,12 @@
       3,
       4,
       5,
+      6
+     ]
+    },
+    {
+     "text": "Bethel is a town in the hills of Canaan, north of Jerusalem.",
+     "indices": [
       6
      ]
     },
@@ -1264,12 +1290,25 @@
      ]
     },
     {
+     "text": "Beth-shean is a town near the Jordan, south of the Sea of Galilee.",
+     "indices": [
+      11,
+      12
+     ]
+    },
+    {
      "text": "Manasseh failed to drive out the people of Dor, Ibleam and Megiddo.",
      "indices": [
       14,
       15,
       16,
       17
+     ]
+    },
+    {
+     "text": "Megiddo is a city on a wide plain in the north of Canaan.",
+     "indices": [
+      16
      ]
     },
     {
@@ -1436,6 +1475,12 @@
       8,
       9,
       10
+     ]
+    },
+    {
+     "text": "Sidon is a city far to the north, by the Great Sea.",
+     "indices": [
+      9
      ]
     },
     {

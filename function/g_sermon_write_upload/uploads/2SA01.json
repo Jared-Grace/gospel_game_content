@@ -257,6 +257,13 @@
      ]
     },
     {
+     "text": "Mount Gilboa is a ridge of hills in the north of the land, west of the Jordan River.",
+     "indices": [
+      5,
+      6
+     ]
+    },
+    {
      "text": "The young man said, \"There was Saul, leaning on his spear.\"",
      "indices": [
       9,
@@ -855,6 +862,12 @@
       9,
       10,
       11,
+      12
+     ]
+    },
+    {
+     "text": "The Philistine cities were on the plain by the Great Sea, the Mediterranean Sea, in the south-west of the land.",
+     "indices": [
       12
      ]
     },

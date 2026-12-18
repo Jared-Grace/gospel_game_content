@@ -26,6 +26,12 @@
      ]
     },
     {
+     "text": "Gilgal was a camp near Jericho, west of the Jordan River.",
+     "indices": [
+      9
+     ]
+    },
+    {
      "text": "The angel said, \"I brought you up out of Egypt.\"",
      "indices": [
       12,
@@ -36,6 +42,12 @@
       17,
       18,
       19,
+      20
+     ]
+    },
+    {
+     "text": "Egypt is a great land south-west of Canaan.",
+     "indices": [
       20
      ]
     },
@@ -424,6 +436,15 @@
       11,
       12,
       13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "text": "The hill country of Ephraim is the high land in the middle of Canaan, north of Jerusalem.",
+     "indices": [
       14,
       15,
       16,

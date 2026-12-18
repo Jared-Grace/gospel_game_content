@@ -77,7 +77,7 @@
      ]
     },
     {
-     "text": "Joshua and all these people must cross over the Jordan, a river.",
+     "text": "Joshua and all these people must cross over the Jordan.",
      "indices": [
       27,
       28,
@@ -88,6 +88,24 @@
       33,
       34,
       35,
+      36
+     ]
+    },
+    {
+     "text": "The Jordan is a river on the east side of Canaan, the land God promised.",
+     "indices": [
+      36
+     ]
+    },
+    {
+     "text": "It flows south through the lake of Chinnereth, later called the Sea of Galilee.",
+     "indices": [
+      36
+     ]
+    },
+    {
+     "text": "Then it flows into the Salt Sea, later called the Dead Sea, a very salty lake.",
+     "indices": [
       36
      ]
     },

@@ -389,7 +389,7 @@
      ]
     },
     {
-     "text": "Nebuchadnezzar was king of Babylon, a great city and kingdom.",
+     "text": "Nebuchadnezzar was king of Babylon, a great city and kingdom far to the east.",
      "indices": [
       17
      ]
@@ -1759,7 +1759,7 @@
      ]
     },
     {
-     "text": "They were given Ashan, Juttah, and Beth-shemesh.",
+     "text": "They were given Ashan, Juttah, and Beth-shemesh, a town in the low hills west of Jerusalem.",
      "indices": [
       5,
       6,
@@ -1788,7 +1788,7 @@
    "scripture": "And from the tribe of Benjamin they were given Gibeon, Geba, Alemeth, and Anathoth, together with their pasturelands. So they had thirteen cities in all among their families.",
    "lines": [
     {
-     "text": "From the tribe of Benjamin they were given Gibeon, Geba, Alemeth, and Anathoth.",
+     "text": "From the tribe of Benjamin they were given Gibeon, Geba, Alemeth, and Anathoth, towns just north of Jerusalem.",
      "indices": [
       0,
       1,
@@ -2055,7 +2055,7 @@
      ]
     },
     {
-     "text": "They were given Shechem in the hill country of Ephraim.",
+     "text": "They were given Shechem in the hill country of Ephraim, the high land in the middle of Israel.",
      "indices": [
       19,
       20,
@@ -2070,7 +2070,7 @@
      ]
     },
     {
-     "text": "They were given Gezer, Jokmeam, and Beth-horon.",
+     "text": "They were given Gezer, a town in the low hills west of Jerusalem, and Jokmeam and Beth-horon.",
      "indices": [
       36,
       37,
@@ -2271,7 +2271,7 @@
    "scripture": "And from the tribe of Naphtali they were given Kedesh in Galilee, Hammon, and Kiriathaim, together with their pasturelands.",
    "lines": [
     {
-     "text": "From the tribe of Naphtali they were given Kedesh in Galilee, Hammon, and Kiriathaim.",
+     "text": "From the tribe of Naphtali they were given Kedesh in Galilee, the northern part of the land, and Hammon and Kiriathaim.",
      "indices": [
       0,
       1,
@@ -2373,6 +2373,18 @@
      ]
     },
     {
+     "text": "The Jordan is a river on the east side of the land, flowing south into the Dead Sea.",
+     "indices": [
+      8
+     ]
+    },
+    {
+     "text": "Jericho is a city just west of the Jordan, north of the Dead Sea.",
+     "indices": [
+      10
+     ]
+    },
+    {
      "text": "From Reuben they were given Bezer in the wilderness.",
      "indices": [
       11,
@@ -2412,7 +2424,7 @@
    "scripture": "And from the tribe of Gad they were given Ramoth in Gilead, Mahanaim, Heshbon, and Jazer, together with their pasturelands.",
    "lines": [
     {
-     "text": "From the tribe of Gad they were given Ramoth in Gilead and Mahanaim.",
+     "text": "From the tribe of Gad, east of the Jordan, they were given Ramoth in Gilead and Mahanaim.",
      "indices": [
       0,
       1,

@@ -472,6 +472,13 @@
      ]
     },
     {
+     "text": "This Mount Seir is a ridge on Judah's northern border, not the Seir of Edom.",
+     "indices": [
+      7,
+      8
+     ]
+    },
+    {
      "text": "It ran along the northern slope of Mount Jearim, that is, Chesalon.",
      "indices": [
       9,
@@ -493,6 +500,13 @@
       20,
       21,
       22,
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Beth-shemesh is a town in the low hills west of Jerusalem.",
+     "indices": [
       23,
       24
      ]
@@ -1057,6 +1071,12 @@
       49,
       50,
       51
+     ]
+    },
+    {
+     "text": "Beersheba is in the far south of Canaan, at the edge of the Negev.",
+     "indices": [
+      47
      ]
     },
     {

@@ -827,7 +827,15 @@
    "scripture": "In the beginning You laid the foundations of the earth, and the heavens are the work of Your hands.",
    "lines": [
     {
-     "text": "In the beginning God laid the foundations of the earth.",
+     "text": "Hebrews 1 says these words are about the Son, the Christ.",
+     "indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "text": "In the beginning the Son, the Lord, laid the foundations of the earth.",
      "indices": [
       0,
       1,
@@ -864,7 +872,7 @@
    "scripture": "They will perish, but You remain; they will all wear out like a garment. Like clothing You will change them, and they will be passed on.",
    "lines": [
     {
-     "text": "The earth and heavens will perish, but God remains.",
+     "text": "The earth and heavens will perish, but the Son remains.",
      "indices": [
       0,
       1,
@@ -888,7 +896,7 @@
      ]
     },
     {
-     "text": "God will change the earth and heavens like clothing.",
+     "text": "The Son will change the earth and heavens like clothing.",
      "indices": [
       14,
       15,
@@ -918,7 +926,7 @@
    "scripture": "But You remain the same, and Your years will never end.",
    "lines": [
     {
-     "text": "But God remains the same.",
+     "text": "But the Son remains the same.",
      "indices": [
       0,
       1,
@@ -928,7 +936,7 @@
      ]
     },
     {
-     "text": "God's years will never end.",
+     "text": "The Son's years will never end.",
      "indices": [
       5,
       6,

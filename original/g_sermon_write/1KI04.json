@@ -244,6 +244,15 @@
      ]
     },
     {
+     "text": "The hill country of Ephraim is the high land in the middle of Israel, north of Jerusalem.",
+     "indices": [
+      36,
+      37,
+      38,
+      39
+     ]
+    },
+    {
      "text": "Ben-deker was in Makaz, Shaalbim, Beth-shemesh and Elon-beth-hanan.",
      "indices": [
       40,
@@ -260,6 +269,13 @@
       51,
       52,
       53
+     ]
+    },
+    {
+     "text": "Beth-shemesh is a town in the low hills west of Jerusalem.",
+     "indices": [
+      47,
+      48
      ]
     },
     {
@@ -323,6 +339,12 @@
      ]
     },
     {
+     "text": "Megiddo is a city on a wide plain in the north of the land.",
+     "indices": [
+      88
+     ]
+    },
+    {
      "text": "Baana was in all of Beth-shean, next to Zarethan below Jezreel.",
      "indices": [
       89,
@@ -335,6 +357,14 @@
       96,
       97,
       98,
+      99
+     ]
+    },
+    {
+     "text": "Jezreel is a town on that same plain, and Beth-shean is east of it, near the Jordan.",
+     "indices": [
+      93,
+      94,
       99
      ]
     },
@@ -354,7 +384,7 @@
      ]
     },
     {
-     "text": "Ben-geber was in Ramoth-gilead, a city.",
+     "text": "Ben-geber was in Ramoth-gilead, a city in Gilead, east of the Jordan.",
      "indices": [
       110,
       111,
@@ -391,6 +421,12 @@
       132,
       133,
       134,
+      135
+     ]
+    },
+    {
+     "text": "Bashan is a land east of the Jordan, in the north.",
+     "indices": [
       135
      ]
     },
@@ -609,6 +645,19 @@
       11,
       12,
       13,
+      14,
+      15
+     ]
+    },
+    {
+     "text": "The Euphrates is a great river far to the north-east.",
+     "indices": [
+      9
+     ]
+    },
+    {
+     "text": "The land of the Philistines is the plain by the Great Sea, in the south-west.",
+     "indices": [
       14,
       15
      ]
@@ -1130,6 +1179,12 @@
       13,
       14,
       15
+     ]
+    },
+    {
+     "text": "Lebanon is the mountain land north of Israel.",
+     "indices": [
+      8
      ]
     },
     {

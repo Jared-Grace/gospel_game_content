@@ -172,6 +172,12 @@
      ]
     },
     {
+     "text": "The Euphrates is a great river far to the north-east.",
+     "indices": [
+      20
+     ]
+    },
+    {
      "text": "David also defeated Hadadezer.",
      "indices": [
       0,
@@ -265,6 +271,12 @@
       9,
       10,
       11
+     ]
+    },
+    {
+     "text": "Damascus is a great city to the north-east of Israel.",
+     "indices": [
+      4
      ]
     },
     {
@@ -430,6 +442,12 @@
       1,
       2,
       3,
+      4
+     ]
+    },
+    {
+     "text": "Hamath is a city far to the north, beyond Damascus.",
+     "indices": [
       4
      ]
     },

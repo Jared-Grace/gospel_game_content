@@ -45,7 +45,13 @@
      ]
     },
     {
-     "text": "The man went to live in the land of Moab, a country east of Israel.",
+     "text": "Bethlehem is a town in the hills of Judah, west of the Salt Sea, later called the Dead Sea.",
+     "indices": [
+      19
+     ]
+    },
+    {
+     "text": "The man went to live in the land of Moab.",
      "indices": [
       28,
       29,
@@ -54,6 +60,12 @@
       32,
       33,
       34,
+      35
+     ]
+    },
+    {
+     "text": "Moab is the land on the other side of that sea, to the east.",
+     "indices": [
       35
      ]
     },

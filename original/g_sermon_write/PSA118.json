@@ -715,6 +715,13 @@
       7,
       8
      ]
+    },
+    {
+     "text": "Jesus said He is this stone.",
+     "indices": [
+      0,
+      1
+     ]
     }
    ]
   },
@@ -823,7 +830,7 @@
    "scripture": "Blessed is he who comes in the name of the LORD. From the house of the LORD we bless you.",
    "lines": [
     {
-     "text": "Blessed is he who comes in the name of the LORD.",
+     "text": "Blessed is He who comes in the name of the LORD.",
      "indices": [
       0,
       1,
@@ -836,6 +843,15 @@
       8,
       9,
       10
+     ]
+    },
+    {
+     "text": "Crowds later shouted these words to Jesus.",
+     "indices": [
+      0,
+      1,
+      2,
+      3
      ]
     },
     {

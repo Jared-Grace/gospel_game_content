@@ -1064,6 +1064,15 @@
      ]
     },
     {
+     "text": "Ur was a city far away, beyond the Euphrates River.",
+     "indices": [
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
      "text": "Haran died there while his father Terah was still alive.",
      "indices": [
       0,
@@ -1244,6 +1253,13 @@
       42,
       43,
       44
+     ]
+    },
+    {
+     "text": "Haran was a town far to the north-east of Canaan.",
+     "indices": [
+      40,
+      41
      ]
     }
    ]

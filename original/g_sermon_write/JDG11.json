@@ -605,6 +605,12 @@
      ]
     },
     {
+     "text": "The Arnon is a river that flows from the east into the Salt Sea.",
+     "indices": [
+      21
+     ]
+    },
+    {
      "text": "The king said, \"Now give it back peacefully.\"",
      "indices": [
       32,
@@ -722,6 +728,12 @@
       17,
       18,
       19,
+      20
+     ]
+    },
+    {
+     "text": "Kadesh was in the desert just south of Canaan.",
+     "indices": [
       20
      ]
     }

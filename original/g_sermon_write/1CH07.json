@@ -861,7 +861,7 @@
      ]
     },
     {
-     "text": "Ezer and Elead went down to steal the livestock of the people of Gath, a Philistine city.",
+     "text": "Ezer and Elead went down to steal the livestock of the people of Gath, a Philistine city on the plain in the south-west.",
      "indices": [
       24,
       25,
@@ -1105,7 +1105,7 @@
    "scripture": "Their holdings and settlements included Bethel and its villages, Naaran to the east, Gezer and its villages to the west, and Shechem and its villages as far as Ayyah and its villages.",
    "lines": [
     {
-     "text": "Their lands and towns included Bethel and its villages.",
+     "text": "Their lands and towns included Bethel, a town in the hills north of Jerusalem, and its villages.",
      "indices": [
       0,
       1,
@@ -1179,6 +1179,16 @@
       9,
       10,
       11,
+      12
+     ]
+    },
+    {
+     "text": "These towns were in the north of the land, between the Jordan and the Great Sea.",
+     "indices": [
+      7,
+      8,
+      9,
+      10,
       12
      ]
     },

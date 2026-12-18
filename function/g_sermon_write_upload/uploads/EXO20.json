@@ -245,6 +245,15 @@
    "scripture": "You shall not take the name of the LORD your God in vain, for the LORD will not leave anyone unpunished who takes His name in vain.",
    "lines": [
     {
+     "text": "The LORD is your God.",
+     "indices": [
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
      "text": "God said not to take the name of the LORD in vain, meaning in an empty or false way.",
      "indices": [
       0,
@@ -254,10 +263,6 @@
       4,
       5,
       6,
-      7,
-      8,
-      9,
-      10,
       11,
       12
      ]

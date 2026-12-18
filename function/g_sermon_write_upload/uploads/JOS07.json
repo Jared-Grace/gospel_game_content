@@ -119,6 +119,12 @@
      ]
     },
     {
+     "text": "Bethel is a town in the hills of Canaan, west of Jericho.",
+     "indices": [
+      17
+     ]
+    },
+    {
      "text": "Joshua sent men from Jericho to Ai.",
      "indices": [
       0,
@@ -1265,6 +1271,12 @@
       27,
       28,
       29,
+      30
+     ]
+    },
+    {
+     "text": "Shinar is far to the east of Canaan, between the Tigris and Euphrates rivers.",
+     "indices": [
       30
      ]
     },

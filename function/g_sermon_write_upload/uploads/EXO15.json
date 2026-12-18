@@ -608,7 +608,7 @@
    "scripture": "Then the chiefs of Edom will be dismayed; trembling will seize the leaders of Moab; those who dwell in Canaan will melt away, and terror and dread will fall on them. By the power of Your arm they will be as still as a stone until Your people pass by, O LORD, until the people You have bought pass by.",
    "lines": [
     {
-     "text": "Then the chiefs of Edom will be dismayed, troubled and afraid, Edom being a nearby land.",
+     "text": "Then the chiefs of Edom will be dismayed, troubled and afraid.",
      "indices": [
       0,
       1,
@@ -621,13 +621,27 @@
      ]
     },
     {
-     "text": "Trembling will seize the leaders of Moab, another nearby land.",
+     "text": "Edom is the land south and east of the Salt Sea, the Dead Sea, a very salty lake.",
+     "indices": [
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Trembling will seize the leaders of Moab.",
      "indices": [
       8,
       9,
       10,
       11,
       12,
+      13,
+      14
+     ]
+    },
+    {
+     "text": "Moab is the land east of the Salt Sea.",
+     "indices": [
       13,
       14
      ]
