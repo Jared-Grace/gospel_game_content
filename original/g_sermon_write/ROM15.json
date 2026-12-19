@@ -478,14 +478,6 @@
     {
      "text": "Paul fully proclaimed Christ from Jerusalem all the way around to Illyricum.",
      "indices": []
-    },
-    {
-     "text": "Jerusalem is a city in the hills of Judea, west of the Dead Sea.",
-     "indices": []
-    },
-    {
-     "text": "Illyricum was a Roman province north-west of Greece, across the sea from Italy.",
-     "indices": []
     }
    ]
   },
@@ -497,10 +489,6 @@
    "lines": [
     {
      "text": "Paul wants to preach the gospel.",
-     "indices": []
-    },
-    {
-     "text": "The church is the people who follow Jesus.",
      "indices": []
     },
     {
@@ -609,10 +597,6 @@
      "indices": []
     },
     {
-     "text": "Spain is a land far to the west of Rome.",
-     "indices": []
-    },
-    {
      "text": "Paul wanted to spend some time with the believers in Rome.",
      "indices": []
     },
@@ -653,7 +637,7 @@
    "scripture": "For Macedonia and Achaia were pleased to make a contribution for the poor among the saints in Jerusalem.",
    "lines": [
     {
-     "text": "Macedonia and Achaia are Christian regions in the north and the south of Greece.",
+     "text": "Macedonia and Achaia are Christian regions.",
      "indices": []
     },
     {
@@ -795,10 +779,6 @@
     },
     {
      "text": "Paul wants God to deliver Paul from the unbelievers in Judea.",
-     "indices": []
-    },
-    {
-     "text": "Judea is the southern part of the land, around Jerusalem.",
      "indices": []
     },
     {
